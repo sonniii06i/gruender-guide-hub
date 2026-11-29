@@ -35,6 +35,8 @@ export interface FieldDef {
   condition?: (data: ToolData) => boolean;
   /** Grid-Breite (1 = halb, 2 = voll). Default 2. */
   colSpan?: 1 | 2;
+  /** Optionale Prüfung einer nicht leeren Eingabe: Fehlertext oder null (feldPruefung.ts). */
+  pruefe?: (wert: string, data: ToolData) => string | null;
 }
 
 export interface StepDef {

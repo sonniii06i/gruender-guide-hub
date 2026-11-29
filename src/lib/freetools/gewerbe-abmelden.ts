@@ -353,6 +353,8 @@ export const gewerbeAbmeldenConfig: ToolConfig = {
           placeholder: "TT.MM.JJJJ",
           required: true,
           condition: (d) => s(d, "anlass") !== "pause",
+          // Ohne gültiges Datum fehlen Feld 20 und die Fristen sonst still (datumLesen → null).
+          pruefe: (v) => (datumLesen(v) ? null : "Bitte ein gültiges Datum im Format TT.MM.JJJJ eingeben."),
           help: "Der Tag, an dem der Betrieb tatsächlich endet oder sich ändert. Er kommt beim GewA 3 in Feld 20.",
           colSpan: 1,
         },

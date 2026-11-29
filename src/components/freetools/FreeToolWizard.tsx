@@ -31,6 +31,7 @@ import { EmailGateDialog } from "./EmailGateDialog";
 import { TrialUpsell } from "./ToolTrial";
 import { ErgebnisRabattBlock } from "./ErgebnisRabattBlock";
 import { isToolUnlockedLocally } from "@/lib/freetools/leads";
+import { feldFehler } from "@/lib/freetools/feldPruefung";
 import { useBrowserWert } from "@/lib/prerender";
 import { useAccess } from "@/hooks/useAccess";
 
@@ -101,13 +102,10 @@ export function FreeToolWizard({ config }: FreeToolWizardProps) {
   const validateStep = (): boolean => {
     for (const field of step.fields) {
       if (!isVisible(field, data)) continue;
-      if (field.required) {
-        const v = data[field.name];
-        const empty = field.type === "checkbox" ? v !== true : !(typeof v === "string" && v.trim());
-        if (empty) {
-          toast.error(`„${field.label}" wird benötigt.`);
-          return false;
-        }
+      const fehler = feldFehler(field, data);
+      if (fehler) {
+        toast.error(fehler);
+        return false;
       }
     }
     return true;
