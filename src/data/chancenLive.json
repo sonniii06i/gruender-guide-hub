@@ -1,23 +1,23 @@
 {
- "stand": "2026-11-28T13:07:40.344Z",
+ "stand": "2026-11-29T13:28:55.450Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-11-28T13:06:46.673Z"
+   "letzterErfolg": "2026-11-29T13:28:03.026Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1245,
-   "uebernommen": 30,
+   "roh": 1243,
+   "uebernommen": 28,
    "verworfen": {
-    "Frist vorbei (Status noch offen)": 501,
-    "kein KMU-/Startup-Bezug": 452,
+    "Frist vorbei (Status noch offen)": 620,
+    "kein KMU-/Startup-Bezug": 478,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-11-28T13:07:11.092Z"
+   "letzterErfolg": "2026-11-29T13:28:22.235Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,40 +27,40 @@
     "keine offene Frist": 158,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-11-28T13:07:14.301Z"
+   "letzterErfolg": "2026-11-29T13:28:24.483Z"
   },
   "ausschreibungen": {
    "ok": true,
    "roh": 300,
-   "uebernommen": 255,
+   "uebernommen": 250,
    "verworfen": {
-    "keine offene Angebotsfrist": 45
+    "keine offene Angebotsfrist": 50
    },
-   "letzterErfolg": "2026-11-28T13:07:17.815Z"
+   "letzterErfolg": "2026-11-29T13:28:28.272Z"
   },
   "recht": {
    "ok": true,
    "roh": 520,
    "uebernommen": 21,
    "verworfen": {
-    "kein Gründer-Bezug": 70,
-    "älter als 45 Tage": 429
+    "kein Gründer-Bezug": 67,
+    "älter als 45 Tage": 432
    },
-   "letzterErfolg": "2026-11-28T13:07:22.695Z"
+   "letzterErfolg": "2026-11-29T13:28:40.440Z"
   },
   "messen": {
    "ok": true,
-   "roh": 224,
+   "roh": 220,
    "uebernommen": 2,
    "verworfen": {
-    "nicht in Deutschland": 20,
-    "Karriere-/Bildungsmesse": 191,
+    "Karriere-/Bildungsmesse": 188,
+    "nicht in Deutschland": 19,
     "kein Gründer-/Business-Bezug": 11
    },
-   "letzterErfolg": "2026-11-28T13:07:40.333Z"
+   "letzterErfolg": "2026-11-29T13:28:55.437Z"
   }
  },
- "anzahl": 331,
+ "anzahl": 324,
  "eintraege": [
   {
    "id": "recht-v8v8ra",
@@ -397,20 +397,6 @@
    "kurz": "Nach den statistischen Aufzeichnungen der obersten Finanzbehörden der Länder haben die Lohnsteuer-Außenprüfungen im Kalenderjahr 2025 zu einem Mehrergebnis von 841,5 Mio. Euro geführt",
    "_q": "recht",
    "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "eu-calls-1hfc10l",
-   "kategorie": "eu",
-   "quelle": "EU Funding & Tenders",
-   "titel": "Support to the implementation of Multi-Country Projects (MCPs)",
-   "geber": "LLM-BRIDGE – Venture Incubation Programme - Open Call for Incubators – 2nd Call",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/47038289",
-   "frist": "2026-11-28",
-   "region": "EU",
-   "tags": [],
-   "kurz": "DIGITAL-2024-BESTUSE-07-MULTICOUNTRY",
-   "_q": "eu-calls",
-   "entdeckt": "2026-10-15"
   },
   {
    "id": "foerderung-bund-1krmpea",
@@ -1035,60 +1021,12 @@
    "entdeckt": "2026-11-05"
   },
   {
-   "id": "ausschreibungen-1aejb46",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 4",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903066.html#track=feed-callforbids",
-   "frist": "2026-12-03",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-10-30"
-  },
-  {
    "id": "ausschreibungen-l5g6rn",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
    "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 3",
    "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
    "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903063.html#track=feed-callforbids",
-   "frist": "2026-12-03",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-10-30"
-  },
-  {
-   "id": "ausschreibungen-midhl",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 5",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903069.html#track=feed-callforbids",
-   "frist": "2026-12-03",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-10-30"
-  },
-  {
-   "id": "ausschreibungen-6z09k8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 1",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903057.html#track=feed-callforbids",
    "frist": "2026-12-03",
    "region": "bund",
    "tags": [
@@ -1121,6 +1059,54 @@
    "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 2",
    "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
    "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903059.html#track=feed-callforbids",
+   "frist": "2026-12-03",
+   "region": "bund",
+   "tags": [
+    "IT"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-10-30"
+  },
+  {
+   "id": "ausschreibungen-6z09k8",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 1",
+   "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903057.html#track=feed-callforbids",
+   "frist": "2026-12-03",
+   "region": "bund",
+   "tags": [
+    "IT"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-10-30"
+  },
+  {
+   "id": "ausschreibungen-midhl",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 5",
+   "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903069.html#track=feed-callforbids",
+   "frist": "2026-12-03",
+   "region": "bund",
+   "tags": [
+    "IT"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-10-30"
+  },
+  {
+   "id": "ausschreibungen-1aejb46",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 4",
+   "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903066.html#track=feed-callforbids",
    "frist": "2026-12-03",
    "region": "bund",
    "tags": [
@@ -1707,22 +1693,6 @@
    "entdeckt": "2026-11-28"
   },
   {
-   "id": "ausschreibungen-bkov5r",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Wildtierzaehlung mit Waermebilddrohnen auf den Flaechen des Forstamts Tegel",
-   "geber": "Senatsverwaltung fuer Umwelt",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/svb/2026/11/199982.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
    "id": "ausschreibungen-15hevxy",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -2025,54 +1995,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-xr61y8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Erstellung eines Entwässerungskonzepts",
-   "geber": "Landkreis Gifhorn im Auftrag der Stadt Wittingen Angebotsfrist: 10.12.2026 12:59",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E95151274.html#track=feed-callforbids",
-   "frist": "2026-12-10",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-1bb0kqw",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Totholz entfernen",
-   "geber": "Stadt Varel Angebotsfrist: 10.12.2026 10:00 Veröffentlichungsende: 10.12.2026 10",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/bi-medien-prod/2026/11/D463584922.html#track=feed-callforbids",
-   "frist": "2026-12-10",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-51odv2",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Kamerabefahrung der Sickerwasserleitungen",
-   "geber": "Stadt Fuerth - Rf. V - Zentrale Vergabestelle Angebotsfrist: 10.12.2026 08:00 Ve",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/obb/2026/11/199979.html#track=feed-callforbids",
-   "frist": "2026-12-10",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
   },
   {
    "id": "ausschreibungen-nxhs8m",
@@ -2567,22 +2489,6 @@
    "entdeckt": "2026-11-28"
   },
   {
-   "id": "ausschreibungen-kb0p2q",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "PKW Leasing 36 Monate 1 Fahrzeug BEV Segment C Hochdachkombi mit Ganzjahresreifen",
-   "geber": "Stadt Fuerth - Rf. V - Zentrale Vergabestelle Angebotsfrist: 15.12.2026 08:00 Ve",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/obb/2026/11/199978.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
    "id": "ausschreibungen-o7bj0i",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -2791,22 +2697,6 @@
    "entdeckt": "2026-11-28"
   },
   {
-   "id": "ausschreibungen-t7v47n",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Verlaengerung von Autodesk Standard-Abonnements",
-   "geber": "Stadt Regensburg Angebotsfrist: 16.12.2026 23:59 Veröffentlichungsende: 16.12.20",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/obb/2026/11/199989.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
    "id": "ausschreibungen-qhyxsc",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -2949,38 +2839,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-26"
-  },
-  {
-   "id": "ausschreibungen-1mzrm92",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Bf Lübeck Hafen und Bf Vorwerk Weichen- und Schwellenwechsel",
-   "geber": "Hansestadt Lübeck",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E85921129.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "id": "ausschreibungen-w1o9jk",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Funktionskontrolle für die Fischaufstiegsanlagen an der Mohmühle an der Wietze und in der Hengstbeeke",
-   "geber": "Unterhaltungsverband Wietze Angebotsfrist: 17.12.2026 14:00 Veröffentlichungsend",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/bi-medien-prod/2026/11/D463584923.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
   },
   {
    "id": "ausschreibungen-pjdxwc",
@@ -3399,6 +3257,22 @@
    "entdeckt": "2026-11-27"
   },
   {
+   "id": "ausschreibungen-1hdiul",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "10046955-Technical assistance for Steel and Cement Decarbonisation Investment Readiness in Brazil",
+   "geber": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH Angebotsfrist",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-giz/2026/11/53974.html#track=feed-callforbids",
+   "frist": "2026-12-29",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-29"
+  },
+  {
    "id": "ausschreibungen-s9lve5",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -3479,6 +3353,54 @@
    "entdeckt": "2026-11-24"
   },
   {
+   "id": "ausschreibungen-13q4mq4",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Lieferung von fahrbaren Abfall- und Wertstoffbehältern für DIAMOND Schüttungen 120 l MGB (Los 1) und 240 l MGB (Los 2) DU-Abfallbehälter",
+   "geber": "Zentraler kommunaler Entsorgungsbetrieb Stadt Saarbrücken Angebotsfrist: 04.01.2",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/11/450239G362172.html#track=feed-callforbids",
+   "frist": "2027-01-04",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-29"
+  },
+  {
+   "id": "ausschreibungen-qpbwni",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "09.09.2026 DISPO / Labor-Vereisungsversuche B_Knoten Frankfurt Fernbahntunnel",
+   "geber": "DB InfraGO AG ? Geschäftsbereich Fahrweg (Bukr 16) Angebotsfrist: 04.01.2027 11:",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/e8003857-3374-4872-9122-074a332de16a.html#track=feed-callforbids",
+   "frist": "2027-01-04",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-29"
+  },
+  {
+   "id": "ausschreibungen-1yyuqc3",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Touristisches Biathlonschießen ? Ausschreibung Durchführungspartner",
+   "geber": "Oberhofer Sport und Event GmbH Angebotsfrist: 04.01.2027 12:00 Veröffentlichungs",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/b26ff25a-1190-43d3-9eb2-92bc9086ce24.html#track=feed-callforbids",
+   "frist": "2027-01-04",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-29"
+  },
+  {
    "id": "ausschreibungen-nnxucr",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -3495,18 +3417,18 @@
    "entdeckt": "2026-11-28"
   },
   {
-   "id": "eu-calls-1qw1nvm",
+   "id": "eu-calls-11y035z",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
-   "titel": "European Startup and Scaleup Hubs pilot",
-   "geber": "Interconnected Innovation Ecosystems (2027.2)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIE-2027-02-CONNECT-01",
+   "titel": "EITFOOD Business Plan 2026",
+   "geber": "Open Call for Implementing Participants of the Empowering Women in Agrifood (EWA) Programme 2027-2028",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
    "frist": "2027-01-05",
    "region": "EU",
    "tags": [],
-   "kurz": "HORIZON-EIE-2027-02-CONNECT-01",
+   "kurz": "HORIZON-EIT-2025-KIC-IBA-F",
    "_q": "eu-calls",
-   "entdeckt": "2026-11-01"
+   "entdeckt": "2026-11-29"
   },
   {
    "id": "ausschreibungen-1edor6q",
@@ -3539,6 +3461,22 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-25"
+  },
+  {
+   "id": "ausschreibungen-16u0j6z",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Rahmenvertrag Spezialdrucker, Scanner, Plotter und Service",
+   "geber": "Vergabe und Beschaffungszentrum Dortmund Angebotsfrist: 05.01.2027 15:00 Veröffe",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/11/115750.html#track=feed-callforbids",
+   "frist": "2027-01-05",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-29"
   },
   {
    "id": "ausschreibungen-kaht63",
@@ -3637,22 +3575,6 @@
    "entdeckt": "2026-11-27"
   },
   {
-   "id": "ausschreibungen-i5l27a",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Belieferung von Mittagessen für Kita Burgstraße mit Hort und Kiga Eichenberg",
-   "geber": "Stadt Bad Harzburg Angebotsfrist: 05.01.2027 09:00 Veröffentlichungsende: 02.02.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E54531298.html#track=feed-callforbids",
-   "frist": "2027-01-05",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
    "id": "ausschreibungen-pglt66",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -3717,12 +3639,12 @@
    "entdeckt": "2026-11-27"
   },
   {
-   "id": "ausschreibungen-1ctqvu5",
+   "id": "ausschreibungen-1slsgfh",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Wasserzählerwechsel Kaltwasserzähler 2027",
-   "geber": "Wasserverband Bremervörde Angebotsfrist: 06.01.2027 14:00 Veröffentlichungsende:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E34957548.html#track=feed-callforbids",
+   "titel": "Reinigung von Gossen und Abläufen SM Ronnenberg RV 2027-2030",
+   "geber": "Region Hannover Angebotsfrist: 06.01.2027 08:45 Veröffentlichungsende: 06.01.202",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7107713.html#track=feed-callforbids",
    "frist": "2027-01-06",
    "region": "bund",
    "tags": [
@@ -3730,15 +3652,15 @@
    ],
    "kurz": "",
    "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
+   "entdeckt": "2026-11-29"
   },
   {
-   "id": "ausschreibungen-1i7h11l",
+   "id": "ausschreibungen-1ctqvu5",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
    "titel": "Wasserzählerwechsel Kaltwasserzähler 2027",
    "geber": "Wasserverband Bremervörde Angebotsfrist: 06.01.2027 14:00 Veröffentlichungsende:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E34957548.html#track=feed-callforbids",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E34957548.html#track=feed-callforbids",
    "frist": "2027-01-06",
    "region": "bund",
    "tags": [
@@ -3797,12 +3719,12 @@
    "entdeckt": "2026-11-27"
   },
   {
-   "id": "ausschreibungen-n16gvt",
+   "id": "ausschreibungen-viqzfh",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Rahmenvertrag Gestaltung von Kommunikationsmaßnahmen",
-   "geber": "Stadtverwaltung Rastatt Angebotsfrist: 07.01.2027 10:00 Veröffentlichungsende: 0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E48592785.html#track=feed-callforbids",
+   "titel": "Hygieneinspektion an Raumlufttechnischen-Anlagen der KTE",
+   "geber": "KTE Kerntechnische Entsorgung Karlsruhe GmbH Angebotsfrist: 07.01.2027 10:00 Ver",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/b3c37c02-5333-40bd-af0b-32444772f48b.html#track=feed-callforbids",
    "frist": "2027-01-07",
    "region": "bund",
    "tags": [
@@ -3810,15 +3732,15 @@
    ],
    "kurz": "",
    "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
+   "entdeckt": "2026-11-29"
   },
   {
-   "id": "ausschreibungen-1ao9pow",
+   "id": "ausschreibungen-n16gvt",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Unterhaltsreinigung für KVB-Standort Augsburg",
-   "geber": "Kassenärztliche Vereinigung Bayerns Angebotsfrist: 07.01.2027 10:00 Veröffentlic",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/353535.html#track=feed-callforbids",
+   "titel": "Rahmenvertrag Gestaltung von Kommunikationsmaßnahmen",
+   "geber": "Stadtverwaltung Rastatt Angebotsfrist: 07.01.2027 10:00 Veröffentlichungsende: 0",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E48592785.html#track=feed-callforbids",
    "frist": "2027-01-07",
    "region": "bund",
    "tags": [
@@ -4133,6 +4055,22 @@
    "entdeckt": "2026-11-20"
   },
   {
+   "id": "ausschreibungen-ht0pr4",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Technologieberatung für KMU",
+   "geber": "WRGN Wirtschaftsförderung Region Göttingen Northeim GmbH Angebotsfrist: 12.01.20",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/353173.html#track=feed-callforbids",
+   "frist": "2027-01-12",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-29"
+  },
+  {
    "id": "ausschreibungen-q6atc0",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -4309,6 +4247,22 @@
    "entdeckt": "2026-11-05"
   },
   {
+   "id": "ausschreibungen-1o939qv",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Bauüberwachung Knoten Stadion 2. Baustufe - Softwarewechsel 5 + Einschnitt 3620",
+   "geber": "DB InfraGO AG ? Geschäftsbereich Fahrweg (Bukr 16) Angebotsfrist: 13.01.2027 10:",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/36d15fed-0729-4608-b1c1-3bece6eb40a7.html#track=feed-callforbids",
+   "frist": "2027-01-13",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-29"
+  },
+  {
    "id": "ausschreibungen-xtcyh6",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -4387,20 +4341,6 @@
    "kurz": "HORIZON-EIC-2025-WOMENTECH",
    "_q": "eu-calls",
    "entdeckt": "2026-10-22"
-  },
-  {
-   "id": "eu-calls-1ncqmvz",
-   "kategorie": "eu",
-   "quelle": "EU Funding & Tenders",
-   "titel": "Strengthening cybersecurity capacities of European SMEs with cybersecure AI-powered solutions",
-   "geber": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
-   "frist": "2027-01-14",
-   "region": "EU",
-   "tags": [],
-   "kurz": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
-   "_q": "eu-calls",
-   "entdeckt": "2026-11-26"
   },
   {
    "id": "ausschreibungen-1ogxrrc",
@@ -4607,22 +4547,6 @@
    "entdeckt": "2026-11-27"
   },
   {
-   "id": "ausschreibungen-11jmu4q",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "FFH-Stichprobenmonitoring Mollusken Baden-Württemberg 2027 - 2028",
-   "geber": "LUBW Landesanstalt für Umwelt Baden-Württemberg Angebotsfrist: 20.01.2027 12:00",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bw/2026/11/19712.html#track=feed-callforbids",
-   "frist": "2027-01-20",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
    "id": "ausschreibungen-sjy85p",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -4781,12 +4705,12 @@
    "entdeckt": "2026-10-19"
   },
   {
-   "id": "ausschreibungen-ezcxgt",
+   "id": "ausschreibungen-1rimy4s",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Pinsel - und Rollenreinigungsanlage 2. BA _Bauteil E",
-   "geber": "Stadt Erlangen Angebotsfrist: 28.01.2027 10:15 Veröffentlichungsende: 28.01.2027",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/obb/2026/11/199970.html#track=feed-callforbids",
+   "titel": "Ticketing-Service und Kassenmanagement für die Landesgartenschau 2028 in Rottweil",
+   "geber": "Landesgartenschau Rottweil 2028 gGmbH Angebotsfrist: 28.01.2027 10:00 Veröffentl",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/351310.html#track=feed-callforbids",
    "frist": "2027-01-28",
    "region": "bund",
    "tags": [
@@ -4794,39 +4718,7 @@
    ],
    "kurz": "",
    "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-1d5agy8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Plotter",
-   "geber": "Stadt Erlangen Angebotsfrist: 28.01.2027 10:45 Veröffentlichungsende: 28.01.2027",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/obb/2026/11/199984.html#track=feed-callforbids",
-   "frist": "2027-01-28",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-xvy5qp",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Kerbschlagbiegeversuch 2. BA",
-   "geber": "Stadt Erlangen Angebotsfrist: 28.01.2027 10:30 Veröffentlichungsende: 28.01.2027",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/obb/2026/11/199985.html#track=feed-callforbids",
-   "frist": "2027-01-28",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
+   "entdeckt": "2026-11-29"
   },
   {
    "id": "foerderung-bund-8e3e8f",
@@ -4843,20 +4735,6 @@
    "kurz": "Richtlinie im Rahmen der Hightech Agenda Deutschland zur Förderung von Projekten zum Thema Wirkungsstark – Soziale Innovationen und Künstliche Intelligenz zusammen denken. Wirkung entfalten. BAnz vom 30.10.2026.",
    "_q": "foerderung-bund",
    "entdeckt": "2026-11-02"
-  },
-  {
-   "id": "eu-calls-eqw4fw",
-   "kategorie": "eu",
-   "quelle": "EU Funding & Tenders",
-   "titel": "Interregional Innovation Investments Strand 2a",
-   "geber": "FARM360TECH Open Call for Innovative Agritech SMEs",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222",
-   "frist": "2027-01-29",
-   "region": "EU",
-   "tags": [],
-   "kurz": "I3-2024-INV2a",
-   "_q": "eu-calls",
-   "entdeckt": "2026-11-28"
   },
   {
    "id": "eu-calls-1dg0dlc",
@@ -5097,6 +4975,22 @@
    "entdeckt": "2026-10-21"
   },
   {
+   "id": "eu-calls-1gsxce",
+   "kategorie": "eu",
+   "quelle": "EU Funding & Tenders",
+   "titel": "EIC STEP Defence",
+   "geber": "EIC STEP Scale Up Defence",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-DEFENCE-01",
+   "frist": "2027-06-01",
+   "region": "EU",
+   "tags": [
+    "EIC"
+   ],
+   "kurz": "HORIZON-EIC-2027-DEFENCE-01",
+   "_q": "eu-calls",
+   "entdeckt": "2026-11-29"
+  },
+  {
    "id": "messen-1o9j8pp",
    "kategorie": "messe",
    "quelle": "messen.de",
@@ -5176,20 +5070,6 @@
    "entdeckt": "2026-11-18"
   },
   {
-   "id": "eu-calls-1lwghpx",
-   "kategorie": "eu",
-   "quelle": "EU Funding & Tenders",
-   "titel": "Women’s, LGBTIQ and minority rights in a context of autocracy, conflict and geopolitical shifts",
-   "geber": "Culture, Creativity and Inclusive Society - 2027",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-02",
-   "frist": "2027-09-23",
-   "region": "EU",
-   "tags": [],
-   "kurz": "HORIZON-CL2-2027-01-DEMOCRACY-02",
-   "_q": "eu-calls",
-   "entdeckt": "2026-11-15"
-  },
-  {
    "id": "eu-calls-1n8ekhd",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -5202,6 +5082,20 @@
    "kurz": "HORIZON-CL6-2027-02-CLIMATE-03",
    "_q": "eu-calls",
    "entdeckt": "2026-11-25"
+  },
+  {
+   "id": "eu-calls-1lwghpx",
+   "kategorie": "eu",
+   "quelle": "EU Funding & Tenders",
+   "titel": "Women’s, LGBTIQ and minority rights in a context of autocracy, conflict and geopolitical shifts",
+   "geber": "Culture, Creativity and Inclusive Society - 2027",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL2-2027-01-DEMOCRACY-02",
+   "frist": "2027-09-23",
+   "region": "EU",
+   "tags": [],
+   "kurz": "HORIZON-CL2-2027-01-DEMOCRACY-02",
+   "_q": "eu-calls",
+   "entdeckt": "2026-11-15"
   },
   {
    "id": "eu-calls-1eltoum",
