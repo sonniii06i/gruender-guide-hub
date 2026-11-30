@@ -13,7 +13,7 @@ export const TOOL_FAQ: Record<string, LandingFaq[]> = {
   "lucid-wizard": [
     {
       q: "Was kostet eine Verpackungslizenz?",
-      a: "Der Preis hängt von Material und Jahresmenge ab. Der Rechner schätzt je Kilogramm, zum Beispiel 0,18 bis 0,32 € für Karton und 1,05 bis 1,25 € für Kunststoff, mindestens 75 € im Jahr. 200 kg Karton und 50 kg Kunststoff ergeben so rund 89 bis 127 € im Jahr. Verbindlich ist der Tarif des dualen Systems. Tarifstand: Mai 2026.",
+      a: "Der Preis hängt von Material und Jahresmenge ab. Der Rechner schätzt je Kilogramm, etwa 0,18 bis 0,32 € für Karton und 1,05 bis 1,25 € für Kunststoff. 200 kg Karton und 50 kg Kunststoff ergeben rund 89 bis 127 € im Jahr. Bei Kleinstmengen setzt er 75 € an, einzelne Anbieter beginnen darunter. Verbindlich ist der Anbietertarif. Tarifstand: Mai 2026.",
     },
     {
       q: "Was ist der Unterschied zwischen LUCID-Registrierung und Verpackungslizenz?",

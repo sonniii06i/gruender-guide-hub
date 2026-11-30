@@ -31,7 +31,9 @@ describe("TOOL_FAQ lucid-wizard", () => {
     const low = Math.max(75, 200 * papier.low + 50 * kunststoff.low);
     const high = Math.max(75, 200 * papier.high + 50 * kunststoff.high);
     expect(antwort).toContain(`rund ${Math.round(low)} bis ${Math.round(high)} € im Jahr`);
-    expect(antwort).toContain("mindestens 75 € im Jahr");
+    // Die 75 € sind die Untergrenze des Rechners, keine Marktuntergrenze (Anbieter mit Tarifen darunter gemessen 30.11.2026).
+    expect(antwort).toContain("setzt er 75 € an, einzelne Anbieter beginnen darunter");
+    expect(antwort).not.toContain("mindestens 75 €");
   });
 
   it("bleibt bei höchstens 60 Wörtern je Antwort", () => {
