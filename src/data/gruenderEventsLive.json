@@ -1,58 +1,58 @@
 {
- "stand": "2026-11-29T13:28:01.725Z",
+ "stand": "2026-11-30T15:33:04.404Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 303,
+   "roh": 298,
    "verworfen": {
-    "kommerzielle Online-Serie": 157
+    "kommerzielle Online-Serie": 153
    },
-   "letzterErfolg": "2026-11-29T13:27:07.445Z"
+   "letzterErfolg": "2026-11-30T15:32:10.584Z"
   },
   "luma": {
    "ok": true,
-   "roh": 654,
+   "roh": 651,
    "verworfen": {
-    "nicht in Deutschland": 169,
-    "kein Gründer-/Tech-Bezug": 226
+    "nicht in Deutschland": 166,
+    "kein Gründer-/Tech-Bezug": 230
    },
-   "letzterErfolg": "2026-11-29T13:27:15.003Z"
+   "letzterErfolg": "2026-11-30T15:32:17.472Z"
   },
   "meetup": {
    "ok": true,
    "roh": 36,
    "verworfen": {},
-   "letzterErfolg": "2026-11-29T13:27:23.500Z"
+   "letzterErfolg": "2026-11-30T15:32:26.246Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 37,
    "verworfen": {},
-   "letzterErfolg": "2026-11-29T13:27:23.878Z"
+   "letzterErfolg": "2026-11-30T15:32:26.766Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 722,
+   "roh": 724,
    "verworfen": {},
-   "letzterErfolg": "2026-11-29T13:27:28.860Z"
+   "letzterErfolg": "2026-11-30T15:32:32.582Z"
   },
   "munich-startup": {
    "ok": true,
-   "roh": 80,
+   "roh": 84,
    "verworfen": {},
-   "letzterErfolg": "2026-11-29T13:27:35.842Z"
+   "letzterErfolg": "2026-11-30T15:32:38.284Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 27,
    "verworfen": {},
-   "letzterErfolg": "2026-11-29T13:27:37.455Z"
+   "letzterErfolg": "2026-11-30T15:32:40.173Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 33,
    "verworfen": {},
-   "letzterErfolg": "2026-11-29T13:27:38.274Z"
+   "letzterErfolg": "2026-11-30T15:32:41.114Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-11-29T13:27:39.116Z"
+   "letzterErfolg": "2026-11-30T15:32:42.393Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 48,
    "verworfen": {},
-   "letzterErfolg": "2026-11-29T13:27:44.771Z"
+   "letzterErfolg": "2026-11-30T15:32:47.900Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 60,
    "verworfen": {},
-   "letzterErfolg": "2026-11-29T13:27:46.629Z"
+   "letzterErfolg": "2026-11-30T15:32:49.698Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,29 +80,29 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 83
    },
-   "letzterErfolg": "2026-11-29T13:27:49.836Z"
+   "letzterErfolg": "2026-11-30T15:32:52.594Z"
   },
   "ki-communities": {
    "ok": true,
-   "roh": 55,
+   "roh": 57,
    "verworfen": {},
-   "letzterErfolg": "2026-11-29T13:28:01.712Z"
+   "letzterErfolg": "2026-11-30T15:33:04.385Z"
   }
  },
  "verworfen": {
   "mehr als 9 Monate voraus": 14,
-  "vorbei": 56,
+  "vorbei": 62,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 144,
-  "Dublette über Quellen": 8
+  "Serientermin zusammengefasst": 146,
+  "Dublette über Quellen": 9
  },
  "regionKorrektur": {
-  "umbenannt": 16,
+  "umbenannt": 15,
   "unbekannt": 0,
-  "ueberStadt": 7,
+  "ueberStadt": 8,
   "blieb_bund": 21
  },
- "anzahl": 419,
+ "anzahl": 416,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -231,131 +231,6 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "hackathonhub-cu14hk",
-   "quelle": "hackathonhub",
-   "name": "hackaTUM",
-   "veranstalter": "Department of Computer Science at the Technical University of Munich",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2026-11-27",
-   "datumBis": "2026-11-29",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/hackatum-munich-2026",
-   "kurz": "hackaTUM is the official hackathon of the Department of Computer Science at the Technical University of Munich, and is one of the largest events of its kind in the EU. During this three-day event, motivated participants ",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "hackathonhub-hsldqt",
-   "quelle": "hackathonhub",
-   "name": "12th CASSINI Hackathon",
-   "veranstalter": "CESAH (im Auftrag von EUSPA)",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Darmstadt",
-   "region": "HE",
-   "datum": "2026-11-27",
-   "datumBis": "2026-11-29",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/12th-cassini-hackathon-darmstadt-2026",
-   "kurz": "The 12th CASSINI Hackathon invites participants to develop solutions for safety and security in Europe using space data over an intensive 48 hours. The event offers expert mentoring, workshops, and social activities to s",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "hackathonhub-1r9lic6",
-   "quelle": "hackathonhub",
-   "name": "European Defense Tech Hackathon - Berlin",
-   "veranstalter": "European Defense Tech Hub",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-11-27",
-   "datumBis": "2026-11-29",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/european-defense-tech-hackathon-berlin-berlin-2026-2",
-   "kurz": "The European Defense Tech Hackathon brings together over 200 hackers from across Europe to accelerate innovation in defense technology. Its goal is to bridge gaps between technologists, the public sector, investors, and ",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "hackathonhub-fqlr8s",
-   "quelle": "hackathonhub",
-   "name": "CONSTRUCTION ROBOTICS HACKATHON 2026",
-   "veranstalter": "CTRL e.v. x RWTH Aachen",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Aachen",
-   "region": "NW",
-   "datum": "2026-11-27",
-   "datumBis": "2026-11-29",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/construction-robotics-hackathon-2026-aachen-2026",
-   "kurz": "The first Construction Robotics Hackathon in Aachen brings construction challenges and real industrial robots together for one intensive weekend. From 27–29 November 2026, participants will work in interdisciplinary team",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "hackathonhub-qcfwvr",
-   "quelle": "hackathonhub",
-   "name": "Enactus Braunschweig Ideathon 2026",
-   "veranstalter": "enactus Braunschweig e.V.",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Braunschweig",
-   "region": "NI",
-   "datum": "2026-11-27",
-   "datumBis": "2026-11-29",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/enactus-braunschweig-ideathon-2026-braunschweig-2026",
-   "kurz": "This 48-hour ideathon focuses on designing innovative and sustainable solutions for real-world challenges. Supported by practical workshops and experienced startup mentors, participants collaborate to build concepts with",
-   "entdeckt": "2026-11-17"
-  },
-  {
-   "slug": "hackathonhub-pyxmf4",
-   "quelle": "hackathonhub",
-   "name": "BIG BERLIN HACK - 350+ Builders from All Over Europe",
-   "veranstalter": "{Tech: Europe}",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-11-28",
-   "datumBis": "2026-11-29",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/big-berlin-hack-350-builders-from-all-over-europe-berlin-2026",
-   "kurz": "BIG BERLIN HACK convenes over 350 builders from across Europe for a two-day collaborative hackathon in Berlin. In partnership with Google DeepMind and various tech partners, attendees build innovative AI solutions using ",
-   "entdeckt": "2026-11-17"
-  },
-  {
-   "slug": "luma-1puwuwr",
-   "quelle": "luma",
-   "name": "Construction Robotics Hackathon 2026 – Demo Day",
-   "veranstalter": "CTRL – Construction Technology and Robotics Laboratory",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Aachen",
-   "region": "NW",
-   "datum": "2026-11-29",
-   "kostenlos": true,
-   "url": "https://luma.com/9fl0swan",
-   "kurz": "Event in Aachen, gelistet auf Luma (CTRL – Construction Technology and Robotics Laboratory).",
-   "entdeckt": "2026-10-26"
-  },
-  {
-   "slug": "gruendungswoche-1e6c3kp",
-   "quelle": "gruendungswoche",
-   "name": "Bewerbungsstart für das Gründungsstipendium MGZstart 2027",
-   "veranstalter": "Mediengründerzentrum NRW",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-11-30",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/bewerbungsstart-fuer-das-gruendungsstipendium-mgzstart-2027/",
-   "kurz": "Gründungsangebot von Mediengründerzentrum NRW – online.",
-   "entdeckt": "2026-10-14"
-  },
-  {
    "slug": "gruendungswoche-13l1001",
    "quelle": "gruendungswoche",
    "name": "LUNCH & TALK - Mittagessen und Austausch mit unseren Start-ups und uns",
@@ -473,21 +348,6 @@
    "url": "https://luma.com/1lk2u1qn",
    "kurz": "Event in Berlin, gelistet auf Luma (BRISA).",
    "entdeckt": "2026-11-04"
-  },
-  {
-   "slug": "luma-w9lizc",
-   "quelle": "luma",
-   "name": "Female VC Club x ANTI: Red Light Pilates & Networking",
-   "veranstalter": "Carmen Hübner",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-11-30",
-   "kostenlos": true,
-   "url": "https://luma.com/0r9ogxrd",
-   "kurz": "Event in Berlin, gelistet auf Luma.",
-   "entdeckt": "2026-11-27"
   },
   {
    "slug": "luma-jmavdv",
@@ -721,6 +581,21 @@
    "entdeckt": "2026-11-11"
   },
   {
+   "slug": "luma-1tzgity",
+   "quelle": "luma",
+   "name": "Workshop: Pitching Roast",
+   "veranstalter": "GROW",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Karlsruhe",
+   "region": "BW",
+   "datum": "2026-12-01",
+   "kostenlos": true,
+   "url": "https://luma.com/grow-qbce",
+   "kurz": "Event in Karlsruhe, gelistet auf Luma (GROW).",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "slug": "luma-7kupff",
    "quelle": "luma",
    "name": "Investorenlunch Münster goes Christmas Market 🎄",
@@ -804,7 +679,7 @@
    "datum": "2026-12-01",
    "url": "https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-5",
    "kurz": "Online-Event – gelistet bei Munich Startup.",
-   "weitereTermine": 2,
+   "weitereTermine": 4,
    "entdeckt": "2026-10-22"
   },
   {
@@ -1319,6 +1194,21 @@
    "entdeckt": "2026-11-10"
   },
   {
+   "slug": "luma-14r49jp",
+   "quelle": "luma",
+   "name": "Move Fast And Break Biology?",
+   "veranstalter": "Save Our Seeds",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-03",
+   "kostenlos": true,
+   "url": "https://luma.com/cbdybvn8",
+   "kurz": "Event in Berlin, gelistet auf Luma.",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "slug": "luma-1t8ib1z",
    "quelle": "luma",
    "name": "Berlin South Asian Founders Meetup & Demo Day",
@@ -1815,9 +1705,9 @@
    "entdeckt": "2026-11-18"
   },
   {
-   "slug": "luma-lo5p1f",
+   "slug": "luma-1xrt4d3",
    "quelle": "luma",
-   "name": "Cursor x Build Days Frankfurt - Dec. 4",
+   "name": "Cursor x Build Days Frankfurt x Goethe AI - Dec. 4",
    "veranstalter": "SpaceXSI for Frankfurt, Germany",
    "art": "build",
    "format": "vor-ort",
@@ -1827,7 +1717,7 @@
    "kostenlos": true,
    "url": "https://luma.com/2yr2qdej",
    "kurz": "Event in Frankfurt am Main, gelistet auf Luma (SpaceXSI for Frankfurt, Germany).",
-   "entdeckt": "2026-11-11"
+   "entdeckt": "2026-11-30"
   },
   {
    "slug": "luma-y2n6qu",
@@ -2209,7 +2099,7 @@
    "datum": "2026-12-05",
    "url": "https://www.meetup.com/ai-beavers/events/317437758/",
    "kurz": "Treffen der Meetup-Gruppe AI BEAVERS | HAMBURG.",
-   "weitereTermine": 6,
+   "weitereTermine": 5,
    "entdeckt": "2026-11-08"
   },
   {
@@ -2358,6 +2248,20 @@
    "url": "https://hackathonhub.eu/events/ai-hackathon-reply-munich-2026",
    "kurz": "At this collaborative event, teams build functional prototypes to tackle real-world industry challenges using modern technologies. Participants receive the specific challenges in advance to allow sufficient time for conc",
    "entdeckt": "2026-11-17"
+  },
+  {
+   "slug": "munich-startup-4ny6xj",
+   "quelle": "munich-startup",
+   "name": "Munich Co-Founder Matching",
+   "veranstalter": "FuckupNights Munich",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-07",
+   "url": "https://www.munich-startup.de/events/munich-co-founder-matching-2",
+   "kurz": "Event in München – gelistet bei Munich Startup.",
+   "entdeckt": "2026-11-30"
   },
   {
    "slug": "munich-startup-63gqb5",
@@ -3926,6 +3830,21 @@
    "entdeckt": "2026-10-24"
   },
   {
+   "slug": "luma-zauns6",
+   "quelle": "luma",
+   "name": "Build Night #2: Claude and Hardware",
+   "veranstalter": "The Delta",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-16",
+   "kostenlos": false,
+   "url": "https://luma.com/unfair_hardware_build_2",
+   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "slug": "luma-1506vm4",
    "quelle": "luma",
    "name": "Sync Night x Factory Berlin | Mini- Hackathon",
@@ -4140,6 +4059,22 @@
    "url": "https://www.starthub-hessen.de/de/events/games-hub-talks-hessen-frankfurt/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-10-15"
+  },
+  {
+   "slug": "ki-communities-q47eet",
+   "quelle": "ki-communities",
+   "name": "AI Tinkerers Karlsruhe: Christmas Build Night · Dec 17, 18:30",
+   "veranstalter": "AI Tinkerers - Karlsruhe",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Karlsruhe",
+   "region": "BW",
+   "datum": "2026-12-17",
+   "kostenlos": true,
+   "url": "https://karlsruhe.aitinkerers.org/p/ai-tinkerers-karlsruhe-christmas-build-night-dec-17-18-30",
+   "kurz": "Event in Karlsruhe – gelistet bei appliedAI / AI Tinkerers.",
+   "weitereTermine": 1,
+   "entdeckt": "2026-11-30"
   },
   {
    "slug": "gruendungswoche-17c7lc1",
@@ -4670,6 +4605,20 @@
    "url": "https://www.starthub-hessen.de/de/events/startup-sustainable-47-i-nutzen-wertversprechen/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-11-06"
+  },
+  {
+   "slug": "munich-startup-1cc1kc1",
+   "quelle": "munich-startup",
+   "name": "Online-Seminar für Gründer*innen: Erfolgreich gründen – was kommt auf mich zu?",
+   "veranstalter": "Wirtschaftsförderung München",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-01-19",
+   "url": "https://www.munich-startup.de/events/online-seminar-fuer-gruenderinnen-erfolgreich-gruenden-was-kommt-auf-mich-zu",
+   "kurz": "Online-Event – gelistet bei Munich Startup.",
+   "entdeckt": "2026-11-30"
   },
   {
    "slug": "gruendungswoche-62bms2",

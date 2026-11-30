@@ -1,23 +1,23 @@
 {
- "stand": "2026-11-29T13:28:55.450Z",
+ "stand": "2026-11-30T15:34:28.833Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-11-29T13:28:03.026Z"
+   "letzterErfolg": "2026-11-30T15:33:10.254Z"
   },
   "eu-calls": {
    "ok": true,
    "roh": 1243,
-   "uebernommen": 28,
+   "uebernommen": 29,
    "verworfen": {
-    "Frist vorbei (Status noch offen)": 620,
-    "kein KMU-/Startup-Bezug": 478,
+    "Frist vorbei (Status noch offen)": 598,
+    "kein KMU-/Startup-Bezug": 419,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-11-29T13:28:22.235Z"
+   "letzterErfolg": "2026-11-30T15:33:29.746Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,26 +27,26 @@
     "keine offene Frist": 158,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-11-29T13:28:24.483Z"
+   "letzterErfolg": "2026-11-30T15:33:32.428Z"
   },
   "ausschreibungen": {
    "ok": true,
    "roh": 300,
-   "uebernommen": 250,
+   "uebernommen": 246,
    "verworfen": {
-    "keine offene Angebotsfrist": 50
+    "keine offene Angebotsfrist": 54
    },
-   "letzterErfolg": "2026-11-29T13:28:28.272Z"
+   "letzterErfolg": "2026-11-30T15:33:36.389Z"
   },
   "recht": {
    "ok": true,
    "roh": 520,
-   "uebernommen": 21,
+   "uebernommen": 20,
    "verworfen": {
-    "kein Gründer-Bezug": 67,
-    "älter als 45 Tage": 432
+    "kein Gründer-Bezug": 63,
+    "älter als 45 Tage": 437
    },
-   "letzterErfolg": "2026-11-29T13:28:40.440Z"
+   "letzterErfolg": "2026-11-30T15:34:12.629Z"
   },
   "messen": {
    "ok": true,
@@ -57,10 +57,10 @@
     "nicht in Deutschland": 19,
     "kein Gründer-/Business-Bezug": 11
    },
-   "letzterErfolg": "2026-11-29T13:28:55.437Z"
+   "letzterErfolg": "2026-11-30T15:34:28.818Z"
   }
  },
- "anzahl": 324,
+ "anzahl": 320,
  "eintraege": [
   {
    "id": "recht-v8v8ra",
@@ -93,38 +93,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-10-20"
-  },
-  {
-   "id": "recht-137ndy5",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Steuerliche Förderung von Forschung und Entwicklung",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerliche_Themengebiete/Forschungszulage/forschungszulage-uebersicht.html",
-   "datum": "2026-10-26",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Hier sind alle Informationen zur Forschungszulage gebündelt, die auf den Internetseiten des Bundesministeriums der Finanzen sowie Dritter zur Verfügung stehen.",
-   "_q": "recht",
-   "entdeckt": "2026-11-19"
-  },
-  {
-   "id": "recht-6p2w3g",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "BMF-Schreiben vom 27. Oktober 2026 zur Gewährung von Forschungszulage nach dem Gesetz zur steuerlichen Förderung von Forschung und Entwicklung (Forschungszulagengesetz - FZulG)",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Forschungszulagen/2026-10-27-gewaehrung-von-forschungszulage.html",
-   "datum": "2026-10-27",
-   "region": "bund",
-   "tags": [
-    "BMF-Schreiben"
-   ],
-   "kurz": "",
-   "_q": "recht",
-   "entdeckt": "2026-11-19"
   },
   {
    "id": "recht-1psfp1q",
@@ -399,20 +367,20 @@
    "entdeckt": "2026-11-27"
   },
   {
-   "id": "foerderung-bund-1krmpea",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Innovative Herstellung von E-Fuels und CCU-basierten Vorprodukten – Neue Wege für klimaneutrale Kraftstoffe der Zukunft",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bundesanzeiger.de/pub/publication/GdDnRUFxPxk0MEURsMb/content/GdDnRUFxPxk0MEURsMb/BAnz%20AT%2022.09.2026%20B4.pdf",
-   "frist": "2026-11-30",
+   "id": "recht-zai4tm",
+   "kategorie": "recht",
+   "quelle": "Bundesfinanzministerium",
+   "titel": "Artikel 344 und 345 der Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (MwStSystRL) - Sonderregelung für Anlagegold",
+   "geber": "BMF",
+   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2026-11-27-verzeichnis-goldmuenzen.html",
+   "datum": "2026-11-27",
    "region": "bund",
    "tags": [
-    "KMU"
+    "Steuern"
    ],
-   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"Innovative Herstellung von E-Fuels und CCU-basierten Vorprodukten – Neue Wege für klimaneutrale Kraftstoffe der Zukunft\". BAnz vom 22.09.2026",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-10-08"
+   "kurz": "Die Liste der Goldmünzen, die für das Jahr 2027 die Kriterien des Artikels 344 Absatz 1 Nummer 2 MwStSystRL erfüllen, wurde von der Europäischen Kommission am 11. November 2026 im Amtsblatt der Europäischen Union (ABl. C/2026/5778) veröffen",
+   "_q": "recht",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "wettbewerbe-hezhvx",
@@ -431,22 +399,6 @@
    "entdeckt": "2026-10-08"
   },
   {
-   "id": "ausschreibungen-18aqmqj",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Lieferung und Implementierung eines Client-Management-Systems",
-   "geber": "Leibniz-Zentrum für Archäologie Angebotsfrist: 30.11.2026 15:00 Veröffentlichung",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-rlp-landrlp/2026/11/23653.html#track=feed-callforbids",
-   "frist": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-21"
-  },
-  {
    "id": "ausschreibungen-v2gicj",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -463,38 +415,6 @@
    "entdeckt": "2026-11-17"
   },
   {
-   "id": "ausschreibungen-1c5ughd",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Lieferung von Komponenten und Computersystemen für die Mess-Steuer-und Regelungstechnik",
-   "geber": "Technische Hochschule Wildau Angebotsfrist: 30.11.2026 10:00 Veröffentlichungsen",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263280.html#track=feed-callforbids",
-   "frist": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-17"
-  },
-  {
-   "id": "ausschreibungen-1bhp7cz",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Pflege Altova XMLSpy Professional",
-   "geber": "Informationstechnikzentrum Bund (ITZBund) Angebotsfrist: 30.11.2026 12:00 Veröff",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/906973.html#track=feed-callforbids",
-   "frist": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-14"
-  },
-  {
    "id": "ausschreibungen-zvu54x",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -509,38 +429,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-10"
-  },
-  {
-   "id": "ausschreibungen-fusj49",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Verlängerung ATMedia Systeme",
-   "geber": "Kraftfahrt-Bundesamt Angebotsfrist: 30.11.2026 10:00 Veröffentlichungsende: 30.1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/904779.html#track=feed-callforbids",
-   "frist": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-06"
-  },
-  {
-   "id": "ausschreibungen-3zh1ep",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Beschaffung von „VMware Broadcom vSphere Foundation“ inkl. Support und Wartung und Pflege",
-   "geber": "Thüringer Oberlandesgericht Angebotsfrist: 30.11.2026 09:00 Veröffentlichungsend",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903253.html#track=feed-callforbids",
-   "frist": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-02"
   },
   {
    "id": "ausschreibungen-104ki70",
@@ -607,22 +495,6 @@
    "entdeckt": "2026-10-30"
   },
   {
-   "id": "ausschreibungen-ugpykl",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Unbemanntes Wasserfahrzeug",
-   "geber": "Universität Rostock Angebotsfrist: 30.11.2026 12:00 Veröffentlichungsende: 30.11",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/351686.html#track=feed-callforbids",
-   "frist": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-17"
-  },
-  {
    "id": "ausschreibungen-1gi26u8",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -669,38 +541,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-03"
-  },
-  {
-   "id": "ausschreibungen-12zpon9",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "FKZ 3726 34 301 0 - Monitoring der Lebensmittelabfälle (LMA) in Deutschland",
-   "geber": "Umweltbundesamt Angebotsfrist: 30.11.2026 10:00 Veröffentlichungsende: 30.11.202",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/900595.html#track=feed-callforbids",
-   "frist": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-10-21"
-  },
-  {
-   "id": "ausschreibungen-l2n2bx",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Pilotstudie zur Umsetzung des Europäischen Bestäubermonitorings in Deutschland (EU-PoMS-DE)",
-   "geber": "Bundesamt für Naturschutz Angebotsfrist: 30.11.2026 12:00 Veröffentlichungsende:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/891253.html#track=feed-callforbids",
-   "frist": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-20"
   },
   {
    "id": "foerderung-bund-154m52c",
@@ -1037,44 +877,28 @@
    "entdeckt": "2026-10-30"
   },
   {
-   "id": "ausschreibungen-u2alwj",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 6",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903074.html#track=feed-callforbids",
-   "frist": "2026-12-03",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-10-30"
-  },
-  {
-   "id": "ausschreibungen-1bhfp4a",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 2",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903059.html#track=feed-callforbids",
-   "frist": "2026-12-03",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-10-30"
-  },
-  {
    "id": "ausschreibungen-6z09k8",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
    "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 1",
    "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
    "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903057.html#track=feed-callforbids",
+   "frist": "2026-12-03",
+   "region": "bund",
+   "tags": [
+    "IT"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-10-30"
+  },
+  {
+   "id": "ausschreibungen-1aejb46",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 4",
+   "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903066.html#track=feed-callforbids",
    "frist": "2026-12-03",
    "region": "bund",
    "tags": [
@@ -1101,12 +925,28 @@
    "entdeckt": "2026-10-30"
   },
   {
-   "id": "ausschreibungen-1aejb46",
+   "id": "ausschreibungen-u2alwj",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 4",
+   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 6",
    "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903066.html#track=feed-callforbids",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903074.html#track=feed-callforbids",
+   "frist": "2026-12-03",
+   "region": "bund",
+   "tags": [
+    "IT"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-10-30"
+  },
+  {
+   "id": "ausschreibungen-1bhfp4a",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Spezifisches IT-Projektmanagement für das Informationstechnikzentrum Bund - Los 2",
+   "geber": "Beschaffungsamt des BMI Angebotsfrist: 03.12.2026 11:30 Veröffentlichungsende: 0",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903059.html#track=feed-callforbids",
    "frist": "2026-12-03",
    "region": "bund",
    "tags": [
@@ -1195,22 +1035,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-17"
-  },
-  {
-   "id": "ausschreibungen-12dx8ke",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "App-Entwicklung klasseSachsen (AT) für die 5. Sächsische Landesausstellung auf der Albrechtsburg in Meißen",
-   "geber": "Staatliche Schlösser",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7108350.html#track=feed-callforbids",
-   "frist": "2026-12-04",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
   },
   {
    "id": "ausschreibungen-umavcg",
@@ -1981,22 +1805,6 @@
    "entdeckt": "2026-11-01"
   },
   {
-   "id": "ausschreibungen-sdfwqs",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Erstellung eines Entwässerungskonzepts",
-   "geber": "Landkreis Gifhorn im Auftrag der Stadt Wittingen Angebotsfrist: 10.12.2026 12:59",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E95151274.html#track=feed-callforbids",
-   "frist": "2026-12-10",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
    "id": "ausschreibungen-nxhs8m",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -2061,6 +1869,22 @@
    "entdeckt": "2026-11-26"
   },
   {
+   "id": "ausschreibungen-u0g4ry",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Transport und Verwertung von Gemischen aus Beton,Fliesen,Ziegel & Keramik (AVV-Nr.: 17 01 07); inkl. Behältergestellung",
+   "geber": "Berliner Stadtreinigungsbetriebe AöR (BSR) Angebotsfrist: 11.12.2026 10:00 Veröf",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/editor/Berliner-Stadtreinigungsbetriebe/2026/11/6733633.html#track=feed-callforbids",
+   "frist": "2026-12-11",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-113ek70",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -2075,54 +1899,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-1spwqxt",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Eigenbetrieb Kurverwaltung Ostseebad Boltenhagen: Gebäudereinigung 01.01.2027 bis 31.12.2028",
-   "geber": "Gemeinde Ostseebad Boltenhagen",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7108346.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-jcp0vb",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Erstellung eines Wärmeplanes für die Residenzstadt Neustrelitz",
-   "geber": "Residenzstadt Neustrelitz - Vergabestelle Angebotsfrist: 11.12.2026 09:45 Veröff",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E65383494.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-oqf62r",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Erstellung eines Wärmeplanes für die Residenzstadt Neustrelitz",
-   "geber": "Residenzstadt Neustrelitz - Vergabestelle Angebotsfrist: 11.12.2026 09:45 Veröff",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E65383494.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
   },
   {
    "id": "ausschreibungen-1j1b1gd",
@@ -2263,6 +2039,22 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-11"
+  },
+  {
+   "id": "ausschreibungen-ayygk4",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Werkzeugleasing / Flottenmanagement",
+   "geber": "Berliner Stadtreinigungsbetriebe AöR (BSR) Angebotsfrist: 14.12.2026 10:00 Veröf",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/editor/Berliner-Stadtreinigungsbetriebe/2026/11/6733669.html#track=feed-callforbids",
+   "frist": "2026-12-14",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-1mqz4h7",
@@ -2409,6 +2201,22 @@
    "entdeckt": "2026-11-13"
   },
   {
+   "id": "ausschreibungen-ah8bdd",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "67-1182-26 Schließdienst für die Städtischen Friedhöfe der Landeshauptstadt Hannover - 2027 Ausschreibungen des Sachgebietes Betriebliche Aufgaben",
+   "geber": "Landeshauptstadt Hannover Fachbereich Umwelt und Stadtgrün Angebotsfrist: 15.12.",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/editor/Landeshauptstadt-Hannover/2026/11/6733481.html#track=feed-callforbids",
+   "frist": "2026-12-15",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-14yjds6",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -2423,6 +2231,22 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-28"
+  },
+  {
+   "id": "ausschreibungen-1ac9izm",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "WC-Anlage Zolltor, Reinigung, Wartung, Störungsbeseitigung 2027",
+   "geber": "Stadt Neuss",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E94313797.html#track=feed-callforbids",
+   "frist": "2026-12-15",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-19r34jh",
@@ -2447,38 +2271,6 @@
    "titel": "Rattenbekämpfung in der Gemeinde Eppelborn",
    "geber": "Abwasserzweckverband Eppelborn (AWZE) Angebotsfrist: 15.12.2026 14:00 Veröffentl",
    "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a21c0f8ce3-6e0f24536f19ecbf.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-1411q5x",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "NAS-Speichersystem",
-   "geber": "Landespolizeipräsidium Saarland Angebotsfrist: 15.12.2026 12:00 Veröffentlichung",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/11/450270G362191.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-kvaebz",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rattenbekämpfung in der Gemeinde Eppelborn",
-   "geber": "Gemeinde Eppelborn Angebotsfrist: 15.12.2026 14:00 Veröffentlichungsende: 15.12.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/11/450319G362223.html#track=feed-callforbids",
    "frist": "2026-12-15",
    "region": "bund",
    "tags": [
@@ -2665,12 +2457,12 @@
    "entdeckt": "2026-11-28"
   },
   {
-   "id": "ausschreibungen-8aueay",
+   "id": "ausschreibungen-2cvsjl",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Wirtschaftlichkeitsuntersuchung ergänzender Hochwasserschutz",
-   "geber": "Stadt Hameln - Zentrale Vergabestelle - Angebotsfrist: 16.12.2026 11:30 Veröffen",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-dabl/2026/11/54321-Tender-1a217ae4ae1-1b7948fa6cd95a9a.html#track=feed-callforbids",
+   "titel": "Anschaffung eines digitalen Kassensystems",
+   "geber": "Verkehrsverbund Mittelsachsen GmbH Angebotsfrist: 16.12.2026 18:00 Veröffentlich",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E42463161.html#track=feed-callforbids",
    "frist": "2026-12-16",
    "region": "bund",
    "tags": [
@@ -2678,15 +2470,15 @@
    ],
    "kurz": "",
    "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
+   "entdeckt": "2026-11-30"
   },
   {
-   "id": "ausschreibungen-1aahena",
+   "id": "ausschreibungen-8aueay",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Bestellung eines externen Datenschutzbeauftragten für den Forschungsverbund Berlin e.V.",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 16.12.2026 10:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a143ebb1a6-63244551ba3bd6a0.html#track=feed-callforbids",
+   "titel": "Wirtschaftlichkeitsuntersuchung ergänzender Hochwasserschutz",
+   "geber": "Stadt Hameln - Zentrale Vergabestelle - Angebotsfrist: 16.12.2026 11:30 Veröffen",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-dabl/2026/11/54321-Tender-1a217ae4ae1-1b7948fa6cd95a9a.html#track=feed-callforbids",
    "frist": "2026-12-16",
    "region": "bund",
    "tags": [
@@ -2823,22 +2615,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-1hm1h1m",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Bf Lübeck Hafen und Bf Vorwerk Weichen- und Schwellenwechsel",
-   "geber": "Hansestadt Lübeck",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E85921129.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-26"
   },
   {
    "id": "ausschreibungen-pjdxwc",
@@ -3209,6 +2985,70 @@
    "entdeckt": "2026-11-28"
   },
   {
+   "id": "ausschreibungen-1klcqzp",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Einsatzleitsystem für den technischen Netzbetrieb",
+   "geber": "RheinEnergie AG -L- Angebotsfrist: 23.12.2026 12:00 Veröffentlichungsende: 28.02",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E21651572.html#track=feed-callforbids",
+   "frist": "2026-12-23",
+   "region": "bund",
+   "tags": [
+    "IT"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-1pz2w75",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Einsatzleitsystem für den technischen Netzbetrieb",
+   "geber": "RheinEnergie AG -L- Angebotsfrist: 23.12.2026 12:00 Veröffentlichungsende: 28.02",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E21651572.html#track=feed-callforbids",
+   "frist": "2026-12-23",
+   "region": "bund",
+   "tags": [
+    "IT"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-upuzw5",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Beschallung und Beleuchtung für das Bardentreffen in Nürnberg für Jahre 2027 bis 2030",
+   "geber": "Stadt Nürnberg - Zentrale Dienste Angebotsfrist: 28.12.2026 23:59 Veröffentlichu",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/4ed1523b-d562-4ca0-aed3-456705bce606.html#track=feed-callforbids",
+   "frist": "2026-12-28",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-1dq3s57",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Bühnenbau für das Bardentreffen für die Jahre 2027 - 2030",
+   "geber": "Stadt Nürnberg - Zentrale Dienste Angebotsfrist: 28.12.2026 23:59 Veröffentlichu",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/a3d5dd70-4192-4762-af09-236bc59e98e1.html#track=feed-callforbids",
+   "frist": "2026-12-28",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-ip135t",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -3225,36 +3065,52 @@
    "entdeckt": "2026-11-28"
   },
   {
-   "id": "ausschreibungen-15rh2rp",
+   "id": "ausschreibungen-1crjgxb",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Wartung von Heizungsanlagen > 50KW in 8 Losen",
-   "geber": "Schulbau Hamburg & Gebäudemanagement Hamburg GmbH Angebotsfrist: 28.12.2026 12:0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/0da6f0d3-7a46-44ad-b747-e3e02ac41581.html#track=feed-callforbids",
-   "frist": "2026-12-28",
+   "titel": "Development Support",
+   "geber": "Common Codes GmbH Angebotsfrist: 29.12.2026 10:00 Veröffentlichungsende: 29.12.2",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/353436.html#track=feed-callforbids",
+   "frist": "2026-12-29",
    "region": "bund",
    "tags": [
     "Dienstleistung"
    ],
    "kurz": "",
    "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
+   "entdeckt": "2026-11-30"
   },
   {
-   "id": "ausschreibungen-14xwobc",
+   "id": "ausschreibungen-1rwy939",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "In-vivo-Mikro-Computertomograph",
-   "geber": "Universität Ulm Abt. IV-2 Wirtschaftsangelegenheiten Angebotsfrist: 28.12.2026 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/11/450039G362027.html#track=feed-callforbids",
-   "frist": "2026-12-28",
+   "titel": "Adobe Rahmenvereinbarung",
+   "geber": "Brandenburgischer IT-Dienstleister Angebotsfrist: 29.12.2026 12:00 Veröffentlich",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263885.html#track=feed-callforbids",
+   "frist": "2026-12-29",
    "region": "bund",
    "tags": [
     "Dienstleistung"
    ],
    "kurz": "",
    "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-1bmyogj",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Bauüberwachung für den Neubau des Berufskollegs Meschede",
+   "geber": "Hochsauerlandkreis Angebotsfrist: 29.12.2026 09:00 Veröffentlichungsende: 29.12.",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-westfalen/2026/11/57440508.html#track=feed-callforbids",
+   "frist": "2026-12-29",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-1hdiul",
@@ -3273,38 +3129,6 @@
    "entdeckt": "2026-11-29"
   },
   {
-   "id": "ausschreibungen-s9lve5",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Überprüfung und Begleitung des Kohleausstiegs",
-   "geber": "Bundesministerium für Wirtschaft und Energie - Vergabestelle ZC4 Angebotsfrist:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/908525.html#track=feed-callforbids",
-   "frist": "2026-12-29",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-10df3j9",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Glasreinigung Alter Hof 1-3",
-   "geber": "Immobilien Freistaat Bayern - Regionalvertretung München Angebotsfrist: 29.12.20",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/c718d539-192a-4e03-bd43-a0781155490c.html#track=feed-callforbids",
-   "frist": "2026-12-29",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
    "id": "ausschreibungen-18m1hk6",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -3321,20 +3145,36 @@
    "entdeckt": "2026-11-27"
   },
   {
-   "id": "ausschreibungen-1t87uu",
+   "id": "ausschreibungen-1ukx5nl",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Rahmenvertrag Fahrschulausbildung 2027-2029",
-   "geber": "Bremer Straßenbahn AG Angebotsfrist: 03.01.2027 23:59 Veröffentlichungsende: 03.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/351230.html#track=feed-callforbids",
-   "frist": "2027-01-03",
+   "titel": "Customer Relationship Management System Goethe-Institut",
+   "geber": "Goethe-Institut e.V. - Zentrale Angebotsfrist: 30.12.2026 12:00 Veröffentlichung",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/353586.html#track=feed-callforbids",
+   "frist": "2026-12-30",
    "region": "bund",
    "tags": [
     "Dienstleistung"
    ],
    "kurz": "",
    "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-xhijvs",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Rahmenvereinbarung Dienstradleasing",
+   "geber": "Medizinischer Dienst Sachsen-Anhalt KdöR Angebotsfrist: 31.12.2026 00:00 Veröffe",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910278.html#track=feed-callforbids",
+   "frist": "2026-12-31",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-113d6zk",
@@ -3351,6 +3191,54 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-24"
+  },
+  {
+   "id": "ausschreibungen-5z66vp",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Befliegung und Herstellung der Digitalen Bundeswasserstraßenkarte 1:2000 im Bereich des Tel-towkanals km 0,0 - 37,0",
+   "geber": "Wasserstraßen- und Schifffahrtsamt Spree-Havel Angebotsfrist: 04.01.2027 10:00 V",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910768.html#track=feed-callforbids",
+   "frist": "2027-01-04",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-1v9on7l",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Energetische Sanierung der Dreifachturnhalle an der Adolf-Reichwein-Gesamtschule in Lüdenscheid - hier: Fachplanerleistungen: Sicherheitskoordinator (SiGeKo)",
+   "geber": "Stadt Lüdenscheid Angebotsfrist: 04.01.2027 12:00 Veröffentlichungsende: 04.01.2",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-westfalen/2026/11/57424311.html#track=feed-callforbids",
+   "frist": "2027-01-04",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-rpkp87",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Rahmenvereinbarung über die Reinigung und Entsäuerung von Beständen des Niedersächsischen Landesarchivs (NLA)",
+   "geber": "Niedersächsisches Landesarchiv Angebotsfrist: 04.01.2027 10:00 Veröffentlichungs",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nds/2026/11/137969.html#track=feed-callforbids",
+   "frist": "2027-01-04",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-13q4mq4",
@@ -3417,18 +3305,18 @@
    "entdeckt": "2026-11-28"
   },
   {
-   "id": "eu-calls-11y035z",
+   "id": "eu-calls-1qw1nvm",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
-   "titel": "EITFOOD Business Plan 2026",
-   "geber": "Open Call for Implementing Participants of the Empowering Women in Agrifood (EWA) Programme 2027-2028",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939719",
+   "titel": "European Startup and Scaleup Hubs pilot",
+   "geber": "Interconnected Innovation Ecosystems (2027.2)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIE-2027-02-CONNECT-01",
    "frist": "2027-01-05",
    "region": "EU",
    "tags": [],
-   "kurz": "HORIZON-EIT-2025-KIC-IBA-F",
+   "kurz": "HORIZON-EIE-2027-02-CONNECT-01",
    "_q": "eu-calls",
-   "entdeckt": "2026-11-29"
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-1edor6q",
@@ -3463,6 +3351,22 @@
    "entdeckt": "2026-11-25"
   },
   {
+   "id": "ausschreibungen-j2pq31",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "IM - Vorbereitung auf die Prüfung zum/zur Berufskraftfahrer/-in - Delmenhorst",
+   "geber": "Bundeswehrverwaltung Angebotsfrist: 05.01.2027 13:00 Veröffentlichungsende: 05.0",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910781.html#track=feed-callforbids",
+   "frist": "2027-01-05",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-16u0j6z",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -3493,86 +3397,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-1kl62e7",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Schülerspezialverkehr - Schulbusfahrten im Pendelverkehr Transferfahrten durch die Auslagerung der Grundschule Kreuzweg vom 01.02.2027 bis 16.07.2027 ( voaussichtliche Bauzeit) vom Hauptstandort Lehner Straße 11 in Solingen zum Auslagerungsort der ehemaligen Grundschule Wittkuller Straße mit einer Verlängerungsoption für 01.09.2027 und 22.10.2027 Wittkuller Straße 23 in Solingen",
-   "geber": "Stadt Solingen Angebotsfrist: 05.01.2027 10:00 Veröffentlichungsende: 05.01.2027",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/e3a1799a-3f4e-431d-a670-ea16562be07c.html#track=feed-callforbids",
-   "frist": "2027-01-05",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-lllrg6",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Sanierung Tiefgarage am Stadtmuseum, Vergabe der Brandschutzplanung",
-   "geber": "Stadt Oldenburg (Oldb) Angebotsfrist: 05.01.2027 11:00 Veröffentlichungsende: 05",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/939051e1-951f-461f-bf04-e1d42167d4af.html#track=feed-callforbids",
-   "frist": "2027-01-05",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-vu3gnk",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Beweissicherung BA7",
-   "geber": "Vergabestelle Gera Angebotsfrist: 05.01.2027 10:00 Veröffentlichungsende: 05.01.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/353317.html#track=feed-callforbids",
-   "frist": "2027-01-05",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-ap14by",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Gebäudereinigungsausschreibung für die Gemeinde Sohland an der Spree",
-   "geber": "Gemeinde Sohland an der Spree Angebotsfrist: 05.01.2027 10:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/352952.html#track=feed-callforbids",
-   "frist": "2027-01-05",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-cruwzu",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Belieferung von Mittagessen für Kita Burgstraße mit Hort und Kiga Eichenberg",
-   "geber": "Stadt Bad Harzburg Angebotsfrist: 05.01.2027 09:00 Veröffentlichungsende: 02.02.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E54531298.html#track=feed-callforbids",
-   "frist": "2027-01-05",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
   },
   {
    "id": "ausschreibungen-pglt66",
@@ -3639,6 +3463,22 @@
    "entdeckt": "2026-11-27"
   },
   {
+   "id": "ausschreibungen-6adryj",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Glasreinigung",
+   "geber": "Vergabe und Beschaffungszentrum Dortmund Angebotsfrist: 06.01.2027 20:00 Veröffe",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/11/116431.html#track=feed-callforbids",
+   "frist": "2027-01-06",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-1slsgfh",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -3653,22 +3493,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-29"
-  },
-  {
-   "id": "ausschreibungen-1ctqvu5",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Wasserzählerwechsel Kaltwasserzähler 2027",
-   "geber": "Wasserverband Bremervörde Angebotsfrist: 06.01.2027 14:00 Veröffentlichungsende:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E34957548.html#track=feed-callforbids",
-   "frist": "2027-01-06",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
   },
   {
    "id": "ausschreibungen-oi34d5",
@@ -3719,6 +3543,22 @@
    "entdeckt": "2026-11-27"
   },
   {
+   "id": "ausschreibungen-awyi3r",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Parkhaus \"Wendeschleife\"",
+   "geber": "Medizinische Universität Lausitz - Carl Thiem KdöR Angebotsfrist: 07.01.2027 10:",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263941.html#track=feed-callforbids",
+   "frist": "2027-01-07",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-viqzfh",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -3749,6 +3589,22 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-28"
+  },
+  {
+   "id": "ausschreibungen-sewm39",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Rahmenvertrag Gestaltung von Kommunikationsmaßnahmen",
+   "geber": "Stadtverwaltung Rastatt Angebotsfrist: 07.01.2027 10:00 Veröffentlichungsende: 0",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E48592785.html#track=feed-callforbids",
+   "frist": "2027-01-07",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-sv2p2x",
@@ -3831,22 +3687,6 @@
    "entdeckt": "2026-11-28"
   },
   {
-   "id": "ausschreibungen-bed8q7",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Verkehrssicherungssichtkontrolle an öffentlichen Straßen für den LFB Sachsen-Anhalt, Forstbetrieb Anhalt",
-   "geber": "Landeszentrum Wald Sachsen-Anhalt Zentrale Beschaffungsstelle Angebotsfrist: 08.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7107735.html#track=feed-callforbids",
-   "frist": "2027-01-08",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
    "id": "wettbewerbe-104tky",
    "kategorie": "wettbewerb",
    "quelle": "fuer-gruender.de",
@@ -3911,6 +3751,38 @@
    "entdeckt": "2026-11-09"
   },
   {
+   "id": "ausschreibungen-1061mgz",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Stadt Spremberg-Ausschreibung Rahmenvereinbarung Reiniungsdienstleistungen für die kommunale Objekte der Stadt SprembergGebäude",
+   "geber": "Stadt Spremberg - Vergabestelle Angebotsfrist: 11.01.2027 12:00 Veröffentlichung",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263944.html#track=feed-callforbids",
+   "frist": "2027-01-11",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-var7fl",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Mobilitätsstrategie 2030: Durchführung einer Modal Split Erhebung 2027",
+   "geber": "Stadt Bielefeld - Amt für Zentrale Leistungen Angebotsfrist: 11.01.2027 10:30 Ve",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-westfalen/2026/11/57423600.html#track=feed-callforbids",
+   "frist": "2027-01-11",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-981szy",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -3925,6 +3797,22 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-28"
+  },
+  {
+   "id": "ausschreibungen-elry7e",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Reinigung und Unterhaltung der Sinkkästen und Kanalrevisionsschächte im Gebiet der VG Landstuhl",
+   "geber": "Verbandsgemeindewerke Landstuhl Angebotsfrist: 11.01.2027 10:00 Veröffentlichung",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E21436916.html#track=feed-callforbids",
+   "frist": "2027-01-11",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-9kclea",
@@ -3949,38 +3837,6 @@
    "titel": "BLB NRW AC/ Bochum/ Ruhr-Universität Bochum Forschungsneubau ECHEM/ SiGeKo/ 005-26-00273_L1",
    "geber": "Bau- und Liegenschaftsbetrieb NRW Aachen Angebotsfrist: 11.01.2027 10:00 Veröffe",
    "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-blb/2026/11/72088.html#track=feed-callforbids",
-   "frist": "2027-01-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-1pl50r",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Erstellung einer Technischen Richtlinie für Betreiber öffentlicher Ladeinfrastruktur hinsichtlich der Cyber-Sicherheit (TR-CPO)",
-   "geber": "Bundesamt für Sicherheit in der Informationstechnik Angebotsfrist: 11.01.2027 14",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910069.html#track=feed-callforbids",
-   "frist": "2027-01-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-1to09as",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Ersatzbeschaffung eines Mehrzweckgeräteträgers für die Rad- und Gehwegunterhaltung",
-   "geber": "Landratsamt Ravensburg",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/11/450303G362215.html#track=feed-callforbids",
    "frist": "2027-01-11",
    "region": "bund",
    "tags": [
@@ -4023,6 +3879,22 @@
    "entdeckt": "2026-11-19"
   },
   {
+   "id": "ausschreibungen-bzuw4l",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Herstellung einer KRITIS-konformen Netzwerksegmentierung inkl. Hard- und Software",
+   "geber": "Klinikum Ernst von Bergmann gGmbH Angebotsfrist: 12.01.2027 12:00 Veröffentlichu",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263934.html#track=feed-callforbids",
+   "frist": "2027-01-12",
+   "region": "bund",
+   "tags": [
+    "IT"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-8en95g",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -4053,6 +3925,22 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-20"
+  },
+  {
+   "id": "ausschreibungen-1kpvhq1",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Gemeinschaftsstände des Landes NRW im Auftrag des MHKBD - Messebauarbeiten - Herstellung und Umsetzung Messestände",
+   "geber": "NRW.URBAN Service GmbH Angebotsfrist: 12.01.2027 10:00 Veröffentlichungsende: 12",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/230551.html#track=feed-callforbids",
+   "frist": "2027-01-12",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-ht0pr4",
@@ -4119,84 +4007,20 @@
    "entdeckt": "2026-11-28"
   },
   {
-   "id": "ausschreibungen-13hbmcj",
+   "id": "ausschreibungen-14qbkp0",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Unterhaltsreinigung - LWL-Kliniken Lippstadt und Warstein",
-   "geber": "Landschaftsverband Westfalen-Lippe Angebotsfrist: 12.01.2027 11:00 Veröffentlich",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/lwl/2026/11/54321-Tender-1a1587c69ac-59605cb0b520cde8.html#track=feed-callforbids",
+   "titel": "Installation des kryogenen Transferleitungsbündels zwischen DB3 und DB2",
+   "geber": "GSI Helmholtzzentrum für Schwerionenforschung GmbH Angebotsfrist: 12.01.2027 12:",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/353584.html#track=feed-callforbids",
    "frist": "2027-01-12",
    "region": "bund",
    "tags": [
-    "Dienstleistung"
+    "F&E"
    ],
    "kurz": "",
    "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-126ur1n",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Mäharbeiten 2027 SM Goslar",
-   "geber": "Niedersächsische Landesbehörde für Straßenbau und Verkehr - Geschäftsbereich Gos",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nds/2026/11/138246.html#track=feed-callforbids",
-   "frist": "2027-01-12",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-12mj841",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Agenturleistungen für Werbemaßnahmen und den Betrieb und die Pflege von Internetauftritten bei der MBW",
-   "geber": "Land Baden-Württemberg vertreten durch die MBW Marketing- und Absatzförderungsge",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bw/2026/11/19705.html#track=feed-callforbids",
-   "frist": "2027-01-12",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-9n684q",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvertrag Umweltanalytik",
-   "geber": "Stadt Mönchengladbach Angebotsfrist: 12.01.2027 10:00 Veröffentlichungsende: 12.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-mebit/2026/11/95823.html#track=feed-callforbids",
-   "frist": "2027-01-12",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-x17oru",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Wartung und Pflege von drei datenbankbasierten Webanwendungen",
-   "geber": "Bundesanstalt für Landwirtschaft und Ernährung Angebotsfrist: 12.01.2027 12:00 V",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910100.html#track=feed-callforbids",
-   "frist": "2027-01-12",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-9wsy5",
@@ -4247,6 +4071,38 @@
    "entdeckt": "2026-11-05"
   },
   {
+   "id": "ausschreibungen-wwm97d",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Erstellen eines Nutzerbedarfsprogramms im Rahmen der Rathaussanierung",
+   "geber": "Stadtverwaltung Kaiserslautern - Stabstelle IV.1 Zentrale Vergabestelle Angebots",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/rlp-komm/2026/11/19397.html#track=feed-callforbids",
+   "frist": "2027-01-13",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-8l8uh9",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Gemeinde Wallersdorf Gigabit-RL_2.0 - Auswahl eines Netzbetreibers für den Netzbetrieb und die Pacht eines Gigabit-Netzes im Betreibermodell (Kopie)",
+   "geber": "Markt Wallersdorf Angebotsfrist: 13.01.2027 11:00 Veröffentlichungsende: 13.01.2",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/352239.html#track=feed-callforbids",
+   "frist": "2027-01-13",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-1o939qv",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -4261,38 +4117,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-29"
-  },
-  {
-   "id": "ausschreibungen-xtcyh6",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Baugrundgutachterliche Leistungen im PFA 4 - Stadtbahnlinie 17 inkl. Lückenschluss Linie 7",
-   "geber": "Rhein-Sieg-Kreis Angebotsfrist: 13.01.2027 11:00 Veröffentlichungsende: 13.01.20",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-mebit/2026/11/95833.html#track=feed-callforbids",
-   "frist": "2027-01-13",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-1dd5qlm",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Stadtteilmanagement WAT II",
-   "geber": "Stadt Bochum",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/11/116456.html#track=feed-callforbids",
-   "frist": "2027-01-13",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
   },
   {
    "id": "ausschreibungen-5hqi17",
@@ -4341,6 +4165,20 @@
    "kurz": "HORIZON-EIC-2025-WOMENTECH",
    "_q": "eu-calls",
    "entdeckt": "2026-10-22"
+  },
+  {
+   "id": "eu-calls-1ncqmvz",
+   "kategorie": "eu",
+   "quelle": "EU Funding & Tenders",
+   "titel": "Strengthening cybersecurity capacities of European SMEs with cybersecure AI-powered solutions",
+   "geber": "Strengthening European Cybersecurity Technologies, Capacities and Preparedness",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
+   "frist": "2027-01-14",
+   "region": "EU",
+   "tags": [],
+   "kurz": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-AI4SME",
+   "_q": "eu-calls",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-1ogxrrc",
@@ -4423,6 +4261,86 @@
    "entdeckt": "2026-11-28"
   },
   {
+   "id": "ausschreibungen-i08pl3",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Trägerschaft des offenen Ganztagsangebotes und der sonstigen Betreuungsgruppe an der St. Nikolaus-Schule Grevenbrück, Gemeinschaftsgrundschule der Stadt Lennestadt",
+   "geber": "Stadt Lennestadt Angebotsfrist: 15.01.2027 18:00 Veröffentlichungsende: 30.11.20",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E54658621.html#track=feed-callforbids",
+   "frist": "2027-01-15",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-ndyusj",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Trägerschaft des offenen Ganztagsangebotes und der sonstigen Betreuungsgruppe an der St. Nikolaus-Schule Grevenbrück, Gemeinschaftsgrundschule der Stadt Lennestadt",
+   "geber": "Stadt Lennestadt Angebotsfrist: 15.01.2027 18:00 Veröffentlichungsende: 30.11.20",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E54658621.html#track=feed-callforbids",
+   "frist": "2027-01-15",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-bu8e3w",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Offenes Verfahren (EU-weit) zur Vergabe von Gebäudereinigungsleistungen (Unterhalts- und Glasreinigungsleistungen) für das Bildungszentrum in Schleife",
+   "geber": "Bundesanstalt für Immobilienaufgaben Verdingungsstelle Angebotsfrist: 15.01.2027",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910022.html#track=feed-callforbids",
+   "frist": "2027-01-15",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-tezzcf",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Elektronisches Schließsystem",
+   "geber": "IHP GmbH - Lebniz-Institut für innovative Mikroelektronik Angebotsfrist: 15.01.2",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263919.html#track=feed-callforbids",
+   "frist": "2027-01-15",
+   "region": "bund",
+   "tags": [
+    "F&E"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "foerderung-bund-vhxpoo",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "KI-Cybersecurity-Competition",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/11/2026-11-27-bekanntmachung-aisi.html",
+   "frist": "2027-01-18",
+   "region": "bund",
+   "tags": [
+    "KMU"
+   ],
+   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"KI-Cybersecurity-Competition\" in Kooperation mit dem AI Safety and Security Institute (AISI) Deutschland. BAnz vom 27.11.2026.",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-nyfngt",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -4455,6 +4373,22 @@
    "entdeckt": "2026-11-26"
   },
   {
+   "id": "ausschreibungen-rzba76",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "WVS_Saale-Fuhne-Ziethe - Zentralkläranlage Bernburg",
+   "geber": "Wasserzweckverband \"Saale-Fuhne-Ziethe\" Angebotsfrist: 18.01.2027 09:00 Veröffen",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7109065.html#track=feed-callforbids",
+   "frist": "2027-01-18",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "eu-calls-fi4r4o",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -4469,20 +4403,20 @@
    "entdeckt": "2026-11-18"
   },
   {
-   "id": "ausschreibungen-zd2xk4",
+   "id": "ausschreibungen-l87ck4",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
-   "titel": "Herstellung und Lieferung von zwei Drehleiterfahrzeugen DLAK 23/12 für die Landeshauptstadt Saarbrücken und ein Drehleiterfahrzeug DLAK 23/12 für die Stadt Püttlingen",
-   "geber": "Stadt Saarbrücken Angebotsfrist: 19.01.2027 09:00 Veröffentlichungsende: 19.01.2",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/11/450287G362207.html#track=feed-callforbids",
+   "titel": "FKZ 3726 NK 801 0 - Integration, Konsolidierung und Auswertung der langjährigen Daten der Boden-Dauerbeobachtung der Bundesländer",
+   "geber": "Umweltbundesamt Angebotsfrist: 19.01.2027 10:00 Veröffentlichungsende: 19.01.202",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910895.html#track=feed-callforbids",
    "frist": "2027-01-19",
    "region": "bund",
    "tags": [
-    "Dienstleistung"
+    "F&E"
    ],
    "kurz": "",
    "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-ezyds5",
@@ -4531,22 +4465,6 @@
    "entdeckt": "2026-11-24"
   },
   {
-   "id": "ausschreibungen-hen3kq",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Amtsblatt Böblingen + Mitteilungsblatt Dagersheim",
-   "geber": "Stadt Böblingen Zentrale Vergabestelle Angebotsfrist: 20.01.2027 09:00 Veröffent",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/abc/2026/11/450051G362037.html#track=feed-callforbids",
-   "frist": "2027-01-20",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
    "id": "ausschreibungen-sjy85p",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -4561,22 +4479,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-10"
-  },
-  {
-   "id": "ausschreibungen-18iemzt",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvertrag für Bereitstellung und Betrieb einer Veranstaltungssoftware",
-   "geber": "Deutscher Akademischer Austauschdienst e.V. Angebotsfrist: 21.01.2027 12:00 Verö",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910134.html#track=feed-callforbids",
-   "frist": "2027-01-21",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
   },
   {
    "id": "ausschreibungen-11exhwe",
@@ -4625,6 +4527,22 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-26"
+  },
+  {
+   "id": "ausschreibungen-1h7str3",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Offenes Verfahren (EU-weit) Prüfung der ortsfesten elektrischen Anlagen nach DGUV Vorschrift 4, Bundespolizei Aus- und Fortbildungszentrum Diez und GdWS Mainz/BALM (Vergabenummer VOEK 235-26)",
+   "geber": "Bundesanstalt für Immobilienaufgaben Verdingungsstelle Angebotsfrist: 26.01.2027",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/909580.html#track=feed-callforbids",
+   "frist": "2027-01-26",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "ausschreibungen-1ovrdhg",
@@ -4705,6 +4623,22 @@
    "entdeckt": "2026-10-19"
   },
   {
+   "id": "ausschreibungen-1gr7kqx",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Öffentliche Ausschreibung (national) zur Vergabe von Winterdienstleistungen und Grauflächenreinigung in 2 Losen für dreizehn Bundesliegenschaften in Radolfzell und einer in Stockach - VOEK 225-26",
+   "geber": "Bundesanstalt für Immobilienaufgaben Verdingungsstelle Angebotsfrist: 28.01.2027",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910061.html#track=feed-callforbids",
+   "frist": "2027-01-28",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "ausschreibungen-1rimy4s",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -4737,6 +4671,20 @@
    "entdeckt": "2026-11-02"
   },
   {
+   "id": "eu-calls-eqw4fw",
+   "kategorie": "eu",
+   "quelle": "EU Funding & Tenders",
+   "titel": "Interregional Innovation Investments Strand 2a",
+   "geber": "FARM360TECH Open Call for Innovative Agritech SMEs",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46827222",
+   "frist": "2027-01-29",
+   "region": "EU",
+   "tags": [],
+   "kurz": "I3-2024-INV2a",
+   "_q": "eu-calls",
+   "entdeckt": "2026-11-30"
+  },
+  {
    "id": "eu-calls-1dg0dlc",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -4749,22 +4697,6 @@
    "kurz": "DIGITAL-ECCC-2024-DEPLOY-CYBER-06-STRENGTHENCRA",
    "_q": "eu-calls",
    "entdeckt": "2026-11-24"
-  },
-  {
-   "id": "ausschreibungen-v5ddgs",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Studie zur Integration und langfristigen Bindung internationaler beruflich Pflegender. Analyse, Entwicklung und Erprobung von Maßnahmen für kleinere Einrichtungen",
-   "geber": "Bundesinstitut für Berufsbildung Angebotsfrist: 29.01.2027 10:00 Veröffentlichun",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910074.html#track=feed-callforbids",
-   "frist": "2027-01-29",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
   },
   {
    "id": "eu-calls-1qf8jsx",
@@ -4793,6 +4725,38 @@
    "kurz": "HORIZON-CL4-2027-01-MAT-PROD-42",
    "_q": "eu-calls",
    "entdeckt": "2026-11-26"
+  },
+  {
+   "id": "ausschreibungen-18rluph",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "ZAW - Geprüfte-/r Industriemeister/-in Fachrichtung Elektrotechnik - Nörvenich | ML 658",
+   "geber": "Bundeswehrverwaltung Angebotsfrist: 02.02.2027 13:00 Veröffentlichungsende: 02.0",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910309.html#track=feed-callforbids",
+   "frist": "2027-02-02",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "ausschreibungen-1cjg25s",
+   "kategorie": "ausschreibung",
+   "quelle": "service.bund.de",
+   "titel": "Auswärtiges Amt Wartungsvertrag Einbruchmeldeanlage",
+   "geber": "Bundesamt für Auswärtige Angelegenheiten Angebotsfrist: 03.02.2027 10:00 Veröffe",
+   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/910402.html#track=feed-callforbids",
+   "frist": "2027-02-03",
+   "region": "bund",
+   "tags": [
+    "Dienstleistung"
+   ],
+   "kurz": "",
+   "_q": "ausschreibungen",
+   "entdeckt": "2026-11-30"
   },
   {
    "id": "foerderung-bund-18b82lx",
@@ -4885,22 +4849,6 @@
    "entdeckt": "2026-11-15"
   },
   {
-   "id": "ausschreibungen-1xe12ec",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Weiße Elster, Planungsleistungen zum Regulierungsbauwerk zwischen dem Zwenkauer See und Cospudener See, Los 2-5",
-   "geber": "Landestalsperrenverwaltung des Freistaates Sachsen",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/11/7108342.html#track=feed-callforbids",
-   "frist": "2027-03-08",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
    "id": "foerderung-bund-15wx0uh",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
@@ -4973,22 +4921,6 @@
    "kurz": "HORIZON-EIT-2025-MOC-IBA",
    "_q": "eu-calls",
    "entdeckt": "2026-10-21"
-  },
-  {
-   "id": "eu-calls-1gsxce",
-   "kategorie": "eu",
-   "quelle": "EU Funding & Tenders",
-   "titel": "EIC STEP Defence",
-   "geber": "EIC STEP Scale Up Defence",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-EIC-2027-DEFENCE-01",
-   "frist": "2027-06-01",
-   "region": "EU",
-   "tags": [
-    "EIC"
-   ],
-   "kurz": "HORIZON-EIC-2027-DEFENCE-01",
-   "_q": "eu-calls",
-   "entdeckt": "2026-11-29"
   },
   {
    "id": "messen-1o9j8pp",
@@ -5070,20 +5002,6 @@
    "entdeckt": "2026-11-18"
   },
   {
-   "id": "eu-calls-1n8ekhd",
-   "kategorie": "eu",
-   "quelle": "EU Funding & Tenders",
-   "titel": "Carbon farming innovation and scale-up",
-   "geber": "Call 02 - single stage (2027)",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-CLIMATE-03",
-   "frist": "2027-09-23",
-   "region": "EU",
-   "tags": [],
-   "kurz": "HORIZON-CL6-2027-02-CLIMATE-03",
-   "_q": "eu-calls",
-   "entdeckt": "2026-11-25"
-  },
-  {
    "id": "eu-calls-1lwghpx",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -5096,6 +5014,20 @@
    "kurz": "HORIZON-CL2-2027-01-DEMOCRACY-02",
    "_q": "eu-calls",
    "entdeckt": "2026-11-15"
+  },
+  {
+   "id": "eu-calls-1n8ekhd",
+   "kategorie": "eu",
+   "quelle": "EU Funding & Tenders",
+   "titel": "Carbon farming innovation and scale-up",
+   "geber": "Call 02 - single stage (2027)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-CL6-2027-02-CLIMATE-03",
+   "frist": "2027-09-23",
+   "region": "EU",
+   "tags": [],
+   "kurz": "HORIZON-CL6-2027-02-CLIMATE-03",
+   "_q": "eu-calls",
+   "entdeckt": "2026-11-25"
   },
   {
    "id": "eu-calls-1eltoum",
