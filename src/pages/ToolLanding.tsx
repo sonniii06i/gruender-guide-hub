@@ -17,6 +17,7 @@ import { guideHref } from "@/data/guideMerges";
 import { screenFuerTool } from "@/data/screenshots";
 import { NewsletterOptin } from "@/components/NewsletterOptin";
 import { ToolTrialProvider } from "@/components/freetools/ToolTrial";
+import { TOOL_FAQ } from "@/data/toolFaq";
 
 // Freie Tools (trialTools.frei, 11.11.2026): das Tool selbst steht direkt auf der Landing – Google bevorzugt bei
 // Rechner-Suchen Seiten, auf denen man sofort rechnen kann. Dazu der Einbettcode (Linkköder, Top-1-Programm).
@@ -72,6 +73,8 @@ const ToolLanding = () => {
   const trial = TRIAL_TOOL_BY_SLUG[slug];
 
   const faq: LandingFaq[] = [
+    // Eigene Fragen der Seite zuerst (Suchanfrage vor Produktfrage), dann die drei allgemeinen.
+    ...(TOOL_FAQ[slug] ?? []),
     { q: `Was ist „${tool.title}"?`, a: `${tool.desc} Teil von ${cat} im GründerX-Cockpit.` },
     {
       q: `Für wen ist „${tool.title}" gedacht?`,

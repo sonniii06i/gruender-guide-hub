@@ -60,7 +60,7 @@ const GuidesIndex = () => {
   return (
     <div className="min-h-screen bg-background pb-20 md:pb-0">
       <Seo
-        title="Interaktive Schritt-für-Schritt-Guides für Gründer (2026) | GründerX"
+        title="Interaktive Gründer-Guides, Schritt für Schritt | GründerX"
         description={`${GUIDE_LANDINGS.length} interaktive Guides: Gründung, Website, App, Amazon, TikTok Shop, US-LLC und Amex US. In der richtigen Reihenfolge, mobil bedienbar.`}
         path="/guides"
         jsonLd={jsonLd}

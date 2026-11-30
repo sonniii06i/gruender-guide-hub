@@ -915,7 +915,7 @@ export const TOOL_COPY: Record<string, LandingCopy> = {
   "lucid-wizard": {
     "seoTitle": "Verpackungslizenz-Rechner 2026: Kosten & duale Systeme",
     "seoDescription": "LUCID-Verpackungslizenz schnell berechnen: Material-Mengen eingeben, Kostenspanne & Anbieter-Empfehlung aus 9 dualen Systemen erhalten. Tarife 2026.",
-    "lead": "Der LUCID-Wizard berechnet in 5 Schritten deine Verpackungslizenz-Kosten und empfiehlt dir das passende duale System aus 9 Anbietern, mit Tarifen 2026.",
+    "lead": "Was eine Verpackungslizenz kostet, hängt von Material und Jahresmenge ab. Der Rechner schätzt in 5 Schritten die Kostenspanne für deine Mengen und vergleicht 9 duale Systeme, mit Tarifen 2026.",
     "urgency": "Ohne LUCID-Registrierung und Lizenzierung drohen Verkaufsverbote und Bußgelder, und Marktplätze sperren nicht registrierte Händler. Je länger du Mengen ohne Lizenz verschickst, desto höher das Risiko. Berechne deine Verpackungslizenz jetzt mit GründerX und werde sauber compliant.",
     "outcomes": [
       "Konkrete Kostenspanne für deine Verpackungslizenz nach Material-Mengen",
