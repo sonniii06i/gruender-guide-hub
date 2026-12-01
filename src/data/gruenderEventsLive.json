@@ -1,108 +1,108 @@
 {
- "stand": "2026-11-30T15:33:04.404Z",
+ "stand": "2026-12-01T22:43:03.669Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 298,
+   "roh": 294,
    "verworfen": {
-    "kommerzielle Online-Serie": 153
+    "kommerzielle Online-Serie": 140
    },
-   "letzterErfolg": "2026-11-30T15:32:10.584Z"
+   "letzterErfolg": "2026-12-01T22:42:04.774Z"
   },
   "luma": {
    "ok": true,
-   "roh": 651,
+   "roh": 657,
    "verworfen": {
-    "nicht in Deutschland": 166,
-    "kein Gründer-/Tech-Bezug": 230
+    "nicht in Deutschland": 179,
+    "kein Gründer-/Tech-Bezug": 241
    },
-   "letzterErfolg": "2026-11-30T15:32:17.472Z"
+   "letzterErfolg": "2026-12-01T22:42:12.733Z"
   },
   "meetup": {
    "ok": true,
-   "roh": 36,
+   "roh": 38,
    "verworfen": {},
-   "letzterErfolg": "2026-11-30T15:32:26.246Z"
+   "letzterErfolg": "2026-12-01T22:42:22.107Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 37,
    "verworfen": {},
-   "letzterErfolg": "2026-11-30T15:32:26.766Z"
+   "letzterErfolg": "2026-12-01T22:42:22.536Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 724,
+   "roh": 725,
    "verworfen": {},
-   "letzterErfolg": "2026-11-30T15:32:32.582Z"
+   "letzterErfolg": "2026-12-01T22:42:28.188Z"
   },
   "munich-startup": {
    "ok": true,
-   "roh": 84,
+   "roh": 85,
    "verworfen": {},
-   "letzterErfolg": "2026-11-30T15:32:38.284Z"
+   "letzterErfolg": "2026-12-01T22:42:34.863Z"
   },
   "startplatz": {
    "ok": true,
-   "roh": 27,
+   "roh": 30,
    "verworfen": {},
-   "letzterErfolg": "2026-11-30T15:32:40.173Z"
+   "letzterErfolg": "2026-12-01T22:42:37.200Z"
   },
   "startupcity-hamburg": {
    "ok": true,
-   "roh": 33,
+   "roh": 38,
    "verworfen": {},
-   "letzterErfolg": "2026-11-30T15:32:41.114Z"
+   "letzterErfolg": "2026-12-01T22:42:38.404Z"
   },
   "startup-bw": {
    "ok": true,
-   "roh": 14,
+   "roh": 16,
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-11-30T15:32:42.393Z"
+   "letzterErfolg": "2026-12-01T22:42:39.417Z"
   },
   "starthub-hessen": {
    "ok": true,
-   "roh": 48,
+   "roh": 47,
    "verworfen": {},
-   "letzterErfolg": "2026-11-30T15:32:47.900Z"
+   "letzterErfolg": "2026-12-01T22:42:45.950Z"
   },
   "startupverband": {
    "ok": true,
-   "roh": 60,
+   "roh": 56,
    "verworfen": {},
-   "letzterErfolg": "2026-11-30T15:32:49.698Z"
+   "letzterErfolg": "2026-12-01T22:42:48.042Z"
   },
   "dev-events": {
    "ok": true,
    "roh": 96,
    "verworfen": {
-    "kein Gründer-/Tech-Bezug": 83
+    "kein Gründer-/Tech-Bezug": 82
    },
-   "letzterErfolg": "2026-11-30T15:32:52.594Z"
+   "letzterErfolg": "2026-12-01T22:42:51.960Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 57,
    "verworfen": {},
-   "letzterErfolg": "2026-11-30T15:33:04.385Z"
+   "letzterErfolg": "2026-12-01T22:43:03.655Z"
   }
  },
  "verworfen": {
-  "mehr als 9 Monate voraus": 14,
+  "mehr als 9 Monate voraus": 17,
   "vorbei": 62,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 146,
-  "Dublette über Quellen": 9
+  "Serientermin zusammengefasst": 149,
+  "Dublette über Quellen": 10
  },
  "regionKorrektur": {
-  "umbenannt": 15,
+  "umbenannt": 13,
   "unbekannt": 0,
   "ueberStadt": 8,
   "blieb_bund": 21
  },
- "anzahl": 416,
+ "anzahl": 423,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -231,225 +231,6 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "gruendungswoche-13l1001",
-   "quelle": "gruendungswoche",
-   "name": "LUNCH & TALK - Mittagessen und Austausch mit unseren Start-ups und uns",
-   "veranstalter": "NKubator - Innovations- und Gründerzentrum für Energie, GreenTech und Nachhaltigkeit",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Nürnberg",
-   "region": "BY",
-   "datum": "2026-11-30",
-   "weitereTermine": 1,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/lunch-talk-mittagessen-und-austausch-mit-unseren-start-ups-und-uns-33/",
-   "kurz": "Gründungsangebot von NKubator - Innovations- und Gründerzentrum für Energie, GreenTech und Nachhaltigkeit in Nürnberg.",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "gruendungswoche-1tqugfk",
-   "quelle": "gruendungswoche",
-   "name": "Abschlussabend der Gründungswoche im Kreis Recklinghausen",
-   "veranstalter": "Startercenter Kreis Recklinghausen",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "Marl",
-   "region": "NW",
-   "datum": "2026-11-30",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/abschlussabend-der-gruendungswoche-im-kreis-recklinghausen/",
-   "kurz": "Gründungsangebot von Startercenter Kreis Recklinghausen in Marl.",
-   "entdeckt": "2026-10-31"
-  },
-  {
-   "slug": "gruendungswoche-gg0y0d",
-   "quelle": "gruendungswoche",
-   "name": "Kostenfreie online KI Weiterbildung für Gründer, Selbstständige und Unternehmer",
-   "veranstalter": "Anja M. Stieber - Beratung | Mentoring | Coaching",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "Rettenberg",
-   "region": "BY",
-   "datum": "2026-11-30",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/kostenfreie-online-ki-weiterbildung-fuer-gruender-selbststaendige-und-unternehmer-1/",
-   "kurz": "Veranstaltung von Anja M. Stieber - Beratung | Mentoring | Coaching in Rettenberg.",
-   "entdeckt": "2026-11-16"
-  },
-  {
-   "slug": "gruendungswoche-1nd9zew",
-   "quelle": "gruendungswoche",
-   "name": "Boxenstopp für Start-ups und Unternehmer: Ihre Marschroute und das Rüstzeug – persönliches 1:1",
-   "veranstalter": "Weiss Consulting Managementberatung & Executive Coaching",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Düsseldorf",
-   "region": "NW",
-   "datum": "2026-11-30",
-   "weitereTermine": 118,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/boxenstopp-fuer-start-ups-und-unternehmer-ihre-marschroute-und-das-ruestzeug-persoenliches-11/",
-   "kurz": "Veranstaltung von Weiss Consulting Managementberatung & Executive Coaching in Düsseldorf.",
-   "entdeckt": "2026-11-16"
-  },
-  {
-   "slug": "gruendungswoche-1gomjlj",
-   "quelle": "gruendungswoche",
-   "name": "GründungsForum: Gründung aus dem Management",
-   "veranstalter": "gruenderberatungen.de",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-11-30",
-   "weitereTermine": 1,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendungsforum-gruendung-aus-dem-management/",
-   "kurz": "Veranstaltung von gruenderberatungen.de – online.",
-   "entdeckt": "2026-10-13"
-  },
-  {
-   "slug": "luma-10ip9vv",
-   "quelle": "luma",
-   "name": "Hamburg | Claude Code Build Day",
-   "veranstalter": "Claude Community Events",
-   "art": "build",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-11-30",
-   "kostenlos": true,
-   "url": "https://luma.com/claude-dhp9",
-   "kurz": "Event in Hamburg, gelistet auf Luma (Claude Community Events).",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "slug": "luma-14thta1",
-   "quelle": "luma",
-   "name": "AGI Strategy Self-Study Week",
-   "veranstalter": "AI Safety Berlin",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-11-30",
-   "datumBis": "2026-12-04",
-   "kostenlos": true,
-   "url": "https://luma.com/jv1s3hge",
-   "kurz": "Event in Berlin, gelistet auf Luma (AI Safety Berlin).",
-   "entdeckt": "2026-11-11"
-  },
-  {
-   "slug": "luma-1mpmv19",
-   "quelle": "luma",
-   "name": "BRISA Reading Group 08 - VLAW: Iterative Co-Improvement of Vision-Language-Action Policy and World Model",
-   "veranstalter": "BRISA",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-11-30",
-   "kostenlos": true,
-   "url": "https://luma.com/1lk2u1qn",
-   "kurz": "Event in Berlin, gelistet auf Luma (BRISA).",
-   "entdeckt": "2026-11-04"
-  },
-  {
-   "slug": "luma-jmavdv",
-   "quelle": "luma",
-   "name": "Berlin Health AI Night: Sovereign AI for Health Data",
-   "veranstalter": "Berlin Health AI Night",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-11-30",
-   "kostenlos": true,
-   "url": "https://luma.com/wwjlcdft",
-   "kurz": "Event in Berlin, gelistet auf Luma (Berlin Health AI Night).",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "slug": "luma-1gaw1a1",
-   "quelle": "luma",
-   "name": "Private Founder & Investor Dinner | AI Founders Connect x Bethmann HAL Wealth Management",
-   "veranstalter": "AI Founders Connect Events",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Frankfurt am Main",
-   "region": "HE",
-   "datum": "2026-11-30",
-   "kostenlos": false,
-   "url": "https://luma.com/cbicva7c",
-   "kurz": "Event in Frankfurt am Main, gelistet auf Luma (AI Founders Connect Events).",
-   "entdeckt": "2026-11-06"
-  },
-  {
-   "slug": "gdg-1c617eo",
-   "quelle": "gdg",
-   "name": "Digital Twins in Smart Factories: Concepts for efficient and flexible energy management",
-   "veranstalter": "GDG on Campus University of Duisburg-Essen - Essen, Germany",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Essen",
-   "region": "NW",
-   "datum": "2026-11-30",
-   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-duisburg-essen-essen-germany-presents-digital-twins-in-smart-factories-concepts-for-efficient-and-flexible-energy-management/",
-   "kurz": "Event in Essen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-04"
-  },
-  {
-   "slug": "startplatz-1rhieq6",
-   "quelle": "startplatz",
-   "name": "Buchabend: Ethische KI in der Praxis",
-   "veranstalter": "STARTPLATZ",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Düsseldorf",
-   "region": "NW",
-   "datum": "2026-11-30",
-   "url": "https://www.startplatz.de/event/buchabend-ethische-ki-in-der-praxis-2026-11-30/",
-   "kurz": "Event in Düsseldorf – gelistet bei STARTPLATZ.",
-   "entdeckt": "2026-11-19"
-  },
-  {
-   "slug": "startupcity-hamburg-v2gkzw",
-   "quelle": "startupcity-hamburg",
-   "name": "Co-working Day w/ Katharina Beck",
-   "veranstalter": "Startup City Hamburg",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-11-30",
-   "url": "https://startupcity.hamburg/news-events/events/co-working-day-w-katharina-beck",
-   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
-   "entdeckt": "2026-11-23"
-  },
-  {
-   "slug": "startup-bw-2t432c",
-   "quelle": "startup-bw",
-   "name": "PALATINA & CyberForum Startup-Pitch-Night: „Künstliche Intelligenz & Software”",
-   "veranstalter": "Start-up BW (Landeskalender)",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Baden-Württemberg",
-   "region": "BW",
-   "datum": "2026-11-30",
-   "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/weltethos-pitch-day-2026-in-tuebingen",
-   "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
-   "entdeckt": "2026-11-18"
-  },
-  {
-   "slug": "starthub-hessen-1b84sgl",
-   "quelle": "starthub-hessen",
-   "name": "Frankfurt Connect im TechQuartier",
-   "veranstalter": "StartHub Hessen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hessen",
-   "region": "HE",
-   "datum": "2026-11-30",
-   "url": "https://www.starthub-hessen.de/de/events/frankfurt-connect-im-techquartier/",
-   "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
-   "entdeckt": "2026-11-18"
-  },
-  {
    "slug": "gruendungswoche-16hm5ai",
    "quelle": "gruendungswoche",
    "name": "StartUp SH Summit 2026: KI in der Gründungsberatung",
@@ -506,137 +287,35 @@
    "entdeckt": "2026-10-07"
   },
   {
-   "slug": "luma-18ci4gr",
-   "quelle": "luma",
-   "name": "SHE/THEY Berlin – Xmas FLINTA* Coworking @The Delta Campus",
-   "veranstalter": "The Delta",
+   "slug": "gruendungswoche-1nd9zew",
+   "quelle": "gruendungswoche",
+   "name": "Boxenstopp für Start-ups und Unternehmer: Ihre Marschroute und das Rüstzeug – persönliches 1:1",
+   "veranstalter": "Weiss Consulting Managementberatung & Executive Coaching",
    "art": "netzwerk",
    "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-01",
-   "kostenlos": true,
-   "url": "https://luma.com/5f7t4h3u",
-   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "luma-je2qrl",
-   "quelle": "luma",
-   "name": "BLISS AI Speaker Series: Sovereign AI from a Perspective of Model Building and AI Governance - Jonathan Schwarz",
-   "veranstalter": "BLISS Calendar",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-01",
-   "kostenlos": true,
-   "url": "https://luma.com/pday4uph",
-   "kurz": "Event in Berlin, gelistet auf Luma (BLISS Calendar).",
-   "entdeckt": "2026-10-23"
-  },
-  {
-   "slug": "luma-17nf7",
-   "quelle": "luma",
-   "name": "Blueprint Hack: Langfuse × Kuro",
-   "veranstalter": "ClickHouse Events",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-01",
-   "kostenlos": true,
-   "url": "https://luma.com/clickh-lqzg",
-   "kurz": "Event in Berlin, gelistet auf Luma (ClickHouse Events).",
-   "entdeckt": "2026-11-21"
-  },
-  {
-   "slug": "luma-2sju25",
-   "quelle": "luma",
-   "name": "Mit Agenten das Zuhause managen",
-   "veranstalter": "Agentic AI Community Frankfurt",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Frankfurt am Main",
-   "region": "HE",
-   "datum": "2026-12-01",
-   "kostenlos": true,
-   "url": "https://luma.com/568sr4mu",
-   "kurz": "Event in Frankfurt am Main, gelistet auf Luma (Agentic AI Community Frankfurt).",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "slug": "luma-1pb5col",
-   "quelle": "luma",
-   "name": "Agents Anonymous #10: Cologne Edition",
-   "veranstalter": "Agents Anonymous 💒 Cologne Edition",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Köln",
+   "ort": "Düsseldorf",
    "region": "NW",
    "datum": "2026-12-01",
-   "kostenlos": true,
-   "url": "https://luma.com/h28i126y",
-   "kurz": "Event in Köln, gelistet auf Luma (Agents Anonymous 💒 Cologne Edition).",
-   "entdeckt": "2026-11-11"
+   "weitereTermine": 106,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/boxenstopp-fuer-start-ups-und-unternehmer-ihre-marschroute-und-das-ruestzeug-persoenliches-11/",
+   "kurz": "Veranstaltung von Weiss Consulting Managementberatung & Executive Coaching in Düsseldorf.",
+   "entdeckt": "2026-11-16"
   },
   {
-   "slug": "luma-1tzgity",
-   "quelle": "luma",
-   "name": "Workshop: Pitching Roast",
-   "veranstalter": "GROW",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Karlsruhe",
-   "region": "BW",
+   "slug": "gruendungswoche-lh61rw",
+   "quelle": "gruendungswoche",
+   "name": "✨ KI-Business-Starter-Challenge: In 5 Tagen vom Herzensthema zum eigenen Angebot",
+   "veranstalter": "Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
    "datum": "2026-12-01",
-   "kostenlos": true,
-   "url": "https://luma.com/grow-qbce",
-   "kurz": "Event in Karlsruhe, gelistet auf Luma (GROW).",
-   "entdeckt": "2026-11-30"
-  },
-  {
-   "slug": "luma-7kupff",
-   "quelle": "luma",
-   "name": "Investorenlunch Münster goes Christmas Market 🎄",
-   "veranstalter": "Ann-Christin Kortenbrede",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Münster",
-   "region": "NW",
-   "datum": "2026-12-01",
-   "kostenlos": true,
-   "url": "https://luma.com/8n6piuoj",
-   "kurz": "Event in Münster, gelistet auf Luma.",
-   "entdeckt": "2026-11-23"
-  },
-  {
-   "slug": "meetup-10z8dh7",
-   "quelle": "meetup",
-   "name": "From First Idea to First Funding: Global Alumni Stories",
-   "veranstalter": "Berlin Startup Founder 101",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-01",
-   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317479238/",
-   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
-   "entdeckt": "2026-11-18"
-  },
-  {
-   "slug": "meetup-fm0vgq",
-   "quelle": "meetup",
-   "name": "ScaDS.AI Meetup: Beyond LLMs: Neue Ansätze für Foundation Models mit Fediway",
-   "veranstalter": "Big Data and AI Saxony",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Leipzig",
-   "region": "SN",
-   "datum": "2026-12-01",
-   "url": "https://www.meetup.com/big-data-and-ai-saxony/events/317548609/",
-   "kurz": "Treffen der Meetup-Gruppe Big Data and AI Saxony.",
-   "entdeckt": "2026-11-23"
+   "datumBis": "2026-12-05",
+   "weitereTermine": 9,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ki-business-starter-challenge-in-5-tagen-vom-herzensthema-zum-eigenen-angebot/",
+   "kurz": "Veranstaltung von Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com – online.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "hackathonhub-12ya0c2",
@@ -654,18 +333,19 @@
    "entdeckt": "2026-11-25"
   },
   {
-   "slug": "gdg-1ap2asu",
-   "quelle": "gdg",
-   "name": "Cloudy Book Club: Becoming SRE - Chapter 11 to 18 (Part 3/3) 📕☁️",
-   "veranstalter": "GDG Cloud Munich",
-   "art": "netzwerk",
+   "slug": "hackathonhub-1b6kqm4",
+   "quelle": "hackathonhub",
+   "name": "Blueprint Hack: Langfuse × Kuro",
+   "veranstalter": "Langfuse × Kuro",
+   "art": "hackathon",
    "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
+   "ort": "Berlin",
+   "region": "BE",
    "datum": "2026-12-01",
-   "url": "https://gdg.community.dev/events/details/google-gdg-cloud-munich-presents-cloudy-book-club-becoming-sre-chapter-11-to-18-part-33/",
-   "kurz": "Event in München – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-10-23"
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/blueprint-hack-langfuse-kuro-berlin-2026",
+   "kurz": "Blueprint Hack is an evening hackathon hosted by Langfuse and Kuro focused on AI-driven interpretation of unstructured construction blueprints. Working in small teams, participants build pipelines that process drawings a",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "munich-startup-1obrazq",
@@ -1359,21 +1039,6 @@
    "entdeckt": "2026-11-29"
   },
   {
-   "slug": "luma-13q23ff",
-   "quelle": "luma",
-   "name": "AI Meetup Karlsruhe – December Edition",
-   "veranstalter": "Patrick Mebus",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Karlsruhe",
-   "region": "BW",
-   "datum": "2026-12-03",
-   "kostenlos": true,
-   "url": "https://luma.com/2w9k508c",
-   "kurz": "Event in Karlsruhe, gelistet auf Luma.",
-   "entdeckt": "2026-11-14"
-  },
-  {
    "slug": "luma-18el34s",
    "quelle": "luma",
    "name": "Executive AI Networking Dinner von Couchbase und Dataciders",
@@ -1926,6 +1591,20 @@
    "entdeckt": "2026-10-10"
   },
   {
+   "slug": "startupcity-hamburg-tij2cb",
+   "quelle": "startupcity-hamburg",
+   "name": "LangChain x hackers&wizards Hackathon",
+   "veranstalter": "Startup City Hamburg",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2026-12-04",
+   "url": "https://startupcity.hamburg/news-events/events/langchain-x-hackerswizards-hackathon",
+   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "startup-bw-j4hgul",
    "quelle": "startup-bw",
    "name": "bga-Fachtagung “MOSAIK”",
@@ -2407,6 +2086,21 @@
    "entdeckt": "2026-11-24"
   },
   {
+   "slug": "luma-h46vmh",
+   "quelle": "luma",
+   "name": "Sichtbarkeit in Zeiten von KI",
+   "veranstalter": "MarkenMosaik by Alexandra Medesan",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Karlsruhe",
+   "region": "BW",
+   "datum": "2026-12-08",
+   "kostenlos": false,
+   "url": "https://luma.com/vmpw8lkx",
+   "kurz": "Event in Karlsruhe, gelistet auf Luma (MarkenMosaik by Alexandra Medesan).",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "luma-19a29s6",
    "quelle": "luma",
    "name": "Tech Startup Roundtable",
@@ -2434,6 +2128,20 @@
    "url": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317415233/",
    "kurz": "Treffen der Meetup-Gruppe München AI, Machine Learning and Computer Vision Meetup.",
    "entdeckt": "2026-11-14"
+  },
+  {
+   "slug": "meetup-15fsbo4",
+   "quelle": "meetup",
+   "name": "How to Fund Your AI Startup: Ask an Investor Anything",
+   "veranstalter": "Berlin Startup Founder 101",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-08",
+   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317657104/",
+   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "gdg-9xt3jf",
@@ -2464,6 +2172,20 @@
    "entdeckt": "2026-11-14"
   },
   {
+   "slug": "munich-startup-esurye",
+   "quelle": "munich-startup",
+   "name": "MINDMASH’s AI APÉRO Munich #8",
+   "veranstalter": "Mindmash München by ICAA Strategists GmbH",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "MÜNCHEN",
+   "region": "BY",
+   "datum": "2026-12-08",
+   "url": "https://www.munich-startup.de/events/mindmashs-ai-apero-munich-8",
+   "kurz": "Event in MÜNCHEN – gelistet bei Munich Startup.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "startplatz-11gyj7i",
    "quelle": "startplatz",
    "name": "Mistral Meetup NRW: Show & Tell",
@@ -2490,6 +2212,20 @@
    "url": "https://startupcity.hamburg/news-events/events/workshop-price-negotiation-negotiation-training-12-26",
    "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
    "entdeckt": "2026-10-12"
+  },
+  {
+   "slug": "startupcity-hamburg-15ooh7x",
+   "quelle": "startupcity-hamburg",
+   "name": "Corporate Case Challenge: Startup Hub x HOCHBAHN",
+   "veranstalter": "Startup City Hamburg",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2026-12-08",
+   "url": "https://startupcity.hamburg/news-events/events/corporate-case-challenge-startup-hub-x-hochbahn",
+   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "startupcity-hamburg-1wwni58",
@@ -2664,6 +2400,21 @@
    "entdeckt": "2026-10-14"
   },
   {
+   "slug": "luma-1ahro41",
+   "quelle": "luma",
+   "name": "How I run a company of two with Claude",
+   "veranstalter": "Claude Community Events",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-09",
+   "kostenlos": true,
+   "url": "https://luma.com/claude-xyn4",
+   "kurz": "Event in München, gelistet auf Luma (Claude Community Events).",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "luma-wadl2i",
    "quelle": "luma",
    "name": "Moritz Holländer - Gründerszene x The Delta",
@@ -2722,6 +2473,21 @@
    "url": "https://luma.com/kegusscc",
    "kurz": "Event in Pforzheim, gelistet auf Luma.",
    "entdeckt": "2026-11-19"
+  },
+  {
+   "slug": "luma-1rbv4qr",
+   "quelle": "luma",
+   "name": "Build a Drone Brain: AI-Assisted Embedded Systems Workshop",
+   "veranstalter": "OpenAI Student Collective at Technische Universität München",
+   "art": "build",
+   "format": "vor-ort",
+   "ort": "Heilbronn",
+   "region": "BW",
+   "datum": "2026-12-09",
+   "kostenlos": true,
+   "url": "https://luma.com/842142v1",
+   "kurz": "Event in Heilbronn, gelistet auf Luma (OpenAI Student Collective at Technische Universität München).",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "luma-1yoxcm6",
@@ -3144,6 +2910,20 @@
    "entdeckt": "2026-11-29"
   },
   {
+   "slug": "startupcity-hamburg-173dl4x",
+   "quelle": "startupcity-hamburg",
+   "name": "Breakfast Session: The Future of Finance & Accounting",
+   "veranstalter": "Startup City Hamburg",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2026-12-10",
+   "url": "https://startupcity.hamburg/news-events/events/breakfast-session-the-future-of-finance-accounting",
+   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "startupcity-hamburg-ouc0ug",
    "quelle": "startupcity-hamburg",
    "name": "SANTA ROAST x Pitch Night Hamburg",
@@ -3509,6 +3289,20 @@
    "entdeckt": "2026-10-07"
   },
   {
+   "slug": "gruendungswoche-13l1001",
+   "quelle": "gruendungswoche",
+   "name": "LUNCH & TALK - Mittagessen und Austausch mit unseren Start-ups und uns",
+   "veranstalter": "NKubator - Innovations- und Gründerzentrum für Energie, GreenTech und Nachhaltigkeit",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Nürnberg",
+   "region": "BY",
+   "datum": "2026-12-14",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/lunch-talk-mittagessen-und-austausch-mit-unseren-start-ups-und-uns-34/",
+   "kurz": "Gründungsangebot von NKubator - Innovations- und Gründerzentrum für Energie, GreenTech und Nachhaltigkeit in Nürnberg.",
+   "entdeckt": "2026-10-07"
+  },
+  {
    "slug": "gruendungswoche-723qud",
    "quelle": "gruendungswoche",
    "name": "Eigene Firma als Dienstleister (InfoAbend)",
@@ -3552,6 +3346,20 @@
    "kurz": "Treffen der Meetup-Gruppe Startups.Berlin.",
    "weitereTermine": 1,
    "entdeckt": "2026-10-13"
+  },
+  {
+   "slug": "meetup-1kidug",
+   "quelle": "meetup",
+   "name": "Is Founder Institute Worth It? An Honest AMA on Cost, Time and Results",
+   "veranstalter": "Berlin Startup Founder 101",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-14",
+   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317657801/",
+   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "hackathonhub-1nw3wb",
@@ -3712,6 +3520,21 @@
    "entdeckt": "2026-11-22"
   },
   {
+   "slug": "luma-192bqhu",
+   "quelle": "luma",
+   "name": "AI.WOMEN Circle - Holiday Edition ❄️",
+   "veranstalter": "AI.WOMEN",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2026-12-15",
+   "kostenlos": true,
+   "url": "https://luma.com/1ydyzs3c",
+   "kurz": "Event in Hamburg, gelistet auf Luma (AI.WOMEN).",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "luma-rmo2zf",
    "quelle": "luma",
    "name": "Claude Meetup Dezember",
@@ -3725,6 +3548,21 @@
    "url": "https://luma.com/ynexf0n3",
    "kurz": "Event in Frankfurt am Main, gelistet auf Luma (Agentic AI Community Frankfurt).",
    "entdeckt": "2026-11-22"
+  },
+  {
+   "slug": "luma-tf8t2j",
+   "quelle": "luma",
+   "name": "Founders Night",
+   "veranstalter": "Nicolas Aldebert",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Nürnberg",
+   "region": "BY",
+   "datum": "2026-12-15",
+   "kostenlos": true,
+   "url": "https://luma.com/6vwlwwaa",
+   "kurz": "Event in Nürnberg, gelistet auf Luma.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "munich-startup-epny9f",
@@ -3754,6 +3592,20 @@
    "url": "https://startupcity.hamburg/news-events/events/pitch-workshop-how-to-give-a-compelling-presentation-12-26",
    "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
    "entdeckt": "2026-11-02"
+  },
+  {
+   "slug": "startupcity-hamburg-4zmlk8",
+   "quelle": "startupcity-hamburg",
+   "name": "Games Lift Graduation 2026",
+   "veranstalter": "Startup City Hamburg",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2026-12-15",
+   "url": "https://startupcity.hamburg/news-events/events/games-lift-graduation-2026",
+   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "starthub-hessen-1vaqlf9",
@@ -3918,6 +3770,20 @@
    "entdeckt": "2026-10-07"
   },
   {
+   "slug": "startupcity-hamburg-5tih46",
+   "quelle": "startupcity-hamburg",
+   "name": "Hamburg Global Innovators Circle end of the year party!",
+   "veranstalter": "Startup City Hamburg",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2026-12-16",
+   "url": "https://startupcity.hamburg/news-events/events/hamburg-global-innovators-circle-end-of-the-year-party-26",
+   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "startup-bw-164owdo",
    "quelle": "startup-bw",
    "name": "Verkaufsoptimierung in der Nachfolge",
@@ -4019,9 +3885,9 @@
    "entdeckt": "2026-11-14"
   },
   {
-   "slug": "startplatz-mm3wip",
+   "slug": "startplatz-gt91k0",
    "quelle": "startplatz",
-   "name": "Startup BBQ #122 – Xmas Edition",
+   "name": "Startup BBQ #121 – Xmas Edition",
    "veranstalter": "STARTPLATZ",
    "art": "netzwerk",
    "format": "vor-ort",
@@ -4030,7 +3896,7 @@
    "datum": "2026-12-17",
    "url": "https://www.startplatz.de/events/reihen/startup-bbq-koeln",
    "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
-   "entdeckt": "2026-11-27"
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "startup-bw-dox6tb",
@@ -4105,6 +3971,20 @@
    "url": "https://luma.com/n8n-karlsruhe-agentic-intro",
    "kurz": "Event in Karlsruhe, gelistet auf Luma (n8n Community Events).",
    "entdeckt": "2026-11-16"
+  },
+  {
+   "slug": "startplatz-r2jp3n",
+   "quelle": "startplatz",
+   "name": "Builders Friday #3 – Dezember",
+   "veranstalter": "STARTPLATZ",
+   "art": "build",
+   "format": "vor-ort",
+   "ort": "Köln",
+   "region": "NW",
+   "datum": "2026-12-18",
+   "url": "https://www.startplatz.de/event/builders-friday-open-coworking/2026-12-18",
+   "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "luma-1f7feyn",
@@ -4236,6 +4116,20 @@
    "entdeckt": "2026-11-20"
   },
   {
+   "slug": "startplatz-l6c91l",
+   "quelle": "startplatz",
+   "name": "Weiterbildung zum KI Manager - Vollzeit",
+   "veranstalter": "STARTPLATZ",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-01-04",
+   "url": "https://www.startplatz.de/event/weiterbildung-ki-manager-vollzeit/2027-01-04",
+   "kurz": "Online-Event – gelistet bei STARTPLATZ.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "gruendungswoche-1v0bkfu",
    "quelle": "gruendungswoche",
    "name": "GründungsForum: Gründung aus der Arbeitslosigkeit am 18.11.2026 und 06.01.2027",
@@ -4263,6 +4157,21 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ihk-siegen-basisseminar-existenzgruendung-in-siegen/",
    "kurz": "Gründungsangebot von IHK Siegen in Siegen.",
    "entdeckt": "2026-11-10"
+  },
+  {
+   "slug": "luma-13q23ff",
+   "quelle": "luma",
+   "name": "AI Meetup Karlsruhe – December Edition",
+   "veranstalter": "Patrick Mebus",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Karlsruhe",
+   "region": "BW",
+   "datum": "2027-01-07",
+   "kostenlos": true,
+   "url": "https://luma.com/2w9k508c",
+   "kurz": "Event in Karlsruhe, gelistet auf Luma.",
+   "entdeckt": "2026-11-14"
   },
   {
    "slug": "startupcity-hamburg-1xl4xo0",
@@ -4305,6 +4214,21 @@
    "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-4-ai-frameworks-amp-openxla-on-cloud-tpu/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-20"
+  },
+  {
+   "slug": "gruendungswoche-j9gqx1",
+   "quelle": "gruendungswoche",
+   "name": "Ab 45 vom Angestellten zum Unternehmer (InfoAbend)",
+   "veranstalter": "gruendlich gruenden",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-01-11",
+   "weitereTermine": 8,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ab-45-vom-angestellten-zum-unternehmer-infoabend/",
+   "kurz": "Veranstaltung von gruendlich gruenden – online.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "starthub-hessen-1251nbv",
@@ -4447,6 +4371,20 @@
    "url": "https://www.startplatz.de/event/usp-positionierung-workshop-vrej-2027-01-13/",
    "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
    "entdeckt": "2026-10-15"
+  },
+  {
+   "slug": "gruendungswoche-1gomjlj",
+   "quelle": "gruendungswoche",
+   "name": "GründungsForum: Gründung aus dem Management",
+   "veranstalter": "gruenderberatungen.de",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-01-14",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendungsforum-gruendung-aus-dem-management/",
+   "kurz": "Veranstaltung von gruenderberatungen.de – online.",
+   "entdeckt": "2026-10-13"
   },
   {
    "slug": "meetup-n2t65u",
@@ -4749,6 +4687,20 @@
    "url": "https://www.startplatz.de/event/scale-table-koeln-gruendungsrunde-januar-2027/",
    "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
    "entdeckt": "2026-11-17"
+  },
+  {
+   "slug": "startplatz-mstv2g",
+   "quelle": "startplatz",
+   "name": "🏙 FORE Köln | Next-Gen Real Estate – PropTech & Innovation Summit @ STARTPLATZ",
+   "veranstalter": "STARTPLATZ",
+   "art": "konferenz",
+   "format": "vor-ort",
+   "ort": "Köln",
+   "region": "NW",
+   "datum": "2027-01-21",
+   "url": "https://www.startplatz.de/event/fore-koeln-proptech-innovation-summit-januar-2027/",
+   "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "startup-bw-1pl04ey",
@@ -5125,6 +5077,20 @@
    "entdeckt": "2026-10-20"
   },
   {
+   "slug": "meetup-1cskfpe",
+   "quelle": "meetup",
+   "name": "Feb 9 - MCP, Agents and Skills Meetup",
+   "veranstalter": "München AI, Machine Learning and Computer Vision Meetup",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-02-09",
+   "url": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317661769/",
+   "kurz": "Treffen der Meetup-Gruppe München AI, Machine Learning and Computer Vision Meetup.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "meetup-1qdbxb0",
    "quelle": "meetup",
    "name": "Feb 10 - Physical AI Meetup: Robot Brains and Models",
@@ -5284,6 +5250,20 @@
    "entdeckt": "2026-11-23"
   },
   {
+   "slug": "gruendungswoche-q7h1ss",
+   "quelle": "gruendungswoche",
+   "name": "Rechnungswesen für Existenzgründer/innen und junge Unternehmen",
+   "veranstalter": "IHK Siegen",
+   "art": "gruenderabend",
+   "format": "vor-ort",
+   "ort": "Siegen",
+   "region": "NW",
+   "datum": "2027-02-23",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/rechnungswesen-fuer-existenzgruender/innen-und-junge-unternehmen/",
+   "kurz": "Gründungsangebot von IHK Siegen in Siegen.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "gruendungswoche-1aee0ru",
    "quelle": "gruendungswoche",
    "name": "GründungsForum: Gründung einer UG oder GmbH",
@@ -5327,6 +5307,20 @@
    "url": "https://luma.com/iybci6xa",
    "kurz": "Event in Stuttgart, gelistet auf Luma (Startup Stuttgart e.V.).",
    "entdeckt": "2026-11-17"
+  },
+  {
+   "slug": "meetup-iodk87",
+   "quelle": "meetup",
+   "name": "Feb 24 - Physical AI Meetup: Robotic Data Collection",
+   "veranstalter": "München AI, Machine Learning and Computer Vision Meetup",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-02-24",
+   "url": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317649870/",
+   "kurz": "Treffen der Meetup-Gruppe München AI, Machine Learning and Computer Vision Meetup.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "meetup-17ypi92",
@@ -5386,6 +5380,34 @@
    "entdeckt": "2026-11-24"
   },
   {
+   "slug": "startplatz-18dsi4w",
+   "quelle": "startplatz",
+   "name": "AI Coding Hackathon Februar 2027",
+   "veranstalter": "STARTPLATZ",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Köln",
+   "region": "NW",
+   "datum": "2027-02-26",
+   "url": "https://www.startplatz.de/event/ai-coding-hackathon-februar-2027-02-26/",
+   "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
+   "entdeckt": "2026-12-01"
+  },
+  {
+   "slug": "gruendungswoche-1tayah",
+   "quelle": "gruendungswoche",
+   "name": "Formvorschriften und Aufbewahrungspflichten in Zeiten der E-Rechnung",
+   "veranstalter": "IHK Siegen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Siegen",
+   "region": "NW",
+   "datum": "2027-03-02",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/formvorschriften-und-aufbewahrungspflichten-in-zeiten-der-e-rechnung-1/",
+   "kurz": "Gründungsangebot von IHK Siegen in Siegen.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "luma-6omy6w",
    "quelle": "luma",
    "name": "Venture Client Roundtable @Volkswagen, Gläserne Manufaktur Dresden",
@@ -5427,6 +5449,20 @@
    "url": "https://www.munich-startup.de/events/warum-zu-viele-unternehmen-sterben-bevor-sie-wachsen",
    "kurz": "Event in München – gelistet bei Munich Startup.",
    "entdeckt": "2026-10-07"
+  },
+  {
+   "slug": "gruendungswoche-1wag0si",
+   "quelle": "gruendungswoche",
+   "name": "Einnahmen-Überschuss-Rechnung (EÜR)",
+   "veranstalter": "IHK Siegen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Siegen",
+   "region": "NW",
+   "datum": "2027-03-09",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/einnahmen-ueberschuss-rechnung-euer/",
+   "kurz": "Gründungsangebot von IHK Siegen in Siegen.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "meetup-7klkvw",
@@ -5517,6 +5553,20 @@
    "entdeckt": "2026-10-07"
   },
   {
+   "slug": "gruendungswoche-4t5sje",
+   "quelle": "gruendungswoche",
+   "name": "Liquiditätssicherung und -planung für Existenzgründer/innen und junge Unternehmen",
+   "veranstalter": "IHK Siegen",
+   "art": "gruenderabend",
+   "format": "vor-ort",
+   "ort": "Siegen",
+   "region": "NW",
+   "datum": "2027-03-16",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/liquiditaetssicherung-und-planung-fuer-existenzgruender/innen-und-junge-unternehmen-1/",
+   "kurz": "Gründungsangebot von IHK Siegen in Siegen.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "munich-startup-1idfsy0",
    "quelle": "munich-startup",
    "name": "Tutorial: Patentstrategien für Startups – Was macht Sinn?",
@@ -5587,6 +5637,20 @@
    "entdeckt": "2026-10-30"
   },
   {
+   "slug": "startup-bw-1f5l5z8",
+   "quelle": "startup-bw",
+   "name": "Save the date: Regional Cup Böblingen",
+   "veranstalter": "Start-up BW (Landeskalender)",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Baden-Württemberg",
+   "region": "BW",
+   "datum": "2027-03-18",
+   "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/the-laend-bei-der-bio-europe-spring-2027-in-lyon",
+   "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "munich-startup-ctgcjk",
    "quelle": "munich-startup",
    "name": "MunichTech EXPO Conference",
@@ -5616,6 +5680,21 @@
    "url": "https://luma.com/09zv6w33",
    "kurz": "Event in Stuttgart, gelistet auf Luma (Startup Stuttgart e.V.).",
    "entdeckt": "2026-11-23"
+  },
+  {
+   "slug": "startup-bw-33xvcx",
+   "quelle": "startup-bw",
+   "name": "THE LÄND bei der BIO-Europe Spring 2027 in Lyon",
+   "veranstalter": "Start-up BW (Landeskalender)",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Baden-Württemberg",
+   "region": "BW",
+   "datum": "2027-04-05",
+   "datumBis": "2027-04-07",
+   "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/save-the-date-start-up-bw-elevator-pitch-startupcon-tuebingen",
+   "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "dev-events-10jbouy",
@@ -5660,6 +5739,20 @@
    "url": "https://www.munich-startup.de/events/tutorial-freedom-to-operate-wie-kann-ich-sicherstellen-dass-ich-keine-ip-rechte-anderer-verletze",
    "kurz": "Event in München – gelistet bei Munich Startup.",
    "entdeckt": "2026-10-29"
+  },
+  {
+   "slug": "startup-bw-v1rurw",
+   "quelle": "startup-bw",
+   "name": "Save the date: Start-up BW Elevator Pitch - Startup:con Tübingen",
+   "veranstalter": "Start-up BW (Landeskalender)",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Baden-Württemberg",
+   "region": "BW",
+   "datum": "2027-04-15",
+   "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/save-the-date-regional-cup-bodensee-oberschwaben",
+   "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "starthub-hessen-1pvpr0h",
