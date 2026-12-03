@@ -102,7 +102,8 @@ export function fristenFuer(p: FristProfil, von: string, monate = 12): { fristen
     const datum = verschiebe(original);
     if (datum >= von && datum <= ende) out.push({ datum, original, titel, art, hinweis });
   };
-  const jahre = [start.getUTCFullYear() - 1, start.getUTCFullYear(), start.getUTCFullYear() + 1, start.getUTCFullYear() + 2];
+  // Ab Vorvorjahr: Erklärungen mit Steuerberater für J-2 enden erst Ende Februar J (§ 149 Abs. 3 AO, Fix 03.12.2026).
+  const jahre = [start.getUTCFullYear() - 2, start.getUTCFullYear() - 1, start.getUTCFullYear(), start.getUTCFullYear() + 1, start.getUTCFullYear() + 2];
 
   // Neugründer: Monatspflicht im Gründungs- und Folgejahr; ausgesetzt für 2021–2026 (§ 18 Abs. 2 S. 6 UStG).
   const neugruender = (j: number) => (j === p.gruendungsjahr || j === p.gruendungsjahr + 1) && j >= 2027;

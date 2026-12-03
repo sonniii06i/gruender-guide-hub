@@ -338,6 +338,7 @@ export const ustIdNrConfig: ToolConfig = {
   links: [
     { to: "/tools/fse-wizard", label: "Fragebogen zur steuerlichen Erfassung ausfüllen" },
     { to: "/elster-zertifikat-beantragen", label: "ELSTER-Zertifikat beantragen: Zugang für den Fragebogen" },
+    { to: "/steuertermine-2027", label: "Steuertermine 2027: Voranmeldung, ZM und OSS-Fristen" },
     { to: "/ratgeber/steuernummer-beantragen", label: "Steuernummer beantragen" },
     { to: "/tools/kleinunternehmer-waechter", label: "Kleinunternehmer-Grenze 2026 im Blick" },
     { to: "/tools/ust-rechner", label: "USt-Rechner: § 19, § 13b und OSS" },

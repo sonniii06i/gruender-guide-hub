@@ -423,6 +423,7 @@ export const elsterZugangConfig: ToolConfig = {
   links: [
     { to: "/tools/fse-wizard", label: "Fragebogen zur steuerlichen Erfassung: Begleiter" },
     { to: "/guides/elster-fse-fillout", label: "ELSTER FsE ausfüllen: Klickanleitung" },
+    { to: "/steuertermine-2027", label: "Steuertermine 2027: was du per ELSTER wann abgibst" },
     { to: "/ratgeber/steuernummer-beantragen", label: "Steuernummer beantragen: Ablauf und Dauer" },
     { to: "/ust-id-beantragen", label: "USt-ID beantragen und prüfen" },
     { to: "/tools/ust-voranmeldung", label: "USt-Voranmeldung in ELSTER Schritt für Schritt" },

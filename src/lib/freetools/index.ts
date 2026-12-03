@@ -10,6 +10,7 @@ import { tiktokShopChecklisteConfig } from "./tiktok-shop-checkliste";
 import { ustIdNrConfig } from "./ust-idnr";
 import { elsterZugangConfig } from "./elster-zugang";
 import { gewerbeAbmeldenConfig } from "./gewerbe-abmelden";
+import { steuertermine2027Config } from "./steuertermine-2027";
 
 // Reihenfolge = Anzeige-Reihenfolge auf der Hub-Seite.
 export const FREE_TOOLS: ToolConfig[] = [
@@ -22,6 +23,7 @@ export const FREE_TOOLS: ToolConfig[] = [
   ustIdNrConfig,
   elsterZugangConfig,
   gewerbeAbmeldenConfig,
+  steuertermine2027Config,
   markenFreischaltungConfig,
   transparencySeriennummerConfig,
 ];

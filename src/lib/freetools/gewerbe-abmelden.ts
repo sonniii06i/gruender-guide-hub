@@ -643,6 +643,7 @@ export const gewerbeAbmeldenConfig: ToolConfig = {
     { to: "/ratgeber/kleingewerbe-anmelden", label: "Kleingewerbe anmelden: Ablauf, Kosten, Fristen" },
     { to: "/tools/gewerbe-check", label: "Gewerbe oder Freiberuf? Der Gewerbe-Check" },
     { to: "/tools/steuerkalender", label: "Steuerkalender für Selbstständige" },
+    { to: "/steuertermine-2027", label: "Steuertermine 2027: letzte Voranmeldungen und Abgabefristen" },
     { to: "/tools/ust-voranmeldung", label: "USt-Voranmeldung in ELSTER Schritt für Schritt" },
     { to: "/ratgeber/oss-anmeldung", label: "One-Stop-Shop: Anmeldung und Pflichten" },
     { to: "/ratgeber/lucid-verpackungsregister-anmelden", label: "LUCID: Verpackungsregister anmelden" },
