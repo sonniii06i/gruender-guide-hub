@@ -440,7 +440,11 @@ function FieldRenderer({ field, value, onChange }: FieldRendererProps) {
     return (
       <div className={span}>
         <label className="flex cursor-pointer items-start gap-3 rounded-xl border border-input p-3.5 transition-colors hover:border-foreground/25">
-          <Checkbox checked={value === true} onCheckedChange={(v) => onChange(v === true)} className="mt-0.5" />
+          {/* form: wie beim Select. Radix rendert das versteckte <input> der Checkbox im ersten
+              Render und entfernt es nach dem Mount, wenn kein <form> drumherum liegt
+              (isFormControl). Der Prerender hielt den Zustand danach fest -> React #418,
+              sobald eine Checkbox im ersten Schritt steht (zuerst /steuertermine-2027). */}
+          <Checkbox checked={value === true} onCheckedChange={(v) => onChange(v === true)} className="mt-0.5" form="freetool-wizard-ohne-formular" />
           <span className="text-sm text-foreground">{field.label}</span>
         </label>
         {field.help && <p className="mt-1.5 text-xs text-muted-foreground">{field.help}</p>}
