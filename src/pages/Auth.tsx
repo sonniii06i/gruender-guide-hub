@@ -500,6 +500,7 @@ const Auth = () => {
                       type="button"
                       role="radio"
                       aria-checked={active}
+                      data-cta={`auth-kauf-plan:${opt.id}`}
                       onClick={() => {
                         setKaufPlan(opt.id);
                         if (opt.id !== "trial") rememberCartVariant(opt.id);

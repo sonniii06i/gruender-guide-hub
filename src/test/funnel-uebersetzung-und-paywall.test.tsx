@@ -130,3 +130,17 @@ describe("Abo-Wand führt nicht im Kreis", () => {
     expect(screen.getByRole("link", { name: /Direkt Plan wählen/ }).getAttribute("data-cta")).toBe("paywall:plan-waehlen");
   });
 });
+
+describe("Nachzug Vorschlag 2 vom 27.11.", () => {
+  it("PDF-in-E-Rechnung zeigt Rückkehrern keinen Kasten „Nutzung aufgebraucht“ mehr (Tool ist frei)", async () => {
+    const { readFileSync } = await import("node:fs");
+    const quelle = readFileSync("src/pages/PdfInERechnung.tsx", "utf8");
+    expect(quelle).not.toMatch(/<TrialUpsell[^>]*variant="spent"/);
+  });
+
+  it("Plan-Optionen der Kaufansicht tragen einen Klicknamen", async () => {
+    const { readFileSync } = await import("node:fs");
+    const quelle = readFileSync("src/pages/Auth.tsx", "utf8");
+    expect(quelle).toContain("data-cta={`auth-kauf-plan:${opt.id}`}");
+  });
+});

@@ -13,7 +13,6 @@ import { HubNav } from "@/components/landing/HubNav";
 import { PageHeader } from "@/components/landing/PageHeader";
 import { PublicSection, FaqList } from "@/components/public/PublicBlocks";
 import { EmailGateDialog } from "@/components/freetools/EmailGateDialog";
-import { TrialUpsell } from "@/components/freetools/ToolTrial";
 import { breadcrumbSchema, faqSchema } from "@/lib/freetools/schema";
 import { isToolUnlockedLocally } from "@/lib/freetools/leads";
 import { useBrowserWert } from "@/lib/prerender";
@@ -362,8 +361,6 @@ export default function PdfInERechnung() {
 
           {/* Werkzeug */}
           <section id="umwandeln" aria-label="PDF umwandeln" className="space-y-6 scroll-mt-24">
-            {!subscriber && spent && !unlocked && <TrialUpsell tool={{ name: "PDF in E-Rechnung umwandeln" }} variant="spent" noun="Nutzung" />}
-
             <div className="space-y-3">
               <label
                 onDragOver={(e) => e.preventDefault()}
