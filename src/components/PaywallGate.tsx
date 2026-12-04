@@ -133,12 +133,14 @@ export const PaywallGate = ({ children, title = "Premium-Feature" }: { children:
             <div className="mt-6 grid gap-2 md:mt-auto md:pt-6">
               <StartAngebotButton />
               <Button asChild size="lg" variant="outline" className="press h-11 w-full gap-2 rounded-xl font-semibold">
-                <Link to="/checkout">
+                <Link to="/checkout" data-cta="paywall:plan-waehlen">
                   Direkt Plan wählen <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
+              {/* Funnel 04.12.2026: Hier stand „Zurück zur Übersicht“ → /dashboard. Das Dashboard liegt selbst
+                  hinter dieser Wand, ohne Abo führte der Knopf also im Kreis. Die Gratis-Tools gehen ohne Abo. */}
               <Button asChild size="lg" variant="ghost" className="h-11 w-full rounded-xl">
-                <Link to="/dashboard">Zurück zur Übersicht</Link>
+                <Link to="/gratis-tools" data-cta="paywall:gratis-tools">Kostenlose Tools öffnen</Link>
               </Button>
             </div>
           </div>

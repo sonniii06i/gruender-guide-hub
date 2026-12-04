@@ -1,6 +1,7 @@
 import { Component, ErrorInfo, ReactNode } from "react";
 import { useLocation } from "react-router-dom";
 import { einmalNeuLaden, istChunkFehler } from "@/lib/chunkReload";
+import { seiteIstUebersetzt } from "@/lib/uebersetzungSchutz";
 
 interface State {
   error: Error | null;
@@ -26,7 +27,13 @@ class ErrorBoundaryInner extends Component<{ children: ReactNode; resetKey: stri
 
   componentDidCatch(error: Error, info: ErrorInfo) {
     console.error("AppErrorBoundary:", error, info.componentStack);
-    if (istChunkFehler(error)) einmalNeuLaden();
+    const chunk = istChunkFehler(error);
+    // Fehlerseiten zählen (nur Art und Name), damit kaputte Wege im Funnel sichtbar werden.
+    const uebersetzt = seiteIstUebersetzt();
+    void import("@/utils/analytics")
+      .then((m) => m.trackFehler.appFehler(chunk ? "chunk" : "render", error?.name || "Error", uebersetzt))
+      .catch(() => {});
+    if (chunk) einmalNeuLaden();
   }
 
   render() {

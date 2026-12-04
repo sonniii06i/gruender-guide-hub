@@ -231,6 +231,15 @@ export const trackTraffic = {
     track("traffic", "interner_funnel_klick", { quelle: quelle.slice(0, 80), ziel: ziel.slice(0, 80) }),
 };
 
+// Funnel 04.12.2026: Abstürze waren unsichtbar (ein Kauf-Start mit Browser-Übersetzung lud
+// fünfmal neu, ohne dass es ein Ereignis gab). Nur Fehlerart und -name, keine Eingaben.
+export const trackFehler = {
+  appFehler: (art: "chunk" | "render", name: string, uebersetzt: boolean) =>
+    track("traffic", "app_fehler", { art, name: name.slice(0, 60), uebersetzt }),
+  uebersetzungSchutz: (art: string, sprache: string) =>
+    track("traffic", "uebersetzung_schutz", { art: art.slice(0, 20), sprache: sprache.slice(0, 12) }),
+};
+
 export const trackSignup = {
   started: (method?: string) => track("signup", "signup_started", { method }),
   ssoClicked: (provider: string) => track("signup", "sso_clicked", { provider }),

@@ -5,10 +5,17 @@ import "./index.css";
 import { captureAffiliateRef } from "./utils/affiliate";
 import { initIosApp } from "./lib/iosApp";
 import { ladeSupabase } from "./integrations/supabase/lazy";
+import { installiereUebersetzungSchutz } from "./lib/uebersetzungSchutz";
 
 // Affiliate-Reflink (?ref=CODE) & native iOS-App-Huelle frueh erfassen.
 captureAffiliateRef();
 initIosApp();
+// Browser-Übersetzung darf React nicht abstürzen lassen (Kasse, Registrierung, Onboarding; Funnel 04.12.2026).
+installiereUebersetzungSchutz((art) => {
+  void import("./utils/analytics").then((m) =>
+    m.trackFehler.uebersetzungSchutz(art, document.documentElement.lang || ""),
+  );
+});
 
 const rootEl = document.getElementById("root")!;
 const app = (
