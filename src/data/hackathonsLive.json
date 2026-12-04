@@ -1,45 +1,29 @@
 {
- "stand": "2026-12-03T03:55:11.434Z",
+ "stand": "2026-12-04T05:18:21.549Z",
  "quelle": {
   "ok": true,
-  "roh": 151,
-  "uebernommen": 19,
+  "roh": 155,
+  "uebernommen": 18,
   "verworfen": {
    "nur_einladung": 15,
-   "vor_ort_fern": 51,
-   "frist_vorbei": 3,
-   "preis_unter_5000_usd": 57,
+   "vor_ort_fern": 52,
+   "frist_vorbei": 8,
+   "preis_unter_5000_usd": 56,
    "kein_usd_betrag": 6,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-03T03:55:11.434Z"
+  "letzterErfolg": "2026-12-04T05:18:21.548Z"
  },
- "anzahl": 19,
+ "anzahl": 18,
  "eintraege": [
-  {
-   "id": "devpost-31667",
-   "titel": "Kiroween 2026",
-   "url": "https://kiroween.devpost.com/",
-   "ende": "2026-12-04",
-   "preisUsd": 100000,
-   "geldpreise": 15,
-   "anmeldungen": 22980,
-   "ort": "Online",
-   "veranstalter": "Kiro",
-   "themen": [
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "Open Ended"
-   ]
-  },
   {
    "id": "devpost-31973",
    "titel": "Deck the Pixels",
    "url": "https://deckthepixels.devpost.com/",
    "ende": "2026-12-07",
    "preisUsd": 25000,
-   "geldpreise": 6,
-   "anmeldungen": 3136,
+   "geldpreise": 1,
+   "anmeldungen": 3268,
    "ort": "Online",
    "veranstalter": "Google",
    "themen": [
@@ -55,7 +39,7 @@
    "ende": "2026-12-07",
    "preisUsd": 15000,
    "geldpreise": 1,
-   "anmeldungen": 342,
+   "anmeldungen": 425,
    "ort": "Online",
    "veranstalter": "Zyrelyx",
    "themen": [
@@ -70,8 +54,8 @@
    "url": "https://redditgameofday2026.devpost.com/",
    "ende": "2026-12-08",
    "preisUsd": 35000,
-   "geldpreise": 5,
-   "anmeldungen": 3907,
+   "geldpreise": 1,
+   "anmeldungen": 4116,
    "ort": "Online",
    "veranstalter": "reddit",
    "themen": [
@@ -86,7 +70,7 @@
    "ende": "2026-12-11",
    "preisUsd": 64000,
    "geldpreise": 16,
-   "anmeldungen": 673,
+   "anmeldungen": 694,
    "ort": "Online",
    "veranstalter": "AWS",
    "themen": [
@@ -102,7 +86,7 @@
    "ende": "2026-12-15",
    "preisUsd": 50000,
    "geldpreise": 14,
-   "anmeldungen": 3332,
+   "anmeldungen": 3532,
    "ort": "Online",
    "veranstalter": "QNX",
    "themen": [
@@ -118,7 +102,7 @@
    "ende": "2026-12-21",
    "preisUsd": 7800,
    "geldpreise": 5,
-   "anmeldungen": 1753,
+   "anmeldungen": 1819,
    "ort": "Online",
    "veranstalter": "Arbiter ",
    "themen": [
@@ -133,8 +117,8 @@
    "url": "https://codegeist2026.devpost.com/",
    "ende": "2026-12-22",
    "preisUsd": 120000,
-   "geldpreise": 1,
-   "anmeldungen": 7007,
+   "geldpreise": 7,
+   "anmeldungen": 7316,
    "ort": "Online",
    "veranstalter": "Atlassian",
    "themen": [
@@ -150,7 +134,7 @@
    "ende": "2026-12-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 75,
+   "anmeldungen": 90,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -166,7 +150,7 @@
    "ende": "2027-01-10",
    "preisUsd": 15560,
    "geldpreise": 8,
-   "anmeldungen": 192,
+   "anmeldungen": 195,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -181,8 +165,8 @@
    "url": "https://cognizant-agenticweb.devpost.com/",
    "ende": "2027-01-11",
    "preisUsd": 10000,
-   "geldpreise": 1,
-   "anmeldungen": 3025,
+   "geldpreise": 3,
+   "anmeldungen": 3192,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -198,7 +182,7 @@
    "ende": "2027-01-12",
    "preisUsd": 25000,
    "geldpreise": 1,
-   "anmeldungen": 1913,
+   "anmeldungen": 2070,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -214,7 +198,7 @@
    "ende": "2027-01-18",
    "preisUsd": 147105,
    "geldpreise": 15,
-   "anmeldungen": 1990,
+   "anmeldungen": 2079,
    "ort": "Online",
    "veranstalter": "Cosmo Hacks",
    "themen": [
@@ -230,7 +214,7 @@
    "ende": "2027-01-25",
    "preisUsd": 30000,
    "geldpreise": 5,
-   "anmeldungen": 459,
+   "anmeldungen": 700,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -244,9 +228,9 @@
    "titel": "Build with AI - PICO Space Program",
    "url": "https://pico-space-program.devpost.com/",
    "ende": "2027-02-01",
-   "preisUsd": 50000,
-   "geldpreise": 15,
-   "anmeldungen": 615,
+   "preisUsd": 51000,
+   "geldpreise": 19,
+   "anmeldungen": 661,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -262,7 +246,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 269,
+   "anmeldungen": 277,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -278,7 +262,7 @@
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 87,
+   "anmeldungen": 89,
    "ort": "Online",
    "veranstalter": "BASIS Independent Silicon Valley",
    "themen": [
@@ -294,7 +278,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 125,
+   "anmeldungen": 131,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -310,7 +294,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 68,
+   "anmeldungen": 79,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [
