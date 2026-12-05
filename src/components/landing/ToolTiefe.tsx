@@ -41,7 +41,7 @@ export const ToolTiefe = ({ t }: { t: ToolTiefeDaten }) => {
       </section>
 
       <section aria-labelledby="felder" className="scroll-mt-28">
-        <SectionHead eyebrow="Vordruck GewA 1" title={<span id="felder">{t.tabelle.titel}</span>} lead={t.tabelle.lead} />
+        <SectionHead eyebrow={t.eyebrows?.tabelle ?? "Vordruck GewA 1"} title={<span id="felder">{t.tabelle.titel}</span>} lead={t.tabelle.lead} />
         <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-card">
           <table className="w-full text-left text-[15px]">
             <caption className="sr-only">{t.tabelle.titel}, Stand {t.stand.text}</caption>
@@ -76,7 +76,7 @@ export const ToolTiefe = ({ t }: { t: ToolTiefeDaten }) => {
       </section>
 
       <section aria-labelledby="danach" className="scroll-mt-28">
-        <SectionHead eyebrow="Nach dem Amt" title={<span id="danach">{t.danach.titel}</span>} lead={t.danach.lead} />
+        <SectionHead eyebrow={t.eyebrows?.danach ?? "Nach dem Amt"} title={<span id="danach">{t.danach.titel}</span>} lead={t.danach.lead} />
         <ol className="space-y-3">
           {t.danach.punkte.map((p, i) => (
             <li key={p.titel} className="flex gap-4 rounded-2xl border border-border bg-card p-4 shadow-card md:p-5">

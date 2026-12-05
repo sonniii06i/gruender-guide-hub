@@ -814,6 +814,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
       { to: "/elster-zertifikat-beantragen", title: "ELSTER-Zertifikat-Guide", desc: "Zugang für den Fragebogen direkt einrichten." },
     ],
     tools: [
+      { slug: "gewerbe-check", title: "Brauche ich ein Gewerbe?", desc: "Privatverkauf, Reselling oder freier Beruf: sieben Fälle mit Paragraf." },
       { slug: "gewerbeanmeldung-wizard", title: "Gewerbeanmeldung-Wizard", desc: "GewA1 sauber vorbereiten." },
       { slug: "fse-wizard", title: "Fragebogen-Begleiter", desc: "ELSTER Zeile für Zeile ausfüllen." },
       { slug: "steuerkalender", title: "Steuerkalender", desc: "Keine Abgabefrist neben dem Hauptjob verpassen." },

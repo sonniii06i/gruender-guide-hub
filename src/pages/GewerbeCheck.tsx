@@ -260,7 +260,7 @@ const GewerbeCheck = () => {
             : `Bei einmaligen Aktivitäten mit kleinem Gewinn fehlt meist die Nachhaltigkeit, dann liegt kein Gewerbe vor. Die 410 € sind dabei keine Gewerbe-Grenze, sondern die Veranlagungsgrenze für Nebeneinkünfte von Arbeitnehmer:innen (§ 46 Abs. 2 Nr. 1 EStG). Aber Achtung: bei mehrmaliger Wiederholung wertet das FA das als 'nachhaltige Gewinnerzielungsabsicht' und du bist plötzlich gewerbe-/anmeldepflichtig.`,
         nextSteps: [
           { text: "Wichtige Schwellen: §22 EStG Sonstige Einkünfte unter 256 €/J steuerfrei · Ehrenamtspauschale 960 €/J · Übungsleiterpauschale 3.300 €/J" },
-          { text: "Bei wiederholtem Verkauf (Flohmarkt, eBay-Reseller): nach 3+ Wiederholungen pro Jahr droht 'Nachhaltigkeit' → Gewerbe-Pflicht. Im Zweifel beim FA anfragen." },
+          { text: "Kaufst du Ware ein, um sie wiederholt weiterzuverkaufen (Flohmarkt-Händler, eBay-Reseller), ist das nachhaltig und gewerblich (§ 15 Abs. 2 EStG). Eine feste Zahl an Verkäufen nennt das Gesetz nicht. Im Zweifel beim Finanzamt anfragen." },
           {
             text: "Falls trotzdem ESt-Erklärung nötig: Anlage 'Sonstige Einkünfte' §22 EStG (Freigrenze 256 €/J)",
             extern: "https://www.steuern.de/steuererklaerung-anlage-so",
