@@ -273,7 +273,7 @@ export const IP_BOX_REGIMES: IPBoxRegime[] = [
       "Utility Models",
       "Topographien Halbleiter",
       "Pflanzenzucht-Rechte",
-      "Software-Copyrights (in Ungarn registriert)",
+      "Urheberrechtlich geschützte Software (keine Registrierung nötig)",
     ],
     nexusRequirement:
       "Nexus-Ratio gemäß BEPS. Qualifying R&D Expenditure / Total Expenditure × IP Income. Eigene + an unverbundene Dritte outsourced R&D zählt.",
@@ -323,7 +323,7 @@ export const IP_BOX_REGIMES: IPBoxRegime[] = [
     qualifyingIncome: [
       "Patente + Patentanmeldungen",
       "Utility Models",
-      "Software-Copyrights (registriert beim Patent Office Polen)",
+      "Urheberrecht am Computerprogramm (keine Registrierung nötig)",
       "Pflanzenzucht-Rechte",
       "Topographien Halbleiter",
       "Orphan Drug Designations",
@@ -338,12 +338,12 @@ export const IP_BOX_REGIMES: IPBoxRegime[] = [
     ],
     rdDocumentation: [
       "Detail-R&D-Tracking pro IP-Asset (B+R-Records)",
-      "Software-Copyright-Registrierung beim Polish Patent Office (UPRP)",
+      "Nachweis der eigenen Entwicklung des Programms im Rahmen der B+R-Tätigkeit",
       "Hours-Tracking pro Software-Entwickler",
       "B+R-Tax-Relief parallel nutzen für extra Abzug",
     ],
     pros: [
-      "5 % effektiver Satz für Software (auch ohne Patent — registriertes Copyright reicht)",
+      "5 % effektiver Satz für Software (auch ohne Patent — Urheberrecht am Programm reicht)",
       "Software-Industry-Hub (DE-Nähe)",
       "Lower Setup-Kosten als CY/MT (~5.000-10.000 €)",
       "B+R-Steuer-Relief PARALLEL nutzbar (zusätzlich Abzug)",

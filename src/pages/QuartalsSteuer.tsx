@@ -309,7 +309,7 @@ const QuartalsSteuer = () => {
           </li>
           <li>
             <strong className="text-foreground">Anpassungs-Antrag:</strong> formloses Schreiben oder ELSTER-Formular, wenn dein Gewinn
-            deutlich abweicht. FA passt dann VZ an (rückwirkend ab Beginn des Wirtschaftsjahres).
+            deutlich abweicht. Das FA kann die VZ dann an die voraussichtliche Jahressteuer anpassen, noch bis 15 Monate nach Jahresende (§37 Abs. 3 EStG).
           </li>
           <li>
             <strong className="text-foreground">Solidaritätszuschlag-Freigrenze 2026:</strong> bis 20.350 € ESt (Single) kein Soli, darüber höchstens 11,9 % des Betrags über der Grenze, die vollen 5,5 % erst ab rund 37.840 € ESt

@@ -666,7 +666,7 @@ export const VISA_PROGRAMS: VisaProgram[] = [
     requirements: [
       "Individual Entrepreneur (IE) Registrierung Public Service Hall",
       "Small Business Status Antrag bei Revenue Service",
-      "Bis 500.000 GEL (~US$193k/€176k) Jahresumsatz: 1% Tax",
+      "Bis 500.000 GEL (~US$193k/€179k) Jahresumsatz: 1% Tax",
       "Umsatz über 500.000 GEL: 3 % ab dem Monat der Überschreitung bis Jahresende; Status entfällt nach zwei aufeinanderfolgenden Jahren über 500.000 GEL",
     ],
     forDeFounder: "★ Berühmt durch Crypto/Nomad-Bubble. ACHTUNG: Der 1-%-Status regelt nur die georgische Steuer. Für GE-Tax-Residency ist ein Aufenthalt von 183 Tagen nötig, sonst greift weiter der DE-Steuer-Wohnsitz.",

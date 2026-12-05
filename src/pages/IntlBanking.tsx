@@ -134,12 +134,12 @@ const BANKS: Bank[] = [
     monthlyFee: "$0 (Plus $35 / Pro $350)",
     setupFee: "$0",
     nonResident: "ja",
-    bestFor: "US-LLC mit Stripe-Operations · Treasury-Yield bis 4,31 % netto (erst ab 20 Mio. $ Einlagen; Treasury nur ab 250.000 $ Guthaben, bei Sitz in DE oder einem der übrigen 11 Treasury-Länder und nicht für LLCs, die wie Einzelunternehmen besteuert werden) · DE-Founder mit Wyoming/Delaware-LLC",
+    bestFor: "US-LLC mit Stripe-Operations · Treasury-Yield bis 4,36 % netto (erst ab 20 Mio. $ Einlagen; Treasury nur ab 250.000 $ Guthaben, bei Sitz in DE oder einem der übrigen 11 Treasury-Länder und nicht für LLCs, die wie Einzelunternehmen besteuert werden) · DE-Founder mit Wyoming/Delaware-LLC",
     pros: [
       "**$0 Setup + Monthly Standard-Plan**, wirklich kostenlos",
       "Akzeptiert Gründer aus den meisten Ländern (außer Mercurys Sperrliste nach Wohnsitzland), bestehende oder geplante US-Geschäftstätigkeit nötig",
       "Sehr saubere App + Web-UI, API + Stripe-Integration",
-      "Mercury Treasury: **bis 4,31 % netto** Yield laut Mercury (erst ab 20 Mio. $ Einlagen; 250k bis 2 Mio. $: 3,35 bis 3,94 % je nach Anlage), Mindestguthaben 250.000 $ (laut mercury.com/treasury, Renditen Stand 20.11.2026; variabel, folgt dem US-Leitzins)",
+      "Mercury Treasury: **bis 4,36 % netto** Yield laut Mercury (erst ab 20 Mio. $ Einlagen; 250k bis 2 Mio. $: 3,40 bis 4,00 % je nach Anlage), Mindestguthaben 250.000 $ (laut mercury.com/treasury, Renditen Stand 27.11.2026; variabel, folgt dem US-Leitzins)",
       "Wires + ACH inkl., FDIC bis $5M via Sweep zu Partner-Banks",
       "Mercury Bank N.A.: vorläufige bedingte OCC-Zusage April 2026; bis zur finalen Zulassung weiter Partnerbanken",
     ],
@@ -264,7 +264,7 @@ const BANKS: Bank[] = [
       "Kreditkarte (kein Cash-Vorab nötig), gut für Werbe-Spend",
       "Cashback + Reward-Punkte für Tech-Vendor-Spending (AWS, GCP)",
       "Beste Expense-Management-Tools im US-Banking",
-      "Treasury-Yield 3,64 % bis 3,99 % (3,99 % erst ab 20 Mio. $; variabel, laut brex.com, Stand 26.11.2026)",
+      "Treasury-Yield 3,68 % bis 4,03 % (4,03 % erst ab 20 Mio. $; variabel, laut brex.com, Stand 05.12.2026)",
     ],
     cons: [
       "**Solo-Founder + Bootstrap typisch ABGELEHNT** seit Juni 2022 (Mass-Closure 'tens of thousands' SMBs)",

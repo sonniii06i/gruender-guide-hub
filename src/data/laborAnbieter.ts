@@ -1470,7 +1470,7 @@ export const AVOID_LIST: { name: string; warnung: string }[] = [
   },
   {
     name: "Dermatest-Siegel als Wirksamkeits-Beweis",
-    warnung: "Öko-Test bewertet das Siegel-System kritisch. Dermatest belegt Verträglichkeit (Patch-Test), NICHT Wirksamkeit. 'Sehr gut bei Dermatest' sagt nichts über Anti-Aging-Effekt, für Effekt-Claims SGS proderm nötig.",
+    warnung: "Öko-Test bewertet das Siegel-System kritisch. Dermatest belegt Verträglichkeit (Patch-Test), NICHT Wirksamkeit. 'Sehr gut bei Dermatest' sagt nichts über Anti-Aging-Effekt, für Effekt-Claims braucht es eine eigene Wirksamkeitsstudie (bietet z. B. Dermatest selbst an, mind. 20 Probanden und 4 Wochen, ebenso SGS proderm).",
   },
   {
     name: "TÜV-Marken-Verwechslung (SÜD vs Rheinland vs Nord vs Austria)",
