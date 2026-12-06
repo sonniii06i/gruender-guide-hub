@@ -1,20 +1,20 @@
 {
- "stand": "2026-12-05T13:26:28.371Z",
+ "stand": "2026-12-06T13:35:53.018Z",
  "quelle": {
   "ok": true,
-  "roh": 160,
-  "uebernommen": 19,
+  "roh": 157,
+  "uebernommen": 20,
   "verworfen": {
-   "nur_einladung": 15,
-   "vor_ort_fern": 56,
-   "frist_vorbei": 4,
-   "preis_unter_5000_usd": 60,
+   "nur_einladung": 13,
+   "vor_ort_fern": 51,
+   "frist_vorbei": 5,
+   "preis_unter_5000_usd": 62,
    "kein_usd_betrag": 6,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-05T13:26:28.370Z"
+  "letzterErfolg": "2026-12-06T13:35:53.017Z"
  },
- "anzahl": 19,
+ "anzahl": 20,
  "eintraege": [
   {
    "id": "devpost-31973",
@@ -23,7 +23,7 @@
    "ende": "2026-12-07",
    "preisUsd": 25000,
    "geldpreise": 6,
-   "anmeldungen": 3448,
+   "anmeldungen": 3613,
    "ort": "Online",
    "veranstalter": "Google",
    "themen": [
@@ -33,29 +33,13 @@
    ]
   },
   {
-   "id": "devpost-32231",
-   "titel": "Zyrelyx Global AI Hackathon",
-   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-   "ende": "2026-12-07",
-   "preisUsd": 15000,
-   "geldpreise": 1,
-   "anmeldungen": 498,
-   "ort": "Online",
-   "veranstalter": "Zyrelyx",
-   "themen": [
-    "Machine Learning/AI",
-    "Open Ended",
-    "Web"
-   ]
-  },
-  {
    "id": "devpost-31644",
    "titel": "Reddit’s Game of the Day Hackathon",
    "url": "https://redditgameofday2026.devpost.com/",
    "ende": "2026-12-08",
    "preisUsd": 35000,
-   "geldpreise": 1,
-   "anmeldungen": 4362,
+   "geldpreise": 5,
+   "anmeldungen": 4548,
    "ort": "Online",
    "veranstalter": "reddit",
    "themen": [
@@ -70,7 +54,7 @@
    "ende": "2026-12-11",
    "preisUsd": 64000,
    "geldpreise": 16,
-   "anmeldungen": 716,
+   "anmeldungen": 725,
    "ort": "Online",
    "veranstalter": "AWS",
    "themen": [
@@ -86,7 +70,7 @@
    "ende": "2026-12-15",
    "preisUsd": 50000,
    "geldpreise": 14,
-   "anmeldungen": 3767,
+   "anmeldungen": 3889,
    "ort": "Online",
    "veranstalter": "QNX",
    "themen": [
@@ -101,8 +85,8 @@
    "url": "https://arbiter-hacks-v1.devpost.com/",
    "ende": "2026-12-21",
    "preisUsd": 7800,
-   "geldpreise": 1,
-   "anmeldungen": 1861,
+   "geldpreise": 5,
+   "anmeldungen": 1902,
    "ort": "Online",
    "veranstalter": "Arbiter ",
    "themen": [
@@ -117,8 +101,8 @@
    "url": "https://codegeist2026.devpost.com/",
    "ende": "2026-12-22",
    "preisUsd": 120000,
-   "geldpreise": 1,
-   "anmeldungen": 7685,
+   "geldpreise": 7,
+   "anmeldungen": 7971,
    "ort": "Online",
    "veranstalter": "Atlassian",
    "themen": [
@@ -134,7 +118,7 @@
    "ende": "2026-12-27",
    "preisUsd": 11808,
    "geldpreise": 3,
-   "anmeldungen": 50,
+   "anmeldungen": 95,
    "ort": "Online",
    "veranstalter": "ForgeHacks",
    "themen": [
@@ -144,13 +128,29 @@
    ]
   },
   {
+   "id": "devpost-32231",
+   "titel": "Zyrelyx Global AI Hackathon",
+   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+   "ende": "2026-12-31",
+   "preisUsd": 15000,
+   "geldpreise": 1,
+   "anmeldungen": 550,
+   "ort": "Online",
+   "veranstalter": "Zyrelyx",
+   "themen": [
+    "Machine Learning/AI",
+    "Open Ended",
+    "Web"
+   ]
+  },
+  {
    "id": "devpost-32230",
    "titel": "HackTheFashion Global'26",
    "url": "https://hackthefashion-global-26.devpost.com/",
    "ende": "2026-12-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 107,
+   "anmeldungen": 120,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -160,13 +160,29 @@
    ]
   },
   {
+   "id": "devpost-32062",
+   "titel": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+   "url": "https://codethecure-winter-hackathon.devpost.com/",
+   "ende": "2027-01-06",
+   "preisUsd": 358620,
+   "geldpreise": 10,
+   "anmeldungen": 26,
+   "ort": "Online",
+   "veranstalter": "CodeTheCure",
+   "themen": [
+    "Education",
+    "Health",
+    "Beginner Friendly"
+   ]
+  },
+  {
    "id": "devpost-31222",
    "titel": "checkpoint 1 — games for good",
    "url": "https://checkpoint-1.devpost.com/",
    "ende": "2027-01-10",
    "preisUsd": 15560,
    "geldpreise": 8,
-   "anmeldungen": 205,
+   "anmeldungen": 211,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -182,7 +198,7 @@
    "ende": "2027-01-11",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 3446,
+   "anmeldungen": 3823,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -197,8 +213,8 @@
    "url": "https://cloud9.devpost.com/",
    "ende": "2027-01-12",
    "preisUsd": 25000,
-   "geldpreise": 1,
-   "anmeldungen": 2190,
+   "geldpreise": 7,
+   "anmeldungen": 2299,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -214,7 +230,7 @@
    "ende": "2027-01-18",
    "preisUsd": 147105,
    "geldpreise": 15,
-   "anmeldungen": 2197,
+   "anmeldungen": 2274,
    "ort": "Online",
    "veranstalter": "Cosmo Hacks",
    "themen": [
@@ -230,7 +246,7 @@
    "ende": "2027-01-25",
    "preisUsd": 30000,
    "geldpreise": 5,
-   "anmeldungen": 1111,
+   "anmeldungen": 1511,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -246,7 +262,7 @@
    "ende": "2027-02-01",
    "preisUsd": 51000,
    "geldpreise": 19,
-   "anmeldungen": 698,
+   "anmeldungen": 732,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -262,7 +278,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 279,
+   "anmeldungen": 282,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -278,7 +294,7 @@
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 96,
+   "anmeldungen": 97,
    "ort": "Online",
    "veranstalter": "AI for Human Impact",
    "themen": [
@@ -294,7 +310,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 135,
+   "anmeldungen": 139,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -310,7 +326,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 88,
+   "anmeldungen": 99,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [

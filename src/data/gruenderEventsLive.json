@@ -1,58 +1,58 @@
 {
- "stand": "2026-12-05T13:25:24.073Z",
+ "stand": "2026-12-06T13:35:03.890Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 245,
+   "roh": 239,
    "verworfen": {
-    "kommerzielle Online-Serie": 119
+    "kommerzielle Online-Serie": 117
    },
-   "letzterErfolg": "2026-12-05T13:24:29.029Z"
+   "letzterErfolg": "2026-12-06T13:34:12.928Z"
   },
   "luma": {
    "ok": true,
-   "roh": 641,
+   "roh": 612,
    "verworfen": {
-    "nicht in Deutschland": 171,
-    "kein Gründer-/Tech-Bezug": 236
+    "nicht in Deutschland": 166,
+    "kein Gründer-/Tech-Bezug": 216
    },
-   "letzterErfolg": "2026-12-05T13:24:35.393Z"
+   "letzterErfolg": "2026-12-06T13:34:19.717Z"
   },
   "meetup": {
    "ok": true,
    "roh": 39,
    "verworfen": {},
-   "letzterErfolg": "2026-12-05T13:24:45.029Z"
+   "letzterErfolg": "2026-12-06T13:34:28.529Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 23,
    "verworfen": {},
-   "letzterErfolg": "2026-12-05T13:24:45.915Z"
+   "letzterErfolg": "2026-12-06T13:34:28.953Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 654,
+   "roh": 594,
    "verworfen": {},
-   "letzterErfolg": "2026-12-05T13:24:51.366Z"
+   "letzterErfolg": "2026-12-06T13:34:34.399Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-05T13:24:55.921Z"
+   "letzterErfolg": "2026-12-06T13:34:38.397Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 22,
    "verworfen": {},
-   "letzterErfolg": "2026-12-05T13:24:58.024Z"
+   "letzterErfolg": "2026-12-06T13:34:39.973Z"
   },
   "startupcity-hamburg": {
    "ok": true,
-   "roh": 27,
+   "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-05T13:24:58.953Z"
+   "letzterErfolg": "2026-12-06T13:34:40.713Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,49 +60,49 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-05T13:25:00.083Z"
+   "letzterErfolg": "2026-12-06T13:34:41.344Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 30,
    "verworfen": {},
-   "letzterErfolg": "2026-12-05T13:25:05.930Z"
+   "letzterErfolg": "2026-12-06T13:34:45.433Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 56,
    "verworfen": {},
-   "letzterErfolg": "2026-12-05T13:25:08.127Z"
+   "letzterErfolg": "2026-12-06T13:34:47.267Z"
   },
   "dev-events": {
    "ok": true,
    "roh": 96,
    "verworfen": {
-    "kein Gründer-/Tech-Bezug": 84
+    "kein Gründer-/Tech-Bezug": 83
    },
-   "letzterErfolg": "2026-12-05T13:25:11.809Z"
+   "letzterErfolg": "2026-12-06T13:34:49.982Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 57,
    "verworfen": {},
-   "letzterErfolg": "2026-12-05T13:25:24.061Z"
+   "letzterErfolg": "2026-12-06T13:35:03.880Z"
   }
  },
  "verworfen": {
   "mehr als 9 Monate voraus": 17,
-  "vorbei": 50,
-  "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 124,
+  "vorbei": 52,
+  "Dauerangebot (ohne Termin geführt)": 8,
+  "Serientermin zusammengefasst": 121,
   "Dublette über Quellen": 6
  },
  "regionKorrektur": {
   "umbenannt": 11,
   "unbekannt": 0,
   "ueberStadt": 9,
-  "blieb_bund": 20
+  "blieb_bund": 19
  },
- "anzahl": 362,
+ "anzahl": 359,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -116,20 +116,6 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/beratung-der-ibsh-foerderlotsen-zu-gruendungsfoerderung-und-finanzierung-in-schleswig-holstein/",
    "kurz": "Veranstaltung von IB.SH (Investitionsbank Schleswig-Holstein) – online.",
    "rhythmus": "laufendes Angebot bis 31. Dezember 2031",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "gruendungswoche-79s2ed",
-   "quelle": "gruendungswoche",
-   "name": "Kostenfreie Erstberatung (DE/EN): Arbeitslos Gründen. Kostenfreies Gründercoaching mit AVGS",
-   "veranstalter": "Thomas Liller",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/kostenfreie-erstberatung-de/en-arbeitslos-gruenden-kostenfreies-gruendercoaching-mit-avgs/",
-   "kurz": "Veranstaltung von Thomas Liller – online.",
-   "rhythmus": "laufendes Angebot bis 31. Dezember 2026",
    "entdeckt": "2026-10-07"
   },
   {
@@ -231,22 +217,6 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "gruendungswoche-lh61rw",
-   "quelle": "gruendungswoche",
-   "name": "✨ KI-Business-Starter-Challenge: In 5 Tagen vom Herzensthema zum eigenen Angebot",
-   "veranstalter": "Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-01",
-   "datumBis": "2026-12-05",
-   "weitereTermine": 9,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ki-business-starter-challenge-in-5-tagen-vom-herzensthema-zum-eigenen-angebot/",
-   "kurz": "Veranstaltung von Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com – online.",
-   "entdeckt": "2026-12-01"
-  },
-  {
    "slug": "hackathonhub-6o93zd",
    "quelle": "hackathonhub",
    "name": "KA:IGNITE 2026 Hardware Hackathon",
@@ -261,123 +231,6 @@
    "url": "https://hackathonhub.eu/events/ka-ignite-2026-hardware-hackathon-karlsruhe-2026",
    "kurz": "KA:IGNITE is a three-day hardware hackathon hosted at the KIT nova makerspace in Karlsruhe. Participating teams build physical prototypes such as sensors, circuits, enclosures, or mechanical mechanisms using 3D printers ",
    "entdeckt": "2026-11-23"
-  },
-  {
-   "slug": "gruendungswoche-3a3m35",
-   "quelle": "gruendungswoche",
-   "name": "Self-Leadership Masterclass: Werde RADIKAL DU!",
-   "veranstalter": "Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-05",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/self-leadership-masterclass-werde-radikal-du/",
-   "kurz": "Veranstaltung von Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com – online.",
-   "entdeckt": "2026-10-17"
-  },
-  {
-   "slug": "gruendungswoche-ky4bqz",
-   "quelle": "gruendungswoche",
-   "name": "Gründungs-Bootcamp: Ihre Marschroute in 60 Minuten – online + persönlicher 1:1-Termin",
-   "veranstalter": "Weiss Consulting Managementberatung & Executive Coaching",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-05",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendungs-bootcamp-ihre-marschroute-in-60-minuten-online-persoenlicher-11-termin/",
-   "kurz": "Veranstaltung von Weiss Consulting Managementberatung & Executive Coaching – online.",
-   "entdeckt": "2026-11-16"
-  },
-  {
-   "slug": "luma-14906j",
-   "quelle": "luma",
-   "name": "FFI Founders Compass Frankfurt",
-   "veranstalter": "Future Founders Initiative",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Frankfurt am Main",
-   "region": "HE",
-   "datum": "2026-12-05",
-   "kostenlos": true,
-   "url": "https://luma.com/v9exx1sw",
-   "kurz": "Event in Frankfurt am Main, gelistet auf Luma (Future Founders Initiative).",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "slug": "luma-1ahqj6v",
-   "quelle": "luma",
-   "name": "AI HACKATHON | START Stuttgart",
-   "veranstalter": "START Stuttgart",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Leinfelden-Echterdingen",
-   "region": "BW",
-   "datum": "2026-12-05",
-   "kostenlos": true,
-   "url": "https://luma.com/967wq8tp",
-   "kurz": "Event in Leinfelden-Echterdingen, gelistet auf Luma.",
-   "weitereTermine": 1,
-   "entdeckt": "2026-10-31"
-  },
-  {
-   "slug": "hackathonhub-126o3gn",
-   "quelle": "hackathonhub",
-   "name": "XDesign Hackathon Edition 2",
-   "veranstalter": "CODE Events / XDesign Club",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-05",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/xdesign-hackathon-edition-2-berlin-2026",
-   "kurz": "The XDesign Hackathon returns for its second edition at CODE University in Berlin. The one-day event brings together design and technology in collaboration with various tech partners. Participants can expect partner pres",
-   "entdeckt": "2026-10-24"
-  },
-  {
-   "slug": "gdg-9awtlu",
-   "quelle": "gdg",
-   "name": "DevFest Ahlen 2026 - ONLINE",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2026-12-05",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-devfest-ahlen-2026-online-1/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-04"
-  },
-  {
-   "slug": "gdg-bssj36",
-   "quelle": "gdg",
-   "name": "DevFest Munich 2026 - Munich Innovates: AI, Cloud & Beyond",
-   "veranstalter": "GDG Munich",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2026-12-05",
-   "url": "https://gdg.community.dev/events/details/google-gdg-munich-presents-devfest-munich-2026-munich-innovates-ai-cloud-amp-beyond/",
-   "kurz": "Event in München – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-11"
-  },
-  {
-   "slug": "startupcity-hamburg-tz84qf",
-   "quelle": "startupcity-hamburg",
-   "name": "Founders Running Club Hamburg",
-   "veranstalter": "Startup City Hamburg",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-05",
-   "url": "https://startupcity.hamburg/news-events/events/founders-running-club-hamburg-5-12-26",
-   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
-   "weitereTermine": 2,
-   "entdeckt": "2026-10-11"
   },
   {
    "slug": "gruendungswoche-1nd9zew",
@@ -407,6 +260,22 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendersprechtag-5/",
    "kurz": "Veranstaltung von Landratsamt Fürstenfeldbruck in Fürstenfeldbruck.",
    "entdeckt": "2026-10-14"
+  },
+  {
+   "slug": "gruendungswoche-lh61rw",
+   "quelle": "gruendungswoche",
+   "name": "✨ KI-Business-Starter-Challenge: In 5 Tagen vom Herzensthema zum eigenen Angebot",
+   "veranstalter": "Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-07",
+   "datumBis": "2026-12-11",
+   "weitereTermine": 8,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ki-business-starter-challenge-in-5-tagen-vom-herzensthema-zum-eigenen-angebot/",
+   "kurz": "Veranstaltung von Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com – online.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "luma-ufbsew",
@@ -1073,6 +942,21 @@
    "entdeckt": "2026-10-14"
   },
   {
+   "slug": "luma-jfb9mx",
+   "quelle": "luma",
+   "name": "Munich | Claude Code Build Day",
+   "veranstalter": "Claude Community Events",
+   "art": "build",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-09",
+   "kostenlos": true,
+   "url": "https://luma.com/claude-sl4m",
+   "kurz": "Event in München, gelistet auf Luma (Claude Community Events).",
+   "entdeckt": "2026-12-06"
+  },
+  {
    "slug": "luma-sdv3yc",
    "quelle": "luma",
    "name": "Munich | Claude for Sales Teams, with Anthropic’s GTM Specialists",
@@ -1176,6 +1060,21 @@
    "url": "https://luma.com/qsev3dz9",
    "kurz": "Event in Berlin, gelistet auf Luma (Software Mansion events).",
    "entdeckt": "2026-11-29"
+  },
+  {
+   "slug": "luma-18im8et",
+   "quelle": "luma",
+   "name": "Young VC Drinks Christmas Ed. 🎄",
+   "veranstalter": "Elisabeth Ziv",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-09",
+   "kostenlos": true,
+   "url": "https://luma.com/10eures9",
+   "kurz": "Event in Berlin, gelistet auf Luma.",
+   "entdeckt": "2026-12-06"
   },
   {
    "slug": "luma-8dbyum",
@@ -1874,6 +1773,21 @@
    "entdeckt": "2026-10-10"
   },
   {
+   "slug": "luma-111s153",
+   "quelle": "luma",
+   "name": "build fridays kiel - work on your startup alongside others (bring laptop)",
+   "veranstalter": "Daniel Banck",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Kiel",
+   "region": "SH",
+   "datum": "2026-12-11",
+   "kostenlos": true,
+   "url": "https://luma.com/gcg58539",
+   "kurz": "Event in Kiel, gelistet auf Luma.",
+   "entdeckt": "2026-12-06"
+  },
+  {
    "slug": "luma-sgyoh7",
    "quelle": "luma",
    "name": "LOCAL HACK | Copernicus Berlin x AMD",
@@ -1887,6 +1801,21 @@
    "url": "https://luma.com/5lklw2of",
    "kurz": "Event in Berlin, gelistet auf Luma (CoB Hackathons).",
    "entdeckt": "2026-11-16"
+  },
+  {
+   "slug": "luma-1o8ndu",
+   "quelle": "luma",
+   "name": "Women Who Build | Give(a)Go x Lovable",
+   "veranstalter": "Give(a)Go",
+   "art": "build",
+   "format": "vor-ort",
+   "ort": "Heilbronn",
+   "region": "BW",
+   "datum": "2026-12-11",
+   "kostenlos": true,
+   "url": "https://luma.com/uqnwcyzq",
+   "kurz": "Event in Heilbronn, gelistet auf Luma (Give(a)Go).",
+   "entdeckt": "2026-12-06"
   },
   {
    "slug": "luma-1oollb8",
@@ -2170,6 +2099,21 @@
    "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-devfest-ahlen-2026-the-ai-agentic-era/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-04"
+  },
+  {
+   "slug": "startupcity-hamburg-tz84qf",
+   "quelle": "startupcity-hamburg",
+   "name": "Founders Running Club Hamburg",
+   "veranstalter": "Startup City Hamburg",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2026-12-12",
+   "url": "https://startupcity.hamburg/news-events/events/founders-running-club-hamburg-12-12-26",
+   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
+   "weitereTermine": 1,
+   "entdeckt": "2026-10-11"
   },
   {
    "slug": "luma-1eds1d3",
@@ -4565,6 +4509,20 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/einnahmen-ueberschuss-rechnung-euer/",
    "kurz": "Gründungsangebot von IHK Siegen in Siegen.",
    "entdeckt": "2026-12-01"
+  },
+  {
+   "slug": "dev-events-qybgmb",
+   "quelle": "dev-events",
+   "name": "Product Build Day Pro // Munich - Deciding fast is a skill",
+   "veranstalter": "dev.events",
+   "art": "build",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-03-09",
+   "url": "https://dev.events/conferences/product-build-day-pro-munich-deciding-fast-is-a-skill-jewqo50s",
+   "kurz": "Event in München – gelistet bei dev.events.",
+   "entdeckt": "2026-12-06"
   },
   {
    "slug": "meetup-7klkvw",
