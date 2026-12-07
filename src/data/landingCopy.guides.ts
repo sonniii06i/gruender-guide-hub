@@ -172,45 +172,45 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "dsgvo-shop": {
     "seoTitle": "DSGVO, AGB & Impressum für Online-Shops 2026",
-    "seoDescription": "Sauber geprüfter Online-Shop: Impressum, Datenschutz, AGB, Widerruf, Cookie-Banner & AVV. Alle Pflicht-Texte in 1-2 Wochen, bevor der erste Kunde kauft.",
-    "lead": "Dieser Guide bringt dich Schritt für Schritt zu allen Pflicht-Rechtstexten für deinen Online-Shop, Impressum, Datenschutzerklärung, AGB, Widerrufsbelehrung, Cookie-Consent-Banner und AVVs mit allen Daten-Verarbeitern. Für Shop-Betreiber, die sauber geprüft starten wollen.",
-    "urgency": "Im deutschen E-Commerce wird abgemahnt, bevor du den ersten Umsatz siehst, ein fehlendes Impressum, eine lückenhafte Datenschutzerklärung oder ein nicht DSGVO-konformer Cookie-Banner reichen. Eine einzige Abmahnung kostet schnell mehrere hundert bis tausend Euro plus Unterlassungserklärung, und ohne AVVs verstößt du bei jedem Tool gegen die DSGVO. Setz die Pflicht-Texte Schritt für Schritt mit GründerX auf, vollständig und sauber geprüft, bevor der erste Kunde kauft.",
+    "seoDescription": "Pflichttexte für deinen Online-Shop: Impressum, Datenschutz, AGB, Widerruf mit Widerrufsbutton, Cookie-Banner, AV-Verträge und Barrierefreiheit Schritt für Schritt.",
+    "lead": "Dieser Guide bringt dich Schritt für Schritt zu allen Pflichttexten für deinen Online-Shop: Impressum, Datenschutzerklärung, AGB, Widerrufsbelehrung mit dem seit Juni 2026 vorgeschriebenen Widerrufsbutton, Cookie-Einwilligung und AV-Verträge. Für Shop-Betreiber, die vor dem ersten Verkauf sauber aufgestellt sein wollen.",
+    "urgency": "Fehlende oder veraltete Pflichtangaben sind Wettbewerbsverstöße, die Mitbewerber und Verbände abmahnen können. 2025 und 2026 hat sich einiges geändert: Die EU-OS-Plattform ist abgeschaltet, seit 19.06.2026 brauchen Shops einen Widerrufsbutton, und seit 28.06.2025 gilt für viele Shops das Barrierefreiheitsgesetz. Wer Texte vor Jahren kopiert hat, hat heute oft Lücken. Mit GründerX prüfst du Punkt für Punkt, was dein Shop braucht und wer es dir abnehmen kann.",
     "outcomes": [
-      "Vollständiges, korrektes Impressum nach §5 DDG (vormals §5 TMG)",
-      "Auf deine Tools zugeschnittene Datenschutzerklärung",
-      "AGB und saubere Widerrufsbelehrung mit Muster-Formular",
-      "DSGVO-konformer Cookie-Consent-Banner mit Opt-in",
-      "Abgeschlossene AVVs mit allen Auftragsverarbeitern"
+      "Vollständiges Impressum nach § 5 DDG ohne veralteten OS-Link",
+      "Datenschutzerklärung, die zu deinen tatsächlich eingebundenen Tools passt",
+      "AGB und Widerrufsbelehrung nach gesetzlichem Muster, inklusive Widerrufsbutton",
+      "Cookie-Banner, das Tracking erst nach Einwilligung lädt",
+      "AV-Verträge mit allen Dienstleistern und Klarheit zu Datenschutzbeauftragtem und Barrierefreiheit"
     ],
-    "disclaimer": "Dieser Guide ist strukturierte Orientierung, keine Rechtsberatung, Pflichtangaben und DSGVO-Anforderungen für Online-Shops können sich ändern."
+    "disclaimer": "Dieser Guide ist strukturierte Orientierung, keine Rechtsberatung. Pflichtangaben und Datenschutzanforderungen für Online-Shops ändern sich regelmäßig; Stand der Angaben ist Dezember 2026."
   },
   "gpsr-compliance": {
-    "seoTitle": "GPSR-Compliance 2026, Pflichten, Kosten & Anleitung",
-    "seoDescription": "GPSR (EU 2023/988) richtig umsetzen: EU-Responsible-Person, Risk-Assessment, Technical Doc & konforme Listings. In 2-4 Wochen sauber aufgesetzt verkaufen.",
-    "lead": "Dieser Guide zeigt dir Schritt für Schritt, wie du deinen EU-Vertrieb GPSR-konform aufstellst, für Online-Händler, Hersteller und Importeure, die Produkte im EU-Markt verkaufen.",
-    "urgency": "Die GPSR gilt verbindlich seit dem 13.12.2024 für jedes Produkt im EU-Markt. Fehlt eine EU-Responsible-Person oder das Risk-Assessment, drohen Listing-Sperren bei Amazon und Co., Bußgelder und im Ernstfall der Verkaufsstopp. Wer das jetzt aufschiebt, riskiert eingefrorene Umsätze mitten im laufenden Geschäft. Bring deine Compliance Schritt für Schritt mit GründerX sauber auf den Stand.",
+    "seoTitle": "GPSR-Compliance 2026: Pflichten, Kosten & Anleitung",
+    "seoDescription": "GPSR (EU 2023/988) umsetzen: verantwortlicher Wirtschaftsakteur, Risikoanalyse, technische Unterlagen, Rückrufweg und Pflichtangaben in Online-Angeboten.",
+    "lead": "Dieser Guide zeigt dir Schritt für Schritt, wie du deinen Verkauf in der EU an die Produktsicherheitsverordnung GPSR anpasst. Für Online-Händler, Eigenmarken und Importeure, die über den eigenen Shop oder Marktplätze an Verbraucher verkaufen.",
+    "urgency": "Die GPSR gilt seit dem 13.12.2024. Fehlen Herstellerangaben oder Sicherheitshinweise im Angebot, entfernen Marktplätze das Listing, Mitbewerber können abmahnen, und das Produktsicherheitsgesetz sieht Bußgelder bis 100.000 € vor. Viele ältere Listings sind noch nicht nachgepflegt. Mit GründerX gehst du Rolle, Unterlagen, Meldeweg und Listings der Reihe nach durch.",
     "outcomes": [
-      "Eine benannte EU-Responsible-Person für deine Produkte (relevant für Non-EU-Seller)",
-      "Ein dokumentiertes Risk-Assessment je Produkt",
-      "Vollständige Technical Documentation als Nachweis",
-      "Ein funktionierendes Recall- und Beschwerde-System",
-      "Marketplace-konforme Listings mit allen Pflichtangaben"
+      "Klarheit, wer für deine Produkte der verantwortliche Wirtschaftsakteur in der EU ist",
+      "Eine dokumentierte Risikoanalyse je Produkt",
+      "Technische Unterlagen, die du zehn Jahre aufbewahrst",
+      "Ein vorbereiteter Melde- und Rückrufweg über das Safety Business Gateway",
+      "Online-Angebote mit allen Pflichtangaben nach Art. 19 GPSR"
     ],
-    "disclaimer": "Dieser Guide bietet praktische Orientierung und ersetzt keine Rechtsberatung, die konkreten Anforderungen können je nach Produkt und Marktplatz variieren und sich ändern."
+    "disclaimer": "Dieser Guide bietet praktische Orientierung und ersetzt keine Rechtsberatung. Die Anforderungen hängen von Produkt, Rolle und Marktplatz ab und können sich ändern; Stand Dezember 2026."
   },
   "oss-anmeldung": {
-    "seoTitle": "OSS-Anmeldung beim BZSt, Anleitung & Kosten 2026",
-    "seoDescription": "One-Stop-Shop richtig anmelden: eine USt-Meldung in DE statt 27 USt-IDs. Freiwillig, relevant ab 10.000 € EU-Fernverkäufen. In 2-4 Wochen sauber registriert.",
-    "lead": "Dieser Guide führt dich durch die OSS-Registrierung beim BZSt und die quartalsweise Meldung, für E-Commerce-Händler mit grenzüberschreitenden B2C-Verkäufen in der EU.",
-    "urgency": "Sobald deine EU-weiten B2C-Verkäufe 10.000 € im Jahr übersteigen, bist du meldepflichtig. Ohne OSS müsstest du dich in jedem Zielland einzeln umsatzsteuerlich registrieren, und falsch abgeführte Umsatzsteuer kann teure Nachzahlungen und Säumniszuschläge auslösen. Je länger du wartest, desto mehr Quartale musst du rückwirkend korrigieren. Registrier dich Schritt für Schritt mit GründerX richtig.",
+    "seoTitle": "OSS-Anmeldung beim BZSt: Anleitung & Fristen 2026",
+    "seoDescription": "One-Stop-Shop anmelden: 10.000-€-Grenze, Antrag im BZStOnline-Portal, Quartalsfristen, Kassenzeichen und warum Amazon-Verkäufe deutscher Händler in den OSS gehören.",
+    "lead": "Dieser Guide führt dich durch die OSS-Registrierung beim BZSt und die vierteljährliche Erklärung. Für Online-Händler mit Sitz in Deutschland, die an Privatkunden in anderen EU-Ländern verkaufen, im eigenen Shop oder über Marktplätze.",
+    "urgency": "Sobald deine Verkäufe an Privatkunden im EU-Ausland 10.000 € im Jahr übersteigen, schuldest du die Umsatzsteuer des Kundenlandes. Ohne OSS müsstest du dich dafür in jedem Land einzeln registrieren. Ein verbreiteter Irrtum kostet Händler viel Geld: Amazon führt die Steuer für Verkäufer mit Sitz in der EU nicht ab. Mit GründerX prüfst du die Grenze, meldest dich rechtzeitig an und gibst die Quartalserklärung richtig ab.",
     "outcomes": [
       "Eine aktive OSS-Registrierung beim Bundeszentralamt für Steuern",
-      "Eine korrekte, fristgerechte Quartalsmeldung aller EU-B2C-Verkäufe",
-      "Klarheit über die Marketplace-Ausnahme (Amazon & Co. als Steuerschuldner)",
-      "Ein sauberer Workflow zwischen Buchhaltung und OSS-Meldung",
-      "Eine USt-konforme Grundlage für deine EU-Skalierung"
+      "Pünktliche Quartalserklärungen und Zahlungen mit Kassenzeichen",
+      "Klarheit, welche Umsätze in den OSS gehören, auch die über Amazon, eBay und Co.",
+      "Ein Ablauf für Retouren und Korrekturen früherer Quartale",
+      "Die Abgrenzung zu B2B-Lieferungen, Auslandslagern und Drittländern"
     ],
-    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuerberatung, steuerliche Anforderungen und Schwellenwerte können sich ändern und hängen von deinem Einzelfall ab."
+    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuerberatung. Steuersätze, Schwellen und Verfahren können sich ändern und hängen von deinem Einzelfall ab; Stand Dezember 2026."
   },
   "pan-eu-fba": {
     "seoTitle": "Pan-EU FBA einrichten 2026: Länder, USt & Kosten",
@@ -269,18 +269,18 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet praktische Orientierung und ersetzt keine Rechtsberatung, datenschutzrechtliche Anforderungen können sich ändern und hängen von deinem Einzelfall ab."
   },
   "buchhaltung-setup": {
-    "seoTitle": "Buchhaltung-Setup 2026: Lexoffice, sevDesk, DATEV",
-    "seoDescription": "Buchhaltungstool wählen & einrichten: Bank-Sync, GoBD-Belege, USt-VA & E-Rechnung. Lexoffice vs. sevDesk vs. DATEV in 1-3 Wochen startklar.",
-    "lead": "Dieser Guide hilft dir bei Tool-Wahl und Einrichtung deiner Buchhaltung samt Bank-Sync und StB-Anbindung, für Gründer, Solo-Selbstständige und kleine Teams.",
-    "urgency": "Belege im Schuhkarton und Excel-Listen sind nicht GoBD-konform und kosten dich bei jeder Betriebsprüfung Nerven und Geld. Seit 2025 gilt zudem die E-Rechnungs-Pflicht im B2B, wer nicht empfangs- und revisionsfähig aufgestellt ist, gerät schnell in Verzug. Je länger du das aufschiebst, desto teurer wird die nachträgliche Migration. Richte dein System Schritt für Schritt mit GründerX ein.",
+    "seoTitle": "Buchhaltung-Setup 2026: Lexware Office, sevDesk, DATEV",
+    "seoDescription": "Buchhaltungstool wählen und einrichten: Bankabgleich, GoBD-Archiv, E-Rechnung empfangen und senden, Marktplatz-Abrechnungen und Übergabe an die Kanzlei.",
+    "lead": "Dieser Guide hilft dir bei der Wahl und Einrichtung deines Buchhaltungstools samt Bankabgleich, E-Rechnung und Übergabe an die Steuerkanzlei. Für Gründer, Solo-Selbstständige und Online-Händler.",
+    "urgency": "Seit 2025 musst du E-Rechnungen empfangen können, und für Umsätze ab 2027 müssen Unternehmen mit über 800.000 € Vorjahresumsatz sie auch versenden, ab 2028 alle. Belege im Schuhkarton und Excel-Listen machen jede Voranmeldung mühsam und jede Prüfung riskant, denn was das Finanzamt nicht nachvollziehen kann, darf es schätzen. Mit GründerX richtest du dein System einmal sauber ein.",
     "outcomes": [
-      "Ein passendes Buchhaltungstool für deine Unternehmensgröße",
-      "Automatischer Bank-Sync mit zugeordneten Transaktionen",
-      "GoBD-konforme, revisionssichere Belegerfassung",
-      "USt-Voranmeldung per Export und sauberer StB-Schnittstelle",
-      "Ein Setup, das die E-Rechnungs-Pflicht ab 2025 erfüllt"
+      "Ein passendes Buchhaltungstool, abgestimmt mit deiner Kanzlei",
+      "Automatischer Abgleich von Bank, PayPal und Stripe mit Belegen",
+      "Marktplatz-Auszahlungen sauber nach Umsatz, Gebühren und Ländern aufgeteilt",
+      "E-Rechnungen empfangen, aufbewahren und rechtzeitig selbst versenden",
+      "GoBD-konformes Archiv mit kurzer Verfahrensdokumentation"
     ],
-    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuerberatung, buchhalterische und gesetzliche Anforderungen können sich ändern und hängen von deinem Einzelfall ab."
+    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuerberatung. Gesetzliche Anforderungen und Tool-Preise können sich ändern; Stand Dezember 2026."
   },
   "wegzugsbesteuerung": {
     "seoTitle": "Wegzugsbesteuerung § 6 AStG: Wegzug mit GmbH-Anteilen",
@@ -382,45 +382,45 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "cashflow-forecasting": {
     "seoTitle": "Cashflow-Forecasting: 13-Wochen-Plan & Runway",
-    "seoDescription": "Cashflow-Forecasting für Founder: 13-Wochen-Plan, Burn-Rate und Runway in 1-2 Wochen aufsetzen. Frühwarn-System gegen Liquiditäts-Krisen.",
-    "lead": "Dieser Guide zeigt dir, wie du einen aktiv geführten 13-Wochen-Cashflow-Forecast mit Burn-Rate- und Runway-Tracking aufbaust. Für Founder, E-Commerce und Solo-Selbstständige, die ihre Liquidität im Griff behalten wollen.",
-    "urgency": "Rund 80 % der Startup-Failures sind Cashflow- statt Markt-Probleme - und das Geld wird meist still knapp, lange bevor du es merkst. Wer erst beim leeren Konto rechnet, verhandelt aus der Schwäche und zahlt teure Brückenkredite oder verschenkt Anteile. Bau dir das Frühwarn-System jetzt auf, solange du noch Optionen hast. Mit GründerX gehst du Schritt für Schritt durch Setup und laufendes Tracking.",
+    "seoDescription": "Liquiditätsplanung für Gründer: 13-Wochen-Plan mit Steuerterminen, Burn-Rate, Runway, Szenarien, Maßnahmenplan und die Pflichten von GmbH-Geschäftsführern nach StaRUG.",
+    "lead": "Dieser Guide zeigt dir, wie du einen 13-Wochen-Liquiditätsplan aufbaust und mit Burn-Rate, Runway und Szenarien führst. Für Gründer, Online-Händler und Geschäftsführer, die wochengenau wissen wollen, ob das Geld reicht.",
+    "urgency": "Umsatz auf dem Papier bezahlt keine Rechnungen. Wareneinkauf, Steuervorauszahlungen und Zahlungsziele der Kunden können die Konten leeren, obwohl das Geschäft wächst. Als Geschäftsführer einer GmbH oder UG musst du die Lage laufend überwachen (§ 1 StaRUG), und bei Zahlungsunfähigkeit läuft eine Frist von drei Wochen für den Insolvenzantrag. Wer früh plant, hat noch Optionen. Mit GründerX baust du den Plan Schritt für Schritt auf.",
     "outcomes": [
-      "Aktiv geführter 13-Wochen-Cashflow-Forecast als zentrale Steuerungsbasis",
-      "Monatliches Burn-Rate-Tracking und transparente Runway-Visibility in Monaten",
-      "Frühwarn-System, das Liquiditäts-Engpässe Wochen im Voraus sichtbar macht",
-      "Klare Entscheidungsgrundlage für Hiring, Ausgaben und den nächsten Funding-Zeitpunkt",
-      "Verhandlungsstärke gegenüber Investoren und Banken durch belastbare Zahlen"
+      "Ein wöchentlich gepflegter 13-Wochen-Liquiditätsplan mit allen Steuerterminen",
+      "Burn-Rate und Runway, sauber gerechnet und im Verlauf",
+      "Durchgerechnete Szenarien mit vorab festgelegten Maßnahmen",
+      "Ein Notfallplan für Kosten und Einnahmen",
+      "Kenntnis der gesetzlichen Pflichten und Fristen, bevor es eng wird"
     ],
-    "disclaimer": "Dieser Guide bietet praktische Orientierung und ersetzt keine individuelle Steuer- oder Finanzberatung; Tools und Marktbedingungen können sich ändern."
+    "disclaimer": "Dieser Guide bietet praktische Orientierung und ersetzt keine Steuer-, Rechts- oder Finanzberatung. Tools, Preise und gesetzliche Vorgaben können sich ändern; Stand Dezember 2026."
   },
   "insurance-stack": {
-    "seoTitle": "Insurance-Stack für Startups: D&O, Cyber & BU",
-    "seoDescription": "Versicherungs-Check für Gründer: D&O, Cyber, Produkthaftpflicht und BU in 2-4 Wochen passend bündeln und vor existenzbedrohenden Risiken schützen.",
-    "lead": "Dieser Guide hilft dir, ein risiko-angepasstes Versicherungs-Paket aus D&O, Cyber, Produkthaftpflicht, Berufshaftpflicht und BU zusammenzustellen. Für Gründer und Solo-Selbstständige, die sich gegen existenzbedrohende Risiken absichern wollen.",
-    "urgency": "Ein einziger Produktfehler, Datenleck oder Haftungsfall kann dich privat in den Ruin treiben - besonders ohne D&O- oder Produkthaftpflicht. Wer erst nach dem Schaden vergleicht, ist nicht versichert und bleibt auf den Kosten sitzen. Schließe Lücken jetzt, bevor das Risiko teuer wird. Mit GründerX prüfst du Schritt für Schritt, welche Policen du wirklich brauchst und welche nicht.",
+    "seoTitle": "Versicherungen für Gründer: Haftpflicht, Cyber, D&O, BU",
+    "seoDescription": "Welche Versicherungen Gründer brauchen: Berufsgenossenschaft, Betriebs- und Produkthaftpflicht (Amazon ab 5.000 €/Monat), Cyber, D&O und BU, mit Prüfliste für Angebote.",
+    "lead": "Dieser Guide hilft dir, ein passendes Versicherungspaket zusammenzustellen: Betriebs- und Produkthaftpflicht, Berufshaftpflicht, Cyber, D&O, Inhaltsversicherung und private Berufsunfähigkeitsversicherung. Für Gründer, Online-Händler und Selbstständige.",
+    "urgency": "Nur wenige Versicherungen sind Pflicht, aber einige werden verlangt: Amazon fordert ab 5.000 € Bruttoerlös in einem Monat binnen 30 Tagen eine Betriebshaftpflicht mit Produkthaftung, Kunden schreiben Berufshaftpflicht-Summen in Verträge, Investoren verlangen D&O. Wer erst nach dem Schaden abschließt, ist für diesen Schaden nicht versichert. Mit GründerX prüfst du Schritt für Schritt, was du brauchst und woran du ein gutes Angebot erkennst.",
     "outcomes": [
-      "Risiko-angepasstes Versicherungs-Paket statt teurer Über- oder gefährlicher Unterversicherung",
-      "D&O-Schutz für persönliche Manager-Haftung, besonders ab Series A relevant",
-      "Cyber- und Produkthaftpflicht passend zu deinem Geschäftsmodell abgesichert",
-      "Berufshaftpflicht und BU als Absicherung deiner Person und Arbeitskraft",
-      "Überblick über realistische Beiträge und Sparpotenzial durch Vergleich"
+      "Klarheit, welche Versicherungen Pflicht sind und welche freiwillig",
+      "Haftpflicht mit Produkthaftung, die Amazons Vorgaben erfüllt",
+      "Cyber- und D&O-Schutz passend zu Geschäftsmodell und Rechtsform",
+      "Eine durchdachte Berufsunfähigkeitsversicherung für dich als Person",
+      "Vergleichbare Angebote inklusive Versicherungsteuer"
     ],
-    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine individuelle Versicherungs- oder Rechtsberatung; Tarife, Deckungen und Anforderungen können sich ändern."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine individuelle Versicherungs- oder Rechtsberatung. Tarife, Bedingungen und Plattform-Vorgaben können sich ändern; Stand Dezember 2026."
   },
   "logistik-3pl": {
-    "seoTitle": "Logistik skalieren: Self-Ship zu 3PL & Multi-Lager",
-    "seoDescription": "Logistik-Skalierung für E-Commerce: von DIY-Versand zu 3PL und Multi-Warehouse. In 4-12 Wochen auf 1.000+ Bestellungen/Tag vorbereiten.",
-    "lead": "Dieser Guide zeigt dir, wie du deine Logistik vom Self-Ship über einen 3PL-Partner bis zum Multi-Warehouse für EU und US skalierst. Für E-Commerce- und D2C-Founder, die wachsen, ohne im Versand zu ersticken.",
-    "urgency": "Ab etwa 30-50 Bestellungen am Tag frisst dich der eigene Versand auf - Zeit, die du fürs Wachstum brauchst. Wer den 3PL-Wechsel verschleppt, riskiert verspätete Lieferungen, schlechte Reviews und verbrannte Skalierungs-Chancen im Peak. Plane die Integration jetzt, statt mitten im Hype zu improvisieren. Mit GründerX gehst du den Aufbau Schritt für Schritt durch.",
+    "seoTitle": "Logistik skalieren: Self-Ship, 3PL & Auslandsversand",
+    "seoDescription": "E-Commerce-Logistik aufbauen: Verpackungsregister LUCID, Versand-Tools, 3PL-Auswahl mit Rechenbeispiel, Versand nach UK (135-£-Regel) und USA, Retouren und Kennzahlen.",
+    "lead": "Dieser Guide zeigt dir, wie du deine Logistik vom eigenen Packtisch über einen Fulfillment-Dienstleister bis zum Versand nach Großbritannien und in die USA aufbaust. Für Online-Händler und D2C-Marken, die wachsen, ohne im Versand festzustecken.",
+    "urgency": "Wer selbst packt, merkt den Engpass oft erst im Weihnachtsgeschäft. Ein 3PL-Wechsel braucht Wochen für Angebot, Anbindung und Testphase, also plane ihn, bevor die Spitze kommt. Beim Auslandsversand haben sich die Regeln geändert: Großbritannien verlangt für Direktverkäufe bis 135 £ eine Steuerregistrierung ab dem ersten Paket, und die USA verzollen seit August 2025 auch Kleinsendungen. Mit GründerX gehst du Schritt für Schritt durch.",
     "outcomes": [
-      "Skalierbare Logistik vom DIY-Versand bis zu 1.000+ Bestellungen pro Tag",
-      "3PL-Partner integriert und sauber an deinen Shop angebunden",
-      "Multi-Warehouse-Setup für EU und US mit kürzeren Lieferzeiten",
-      "Automatisierte Versand-Labels und ein funktionierendes Retoure-System",
-      "B2B/B2C-Mix-fähige Prozesse, die mit deinem Umsatz mitwachsen"
+      "Verpackungsregistrierung und Versand-Setup, das mitwachsen kann",
+      "Ein 3PL, ausgewählt mit einem Rechenbeispiel aus deinen echten Zahlen",
+      "Klarheit zu Zoll und Steuern beim Versand nach UK und USA",
+      "Ein Retourenprozess, der Kosten senkt und Produktfehler sichtbar macht",
+      "Kennzahlen für Pünktlichkeit, Fehler und Kosten je Bestellung"
     ],
-    "disclaimer": "Dieser Guide bietet praktische Orientierung und ersetzt keine individuelle Rechts- oder Steuerberatung; Anbieter, Konditionen und Zoll-Anforderungen können sich ändern."
+    "disclaimer": "Dieser Guide bietet praktische Orientierung und ersetzt keine Rechts- oder Steuerberatung. Anbieter, Konditionen und Zollregeln können sich ändern; Stand Dezember 2026."
   },
   "seo-ecommerce": {
     "seoTitle": "SEO für E-Commerce: Technical, Content & Backlinks",
@@ -494,17 +494,17 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "elster-fse-fillout": {
     "seoTitle": "ELSTER FsE ausfüllen: Fragebogen steuerliche Erfassung",
-    "seoDescription": "ELSTER-Fragebogen zur steuerlichen Erfassung selbst ausfüllen: Sektion für Sektion zu Steuernummer und USt-ID - in 2-4 Stunden, ohne teure Tools.",
-    "lead": "Dieser Guide führt dich Sektion für Sektion durch den ELSTER-Fragebogen zur steuerlichen Erfassung (FsE) - mit optimierten Vorauszahlungen und richtiger USt-Strategie. Für Einzelunternehmer und Freiberufler, die den FsE ohne Lexware oder sevDesk selbst meistern wollen.",
-    "urgency": "Der FsE entscheidet über Kleinunternehmer-Status, Ist- oder Soll-Versteuerung und deine Vorauszahlungen - Fehler hier verfolgen dich oft über Jahre und kosten unnötig Liquidität. Wer planlos ausfüllt, riskiert zu hohe Vorauszahlungen oder eine ungünstige USt-Wahl. Geh jetzt strukturiert durch jede Sektion. Mit GründerX füllst du den FsE Schritt für Schritt sauber aus.",
+    "seoDescription": "Fragebogen zur steuerlichen Erfassung in ELSTER selbst ausfüllen: Frist ein Monat, Kleinunternehmer 2026, Ist-Versteuerung, Vorauszahlungen und USt-IdNr. Abschnitt für Abschnitt.",
+    "lead": "Dieser Guide führt dich Abschnitt für Abschnitt durch den Fragebogen zur steuerlichen Erfassung in ELSTER: von der Registrierung über Tätigkeit, Gewinnschätzung und Umsatzsteuer bis zur Steuernummer. Für Einzelunternehmer und Freiberufler, die ihn selbst ausfüllen wollen.",
+    "urgency": "Der Fragebogen muss innerhalb eines Monats nach Beginn deiner Tätigkeit beim Finanzamt sein, und die ELSTER-Registrierung allein dauert bis zu zehn Werktage. Deine Angaben bestimmen, ob du Kleinunternehmer bist, wann du Umsatzsteuer zahlst und wie hoch die Vorauszahlungen ausfallen. Seit 2025 gelten neue Kleinunternehmergrenzen, im Gründungsjahr 25.000 € ohne Hochrechnung. Mit GründerX weißt du bei jedem Feld, was es auslöst.",
     "outcomes": [
-      "Korrekt eingereichter FsE ohne typische Anfänger-Fehler",
-      "Bewusste Wahl zwischen Kleinunternehmer-Regelung und Regelbesteuerung",
-      "Optimierte Vorauszahlungen, die deine Liquidität schonen",
-      "Richtige USt-Strategie inkl. Ist-Versteuerung wo sinnvoll",
-      "Steuernummer und USt-ID am Ende des Prozesses erhalten"
+      "Fristgerecht eingereichter Fragebogen ohne typische Anfängerfehler",
+      "Bewusste Entscheidung zur Kleinunternehmerregelung nach den Grenzen ab 2025",
+      "Vorauszahlungen, die zu deiner realistischen Gewinnschätzung passen",
+      "Ist-Versteuerung beantragt, wo sie dir Liquidität spart",
+      "Steuernummer und bei Bedarf USt-IdNr. über den Fragebogen beantragt"
     ],
-    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine individuelle Steuerberatung; Formulare, Felder und steuerliche Anforderungen können sich ändern."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine individuelle Steuerberatung. Formulare, Felder und steuerliche Grenzen können sich ändern; Stand Dezember 2026."
   },
   "brand-owner-d2c-setup": {
     "seoTitle": "Brand-Owner & D2C: Komplett-Setup für eigene Brand",
@@ -984,17 +984,17 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "weee-registrierung": {
     "seoTitle": "WEEE-Registrierung: Elektrogeräte bei stiftung ear melden",
-    "seoDescription": "WEEE-Registrierung nach ElektroG: Reg.-Nr. bei stiftung ear, Garantie, Mengenmeldung. Marktplatz-konform werden in 2-6 Wochen.",
-    "lead": "Dieser Guide führt dich durch die WEEE-Registrierung nach ElektroG bei der stiftung ear - von der Reg.-Nr. über die insolvenzsichere Garantie bis zur laufenden Mengenmeldung.",
-    "urgency": "Wer Elektrogeräte ohne gültige WEEE-Reg.-Nr. verkauft, riskiert Bußgelder bis zu 100.000 EUR, Vertriebsverbote und sofortige Sperrung durch Marktplätze wie Amazon. Plattformen prüfen die Registrierung inzwischen automatisch ab - fehlt sie, sind deine Listings raus. Da die ear-Registrierung Wochen dauern kann, solltest du jetzt starten, statt vor dem Launch festzustecken. Mit GründerX gehst du jeden Schritt der Registrierung sauber durch.",
+    "seoDescription": "WEEE-Registrierung nach ElektroG: Reg.-Nr. bei der stiftung ear, amtliche Gebühren, Garantie, Monatsmeldung bis zum 15. und was Marktplätze prüfen.",
+    "lead": "Dieser Guide führt dich durch die WEEE-Registrierung nach ElektroG bei der stiftung ear: von der Einordnung deines Produkts über Garantie und Gebühren bis zur Monatsmeldung und den Pflichten für andere EU-Länder und Batterien.",
+    "urgency": "Wer Elektrogeräte ohne gültige Registrierung anbietet, riskiert Bußgelder bis 100.000 € und Abmahnungen. Marktplätze dürfen solche Geräte nicht anbieten lassen, Fulfilment-Dienstleister dürfen sie nicht versenden. Die stiftung ear rechnet bei vollständigem Antrag mit 2 bis 4 Wochen Bearbeitung, also gehört die Registrierung vor den Launch. Mit GründerX gehst du jeden Schritt der Reihe nach durch.",
     "outcomes": [
-      "Gültige WEEE-Reg.-Nr. (DE...) bei der stiftung ear",
-      "Insolvenzsichere Garantie für den B2C-Vertrieb hinterlegt",
-      "Reg.-Nr. bei allen relevanten Marktplätzen eingetragen",
-      "Laufende Mengenmeldung korrekt aufgesetzt",
-      "Vertriebsverbote und Marktplatz-Sperren vermieden"
+      "Gültige WEEE-Reg.-Nr. (DE…) je Marke und Geräteart",
+      "Garantie für B2C-Geräte oder Rücknahmekonzept für B2B",
+      "Nummer in allen Angeboten und Rechnungen, Geräte richtig gekennzeichnet",
+      "Monatsmeldungen bis zum 15. und Jahresmeldung bis 30.04. im Kalender",
+      "Ein Plan für Batterien, Verpackung und andere EU-Länder"
     ],
-    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung; ElektroG-Pflichten, Gebühren und ear-Anforderungen können sich ändern."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung. ElektroG-Pflichten, Gebühren und ear-Anforderungen können sich ändern; Stand Dezember 2026."
   },
   "amazon-produkt-anlegen": {
     "seoTitle": "Amazon-Listing erstellen: Titel, Bilder, A+ & Keywords",
@@ -1025,18 +1025,18 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung; Freischaltungskriterien der Marktplätze können sich jederzeit ändern."
   },
   "dac7": {
-    "seoTitle": "DAC7: Plattform-Meldepflicht meistern für Verkäufer",
-    "seoDescription": "DAC7 verstehen: Was Marktplätze ans Finanzamt melden und welche Daten du liefern musst. Keine Konto- oder Auszahlungssperre. In 1-2 Tagen.",
-    "lead": "Dieser Guide erklärt dir die DAC7-Meldepflicht: was Plattformen wie Amazon, eBay und Etsy ans Finanzamt melden und welche Steuerdaten du hinterlegen musst.",
-    "urgency": "Fehlen deine DAC7-Daten oder passen sie nicht, friert die Plattform schnell deine Auszahlungen ein oder sperrt das Konto - mitten im laufenden Geschäft. Gleichzeitig gleicht das Finanzamt die gemeldeten Umsätze direkt mit deiner Steuererklärung ab, und Abweichungen fallen sofort auf. Bring deine Daten in Ordnung, bevor eine Sperre dich blockiert. Mit GründerX hinterlegst du alles korrekt und konsistent über alle Plattformen.",
+    "seoTitle": "DAC7: Plattform-Meldepflicht für Verkäufer erklärt",
+    "seoDescription": "DAC7 und PStTG: Was Amazon, eBay und Co. bis 31.01. ans BZSt melden, ab wann du gemeldet wirst, welche Daten du liefern musst und wie du die Meldung abgleichst.",
+    "lead": "Dieser Guide erklärt dir die DAC7-Meldepflicht der Plattformen: was Amazon, eBay, Etsy und andere ans Bundeszentralamt für Steuern melden, welche Daten du hinterlegen musst und wie du die jährliche Mitteilung mit deiner Buchhaltung abgleichst.",
+    "urgency": "Lieferst du die angeforderten Daten nicht, muss die Plattform dich nach zwei Erinnerungen sperren oder Auszahlungen einbehalten. Und weil die gemeldeten Erlöse beim Finanzamt landen, fallen Abweichungen zu deiner Steuererklärung auf. Mit GründerX hinterlegst du die Daten richtig und weißt, wie du die gemeldeten Zahlen liest.",
     "outcomes": [
       "Korrekt hinterlegte Steuerdaten bei allen Plattformen",
-      "Keine DAC7-bedingten Konto- oder Auszahlungssperren",
-      "Gemeldete Umsätze konsistent mit der Steuererklärung",
-      "Klarheit, was die Marktplätze tatsächlich melden",
-      "Ruhe vor Nachfragen des Finanzamts"
+      "Keine Sperre oder einbehaltene Auszahlung wegen fehlender DAC7-Angaben",
+      "Klarheit über die 30-Verkäufe- und 2.000-€-Grenze je Plattform",
+      "Jahresmitteilungen der Plattformen geprüft und mit der Buchhaltung abgeglichen",
+      "Eine Erklärung für Abweichungen, falls das Finanzamt nachfragt"
     ],
-    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuerberatung; DAC7-Meldepflichten und Schwellen können sich ändern."
+    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuerberatung. Meldepflichten und Grenzen können sich ändern; Stand Dezember 2026."
   },
   "amazon-verkaeuferkonto-setup": {
     "seoTitle": "Amazon-Verkäuferkonto einrichten: komplette Anleitung",
