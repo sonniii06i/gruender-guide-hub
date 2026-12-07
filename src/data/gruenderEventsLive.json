@@ -1,58 +1,58 @@
 {
- "stand": "2026-12-06T13:35:03.890Z",
+ "stand": "2026-12-07T15:29:31.170Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 239,
+   "roh": 273,
    "verworfen": {
-    "kommerzielle Online-Serie": 117
+    "kommerzielle Online-Serie": 150
    },
-   "letzterErfolg": "2026-12-06T13:34:12.928Z"
+   "letzterErfolg": "2026-12-07T15:28:35.258Z"
   },
   "luma": {
    "ok": true,
-   "roh": 612,
+   "roh": 630,
    "verworfen": {
-    "nicht in Deutschland": 166,
-    "kein Gründer-/Tech-Bezug": 216
+    "nicht in Deutschland": 162,
+    "kein Gründer-/Tech-Bezug": 223
    },
-   "letzterErfolg": "2026-12-06T13:34:19.717Z"
+   "letzterErfolg": "2026-12-07T15:28:40.906Z"
   },
   "meetup": {
    "ok": true,
-   "roh": 39,
+   "roh": 44,
    "verworfen": {},
-   "letzterErfolg": "2026-12-06T13:34:28.529Z"
+   "letzterErfolg": "2026-12-07T15:28:51.111Z"
   },
   "hackathonhub": {
    "ok": true,
-   "roh": 23,
+   "roh": 22,
    "verworfen": {},
-   "letzterErfolg": "2026-12-06T13:34:28.953Z"
+   "letzterErfolg": "2026-12-07T15:28:51.452Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 594,
+   "roh": 604,
    "verworfen": {},
-   "letzterErfolg": "2026-12-06T13:34:34.399Z"
+   "letzterErfolg": "2026-12-07T15:28:57.135Z"
   },
   "munich-startup": {
    "ok": true,
-   "roh": 81,
+   "roh": 82,
    "verworfen": {},
-   "letzterErfolg": "2026-12-06T13:34:38.397Z"
+   "letzterErfolg": "2026-12-07T15:29:02.053Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 22,
    "verworfen": {},
-   "letzterErfolg": "2026-12-06T13:34:39.973Z"
+   "letzterErfolg": "2026-12-07T15:29:04.098Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-06T13:34:40.713Z"
+   "letzterErfolg": "2026-12-07T15:29:05.068Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-06T13:34:41.344Z"
+   "letzterErfolg": "2026-12-07T15:29:06.046Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 30,
    "verworfen": {},
-   "letzterErfolg": "2026-12-06T13:34:45.433Z"
+   "letzterErfolg": "2026-12-07T15:29:11.936Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 56,
    "verworfen": {},
-   "letzterErfolg": "2026-12-06T13:34:47.267Z"
+   "letzterErfolg": "2026-12-07T15:29:14.328Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,20 +80,20 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 83
    },
-   "letzterErfolg": "2026-12-06T13:34:49.982Z"
+   "letzterErfolg": "2026-12-07T15:29:17.495Z"
   },
   "ki-communities": {
    "ok": true,
-   "roh": 57,
+   "roh": 64,
    "verworfen": {},
-   "letzterErfolg": "2026-12-06T13:35:03.880Z"
+   "letzterErfolg": "2026-12-07T15:29:31.157Z"
   }
  },
  "verworfen": {
-  "mehr als 9 Monate voraus": 17,
-  "vorbei": 52,
+  "mehr als 9 Monate voraus": 18,
+  "vorbei": 48,
   "Dauerangebot (ohne Termin geführt)": 8,
-  "Serientermin zusammengefasst": 121,
+  "Serientermin zusammengefasst": 123,
   "Dublette über Quellen": 6
  },
  "regionKorrektur": {
@@ -102,7 +102,7 @@
   "ueberStadt": 9,
   "blieb_bund": 19
  },
- "anzahl": 359,
+ "anzahl": 383,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -215,22 +215,6 @@
    "kurz": "Veranstaltung von Thomas Liller Coaching & Consulting LLC – online.",
    "rhythmus": "laufendes Angebot bis 31. Dezember 2027",
    "entdeckt": "2026-11-19"
-  },
-  {
-   "slug": "hackathonhub-6o93zd",
-   "quelle": "hackathonhub",
-   "name": "KA:IGNITE 2026 Hardware Hackathon",
-   "veranstalter": "HACK//OPS",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Karlsruhe",
-   "region": "BW",
-   "datum": "2026-12-04",
-   "datumBis": "2026-12-06",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/ka-ignite-2026-hardware-hackathon-karlsruhe-2026",
-   "kurz": "KA:IGNITE is a three-day hardware hackathon hosted at the KIT nova makerspace in Karlsruhe. Participating teams build physical prototypes such as sensors, circuits, enclosures, or mechanical mechanisms using 3D printers ",
-   "entdeckt": "2026-11-23"
   },
   {
    "slug": "gruendungswoche-1nd9zew",
@@ -494,6 +478,21 @@
    "entdeckt": "2026-12-05"
   },
   {
+   "slug": "luma-2k5gcc",
+   "quelle": "luma",
+   "name": "Munich | Claude Conversation: Building again: starting from scratch in the AI-native era",
+   "veranstalter": "Claude Community Events",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-08",
+   "kostenlos": true,
+   "url": "https://luma.com/claude-13j5",
+   "kurz": "Event in München, gelistet auf Luma (Claude Community Events).",
+   "entdeckt": "2026-12-07"
+  },
+  {
    "slug": "luma-u6ignb",
    "quelle": "luma",
    "name": "Munich | Making AI adoption stick",
@@ -507,6 +506,51 @@
    "url": "https://luma.com/claude-x56a",
    "kurz": "Event in München, gelistet auf Luma (Claude Community Events).",
    "entdeckt": "2026-12-05"
+  },
+  {
+   "slug": "luma-1xid4i8",
+   "quelle": "luma",
+   "name": "Munich | Build Your First App with Claude Code - Non Coders",
+   "veranstalter": "Claude Community Events",
+   "art": "build",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-08",
+   "kostenlos": true,
+   "url": "https://luma.com/claude-p24i",
+   "kurz": "Event in München, gelistet auf Luma (Claude Community Events).",
+   "entdeckt": "2026-12-07"
+  },
+  {
+   "slug": "luma-a7hn2z",
+   "quelle": "luma",
+   "name": "Munich | Build your content machine with Claude Code - Workshop",
+   "veranstalter": "Claude Community Events",
+   "art": "build",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-08",
+   "kostenlos": true,
+   "url": "https://luma.com/claude-ry6s",
+   "kurz": "Event in München, gelistet auf Luma (Claude Community Events).",
+   "entdeckt": "2026-12-07"
+  },
+  {
+   "slug": "luma-1983j3x",
+   "quelle": "luma",
+   "name": "Munich | Claude Conversation",
+   "veranstalter": "Claude Community Events",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-08",
+   "kostenlos": true,
+   "url": "https://luma.com/claude-5cc7",
+   "kurz": "Event in München, gelistet auf Luma (Claude Community Events).",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "luma-11r2mfk",
@@ -655,6 +699,22 @@
    "url": "https://hackathonhub.eu/events/rust-munich-2026-4-hacking-evening-garching-bei-munchen-2026",
    "kurz": "The Rust Munich Hacking Evening is a hands-on mini-hackathon focused on exploring machine learning in Rust using Candle and Burn. Following an introductory presentation, participants work individually or in small groups ",
    "entdeckt": "2026-12-03"
+  },
+  {
+   "slug": "hackathonhub-1jh2emq",
+   "quelle": "hackathonhub",
+   "name": "ISPE Emerging Leader Hackathon: Plug-and-Play Orchestration across Laboratory, Manufacturing and Warehouse",
+   "veranstalter": "ISPE International Emerging Leaders & Takeda",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-08",
+   "datumBis": "2026-12-09",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ispe-emerging-leader-hackathon-plug-and-play-orchestration-across-laboratory-manufacturing-and-warehouse-berlin-2026",
+   "kurz": "The hackathon tackles seamless orchestration across pharma laboratories, manufacturing floors, and warehouses based on a real-world use case from Takeda. Participants design system architectures and standard interfaces t",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "gdg-9xt3jf",
@@ -957,6 +1017,21 @@
    "entdeckt": "2026-12-06"
   },
   {
+   "slug": "luma-1h16wkz",
+   "quelle": "luma",
+   "name": "Munich | Claude for Business Owners and CEOs - Workshop",
+   "veranstalter": "Claude Community Events",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-09",
+   "kostenlos": true,
+   "url": "https://luma.com/claude-iwyo",
+   "kurz": "Event in München, gelistet auf Luma (Claude Community Events).",
+   "entdeckt": "2026-12-07"
+  },
+  {
    "slug": "luma-sdv3yc",
    "quelle": "luma",
    "name": "Munich | Claude for Sales Teams, with Anthropic’s GTM Specialists",
@@ -1000,6 +1075,21 @@
    "url": "https://luma.com/claude-xyn4",
    "kurz": "Event in München, gelistet auf Luma (Claude Community Events).",
    "entdeckt": "2026-12-01"
+  },
+  {
+   "slug": "luma-wfmbhz",
+   "quelle": "luma",
+   "name": "Founder sparring with Fabian Heilemann (AENU)",
+   "veranstalter": "The Delta",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-09",
+   "kostenlos": true,
+   "url": "https://luma.com/5slkzdii",
+   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "luma-wadl2i",
@@ -1075,6 +1165,21 @@
    "url": "https://luma.com/10eures9",
    "kurz": "Event in Berlin, gelistet auf Luma.",
    "entdeckt": "2026-12-06"
+  },
+  {
+   "slug": "luma-1fq7o2m",
+   "quelle": "luma",
+   "name": "Munich | Building Agents Is Easy. Transforming the Business Is Hard.",
+   "veranstalter": "Produktentdecker",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-09",
+   "kostenlos": true,
+   "url": "https://luma.com/produk-33lx",
+   "kurz": "Event in München, gelistet auf Luma (Produktentdecker).",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "luma-8dbyum",
@@ -1401,6 +1506,21 @@
    "entdeckt": "2026-11-29"
   },
   {
+   "slug": "luma-1qpuzap",
+   "quelle": "luma",
+   "name": "Founders Padel Stuttgart",
+   "veranstalter": "Founders Court",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Stuttgart",
+   "region": "BW",
+   "datum": "2026-12-10",
+   "kostenlos": false,
+   "url": "https://luma.com/founders-1lpz",
+   "kurz": "Event in Stuttgart, gelistet auf Luma (Founders Court).",
+   "entdeckt": "2026-12-07"
+  },
+  {
    "slug": "luma-1kvepiz",
    "quelle": "luma",
    "name": "Female Founder Ecosystem Night",
@@ -1416,9 +1536,9 @@
    "entdeckt": "2026-11-24"
   },
   {
-   "slug": "luma-g5uq35",
+   "slug": "luma-1jqs59q",
    "quelle": "luma",
-   "name": "TechGarden #2 – KI für BIM und IFC: der Praxistest",
+   "name": "TechGarden #2 – KI in der Baubranche: Was funktioniert wirklich?",
    "veranstalter": "TechGarden Frankfurt",
    "art": "netzwerk",
    "format": "vor-ort",
@@ -1428,7 +1548,7 @@
    "kostenlos": true,
    "url": "https://luma.com/ufa1sfk9",
    "kurz": "Event in Frankfurt am Main, gelistet auf Luma (TechGarden Frankfurt).",
-   "entdeckt": "2026-11-24"
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "luma-fcsv2c",
@@ -1813,7 +1933,7 @@
    "region": "BW",
    "datum": "2026-12-11",
    "kostenlos": true,
-   "url": "https://luma.com/uqnwcyzq",
+   "url": "https://luma.com/signaturesite",
    "kurz": "Event in Heilbronn, gelistet auf Luma (Give(a)Go).",
    "entdeckt": "2026-12-06"
   },
@@ -2376,6 +2496,20 @@
    "entdeckt": "2026-12-01"
   },
   {
+   "slug": "meetup-1dazpet",
+   "quelle": "meetup",
+   "name": "The Million Dollar Weekend Playbook: A Fireside Chat with Noah Kagan",
+   "veranstalter": "Berlin Startup Founder 101",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-15",
+   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317734600/",
+   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
+   "entdeckt": "2026-12-07"
+  },
+  {
    "slug": "meetup-smwgvu",
    "quelle": "meetup",
    "name": "Agentic Commerce",
@@ -2681,6 +2815,21 @@
    "entdeckt": "2026-11-21"
   },
   {
+   "slug": "luma-1tm347m",
+   "quelle": "luma",
+   "name": "AI Automation for Beginners: Christmas Special! 🎄",
+   "veranstalter": "Co-Learning Club",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-17",
+   "kostenlos": false,
+   "url": "https://luma.com/l8n2fcng",
+   "kurz": "Event in Berlin, gelistet auf Luma (Co-Learning Club).",
+   "entdeckt": "2026-12-07"
+  },
+  {
    "slug": "luma-o5ajbj",
    "quelle": "luma",
    "name": "Feast Ventures 2nd Investor Meeting | Düsseldorf",
@@ -2916,6 +3065,21 @@
    "entdeckt": "2026-11-08"
   },
   {
+   "slug": "hackathonhub-1z0xi5k",
+   "quelle": "hackathonhub",
+   "name": "AI Natives December Hackathon",
+   "veranstalter": "AI Natives",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Leipzig",
+   "region": "SN",
+   "datum": "2026-12-19",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ai-natives-december-hackathon-leipzig-2026",
+   "kurz": "The AI Natives December Hackathon explores how artificial intelligence can connect with the physical world of materials and machines. Participants can bring their own ideas or form teams on site to develop innovative pro",
+   "entdeckt": "2026-12-07"
+  },
+  {
    "slug": "gdg-p90dtf",
    "quelle": "gdg",
    "name": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1",
@@ -3088,6 +3252,21 @@
    "entdeckt": "2026-11-10"
   },
   {
+   "slug": "luma-sn8ldl",
+   "quelle": "luma",
+   "name": "AI day-to-day - KI für Bau & Immobilien #2",
+   "veranstalter": "AI BEAVERS",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2027-01-07",
+   "kostenlos": true,
+   "url": "https://luma.com/xb4zl6dt",
+   "kurz": "Event in Hamburg, gelistet auf Luma (AI BEAVERS).",
+   "entdeckt": "2026-12-07"
+  },
+  {
    "slug": "luma-13q23ff",
    "quelle": "luma",
    "name": "AI Meetup Karlsruhe – December Edition",
@@ -3143,6 +3322,20 @@
    "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-4-ai-frameworks-amp-openxla-on-cloud-tpu/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-20"
+  },
+  {
+   "slug": "gruendungswoche-w4lhkq",
+   "quelle": "gruendungswoche",
+   "name": "Info Termin Zukunftskompass Finanzen",
+   "veranstalter": "mpr Unternehmensberatung",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-01-11",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/info-termin-zukunftskompass-finanzen/",
+   "kurz": "Veranstaltung von mpr Unternehmensberatung – online.",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "gruendungswoche-j9gqx1",
@@ -3342,6 +3535,20 @@
    "url": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317403925/",
    "kurz": "Treffen der Meetup-Gruppe München AI, Machine Learning and Computer Vision Meetup.",
    "entdeckt": "2026-11-13"
+  },
+  {
+   "slug": "meetup-k4jgs7",
+   "quelle": "meetup",
+   "name": "Founder Meet & Greet: Berlin In-Person Startup Networking New Year Edition",
+   "veranstalter": "Berlin Startup Founder 101",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-14",
+   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317734888/",
+   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "hackathonhub-og6252",
@@ -3545,6 +3752,22 @@
    "url": "https://hackathonhub.eu/events/ai-agents-hackathon-2027-hamburg-2027",
    "kurz": "This hackathon brings together product managers, software developers, and innovators from the global freight forwarding and commerce industry to advance the application of AI in logistics. Participants will develop innov",
    "entdeckt": "2026-10-07"
+  },
+  {
+   "slug": "ki-communities-1yb9d36",
+   "quelle": "ki-communities",
+   "name": "AI Tinkerers Düsseldorf — Third Meetup",
+   "veranstalter": "AI Tinkerers - Düsseldorf",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Düsseldorf",
+   "region": "NW",
+   "datum": "2027-01-20",
+   "kostenlos": true,
+   "url": "https://dusseldorf.aitinkerers.org/p/ai-tinkerers-dusseldorf-third-meetup",
+   "kurz": "Event in Düsseldorf – gelistet bei appliedAI / AI Tinkerers.",
+   "weitereTermine": 1,
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "gruendungswoche-wr9p5v",
@@ -3788,6 +4011,20 @@
    "url": "https://luma.com/smyd2k1z",
    "kurz": "Event in Berlin, gelistet auf Luma.",
    "entdeckt": "2026-10-23"
+  },
+  {
+   "slug": "munich-startup-1o3hyi8",
+   "quelle": "munich-startup",
+   "name": "Erfolgsfaktor internationale Belegschaft",
+   "veranstalter": "Wirtschaftsförderung München",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-01-26",
+   "url": "https://www.munich-startup.de/events/erfolgsfaktor-internationale-belegschaft",
+   "kurz": "Event in München – gelistet bei Munich Startup.",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "starthub-hessen-1d1jbku",
@@ -4221,6 +4458,20 @@
    "entdeckt": "2026-10-07"
   },
   {
+   "slug": "meetup-1lno7r3",
+   "quelle": "meetup",
+   "name": "Founder Meet & Greet: Berlin In-Person Startup Networking Winter Edition",
+   "veranstalter": "Berlin Startup Founder 101",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-02-18",
+   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317734908/",
+   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
+   "entdeckt": "2026-12-07"
+  },
+  {
    "slug": "munich-startup-1ylhqhj",
    "quelle": "munich-startup",
    "name": "How to Start Selling in B2B: A Simple Go2Market Playbook for Founders",
@@ -4406,7 +4657,7 @@
    "ort": "online",
    "region": "online",
    "datum": "2027-02-26",
-   "weitereTermine": 3,
+   "weitereTermine": 4,
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-einer-gmbh-oder-ug-was-gruender-ueber-die-rechtsform-gmbh-oder-ug-wissen-sollten-onlinevortrag/",
    "kurz": "Veranstaltung von SiBa Wirtschaftskanzlei GmbH – online.",
    "entdeckt": "2026-11-24"
@@ -4597,20 +4848,36 @@
    "entdeckt": "2026-10-07"
   },
   {
-   "slug": "hackathonhub-13g1sc6",
+   "slug": "hackathonhub-19vknwg",
    "quelle": "hackathonhub",
-   "name": "European Defense Tech Hackathon — Hannover",
-   "veranstalter": "European Defense Tech Hub",
+   "name": "CloudFest Hackathon 2027",
+   "veranstalter": "WHD Event GmbH",
    "art": "hackathon",
    "format": "vor-ort",
-   "ort": "Hannover",
-   "region": "NI",
+   "ort": "Rust",
+   "region": "bund",
    "datum": "2027-03-12",
    "datumBis": "2027-03-14",
    "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/european-defense-tech-hackathon-hannover-hanover-2027",
-   "kurz": "This hackathon gathers over 200 participants from across Europe to work on European defense innovation. The event aims to bridge gaps between technologists, the public sector, investors, and operators in dual-use and def",
-   "entdeckt": "2026-10-07"
+   "url": "https://hackathonhub.eu/events/cloudfest-hackathon-2027-rust-2027",
+   "kurz": "The CloudFest Hackathon 2027 is a three-day event focused on open innovation, addressing real-world challenges through open-source projects. Participants can enhance their technical skills, build valuable networks, and c",
+   "entdeckt": "2026-12-07"
+  },
+  {
+   "slug": "hackathonhub-2pkkul",
+   "quelle": "hackathonhub",
+   "name": "AI X ROBOTICS HACKATHON #3 - HACKLAB",
+   "veranstalter": "Hacklab",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-03-13",
+   "datumBis": "2027-03-14",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ai-x-robotics-hackathon-3-hacklab-berlin-2027",
+   "kurz": "The AI x Robotics Hackathon in Berlin gathers builders to work hands-on with real robotics hardware and artificial intelligence models. Across nearly two full days, participants tackle challenges provided by internationa",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "gruendungswoche-4t5sje",
@@ -4653,6 +4920,35 @@
    "url": "https://www.munich-startup.de/events/tutorial-absicherung-startup-geschaeftsfuehrer-teil-1-0327",
    "kurz": "Event in München – gelistet bei Munich Startup.",
    "entdeckt": "2026-11-18"
+  },
+  {
+   "slug": "ki-communities-11sy5pp",
+   "quelle": "ki-communities",
+   "name": "AI Tinkerers Düsseldorf — Fourth Meetup",
+   "veranstalter": "AI Tinkerers - Düsseldorf",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Düsseldorf",
+   "region": "NW",
+   "datum": "2027-03-17",
+   "kostenlos": true,
+   "url": "https://dusseldorf.aitinkerers.org/p/ai-tinkerers-dusseldorf-fourth-meetup",
+   "kurz": "Event in Düsseldorf – gelistet bei appliedAI / AI Tinkerers.",
+   "entdeckt": "2026-12-07"
+  },
+  {
+   "slug": "meetup-16b7lug",
+   "quelle": "meetup",
+   "name": "Founder Meet & Greet: Berlin Startup Networking Last Before Cohort Start Edition",
+   "veranstalter": "Berlin Startup Founder 101",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-03-18",
+   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317734922/",
+   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "munich-startup-1t7e7ja",
@@ -4770,6 +5066,20 @@
    "url": "https://dev.events/conferences/agentic-web-summit-sekftjdj",
    "kurz": "Event in München – gelistet bei dev.events.",
    "entdeckt": "2026-11-28"
+  },
+  {
+   "slug": "meetup-1dop6ec",
+   "quelle": "meetup",
+   "name": "Founder Meet & Greet: Berlin In-Person Startup Networking Easter Edition",
+   "veranstalter": "Berlin Startup Founder 101",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-04-15",
+   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317734955/",
+   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "munich-startup-1ilwu2s",
@@ -4977,6 +5287,22 @@
    "entdeckt": "2026-10-30"
   },
   {
+   "slug": "hackathonhub-ssrucs",
+   "quelle": "hackathonhub",
+   "name": "Hacklab x GEIA Physical AI Hackathon Munich",
+   "veranstalter": "Hacklab & GEIA",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-05-13",
+   "datumBis": "2027-05-14",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/hacklab-x-geia-physical-ai-hackathon-munich-munich-2027",
+   "kurz": "The Hacklab x GEIA Physical AI Hackathon brings tech talent and creators together in Munich to build cutting-edge robotics solutions powered by artificial intelligence. Participating companies provide physical hardware, ",
+   "entdeckt": "2026-12-07"
+  },
+  {
    "slug": "munich-startup-p1qso",
    "quelle": "munich-startup",
    "name": "Tutorial: Welche Möglichkeiten der Absicherung von Cyber-, Elektronik- und IT-Risiken gibt es für Startups-Geschäftsführer? – Teil 2",
@@ -5005,6 +5331,21 @@
    "kurz": "Event in Berlin – gelistet bei dev.events.",
    "weitereTermine": 1,
    "entdeckt": "2026-10-30"
+  },
+  {
+   "slug": "ki-communities-1fstknm",
+   "quelle": "ki-communities",
+   "name": "AI Tinkerers Düsseldorf — Fifth Meetup",
+   "veranstalter": "AI Tinkerers - Düsseldorf",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Düsseldorf",
+   "region": "NW",
+   "datum": "2027-05-19",
+   "kostenlos": true,
+   "url": "https://dusseldorf.aitinkerers.org/p/ai-tinkerers-dusseldorf-fifth-meetup",
+   "kurz": "Event in Düsseldorf – gelistet bei appliedAI / AI Tinkerers.",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "luma-1p1ao9v",
@@ -5272,6 +5613,21 @@
    "url": "https://www.munich-startup.de/events/tutorial-wenn-dein-startup-mehr-zebra-als-unicorn-ist-wann-macht-eine-bankfinanzierung-sinn-0727",
    "kurz": "Event in München – gelistet bei Munich Startup.",
    "entdeckt": "2026-10-29"
+  },
+  {
+   "slug": "ki-communities-1wlwewh",
+   "quelle": "ki-communities",
+   "name": "AI Tinkerers Düsseldorf — Sixth Meetup",
+   "veranstalter": "AI Tinkerers - Düsseldorf",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Düsseldorf",
+   "region": "NW",
+   "datum": "2027-07-14",
+   "kostenlos": true,
+   "url": "https://dusseldorf.aitinkerers.org/p/ai-tinkerers-dusseldorf-sixth-meetup",
+   "kurz": "Event in Düsseldorf – gelistet bei appliedAI / AI Tinkerers.",
+   "entdeckt": "2026-12-07"
   },
   {
    "slug": "munich-startup-5grudp",

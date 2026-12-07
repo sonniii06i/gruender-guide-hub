@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-06T13:35:49.013Z",
+ "stand": "2026-12-07T15:31:03.313Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-06T13:35:07.600Z"
+   "letzterErfolg": "2026-12-07T15:29:35.057Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1226,
-   "uebernommen": 28,
+   "roh": 1236,
+   "uebernommen": 29,
    "verworfen": {
-    "Frist vorbei (Status noch offen)": 622,
-    "kein KMU-/Startup-Bezug": 483,
+    "Frist vorbei (Status noch offen)": 621,
+    "kein KMU-/Startup-Bezug": 494,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-06T13:35:21.196Z"
+   "letzterErfolg": "2026-12-07T15:29:51.818Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,40 +27,40 @@
     "keine offene Frist": 159,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-06T13:35:23.801Z"
+   "letzterErfolg": "2026-12-07T15:29:55.045Z"
   },
   "ausschreibungen": {
-   "ok": true,
-   "roh": 297,
-   "uebernommen": 252,
-   "verworfen": {
-    "keine offene Angebotsfrist": 45
-   },
+   "ok": false,
+   "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
+   "behaltenVomLetztenLauf": 252,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
    "ok": true,
-   "roh": 520,
-   "uebernommen": 19,
+   "roh": 500,
+   "uebernommen": 4,
    "verworfen": {
-    "kein Gründer-Bezug": 55,
-    "älter als 45 Tage": 446
+    "kein Gründer-Bezug": 49,
+    "älter als 45 Tage": 447
    },
-   "letzterErfolg": "2026-12-06T13:35:33.421Z"
+   "teilfehler": [
+    "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
+   ],
+   "letzterErfolg": "2026-12-07T15:30:44.550Z"
   },
   "messen": {
    "ok": true,
-   "roh": 220,
+   "roh": 225,
    "uebernommen": 2,
    "verworfen": {
-    "Karriere-/Bildungsmesse": 189,
+    "Karriere-/Bildungsmesse": 194,
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-06T13:35:49.001Z"
+   "letzterErfolg": "2026-12-07T15:31:03.296Z"
   }
  },
- "anzahl": 324,
+ "anzahl": 310,
  "eintraege": [
   {
    "id": "recht-he3yuu",
@@ -95,86 +95,6 @@
    "entdeckt": "2026-11-09"
   },
   {
-   "id": "recht-dkgalm",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Änderung des Anwendungserlasses zur Abgabenordnung zu § 146",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/AO-Anwendungserlass/2026-11-10-aenderung-aeao-zu-paragraf-146.html",
-   "datum": "2026-11-10",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Die Nummern 4 und 5 des Anwendungserlasses zur Abgabenordnung zu § 146 wurden aktualisiert.",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-1gzp5os",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Vorsteuerabzug aus Eingangsleistungen in der Entsorgungswirtschaft bei Anwendung des § 2b Umsatzsteuergesetz (UStG)",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2026-11-13-eingangsleistungen-entsorgungswirtschaft.html",
-   "datum": "2026-11-13",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-zog1um",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Kassenmäßige Steuereinnahmen nach Steuerarten und Gebietskörperschaften (aktuelle Ergebnisse)",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerschaetzungen_und_Steuereinnahmen/1-kassenmaessige-steuereinnahmen-nach-steuerarten-und-gebietskoerperschaften.html",
-   "datum": "2026-11-20",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Die monatlichen Steuereinnahmen – von den aktuellen Ergebnissen bis zum Jahr 2013 – finden Sie hier als Downloads.",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-1ytdvic",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Gesetz zur Weiterentwicklung der Grunderwerbsteuer",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Gesetzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_IV/21_Legislaturperiode/2026-11-23-G-Weiterentwicklung-GrESt/0-Gesetz.html",
-   "datum": "2026-11-22",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Mit dem Gesetz zur Änderung des Grunderwerbsteuergesetzes vom 12. Mai 2021 (BGBl. 2021 I Nr. 23) wurden die grunderwerbsteuerlichen Ergänzungstatbestände erweitert, um missbräuchliche Steuergestaltungen bei Share-Deal-Transaktionen einzudäm",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-hsol07",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Steuerbescheinigungen bei American Depositary Receipts (ADRs) auf inländische Aktien",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Abgeltungsteuer/2026-11-23-steuerbescheinigungen-ADRs.html",
-   "datum": "2026-11-23",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Das BMF-Schreiben vom 23. November 2026 ergänzt das BMF-Schreiben vom 18. Dezember 2018.",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
    "id": "recht-nsoofi",
    "kategorie": "recht",
    "quelle": "Bundesgesetzblatt",
@@ -191,102 +111,6 @@
    "entdeckt": "2026-11-25"
   },
   {
-   "id": "recht-4urbw",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Ergebnisse der Lohnsteuer-Außenprüfung und Lohnsteuer-Nachschau im Kalenderjahr 2025",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerarten/Lohnsteuer/BMF_Schreiben_Allgemeines/2026-11-27-lohnsteuer-aussenpruefung-2025.html",
-   "datum": "2026-11-26",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Nach den statistischen Aufzeichnungen der obersten Finanzbehörden der Länder haben die Lohnsteuer-Außenprüfungen im Kalenderjahr 2025 zu einem Mehrergebnis von 841,5 Mio. Euro geführt",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-zai4tm",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Artikel 344 und 345 der Richtlinie 2006/112/EG des Rates vom 28. November 2006 über das gemeinsame Mehrwertsteuersystem (MwStSystRL) - Sonderregelung für Anlagegold",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2026-11-27-verzeichnis-goldmuenzen.html",
-   "datum": "2026-11-27",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Die Liste der Goldmünzen, die für das Jahr 2027 die Kriterien des Artikels 344 Absatz 1 Nummer 2 MwStSystRL erfüllen, wurde von der Europäischen Kommission am 11. November 2026 im Amtsblatt der Europäischen Union (ABl. C/2026/5778) veröffen",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-1psgc1a",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Fragen und Antworten zur Einführung der obligatorischen (verpflichtenden) E-Rechnung zum 1. Januar 2025",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html",
-   "datum": "2026-11-29",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Warum wird die verpflichtende E-Rechnung eingeführt und gibt es Ausnahmen? In unseren FAQ erhalten Sie Antworten auf die am häufigsten gestellten Fragen zur E-Rechnung.",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-1agnugb",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Anwendung neuer BFH-Entscheidungen",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/anwendung-neuer-bfh-entscheidungen.html",
-   "datum": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Die Finanzverwaltung hat beschlossen, die folgenden Entscheidungen des Bundesfinanzhofs (BFH) in Kürze im Bundessteuerblatt Teil II zu veröffentlichen. Damit werden zugleich die Finanzbehörden die Entscheidungen allgemein anwenden.",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-14tkz9o",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Monatlich fortgeschriebene Übersicht Umsatzsteuer-Umrechnungskurse 2026",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Umrechnungskurse/2026-12-01-umsatzsteuer-umrechnungskurse-2026.html",
-   "datum": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-16e41bx",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Aufgaben des Bundeszentralamtes für Steuern gemäß § 5 Absatz 1 Satz 1 Nummer 5 Finanzverwaltungsgesetz",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Internationales_Steuerrecht/Allgemeine_Informationen/2026-11-30-Aufgaben-des-BZSt-gemaess-FVG.html",
-   "datum": "2026-11-30",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
    "id": "recht-h9mwlt",
    "kategorie": "recht",
    "quelle": "Bundesgesetzblatt",
@@ -301,102 +125,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "recht-bxrgqv",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Ermäßigter Umsatzsteuersatz für die Umsätze mit Sammlermünzen; Bekanntmachung des Gold- und Silberpreises für das Kalenderjahr 2027",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2026-12-02-gold-und-silberpreise.html",
-   "datum": "2026-12-02",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-1u6saik",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Gleich lautende Erlasse der obersten Finanzbehörden der Länder zum Umfang der Beratungsbefugnis der Lohnsteuerhilfevereine nach § 4 Steuerberatungsgesetz (StBerG)",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Weitere_Steuerthemen/2026-12-04-gle-beratungsbefugnis-LStHV.html",
-   "datum": "2026-12-03",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Diese Erlasse treten mit Veröffentlichung im Bundessteuerblatt Teil I an die Stelle der Erlasse der obersten Finanzbehörden der Länder vom 13. Februar 2023 (BStBl I S. 399).",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-8xh86z",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Änderung des Hilfsmittelerlasses 2027",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Weitere_Steuerthemen/2026-12-04-aenderung-hilfsmittelerlass-2027.html",
-   "datum": "2026-12-04",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Gleich lautende Erlasse der obersten Finanzbehörden der Länder über den Termin der schriftlichen Steuerberaterprüfung 2027 und die hierfür zugelassenen Hilfsmittel Diese Erlasse treten mit Veröffentlichung im Bundessteuerblatt Teil I an die",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "recht-1eajxmm",
-   "kategorie": "recht",
-   "quelle": "Bundesfinanzministerium",
-   "titel": "Berechnung beziehungsweise Ermittlung der Lohnsteuer ab Januar 2027",
-   "geber": "BMF",
-   "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Steuern/Steuerarten/Lohnsteuer/Programmablaufplan/2026-12-04-berechnung-ermittlung-LSt-ab-Januar-2027.html",
-   "datum": "2026-12-04",
-   "region": "bund",
-   "tags": [
-    "Steuern"
-   ],
-   "kurz": "Nach Erörterung mit den obersten Finanzbehörden der Länder werden Übergangsregelungen hinsichtlich des ab Januar 2027 vorzunehmenden Lohnsteuerabzugs getroffen.",
-   "_q": "recht",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "foerderung-bund-hewu7a",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Dritter Förderaufruf - Dekarbonisierung der Industrie und Carbon Management: Modul 1 (Dekarbonisierung)",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bundesanzeiger.de/ebanzwww/wexsservlet?page.navid=to_bookmark_official&bookmark_id=IqzAt1lUIarBCQ2izdg",
-   "frist": "2026-12-06",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Bekanntmachung - Dritter Förderaufruf zum Modul 1, Teilmodul 3 (Dekarbonisierung der Industrie) der Förderrichtlinie für die Bundesförderung für Dekarbonisierung der Industrie und Carbon Management (Förderrichtlinie Bundesförderung Industri",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-10-20"
-  },
-  {
-   "id": "foerderung-bund-oqu5t1",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Dritter Förderaufruf - Dekarbonisierung der Industrie und Carbon Management: Modul 2 (Carbon Management)",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bundesanzeiger.de/ebanzwww/wexsservlet?page.navid=to_bookmark_official&bookmark_id=dbTW6sxuD2CKdWO9PA9",
-   "frist": "2026-12-06",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Bekanntmachung - Dritter Förderaufruf zum Modul 2 (Carbon Management) der Förderrichtlinie für die Bundesförderung für Dekarbonisierung der Industrie und Carbon Management (Förderrichtlinie Bundesförderung Industrie und Klimaschutz, BIK). B",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-10-20"
   },
   {
    "id": "foerderung-bund-cbor1e",
@@ -4897,6 +4625,22 @@
    "entdeckt": "2026-12-05"
   },
   {
+   "id": "foerderung-bund-ij93b0",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Agrarsysteme der Zukunft – AdZ-Transfer",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bundesanzeiger.de/ebanzwww/wexsservlet?page.navid=to_bookmark_official&bookmark_id=60HoMgtngbQOKc57KZk",
+   "frist": "2027-03-15",
+   "region": "bund",
+   "tags": [
+    "KMU"
+   ],
+   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"Transfermaßnahme Agrarsysteme der Zukunft – Transfer wissenschaftlicher Ergebnisse in wettbewerbsfähige Innovationen\". BAnz vom 04.12.2026. Die Maßnahme „Agrarsysteme der Zukunft (AdZ)“3 des",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-07"
+  },
+  {
    "id": "foerderung-bund-15wx0uh",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
@@ -4909,6 +4653,36 @@
    "kurz": "Richtlinie zur Förderung von Forschungsgruppen für Wissenschaftlerinnen und Wissenschaftler in der Qualifizierungsphase in der empirischen Bildungsforschung mit dem Themenschwerpunkt Vermittlung von Schlüssel- und Zukunftskompetenzen in der",
    "_q": "foerderung-bund",
    "entdeckt": "2026-11-27"
+  },
+  {
+   "id": "eu-calls-vl5ump",
+   "kategorie": "eu",
+   "quelle": "EU Funding & Tenders",
+   "titel": "Innovation Fund 2026 – SME",
+   "geber": "Innovation Fund 2026 – SME",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/INNOVFUND-2026-SME",
+   "frist": "2027-03-23",
+   "region": "EU",
+   "tags": [],
+   "kurz": "INNOVFUND-2026-SME",
+   "_q": "eu-calls",
+   "entdeckt": "2026-12-07"
+  },
+  {
+   "id": "foerderung-bund-8caw6n",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "IraSME: 39. transnationale Ausschreibung",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.zim.de/ZIM/Redaktion/DE/Meldungen/2026-Internationale-Ausschreibungen/2026-12-01-39-ausschreibung-irasme.html",
+   "frist": "2027-03-31",
+   "region": "bund",
+   "tags": [
+    "KMU"
+   ],
+   "kurz": "Gefördert werden FuE-Kooperationsprojekte zur Entwicklung innovativer Produkte, Verfahren oder technischer Dienstleistungen ohne Einschränkung auf bestimmte Technologien und Branchen. Partnerländer: Belgien (Regionen Flandern und Wallonien)",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-07"
   },
   {
    "id": "foerderung-bund-1ufp3mx",
@@ -4969,6 +4743,22 @@
    "kurz": "HORIZON-EIT-2025-MOC-IBA",
    "_q": "eu-calls",
    "entdeckt": "2026-10-21"
+  },
+  {
+   "id": "foerderung-bund-12s4wj9",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "ZIM: 1. Deutsch-Italienische Ausschreibung",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.zim.de/ZIM/Redaktion/DE/Meldungen/2026/4/2026-12-15-1-gemeinsame-Ausschreibung-mit-Italien.html",
+   "frist": "2027-05-31",
+   "region": "bund",
+   "tags": [
+    "KMU"
+   ],
+   "kurz": "Gefördert werden können FuE-Projekte, in denen neue Produkte, technische Dienstleistungen oder Verfahren mit großem Marktpotenzial entwickelt und im Anschluss an das Projekt in vermarktungsfähige Produkte überführt werden.. Die Antragstellu",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-07"
   },
   {
    "id": "eu-calls-1gsxce",
@@ -5106,22 +4896,6 @@
    "kurz": "HORIZON-CL6-2027-02-COMMUNITIES-02",
    "_q": "eu-calls",
    "entdeckt": "2026-11-24"
-  },
-  {
-   "id": "foerderung-bund-16lif13",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Dritte Änderung - KMU-innovativ: Zukunft der Wertschöpfung",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/10/2026-10-15-aenderungsbekanntmachung-wertschoepfung.html",
-   "frist": "2027-10-16",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Dritte Änderung der Richtlinie zur Förderung von Projekten im Programm \"KMU-innovativ: Zukunft der Wertschöpfung\" im Rahmen des Fachprogramms \"Zukunft der Wertschöpfung – Forschung zu Produktion, Dienstleistung und Arbeit\" sowie der Oktober",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-10-16"
   },
   {
    "id": "eu-calls-deykz3",
