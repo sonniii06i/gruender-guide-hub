@@ -257,9 +257,10 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Impressum erstellen",
       "Datenschutzerklärung + Cookie-Banner",
       "AGB (Allgemeine Geschäftsbedingungen)",
-      "Widerrufsbelehrung + Muster-Widerrufsformular",
+      "Widerrufsbelehrung, Muster-Formular und Widerrufsbutton",
       "Auftragsverarbeitungs-Verträge (AVV) Art. 28 DSGVO",
-      "Abmahn-Vermeidung + Abmahn-Schutz"
+      "Abmahn-Vermeidung + Abmahn-Schutz",
+      "Barrierefreiheit nach BFSG prüfen"
     ]
   },
   "gpsr-compliance": {
@@ -267,7 +268,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Scope-Check: Welche Produkte fallen drunter",
       "EU Responsible Person bestimmen (Art. 16)",
-      "Technische Dokumentation (Art. 9 + Anhang I)",
+      "Technische Dokumentation (Art. 9)",
       "Risk Assessment durchführen",
       "Recall + Krisen-Management aufsetzen",
       "Marketplace-Implikationen (Amazon / Kaufland / eBay / Etsy)"
@@ -279,7 +280,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Schwelle prüfen + Anwendbarkeit",
       "OSS-Antrag beim BZSt einreichen",
       "EU-USt-Sätze + korrekte Berechnung pro Land",
-      "Marketplace-Facilitator-Rule (kritisch!)",
+      "Marktplatz-Verkäufe richtig zuordnen",
       "Quartals-OSS-Meldung einreichen",
       "Retouren + Korrekturen via OSS",
       "Häufige Probleme + Lösungen"
@@ -331,7 +332,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Tool-Auswahl: Lexoffice vs. sevDesk vs. DATEV",
       "Bank-Konto-Sync einrichten",
-      "Rechnungs-Workflow + e-Rechnungs-Pflicht ab 2025",
+      "Rechnungs-Workflow + E-Rechnungspflicht",
       "Marketplace-Integration (Amazon / Shopify / eBay)",
       "StB-Schnittstelle + Hand-off",
       "GoBD-Compliance + Verfahrensdokumentation"
@@ -443,7 +444,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Runway berechnen + Trigger-Werte",
       "Szenarien-Modellierung (Best/Base/Worst)",
       "Cost-Levers + Notfall-Plan",
-      "Investoren-Reporting + Transparenz"
+      "Investoren-Reporting + Transparenz",
+      "Krisenfrüherkennung: StaRUG und Insolvenzfristen"
     ]
   },
   "insurance-stack": {
@@ -453,7 +455,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Produkthaftpflicht (Pflicht für physische Produkte)",
       "Cyber-Versicherung (Datenleck + Ransomware)",
       "D&O (Directors & Officers), Manager-Haftung",
-      "Berufsunfähigkeits-Versicherung (BU), Privat-Pflicht",
+      "Berufsunfähigkeits-Versicherung (BU), private Absicherung",
       "Berufshaftpflicht (für Beratungs-Tätigkeiten)",
       "Inhaltsversicherung + Geschäftsraum",
       "Versicherungs-Broker vs. DIY"
@@ -462,8 +464,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
   "logistik-3pl": {
     "titel": "Logistik-Skalierung: Self-Ship → 3PL → Multi-Warehouse",
     "schritte": [
-      "Phase 1: Self-Ship (0-500 Bestellungen/Mon)",
-      "Phase 2: 3PL-Partner wählen (500-5.000 Bestellungen/Mon)",
+      "Phase 1: Self-Ship (selbst packen und versenden)",
+      "Phase 2: 3PL-Partner wählen",
       "Internationaler Versand: EU + UK + USA",
       "Retoure-Management aufsetzen",
       "WMS / ERP-Integration für Skalierung",
@@ -957,7 +959,9 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Ist dein Produkt ein Elektrogerät?",
       "Bei der stiftung ear registrieren",
-      "WEEE-Nr. hinterlegen & laufende Pflichten"
+      "WEEE-Nr. hinterlegen & Kennzeichnung",
+      "Monats- und Jahresmeldungen an die stiftung ear",
+      "Andere EU-Länder und Batterien"
     ]
   },
   "amazon-produkt-anlegen": {
@@ -985,7 +989,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Was DAC7 ist und wen es betrifft",
       "Schwellen & Ausnahmen kennen",
-      "Daten bereitstellen, wenn die Plattform fragt"
+      "Daten bereitstellen, wenn die Plattform fragt",
+      "Jahresmitteilung prüfen und mit der Buchhaltung abgleichen"
     ]
   },
   "amazon-verkaeuferkonto-setup": {

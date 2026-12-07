@@ -3254,7 +3254,7 @@ export const PROVIDERS: Provider[] = [
       "Einrichtung und Vertrag laufen fast immer über die Kanzlei",
     ],
     signupTime: "1–2 Wochen",
-    url: "https://www.datev.de/web/de/mydatev/online-anwendungen/datev-unternehmen-online/",
+    url: "https://www.datev.de/web/de/shop/produkt-details/datev-unternehmen-online-95138",
   },
 
   // ============ HOSTING & CLOUD (Erweiterung 11/2026) ============
