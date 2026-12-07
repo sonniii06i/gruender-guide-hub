@@ -3443,10 +3443,29 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "Wyoming: $100 Initial Filing, $60 Annual Report. Beste Privatsphäre (keine Member-Disclosure). Empfohlen für Solo-LLCs.",
-        "Delaware: $110 Initial (aktuelle Certificate-of-Formation-Gebühr), $300/Jahr Franchise Tax (Pflicht-Mindestbetrag, auch bei 0 Umsatz). Empfohlen wenn Investoren / VCs geplant.",
-        "New Mexico: $50 Initial, KEIN Annual Report, KEINE Privacy-Schwächung. Günstigster Staat lifecycle, aber rare bei US-Banken.",
-        "Texas, Nevada, Florida: möglich aber meist teurer / strengere Annual-Pflichten."
+        "Wyoming: Articles of Organization 100 $, danach jährlich Annual Report mit License Tax von mindestens 60 $ (0,0002 × Vermögen in Wyoming, falls höher). Quelle: Gebührenliste des Wyoming Secretary of State (sos.wyo.gov/Business/Docs/BusinessFees.pdf), Stand 12/2026.",
+        "Delaware: Certificate of Formation 110 $, jährliche Annual Tax für LLCs 400 $ (fällig 1. Juni), auch ohne Umsatz. Lohnt sich, wenn du später Investoren aufnehmen willst, die Delaware erwarten. Stripe Atlas gründet LLCs nur in Delaware.",
+        "New Mexico: 50 $ für die Articles, kein jährlicher Annual Report für LLCs. Am günstigsten im Unterhalt. Gebühr vor dem Filing im Portal enterprise.sos.nm.gov gegenprüfen.",
+        "Texas, Florida, Nevada und andere: möglich. Vergleiche Gründungs- und Jahresgebühren beim jeweiligen Secretary of State. Ohne Bezug zu einem bestimmten Staat wählen Nicht-US-Gründer meist Wyoming oder New Mexico, mit Investorenplänen Delaware.",
+        "Wichtig für die Wahl: Der Bundesstaat ändert nichts an der IRS-Pflicht (Form 5472) und nichts an der deutschen Besteuerung. Er bestimmt nur Gebühren, Jahrespflichten und Datenschutz im öffentlichen Register."
+      ],
+      "externalLinks": [
+        {
+          "label": "Wyoming SOS, Gebührenliste (PDF)",
+          "url": "https://sos.wyo.gov/Business/Docs/BusinessFees.pdf"
+        },
+        {
+          "label": "Anbieter: Stripe Atlas (nur Delaware)",
+          "url": "/anbieter/stripe-atlas"
+        },
+        {
+          "label": "Anbieter: Firstbase",
+          "url": "/anbieter/firstbase"
+        },
+        {
+          "label": "Anbieter: doola",
+          "url": "/anbieter/doola"
+        }
       ]
     },
     "name": {
@@ -3466,9 +3485,20 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://icis.corp.delaware.gov/eCorp/EntitySearch/NameSearch.aspx"
         },
         {
-          "label": "New Mexico SOS Search",
-          "url": "https://portal.sos.state.nm.us/BFS/online/CorporationBusinessSearch"
+          "label": "New Mexico SOS Enterprise (Suche und Filing)",
+          "url": "https://enterprise.sos.nm.gov"
+        },
+        {
+          "label": "USPTO Trademark Search",
+          "url": "https://tmsearch.uspto.gov"
         }
+      ],
+      "checklist": [
+        "Namen in der Datenbank des Staats suchen (Links unten), auch ähnliche Schreibweisen",
+        "Endung wählen: LLC, L.L.C. oder Limited Liability Company",
+        "Keine geschützten Wörter wie Bank, Trust oder Insurance ohne Genehmigung",
+        "Prüfen, ob die passende .com-Domain und ein US-Markenregister-Eintrag (USPTO) frei sind",
+        "Exakt diese Schreibweise später überall verwenden: Articles, SS-4, Bank, Amazon, Stripe"
       ]
     },
     "registered-agent": {
@@ -3490,35 +3520,51 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Wyoming Registered Agent (RA + Mailing-Adresse)",
+          "label": "Wyoming Registered Agent (Preise)",
           "url": "https://www.wyomingregisteredagent.com"
         },
         {
-          "label": "Wyoming Registered Agent, Client-Login",
-          "url": "https://www.wyomingregisteredagent.com/client-login/"
+          "label": "Harbor Compliance, Registered Agent",
+          "url": "https://www.harborcompliance.com/registered-agent"
         },
         {
-          "label": "Northwest Registered Agent",
-          "url": "https://www.northwestregisteredagent.com"
+          "label": "Anbieter: Northwest Registered Agent",
+          "url": "/anbieter/northwest-registered-agent"
         },
         {
-          "label": "Harbor Compliance",
-          "url": "https://www.harborcompliance.com"
+          "label": "Cloud Peak Law (heute wyomingllcattorney.com)",
+          "url": "https://wyomingllcattorney.com"
         },
         {
-          "label": "Cloud Peak Law",
-          "url": "https://www.cloudpeaklaw.com"
+          "label": "Anbieter: Firstbase (Agent + Mailroom)",
+          "url": "/anbieter/firstbase"
+        },
+        {
+          "label": "Anbieter: doola",
+          "url": "/anbieter/doola"
+        },
+        {
+          "label": "Anbieter: Bizee",
+          "url": "/anbieter/bizee-incfile"
         }
       ],
       "extendedNotes": [
-        "Wyoming Registered Agent (wyomingregisteredagent.com): $25/Jahr Registered Agent in Wyoming + optionaler Business-Mailing-Address-/Mail-Forwarding-Service. Diese zugewiesene US-Adresse kannst du als Geschäfts-/Postanschrift der LLC verwenden, z.B. in den Articles of Organization, auf Form SS-4 (EIN), im BOI-Report und bei der Bank-Eröffnung. Bestehende Kunden verwalten Mail-Scans & Filings im Client-Login (wyomingregisteredagent.com/client-login).",
-        "WICHTIG Unterschied: Der Registered Agent ist die gesetzlich vorgeschriebene Zustell-Adresse für Behörden/Klagen im Staat. Die Mailing-/Business-Address ist die optionale Post-Anschrift, die du auf Formularen und gegenüber Geschäftspartnern angibst, beim selben Anbieter oft im Paket, aber zwei getrennte Dinge.",
-        "Northwest: $125/Jahr, sehr seriös, kostenlose Mail-Forwarding.",
-        "Harbor Compliance: $89/Jahr.",
-        "Cloud Peak Law: ab $350/Jahr inkl. Trust-/Privacy-Setup für Wyoming.",
-        "WICHTIG: Alle sind seriös, KEIN \"Cheap LegalZoom\" wählen, die schlampen oft mit Annual Reports."
+        "Registered Agent und Postadresse sind zwei Dinge. Der Agent ist die gesetzliche Zustelladresse für Behörden und Klagen im Gründungsstaat. Die Mailing- oder Business-Adresse ist die Anschrift, die du auf Formularen und gegenüber Partnern nutzt. Viele Anbieter verkaufen beides, aber als getrennte Posten.",
+        "Wyoming Registered Agent: 99 $/Jahr für den Agenten, LLC-Gründung für 202 $ inklusive Staatsgebühr, Postadresse mit Scan-Service 19 $/Monat (laut eigener Website, Stand 12/2026).",
+        "Harbor Compliance: 99 $ im ersten Jahr, danach 159 $/Jahr (laut eigener Website, Stand 12/2026).",
+        "Northwest Registered Agent und Cloud Peak Law: Preise auf der jeweiligen Website prüfen, wir konnten sie im Dezember 2026 nicht automatisch abrufen.",
+        "Komplettpakete für Nicht-US-Gründer: Stripe Atlas 500 $ einmalig inklusive Staatsgebühr, EIN und erstem Jahr Agent, danach 100 $/Jahr, nur Delaware. Firstbase: Agent 299 $/Jahr, Steuer-Filing 899 $/Jahr. doola Starter 193 $/Jahr als Aktionspreis (regulär 297 $). Bizee ab 0 $ plus Staatsgebühr. Alle Preise Stand 12/2026 laut Anbieterseiten.",
+        "Achte beim Vergleich darauf, was ab dem zweiten Jahr kostet. Lockpreise im ersten Jahr sind üblich, die Verlängerung ist der eigentliche Preis.",
+        "Die Agent-Adresse taugt nicht für alles: Mercury lehnt laut eigener Hilfe Registered-Agent- und virtuelle Adressen als Firmenadresse ab. Kläre vor der Bank, welche Adresse du dort angibst."
       ],
-      "description": "JEDER Staat verlangt einen Registered Agent mit physischer Adresse im Staat. Viele Anbieter (z.B. Wyoming Registered Agent, Northwest) bündeln dazu eine US-Mailing-/Business-Adresse, die du als Post-Anschrift der LLC für SS-4, BOI, Bank & Articles nutzt."
+      "description": "Jeder Bundesstaat verlangt einen Registered Agent mit physischer Adresse im Staat. Viele Anbieter verkaufen dazu eine Postadresse mit Scan-Service. Vergleiche die Preise ab dem zweiten Jahr und kläre vorher, ob deine Bank diese Adresse als Firmenadresse akzeptiert.",
+      "checklist": [
+        "Anbieter wählen und Preis ab Jahr 2 notieren",
+        "Prüfen, ob Annual-Report-Erinnerung oder -Filing enthalten ist",
+        "Prüfen, ob eine Postadresse mit Scan-Service dabei ist oder extra kostet",
+        "Kündigungsweg und Auto-Renewal notieren",
+        "Agent-Name und Adresse exakt so in die Articles übernehmen"
+      ]
     },
     "articles": {
       "fields": [
@@ -3546,20 +3592,21 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://sos.wyo.gov/forms/business/llc/llc-articlesorganization.pdf"
         },
         {
-          "label": "Delaware Filing (PDF)",
-          "url": "https://corp.delaware.gov/aboutagency/"
+          "label": "Delaware Division of Corporations",
+          "url": "https://corp.delaware.gov"
         },
         {
-          "label": "New Mexico Filing",
-          "url": "https://portal.sos.state.nm.us/BFS/online"
+          "label": "New Mexico SOS Enterprise (Filing)",
+          "url": "https://enterprise.sos.nm.gov"
         }
       ],
       "extendedNotes": [
-        "WYOMING, Offizielles Initial Filing direkt beim Secretary of State: Online über das WyoBiz-Portal (sos.wyo.gov → Online Business Services → New Business Entity Wizard). Gebühr $100, Zahlung mit Visa/MasterCard, online-Bestätigung typisch in wenigen Werktagen. Das ist der direkte Behördenweg OHNE Service-Anbieter.",
-        "Pflichtangaben in den Wyoming Articles: LLC-Name (mit Endung), Principal Office Address, Registered-Agent-Name + Adresse (in Wyoming), Organizer-Name + Unterschrift. Als Principal/Mailing Address kannst du die vom Registered Agent (z.B. Wyoming Registered Agent) zugewiesene US-Adresse eintragen.",
-        "Papierweg Wyoming (langsamer): Articles-of-Organization-PDF ausfüllen + per Post mit Scheck/Money-Order an: Wyoming Secretary of State, Herschler Building East, 122 W 25th St, Suite 101, Cheyenne, WY 82002-0020, USA.",
-        "Tipp: Northwest, Harbor, Cloud Peak Law oder Wyoming Registered Agent machen das Filing für dich, kostet $39-125 zusätzlich, spart aber mind. 1h Bürokratie. Direkt beim SOS sparst du diese Service-Gebühr.",
-        "Du bekommst (online sofort, per Post 2-4 Wochen) ein Stamped PDF / Certificate of Organization, DAS ist dein Beweis-Dokument für Bank, IRS etc."
+        "Wyoming direkt beim Secretary of State: online über WyoBiz (sos.wyo.gov, Online Business Services, New Business Entity Wizard). Gebühr 100 $, Zahlung per Kreditkarte. So sparst du die Servicegebühr eines Anbieters.",
+        "Pflichtangaben in Wyoming: LLC-Name mit Endung, Principal Office Address, Name und Adresse des Registered Agent in Wyoming, Name und Unterschrift des Organizers.",
+        "Papierweg Wyoming: PDF ausfüllen und mit Scheck oder Money Order an Wyoming Secretary of State, Herschler Building East, 122 W 25th St, Suite 101, Cheyenne, WY 82002-0020, USA. Dauert deutlich länger als online.",
+        "Delaware: Certificate of Formation (110 $) über die Division of Corporations oder über deinen Registered Agent. New Mexico: Articles (50 $) über enterprise.sos.nm.gov.",
+        "Selbst machen oder abgeben: Wenn du nur filen willst, kostet es dich die Staatsgebühr und etwa eine Stunde. Ein Paketanbieter lohnt sich, wenn er auch EIN, Agent und Erinnerungen übernimmt. Prüfe, ob die Staatsgebühr im Paketpreis steckt.",
+        "Ergebnis ist das gestempelte Certificate oder die Articles mit Filing-Nummer. Speichere das PDF, Bank und IRS fragen danach."
       ],
       "description": "Gründungsdokument (Initial Filing) direkt beim Secretary of State des gewählten Staats einreichen, Wyoming online via WyoBiz-Portal des Wyoming SOS. Bestätigung 1-10 Werktage online, 2-4 Wochen per Brief."
     },
@@ -3581,20 +3628,31 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.irs.gov/pub/irs-pdf/fss4.pdf"
         },
         {
-          "label": "SS-4 Anleitung (DE-Übersicht)",
-          "url": "https://www.irs.gov/pub/irs-pdf/iss4.pdf"
+          "label": "Instructions for Form SS-4 (IRS)",
+          "url": "https://www.irs.gov/instructions/iss4"
         }
       ],
-      "warning": "Häufiger Fehler: Zeile 7b mit \"N/A\" oder \"0\" zu füllen → Antrag wird zurückgeschickt. Lass das Feld KOMPLETT leer.",
+      "warning": "Line 7b nicht leer lassen. Die IRS-Anleitung sagt: Hat die verantwortliche Person keine SSN oder ITIN und kann keine bekommen, trägst du „foreign“ oder „N/A“ ein. Und schick den Antrag nicht doppelt, sonst bekommst du im schlechtesten Fall zwei EINs.",
       "extendedNotes": [
-        "Postanschrift (für Brief, dauert 8+ Wochen): Internal Revenue Service, Attn: EIN International Operation, Cincinnati, OH 45999, USA",
-        "Fax-Nummer (international, dauert 4-6 Wochen): +1-855-641-6935",
-        "Fax-Nummer (US-intern, falls jemand mit US-Telefon): +1-304-707-9471",
-        "WICHTIG SS-4 Zeile 7b: Bei non-US Founder ohne SSN/ITIN das Feld FREI lassen UND in Zeile 9a \"LLC\" + Zeile 10 \"Banking purposes\" ankreuzen.",
-        "WICHTIG SS-4 Zeile 11 (Closing month): typisch \"December\" für Kalenderjahr.",
-        "Falls du einen US-Steuerberater (CPA) hast, kann er als \"Authorized Representative\" via Form SS-4 + Form 8821 dein EIN in 1-2 Werktagen beantragen ($150-300 Service)."
+        "Der Online-Antrag der IRS setzt eine SSN oder ITIN voraus. Ohne beides bleiben dir Telefon, Fax oder Post.",
+        "Telefon (nur für Antragsteller ohne Sitz in den USA): +1 267-941-1099, kein Gratis-Anruf, Montag bis Freitag 6 bis 23 Uhr Eastern Time, also 12 bis 5 Uhr deutscher Zeit. Die EIN gibt es meist direkt im Gespräch. Füll das SS-4 vorher aus, die IRS-Mitarbeiter fragen es Zeile für Zeile ab.",
+        "Fax aus dem Ausland: +1 304-707-9471. Laut IRS kommt die EIN per Fax in der Regel binnen 4 Werktagen zurück, wenn du eine Rückfaxnummer angibst. Online-Faxdienste funktionieren.",
+        "Die Nummer 855-641-6935 ist nur für Antragsteller mit Sitz in einem US-Bundesstaat. Ohne US-Sitz und innerhalb der USA gilt 855-215-1627.",
+        "Post (ohne US-Sitz): Internal Revenue Service, Attn: EIN International Operation, Cincinnati, OH 45999, USA. Laut IRS rund 4 Wochen.",
+        "Line 9a: Für eine Single-Member-LLC eines Ausländers kreuzt du „Other“ an und schreibst laut IRS-Anleitung „Foreign-owned U.S. disregarded entity filing Form 5472“ dazu.",
+        "Line 12 (Closing month): meist December für das Kalenderjahr.",
+        "Third Party Designee: Wenn ein Dienstleister den Antrag für dich stellt, trägst du ihn im Designee-Feld ein und unterschreibst. Seine Vollmacht endet mit Vergabe der EIN.",
+        "Abgeben oder selbst machen: Der Anruf kostet dich 30 bis 60 Minuten und eine Telefonrechnung. Paketanbieter wie Stripe Atlas, Firstbase oder doola haben die EIN im Paket, Einzelservices nehmen dafür Geld. Die IRS selbst verlangt nichts."
       ],
-      "description": "Tax-ID via Form SS-4 (für non-US Founder ohne SSN: Fax oder Brief, KEIN Online-Antrag möglich!). Dauert 4-6 Wochen per Fax, 8+ Wochen per Brief."
+      "description": "Die EIN ist die Steuernummer der LLC. Ohne SSN oder ITIN geht der Online-Antrag nicht. Für Gründer ohne US-Sitz gibt es den Telefonweg (+1 267-941-1099), Fax (+1 304-707-9471, Antwort meist binnen 4 Werktagen) oder Post (rund 4 Wochen). Die IRS verlangt keine Gebühr.",
+      "checklist": [
+        "SS-4 vollständig ausfüllen, bevor du anrufst oder faxt",
+        "Line 7b: „foreign“ oder „N/A“, wenn du keine SSN/ITIN hast",
+        "Line 9a: Other + „Foreign-owned U.S. disregarded entity filing Form 5472“",
+        "Line 10: Started new business, Line 12: December",
+        "Unterschrift als Member, Rückfaxnummer angeben",
+        "EIN-Bestätigung (CP 575 oder Fax-Bestätigung) als PDF ablegen"
+      ]
     },
     "operating-agreement": {
       "checklist": [
@@ -3608,41 +3666,35 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Northwest Free OA Template",
-          "url": "https://www.northwestregisteredagent.com/llc/operating-agreement-template"
-        },
-        {
-          "label": "Cloud Peak Law OA Templates",
-          "url": "https://www.cloudpeaklaw.com/wyoming-llc/operating-agreement/"
+          "label": "Cloud Peak Law, Wyoming-Vorlagen",
+          "url": "https://wyomingllcattorney.com"
         }
       ],
-      "description": "Nicht überall Pflicht (Wyoming/NM nicht, Delaware faktisch ja), aber für Banken & CPAs erforderlich. Single-Member-Template reicht."
+      "description": "Wyoming und New Mexico schreiben kein Operating Agreement vor, Banken und Steuerberater wollen es trotzdem sehen. Für eine Ein-Personen-LLC reicht eine solide Vorlage.",
+      "extendedNotes": [
+        "Kostenlose Vorlagen haben viele Registered Agents im Kundenbereich. Ein US-Anwalt kostet für ein einfaches Single-Member-Agreement grob einige hundert Dollar.",
+        "Schreib Name und Adresse exakt wie in den Articles. Unterschrift reicht, eine Beglaubigung brauchst du nicht."
+      ]
     },
     "boi": {
       "checklist": [
-        "Pass-Kopie + Pass-Foto (Front-Side)",
-        "Wohnadresse",
-        "Vollständiger Name + Geburtsdatum",
-        "Nationalitäts-/Pass-Nummer",
-        "LLC-Daten (Name, EIN, Filing-Datum, Adresse)",
-        "Filing innerhalb 30 Tagen nach Gründung"
+        "Prüfen: Wurde deine LLC in einem US-Bundesstaat gegründet? Dann bist du von der BOI-Meldung befreit.",
+        "Keinen Dienstleister für eine BOI-Meldung bezahlen, der Posten fällt weg",
+        "Alte Angebote oder Rechnungen für „BOI Filing“ kündigen bzw. reklamieren",
+        "Pflicht bleibt nur für ausländische Gesellschaften, die sich in einem US-Staat registriert haben (foreign reporting companies)"
       ],
       "externalLinks": [
         {
-          "label": "FinCEN BOI E-Filing",
-          "url": "https://boiefiling.fincen.gov"
-        },
-        {
-          "label": "FinCEN BOI FAQ",
-          "url": "https://www.fincen.gov/boi-faqs"
+          "label": "FinCEN, Beneficial Ownership Information (Stand der Regel)",
+          "url": "https://www.fincen.gov/boi"
         }
       ],
-      "warning": "Bußgeld bis $591/Tag bei Versäumnis (CTA 2024 Update). Im schlimmsten Fall: bis 2 Jahre Haft.",
+      "warning": "Seit der Endregel vom August 2026 sind US-Gesellschaften dauerhaft befreit. Wer dir noch eine BOI-Meldung für deine US-LLC verkaufen will, verkauft dir nichts, was du brauchst.",
       "extendedNotes": [
-        "Postanschrift (NICHT für BOI, BOI ist ONLINE-only!): nicht nötig",
-        "Ein Service-Anbieter (z.B. Cloud Peak Law, Harbor) erledigt BOI für $50-150 mit. Empfohlen, weil Pflicht-Wechsel oft."
+        "FinCEN schreibt dazu: „U.S. companies are exempt from BOI reporting requirements and therefore, are no longer required to file BOI reports.“ Die Ausnahme kam zuerst mit der Interim Final Rule vom 26.03.2025 und wurde mit der Endregel vom 11.08.2026 dauerhaft.",
+        "Das gilt unabhängig davon, wo du als Gründer wohnst. Entscheidend ist, dass die LLC in den USA gegründet wurde."
       ],
-      "description": "Beneficial Ownership Information Report, Pflicht für ALLE neu gegründeten LLCs seit 2024. Frist: 30 Tage nach Gründung."
+      "description": "Die BOI-Meldung an FinCEN ist für US-Gesellschaften entfallen, auch für LLCs mit Gründern aus Deutschland. Du musst nichts melden."
     },
     "bank": {
       "checklist": [
@@ -3666,25 +3718,35 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Mercury",
-          "url": "https://mercury.com"
+          "label": "Anbieter: Mercury",
+          "url": "/anbieter/mercury"
         },
         {
-          "label": "Wise Business",
-          "url": "https://wise.com/business"
+          "label": "Anbieter: Wise Business",
+          "url": "/anbieter/wise-business"
         },
         {
-          "label": "Relay",
-          "url": "https://relayfi.com"
+          "label": "Anbieter: Relay",
+          "url": "/anbieter/relay"
+        },
+        {
+          "label": "Anbieter: Payoneer",
+          "url": "/anbieter/payoneer"
+        },
+        {
+          "label": "Anbieter: Airwallex",
+          "url": "/anbieter/airwallex"
         }
       ],
       "extendedNotes": [
-        "Mercury: 100 % remote, akzeptiert non-US Founder von 200+ Ländern. Ablehnungsgrund: bestimmte Hochrisiko-Geschäftsmodelle (Crypto, Adult, Cannabis).",
-        "Wise Business: kein dezidiertes US-Bankkonto, aber USD-IBAN + ACH-Routing, funktioniert für die meisten Use Cases.",
-        "Relay: gut wenn du Business-Buchhaltung mit Tools wie QuickBooks integrieren willst.",
-        "HSBC, Citibank, Chase: VERLANGEN persönliche Vorstellung in einer US-Filiale, nicht remote möglich."
+        "Mercury: nimmt laut eigener Hilfe auch Gründer, die nicht in den USA wohnen. Als Firmenadresse akzeptiert Mercury aber keine Postfächer, virtuellen Adressen oder Registered-Agent-Adressen und kann einen Nachweis über US-Geschäftstätigkeit verlangen. Plane dafür eine echte Adresse ein.",
+        "Wise Business: USD-Kontodaten mit Routing- und Kontonummer für ACH-Eingänge, kein klassisches US-Bankkonto. Reicht für Auszahlungen von Amazon, Stripe und Kunden.",
+        "Payoneer und Airwallex: gut als Empfangskonto für Marktplatz-Auszahlungen, für ausgehende US-Zahlungen eingeschränkter als eine Bank.",
+        "Relay: Frag vor dem Antrag nach, ob Relay ohne SSN oder ITIN eröffnet. Bisher war das eine Hürde für Gründer ohne US-Steuernummer.",
+        "Filialbanken wie Chase, Bank of America oder Wells Fargo eröffnen Firmenkonten für Nicht-Residenten in der Regel nur mit Besuch in einer US-Filiale.",
+        "Häufigster Ablehnungsgrund in der Praxis: Adresse und Name passen nicht exakt zu Articles und EIN-Bescheid, oder das Geschäftsmodell ist nicht klar beschrieben. Leg eine kurze Beschreibung mit Website, Produkten und Kundenländern bereit."
       ],
-      "description": "Mercury (für Tech-/Online-Brands optimiert), Wise Business (Multi-Currency, kein USD-Konto im klassischen Sinn), Relay (gut für Buchhaltung-Integration)."
+      "description": "Für eine frische LLC ohne US-Wohnsitz sind Fintechs der realistische Weg: Mercury (echtes Konto, strenge Adressregeln), Wise Business (USD-Kontodaten), Payoneer oder Airwallex (Empfang). Filialbanken wollen dich meist persönlich sehen."
     },
     "bookkeeping": {
       "checklist": [
@@ -3705,30 +3767,31 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://quickbooks.intuit.com"
         },
         {
-          "label": "Xero",
-          "url": "https://www.xero.com"
+          "label": "Anbieter: Xero",
+          "url": "/anbieter/xero"
         },
         {
-          "label": "Wave (free)",
+          "label": "Wave",
           "url": "https://www.waveapps.com"
         },
         {
           "label": "Bench (managed bookkeeping)",
-          "url": "https://bench.co"
+          "url": "https://www.bench.co"
         },
         {
           "label": "Pilot (managed bookkeeping)",
           "url": "https://pilot.com"
         }
       ],
-      "warning": "Buchhaltung NICHT erst zum Year-End anfangen. CPA-Stundensatz für 'Catch-up Bookkeeping': 100-300 $/Stunde. Monatliche Reconciliation = Pflicht.",
+      "warning": "Fang mit der Buchhaltung nicht erst zum Jahresende an. Nachträgliches Aufarbeiten (Catch-up Bookkeeping) kostet beim CPA deutlich mehr als ein monatlicher Abgleich mit dem Kontoauszug.",
       "extendedNotes": [
-        "QuickBooks ist US-Standard, fast jeder US-CPA nutzt es. Wenn du US-CPA für 5472 hast: QuickBooks erspart Stunden Reibung.",
-        "Xero ist global, wenn dein DE-Steuerberater bereits Xero nutzt, kann er ggf. parallel reinschauen (sparsamer Workflow).",
-        "Wave: 100 % kostenlos für Buchhaltung. Payroll-Add-On kostenpflichtig (~20-40 $/Mon, nur falls US-Mitarbeiter).",
-        "Managed-Bookkeeping (Bench/Pilot): 200-500 $/Mon, sie machen Reconciliation + Reports für dich. Lohnt ab ~5k $/Mon Umsatz wenn dein Zeit-Wert hoch ist.",
-        "Owner's Draw vs. Salary: Single-Member-Disregarded-Entity = kein Salary möglich (du zahlst dich selbst per Owner's Draw, das ist KEINE deductible expense).",
-        "5472-Reporting kommt direkt aus Bookkeeping-Daten: 'Reportable Transactions' = alle Owner's Draws / Capital Contributions / Inter-Company-Transfers."
+        "QuickBooks ist bei US-Steuerberatern (CPA) Standard. Wenn dein CPA damit arbeitet, spart dir das Abstimmung.",
+        "Xero US: Listenpreise laut Website Early 27 $/Monat, Growing 59 $/Monat, Established 97 $/Monat, in den ersten drei Monaten oft stark rabattiert (Stand 12/2026).",
+        "Wave: Buchhaltung kostenlos, Zusatzfunktionen kosten extra.",
+        "Bench bietet laut Website laufende Buchhaltung ab 399 $/Monat (Stand 12/2026). Pilot nennt Preise auf Anfrage. Managed Bookkeeping lohnt sich erst, wenn du viele Transaktionen hast.",
+        "Für eine LLC mit wenigen Buchungen reicht oft eine saubere Tabelle plus Kontoauszüge, solange jede Zahlung zwischen dir und der LLC erkennbar ist. Genau diese Zahlungen braucht der CPA für Form 5472.",
+        "Owner's Draw: Bei einer Single-Member-LLC zahlst du dir kein Gehalt, du entnimmst. Entnahmen und Einlagen sind meldepflichtige Transaktionen in Form 5472.",
+        "Die IRS-Anleitung zu Form 5472 verlangt Aufzeichnungen über die Transaktionen mit dir als Eigentümer. Fehlen sie, droht dieselbe Strafe wie für ein fehlendes Formular."
       ],
       "description": "LLC braucht saubere Buchhaltung, getrennt von DE-Buchhaltung, für 5472-Reporting + Bank-Accounting. Standard: QuickBooks Online (US-Standard), Xero (international, etwas günstiger), Wave (kostenlos für Single-Owner ohne Payroll)."
     },
@@ -3752,39 +3815,41 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.taxjar.com"
         },
         {
-          "label": "Anrok (für SaaS)",
-          "url": "https://www.anrok.com"
-        },
-        {
           "label": "Sales Tax Institute (Übersicht)",
           "url": "https://www.salestaxinstitute.com"
         },
         {
           "label": "Streamlined Sales Tax Project",
           "url": "https://www.streamlinedsalestax.org"
+        },
+        {
+          "label": "Anrok (Sales Tax für SaaS)",
+          "url": "https://www.anrok.com"
+        },
+        {
+          "label": "Tool: Sales-Tax-Nexus-Check",
+          "url": "/cockpit/sales-tax-nexus"
         }
       ],
-      "warning": "Sales-Tax-Nexus ist NICHT optional. Bei aktiver US-Customer-Base ist Compliance Pflicht. Strafzahlungen + Audits können Existenz bedrohen, JETZT korrekt aufsetzen.",
+      "warning": "Sales Tax betrifft dich, sobald du in einem Bundesstaat die Schwelle für Economic Nexus überschreitest. Schwellen und Regeln unterscheiden sich je Staat und ändern sich. Prüfe sie bei der Steuerbehörde des Staats, bevor du dich darauf verlässt.",
       "extendedNotes": [
-        "Wayfair-Decision (South Dakota v. Wayfair, 2018): Bundesstaaten dürfen Sales-Tax von Out-of-State-Sellers verlangen ohne physical presence, economic nexus reicht.",
-        "Threshold-Beispiele 2026: California 500k $, Texas 500k $, New York 500k $/100 Transactions, Florida 100k $, Pennsylvania 100k $. Jedes State eigene Regeln.",
-        "Marketplace-Facilitator-Laws: Amazon/Etsy/eBay etc. ziehen Sales-Tax automatisch ein und remitten, DU musst aber trotzdem in jedem Bundesstaat Filing einreichen (auch wenn 0 $ direkt-Sale).",
-        "DTC vs. Marketplace: bei reinem Amazon-Selling oft 0-Filing-Pflicht. Bei eigenem Shopify-Shop: jeder Bundesstaat selbst.",
-        "Compliance-Risiko: Strafen bis 50 % der nicht abgeführten Steuer + Zinsen. Bei Audit (typisch 3-6 Jahre rückwirkend) schnell 5-stellig.",
-        "TaxJar AutoFile: 30-50 $/Bundesstaat/Mon, automatisches Filing. Sweet-Spot für DTC-Brands mit 5-15 aktiven States.",
-        "Anrok: speziell für SaaS, kennt die SaaS-Sales-Tax-Regeln (NY, OH, TX besteuern SaaS, CA nicht)."
+        "South Dakota v. Wayfair (2018): Seitdem dürfen Bundesstaaten Sales Tax auch von Händlern ohne physische Präsenz verlangen, sobald Umsatz- oder Transaktionsschwellen erreicht sind (Economic Nexus).",
+        "Marketplace Facilitator: Amazon, Etsy, eBay und Walmart ziehen in den meisten Staaten die Sales Tax selbst ein und führen sie ab. Ob du für diese Verkäufe trotzdem registriert sein oder Nullmeldungen abgeben musst, regelt jeder Staat anders.",
+        "Eigener Shop (Shopify, WooCommerce): Hier bist du selbst zuständig. Shopify Tax, Stripe Tax, TaxJar oder Avalara zeigen dir, wo du Schwellen erreichst.",
+        "SaaS wird nicht überall besteuert. Anrok und Avalara führen dazu je Staat Listen.",
+        "Selbst machen oder abgeben: Bei ein bis drei Staaten ist Selbstmelden machbar. Ab mehreren Staaten mit monatlichen Fristen lohnt ein Filing-Service, Preise je nach Anbieter und Zahl der Staaten.",
+        "Die IRS hat mit Sales Tax nichts zu tun. Zuständig ist das Department of Revenue jedes einzelnen Staats."
       ],
-      "description": "Seit Wayfair-Decision 2018: jeder US-Bundesstaat verlangt Sales-Tax bei Online-Verkäufen ab Schwellenwert (Economic Nexus). Typisch 100k $ Umsatz ODER 200 Transactions pro Bundesstaat. Pflicht-Registrierung + Filing pro Bundesstaat einzeln."
+      "description": "Sales Tax ist Sache der einzelnen Bundesstaaten. Seit dem Wayfair-Urteil 2018 reicht wirtschaftliche Präsenz (Umsatz oder Zahl der Transaktionen über der Schwelle des Staats). Marktplätze wie Amazon führen die Steuer meist selbst ab, im eigenen Shop bist du zuständig."
     },
     "estimated-tax": {
       "checklist": [
-        "Klärung mit US-CPA: hast du US-Source-Income? Reine non-US-customer-Sales = typisch KEIN US-Source. US-Customers + US-Lager + US-Marketing = US-Source",
-        "Bei US-Source-Income: ITIN beantragen (siehe ITIN-Step) wenn nicht vorhanden",
-        "Quarterly Estimated Tax-Berechnung: ~25-37 % auf US-Source-Profit (Federal) + State-Tax wenn applicable",
-        "Quarterly Filing-Termine: 15. April, 15. Juni, 15. September, 15. Januar des Folgejahres",
-        "Zahlung via IRS Direct Pay (online, Bankkonto) ODER EFTPS (Pflicht-Registrierung, 5-7 Tage)",
-        "Year-End: Form 1040-NR (Non-Resident) ODER 1040 (mit ITIN als Resident-Alien) bis 15. April des Folgejahres",
-        "Safe-Harbor-Regel: wenn du 100 % der Vorjahres-Steuer als Estimated zahlst, keine Penalties bei Year-End"
+        "Mit US-CPA klären, ob deine LLC in den USA gewerblich tätig ist (ETBUS) und ob Gewinne einer US-Betriebsstätte zuzurechnen sind",
+        "Wenn nein: keine Estimated Tax, aber trotzdem jedes Jahr Form 5472 mit Pro-forma-1120",
+        "Wenn ja: Steuererklärung 1040-NR für dich als Eigentümer, Vorauszahlungen über Form 1040-ES (NR)",
+        "Für die 1040-NR brauchst du eine ITIN (W-7 wird mit der Erklärung eingereicht)",
+        "Zahlung über IRS Direct Pay oder EFTPS",
+        "Ergebnis und Belege an den deutschen Steuerberater geben"
       ],
       "externalLinks": [
         {
@@ -3804,16 +3869,14 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.eftps.gov"
         }
       ],
-      "warning": "Bei US-Source-Income IGNORIEREN: ITIN-/EIN-Audit-Trigger. IRS hat seit 2020 verschärft. Mit US-CPA jährlich klären, NICHT raten.",
+      "warning": "Ob deine LLC US-Einkommen versteuern muss, hängt am Einzelfall: Personal, Büro oder abhängige Vertreter in den USA, Betriebsstätte nach dem DBA. Lass das einmal von einem US-CPA prüfen, statt es zu raten.",
       "extendedNotes": [
-        "Häufiger Irrtum: 'LLC zahlt Steuer', NEIN. Single-Member-LLC ist transparent, der Owner zahlt. Multi-Member-LLC: Partnership-Tax (Form 1065).",
-        "Effectively Connected Income (ECI) vs. FDAP: ECI = aktive Geschäftstätigkeit in USA → 25-37 % Steuer (graduated). FDAP = passive Einkünfte (Royalties, Interest, Dividends) → 30 % Withholding (oft via DBA reduziert).",
-        "DBA Deutschland-USA: deutsche Steuern auf US-Income sind in DE als ausländische Steuer ANRECHENBAR (§34c EStG), keine Doppelbesteuerung wenn korrekt deklariert.",
-        "Bei reinem Online-Business OHNE US-Mitarbeiter / US-Lager / US-Marketing: oft KEIN US-Source-Income → kein 1040-ES nötig (nur 5472).",
-        "Bei US-Lager (FBA-Inventory): wird zunehmend als 'effectively connected' gewertet, IRS-Auslegung ist im Wandel, mit US-CPA klären.",
-        "Penalties bei Versäumnis: 0,5 % pro Monat unbezahlt, bis 25 % der unbezahlten Steuer. Plus Underpayment-Penalty (~5-10 %)."
+        "Eine Single-Member-LLC zahlt selbst keine Bundessteuer. Steuerpflichtig wärst du als Eigentümer, und zwar nur, wenn die LLC in den USA gewerblich tätig ist und Gewinne einer US-Betriebsstätte zuzurechnen sind.",
+        "Multi-Member-LLC: gilt in den USA standardmäßig als Partnership und gibt Form 1065 ab. Für ausländische Partner gelten Quellensteuer-Regeln, das gehört in Profi-Hände.",
+        "Online-Geschäft ohne Personal, Büro oder abhängige Vertreter in den USA führt in vielen Fällen zu keiner US-Einkommensteuer. Bei eigenem US-Lager oder US-Mitarbeitern sieht das anders aus. Lass diese Fälle prüfen.",
+        "Wenn US-Steuer anfällt, regelt das DBA Deutschland-USA, ob und wie Deutschland sie berücksichtigt. Das ist Sache deines deutschen Steuerberaters."
       ],
-      "description": "Single-Member-LLC ist 'Disregarded Entity' → Profite werden auf Owner's Tax Return reportiert. Bei US-Source-Income (z.B. US-Mitarbeiter, US-Inventory) muss Owner Estimated Tax quarterly einreichen via Form 1040-ES (für ITIN-Inhaber) bzw. 1040-NR-ES (für Non-Resident-Aliens)."
+      "description": "Die meisten Gründer mit reinem Online-Geschäft aus Deutschland zahlen über die LLC keine US-Einkommensteuer. Ob das für dich gilt, hängt an US-Personal, US-Büro oder abhängigen Vertretern. Nur wenn US-Steuer anfällt, kommen 1040-NR, ITIN und Vorauszahlungen ins Spiel."
     },
     "itin": {
       "externalLinks": [
@@ -3822,24 +3885,29 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.irs.gov/pub/irs-pdf/fw7.pdf"
         },
         {
-          "label": "W-7 Anleitung",
-          "url": "https://www.irs.gov/pub/irs-pdf/iw7.pdf"
+          "label": "Instructions for Form W-7 (IRS)",
+          "url": "https://www.irs.gov/instructions/iw7"
         },
         {
-          "label": "Acceptance Agent finden",
+          "label": "IRS, Acceptance Agents in Deutschland",
           "url": "https://www.irs.gov/individuals/international-taxpayers/acceptance-agents-germany"
         }
       ],
       "extendedNotes": [
-        "Postanschrift Form W-7: Internal Revenue Service, ITIN Operation, P.O. Box 149342, Austin, TX 78714-9342, USA",
-        "Pass-Kopie muss von einem \"Certified Acceptance Agent\" (CAA) oder einer US-Botschaft beglaubigt werden, KEINE Notar-Beglaubigung in DE akzeptiert!",
-        "Bearbeitungszeit: 7-11 Wochen. Plane das ein.",
-        "Bei Single-Member-LLC mit Disregarded-Entity-Status brauchst du KEIN ITIN, nur EIN."
+        "Eine ITIN gibt es nur für einen Steuerzweck. Laut IRS reichst du die W-7 in der Regel zusammen mit der Steuererklärung ein, für die du die ITIN brauchst, und heftest sie vorne an. Für einige Fälle gibt es Ausnahmen, die in der W-7-Anleitung aufgezählt sind.",
+        "Postanschrift: Internal Revenue Service, ITIN Operation, P.O. Box 149342, Austin, TX 78714-9342, USA.",
+        "Bearbeitungszeit laut IRS: 7 Wochen, 9 bis 11 Wochen in der Hochsaison (15. Januar bis 30. April) oder wenn du aus dem Ausland einreichst.",
+        "Ein Certifying Acceptance Agent (CAA) prüft deinen Pass und gibt ihn dir sofort zurück. Ohne CAA musst du das Original oder eine beglaubigte Kopie der ausstellenden Behörde schicken. Eine deutsche Notarbeglaubigung reicht nicht.",
+        "Für eine Single-Member-LLC ohne US-Steuerpflicht brauchst du keine ITIN, die EIN genügt."
       ],
-      "description": "Nur falls du persönlich US-Steuern zahlen musst (z.B. Multi-Member-LLC mit Pass-Through-Steuer in DE-DBA-Sonderfall). Form W-7 mit beglaubigter Pass-Kopie."
+      "description": "Die ITIN brauchst du nur, wenn du persönlich eine US-Steuererklärung abgeben musst oder eine Ausnahme der W-7-Anleitung greift. Für Bank, Amazon und Form 5472 genügt die EIN der LLC."
     },
     "5472-1120": {
       "externalLinks": [
+        {
+          "label": "Instructions for Form 5472 (IRS)",
+          "url": "https://www.irs.gov/instructions/i5472"
+        },
         {
           "label": "Form 5472 PDF",
           "url": "https://www.irs.gov/pub/irs-pdf/f5472.pdf"
@@ -3849,82 +3917,113 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.irs.gov/pub/irs-pdf/f1120.pdf"
         },
         {
-          "label": "Anleitung 5472",
-          "url": "https://www.irs.gov/pub/irs-pdf/i5472.pdf"
+          "label": "Form 7004 (Verlängerung)",
+          "url": "https://www.irs.gov/forms-pubs/about-form-7004"
         }
       ],
-      "warning": "$25.000 Strafe bei Versäumnis ODER fehlerhafter Filing, kein Spielraum. UNBEDINGT mit US-CPA klären.",
+      "warning": "25.000 $ Strafe je Formular, wenn Form 5472 fehlt, zu spät kommt oder im Wesentlichen unvollständig ist. Die gleiche Strafe gilt, wenn du die vorgeschriebenen Aufzeichnungen nicht führst. Läuft das Versäumnis nach einer IRS-Mahnung mehr als 90 Tage weiter, kommen je 30 Tage weitere 25.000 $ hinzu.",
       "extendedNotes": [
-        "Postanschrift Form 5472 + Pro-Forma 1120: Internal Revenue Service, 1973 Rulon White Blvd., M/S 6112, Attn: PIN Unit, Ogden, UT 84201, USA",
-        "Frist: 15. April des Folgejahres (kann via Form 7004 um 6 Monate verlängert werden)",
-        "Pro-Forma 1120 = leere 1120 mit nur Header-Daten + 5472 als Anlage",
-        "Reportable Transactions: ALLE Geld-Transfers zwischen dir und der LLC, auch wenn Transfer = $0 (z.B. wenn LLC keine Aktivität hatte)",
-        "Empfehlung: US-CPA beauftragen ($300-800 für Year-End Filing), Risiko zu hoch für DIY."
+        "Wer muss: jede US-LLC, die vollständig einer ausländischen Person gehört und steuerlich ignoriert wird (foreign-owned U.S. disregarded entity). Sie reicht jedes Jahr eine Pro-forma-1120 mit Form 5472 ein, auch ohne Umsatz, sobald es Transaktionen mit dir gab. Schon die Zahlung der Gründungskosten durch dich zählt.",
+        "Elektronisch geht nicht. Laut IRS: „If you are a foreign-owned U.S. DE, you cannot file Form 5472 electronically.“",
+        "Einreichen per Fax (300 DPI oder besser) an +1 855-887-7737 oder per Post an: Internal Revenue Service, 1973 Rulon White Blvd, M/S 6112, Attn: PIN Unit, Ogden, UT 84201, USA. Oben auf die 1120 schreibst du „Foreign-owned U.S. DE“.",
+        "Frist: 15. April des Folgejahres bei Kalenderjahr. Verlängerung um sechs Monate mit Form 7004, die ebenfalls an dieselbe Fax-Nummer oder Adresse geht, oben ebenfalls mit „Foreign-owned U.S. DE“.",
+        "Pro-forma-1120 heißt: nur Kopfdaten (Name, Adresse, EIN, Gründungsdatum, Vermögen), keine Gewinnrechnung.",
+        "Selbst machen oder abgeben: Mit sauberer Liste deiner Ein- und Auszahlungen ist das Formular in ein bis zwei Stunden machbar. Firstbase verlangt für Tax Filing 899 $/Jahr, viele CPAs liegen darunter oder darüber. Die Strafe ist so hoch, dass sich ein zweiter Blick lohnt."
       ],
-      "description": "Pflicht für Single-Member-LLC mit ausländischem Owner, JÄHRLICH, auch ohne Umsatz. Strafe $25.000 bei Versäumnis."
+      "description": "Jede LLC, die ganz dir als Ausländer gehört, reicht jährlich Form 5472 mit einer Pro-forma-1120 ein, per Fax oder Post, nicht elektronisch. Frist 15. April, Verlängerung mit Form 7004. Strafe 25.000 $ je fehlendem oder unvollständigem Formular.",
+      "checklist": [
+        "Alle Zahlungen zwischen dir und der LLC im Jahr auflisten (Einlagen, Entnahmen, Darlehen, bezahlte Rechnungen)",
+        "Pro-forma-1120: nur Kopfdaten, oben „Foreign-owned U.S. DE“",
+        "Form 5472 Part I bis IV ausfüllen, Teil zu dir als 25-%-Eigentümer",
+        "Bis 15. April faxen (+1 855-887-7737) oder per Post nach Ogden schicken",
+        "Bei Bedarf vorher Form 7004 für sechs Monate Verlängerung",
+        "Faxbestätigung bzw. Einlieferungsbeleg aufheben"
+      ]
     },
     "annual-report": {
       "extendedNotes": [
-        "Wyoming Annual Report: fällig zum Anniversary-Date der Gründung. $60 Mindestbetrag, kann höher sein basierend auf Wyoming-Vermögen (in der Praxis fast nie).",
-        "Delaware Franchise Tax: fällig 1. Juni. $300 Mindestbetrag.",
-        "Bei Versäumnis: $200-500 Late-Fee + Risiko, dass LLC \"nicht in good standing\" ist (Banken-Probleme).",
-        "Tipp: Registered Agent macht das automatisch, wenn du den Service aktivierst (+$50-100/Jahr)."
+        "Wyoming: Annual Report mit License Tax von mindestens 60 $ jährlich, fällig im Monat des Gründungsjubiläums. Wer nicht zahlt, riskiert die Auflösung durch den Staat, die Wiederaufnahme (Reinstatement) kostet 100 $ plus Rückstände.",
+        "Delaware: Annual Tax 400 $ pro Jahr für LLCs, fällig zum 1. Juni, auch wenn die LLC keinen Umsatz hatte.",
+        "New Mexico: kein Annual Report für LLCs.",
+        "Viele Registered Agents erinnern dich oder erledigen das Filing gegen Aufpreis. Prüfe, ob das in deinem Paket steckt."
       ],
-      "description": "Wyoming: $60 + Filing. Delaware: $300 Franchise Tax. New Mexico: KEIN Annual Report (großer Vorteil)."
+      "description": "Wyoming: Annual Report mit mindestens 60 $ License Tax. Delaware: 400 $ Annual Tax zum 1. Juni. New Mexico: kein Annual Report. Wer nicht zahlt, verliert den Good Standing und riskiert die Auflösung."
     },
     "de-anrechnung": {
       "checklist": [
-        "Mit deutschem StB sprechen (LLC-spezialisiert!)",
-        "DBA-Anrechnung dokumentieren (jährlich)",
-        "Hinzurechnungsbesteuerung (CFC) §7-14 AStG prüfen, bei passiven Einkünften gilt 25 % deutsche Besteuerung auf LLC-Gewinne",
-        "Substanzanforderungen erfüllen (echte Geschäftstätigkeit, kein Mailbox-Setup)",
-        "Bei Multi-Member-LLC: Cash-Box-Risiko prüfen"
+        "Mit deutschem Steuerberater mit US-Erfahrung sprechen, bevor die LLC Umsatz macht",
+        "Einordnung der LLC nach dem Typenvergleich klären: wie eine Kapitalgesellschaft oder wie eine Personengesellschaft (BMF-Schreiben vom 19.03.2004)",
+        "Ort der Geschäftsleitung bestimmen: Wo triffst du die wichtigen Entscheidungen? Liegt er in Deutschland, ist eine wie eine Kapitalgesellschaft eingeordnete LLC hier unbeschränkt körperschaftsteuerpflichtig (§ 10 AO, § 1 KStG)",
+        "Bei Einordnung als Kapitalgesellschaft: Hinzurechnungsbesteuerung prüfen (§§ 7 ff. AStG). Passive Einkünfte gelten als niedrig besteuert, wenn die Belastung unter 15 % liegt (§ 8 Abs. 5 AStG)",
+        "Mitteilung nach § 138 Abs. 2 AO ans Finanzamt: Beteiligung an ausländischer Gesellschaft ab 10 % bzw. Anschaffungskosten über 150.000 €, mit der Steuererklärung, spätestens 14 Monate nach Jahresende",
+        "Jährlich Unterlagen aus den USA (Kontoauszüge, Buchhaltung, Form 5472) an den Steuerberater geben"
       ],
-      "warning": "Mailbox-LLC ohne echte Substanz → BMF kann Sitz nach DE umqualifizieren = volle deutsche Besteuerung + Strafe wegen Steuerhinterziehung.",
-      "description": "DBA USA-DE: LLC ist transparent (default Disregarded Entity) → Gewinne in DE als Einkünfte aus Gewerbebetrieb behandelt. Hinzurechnungsbesteuerung (CFC) prüfen."
-    },
-    "dissolution": {
-      "checklist": [
-        "Schritt 1: alle offenen Verbindlichkeiten begleichen (Lieferanten, Steuern, Bank-Gebühren)",
-        "Schritt 2: alle Vermögenswerte auszahlen (Final Owner's Draw aus Bank-Konto)",
-        "Schritt 3: Bank-Konto schließen (Mercury/Relay/Wise, Online-Closure)",
-        "Schritt 4: Articles of Dissolution / Cancellation beim Secretary of State einreichen (Wyoming Filing 60 $, Delaware 200 $, NM 25 $)",
-        "Schritt 5: Final Annual Report einreichen (typisch 'Final' ankreuzen)",
-        "Schritt 6: BOI-Update bei FinCEN (LLC dissolved)",
-        "Schritt 7: Final 5472 + Pro-Forma 1120 markiert als 'Final Return' für letztes Geschäftsjahr",
-        "Schritt 8: EIN beim IRS schließen, formloser Brief an: Internal Revenue Service, Cincinnati, OH 45999, USA mit 'EIN Cancellation Request' + EIN + Begründung + LLC-Daten",
-        "Schritt 9: Registered Agent kündigen (sonst läuft Jahresgebühr weiter)",
-        "Schritt 10: DE-Steuerberater informieren, letzter §34c-Anrechnungs-Bezug + ggf. Aufgabegewinn deklarieren",
-        "Schritt 11: alle Dokumente 7 Jahre archivieren (IRS-Aufbewahrungsfrist)"
+      "warning": "Wer die LLC vom Schreibtisch in Deutschland aus führt, hat die Geschäftsleitung meist in Deutschland. Dann zahlst du die Steuer hier, egal was in den USA anfällt. „0 % US-Steuer“ heißt nicht „0 % Steuer“.",
+      "description": "In Deutschland entscheidet der Typenvergleich, ob deine LLC wie eine Personen- oder Kapitalgesellschaft behandelt wird. Danach richten sich Gewinnzurechnung, Ort der Geschäftsleitung, Hinzurechnungsbesteuerung und die Meldepflicht nach § 138 AO.",
+      "extendedNotes": [
+        "Das BMF sagt zur US-LLC: Eine generelle Aussage über die Einordnung ist nicht möglich, es zählt die konkrete Gestaltung im Einzelfall (BMF-Schreiben vom 19.03.2004, IV B 4 - S 1301 USA - 22/04, laut Positivliste des BMF weiter anwendbar).",
+        "Wird die LLC wie eine Personengesellschaft eingeordnet, werden dir die Gewinne direkt zugerechnet. Wird sie wie eine Kapitalgesellschaft eingeordnet, zählt, wo sie geleitet wird, und Ausschüttungen an dich sind Kapitalerträge.",
+        "Die Mitteilungspflicht nach § 138 AO ist bußgeldbewehrt, bis 25.000 € (§ 379 AO).",
+        "Für die Hinzurechnungsbesteuerung ist entscheidend, ob die Einkünfte aktiv sind. Handel und Dienstleistungen zählen nur dann als aktiv, wenn die Gesellschaft ohne Mitwirkung des deutschen Gesellschafters arbeitet (§ 8 Abs. 1 Nr. 4 und 5 AStG). Bei Ein-Personen-LLCs ist das oft schwer zu belegen.",
+        "Kosten: Ein Erstgespräch mit einem Steuerberater mit US-Erfahrung ist gut investiert. Frag vorab nach Pauschale oder Stundensatz."
       ],
       "externalLinks": [
         {
-          "label": "Wyoming Dissolution-Form",
-          "url": "https://wyobiz.wyo.gov"
+          "label": "BMF-Schreiben US-LLC im Körperschaftsteuer-Handbuch",
+          "url": "https://ao.bundesfinanzministerium.de/ksth/2026/B-Anlagen/Anlage-10/inhalt.html"
         },
         {
-          "label": "Delaware Cancellation of LLC",
+          "label": "§ 138 AO (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html"
+        },
+        {
+          "label": "§ 8 AStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/astg/__8.html"
+        },
+        {
+          "label": "Tool: DBA-CFC-Rechner",
+          "url": "/cockpit/dba-cfc"
+        }
+      ]
+    },
+    "dissolution": {
+      "checklist": [
+        "Offene Rechnungen, Gebühren und Steuern begleichen",
+        "Restguthaben an dich auszahlen und dokumentieren",
+        "Bankkonto schließen",
+        "Auflösung beim Staat einreichen: Wyoming Articles of Dissolution 60 $, Delaware Certificate of Cancellation, New Mexico Articles of Dissolution (Gebühr jeweils vor Einreichung beim Staat prüfen)",
+        "Letzte Form 5472 mit Pro-forma-1120 für das letzte Jahr einreichen, als final markieren",
+        "EIN-Konto bei der IRS schließen lassen (Brief mit EIN, Name, Adresse, Grund, Kopie des EIN-Bescheids)",
+        "Registered Agent kündigen, sonst läuft die Jahresgebühr weiter",
+        "Deutschen Steuerberater informieren (Auflösung kann in Deutschland steuerliche Folgen haben)",
+        "Unterlagen aufbewahren"
+      ],
+      "externalLinks": [
+        {
+          "label": "Wyoming SOS, Gebührenliste (Dissolution 60 $)",
+          "url": "https://sos.wyo.gov/Business/Docs/BusinessFees.pdf"
+        },
+        {
+          "label": "Delaware Division of Corporations",
           "url": "https://corp.delaware.gov"
         },
         {
-          "label": "New Mexico Dissolution",
-          "url": "https://portal.sos.state.nm.us/BFS/online/"
+          "label": "New Mexico SOS Enterprise",
+          "url": "https://enterprise.sos.nm.gov"
         },
         {
-          "label": "IRS EIN-Closure-Brief Anleitung",
+          "label": "IRS, Canceling an EIN",
           "url": "https://www.irs.gov/businesses/small-businesses-self-employed/canceling-an-ein-closing-your-account"
         }
       ],
-      "warning": "Dissolution-Vergessen kostet langfristig mehr als Setup-Kosten. JETZT auflösen wenn LLC nicht mehr gebraucht, nicht 'irgendwann später'.",
+      "warning": "Eine LLC, die du nicht formell auflöst, bleibt mit allen Pflichten bestehen: Annual Report, Agent-Gebühr und Form 5472. Auflösen, sobald du sie nicht mehr brauchst.",
       "extendedNotes": [
-        "WICHTIG: zuerst ALLE Steuer-Filings final, DANN Dissolution beim State. Reihenfolge umgekehrt = Probleme bei Tax-Filing ohne LLC-Status.",
-        "EIN-Closure-Brief MUSS ASCII-Standard-Brief sein, nicht via Online-Form möglich. Postanschrift: Internal Revenue Service, Cincinnati, OH 45999, USA. Inhalt: 'EIN Cancellation Request', EIN, LLC Legal Name, Filing Address, Reason (e.g., 'Business closed').",
-        "Falsche Annahme: 'LLC einfach nicht mehr nutzen reicht'. NEIN, bis zur formellen Dissolution laufen Annual-Report-Pflichten + Strafgebühren + 5472-Pflicht weiter.",
-        "Bei Inactive-LLC ohne Dissolution: Wyoming/Delaware/NM kassieren weiter Annual-Fees + Late-Fees → nach 2-3 Jahren ist die Schuld 500-1.500 $ + automatic 'forfeiture' (LLC verliert Good-Standing-Status, kann nicht mehr verklagt oder verteidigt werden).",
-        "Service-Tipp: Northwest Registered Agent / Harbor Compliance bieten 'Complete Dissolution Service' für 200-500 $, übernehmen Filing + IRS-Closure + Annual-Report-Final.",
-        "Final 5472 + 1120 nicht vergessen! Auch bei dissolved LLC für letztes Jahr Pflicht, sonst $25.000 Strafe trotz Auflösung."
+        "Reihenfolge: erst Konten leeren und Rechnungen bezahlen, dann beim Staat auflösen, dann die letzte Form 5472 und die EIN-Schließung.",
+        "Die IRS schließt ein EIN-Konto nur, wenn alle fälligen Erklärungen abgegeben sind. Die Anleitung steht auf der verlinkten IRS-Seite.",
+        "Lässt du die LLC einfach liegen, löst der Staat sie irgendwann wegen fehlender Zahlungen auf (Administrative Dissolution). Die Rückstände und die Pflicht zu Form 5472 für die Jahre davor bleiben trotzdem.",
+        "Viele Registered Agents bieten die Auflösung als Paket an. Vergleiche das mit der reinen Staatsgebühr."
       ],
-      "description": "Falls LLC nicht mehr gebraucht: NICHT einfach laufen lassen, sonst weiterhin Annual Reports + Steuern + 25k$ 5472-Strafrisiko. Saubere Auflösung in 3 Schritten: Articles of Dissolution + Final-Tax-Return + EIN-Closure."
+      "description": "Wenn du die LLC nicht mehr brauchst, löse sie formell auf: Konten leeren, Auflösung beim Staat einreichen, letzte Form 5472 abgeben, EIN-Konto schließen, Agent kündigen."
     }
   },
   "hk-limited": {
@@ -3941,62 +4040,87 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Cyber Search Centre",
-          "url": "https://www.cr.gov.hk/en/services/online/cyber.htm"
+          "label": "Companies Registry, ICRIS (Namenssuche)",
+          "url": "https://www.icris.cr.gov.hk"
         },
         {
-          "label": "ICRIS Company Search",
-          "url": "https://www.icris.cr.gov.hk"
+          "label": "Companies Registry, Gebührenübersicht",
+          "url": "https://www.cr.gov.hk/en/services/fees.htm"
         }
+      ],
+      "checklist": [
+        "Englischen Namen mit Endung „Limited“ wählen, optional einen chinesischen Namen mit 有限公司",
+        "Im ICRIS-Register nach gleichen und sehr ähnlichen Namen suchen",
+        "Keine Wörter, die eine Genehmigung brauchen (z. B. Bank, Trust, Insurance)",
+        "Domain und Markenlage in deinen Zielmärkten prüfen"
       ]
     },
     "secretary": {
       "externalLinks": [
         {
-          "label": "Statrys (Banking + CS-Paket)",
+          "label": "Anbieter: Osome HK",
+          "url": "/anbieter/osome-hk"
+        },
+        {
+          "label": "Anbieter: Sleek HK",
+          "url": "/anbieter/sleek-hk"
+        },
+        {
+          "label": "Statrys (Konto + Gründungspaket)",
           "url": "https://statrys.com"
         },
         {
-          "label": "Hawksford HK",
-          "url": "https://www.hawksford.com/hong-kong"
-        },
-        {
-          "label": "Sleek HK",
-          "url": "https://sleek.com/hk"
-        },
-        {
-          "label": "Osome HK",
-          "url": "https://osome.com/hk/"
+          "label": "Companies Registry, FAQ Directors und Company Secretary",
+          "url": "https://www.cr.gov.hk/en/faq/local-company/directors-secretary.htm"
         }
       ],
       "extendedNotes": [
-        "Sleek + Osome bieten All-in-1-Pakete (CS + Reg. Address + Compliance + ggf. Buchhaltung) ab ~$500-1.500/Jahr.",
-        "Statrys hat ein Banking-Konto + CS-Paket inkludiert, sinnvoll wenn du beides brauchst."
+        "Laut Companies Registry muss eine Company Secretary, die eine natürliche Person ist, ihren gewöhnlichen Aufenthalt in Hongkong haben. Ist es eine Firma, muss sie ihren Sitz oder Geschäftssitz in Hongkong haben.",
+        "Ein alleiniger Director darf nicht gleichzeitig Company Secretary derselben Gesellschaft sein. Als Gründer aus Deutschland brauchst du also in jedem Fall einen Dienstleister.",
+        "Osome, Sleek und Statrys bieten Pakete aus Gründung, Company Secretary, Registered Address und teils Buchhaltung an. Vergleiche, was ab dem zweiten Jahr kostet und ob Annual Return, Significant Controllers Register und Erinnerungen enthalten sind.",
+        "Prüfliste für ein gutes Angebot: Anbieter mit Lizenz als Trust or Company Service Provider (TCSP), feste Jahrespauschale, klare Leistungsliste, Kündigungsfrist, Herausgabe aller Unterlagen bei Wechsel."
+      ],
+      "checklist": [
+        "Mindestens zwei Angebote einholen und die Jahresgebühr ab Jahr 2 vergleichen",
+        "TCSP-Lizenz des Anbieters prüfen",
+        "Klären, ob Registered Address, SCR-Führung und Annual Return enthalten sind",
+        "Klären, wer die Buchhaltung und den Kontakt zum Auditor übernimmt"
+      ]
+    },
+    "address": {
+      "description": "Jede HK-Limited braucht eine eingetragene Adresse in Hongkong. Sie ist meist im Paket des Company-Secretary-Anbieters enthalten.",
+      "checklist": [
+        "Prüfen, ob die Adresse im Secretary-Paket enthalten ist",
+        "Klären, wie Behördenpost (IRD, Companies Registry) gescannt und weitergeleitet wird",
+        "Adresse exakt so in der Gründungsanmeldung angeben"
+      ],
+      "extendedNotes": [
+        "An dieser Adresse liegen auch Register wie das Significant Controllers Register. Post vom Inland Revenue Department hat Fristen, achte auf schnelles Scannen."
       ]
     },
     "incorporate": {
       "externalLinks": [
         {
-          "label": "e-Registry Online-Portal",
+          "label": "e-Registry (Online-Gründung)",
           "url": "https://www.eregistry.gov.hk"
         },
         {
-          "label": "Form NNC1 PDF",
-          "url": "https://www.cr.gov.hk/en/forms/forms-companies.htm"
+          "label": "Companies Registry, Gebühren",
+          "url": "https://www.cr.gov.hk/en/services/fees.htm"
         },
         {
-          "label": "Companies Registry HK Adresse",
-          "url": "https://www.cr.gov.hk/en/about/contact-us.htm"
+          "label": "Companies Registry, Formulare",
+          "url": "https://www.cr.gov.hk/en/forms/specified.htm"
         }
       ],
       "extendedNotes": [
-        "Postanschrift Companies Registry HK (für Brief-Filing): 14/F, Queensway Government Offices, 66 Queensway, Hong Kong",
-        "Online-Filing: HKD 1.720 (Standard) / HKD 1.420 (mit Form NNC1G für \"guaranteed\" Limited).",
-        "Director: mind. 1 natürliche Person (jede Nationalität, kein HK-Resident-Status nötig).",
-        "Shareholder: mind. 1, max. 50 (für \"private limited\").",
-        "Share Capital: typisch HKD 10.000 (1.000 Shares à HKD 10), kein Mindestbetrag im Gesetz."
+        "Gebühr laut Companies Registry für eine private Limited mit Aktienkapital: 1.545 HKD elektronisch, 1.720 HKD auf Papier. Dazu kommt die Gebühr für die Business Registration, die gleich mit der Gründung bezahlt wird (siehe nächster Schritt).",
+        "Mindestens ein Director muss eine natürliche Person sein (Section 457(2) Companies Ordinance). Wohnsitz in Hongkong ist für Directors nicht nötig.",
+        "Shareholder: mindestens einer, bei einer private company höchstens 50.",
+        "Aktienkapital: kein Mindestbetrag. Viele gründen mit kleinem Kapital, z. B. 10.000 HKD.",
+        "Postanschrift der Companies Registry für Papiereinreichung: 14/F, Queensway Government Offices, 66 Queensway, Hong Kong."
       ],
-      "description": "Form NNC1 (für Limited mit Share Capital) + Articles of Association bei Companies Registry. Online-Filing über e-Registry-Portal in ~1 Werktag."
+      "description": "Gründungsanmeldung (Form NNC1) mit Articles of Association bei der Companies Registry, online über e-Registry. Gebühr 1.545 HKD elektronisch bzw. 1.720 HKD auf Papier, plus Business-Registration-Gebühr."
     },
     "scr": {
       "checklist": [
@@ -4010,35 +4134,36 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Companies Registry SCR-Guidance",
-          "url": "https://www.cr.gov.hk/en/companies_ordinance/significant-controllers-register.htm"
-        },
-        {
-          "label": "SCR-Template (Companies Registry)",
-          "url": "https://www.cr.gov.hk/en/publications/forms.htm"
+          "label": "Companies Registry (Bereich Significant Controllers Register)",
+          "url": "https://www.cr.gov.hk/en/services/fees.htm"
         }
       ],
-      "warning": "Bei Anfrage durch Authorities + Nicht-Vorlage in 30 Min: bis HKD 25.000 Strafe + tägliche Strafgebühr bei Versäumnis. Wird selten geprüft, aber wenn, dann hart.",
+      "warning": "Das Register ist Pflicht und muss an der eingetragenen Adresse in Hongkong oder an einem gemeldeten Ort zur Einsicht für Behörden bereitliegen. Halt es bei jeder Anteilsänderung aktuell.",
       "extendedNotes": [
-        "SCR-Compliance ist KEIN Public-Register, anders als BOI bei US-LLC. Nur Authorities haben Zugriff bei berechtigtem Interesse (Geldwäsche-Verdacht, Steuer-Audit).",
-        "Pflicht-Inhalt: 'Required Particulars' nach Companies Ordinance §653Z, wenn unvollständig: Strafgebühr.",
-        "Service-Anbieter Sleek/Osome/Hawksford führen SCR automatisch im Paket (ab ~$300/Jahr).",
-        "Bei DIY-CS-Setup: Vorlage via Companies Registry herunterladen, ausfüllen, am Reg.-Address halten."
+        "Das Register ist nicht öffentlich. Behörden können es einsehen.",
+        "Bei Paketanbietern ist die Führung des Registers meist enthalten. Lass dir eine Kopie geben.",
+        "Bestimm eine Designated Representative: eine Person (z. B. die Company Secretary), die Behördenanfragen zum Register beantwortet."
       ],
-      "description": "Pflicht seit 2018 nach Companies Ordinance §653: jede HK-Ltd muss ein 'Significant Controllers Register' am eingetragenen Sitz halten. Bei Inspektionen durch Inland Revenue / Companies Registry Pflicht-Vorlage binnen 30 Min. Wird typisch vom Company Secretary geführt."
+      "description": "Seit 2018 führt jede HK-Limited ein Significant Controllers Register, in dem alle stehen, die mehr als 25 % der Anteile oder Stimmrechte halten oder sonst maßgeblichen Einfluss haben. Meist führt es die Company Secretary."
     },
     "br": {
       "externalLinks": [
         {
-          "label": "IRD Business Registration",
+          "label": "IRD, Business Registration",
           "url": "https://www.ird.gov.hk/eng/tax/bre.htm"
+        },
+        {
+          "label": "IRD, Business Registration Fee and Levy Table (PDF)",
+          "url": "https://www.ird.gov.hk/eng/pdf/brfee_table.pdf"
         }
       ],
       "extendedNotes": [
-        "Postanschrift IRD: Inland Revenue Department, GPO Box 132, Hong Kong",
-        "BR-Certificate kommt 1-2 Wochen nach Incorporation per Brief, mit 1.-Jahres-Pflichtgebühr (HKD 250)."
+        "Gebühr laut IRD-Tabelle für Zertifikate mit Beginn 01.04.2026 bis 31.03.2027: 1 Jahr 2.350 HKD (2.200 Gebühr + 150 Levy), 3 Jahre 6.170 HKD. Für Beginn 01.04.2025 bis 31.03.2026 waren es 2.200 bzw. 6.020 HKD.",
+        "Bei Gründung über die Companies Registry beantragst du die Business Registration gleich mit und zahlst die Gebühr dort. Das Zertifikat gilt ab dem Gründungstag.",
+        "Die Erneuerung kommt vom IRD per Post an die eingetragene Adresse. Wer nicht zahlt, bekommt Strafzuschläge.",
+        "Postanschrift IRD: Inland Revenue Department, GPO Box 132, Hong Kong."
       ],
-      "description": "Pflicht-Anmeldung beim Inland Revenue Department (IRD). Gilt 1 Jahr (HKD 250) oder 3 Jahre (HKD 3.950)."
+      "description": "Jede HK-Limited braucht ein Business Registration Certificate vom Inland Revenue Department. Für Zertifikate ab dem 01.04.2026 kostet es 2.350 HKD für ein Jahr oder 6.170 HKD für drei Jahre."
     },
     "bank": {
       "checklist": [
@@ -4055,136 +4180,136 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://statrys.com"
         },
         {
-          "label": "Airwallex",
-          "url": "https://airwallex.com"
+          "label": "Anbieter: Airwallex",
+          "url": "/anbieter/airwallex"
         },
         {
           "label": "Currenxie",
           "url": "https://currenxie.com"
+        },
+        {
+          "label": "Anbieter: Wise Business",
+          "url": "/anbieter/wise-business"
         }
       ],
-      "description": "Statrys, Airwallex, Currenxie sind 100 % remote möglich. HSBC, DBS, Standard Chartered verlangen persönliche Vorstellung in HK."
+      "description": "Statrys, Airwallex, Currenxie sind 100 % remote möglich. HSBC, DBS, Standard Chartered verlangen persönliche Vorstellung in HK.",
+      "extendedNotes": [
+        "Fintechs wie Statrys, Airwallex oder Currenxie eröffnen Konten für HK-Limiteds per Video-Identifizierung. Gebühren laut Website des Anbieters vergleichen, Stand vor dem Antrag prüfen.",
+        "Klassische Banken (HSBC, Standard Chartered, Bank of China HK) wollen die Directors in der Regel persönlich sehen und prüfen die Substanz in Hongkong genau.",
+        "Bereite eine kurze Darstellung vor: was die Firma verkauft, an wen, über welche Lieferanten, mit welchem erwarteten Volumen. Fehlende Erklärung ist ein häufiger Ablehnungsgrund."
+      ]
     },
     "tax-regime": {
       "checklist": [
-        "STANDARD WEG (Two-Tiered): keine Antrag-Pflicht, automatisch, 8,25 % auf erste HKD 2 Mio. Profit, 16,5 % darüber",
-        "Two-Tiered-Voraussetzung: keine Connected-Entity hat schon Two-Tiered angemeldet (gilt nur für eine Group-Entity)",
-        "OFFSHORE-WEG: alle 4 Kriterien erfüllen, Vertrags-Unterschrift außerhalb HK, Customer/Supplier außerhalb HK, Operativer Decision-Making außerhalb HK, kein HK-Standort/Personal involved",
-        "Offshore-Antrag: gleichzeitig mit erster Profits Tax Return einreichen (binnen 18 Monaten nach Gründung)",
-        "Substanz-Dokumentation: alle Verträge mit Datum + Ort unterschrieben, Customer-Verträge mit non-HK-Fixierung, Logistik-Belege",
-        "FSIE-Regime ab 2023: passive Einkünfte (Dividenden, Royalties, IP-Erträge, Disposal Gains) sind automatic gross, Befreiung nur mit ausreichender Substanz",
-        "FSIE-Substanz: mind. 'adequate number' qualifizierte Mitarbeiter + 'adequate operating expenditure' in HK ODER 'outsourced' an HK-Service-Provider",
-        "Bei Wahl Offshore: kein Two-Tiered möglich (nicht kombinierbar)"
+        "Profits Tax gilt nur für Gewinne mit Quelle in Hongkong (territoriales Prinzip)",
+        "Two-tiered Rates: 8,25 % auf die ersten 2 Mio. HKD Gewinn, 16,5 % darüber. Bei verbundenen Gesellschaften kann nur eine den niedrigen Satz nutzen",
+        "Offshore-Claim: Gewinne ohne Quelle in Hongkong sind nicht steuerpflichtig. Der Anspruch wird mit der Profits Tax Return geltend gemacht und muss mit Belegen nach den IRD-Grundsätzen in DIPN 21 (Locality of Profits) gestützt werden",
+        "Belege sammeln: Wo wurden Verträge verhandelt und geschlossen, wo sitzen Kunden und Lieferanten, wo wird die Ware bewegt, wer hat das gemacht",
+        "FSIE-Regime prüfen: Auslandsdividenden, Zinsen, IP-Einkünfte und Gewinne aus Anteilsverkäufen, die in Hongkong ankommen, gelten bei Mitgliedern einer multinationalen Gruppe als in Hongkong erzielt, wenn keine Ausnahme greift",
+        "Mit dem Auditor und einem HK-Steuerberater vor der ersten Return klären, ob ein Offshore-Claim tragfähig ist"
       ],
       "externalLinks": [
         {
-          "label": "IRD Two-Tiered Profits Tax",
+          "label": "IRD, Profits Tax (Steuersätze)",
           "url": "https://www.ird.gov.hk/eng/tax/bus_pft.htm"
         },
         {
-          "label": "IRD Offshore Income Practice Note 39",
-          "url": "https://www.ird.gov.hk/eng/tax/dipn.htm"
+          "label": "IRD, DIPN 21 Locality of Profits (PDF)",
+          "url": "https://www.ird.gov.hk/eng/pdf/dipn21.pdf"
         },
         {
-          "label": "FSIE Regime (Foreign-Sourced Income Exemption)",
-          "url": "https://www.ird.gov.hk/eng/tax/fsie.htm"
+          "label": "IRD, FSIE-Regime",
+          "url": "https://www.ird.gov.hk/eng/tax/bus_fsie.htm"
+        },
+        {
+          "label": "Tool: HK-Tax-Helper",
+          "url": "/cockpit/hk-tax-helper"
         }
       ],
-      "warning": "FSIE 2023 + Pillar 2 + IRD-Verschärfung → reine Mailbox-HK-Strategien funktionieren NICHT mehr. Echte Substanz (Mitarbeiter + Office + Operations) ist Pflicht.",
+      "warning": "Ein Offshore-Claim ist kein Antrag mit Vorabgenehmigung. Die IRD prüft ihn mit Rückfragen, oft über Monate. Wer die Geschäfte tatsächlich aus Hongkong steuert, hat keine Offshore-Gewinne. Und die deutsche Seite (Geschäftsleitung, Hinzurechnungsbesteuerung) gilt unabhängig davon.",
       "extendedNotes": [
-        "Two-Tiered ist FAST IMMER der praktische Standard. Profite-Tax-Effekt: bei HKD 2M (~230k €) Profit zahlst du 8,25 % = HKD 165k (~19k €). Bei HKD 5M Profit: HKD 165k + (HKD 3M × 16,5 %) = HKD 660k (~76k €).",
-        "Offshore-Status-Realität: SEHR schwer durchzubekommen seit IRD-Verschärfung 2018. Bearbeitungszeit 12-24 Monate. Bei Ablehnung: rückwirkend Standard-Steuersatz + ggf. Strafzahlung.",
-        "FSIE-Regime ist SCHARF: passive Einkünfte (z.B. EU-/US-Dividenden) sind ohne 'Substantial Activity' (Mitarbeiter + Office in HK) zu 16,5 % besteuert, selbst wenn Source außerhalb HK.",
-        "Substantial Activity FSIE: 'adequate' = abhängig von Aktivität-Größe. Trading-Company mit HKD 100M Sales: typisch 5+ Mitarbeiter. Holding-Company: 1-2 Mitarbeiter + Reg-Office reicht oft.",
-        "Beispiel-Scenario aktive E-Commerce-Brand: Customers in DE/EU + Lieferung von China direkt → potenziell offshore. Praxis: schwer bei Audit-Skepsis durchzubekommen, lieber Two-Tiered nutzen.",
-        "Beispiel-Scenario passive Holding: HK-Ltd hält Anteile an US-LLC → Dividenden via FSIE besteuerbar in HK ohne Substanz. Mit Substanz (1 HK-Mitarbeiter, Office): 0 % möglich.",
-        "Pillar 2 (Global Minimum Tax 15 %): ab 2025 für Multinationals mit > 750M EUR Umsatz. Kleine HK-Ltds NICHT betroffen."
+        "Rechenbeispiel Two-tiered: Bei 2 Mio. HKD Gewinn zahlst du 165.000 HKD (8,25 %). Bei 5 Mio. HKD: 165.000 + 3 Mio. × 16,5 % = 660.000 HKD.",
+        "DIPN 21 beschreibt den „operations test“: Entscheidend ist, was die Firma getan hat, um den Gewinn zu erzielen, und wo sie es getan hat.",
+        "FSIE: Laut IRD gilt die Regel für Mitglieder einer multinationalen Gruppe „irrespective of its revenue or asset size“. Eine HK-Limited mit einer Tochter oder Betriebsstätte im Ausland kann also betroffen sein. Ausnahmen gibt es bei ausreichender wirtschaftlicher Substanz, bei IP über den Nexus-Ansatz und bei Beteiligungen über die Participation-Ausnahme.",
+        "Die Gewinne müssen für FSIE in Hongkong ankommen (received in Hong Kong). Ausländische Steuern auf diese Einkünfte rechnet Hongkong an.",
+        "Die globale Mindeststeuer (Pillar Two) betrifft nur Konzerne ab 750 Mio. € Umsatz, keine kleinen Limiteds."
       ],
-      "description": "HK-Profits-Tax-Regime hat 2 Optionen: Two-Tiered (8,25 % auf erste HKD 2M, 16,5 % darüber) ODER Offshore-Status-Antrag (0 % auf alle Profite mit Auslands-Source). FSIE-Regime seit 2023 für passive Einkünfte verschärft."
+      "description": "Hongkong besteuert nur Gewinne mit Quelle in Hongkong: 8,25 % bis 2 Mio. HKD, 16,5 % darüber. Gewinne ohne Hongkong-Quelle kannst du mit der Steuererklärung als offshore geltend machen, die IRD prüft das nach DIPN 21. Für passive Auslandseinkünfte in Konzernen gilt seit 2023 das FSIE-Regime."
     },
     "audit": {
       "extendedNotes": [
-        "Audit deckt: Profit & Loss, Balance Sheet, Cashflow, Notes",
-        "Audit-Frist: jährlich, vor Profits Tax Filing",
-        "Sleek / Osome / Hawksford bieten Audit-Services im Paket, ~HKD 8.000-15.000/Jahr für inaktive / kleine Firma"
+        "Jede HK-Limited legt geprüfte Abschlüsse (audited financial statements) vor, auch wenn sie klein ist. Prüfen darf nur ein in Hongkong zugelassener CPA mit Practising Certificate.",
+        "Die IRD schickt die Profits Tax Return an die eingetragene Adresse. Bis zur Abgabefrist auf dem Formular muss der Abschluss geprüft sein, plane den Auditor also früh ein.",
+        "Kosten hängen von Umsatz, Zahl der Buchungen und Qualität der Buchhaltung ab. Hol mehrere Angebote ein, Paketanbieter vermitteln Auditoren.",
+        "Saubere monatliche Buchhaltung senkt die Prüfungskosten am stärksten."
       ],
-      "description": "Pflicht jährlich für ALLE HK-Limiteds, durch HK-zertifizierten Auditor (CPA, Practising Certificate). Budget: HKD 12.000-25.000 für kleine Firmen, HKD 30.000+ für aktive Trading-Firmen."
+      "description": "Pflicht jedes Jahr: geprüfter Abschluss durch einen in Hongkong zugelassenen Auditor. Er gehört zur Profits Tax Return."
     },
     "annual-return": {
       "externalLinks": [
         {
-          "label": "Form NAR1",
-          "url": "https://www.cr.gov.hk/en/forms/forms-companies.htm"
+          "label": "Companies Registry, Gebühren (Annual Return)",
+          "url": "https://www.cr.gov.hk/en/services/fees.htm"
+        },
+        {
+          "label": "Companies Registry, Formulare",
+          "url": "https://www.cr.gov.hk/en/forms/specified.htm"
         }
       ],
       "extendedNotes": [
-        "Frist: 42 Tage nach Anniversary-Date (sonst Strafgebühren bis HKD 8.700).",
-        "CS macht das automatisch wenn aktiv, selbst-Filing nur wenn kein CS engagiert."
+        "Fällig innerhalb von 42 Tagen nach dem Jahrestag der Gründung. Gebühr laut Companies Registry: 105 HKD pünktlich.",
+        "Verspätungsgebühren laut Companies Registry: 870 HKD bis 3 Monate, 1.740 HKD bis 6 Monate, 2.610 HKD bis 9 Monate, 3.480 HKD danach.",
+        "Die Company Secretary reicht die NAR1 meist für dich ein, wenn das im Paket steht."
       ],
-      "description": "Form NAR1 jährlich beim Companies Registry. Mit Anniversary-Date + Update Director/Shareholder/Address. HKD 105 Filing-Fee."
+      "description": "Form NAR1 einmal im Jahr bei der Companies Registry, binnen 42 Tagen nach dem Jahrestag der Gründung. 105 HKD pünktlich, bis 3.480 HKD bei Verspätung."
     },
     "director-salary": {
       "checklist": [
-        "Decision: Director-Salary vs. Dividende, Salary erlaubt Pension-Beiträge + Personal Allowances, Dividende ist 0 % Tax",
-        "Salary-Setup: Employment Contract zwischen HK-Ltd und Director (ja, Self-Contracts in HK erlaubt)",
-        "Salary-Höhe: marktüblich für Director-Position (~HKD 30k-100k/Mon = ~3.500-12.000 €/Mon je nach Substanz)",
-        "Form IR56B: Employer's Return jährlich bis 1. April einreichen, Detail aller Mitarbeiter (auch Director) mit Salary-Daten",
-        "Form BIR60: Director's Personal Tax Return jährlich (typisch Mai-Juli verschickt vom IRD)",
-        "Personal Allowances 2026: Basic Allowance HKD 132k + Married Allowance HKD 264k + Child Allowance HKD 130k/Kind",
-        "Salaries-Tax-Berechnung: Salary minus Allowances = Net Chargeable Income → 2-17 % progressiv (oder 15 % Standard Rate, je nachdem was niedriger ist)",
-        "Bei DE-Resident-Director: Salaries Tax in HK + ggf. DE-Steuer auf Welteinkommen + DBA-Anrechnung (HK-Steuer wird auf DE angerechnet)"
+        "Klären, ob du überhaupt in Hongkong arbeitest. Salaries Tax knüpft an Einkünfte aus Tätigkeit in Hongkong an",
+        "Arbeitsvertrag zwischen Limited und Director schriftlich festhalten, wenn ein Gehalt gezahlt wird",
+        "Form IR56B (Employer's Return): IRD verschickt sie jedes Jahr Anfang April, Abgabe innerhalb eines Monats",
+        "Freibeträge 2025/26: Basic Allowance 132.000 HKD, Married Person's Allowance 264.000 HKD, Child Allowance 130.000 HKD je Kind. Ab 2026/27: 145.000 / 290.000 / 140.000 HKD",
+        "Steuer: progressiv 2 %, 6 %, 10 %, 14 % auf je 50.000 HKD, darüber 17 %, oder Standard Rate 15 % (über 5 Mio. HKD Nettoeinkommen 16 %) auf das Einkommen vor Freibeträgen, je nachdem, was niedriger ist",
+        "Deutsche Seite: Bist du in Deutschland unbeschränkt steuerpflichtig, zählt dein Welteinkommen. Ein DBA mit Hongkong gibt es nicht, ausländische Steuer wird nur nach § 34c EStG berücksichtigt"
       ],
       "externalLinks": [
         {
-          "label": "IRD Salaries Tax",
-          "url": "https://www.ird.gov.hk/eng/tax/ind_pftax.htm"
+          "label": "IRD, Freibeträge und Steuersätze (PDF)",
+          "url": "https://www.ird.gov.hk/eng/pdf/pam61e.pdf"
+        },
+        {
+          "label": "IRD, FAQ Haushalt 2026-27 (neue Freibeträge)",
+          "url": "https://www.ird.gov.hk/eng/faq/budget2026_27.htm"
         },
         {
           "label": "Form IR56B (Employer's Return)",
           "url": "https://www.ird.gov.hk/eng/pdf/ir56b.pdf"
-        },
-        {
-          "label": "BIR60 (Individual Tax Return)",
-          "url": "https://www.ird.gov.hk/eng/pdf/bir60.pdf"
-        },
-        {
-          "label": "Salaries Tax Calculator",
-          "url": "https://www.ird.gov.hk/eng/ese/st_comp_2425/stcfrm.htm"
         }
       ],
       "extendedNotes": [
-        "Director-Salary-Rechnung: HKD 360k Jahres-Salary minus Basic Allowance 132k = 228k chargeable. Berechnung: 50k × 2 % + 50k × 6 % + 50k × 10 % + 78k × 14 % = 1k + 3k + 5k + 10,9k = ~20k HKD = ~9 % effektiv (~2.300 €/Jahr).",
-        "Vergleich Dividende: 0 % Tax in HK + voll besteuert in DE als Kapitaleinkünfte (~26,375 % bei Abgeltungssteuer ODER Halbeinkünfte-Verfahren bei Holding).",
-        "Salary > Dividende-Strategie: niedrige HK-Steuer (9 % effektiv) + DE-Anrechnung auf Lohn (ESt ~30-45 %) → Netto-Effekt deutlich günstiger als Dividende mit voller DE-KapErtragsteuer.",
-        "MPF-Pflicht (Mandatory Provident Fund): bei HK-Resident-Director ab HKD 30k/Mon Pflicht-Beiträge (siehe MPF-Step). Bei non-Resident-Director typisch Befreiung beantragbar.",
-        "Form IR56B Frist: 1. April jährlich (für vorangegangenes Jahr 1. April-31. März, HK Tax Year). Bei Versäumnis HKD 10k Strafe."
+        "Rechenbeispiel 2025/26: 360.000 HKD Gehalt minus 132.000 Basic Allowance = 228.000 HKD. Steuer: 1.000 + 3.000 + 5.000 + 7.000 + 78.000 × 17 % = 29.260 HKD. Standard Rate wäre 15 % × 360.000 = 54.000 HKD, also gilt der niedrigere Wert.",
+        "Dividenden der Limited sind in Hongkong steuerfrei. In Deutschland sind sie bei dir Kapitaleinkünfte.",
+        "Eine Strategie „Gehalt statt Dividende“ ohne echte Tätigkeit in Hongkong geht in der Regel nicht auf. Ohne DBA kommt es auf den Einzelfall an, lass das vor dem ersten Gehalt prüfen."
       ],
-      "description": "Falls Director Gehalt aus HK-Ltd zieht: Salaries Tax (max. 17 %, oft niedriger durch Allowances). Director-Salary aus DE-Sicht ist günstiger als Dividende, weil HK-Salaries-Tax niedrig + DE-Anrechnung möglich. Form IR56B (Employer-Filing) jährlich Pflicht."
+      "description": "Wenn die Limited dir als Director ein Gehalt zahlt, gilt in Hongkong Salaries Tax für Einkünfte aus Tätigkeit in Hongkong: progressiv bis 17 % nach Freibeträgen, höchstens 15 % Standard Rate. Die Limited meldet Gehälter jedes Jahr mit Form IR56B."
     },
     "mpf": {
       "checklist": [
-        "Voraussetzung prüfen: HK-Resident-Mitarbeiter ≥ 18 Jahre + ≥ 60 Tage angestellt + Salary > HKD 30k/Jahr → MPF-Pflicht",
-        "Bei non-HK-Resident-Director: typisch BEFREIT (Form MPF-S(P) für Anmeldung der Befreiung)",
-        "MPF-Provider wählen, Manulife (Marktführer), AIA, HSBC, Sun Life. Vergleichen: Service Fee, Fund-Auswahl",
-        "Employer registrieren: einmalige Anmeldung beim gewählten Provider",
-        "Mitarbeiter-Setup: pro Mitarbeiter Konto eröffnen + Investment-Auswahl (typisch 5-15 Funds zur Wahl)",
-        "Monatliche Beiträge: 5 % Employer + 5 % Employee, automatic Lastschrift",
-        "Cap: max HKD 1.500/Mon Beitrag pro Seite (auf HKD 30k Salary-Cap)",
-        "Bei Mitarbeiter-Austritt: MPF-Account bleibt, wird zu 'preserved account' bei MPFA",
-        "Annual Reporting: Provider sendet Statements an Mitarbeiter + Employer"
+        "Prüfen: Beschäftigst du in Hongkong Mitarbeiter zwischen 18 und 64 Jahren? Dann gilt grundsätzlich MPF",
+        "Für dich als Director ohne Tätigkeit in Hongkong vorab klären, ob MPF anfällt (Ausnahmen bei der MPFA prüfen)",
+        "MPF-Anbieter (Trustee) wählen und Firma anmelden",
+        "Beiträge: Arbeitgeber 5 %, Arbeitnehmer 5 % vom relevanten Einkommen, je höchstens 1.500 HKD im Monat (Einkommensgrenze 30.000 HKD)",
+        "Unter 7.100 HKD Monatseinkommen zahlt nur der Arbeitgeber seine 5 %",
+        "Beiträge pünktlich abführen, sonst Zuschläge"
       ],
       "externalLinks": [
         {
-          "label": "MPFA (Authority)",
+          "label": "MPFA, Mandatory Contributions für Arbeitnehmer",
+          "url": "https://www.mpfa.org.hk/en/mpf-system/mandatory-contributions/employees"
+        },
+        {
+          "label": "MPFA",
           "url": "https://www.mpfa.org.hk"
-        },
-        {
-          "label": "Manulife MPF",
-          "url": "https://www.manulife.com.hk/en/individual/mpf-orso.html"
-        },
-        {
-          "label": "AIA MPF",
-          "url": "https://www.aia.com.hk/en/our-products/mpf-orso"
         },
         {
           "label": "HSBC MPF",
@@ -4192,66 +4317,86 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "Strategischer Trick für Solo-Director: wenn DE-Resident-Director (kein HK-Resident), MPF-Befreiung beantragen → keine MPF-Beiträge nötig.",
-        "Tax-Vorteil: MPF-Employer-Beiträge sind Profits-Tax-deductible (mindert HK-Tax). MPF-Employee-Beiträge sind Salaries-Tax-deductible (mindert Personal Tax).",
-        "Bei realer HK-Substanz (z.B. 1-2 HK-Mitarbeiter für FSIE): MPF wird Pflicht → kalkuliere ~10 % Salary als zusätzliche Compliance-Kosten.",
-        "Voluntary Contributions: über Pflicht-Beträge hinaus möglich, aber nicht Tax-deductible über bestimmte Schwelle.",
-        "MPFA hat strenge Kontrollen, verspätete Beiträge: 5 % Strafzahlung pro Tag bis max. 25 %."
+        "Die Einkommensgrenzen von 7.100 und 30.000 HKD gelten laut MPFA seit 2013/2014 unverändert.",
+        "Arbeitgeberbeiträge sind als Betriebsausgabe abziehbar.",
+        "Für ein Ein-Personen-Setup ohne Mitarbeiter in Hongkong fällt MPF meist gar nicht an. Sobald du für Substanz Personal in Hongkong einstellst, rechne rund 5 % des Gehalts als Zusatzkosten."
       ],
-      "description": "Pflicht-Pension-Beitrag wenn HK-Resident-Mitarbeiter (inkl. Director) > HKD 30k Jahres-Salary haben. Beitrag: 5 % Employer + 5 % Employee, jeweils auf max. HKD 30k/Mon Salary (= max HKD 1.500/Mon Beitrag pro Seite). Provider: Manulife, AIA, HSBC, Sun Life."
+      "description": "MPF ist die Pflicht-Altersvorsorge in Hongkong. Arbeitgeber und Arbeitnehmer zahlen je 5 % des relevanten Einkommens, je höchstens 1.500 HKD im Monat. Relevant wird es, sobald du in Hongkong Personal beschäftigst."
     },
     "de-besteuerung": {
       "checklist": [
-        "Mit deutschem StB sprechen (HK-/Asien-Erfahrung Pflicht)",
-        "Substanz dokumentieren: Mitarbeiter, Büro, Geschäftsentscheidungen vor Ort",
-        "Nicht-Mailbox-Status sichern",
-        "DBA Deutschland-HK existiert seit 2011, Einkünfte werden meist in HK besteuert + DE-Anrechnung möglich",
-        "Bei Holding-Strukturen: kompliziert, unbedingt mit StB",
-        "AStG §8 prüfen: aktive Tätigkeit (Handel, Dienstleistung) = grundsätzlich keine Hinzurechnung",
-        "AStG §7-14 prüfen: passive Einkünfte (Lizenz-Einnahmen, Zinsen) = Hinzurechnung wenn HK-Steuer < 25 %",
-        "Substanz-Dokumentation jährlich für FA: Office-Mietvertrag, Personalliste, Board-Minutes mit HK-Datum"
+        "Mit deutschem Steuerberater mit Asien-Erfahrung sprechen, bevor die Limited Umsatz macht",
+        "Ort der Geschäftsleitung klären: Triffst du die wesentlichen Entscheidungen in Deutschland, ist die Limited hier unbeschränkt körperschaftsteuerpflichtig (§ 10 AO, § 1 Abs. 1 KStG)",
+        "Es gibt kein umfassendes DBA zwischen Deutschland und Hongkong. Doppelbesteuerung wird nur über einseitige Regeln wie § 34c EStG bzw. § 26 KStG gemildert",
+        "Hinzurechnungsbesteuerung prüfen: Hältst du mehr als die Hälfte (§ 7 AStG) und liegt die Belastung unter 15 % (§ 8 Abs. 5 AStG), werden passive Einkünfte dir in Deutschland zugerechnet. 8,25 % oder 0 % offshore liegen darunter",
+        "Handel und Dienstleistungen zählen nur als aktiv, wenn die Limited ohne Mitwirkung des deutschen Gesellschafters arbeitet (§ 8 Abs. 1 Nr. 4 und 5 AStG). Der Substanznachweis nach § 8 Abs. 2 AStG steht Gesellschaften in Hongkong nicht offen, er gilt nur für EU/EWR",
+        "Mitteilung nach § 138 Abs. 2 AO: Gründung oder Erwerb einer Beteiligung ab 10 % bzw. über 150.000 € Anschaffungskosten und beherrschender Einfluss auf eine Drittstaat-Gesellschaft melden, mit der Steuererklärung, spätestens 14 Monate nach Jahresende",
+        "Jährlich Abschluss, Profits-Tax-Bescheid und Belege an den deutschen Steuerberater geben"
       ],
-      "warning": "Bei reinem Mailbox-HK-Setup ohne Substanz: BMF qualifiziert Sitz als DE → volle deutsche Besteuerung + Strafe wegen Steuerhinterziehung.",
-      "description": "Hinzurechnungsbesteuerung §7-14 AStG: passive Einkünfte aus HK-Ltd werden in DE besteuert (~ 25 %). Aktive Tätigkeit + Substanz = Befreiung möglich."
+      "warning": "Wer in Deutschland wohnt und die Limited von hier aus führt, hat die Geschäftsleitung meist in Deutschland. Dann zahlt die Limited hier Körperschaft- und Gewerbesteuer, egal was Hongkong verlangt. Die Mitteilung nach § 138 AO zu vergessen kostet bis zu 25.000 € Bußgeld (§ 379 AO).",
+      "description": "Für Gründer mit Wohnsitz in Deutschland entscheidet die deutsche Seite: Ort der Geschäftsleitung (§ 10 AO), Hinzurechnungsbesteuerung bei Belastung unter 15 % (§ 8 Abs. 5 AStG) und die Meldepflicht nach § 138 AO. Ein DBA mit Hongkong gibt es nicht.",
+      "externalLinks": [
+        {
+          "label": "§ 8 AStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/astg/__8.html"
+        },
+        {
+          "label": "§ 138 AO (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html"
+        },
+        {
+          "label": "§ 10 AO (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__10.html"
+        },
+        {
+          "label": "Tool: DBA-CFC-Rechner",
+          "url": "/cockpit/dba-cfc"
+        },
+        {
+          "label": "Tool: Substance-Checker",
+          "url": "/cockpit/substance-checker"
+        }
+      ],
+      "extendedNotes": [
+        "„Mittelpunkt der geschäftlichen Oberleitung“ (§ 10 AO) heißt: Wo werden die laufenden wichtigen Entscheidungen getroffen? Ein Company Secretary in Hongkong ändert daran nichts.",
+        "Die Hinzurechnungsbesteuerung trifft passive Einkünfte wie Zinsen, Lizenzen und Handel mit Mitwirkung des deutschen Gesellschafters. Typischer Fall: Du kaufst über die Limited in China ein und verkaufst an deine eigene deutsche Firma.",
+        "Eine HK-Limited kann sinnvoll sein, wenn wirklich Personal und Entscheidungen in Hongkong sitzen. Für einen Gründer, der in Deutschland wohnt und arbeitet, bringt sie steuerlich meist nichts außer Aufwand."
+      ]
     },
     "dissolution-hk": {
       "checklist": [
-        "Voraussetzung: keine offenen Verbindlichkeiten + alle Mitglieder einverstanden + nicht in Auflösung-Verfahren",
-        "Schritt 1: alle Vermögenswerte verteilen (Final Director Salary / Dividende)",
-        "Schritt 2: Bank-Konto schließen (Statrys/Airwallex/HSBC, typisch 1-2 Wochen)",
-        "Schritt 3: Final Audited Accounts vom CPA erstellen (Pflicht für IRD-Approval)",
-        "Schritt 4: Final Profits Tax Return einreichen + alle offenen Steuern bezahlen",
-        "Schritt 5: 'Notice of No Objection' beim IRD beantragen (HKD 270, 4-6 Wochen Bearbeitung)",
-        "Schritt 6: Form NDR1 (Application for Deregistration) bei Companies Registry einreichen, HKD 420",
-        "Schritt 7: Companies Registry veröffentlicht im 'HK Government Gazette', 3 Monate Einspruchs-Frist",
-        "Schritt 8: nach 3 Monaten ohne Einspruch: Deregistration wird wirksam, Companies Registry sendet Bestätigung",
-        "Schritt 9: alle Dokumente 7 Jahre archivieren (HK-Compliance + DE-Aufbewahrungsfrist)",
-        "Schritt 10: Company Secretary kündigen, Reg-Address abmelden, MPF schließen falls aktiv"
+        "Voraussetzungen der Deregistration: Geschäft nie aufgenommen oder eingestellt, keine offenen Verbindlichkeiten, alle Mitglieder einverstanden, kein laufendes Verfahren",
+        "Bankkonto leeren und schließen, Restvermögen verteilen",
+        "Letzten geprüften Abschluss und letzte Profits Tax Return erledigen, alle Steuern bezahlen",
+        "Notice of No Objection bei der IRD beantragen: Form IR1263, 270 HKD, nicht erstattungsfähig, Bearbeitung laut IRD normalerweise binnen 21 Arbeitstagen",
+        "Antrag auf Deregistration (Form NDR1) bei der Companies Registry einreichen: 420 HKD",
+        "Companies Registry veröffentlicht die Absicht im Amtsblatt (Gazette). Ohne Einwand wird die Gesellschaft danach aufgelöst",
+        "Company Secretary, Adresse und MPF kündigen",
+        "Unterlagen aufbewahren"
       ],
       "externalLinks": [
         {
-          "label": "Companies Registry Deregistration",
-          "url": "https://www.cr.gov.hk/en/services/online/deregistration.htm"
+          "label": "IRD, Notice of No Objection beantragen",
+          "url": "https://www.ird.gov.hk/eng/tax/bus_han.htm"
         },
         {
-          "label": "Form NDR1 (Deregistration)",
-          "url": "https://www.cr.gov.hk/en/forms/forms-companies.htm"
+          "label": "Companies Registry, FAQ Deregistration und Restoration",
+          "url": "https://www.cr.gov.hk/en/faq/companies-ordinance/co-deregistration-restoration.htm"
         },
         {
-          "label": "IRD Notice of No Objection",
-          "url": "https://www.ird.gov.hk/eng/tax/bus_pft.htm"
+          "label": "Companies Registry, Gebühren",
+          "url": "https://www.cr.gov.hk/en/services/fees.htm"
         }
       ],
-      "warning": "HK-Ltd nicht 'einfach liegen lassen'. Bei Inactive-LLC ohne Deregistration laufen Audit-Pflicht (HKD 8-25k/Jahr) + Annual Return (HKD 105+) + BR-Renewal (HKD 250) weiter, und CS-Service wenn aktiv.",
+      "warning": "Eine HK-Limited, die du liegen lässt, kostet jedes Jahr weiter: Business Registration (2.350 HKD für 2026/27), Annual Return, Audit, Company Secretary. Auflösen, sobald du sie nicht mehr brauchst.",
       "extendedNotes": [
-        "Total-Timeline Deregistration: ~6-10 Monate (Audit + IRD-Approval + 3-Monats-Gazette-Period).",
-        "Deregistration vs. Striking Off: 'Strike Off' ist behördlicher Akt (Companies Registry leitet ein bei Versäumnis). 'Deregistration' ist freiwillig vom Director initiiert. Deregistration ist die saubere Methode.",
-        "Members' Voluntary Winding Up: nur bei aktiven Firmen mit komplexen Assets/Verbindlichkeiten, kostet HKD 30k-100k Anwalt + Liquidator. Nicht für 'Closed Shell-Firma'.",
-        "Häufiger Fehler: 'Firma einfach nicht mehr nutzen reicht'. Companies Registry strikes off nach 2-3 Jahren Inactivity automatisch, aber Director bleibt für rückwirkende Schulden haftbar.",
-        "Nach Deregistration: 20 Jahre kann Companies Registry Firma 'restore' lassen wenn Schulden auftauchen, Director ist nicht 'frei'.",
-        "Pro-Tipp: Sleek/Osome/Hawksford bieten Komplett-Deregistration-Service ab HKD 5.000-10.000 (~600-1.200 €) inkl. Audit-Koordination."
+        "Deregistration ist der einfache Weg für solvente, ruhende Gesellschaften. Die Notice of No Objection gibt es nur, wenn keine Steuern oder Erklärungen mehr offen sind.",
+        "Striking off ist ein Verfahren, das die Companies Registry selbst betreibt. Für deine eigene Auflösung ist es nicht der saubere Weg.",
+        "Eine per Deregistration aufgelöste Gesellschaft kann auf Antrag beim Court of First Instance wiederhergestellt werden, etwa wenn Gläubiger auftauchen.",
+        "Members' Voluntary Winding Up ist der formelle Weg für Gesellschaften mit Vermögen oder Verbindlichkeiten, mit Liquidator und deutlich höheren Kosten.",
+        "Auch die deutsche Seite gehört dazu: Auflösung und Ausschüttung des Restvermögens kann in Deutschland steuerpflichtig sein."
       ],
-      "description": "Falls HK-Ltd nicht mehr gebraucht: NICHT einfach laufen lassen, Annual-Report-Pflicht + Audit-Pflicht + BR-Renewal laufen sonst weiter. Zwei Wege: 'Deregistration' (schneller, billiger) ODER 'Members' Voluntary Winding Up' (formell, für aktive Firmen)."
+      "description": "Für eine ruhende, schuldenfreie Limited ist die Deregistration der saubere Weg: Notice of No Objection der IRD (270 HKD), dann Antrag NDR1 bei der Companies Registry (420 HKD), Veröffentlichung im Amtsblatt."
     }
   },
   "dsgvo-shop": {
@@ -5551,110 +5696,144 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "wegzugsbesteuerung": {
     "scope-check": {
       "checklist": [
-        "Beteiligung an DE-/Auslands-GmbH ≥ 1 % (auch indirekt via Holding)?",
-        "Wohnsitz-Status: 7 Jahre in 12 Jahren in DE = §6 AStG greift",
-        "Wegzug ins Zielland geplant, EU/EWR oder Drittland?",
-        "Anteils-Wert (Verkehrswert minus Anschaffungskosten), Basis für Steuer-Berechnung",
-        "Anteile in Privatvermögen (typisch) oder Betriebsvermögen?",
-        "Bei Familien-Pool: alle Familienmitglieder mit ≥ 1 % betroffen"
+        "Beteiligung an einer Kapitalgesellschaft (GmbH, UG, AG, auch ausländische) von mindestens 1 % innerhalb der letzten fünf Jahre, unmittelbar oder mittelbar (§ 17 Abs. 1 EStG)?",
+        "Innerhalb der letzten zwölf Jahre vor dem Wegzug insgesamt mindestens sieben Jahre in Deutschland unbeschränkt steuerpflichtig (§ 6 Abs. 2 AStG)?",
+        "Auslöser prüfen: Aufgabe von Wohnsitz und gewöhnlichem Aufenthalt, Schenkung oder Erbschaft der Anteile an jemanden ohne deutsche Steuerpflicht, oder Verlust des deutschen Besteuerungsrechts auf anderem Weg, etwa durch Doppelwohnsitz (§ 6 Abs. 1 AStG)",
+        "Anteile im Privatvermögen? Für Anteile im Betriebsvermögen gelten andere Entstrickungsregeln",
+        "Fondsanteile: Für Investmentfonds gibt es eine eigene Wegzugsregel ab 1 % der Anteile oder 500.000 € Anschaffungskosten (§ 19 Abs. 3 InvStG)",
+        "Familienmitglieder mit eigenen Anteilen sind jeder für sich betroffen"
       ],
       "externalLinks": [
         {
-          "label": "§6 AStG Volltext",
+          "label": "§ 6 AStG (gesetze-im-internet.de)",
           "url": "https://www.gesetze-im-internet.de/astg/__6.html"
         },
         {
-          "label": "BMF AStG-Schreiben",
-          "url": "https://www.bundesfinanzministerium.de"
+          "label": "§ 17 EStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/estg/__17.html"
+        },
+        {
+          "label": "§ 19 InvStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/invstg_2018/__19.html"
         }
       ],
-      "warning": "§6 AStG ist NICHT optional und NICHT umgehbar durch reines Abmelden. FA prüft Wohnsitz-Mittelpunkt + Lebens-Mittelpunkt. Mailbox-Reisen reichen nicht."
+      "warning": "§ 6 AStG greift nicht nur beim Umzug. Auch eine Schenkung der Anteile an jemanden im Ausland oder ein zweiter Wohnsitz, durch den das Ausland nach dem DBA das Besteuerungsrecht bekommt, kann die Steuer auslösen. Eine bloße Abmeldung ohne echten Umzug beendet die Steuerpflicht dagegen nicht.",
+      "extendedNotes": [
+        "Der Gesetzestext: Bei unbeschränkt Steuerpflichtigen steht der Veräußerung von Anteilen im Sinne des § 17 EStG zum gemeinen Wert unter anderem „die Beendigung der unbeschränkten Steuerpflicht infolge der Aufgabe des Wohnsitzes oder des gewöhnlichen Aufenthalts“ gleich.",
+        "Die Sieben-aus-zwölf-Jahre-Regel steht in § 6 Abs. 2 AStG. Wer erst seit wenigen Jahren in Deutschland lebt, kann außen vor sein.",
+        "Die frühere zinslose Dauerstundung für EU/EWR-Wegzüge gibt es seit 2022 nicht mehr. Alle Ziele werden gleich behandelt."
+      ]
     },
     "steuer-berechnung": {
       "checklist": [
-        "Verkehrswert-Bestimmung: Bilanz-Wert + stille Reserven + Brand-Goodwill (StB-Bewertung 1.500-5.000 €)",
-        "Anschaffungskosten dokumentieren (Stammkapital + Nachschüsse + Kapitalerhöhungen)",
-        "Veräußerungsgewinn = Verkehrswert minus AK",
-        "Steuer = 60 % × ESt-Grenzsatz × Veräußerungsgewinn",
-        "Beispiel: GmbH-Wert 2 Mio €, AK 25.000 €, ESt-Grenzsatz 45 % → Steuer = 0,6 × 0,45 × 1,975 Mio = 533.250 €",
-        "Plus Soli 5,5 % auf ESt-Anteil = +29.330 €",
-        "TOTAL ohne Stundung: 562.580 € sofort fällig"
+        "Gemeinen Wert der Anteile zum Wegzugszeitpunkt ermitteln lassen (Bewertungsgutachten)",
+        "Anschaffungskosten belegen: Stammkapital, Aufgeld, Einlagen, Kaufpreise",
+        "Fiktiver Gewinn = gemeiner Wert minus Anschaffungskosten",
+        "Teileinkünfteverfahren: 40 % steuerfrei, 60 % steuerpflichtig (§ 3 Nr. 40 Buchst. c EStG)",
+        "Steuer = 60 % × Gewinn × persönlicher Steuersatz plus Solidaritätszuschlag",
+        "Rechenbeispiel: Wert 2 Mio. €, Anschaffungskosten 25.000 €, Gewinn 1.975.000 €. Steuerpflichtig 1.185.000 €. Bei 45 % Spitzensatz rund 533.000 € Einkommensteuer plus Soli, also deutlich über eine halbe Million"
       ],
-      "warning": "Bei Wegzug ohne Vorbereitung wird die Steuer SOFORT fällig, kann Wegzug finanziell unmöglich machen."
+      "warning": "Ohne Vorbereitung ist die Steuer mit dem Bescheid fällig, obwohl du nichts verkauft hast. Den Wert legt im Zweifel das Finanzamt fest. Ein belastbares Gutachten vor dem Wegzug ist deshalb Pflicht.",
+      "extendedNotes": [
+        "Maßgeblich ist der gemeine Wert. Lässt er sich nicht aus Verkäufen unter fremden Dritten aus dem letzten Jahr ableiten, wird er unter Berücksichtigung der Ertragsaussichten der Gesellschaft ermittelt (§ 11 Abs. 2 BewG). Bewertung und Anschaffungskosten sind die zwei Punkte, über die mit dem Finanzamt am häufigsten gestritten wird.",
+        "Ein späterer echter Verkauf im Ausland kann je nach Zielland noch einmal Steuer auslösen. Ob das Zielland den deutschen Wert als Anschaffungskosten anerkennt, regelt das jeweilige DBA bzw. das Recht dort."
+      ]
     },
     "stundung-eu": {
       "checklist": [
-        "Wegzugs-Termin festlegen + Vorlauf 6-12 Monate",
-        "Antrag auf Ratenzahlung (§6 Abs. 4 AStG) beim Wohnsitz-FA",
-        "7 gleiche Jahresraten, zinslos, i.d.R. nur gegen Sicherheitsleistung (Bankbürgschaft/Verpfändung)",
-        "Gilt für wesentliche Beteiligungen ≥ 1 % (§17 EStG); betrifft EU/EWR UND Drittland (USA/CH/HK) gleichermaßen",
-        "Bei Veräußerung der Anteile: offener Restbetrag sofort fällig + Anrechnung lokaler Steuer",
-        "Rückkehrerregelung: bei Rückzug nach DE binnen 7 Jahren (auf Antrag bis 12) entfällt die Steuer rückwirkend (§6 Abs. 3 AStG)"
+        "Antrag auf Ratenzahlung beim Finanzamt stellen (§ 6 Abs. 4 AStG)",
+        "Sieben gleiche Jahresraten. Die erste Rate ist einen Monat nach Bekanntgabe des Bescheids fällig, die übrigen jeweils am 31. Juli der Folgejahre",
+        "Die Raten sind nicht zu verzinsen",
+        "In der Regel nur gegen Sicherheitsleistung (Bankbürgschaft, Verpfändung, Grundschuld)",
+        "Die Reststeuer wird auf einmal fällig, wenn du eine Rate nicht zahlst, Mitteilungspflichten verletzt, insolvent wirst, die Anteile veräußerst oder überträgst, oder mehr als ein Viertel des Werts ausgeschüttet wird",
+        "Jedes Jahr bis 31. Juli dem Finanzamt elektronisch die aktuelle Anschrift mitteilen und bestätigen, dass dir die Anteile noch gehören (§ 6 Abs. 5 AStG)",
+        "Rückkehr: Wirst du binnen sieben Jahren wieder in Deutschland unbeschränkt steuerpflichtig, entfällt der Steueranspruch, wenn die Bedingungen des § 6 Abs. 3 AStG erfüllt sind. Die Frist kann auf Antrag um höchstens fünf Jahre verlängert werden"
       ],
       "externalLinks": [
         {
-          "label": "ATAD-Reform 2022 (BMF)",
-          "url": "https://www.bundesfinanzministerium.de"
+          "label": "§ 6 AStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/astg/__6.html"
         }
       ],
       "extendedNotes": [
-        "Top-Wegzug-Länder EU/EWR: Portugal (NHR endet 2024, neue Optionen), Italien (Impatriati), Zypern (Non-Dom), Malta (Non-Dom), Niederlande (30 %-Ruling).",
-        "Substanz im Zielland Pflicht: Wohnsitz, Sozialleben, Geschäftsentscheidungen, keine Mailbox-Anmeldung."
-      ]
+        "Wörtlich: „Die Jahresraten sind nicht zu verzinsen.“ Wer zurückkehrt und vorher auf die Raten verzichtet hat, zahlt dagegen Zinsen nach § 234 AO auf den gestundeten Betrag.",
+        "Die Sicherheitsleistung ist oft das eigentliche Problem: Banken wollen für eine Bürgschaft Sicherheiten und Gebühren. Kläre das mit deiner Bank, bevor der Bescheid kommt.",
+        "Die Ratenzahlung gilt seit 2022 für EU/EWR und Drittstaaten gleich."
+      ],
+      "description": "Seit dem ATAD-Umsetzungsgesetz (Wegzüge ab 01.01.2022) gibt es keine zinslose Dauerstundung mehr. Du kannst die Steuer auf Antrag in sieben gleichen, unverzinsten Jahresraten zahlen, in der Regel gegen Sicherheit. Das gilt für alle Zielländer."
     },
     "stundung-drittland": {
       "checklist": [
-        "Antrag auf Ratenzahlung gemäß §6 (4) AStG",
-        "Sicherheitsleistung: Bankbürgschaft, Hinterlegung, Grundschuld",
-        "7 Jahre × Annuität auf Steuer-Schuld",
-        "6 % p.a. Verzinsung auf gestundete Beträge",
-        "Bei vorzeitiger Veräußerung: Restbetrag sofort fällig",
-        "DBA prüfen: einige Länder (CH-D, UK-D) erlauben Anrechnung der Wegzugsteuer auf spätere lokale Steuer"
+        "Wie bei EU/EWR: Antrag auf sieben unverzinste Jahresraten nach § 6 Abs. 4 AStG",
+        "Sicherheitsleistung einplanen: Bankbürgschaft, Hinterlegung, Grundschuld",
+        "Jährliche Mitteilung bis 31. Juli nicht vergessen",
+        "Bei Veräußerung der Anteile oder Ausschüttungen über einem Viertel des Werts wird der Rest sofort fällig",
+        "DBA mit dem Zielland prüfen: Ob dort ein späterer Verkauf noch einmal besteuert wird und wie die deutsche Steuer berücksichtigt wird"
       ],
-      "warning": "Drittland-Wegzug ist signifikant teurer als EU/EWR. Bei größerer Steuer-Schuld: erst in EU-Land (Zypern/Malta) → später ggf. Drittland.",
-      "description": "Bei Wegzug in Drittland: Stundungs-Antrag mit Raten-Zahlung über 7 Jahre + 6 % p.a. Verzinsung + Sicherheitsleistung."
+      "warning": "Seit 2022 gibt es für Drittstaaten wie die Schweiz, Großbritannien, die USA oder die VAE keine Verzinsung der Raten und keinen Unterschied mehr zu EU/EWR. Unterschiede liegen beim späteren Verkauf und bei der Frage, ob das Zielland die deutsche Steuer berücksichtigt.",
+      "description": "Für Drittstaaten gelten dieselben Regeln wie für EU/EWR: sieben unverzinste Jahresraten auf Antrag, in der Regel gegen Sicherheit. Prüfe zusätzlich das DBA mit dem Zielland.",
+      "extendedNotes": [
+        "Ältere Ratgeber nennen 6 % Zinsen oder eine Sonderbehandlung für Drittstaaten. Das ist für Wegzüge ab 2022 überholt, § 6 Abs. 4 AStG unterscheidet nicht mehr."
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 6 AStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/astg/__6.html"
+        }
+      ]
     },
     "holding-restruct": {
       "checklist": [
-        "Holding-GmbH gründen (typisch DE, da DE-Holding bei DE-Op günstig)",
-        "Op-GmbH-Anteile in Holding einbringen via §21 UmwStG (steuerneutral)",
-        "7-Jahres-Sperrfrist beachten (steuerpflichtige Veräußerung wenn früher verkauft)",
-        "Holding kann Op-GmbH später § 8b KStG-steuerbegünstigt verkaufen (95 % steuerbegünstigt)",
-        "Bei Wegzug: nur Holding-Anteile auf §6 AStG geprüft (oft niedrigerer Verkehrswert wenn frisch gegründet)",
-        "Alternative: Holding im Zielland (z.B. Zypern Limited), komplex, Substanz-Pflicht"
+        "Ziel klären: Eine Holding senkt die Wegzugsteuer nicht. Die Holding-Anteile sind so viel wert wie die Firma darunter, und sie sind selbst Anteile im Sinne des § 17 EStG",
+        "Anteilstausch in eine Holding (§ 21 UmwStG) vor dem Wegzug: Er löst eine siebenjährige Sperrfrist aus (§ 22 Abs. 2 UmwStG). Wie der spätere Wegzug mit dieser Sperrfrist zusammenspielt, muss ein Steuerberater für deinen Fall prüfen",
+        "Was eine Holding bringt: Verkauft die Holding später die Tochter, sind 95 % des Gewinns steuerfrei (§ 8b Abs. 2 und 3 KStG). Das hilft beim Exit, nicht beim Wegzug",
+        "Alternativen, die Berater prüfen: Anteile in eine gewerbliche Personengesellschaft einbringen, Wegzug in Raten, Zeitpunkt des Wegzugs, Bewertungsstichtag. Jede davon hat eigene Fallstricke",
+        "Holding im Zielland: verlagert nicht die deutsche Wegzugsteuer, kann aber für die Zeit danach sinnvoll sein. Substanz im Zielland nötig"
       ],
       "extendedNotes": [
-        "Variante: Familien-Pool-GmbH (FPG) statt einzelnen Anteilen, teilt Wegzug-Steuer auf mehrere Familienmitglieder.",
-        "Bei aktiver Op-GmbH-Tätigkeit + DE-Holding: Op-GmbH bleibt operativ in DE, du wohnst woanders. Gewinn-Verlagerung über Holding-Ausschüttung möglich."
+        "Der Wortlaut des § 22 Abs. 2 Satz 6 UmwStG knüpft beim Anteilstausch an Vorgänge bei der übernehmenden Gesellschaft an. Nach § 22 Abs. 2 Satz 5 entfällt der Einbringungsgewinn II, soweit die stillen Reserven über § 6 AStG aufgedeckt werden und die Steuer nicht gestundet wird. Ob Jahresraten als „gestundet“ gelten, ist eine Frage für deinen Berater.",
+        "Familien-Pools und Schenkungen vor dem Wegzug verteilen die Anteile, die Steuer bleibt aber bei jedem Beschenkten mit Anteilen ab 1 %, wenn er selbst wegzieht. Und eine Schenkung an Personen im Ausland ist selbst ein Auslöser.",
+        "Bleibt die GmbH in Deutschland und du ziehst weg, kann ihre Geschäftsleitung mit dir ins Ausland wandern. Dann drohen zusätzlich Folgen auf Ebene der GmbH."
       ],
-      "description": "Strategie 1: Holding-GmbH gründen + Op-GmbH-Anteile einbringen (§21 UmwStG, 7-Jahres-Sperrfrist). Bei Wegzug: nur Holding-Anteile betroffen, Op-GmbH bleibt steuerlich unverändert."
+      "description": "Eine Holding senkt die Wegzugsteuer nicht, denn ihre Anteile sind so viel wert wie die Firma darunter. Sie hilft beim späteren Exit (95 % steuerfrei nach § 8b KStG) und löst bei Einbringung eine siebenjährige Sperrfrist aus. Umstrukturierungen vor dem Wegzug nur mit Berater.",
+      "warning": "Die Aussage „Holding vor dem Wegzug gründen, dann ist der Wert niedriger“ ist falsch. Eine frisch gegründete Holding hält dieselbe Firma und hat denselben Wert. Wer umstrukturiert, braucht Vorlauf und einen Berater, der UmwStG und AStG zusammen kennt."
     },
     "substanz-zielland": {
       "checklist": [
-        "Echter Wohnsitz im Zielland (Mietvertrag oder Immobilien-Kauf)",
-        "Mind. 183 Tage/Jahr im Zielland (typisches Steuer-Residenz-Kriterium)",
-        "Lokales Bankkonto + Kreditkarte",
-        "Lokale Krankenversicherung",
-        "Sozialleben dokumentiert (Mitgliedschaften, Vereine, Foto-Beweise)",
-        "Familie/Lebenspartner mitziehen (sonst BMF-Lebens-Mittelpunkt-Test schwieriger)",
-        "DE-Wohnsitz aufgeben: Mietvertrag kündigen, Möbel verkaufen, Auto ummelden",
-        "Ummeldung beim Einwohnermeldeamt + Abmeldung in DE",
-        "DE-Steuerberater informieren + letzte Erklärung als unbeschränkt-steuerpflichtig"
+        "Wohnsitz in Deutschland wirklich aufgeben: Mietvertrag kündigen oder Wohnung vermieten, nicht nur abmelden",
+        "Wohnsitz im Zielland mit Mietvertrag oder Kauf, Anmeldung und Steuernummer dort",
+        "Steuerliche Ansässigkeit im Zielland nach dessen Regeln klären (Tage, Wohnsitz, Mittelpunkt der Lebensinteressen)",
+        "Krankenversicherung, Bankkonto, Familie und Arbeitsalltag im Zielland",
+        "Abmeldung beim Einwohnermeldeamt, letzte deutsche Steuererklärung für das Jahr des Wegzugs",
+        "Laufende deutsche Einkünfte (Miete, Geschäftsführergehalt, Dividenden) bleiben ggf. beschränkt steuerpflichtig",
+        "Erweiterte beschränkte Steuerpflicht (§ 2 AStG) bei Wegzug in ein Niedrigsteuerland mit dem Steuerberater prüfen"
       ],
-      "warning": "BMF prüft Wohnsitz nach Lebens-Mittelpunkt-Test (Familie, Beruf, soziale Bindungen). Mailbox-Wegzug ohne echte Substanz wird zurückqualifiziert + Steuer-Hinterziehungs-Vorwurf.",
-      "description": "Pflicht-Substanz vermeidet BMF-Rückqualifizierung des Wohnsitzes nach DE. Echte Wohnung, lokale Bankkonten, Sozialleben, Geschäftsentscheidungen vor Ort."
+      "warning": "Ein Wohnsitz in Deutschland reicht für die unbeschränkte Steuerpflicht. Behältst du eine Wohnung, die du jederzeit nutzen kannst, bleibst du in Deutschland steuerpflichtig, auch wenn du dich abmeldest.",
+      "description": "Die Wegzugsteuer setzt voraus, dass deine unbeschränkte Steuerpflicht in Deutschland wirklich endet. Dafür musst du Wohnsitz und gewöhnlichen Aufenthalt aufgeben. Eine Wohnung, die dir weiter zur Verfügung steht, hält dich steuerpflichtig.",
+      "extendedNotes": [
+        "„183 Tage“ ist keine deutsche Wohnsitzregel. Unbeschränkt steuerpflichtig ist, wer im Inland einen Wohnsitz oder gewöhnlichen Aufenthalt hat (§ 1 EStG). Einen Wohnsitz hat, wer eine Wohnung so innehat, dass er sie beibehalten und benutzen wird (§ 8 AO). Die 183 Tage spielen beim gewöhnlichen Aufenthalt und in vielen Zielländern eine Rolle.",
+        "Bei Wohnsitzen in zwei Ländern entscheidet das DBA, wo du ansässig bist. Bekommt das Zielland dadurch das Besteuerungsrecht, kann das selbst § 6 AStG auslösen."
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 8 AO Wohnsitz",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__8.html"
+        },
+        {
+          "label": "§ 2 AStG erweiterte beschränkte Steuerpflicht",
+          "url": "https://www.gesetze-im-internet.de/astg/__2.html"
+        }
+      ]
     },
     "popular-routes": {
       "extendedNotes": [
-        "Portugal (NHR-Reform 2024): klassischer NHR endet 31.12.2023. Neuer 'IFICI'-Status für Tech/Wissenschaft. Wegzug-Steuer EU-stundbar. Beliebt: Lissabon, Algarve.",
-        "Zypern (Non-Dom): 17 Jahre keine Steuer auf Dividenden + Zinsen + Royalties bei Non-Dom-Status. KSt 12,5 %, oft IP-Box. EU-Stundung möglich. Beliebt für Online-Brands.",
-        "Italien (Impatriati 2024): 50 % ESt-Befreiung 5+5 Jahre wenn Impatriato-Voraussetzungen erfüllt (Hochqualifizierte). Wegzug-Steuer EU-stundbar.",
-        "Schweiz (Pauschalbesteuerung): nur für non-CH-Einkommen, 'Pauschal' nach Lebenshaltung 5x. Drittland → Stundung mit 6 % Verzinsung. Verbot in einigen Kantonen (Zürich, BS, BL, AR, SH).",
-        "Dubai (UAE): 0 % ESt + 9 % KSt seit 2023. Drittland → 7-Jahres-Raten + 6 % Zinsen für Wegzug-Steuer. Hohe Setup-Kosten + DBA-Vorteile begrenzt.",
-        "Estland (E-Residency-Trap!): KEIN Wegzug-Vorteil. E-Residency = Business-Setup, NICHT Steuer-Residenz. Echter Wegzug nach EE: niedrige KSt (0 % auf thesaurierte Gewinne), aber Wohnsitz-Pflicht streng.",
-        "Top-Vermeidungs-Strategie: Holding-Restrukturierung 12-18 Monate vorher → niedriger Wegzug-Wert. Plus Wegzug in EU/EWR → zinslose Stundung."
+        "Für die deutsche Wegzugsteuer ist das Zielland seit 2022 fast egal: Raten, Zinsfreiheit und Sicherheit gelten überall gleich. Wichtig wird das Zielland für die Zeit danach: Steuern auf Gehalt, Dividenden und einen späteren Verkauf.",
+        "Prüfe für jedes Zielland vier Fragen: Gibt es ein DBA mit Deutschland? Wie werden Dividenden und Veräußerungsgewinne besteuert? Erkennt das Land den deutschen Wert als Anschaffungskosten an? Welche Sonderregime für Zuzügler gibt es aktuell, und wie lange?",
+        "Sonderregime für Zuzügler (etwa in Portugal, Italien oder die Pauschalbesteuerung in Schweizer Kantonen) ändern sich häufig und haben Fristen. Lass dir den aktuellen Stand im Zielland von einem Berater dort schriftlich bestätigen, bevor du planst.",
+        "Niedrigsteuerländer (z. B. VAE): Als Deutscher, der in den letzten zehn Jahren mindestens fünf Jahre unbeschränkt steuerpflichtig war, kannst du nach dem Wegzug in ein Land mit niedriger Besteuerung weiter erweitert beschränkt steuerpflichtig sein, wenn du wesentliche wirtschaftliche Interessen in Deutschland behältst (§ 2 AStG).",
+        "Estland: E-Residency ist kein Wohnsitz und beendet keine deutsche Steuerpflicht."
       ],
-      "description": "Top-Routes für DE-Auswanderer 2026: Portugal (post-NHR), Zypern Non-Dom, Italien Impatriati, Schweiz Pauschalbesteuerung, Dubai (Drittland-Risiko)."
+      "description": "Für die deutsche Wegzugsteuer spielt das Zielland seit 2022 kaum noch eine Rolle. Wichtig ist es für die Jahre danach: DBA, Besteuerung von Dividenden und Verkäufen, Sonderregime für Zuzügler."
     }
   },
   "mitarbeiter-beteiligung": {
@@ -8122,7 +8301,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "ma-sell-side": {
     "exit-readiness": {
       "checklist": [
-        "Finanzen: testierte Jahresabschlüsse letzte 3 Jahre, saubere KPIs, klare Cohort-Daten",
+        "Finanzen: Jahresabschlüsse der letzten drei Jahre, bereinigtes Ergebnis (EBITDA) mit Begründung jeder Bereinigung, Monatszahlen, Kunden- und Kohortendaten. Kleine GmbHs sind nicht prüfungspflichtig, ein freiwilliger Review durch einen Wirtschaftsprüfer erhöht aber das Vertrauen",
         "Cap-Table sauber + dokumentiert (Carta/Ledgy mit allen Vesting-States)",
         "Cap-Table-Disputes? (alte Mitarbeiter-Anteile, ungenehmigte Verteilungen) → JETZT klären",
         "Verträge: alle Customer-Verträge schriftlich + Change-of-Control-Klauseln prüfen",
@@ -8134,7 +8313,11 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Founder-Dependency: Operations laufen ohne Founder? (sonst Earn-Out zwingend)",
         "Verbleibende Risiken dokumentieren + Mitigation-Plan vorbereiten"
       ],
-      "warning": "Exit-Readiness-Audit dauert 3-9 Monate Vorbereitung. Käufer bemerken Schwächen via DD und nutzen sie für Preis-Reduktion 20-40 %."
+      "warning": "Schwächen, die der Käufer in der Due Diligence findet, nutzt er für Preisabschläge oder strengere Garantien. Plane für die Vorbereitung mehrere Monate ein.",
+      "extendedNotes": [
+        "Holding-Frage zuerst: Wenn du über eine Holding-GmbH verkaufen willst (95 % des Gewinns steuerfrei nach § 8b KStG), muss die Struktur lange vor dem Verkauf stehen. Bringst du Anteile per Anteilstausch (§ 21 UmwStG) in eine Holding ein und verkauft die Holding innerhalb von sieben Jahren, wird der Einbringungsgewinn rückwirkend besteuert, für jedes volle Jahr seit der Einbringung um ein Siebtel weniger (§ 22 Abs. 2 UmwStG).",
+        "Bist du Einzelunternehmer oder Mitunternehmer und verkaufst deinen Betrieb: Ab 55 Jahren oder bei dauernder Berufsunfähigkeit gibt es einmal im Leben einen Freibetrag von 45.000 € (abgeschmolzen ab 136.000 € Gewinn, § 16 Abs. 4 EStG) und auf Antrag den ermäßigten Steuersatz von 56 % des Durchschnittssatzes, mindestens 14 % (§ 34 Abs. 3 EStG)."
+      ]
     },
     "valuation": {
       "checklist": [
@@ -8146,47 +8329,50 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "PitchBook M&A Multiples",
-          "url": "https://pitchbook.com"
+          "label": "Crunchbase (Transaktionen)",
+          "url": "https://www.crunchbase.com"
         },
         {
-          "label": "Crunchbase Acquisitions",
-          "url": "https://www.crunchbase.com"
+          "label": "Dealroom",
+          "url": "https://dealroom.co"
         }
       ],
       "extendedNotes": [
-        "SaaS-Multiples 2026 (Revenue-Multiples): Pre-PMF 2-4x ARR · Mid-Market 4-7x ARR · Top-Tier mit NRR>120%, Wachstum>50%: 8-12x ARR · Enterprise-SaaS 10-20x ARR möglich",
-        "E-Commerce/D2C Multiples: 1-3x Revenue ODER 4-8x EBITDA (deutlich niedriger als SaaS wegen geringerer Marge + Skalierbarkeit)",
-        "Tech/Marketplace Multiples: 3-8x Revenue ODER 15-30x EBITDA",
-        "DCF-Methode: für reife Firmen mit stabilem Cashflow. Pre-Profit-Startups eher Multiple-basiert.",
-        "Comparables: 5-10 ähnliche Transaktionen letzte 24 Monate finden, best Predictor für Markt-Range.",
-        "Asking-Price-Strategie: 20-30 % über Ziel-Preis ansetzen, Verhandlungsspielraum."
+        "Multiples schwanken stark nach Branche, Größe, Wachstum, Marge und Marktlage. Verlass dich nicht auf Faustwerte aus Artikeln, sondern auf vergleichbare Transaktionen, die dein Berater oder Datenbanken liefern.",
+        "Kleine Firmen mit Inhaberabhängigkeit werden meist auf Basis des bereinigten Ergebnisses bewertet. Je austauschbarer der Inhaber, desto höher das Multiple.",
+        "DCF eignet sich für Firmen mit planbarem Cashflow, für Startups ohne Gewinn eher Umsatz-Multiples.",
+        "Leg drei Werte fest: deinen Mindestpreis (darunter kein Deal), deinen Zielpreis und den Startpreis für die Verhandlung.",
+        "Ein Bewertungsgutachten eines Wirtschaftsprüfers (z. B. nach IDW S 1) ist für Verhandlungen selten nötig, für Gesellschafterstreit, Erbschaft oder Finanzamt manchmal schon."
       ]
     },
     "berater-team": {
       "checklist": [
         "M&A-Berater: 3-5 Boutiquen oder Banken in ersten Gesprächen (Unverbindlich)",
         "Berater-Auswahl: Branchen-Erfahrung > Größe der Firma",
-        "Engagement Letter: Mandatszeit 6-12 Monate, Success-Fee 3-7 % (Sliding-Scale bei höherer Bewertung)",
-        "Anwalt: M&A-Spezialist (NICHT General-Anwalt). Erfahrung mit ähnlichen Deal-Größen",
+        "Mandatsvereinbarung: Laufzeit, Exklusivität, Retainer, Erfolgshonorar mit Staffel, Mindesthonorar, Kostenerstattung, Nachlaufklausel (Honorar auch bei Deals kurz nach Mandatsende)",
+        "Anwalt mit M&A-Erfahrung in ähnlichen Deal-Größen, kein Generalist",
         "Wirtschaftsprüfer für Vendor-DD: testiert + bekannt im Käufer-Pool (Big-4 erkannter, aber teuer)",
         "Tax-Berater: M&A-Spezialist für Transaction-Tax-Strukturierung (Asset-Deal vs. Share-Deal)",
         "Internal Team: CEO + CFO als Hauptansprechpartner, ggf. zusätzliche Consultants für Datenraum-Pflege"
       ],
       "externalLinks": [
         {
-          "label": "BVK Bundesverband Kapitalbeteiligungsgesellschaften",
+          "label": "BVK Bundesverband Beteiligungskapital",
           "url": "https://www.bvkap.de"
         },
         {
-          "label": "M&A-Berater Auswahl-Kriterien (PWC)",
-          "url": "https://www.pwc.de"
+          "label": "DUB, M&A-Berater finden",
+          "url": "https://www.dub.de"
+        },
+        {
+          "label": "Tool: StB-Match",
+          "url": "/cockpit/stb-match"
         }
       ],
       "extendedNotes": [
-        "Berater-Honorar-Modelle: Retainer (5-20k €/Mon) + Success-Fee, oder pure Success-Fee (höher 5-7 %).",
-        "Lehman-Formula (alte Bewertung): 5-4-3-2-1 % über Tranchen, heute meist abgelöst durch flat 3-5 %.",
-        "Top-Boutiquen-Schwellen: < 20M Deal → Mid-Market-Boutique, 20-100M → Major-Boutique, > 100M → Investment Bank."
+        "Honorarmodelle: monatlicher Retainer plus Erfolgshonorar oder reines Erfolgshonorar. Lass dir die Staffel und ein Mindesthonorar schriftlich geben und rechne sie an zwei Kaufpreisen durch.",
+        "Die Lehman-Formel (5-4-3-2-1 % auf Tranchen) ist ein altes Referenzmodell. Heute ist fast alles Verhandlungssache.",
+        "Prüfliste für einen Berater: abgeschlossene Deals in deiner Größe und Branche mit Referenzkontakt, wer im Team deinen Deal tatsächlich macht, Zugang zu Käufern statt nur Datenbanken, Umgang mit Interessenkonflikten."
       ]
     },
     "buyer-list": {
@@ -8198,15 +8384,11 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Short-List (20-50): nach Strategic-Fit + Finanzkraft + Acquisition-Aktivität gefiltert",
         "Top-Targets (5-10): höchste Wahrscheinlichkeit + beste Pricing-Erwartung",
         "Outreach-Sequenz: Teaser (1-Pager, anonymisiert) → NDA → Information Memorandum (IM)",
-        "NDA-Template strikt: 24 Monate Schutz, Nicht-Solicit, Recall-Klausel bei Deal-Abbruch",
+        "NDA: Laufzeit, Abwerbeverbot für Mitarbeitende und Kunden, Rückgabe bzw. Löschung der Unterlagen bei Abbruch, Gerichtsstand",
         "IM (Information Memorandum, 30-50 Seiten): Company-Overview, Markt, Financials, Strategy, Investment-Highlights",
         "Erstes Round: 3-6 Wochen Zeitfenster für Initial-Indications-of-Interest (IOI)"
       ],
       "externalLinks": [
-        {
-          "label": "PitchBook",
-          "url": "https://pitchbook.com"
-        },
         {
           "label": "Mergermarket",
           "url": "https://www.mergermarket.com"
@@ -8214,6 +8396,14 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "Dealroom",
           "url": "https://dealroom.co"
+        },
+        {
+          "label": "nexxt-change (für kleinere Firmen)",
+          "url": "https://www.nexxt-change.org"
+        },
+        {
+          "label": "DUB Unternehmensbörse",
+          "url": "https://www.dub.de"
         }
       ],
       "description": "100-300 potentielle Käufer identifizieren, in 3 Tiers priorisieren, Confidential-Teaser → NDA → Information Memorandum (IM)."
@@ -8232,7 +8422,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Drooms (M&A-Standard)",
+          "label": "Drooms",
           "url": "https://www.drooms.com"
         },
         {
@@ -8245,7 +8435,12 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "warning": "Häufige Killer in DD: ungeklärte Cap-Table-Issues, fehlende IP-Übertragungen, Customer-Konzentration > 40 %, ungenehmigte Open-Source-Lizenzen, Steuer-Risiken.",
-      "description": "Käufer prüft Finanzen, Legal, Tech, HR, Commercial. Datenraum vorbereitet von Tag 1 = schnellerer Prozess + besseres Pricing."
+      "description": "Käufer prüft Finanzen, Legal, Tech, HR, Commercial. Datenraum vorbereitet von Tag 1 = schnellerer Prozess + besseres Pricing.",
+      "extendedNotes": [
+        "Datenraum-Preise nennen die großen Anbieter meist nur auf Anfrage. Für kleine Deals reichen oft günstigere Tools mit Rechteverwaltung und Zugriffsprotokoll. Wichtig: Wasserzeichen, Download-Sperre, Protokoll, wer was angesehen hat.",
+        "Lege Dokumente erst in den Datenraum, wenn sie vollständig und lesbar sind. Ein Q&A-Prozess mit festen Fristen spart dir Wochen.",
+        "Personenbezogene Daten (Mitarbeitende, Kunden) nur so weit offenlegen, wie es für die Prüfung nötig ist, notfalls geschwärzt."
+      ]
     },
     "term-sheet-loi": {
       "checklist": [
@@ -8254,15 +8449,15 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Asset-Deal vs. Share-Deal: Steuerlich + rechtlich unterschiedlich (Founder-Sicht meist Share-Deal besser)",
         "Working-Capital-Adjustment: Pricing wird angepasst basierend auf Net-Working-Capital zum Closing",
         "Reps & Warranties: Founder-Garantien für Korrektheit aller Aussagen + Datenraum-Inhalte",
-        "Indemnities + Caps: Haftungs-Begrenzung (typisch 10-23 % vom Kaufpreis, 12-24 Monate)",
-        "W&I Insurance: Versicherung deckt Reps&Warranties-Risiken (Käufer trägt typisch Kosten 1-2 % vom Deal)",
+        "Haftung: Höchstbetrag (Cap), Freibetrag, Verjährung der Garantien und Steuerfreistellung verhandeln",
+        "W&I-Versicherung: deckt Garantieverletzungen, Prämie und Selbstbehalt im Angebot des Versicherers vergleichen",
         "Lock-Up: Founder bleiben 1-3 Jahre nach Closing (oft via Earn-Out gekoppelt)",
-        "Non-Compete: 2-4 Jahre Wettbewerbsverbot (mit Karenzentschädigung bei DE)",
+        "Wettbewerbsverbot für dich als Verkäufer: Dauer, Gebiet und Gegenstand eng fassen, zu weite Verbote können unwirksam sein",
         "Exclusivity: 30-90 Tage No-Shop-Period während Final-Verhandlung"
       ],
       "extendedNotes": [
-        "Earn-Out-Ratio: 60-80 % Cash + 20-40 % Earn-Out ist Standard. Founder-Risiko liegt im Earn-Out, KPI-Definition genau aushandeln.",
-        "Roll-Over-Equity: bei Private-Equity oft 20-40 % Anteile am NewCo bleiben (Re-Investment), Upside bei zweitem Exit."
+        "Earn-out: Ein Teil des Preises hängt an Kennzahlen nach dem Verkauf. Das Risiko liegt bei dir, denn der Käufer steuert dann die Firma. Definiere Kennzahl, Bilanzierungsregeln, Informationsrechte und was bei Integration oder Weiterverkauf passiert.",
+        "Rückbeteiligung (Roll-over): Bei Finanzinvestoren bleibst du oft mit einem Teil beteiligt. Kläre Bewertung, Mitspracherechte und Ausstiegsregeln."
       ],
       "description": "Nach DD: Käufer macht Binding-Offer via LOI/Term-Sheet. Definiert Pricing, Struktur (Asset/Share), Closing-Bedingungen, Earn-Out, Reps & Warranties."
     },
@@ -8270,17 +8465,34 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       "checklist": [
         "SPA-Drafting (Käufer-Anwalt) + Mark-Up (Verkäufer-Anwalt) iterativ",
         "Conditions Precedent (CP): Cartel-Clearance, Customer-Consents bei Change-of-Control, Audit-Confirmation",
-        "Cartel-Clearance: bei Deal > 50M € EU-Schwelle → EU-Kommission, sonst nationale Behörden (BKartA in DE)",
+        "Fusionskontrolle: In Deutschland anmeldepflichtig, wenn alle Beteiligten weltweit mehr als 500 Mio. € Umsatz haben und im Inland einer mehr als 50 Mio. € und ein anderer mehr als 17,5 Mio. € (§ 35 Abs. 1 GWB) oder der Kaufpreis über 400 Mio. € liegt und das Zielunternehmen erheblich im Inland tätig ist (§ 35 Abs. 1a GWB). Die EU-Fusionskontrolle hat eigene, höhere Umsatzschwellen",
         "Customer-Change-of-Control-Klauseln: Top-Customers müssen evtl. zustimmen vor Closing",
-        "Mitarbeiter-Information: Betriebsrat anhören Pflicht (DE), 1-3 Wochen vor Closing",
-        "Notar-Termin: Anteils-Übertragung + Kaufpreis-Zahlung gleichzeitig (Zug-um-Zug)",
-        "Escrow-Account: 10-23 % Kaufpreis für Indemnification-Claims (12-24 Monate)",
+        "Mitarbeitende: Gibt es einen Wirtschaftsausschuss (Unternehmen mit mehr als 100 ständig Beschäftigten), ist er über eine Übernahme mit Kontrollerwerb zu unterrichten (§ 106 Abs. 3 Nr. 9a BetrVG). Beim Asset Deal gilt zusätzlich die Unterrichtung nach § 613a BGB",
+        "Notartermin: Bei GmbH-Anteilen sind Kaufvertrag und Abtretung notariell zu beurkunden (§ 15 GmbHG). Kaufpreiszahlung und Übertragung Zug um Zug",
+        "Treuhandkonto (Escrow) oder Einbehalt für Garantieansprüche: Höhe und Laufzeit verhandeln",
         "Closing-Memorandum: alle CP-Erfüllungen dokumentiert",
         "Day-1-Communication: Mitarbeiter, Customers, Suppliers informiert",
         "Founder-Onboarding ins Käufer-Unternehmen (typisch 90-Tage-Integrations-Plan)"
       ],
       "warning": "Closing-Risiken: Conditions Precedent nicht erfüllt (Customer verweigert Consent), Cartel-Block, Käufer-Financing fällt durch, Marktveränderung führt zu MAC-Klausel-Auslösung.",
-      "description": "Sale-and-Purchase-Agreement (SPA) ist final-Vertrag. 100+ Seiten Detail-Verhandlung über 4-12 Wochen. Closing nach Bedingungen erfüllt + Cartel-Clearance."
+      "description": "Sale-and-Purchase-Agreement (SPA) ist final-Vertrag. 100+ Seiten Detail-Verhandlung über 4-12 Wochen. Closing nach Bedingungen erfüllt + Cartel-Clearance.",
+      "externalLinks": [
+        {
+          "label": "§ 35 GWB",
+          "url": "https://www.gesetze-im-internet.de/gwb/__35.html"
+        },
+        {
+          "label": "§ 106 BetrVG",
+          "url": "https://www.gesetze-im-internet.de/betrvg/__106.html"
+        },
+        {
+          "label": "§ 15 GmbHG",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html"
+        }
+      ],
+      "extendedNotes": [
+        "Notarkosten richten sich nach dem GNotKG und dem Geschäftswert. Lass dir vorab eine Kostenschätzung geben und kläre im Vertrag, wer sie trägt."
+      ]
     },
     "post-closing": {
       "checklist": [
@@ -8288,14 +8500,14 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Integration-Plan: 100-Tage-Plan mit Käufer-Operations-Team",
         "Customer-Retention sicherstellen: Founder bleibt Ansprechpartner für Top-Konten",
         "Mitarbeiter-Retention: Bonus-Programme + Founder-Sponsorship für Key-Hires",
-        "Tax-Optimierung: Kaufpreis ggf. via Holding-GmbH (95 % steuerbegünstigt §8b KStG)",
+        "Steuer: Der Kaufpreis wird in dem Jahr versteuert, in dem du die Anteile überträgst. Eine Holding hilft nur, wenn sie schon vor dem Verkauf Eigentümerin war (siehe Exit-Readiness)",
         "Vermögensplanung: bei großem Exit-Erlös Family-Office / Asset-Manager engagieren",
         "Lock-Up-Phase: typisch 1-3 Jahre, danach Optionen für nächstes Vorhaben",
         "Reputation-Pflege: positive Public-Communication mit Käufer abgestimmt"
       ],
       "extendedNotes": [
-        "Earn-Out-Erfüllungs-Quote 2024-26: nur 50-60 % der Earn-Out-Targets werden voll erreicht. KPI-Definition hat zentrale Bedeutung.",
-        "Steuer-Optimierung Exit-Erlös DE: Verkauf via Holding-GmbH spart ~25 %-Punkt vs. direkter Privat-Verkauf (Halbeinkünfteverfahren / Schachtelprivileg)."
+        "Steuer beim Verkauf von GmbH-Anteilen: Privat hältst du sie, sind 60 % des Gewinns mit deinem persönlichen Steuersatz zu versteuern (Teileinkünfteverfahren). Verkauft eine Holding-GmbH, bleiben 95 % steuerfrei, 5 % gelten als nicht abziehbare Betriebsausgaben (§ 8b Abs. 2 und 3 KStG). Der Unterschied ist groß, setzt aber eine rechtzeitige Holding-Struktur voraus.",
+        "Earn-out-Streit vermeiden: Monatlich die vereinbarten Kennzahlen dokumentieren und Abweichungen sofort schriftlich ansprechen."
       ],
       "description": "Nach Closing folgen Integration + Earn-Out-Periode + ggf. Founder-Transition. Cardinal Sin: nach Closing 'abzuschalten', Earn-Out hängt davon ab."
     }
@@ -10838,68 +11050,131 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   },
   "immobilien-gmbh": {
     "strategie": {
-      "warning": "Drei-Objekt-Grenze BFH: > 3 verkaufte Objekte innerhalb 5 Jahren → gewerblicher Grundstückshandel → kein § 9 GewStG → ~30 % Steuer statt 15,825 %.",
+      "warning": "Wer Objekte in größerem Umfang kauft und wieder verkauft, verlässt die reine Vermögensverwaltung. Die Rechtsprechung zieht dafür als Anhaltspunkt die Drei-Objekt-Grenze heran: mehr als drei Objekte in engem zeitlichem Zusammenhang (in der Regel fünf Jahre) gekauft bzw. gebaut und verkauft. Dann fällt die erweiterte Kürzung weg und Gewerbesteuer kommt dazu, je nach Hebesatz insgesamt rund 30 % statt 15,825 %.",
       "extendedNotes": [
-        "Bestandshalter-Modell: Kaufen, vermieten, halten ≥ 10 Jahre. Verkäufe steuerbegünstigt nach Spekulationsfrist (privat) bzw. KSt-pflichtig (GmbH).",
-        "Trader-Modell: Lieber als Einzel-GmbH ohne Erweiterte Kürzung, dafür Verlustverrechnung & Vorsteuer-Abzug (bei Optionsmodell)."
+        "Bestandshalter: kaufen, vermieten, lange halten. Das ist das Modell, für das die erweiterte Kürzung gedacht ist.",
+        "Händler oder Bauträger: Für Kauf, Sanierung und Weiterverkauf passt eine normale GmbH ohne erweiterte Kürzung, getrennt von der Bestands-GmbH.",
+        "Die 15,825 % sind 15 % Körperschaftsteuer plus 5,5 % Solidaritätszuschlag darauf. Sie gelten für Gewinne in der GmbH. Schüttest du an dich aus, kommt die Steuer auf Dividenden dazu.",
+        "Privat gehaltene Immobilien sind nach zehn Jahren steuerfrei verkaufbar (§ 23 EStG). In der GmbH gibt es keine solche Frist, jeder Verkaufsgewinn ist körperschaftsteuerpflichtig. Rechne beide Wege für deinen Plan durch."
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 9 GewStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/gewstg/__9.html"
+        }
       ]
     },
     "satzung": {
       "checklist": [
-        "Zweck: 'Erwerb, Halten, Vermieten und Verwalten eigenen Grundbesitzes'",
-        "KEIN Bauträger-Wording, KEIN Maklerei, KEIN Immobilienhandel",
-        "Holding-Konstruktion erwägen: Holding-GmbH hält 100 % der vv-GmbH (Verkäufe später 95 % steuerbegünstigt)",
-        "Kein Mit-Vermieten von 'Betriebsvorrichtungen' (PV-Anlage gegen Aufpreis kann schädlich sein)"
+        "Unternehmensgegenstand: Verwaltung und Nutzung eigenen Grundbesitzes, ggf. eigenen Kapitalvermögens",
+        "Kein Bauträger-, Makler- oder Handelszweck im Gegenstand",
+        "Nicht an eine Firma vermieten, an der du als Gesellschafter beteiligt bist: Dient der Grundbesitz ganz oder zum Teil dem Gewerbebetrieb eines Gesellschafters, fällt die erweiterte Kürzung weg (§ 9 Nr. 1 Satz 5 Nr. 1 GewStG)",
+        "Keine Betriebsvorrichtungen (z. B. Maschinen, Lastenaufzüge mit Betriebsbezug) mitvermieten",
+        "Holding prüfen: Eine Holding-GmbH als Gesellschafterin kann später Anteile mit 95 % Steuerfreiheit verkaufen (§ 8b KStG)"
+      ],
+      "extendedNotes": [
+        "Die Satzung allein sichert die Kürzung nicht. Entscheidend ist, was die GmbH tatsächlich jedes Jahr tut.",
+        "Lass den Unternehmensgegenstand vor dem Notartermin von einem Steuerberater lesen. Ändern kostet später einen neuen Notartermin."
       ]
     },
     "gmbh-gruendung": {
       "externalLinks": [
         {
-          "label": "GmbH-Gründung Playbook",
-          "url": "/playbooks/gmbh-gruendung"
+          "label": "Guide: GmbH gründen",
+          "url": "/guides/gmbh-gruendung"
         },
         {
-          "label": "Holding-Struktur Playbook",
-          "url": "/playbooks/holding"
+          "label": "Guide: Holding gründen",
+          "url": "/guides/holding"
+        },
+        {
+          "label": "Tool: Holding-Designer",
+          "url": "/cockpit/holding-designer"
         }
       ]
     },
     "finanzierung": {
       "checklist": [
-        "Eigenkapital ≥ 30 % des Kaufpreises (vs. 10-20 % privat)",
-        "Selbstauskunft Geschäftsführer + persönliche Bürgschaft fast immer Pflicht",
-        "Mietvertrag(s)-Vorlage zur Cashflow-Bestätigung",
-        "Banken mit GmbH-Affinität: Sparkassen Hypo, GRENKE, regionale Volksbanken, Aareal, DG Hyp",
-        "Zinssatz typisch 0,3-0,8 % höher als Privat-Finanzierung"
+        "Eigenkapital einplanen: Banken verlangen bei GmbHs meist mehr Eigenkapital als bei Privatkäufern, Höhe im Gespräch klären",
+        "Persönliche Bürgschaft des Gesellschafters ist bei jungen GmbHs üblich",
+        "Unterlagen: Exposé, Mietliste, Mietverträge, Wirtschaftlichkeitsrechnung, Gesellschaftsvertrag, Handelsregisterauszug, Selbstauskunft",
+        "Mehrere Banken anfragen: Sparkassen, Volksbanken, Pfandbriefbanken, Vermittlerplattformen",
+        "Konditionen vergleichen: Zins, Zinsbindung, Tilgung, Sondertilgung, Bereitstellungszinsen"
       ],
-      "description": "vv-GmbH bekommt SCHWERER Kredit als Privatperson, Banken wollen oft persönliche Bürgschaft + 30 % EK + Mietvertrags-Sicherheiten."
+      "description": "Eine junge vermögensverwaltende GmbH bekommt Kredit meist nur mit mehr Eigenkapital und persönlicher Bürgschaft als ein Privatkäufer. Hol mehrere Angebote ein und vergleiche Zins, Zinsbindung und Nebenbedingungen.",
+      "extendedNotes": [
+        "Die persönliche Bürgschaft hebelt die Haftungsbeschränkung der GmbH für diesen Kredit aus. Rechne das in deine Risikoabwägung ein."
+      ]
     },
     "ankauf-prozess": {
       "checklist": [
-        "Due Diligence: Grundbuch, Baulasten, Altlasten, Mieterstruktur",
-        "Notarvertrag im Namen der GmbH (HR-Auszug + Vertretungsbescheinigung mitbringen)",
-        "Eigentumsübergang: Auflassung + Vormerkung + Eintragung",
-        "Versicherungs-Übertragung (Gebäude/Haftpflicht)",
-        "GoBD-konforme Erfassung in Buchhaltung"
+        "Grundbuchauszug, Baulastenverzeichnis, Altlastenauskunft, Energieausweis prüfen",
+        "Mietverträge, Mieterliste, Nebenkostenabrechnungen, Rückstände prüfen",
+        "Bei Eigentumswohnungen: Teilungserklärung, Protokolle der Eigentümerversammlungen, Höhe der Erhaltungsrücklage",
+        "Kaufvertrag im Namen der GmbH beim Notar, Handelsregisterauszug mitbringen",
+        "Grunderwerbsteuer zahlen, danach Eintragung im Grundbuch",
+        "Gebäude- und Haftpflichtversicherung übernehmen oder neu abschließen"
       ],
-      "description": "Käufer = die GmbH (vertreten durch GF). Grunderwerbsteuer 3,5-6,5 %, Notar ~1,5 %, Makler bis 3,57 % (abhängig vom Bundesland)."
+      "description": "Käuferin ist die GmbH, vertreten durch die Geschäftsführung. Nebenkosten: Grunderwerbsteuer je Bundesland zwischen 3,5 % und 6,5 %, Notar und Grundbuch, ggf. Makler.",
+      "extendedNotes": [
+        "Share Deal statt Kauf der Immobilie: Kauft man Anteile an einer grundbesitzenden Gesellschaft, fällt Grunderwerbsteuer an, wenn innerhalb von zehn Jahren mindestens 90 % der Anteile auf neue Gesellschafter übergehen oder in einer Hand vereinigt werden (§ 1 Abs. 2a, 2b, 3 GrEStG).",
+        "Kaufpreisaufteilung: Nur das Gebäude wird abgeschrieben, nicht der Grund und Boden. Leg die Aufteilung im Kaufvertrag plausibel fest. Das BMF bietet dafür eine Arbeitshilfe an."
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 1 GrEStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/grestg_1983/__1.html"
+        },
+        {
+          "label": "BMF-Arbeitshilfe Kaufpreisaufteilung",
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/Steuern/Berechnung-Aufteilung-Grundstueckskaufpreis.html"
+        }
+      ]
     },
     "buchhaltung-afa": {
       "extendedNotes": [
-        "Anlagespiegel: Gebäudewert / Grundstück trennen, meist 70/30 oder 80/20.",
-        "Erhaltungsaufwand (Reparatur) = sofort abziehbar. Herstellungsaufwand (Wert-erhöhend) = aktivieren + AfA.",
-        "Anschaffungsnaher Aufwand: > 15 % der AK in den ersten 3 Jahren = Herstellungskosten (auch wenn 'nur' Reparatur)."
+        "Lineare Gebäude-AfA (§ 7 Abs. 4 EStG): 3 % für Gebäude, die nach dem 31.12.2022 fertiggestellt wurden, 2 % für Fertigstellung 1925 bis 2022, 2,5 % für Fertigstellung vor 1925. Für Betriebsgebäude ohne Wohnzwecke gelten ebenfalls 3 %.",
+        "Degressive AfA für neue Wohngebäude: 5 % vom Restwert, wenn mit dem Bau nach dem 30.09.2023 und vor dem 01.10.2029 begonnen wurde (§ 7 Abs. 5a EStG).",
+        "Anschaffungsnaher Aufwand: Übersteigen Instandsetzungen in den ersten drei Jahren nach dem Kauf 15 % der Gebäude-Anschaffungskosten (ohne Umsatzsteuer), werden sie zu Herstellungskosten und nur noch abgeschrieben (§ 6 Abs. 1 Nr. 1a EStG).",
+        "Erhaltungsaufwand außerhalb dieser Grenze ist sofort abziehbar, wertsteigernde Herstellungskosten werden aktiviert.",
+        "Die GmbH bilanziert und muss den Jahresabschluss beim Unternehmensregister offenlegen (§ 325 HGB). Wer das versäumt, riskiert ein Ordnungsgeld (§ 335 HGB)."
       ],
-      "description": "Jahresabschluss inkl. Bilanz Pflicht. Lineare AfA 2-3 % auf Gebäude (50/33 Jahre), Grund-Anteil nicht abschreibbar. Erhaltungsaufwand vs. Herstellungskosten unterscheiden!"
+      "description": "Die GmbH bilanziert und schreibt das Gebäude ab: linear 2 % bis 3 % je nach Baujahr, bei neuen Wohngebäuden mit Baubeginn ab Oktober 2023 auch degressiv 5 %. Grund und Boden wird nicht abgeschrieben. Achte auf die 15-%-Grenze für anschaffungsnahen Aufwand.",
+      "externalLinks": [
+        {
+          "label": "§ 7 EStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/estg/__7.html"
+        },
+        {
+          "label": "§ 6 EStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/estg/__6.html"
+        },
+        {
+          "label": "Tool: Abschreibungs-Erklärer",
+          "url": "/cockpit/abschreibung"
+        }
+      ]
     },
     "ek-pruefung": {
       "checklist": [
-        "GewSt-Erklärung: Antrag auf erweiterte Kürzung",
-        "Nachweis: nur eigener Grundbesitz, keine schädlichen Nebentätigkeiten",
-        "PV-Strom-Verkauf an Mieter? Nur über separate Schwester-GmbH zulässig (sonst killt EK)",
-        "Co-Working/Möblierung mit Service? Schädlich → separate Service-GmbH"
+        "In der Gewerbesteuererklärung die erweiterte Kürzung beantragen (§ 9 Nr. 1 Satz 2 GewStG)",
+        "Prüfen, ob die GmbH im ganzen Jahr ausschließlich eigenen Grundbesitz (und ggf. eigenes Kapitalvermögen) verwaltet hat",
+        "Stromlieferung aus PV-Anlagen oder Ladestationen: unschädlich, solange diese Einnahmen nicht mehr als 20 % der Mieteinnahmen betragen; Strom aus erneuerbaren Energien nur an Mieter oder ins Netz, nicht an fremde Letztverbraucher (§ 9 Nr. 1 Satz 3 Buchst. b GewStG)",
+        "Andere Leistungen direkt an Mieter (z. B. Reinigung, Möblierungsservice): höchstens 5 % der Mieteinnahmen (§ 9 Nr. 1 Satz 3 Buchst. c GewStG)",
+        "Bei solchen Nebeneinnahmen: Gewinn aus der Grundstücksverwaltung gesondert ermitteln (§ 9 Nr. 1 Satz 4 GewStG)",
+        "Kein Grundbesitz an Firmen eines Gesellschafters vermietet (§ 9 Nr. 1 Satz 5 Nr. 1 GewStG)"
       ],
-      "description": "Jedes Jahr im Jahresabschluss aktiv den § 9 Nr. 1 Satz 2 GewStG-Antrag stellen + Tätigkeit nachweisen. Bei Verstoß: rückwirkend bis 4 Jahre korrigierbar."
+      "description": "Die erweiterte Kürzung gibt es nur auf Antrag, jedes Jahr neu, und nur, wenn die GmbH im ganzen Jahr ausschließlich eigenen Grundbesitz verwaltet. Seit den Gesetzesänderungen sind Stromlieferungen bis 20 % und andere Mieterleistungen bis 5 % der Mieteinnahmen unschädlich, wenn der Gewinn getrennt ermittelt wird.",
+      "extendedNotes": [
+        "Ältere Ratgeber sagen, PV-Strom an Mieter sei nur über eine Schwester-GmbH möglich. Das ist überholt, es gilt die 20-%-Grenze mit gesonderter Gewinnermittlung.",
+        "Schon eine kleine schädliche Tätigkeit kann die Kürzung für das ganze Jahr kosten. Lass Nebeneinnahmen vor Vertragsabschluss vom Steuerberater prüfen."
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 9 GewStG (gesetze-im-internet.de)",
+          "url": "https://www.gesetze-im-internet.de/gewstg/__9.html"
+        }
+      ]
     }
   },
   "ag-gruenden": {
@@ -11027,15 +11302,17 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "unternehmenskauf": {
     "suche": {
       "checklist": [
-        "Branchen-Fokus + Größenrahmen (Umsatz, EBITDA, Mitarbeiter) festlegen",
-        "Region eingrenzen",
-        "Plattformen prüfen: Nexxt-change.org, DUB.de, BIZ-trade",
-        "IHK-Nachfolge-Lotsen kontaktieren",
-        "M&A-Berater nur ab Deal-Volumen > 1 Mio. € sinnvoll"
+        "Suchprofil festlegen: Branche, Region, Größe (Umsatz, Ergebnis, Mitarbeitende), dein Budget inklusive Eigenkapital",
+        "Börsen nutzen: nexxt-change (vom Bundeswirtschaftsministerium verantwortet, Inserate kostenlos und anonym), DUB, BIZ-trade",
+        "Kaufgesuch selbst inserieren, nicht nur Angebote lesen",
+        "IHK- und Handwerkskammer-Nachfolgeberatung ansprechen, dort kennen die Berater Inhaber, die noch nicht inseriert haben",
+        "Steuerberater, Banken und Branchenverbände in der Region fragen",
+        "Direktansprache von Inhabern ab etwa 60 Jahren in deiner Zielbranche",
+        "M&A-Berater bzw. Unternehmensmakler: Honorar und wer ihn bezahlt (Käufer oder Verkäufer) vorher schriftlich klären"
       ],
       "externalLinks": [
         {
-          "label": "nexxt-change (offizielle KfW/IHK-Börse)",
+          "label": "nexxt-change (Unternehmensbörse)",
           "url": "https://www.nexxt-change.org"
         },
         {
@@ -11045,78 +11322,153 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "BIZ-trade",
           "url": "https://www.biz-trade.de"
+        },
+        {
+          "label": "IfM Bonn, Unternehmensnachfolgen 2026 bis 2030 (PDF)",
+          "url": "https://www.ifm-bonn.org/fileadmin/data/redaktion/publikationen/daten_und_fakten/dokumente/Daten-und-Fakten-37_2025.pdf"
         }
-      ]
+      ],
+      "extendedNotes": [
+        "Das IfM Bonn schätzt, dass von 2026 bis 2030 etwa 186.000 Familienunternehmen zur Übergabe anstehen, also rund 37.000 pro Jahr. Laut IfM stagniert die Zahl, weil sich bei schwächerer Ertragslage eine Übernahme seltener lohnt.",
+        "Viele inserierte Firmen sind sehr klein oder hängen stark am Inhaber. Frag früh: Wer macht den Umsatz, wenn der Inhaber weg ist?",
+        "Prüfliste für Berater: Spezialisierung auf deine Größe und Branche, Referenzen aus abgeschlossenen Deals, klares Honorarmodell, Exklusivität und Laufzeit des Mandats."
+      ],
+      "description": "Über Unternehmensbörsen, Kammern, Steuerberater, Banken oder direkt bei Inhabern. Das IfM Bonn rechnet mit rund 186.000 Übergaben von 2026 bis 2030. Viel Angebot, aber die Qualität schwankt stark."
     },
     "loi": {
       "checklist": [
-        "NDA beidseitig unterzeichnet",
-        "Indikatives Preisangebot (Range, z.B. 4-6x EBITDA)",
-        "Exklusivitätszeitraum 60-90 Tage",
-        "Bedingungen: Due-Diligence-Vorbehalt, Finanzierungs-Vorbehalt, Wettbewerbsschutz Verkäufer",
-        "Datenraum-Zugang sichergestellt"
+        "Vertraulichkeitsvereinbarung (NDA) vor Einsicht in Zahlen unterschreiben",
+        "Indikativen Kaufpreis als Spanne mit Bewertungsgrundlage nennen (z. B. Vielfaches des bereinigten Ergebnisses)",
+        "Exklusivität für einen festen Zeitraum vereinbaren",
+        "Vorbehalte festhalten: Due Diligence, Finanzierung, Gremien, ggf. Zustimmung Dritter",
+        "Struktur grob festlegen: Share Deal oder Asset Deal, Übergabezeit des Verkäufers",
+        "Klarstellen, welche Punkte bindend sind (Vertraulichkeit, Exklusivität, Kosten) und welche nicht",
+        "Zugang zu Datenraum und Ansprechpartnern regeln"
       ]
     },
     "due-diligence": {
       "checklist": [
         "Financial DD: 3-Jahres-BWA, Bilanzen, Forderungen, Verbindlichkeiten, EBITDA-Bereinigung",
         "Tax DD: laufende Betriebsprüfung? Latente Steuern? Verlustvorträge?",
+        "Steuern bei Asset Deal: Du haftest als Übernehmer für betriebliche Steuern und Steuerabzugsbeträge, die seit Beginn des letzten Kalenderjahrs vor der Übernahme entstanden sind, bis zur Höhe des übernommenen Vermögens (§ 75 AO). Lass dir Unbedenklichkeitsbescheinigungen geben",
         "Legal DD: laufende Verträge, Mietverträge, Arbeitsverträge, IP, Rechtsstreitigkeiten",
         "Commercial DD: Kundenkonzentration (Top-3 < 30 % Umsatz?), Wettbewerb, Marktanteil",
         "HR-DD: Schlüssel-Mitarbeiter, Pensionsverpflichtungen, Tarifverträge",
         "IT-DD: Lizenzen, Cybersecurity-Audit, technische Schulden",
-        "Environmental DD bei Industrie: Altlasten-Risiko"
+        "Environmental DD bei Industrie: Altlasten-Risiko",
+        "Grundbesitz im Share Deal: Gehen mindestens 90 % der Anteile an einer grundbesitzenden Gesellschaft über, fällt Grunderwerbsteuer an (§ 1 GrEStG)"
+      ],
+      "extendedNotes": [
+        "Bei kleinen Firmen machst du die kaufmännische Prüfung oft selbst, Steuern und Recht lässt du prüfen. Ein Festpreis-Angebot für eine eingegrenzte Prüfung ist bei kleinen Deals üblich und gut vergleichbar.",
+        "Prüfe die Zahlen gegen Kontoauszüge und Steuerbescheide, nicht nur gegen die BWA.",
+        "Rote Flaggen: Umsatz hängt an einem Kunden oder am Inhaber, ungeklärte Betriebsprüfung, Investitionsstau, Altverträge mit Sonderkündigungsrecht beim Inhaberwechsel."
       ]
     },
     "deal-struktur": {
       "extendedNotes": [
-        "**Asset Deal**: Käufer bekommt Step-up (AfA neu auf Kaufpreis), Risiken bleiben beim Verkäufer. Aber: Mietverträge, Arbeitsverträge (§ 613a BGB!), Lizenzen müssen einzeln übertragen werden.",
-        "**Share Deal**: Einfach (Notar, Anteilsübertragung), alles bleibt drin. Käufer übernimmt ABER alle Altlasten. Verkäufer profitiert von 95 %-Befreiung (bei Holding) oder Teileinkünfteverfahren (40 % steuerbegünstigt privat).",
-        "Faustregel: Käufer will Asset Deal, Verkäufer will Share Deal, Preis bildet die Steuerdifferenz ab.",
-        "§ 613a BGB beachten: Bei Asset Deal gehen Arbeitsverhältnisse trotzdem mit über. Mitarbeiter haben Widerspruchsrecht (1 Monat)."
+        "Asset Deal: Du kaufst einzelne Wirtschaftsgüter und kannst den Kaufpreis abschreiben. Verträge mit Kunden, Lieferanten und Vermietern gehen nur mit deren Zustimmung über.",
+        "Arbeitsverhältnisse gehen beim Asset Deal kraft Gesetzes mit über (§ 613a BGB). Die Mitarbeitenden sind vorher in Textform zu unterrichten und können binnen eines Monats nach Zugang schriftlich widersprechen.",
+        "Firmenfortführung: Führst du das Geschäft unter der bisherigen Firma weiter, haftest du für alle Geschäftsverbindlichkeiten des früheren Inhabers (§ 25 Abs. 1 HGB). Ein Ausschluss wirkt nur, wenn er im Handelsregister eingetragen oder dem Dritten mitgeteilt wird.",
+        "Steuerhaftung beim Asset Deal: § 75 AO, begrenzt auf das übernommene Vermögen.",
+        "Share Deal: Du kaufst die Anteile an der GmbH. Alle Verträge, Genehmigungen und Risiken bleiben in der Gesellschaft. Die Abtretung von GmbH-Anteilen braucht einen notariellen Vertrag (§ 15 Abs. 3 und 4 GmbHG).",
+        "Verkäufersicht: Ein Privatverkäufer zahlt beim Share Deal nach dem Teileinkünfteverfahren auf 60 % des Gewinns Steuern, eine verkaufende Holding nur auf 5 % (§ 8b KStG). Deshalb wollen Verkäufer meist den Share Deal, Käufer eher den Asset Deal. Der Preis spiegelt diesen Unterschied oft wider."
       ],
-      "description": "Asset = einzelne Vermögensgegenstände kaufen (du wählst aus). Share = Anteile an der GmbH/AG kaufen (alles drin, auch Risiken). Steuerliche Konsequenzen massiv unterschiedlich."
+      "description": "Asset = einzelne Vermögensgegenstände kaufen (du wählst aus). Share = Anteile an der GmbH/AG kaufen (alles drin, auch Risiken). Steuerliche Konsequenzen massiv unterschiedlich.",
+      "externalLinks": [
+        {
+          "label": "§ 613a BGB",
+          "url": "https://www.gesetze-im-internet.de/bgb/__613a.html"
+        },
+        {
+          "label": "§ 25 HGB",
+          "url": "https://www.gesetze-im-internet.de/hgb/__25.html"
+        },
+        {
+          "label": "§ 75 AO",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__75.html"
+        },
+        {
+          "label": "§ 15 GmbHG",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html"
+        }
+      ]
     },
     "finanzierung": {
       "checklist": [
-        "Eigenkapital 20-40 % (Banken erwarten Skin in the Game)",
-        "KfW ERP-Kapital für Gründung (bis 500k unbesichert) oder ERP-Förderkredit",
-        "Hausbank-Finanzierung mit Bürgschaftsbank-Absicherung wenn Sicherheiten fehlen",
-        "Verkäufer-Darlehen: 10-30 % des KP, 3-7 Jahre Laufzeit, oft günstige Zinsen",
-        "Earn-Out: variable Kaufpreis-Komponente abhängig von Folgejahren-EBITDA",
-        "Mezzanine / Family Office bei größeren Deals"
+        "Eigenkapital zusammenstellen: Banken erwarten einen eigenen Anteil, Höhe im Gespräch klären",
+        "KfW ERP-Förderkredit Gründung und Nachfolge (077): bis 500.000 € je Antragsteller, höchstens 35 % der förderfähigen Kosten, mit Garantie einer Bürgschaftsbank, Antrag über die Hausbank",
+        "KfW ERP-Gründerkredit StartGeld (067) für kleinere Vorhaben bis 200.000 €",
+        "KfW ERP-Förderkredit KMU (365/366) für größere Vorhaben bis 25 Mio. €, Unternehmensnachfolge ist förderfähig",
+        "Bürgschaftsbank des Bundeslandes einbinden, wenn Sicherheiten fehlen",
+        "Verkäuferdarlehen: Teil des Kaufpreises wird gestundet und in Raten gezahlt. Zeigt, dass der Verkäufer an die Firma glaubt",
+        "Earn-out: Teil des Preises hängt an Ergebnissen der Folgejahre. Kennzahl und Berechnung exakt definieren",
+        "Förderkredit mit der Hausbank vor Unterschrift unter den Kaufvertrag besprechen und den Zeitpunkt des Antrags klären"
       ],
       "externalLinks": [
         {
-          "label": "KfW Nachfolge-Finanzierung",
-          "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Erweitern/Finanzierungsangebote/Unternehmen-erben-und-%C3%BCbernehmen/"
+          "label": "KfW ERP-Förderkredit Gründung und Nachfolge (077)",
+          "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-Gr%C3%BCndung-und-Nachfolge-(077)/"
         },
         {
-          "label": "Bürgschaftsbanken",
-          "url": "https://www.vdb-info.de"
+          "label": "KfW ERP-Förderkredit KMU (365/366)",
+          "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-KMU-(365-366)/"
+        },
+        {
+          "label": "Anbieter: Bürgschaftsbanken",
+          "url": "/anbieter/buergschaftsbanken"
+        },
+        {
+          "label": "Anbieter: KfW-Gründerkredit",
+          "url": "/anbieter/kfw-gruenderkredit"
+        },
+        {
+          "label": "Tool: Bankgespräch vorbereiten",
+          "url": "/cockpit/bankgespraech"
         }
       ],
-      "description": "Selten 100 % Eigenkapital. Typischer Mix: 20-30 % EK + Bank-Finanzierung + Verkäufer-Darlehen + ggf. Earn-Out."
+      "description": "Kaum ein Kauf wird nur mit Eigenkapital bezahlt. Üblich ist ein Mix aus Eigenkapital, Bankkredit mit KfW-Förderung (z. B. ERP-Förderkredit Gründung und Nachfolge bis 500.000 €), Bürgschaftsbank, Verkäuferdarlehen und ggf. Earn-out.",
+      "extendedNotes": [
+        "Zinsen der KfW-Kredite legt die Hausbank je nach Bonität und Sicherheiten fest. Aktuelle Konditionen stehen auf der jeweiligen KfW-Seite.",
+        "Rechne die Kapitaldienstfähigkeit durch: Reicht das Ergebnis der Firma nach deinem eigenen Gehalt für Zins und Tilgung, auch in einem schwächeren Jahr?"
+      ]
     },
     "spa": {
       "checklist": [
-        "Garantie-Katalog: Bilanzgarantien, Steuergarantien, Eigentumsgarantien, Compliance, IP",
-        "Haftungs-Cap (typisch 10-30 % KP) + De-Minimis-Schwelle",
-        "Verjährung Garantien (typ. 18-24 Monate, Steuern bis Verjährung)",
-        "MAC-Klausel (Material Adverse Change) bis Closing",
-        "W&I-Versicherung (Warranty & Indemnity) bei Deals > 5 Mio. erwägen",
-        "Conditions Precedent: Kartellfreigabe, Bank-Zusage, Schlüssel-Mitarbeiter-Bleibegarantie"
+        "Garantiekatalog: Abschlüsse, Steuern, Eigentum an Anteilen und Vermögen, Verträge, Rechtsstreitigkeiten, IP, Compliance",
+        "Haftungshöchstbetrag, Freibetrag (De-minimis) und Verjährung der Garantien verhandeln",
+        "Steuerfreistellung für Zeiträume vor dem Stichtag",
+        "Kaufpreismechanik: fester Preis (Locked Box) oder Anpassung über Stichtagsbilanz (Closing Accounts)",
+        "Wettbewerbsverbot des Verkäufers: Dauer, Gebiet und Gegenstand eng fassen, zu weite Verbote können unwirksam sein",
+        "Übergabepflichten des Verkäufers (Einarbeitung, Kundenübergabe) mit Dauer und Vergütung",
+        "Vollzugsbedingungen: Finanzierung, Zustimmungen, ggf. Fusionskontrolle",
+        "W&I-Versicherung bei größeren Deals prüfen"
       ],
-      "description": "Share Deal: Notar Pflicht (~1,5 % vom KP). Asset Deal: schriftlich reicht meist (außer Grundstücke). Garantie-Katalog ist DAS zentrale Verhandlungsfeld."
+      "description": "Share Deal an einer GmbH: Kaufvertrag und Abtretung müssen notariell beurkundet werden (§ 15 GmbHG). Asset Deal: Schriftform reicht meist, außer es gehören Grundstücke dazu. Der Garantiekatalog ist das zentrale Verhandlungsfeld.",
+      "extendedNotes": [
+        "Notarkosten richten sich nach dem Gerichts- und Notarkostengesetz (GNotKG) und dem Geschäftswert, nicht nach einem festen Prozentsatz. Lass dir vorab eine Kostenschätzung geben.",
+        "Fusionskontrolle beim Bundeskartellamt nur bei großen Fällen: weltweit mehr als 500 Mio. € Umsatz aller Beteiligten und im Inland ein Beteiligter über 50 Mio. € und ein anderer über 17,5 Mio. € (§ 35 GWB). Für typische Nachfolgen spielt das keine Rolle."
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 15 GmbHG",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html"
+        },
+        {
+          "label": "§ 35 GWB",
+          "url": "https://www.gesetze-im-internet.de/gwb/__35.html"
+        }
+      ]
     },
     "closing-100tage": {
       "checklist": [
         "Closing-Memo: alle CPs erfüllt, Übergabe-Bilanz, Stichtags-Inventur",
-        "Bank-Konten umstellen, Vollmachten neu, HR-Eintrag GF-Wechsel",
+        "Neue Geschäftsführung im Handelsregister anmelden, neue Gesellschafterliste über den Notar einreichen lassen",
+        "Bankkonten und Vollmachten umstellen",
         "Kommunikation: Mitarbeiter (Tag 1!), Kunden (Top-20 persönlich), Lieferanten",
         "Verkäufer-Übergabezeit fixieren (3-12 Monate, oft als Berater)",
         "100-Tage-Plan: 5 Quick Wins identifizieren, keine Großumbauten in Phase 1",
-        "Monats-Reporting ab Tag 1, Cashflow eng monitoren"
+        "Monats-Reporting ab Tag 1, Cashflow eng monitoren",
+        "Beim Asset Deal: Gewerbe ummelden, Finanzamt informieren, Versicherungen und Verträge umschreiben"
       ],
       "description": "Closing = Kaufpreis fließt, Anteile/Assets übergehen. Danach: erste 100 Tage entscheiden, ob die Übernahme funktioniert."
     }
@@ -13712,7 +14064,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       "checklist": [
         "Ziel festlegen: Amazon.com verkaufen / US-Amex / TikTok Shop US / Target, jedes hat andere Mindest-Bausteine.",
         "Amazon.com Seller: geht MIT deutscher Firma (US-Entity optional) → Baustein EIN nur bei US-Bank nötig, sonst W-8BEN-E + Payoneer/Wise reicht.",
-        "US-Amex (Global Card Relationship): braucht bestehende Amex-Karte + echte US-Adresse + US-Phone. KEINE LLC nötig, aber US-Adresse ist Pflicht.",
+        "US-Amex (Global Card Relationship): braucht bestehende Amex-Karte + echte US-Adresse + US-Phone. Eine LLC ist dafür nicht nötig, eine US-Adresse schon.",
         "TikTok Shop US: braucht US-Entity (am besten C-Corp) + US-Bank + US-Person als Representative mit US-Wohnadresse & SSN/ITIN. Härtestes Ziel.",
         "Target Plus (Seller): invite-only + US-Entity + Ware physisch in den USA (3PL). Für frische DE-Gründer realistisch (noch) nicht.",
         "Ehrlichkeits-Check: Führst du die US-LLC faktisch von deinem Schreibtisch in DE aus? → i.d.R. deutsche Betriebsstätte = in DE steuerpflichtig (siehe Schritt Steuer-Setup)."
@@ -13724,113 +14076,223 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     },
     "us-entity": {
       "fields": [
-        { "name": "goal", "label": "Primär-Ziel (Amazon/Amex/TikTok/Target)" },
-        { "name": "entity", "label": "Gewählte Entity (SMLLC / C-Corp / keine)" }
+        {
+          "name": "goal",
+          "label": "Primär-Ziel (Amazon/Amex/TikTok/Target)"
+        },
+        {
+          "name": "entity",
+          "label": "Gewählte Entity (SMLLC / C-Corp / keine)"
+        }
       ],
       "externalLinks": [
-        { "label": "Guide: US-LLC gründen (Wyoming/Delaware/New Mexico)", "url": "/guides/us-llc" },
-        { "label": "Tool: US-LLC Setup-Wizard", "url": "/cockpit/us-llc-wizard" }
+        {
+          "label": "Guide: US-LLC gründen (Wyoming/Delaware/New Mexico)",
+          "url": "/guides/us-llc"
+        },
+        {
+          "label": "Tool: US-LLC Setup-Wizard",
+          "url": "/cockpit/us-llc-wizard"
+        },
+        {
+          "label": "Anbieter: Stripe Atlas, Firstbase, doola im Vergleich",
+          "url": "/anbieter/stripe-atlas"
+        }
       ],
       "extendedNotes": [
-        "Single-Member-LLC (SMLLC): IRS behandelt sie als „disregarded entity” → 0 % US-Bundessteuer, solange nicht ETBUS. ABER: du gibst gegenüber Plattformen W-8BEN-E ab, NICHT W-9. Für Amazon & Amex perfekt.",
+        "Single-Member-LLC (SMLLC): IRS behandelt sie als „disregarded entity” → 0 % US-Bundessteuer, solange nicht ETBUS. Gegenüber Plattformen gibst du W-8BEN-E ab, kein W-9. Für Amazon & Amex perfekt.",
         "C-Corporation: eigene Steuerperson (21 % Corporate Tax + ggf. Quellensteuer auf Ausschüttung = Doppelbesteuerung). Der Grund, sie trotzdem zu nehmen: TikTok Shop verlangt ein W-9, das kann eine foreign-owned SMLLC nicht wahrheitsgemäß abgeben, eine US-C-Corp schon.",
-        "Bundesstaat: Wyoming = anonym, günstig, Default für Solos. New Mexico = am billigsten, kein Annual Report. Delaware = nur bei geplanten Investoren/VCs (300 $/Jahr Franchise Tax).",
-        "Merke: Für den reinen Amazon.com-Start brauchst du oft GAR KEINE US-Entity, die deutsche GmbH/Einzelunternehmen + W-8BEN-E + Payoneer genügt. Entity lohnt für US-Banking, US-Cards und TikTok."
+        "Bundesstaat: Wyoming und New Mexico sind günstig im Unterhalt (Wyoming mind. 60 $/Jahr, New Mexico ohne Annual Report). Delaware kostet 400 $ Annual Tax pro Jahr und lohnt sich vor allem mit Investorenplänen.",
+        "Merke: Für den reinen Amazon.com-Start brauchst du oft gar keine US-Firma, die deutsche GmbH/Einzelunternehmen + W-8BEN-E + Payoneer genügt. Entity lohnt für US-Banking, US-Cards und TikTok."
       ],
       "description": "SMLLC vs. C-Corp ist die Weichenstellung: Die SMLLC ist steuerlich schlank (0 % / W-8), scheitert aber an TikToks W-9-Pflicht. Die C-Corp löst das W-9-Problem, kostet aber Doppelbesteuerung. Wähle nach Primär-Ziel: Amazon/Amex → SMLLC (oder gar keine US-Entity). TikTok Shop → C-Corp. Details & Filing im separaten Guide „US-LLC gründen”."
     },
     "ein-ohne-ssn": {
       "fields": [
-        { "name": "fax_date", "label": "SS-4 gefaxt am", "type": "date" },
-        { "name": "ein", "label": "Erhaltene EIN" }
+        {
+          "name": "fax_date",
+          "label": "SS-4 gefaxt am",
+          "type": "date"
+        },
+        {
+          "name": "ein",
+          "label": "Erhaltene EIN"
+        }
       ],
       "externalLinks": [
-        { "label": "IRS, Form SS-4 (PDF)", "url": "https://www.irs.gov/pub/irs-pdf/fss4.pdf" },
-        { "label": "IRS, SS-4 Instructions", "url": "https://www.irs.gov/instructions/iss4" },
-        { "label": "IRS, EIN für International Applicants (Telefon-Option)", "url": "https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online" },
-        { "label": "LLC University, EIN ohne SSN (Anleitung)", "url": "https://www.llcuniversity.com/irs/apply-for-ein-without-ssn/" }
+        {
+          "label": "IRS, Form SS-4 (PDF)",
+          "url": "https://www.irs.gov/pub/irs-pdf/fss4.pdf"
+        },
+        {
+          "label": "IRS, SS-4 Instructions",
+          "url": "https://www.irs.gov/instructions/iss4"
+        },
+        {
+          "label": "Guide: US-LLC gründen (EIN-Schritt)",
+          "url": "/guides/us-llc"
+        }
       ],
-      "warning": "Line 7b NICHT leer lassen, dort MUSS „Foreign” stehen, wenn du keine SSN/ITIN hast. Leere 7b = automatische Ablehnung. Und: vor Tag 62 NICHT erneut faxen, sonst doppelte EIN-Vergabe / Verzögerung.",
+      "warning": "Line 7b nicht leer lassen. Die IRS-Anleitung sagt wörtlich: „Enter “foreign” or N/A on line 7b if the responsible party doesn’t have and is ineligible to obtain an SSN or ITIN.“ Und stell den Antrag nur einmal, ein zweiter Antrag kann zu einer zweiten EIN führen.",
       "extendedNotes": [
-        "Fax-Nummern: +1-855-641-6935 (US/domestic) · +1-304-707-9471 (international). Online-Fax-Dienste (z.B. FaxZero, HelloFax) funktionieren.",
-        "Kernfelder: Line 7a = dein Name, 7b = „Foreign”. Line 8a = Yes (LLC), 8b = Anzahl Members. Line 9a = „Other → Foreign-owned U.S. disregarded entity” (SMLLC) bzw. „Corporation” bei C-Corp. Line 10 = „Started new business”. Line 18 = No.",
-        "Dauer: Fax-Rückantwort mit EIN typisch ~4 Werktage. Wer schneller will, nimmt einen CPA-/Third-Party-Designee (Line 18-Bereich), dann telefonisch am selben/nächsten Tag, 150-300 $.",
-        "EIN ≠ ITIN: Das EIN gehört der Firma und reicht für US-Bank, Amazon-Tax-Interview und TikTok. Eine persönliche ITIN brauchst du erst für Consumer-Kreditkarten / Credit-Bureau-Reporting (eigener Schritt)."
-      ]
+        "Fax aus dem Ausland: +1 304-707-9471. Die Nummer 855-641-6935 gilt nur für Antragsteller mit Sitz in einem US-Bundesstaat. Online-Faxdienste funktionieren.",
+        "Telefon nur für Antragsteller ohne US-Sitz: +1 267-941-1099, Montag bis Freitag 6 bis 23 Uhr Eastern Time (12 bis 5 Uhr deutscher Zeit). Die EIN gibt es meist direkt am Telefon.",
+        "Kernfelder: Line 7a dein Name, 7b „foreign“ oder „N/A“. Line 8a Yes (LLC), 8b Anzahl Members. Line 9a bei Single-Member-LLC „Other“ mit dem Text „Foreign-owned U.S. disregarded entity filing Form 5472“, bei C-Corp „Corporation“. Line 10 „Started new business“.",
+        "Dauer laut IRS: per Fax in der Regel binnen 4 Werktagen, per Post rund 4 Wochen.",
+        "EIN ist nicht ITIN: Die EIN gehört der Firma und reicht für US-Bank, Amazon-Tax-Interview und Form 5472. Die ITIN ist deine persönliche Steuernummer und hängt an einer US-Steuererklärung (eigener Schritt)."
+      ],
+      "description": "Ohne SSN oder ITIN geht der Online-Antrag der IRS nicht. Du stellst das SS-4 per Telefon (+1 267-941-1099), per Fax aus dem Ausland (+1 304-707-9471, meist binnen 4 Werktagen) oder per Post (rund 4 Wochen). In Line 7b steht „foreign“ oder „N/A“. Die EIN brauchst du für US-Bank, Amazon-Tax-Interview und TikTok Shop."
     },
     "us-adresse-telefon": {
       "fields": [
-        { "name": "address", "label": "Gewählte US-Adresse (Anbieter + Adresse)", "type": "textarea" },
-        { "name": "phone", "label": "US-Telefonnummer" }
+        {
+          "name": "address",
+          "label": "Gewählte US-Adresse (Anbieter + Adresse)",
+          "type": "textarea"
+        },
+        {
+          "name": "phone",
+          "label": "US-Telefonnummer"
+        }
       ],
       "externalLinks": [
-        { "label": "iPostal1 (Virtual Mailbox, echte Straßenadresse)", "url": "https://ipostal1.com" },
-        { "label": "Anytime Mailbox (oft Non-CMRA-Adressen)", "url": "https://www.anytimemailbox.com" },
-        { "label": "US Global Mail", "url": "https://www.usglobalmail.com" },
-        { "label": "OpenPhone / Quo (US-Nummer von überall)", "url": "https://www.openphone.com" },
-        { "label": "Google Voice", "url": "https://voice.google.com" }
+        {
+          "label": "Anbieter: Anytime Mailbox",
+          "url": "/anbieter/anytime-mailbox"
+        },
+        {
+          "label": "iPostal1 (Virtual Mailbox)",
+          "url": "https://ipostal1.com"
+        },
+        {
+          "label": "US Global Mail",
+          "url": "https://www.usglobalmail.com"
+        },
+        {
+          "label": "Anbieter: OpenPhone / Quo",
+          "url": "/anbieter/openphone-quo"
+        },
+        {
+          "label": "Anbieter: Tello US-eSIM",
+          "url": "/anbieter/tello-us-esim"
+        },
+        {
+          "label": "Google Voice",
+          "url": "https://voice.google.com"
+        }
       ],
-      "warning": "CMRA-geflaggte Mailbox-Adressen (Commercial Mail Receiving Agency) werden von Banken UND Plattformen zunehmend abgelehnt, Mercury nimmt seit 2025 keine reinen Registered-Agent-Adressen mehr, Amex lehnt PO-Boxen/geflaggte Forwarder ab, TikTok akzeptiert eine Virtual-Mailbox NICHT als „US residential address” der Person. Wähle nach Möglichkeit eine Non-CMRA-Adresse (Anytime Mailbox hat viele) und nutze über ALLE Konten hinweg exakt dieselbe Adresse.",
+      "warning": "Mailbox-Adressen (Commercial Mail Receiving Agency, kurz CMRA) und Registered-Agent-Adressen werden von Banken und Plattformen oft abgelehnt. Mercury nimmt sie laut eigener Hilfe als Firmenadresse nicht an. Amex beschreibt den Global-Card-Weg für Kunden, die in die USA ziehen, und verlangt die Adresse im neuen Land. Nutze eine Adresse, die du wahrheitsgemäß angeben kannst, und überall exakt dieselbe.",
       "extendedNotes": [
-        "iPostal1 = echte Straßenadresse mit Boxnummer, aber alle Standorte sind USPS-CMRA. Anytime Mailbox = teils Non-CMRA-Adressen (oft in Wohngebieten), was für Bank-KYC unauffälliger ist.",
-        "US-Phone: OpenPhone/Quo gibt dir in Minuten eine US-Nummer (~15 $/User/Mon), funktioniert als VoIP. Google Voice (personal) ist praktisch nur mit bereits bestehender US-Nummer neu zu bekommen, von DE aus schwierig.",
-        "Achtung VoIP: Manche Bank-/Plattform-Verifizierungen lehnen VoIP-Nummern ab. Für „non-VoIP”-Anforderungen hilft eine US-Carrier-eSIM (z.B. US Mobile / Tello eSIM).",
-        "Konsistenz ist verifikationskritisch: DIESELBE US-Adresse auf LLC-Articles, SS-4/EIN, Bank, Amazon und Amex verwenden. Abweichungen triggern Nachforderungen (Utility Bill) und Delays."
+        "Virtual-Mailbox-Anbieter wie iPostal1, Anytime Mailbox oder US Global Mail geben dir eine Straßenadresse mit Boxnummer und scannen deine Post. Für Bank-KYC und Kreditkarten sind diese Adressen oft nicht ausreichend, für Firmenpost und Marktplatz-Konten reichen sie meist.",
+        "US-Telefonnummer: OpenPhone/Quo ist VoIP und schnell eingerichtet. Manche Banken und Kartenanbieter akzeptieren VoIP-Nummern nicht. Eine US-eSIM wie Tello ist eine Mobilfunknummer und läuft mit WLAN-Telefonie auch in Deutschland.",
+        "Google Voice ist von Deutschland aus kaum neu zu bekommen, weil es eine bestehende US-Nummer zur Verifizierung verlangt.",
+        "Konsistenz: Dieselbe Schreibweise der Adresse auf Articles, SS-4, Bank, Amazon und Kartenantrag. Jede Abweichung führt zu Rückfragen."
       ],
       "description": "Fast jedes US-Ziel verlangt eine US-Adresse und -Telefonnummer. Die Kunst ist, eine Adresse zu wählen, die als „echt” durchgeht (möglichst Non-CMRA) und sie überall identisch zu verwenden. Der häufigste Fehler ist eine reine Mailbox-/Registered-Agent-Adresse, die von Banken und Plattformen als kommerziell erkannt und abgelehnt wird."
     },
     "us-banking": {
       "fields": [
-        { "name": "bank", "label": "Gewählter Anbieter" },
-        { "name": "account_no", "label": "Kontonummer / Routing (Notiz)" }
+        {
+          "name": "bank",
+          "label": "Gewählter Anbieter"
+        },
+        {
+          "name": "account_no",
+          "label": "Kontonummer / Routing (Notiz)"
+        }
       ],
       "externalLinks": [
-        { "label": "Payoneer (niedrigste Hürde, gut als Amazon-Auszahlung)", "url": "https://www.payoneer.com" },
-        { "label": "Wise Business (Multi-Currency, Registered-Agent-Adresse ok)", "url": "https://wise.com/business" },
-        { "label": "Mercury (echtes US-Business-Banking)", "url": "https://mercury.com" },
-        { "label": "Relay (verlangt SSN/ITIN)", "url": "https://relayfi.com" }
+        {
+          "label": "Anbieter: Payoneer",
+          "url": "/anbieter/payoneer"
+        },
+        {
+          "label": "Anbieter: Wise Business",
+          "url": "/anbieter/wise-business"
+        },
+        {
+          "label": "Anbieter: Mercury",
+          "url": "/anbieter/mercury"
+        },
+        {
+          "label": "Anbieter: Airwallex",
+          "url": "/anbieter/airwallex"
+        },
+        {
+          "label": "Anbieter: Relay",
+          "url": "/anbieter/relay"
+        }
       ],
-      "warning": "Bankdaten in den ersten ~90 Tagen nach Amazon-Registrierung NICHT ändern, das triggert eine Zusatz-Verifizierung. Kläre also die Bank VOR dem Amazon-Onboarding.",
+      "warning": "Ändere die Bankdaten in den ersten rund 90 Tagen nach der Amazon-Registrierung nicht, das löst oft eine zusätzliche Verifizierung aus. Kläre die Bank also vor dem Amazon-Onboarding.",
       "extendedNotes": [
-        "Payoneer: keine Entity zwingend, niedrigste Hürde, ideal als Auszahlungskonto für Amazon.com von DE aus. Nicht für ausgehende Zahlungen wie ein echtes Bankkonto gedacht.",
-        "Wise Business: flexibel (US-LLC / UK-Ltd / OÜ), online, nimmt EIN + Reisepass (ohne SSN/ITIN) und ist bei der Adresse toleranter als Mercury. KYC seit 2025 aber strenger, viele Foreign-Owner-Ablehnungen.",
-        "Mercury: echte US-Bankfunktionen + Debit-/Charge-Card. Seit 2025 härter: braucht eine echte US-Street-Address (KEINE reine Agent-Adresse), Prohibited-Country-Liste (Deutschland ist NICHT drauf), längere Reviews bei Neu-LLC ohne US-Umsatz.",
-        "Relay & Brex: Relay verlangt SSN oder ITIN → für reine Non-Residents eine Hürde. Brex für kleine Foreign-Owner schwerer geworden.",
-        "Für Amazon-only reicht Payoneer/Wise. Für TikTok Shop / US-Cards willst du Mercury (echtes Konto + Karte)."
+        "Payoneer: keine US-Firma nötig, gut als Auszahlungskonto für Amazon.com. Für ausgehende US-Zahlungen eingeschränkt.",
+        "Wise Business: USD-Kontodaten mit Routing- und Kontonummer für ACH-Eingänge, eröffnet für deutsche und US-Firmen. Kein klassisches US-Bankkonto.",
+        "Mercury: echtes US-Geschäftskonto mit Karte, auch für Gründer ohne US-Wohnsitz. Als Firmenadresse akzeptiert Mercury laut eigener Hilfe keine Postfächer, virtuellen Adressen, Mail-Center oder Registered-Agent-Adressen und kann Nachweise über US-Geschäftstätigkeit verlangen.",
+        "Airwallex: Multiwährungskonto mit USD-Kontodaten, ebenfalls eher Empfangs- und Zahlungskonto als Bank.",
+        "Relay und Brex: Frag vor dem Antrag nach, ob ohne SSN oder ITIN eröffnet wird.",
+        "Für Amazon-only reichen Payoneer oder Wise. Für US-Karten mit Bankprüfung brauchst du eher ein Konto bei einer US-Bank."
       ],
       "description": "Rangfolge nach Genehmigungs-Wahrscheinlichkeit für eine frische foreign-owned LLC (2025/26): Payoneer (am einfachsten, Empfang) → Wise Business (flexibel) → Mercury (echtes Konto + Karte, aber strengeres KYC) → Relay/Brex (SSN/ITIN nötig bzw. schwer). Wähle nach Ziel: Amazon-Auszahlung = Payoneer/Wise genügt; US-Cards & TikTok = Mercury anstreben."
     },
     "itin": {
       "fields": [
-        { "name": "caa", "label": "Gewählter Certifying Acceptance Agent" },
-        { "name": "w7_date", "label": "W-7 eingereicht am", "type": "date" }
+        {
+          "name": "caa",
+          "label": "Gewählter Certifying Acceptance Agent"
+        },
+        {
+          "name": "w7_date",
+          "label": "W-7 eingereicht am",
+          "type": "date"
+        }
       ],
       "externalLinks": [
-        { "label": "IRS, ITIN Acceptance Agent Program (CAA-Liste)", "url": "https://www.irs.gov/individuals/itin-acceptance-agent-program" },
-        { "label": "IRS, Form W-7 (PDF)", "url": "https://www.irs.gov/pub/irs-pdf/fw7.pdf" },
-        { "label": "IRS, W-7 Instructions", "url": "https://www.irs.gov/instructions/iw7" }
+        {
+          "label": "IRS, Acceptance Agents in Deutschland",
+          "url": "https://www.irs.gov/individuals/international-taxpayers/acceptance-agents-germany"
+        },
+        {
+          "label": "IRS, Form W-7 (PDF)",
+          "url": "https://www.irs.gov/pub/irs-pdf/fw7.pdf"
+        },
+        {
+          "label": "IRS, W-7 Instructions",
+          "url": "https://www.irs.gov/instructions/iw7"
+        }
       ],
       "extendedNotes": [
-        "ITIN ist die persönliche Steuer-ID (SSN-Ersatz) für dich als Individuum, nötig für Consumer-Kreditkarten mit Credit-Bureau-Reporting und für den Aufbau eines US-FICO-Scores. Für Firma/Amazon/Bank reicht das EIN.",
-        "Schnellster Weg: über einen Certifying Acceptance Agent (CAA). Der beglaubigt deinen Reisepass, sodass du ihn NICHT im Original an die IRS schicken musst.",
-        "Dauer: IRS-Richtwert ~7 Wochen off-peak, 9-11 Wochen in der Peak-Season Jan-April, real laufen die Zeiten 2025/2026 aber eher Richtung 11-14 Wochen. Großzügig puffern und früh beantragen. Mit CAA teils schneller.",
-        "Reihenfolge fürs Credit-Building: erst US-Amex via Global Card Relationship holen (geht OHNE ITIN), dann ITIN besorgen, dann eine ZWEITE Karte mit ITIN beantragen, nur die reportet an Experian/Equifax/TransUnion."
+        "Die ITIN ist nur für Steuerzwecke da. Laut IRS reichst du die W-7 zusammen mit der US-Steuererklärung ein, für die du die ITIN brauchst (vorne angeheftet), oder du fällst unter eine der Ausnahmen in der W-7-Anleitung. „Ich will eine Kreditkarte“ ist kein Steuergrund.",
+        "Ein Certifying Acceptance Agent (CAA) prüft deinen Reisepass und gibt ihn sofort zurück. Ohne CAA schickst du das Original oder eine beglaubigte Kopie der ausstellenden Behörde. Die IRS führt eine Liste der Acceptance Agents in Deutschland.",
+        "Bearbeitungszeit laut IRS: 7 Wochen, 9 bis 11 Wochen in der Hochsaison (15. Januar bis 30. April) oder bei Einreichung aus dem Ausland.",
+        "Wann du eine ITIN realistisch bekommst: wenn du eine 1040-NR abgeben musst, etwa weil deine LLC US-Einkünfte hat, oder wenn eine Ausnahme passt (z. B. bestimmte Quellensteuerfälle). Lass das von einem CAA oder CPA prüfen."
       ],
-      "description": "Die ITIN ist optional und nur nötig, wenn du persönliche US-Kreditkarten mit Bureau-Reporting oder einen US-FICO-Score willst (bzw. für Relay-Banking). Am schnellsten geht sie über einen Certifying Acceptance Agent, der deinen Pass beglaubigt, damit du das Original nicht verschicken musst."
+      "description": "Die ITIN ist deine persönliche US-Steuernummer. Die IRS vergibt sie nur mit Steuergrund, in der Regel zusammen mit einer US-Steuererklärung oder über eine Ausnahme der W-7-Anleitung. Für Firma, Amazon und Bank reicht die EIN."
     },
     "steuer-w8": {
       "externalLinks": [
-        { "label": "IRS, Form W-8BEN-E (Entity) PDF", "url": "https://www.irs.gov/pub/irs-pdf/fw8bene.pdf" },
-        { "label": "IRS, Form W-8BEN (Individuum) PDF", "url": "https://www.irs.gov/pub/irs-pdf/fw8ben.pdf" },
-        { "label": "IRS, Form 5472 (Pflicht für foreign-owned SMLLC)", "url": "https://www.irs.gov/forms-pubs/about-form-5472" },
-        { "label": "Guide: US-LLC gründen (Steuer-Kapitel)", "url": "/guides/us-llc" }
+        {
+          "label": "IRS, Form W-8BEN-E (Entity) PDF",
+          "url": "https://www.irs.gov/pub/irs-pdf/fw8bene.pdf"
+        },
+        {
+          "label": "IRS, Form W-8BEN (Individuum) PDF",
+          "url": "https://www.irs.gov/pub/irs-pdf/fw8ben.pdf"
+        },
+        {
+          "label": "IRS, Form 5472 (Pflicht für foreign-owned SMLLC)",
+          "url": "https://www.irs.gov/forms-pubs/about-form-5472"
+        },
+        {
+          "label": "Guide: US-LLC gründen (Steuer-Kapitel)",
+          "url": "/guides/us-llc"
+        }
       ],
-      "warning": "ZWEI teure Fallen: (1) Foreign-owned Single-Member-LLC MUSS jährlich Form 5472 + Pro-forma 1120 einreichen (Deadline 15. April), Versäumnis = 25.000 $ Strafe. (2) Wenn du die US-LLC faktisch von deinem Schreibtisch in Deutschland aus führst, hast du i.d.R. eine deutsche Betriebsstätte → die Gewinne sind in DEUTSCHLAND steuerpflichtig, egal was die US-Seite sagt. „0 % US-Steuer” heißt NICHT „0 % Steuer”.",
+      "warning": "Zwei teure Fallen: (1) Eine LLC, die ganz dir gehört, reicht jährlich Form 5472 mit Pro-forma-1120 ein, bis 15. April, per Fax oder Post. Fehlt sie, drohen 25.000 $ Strafe. (2) Führst du die LLC von Deutschland aus, liegt die Geschäftsleitung meist hier. Dann zahlst du in Deutschland Steuern, egal was in den USA anfällt.",
       "extendedNotes": [
-        "W-8BEN-E (Entity) bzw. W-8BEN (Individuum) gibst du gegenüber US-Zahlern/Plattformen (Amazon, Stripe) ab → erklärt „income not effectively connected” und senkt die 30 % Quellensteuer auf 0 %.",
-        "0 % US-Bundessteuer gilt nur, solange du NICHT ETBUS bist: kein festes US-Office, keine Angestellten/„dependent agents” physisch in den USA, Arbeit wird von außerhalb der USA erbracht. ACHTUNG für Amazon-FBA & eigenes US-Lager: US-Inventar/Warehouse, US-Mitarbeiter oder ein abhängiger US-Agent können ETBUS/ECI auslösen, der Test ist einzelfallabhängig und schwammig, „0 %” ist also NICHT automatisch. Im Zweifel CPA fragen.",
-        "Form 5472 + Pro-forma 1120: reine Informations-Meldung (keine Steuer), aber Pflicht. Deadline 15. April, Verlängerung via Form 7004 bis 15. Oktober. Wegen 25.000-$-Risiko CPA empfohlen (300-800 $/Jahr).",
-        "DE-Seite ehrlich klären: Betriebsstätte, Hinzurechnungsbesteuerung (§ 7 ff. AStG) und Wegzug sind reale Themen. Ein deutscher StB mit US-Erfahrung (200-500 €/Std, 1-3 h/Jahr) ist hier gut investiertes Geld, nicht optional."
+        "W-8BEN-E (für Firmen) bzw. W-8BEN (für dich als Person) gibst du gegenüber US-Zahlern wie Amazon oder Stripe ab. Damit erklärst du, dass du keine US-Person bist, und vermeidest unnötigen Quellensteuerabzug.",
+        "Eine Single-Member-LLC zahlt selbst keine US-Bundessteuer. Ob du als Eigentümer US-Steuer zahlst, hängt daran, ob die LLC in den USA gewerblich tätig ist (Büro, Personal, abhängige Vertreter in den USA). Bei eigenem US-Lager oder US-Mitarbeitern lass das prüfen.",
+        "Form 5472: reine Meldung, keine Steuer. Fax +1 855-887-7737 oder Post nach Ogden, elektronisch nicht möglich. Verlängerung mit Form 7004.",
+        "Deutsche Seite: Typenvergleich der LLC, Ort der Geschäftsleitung, Hinzurechnungsbesteuerung (§§ 7 ff. AStG) und die Mitteilung nach § 138 Abs. 2 AO ans Finanzamt. Details im Guide „US-LLC gründen“."
       ],
       "description": "Der Steuer-Teil entscheidet, ob dein US-Setup sauber oder ein Bumerang ist. Kurz: W-8BEN-E gegenüber Plattformen senkt die Quellensteuer auf 0 %; die SMLLC zahlt 0 % US-Bundessteuer, solange sie nicht ETBUS ist. ABER die Form-5472-Pflicht (25.000 $ Strafe) und die deutsche Betriebsstätte, wenn du von DE aus steuerst, sind die zwei Punkte, die Gründer ruinieren. Beides gehört auf den Tisch, bevor du live gehst."
     },
@@ -13845,15 +14307,34 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Auf Video-Verifizierungs-Call einstellen: Original-Ausweis + Firmendokumente bereit, Frontkamera, stabile Verbindung, Safari oder Chrome."
       ],
       "externalLinks": [
-        { "label": "Amazon Seller Central, Global Selling", "url": "https://sell.amazon.com/global-selling" },
-        { "label": "Amazon, Identity Verification (Hilfe)", "url": "https://sellercentral.amazon.com/help/hub/reference/external/GQRP483PDN88Q3M9" },
-        { "label": "YouTube: Sell on Amazon FBA USA as a Non-US Resident (2026, Full Guide + LLC)", "url": "https://www.youtube.com/watch?v=MIzNzffn79Q" },
-        { "label": "YouTube: How To Pass The Amazon Seller Identity Verification Video Call", "url": "https://www.youtube.com/watch?v=um1NUgxD8QE" },
-        { "label": "YouTube: Start a US LLC from Any Country (Amazon FBA Tutorial)", "url": "https://www.youtube.com/watch?v=h9NtFfg3tQc" }
+        {
+          "label": "Amazon Seller Central, Global Selling",
+          "url": "https://sell.amazon.com/global-selling"
+        },
+        {
+          "label": "Amazon, Identity Verification (Hilfe)",
+          "url": "https://sellercentral.amazon.com/help/hub/reference/external/GQRP483PDN88Q3M9"
+        },
+        {
+          "label": "Anbieter: Amazon Seller Central",
+          "url": "/anbieter/amazon-seller-central"
+        },
+        {
+          "label": "YouTube: Sell on Amazon FBA USA as a Non-US Resident (2026, Full Guide + LLC)",
+          "url": "https://www.youtube.com/watch?v=MIzNzffn79Q"
+        },
+        {
+          "label": "YouTube: How To Pass The Amazon Seller Identity Verification Video Call",
+          "url": "https://www.youtube.com/watch?v=um1NUgxD8QE"
+        },
+        {
+          "label": "YouTube: Start a US LLC from Any Country (Amazon FBA Tutorial)",
+          "url": "https://www.youtube.com/watch?v=h9NtFfg3tQc"
+        }
       ],
       "warning": "Killer Nr. 1 = Adress-/Namens-Mismatch. Firmenname EXAKT wie im Handelsregister (inkl. Groß/Klein), Personenname EXAKT wie im Reisepass, EINE Adresse über LLC/IRS/Bank/Amazon hinweg. Amazon matched Dokumente automatisch gegen Seller Central, minimale Abweichung = Rejection. Bankdaten in den ersten 90 Tagen nicht ändern.",
       "extendedNotes": [
-        "Amazon.com ist das machbarste der vier Ziele, es ist explizit auf globale Verkäufer ausgelegt. Eine US-LLC ist NICHT zwingend; deutsche Firma + W-8BEN-E + Payoneer genügt oft.",
+        "Amazon.com ist das machbarste der vier Ziele, es ist explizit auf globale Verkäufer ausgelegt. Eine US-LLC ist nicht zwingend, deutsche Firma + W-8BEN-E + Payoneer genügt oft.",
         "W-8BEN läuft 3 Jahre + Jahresende ab → danach Tax Interview erneut.",
         "2025/26-Protokoll: verstärkte Checks, für neue US-Accounts oft ein Video-Call mit Face-Match. Ruhig, gut ausgeleuchtet, Dokumente griffbereit, die meisten Ablehnungen kommen von unscharfen/abweichenden Dokumenten, nicht vom Gespräch selbst.",
         "Wenn du eine US-LLC + Virtual Address nutzt, die nicht mit Bank- und Amazon-Records übereinstimmt, folgt oft eine Utility-Bill-Nachforderung, daher von Anfang an konsistente Adresse."
@@ -13862,30 +14343,42 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     },
     "us-amex": {
       "checklist": [
-        "Prüfen: Hast du eine bestehende, DIREKT von Amex ausgegebene Karte (keine Partner-Bank-/Corporate-Karte) als Primary, min. 3 Monate (besser 6-12) offen?",
-        "Echte US-Wohnadresse bereit (physisch; PO-Box / geflaggter Forwarder = Ablehnung).",
-        "US-Telefonnummer bereit.",
-        "Reisepass bereit (ersetzt SSN im Global-Card-Relationship-Pfad).",
-        "Zahlweg für die US-Rechnung: US-Konto bevorzugt (Mercury), Wise-USD als Backup.",
-        "Global Card Relationship (= früheres „Global Transfer”) telefonisch starten über die offizielle US-New-Accounts-Line 1-877-621-2639 (auf diese Nummer verweist Amex von der Moving-Abroad-Seite). Einstieg: „I'm an existing American Express cardholder in Germany and I'd like to apply for a US card using the Global Card Relationship.”",
-        "NÄCHSTER SCHRITT, US-Residence bestätigen: Amex fordert im Global-Transfer-Flow oft einen Adress-Nachweis auf deine US-Adresse an. Halte eine US-Utility-Bill (Strom-/Internet-/Handy-Rechnung) ODER einen Kontoauszug/Statement einer US-Bank auf DERSELBEN US-Adresse bereit, beides muss Name + US-Adresse zeigen. Zusätzlich ggf. Pass-Upload über einen zugesandten Link.",
-        "Bei US-Banking-Angabe: Amex macht teils einen 3-Way-Call mit deiner US-Bank, um Kontodaten + hinterlegte US-Adresse zu verifizieren, also vorab sicherstellen, dass bei der US-Bank (Mercury/Wise) exakt dieselbe US-Adresse hinterlegt ist."
+        "Prüfen: Hast du eine direkt von American Express ausgegebene Karte als Hauptkarteninhaber, seit einigen Monaten ohne Zahlungsprobleme?",
+        "Ehrlich prüfen: Amex beschreibt Global Card Relationship für Kunden, die in ein anderes Land ziehen, und lässt mit der Adresse im neuen Land beantragen. Hast du eine US-Adresse, die du wahrheitsgemäß angeben kannst?",
+        "US-Telefonnummer bereit, die Anrufe und SMS annimmt",
+        "Reisepass bereit",
+        "Zahlweg für die US-Rechnung: US-Konto, über das du per ACH zahlen kannst",
+        "Antrag auf der US-Amex-Seite starten, mit deinem bestehenden Amex-Login anmelden, damit Amex deine Kontohistorie nutzen kann",
+        "Mit Rückfragen zum Adressnachweis rechnen: Halte eine Rechnung oder einen Kontoauszug auf deinen Namen und diese US-Adresse bereit",
+        "Bei Rückfragen zur Bank: Bei der US-Bank muss dieselbe Adresse hinterlegt sein"
       ],
       "externalLinks": [
-        { "label": "Amex, Global Card Relationship", "url": "https://www.americanexpress.com/us/customer-service/global-card-relationship/" },
-        { "label": "Amex, Moving Abroad / Global Card Transfer", "url": "https://www.americanexpress.com/en-us/company/about-us/moving-abroad/" },
-        { "label": "FlyerTalk, Global Card Relationship: Live-Erfahrungen", "url": "https://www.flyertalk.com/forum/american-express-membership-rewards/986747-global-card-relationship-fka-global-transfers-experiences-36.html" },
-        { "label": "Sebastian Sauerborn, US Credit Cards for Non-Residents", "url": "https://www.sebsauerborn.com/insights-english/us-credit-cards-for-non-residents" }
+        {
+          "label": "Amex, Global Card Relationship",
+          "url": "https://www.americanexpress.com/us/customer-service/global-card-relationship/"
+        },
+        {
+          "label": "Amex, Moving Abroad",
+          "url": "https://www.americanexpress.com/en-us/company/about-us/moving-abroad/"
+        },
+        {
+          "label": "FlyerTalk, Global Card Relationship: Erfahrungen (Forum)",
+          "url": "https://www.flyertalk.com/forum/american-express-membership-rewards/986747-global-card-relationship-fka-global-transfers-experiences-36.html"
+        },
+        {
+          "label": "Guide: Amex US beantragen",
+          "url": "/guides/amex-us-beantragen"
+        }
       ],
-      "warning": "Wichtig zur Deutschland-Eligibility: Es gibt KEINE offizielle Amex-Länder-Allowlist. Deutsche Amex-Karten werden direkt von American Express ausgegeben (kein Partner-Bank-Modell) und Deutschland steht in Amex' offiziellem Global-Card-Relationship-Netz, die Grundvoraussetzung ist damit erfüllt. Also zuerst Deutschland → USA DIREKT versuchen; die UK-Amex ist nur ein optionaler Fallback, FALLS der DE-Antrag abgelehnt wird (keine Pflicht-Umleitung). Kursierende „9-Länder-Listen” (AU/BR/CA/IN/UK …) stammen aus Blogs und sind Erfahrungs-, keine offiziellen Eligibility-Listen. Ehrlich: einen bestätigten DE→US-Erfolgsbericht für 2025/2026 konnten wir nicht finden, real-world unsicher, offiziell aber nicht ausgeschlossen. Reporting-Hinweis: Ohne ITIN eröffnete Karten berichten Community-Erfahrungen zufolge oft nur Amex-intern (nicht an Experian/Equifax/TransUnion), das ist NICHT offiziell bestätigt und wird auf FlyerTalk unterschiedlich berichtet.",
+      "warning": "Amex selbst beschreibt Global Card Relationship so: Karten im neuen Land ansehen, mit deinem Konto anmelden, mit der Adresse im Land beantragen, in das du ziehst. Es gibt keine offizielle Länderliste der Herkunftsländer auf dieser Seite. Erfahrungsberichte aus Foren sind keine Zusage. Deine bestehenden Karten bleiben offen, und du haftest für alle Konten in allen Ländern.",
       "extendedNotes": [
-        "Global Card Relationship (früher „Global Transfer”) ist der einzige verlässliche Weg an eine US-Amex OHNE SSN/ITIN: Amex nutzt deine Heimat-Karten-Historie statt eines US-Credit-Files.",
-        "Online-Alternative zum Telefon: US-Antrag starten → Box „no US credit history but hold an eligible Amex card” ankreuzen → mit den ausländischen Amex-Zugangsdaten einloggen. „Member Since”-Datum wird übernommen, MR-Punkte NICHT.",
-        "FICO aufbauen: Global-Relationship-Karte holen → ITIN besorgen → ZWEITE Karte mit ITIN beantragen (die reportet dann an die Bureaus). US-FICO entsteht ~Monat 6-18.",
-        "Business-Alternativen ohne persönlichen US-Credit-Check: Ramp / Brex (Corporate-Cards auf Basis US-LLC + US-Banking-Guthaben) und die Mercury-Debit/Charge-Card. Für reine Business-Ausgaben oft der pragmatischste Weg.",
-        "Häufigster Ablehnungsgrund im Global-Transfer-Flow ist NICHT die Bonität, sondern die Adress-Verifizierung: PO-Box/geflaggter Mail-Forwarder wird abgelehnt, und wenn Utility-Bill, US-Bank-Statement und die bei Amex angegebene US-Adresse nicht identisch sind, gibt's Rückfragen oder Ablehnung. Also EINE echte US-Adresse konsistent über Amex, US-Bank und Nachweis-Dokument. Entscheidung kommt oft in Minuten, kann aber bis 72 h dauern."
+        "Global Card Relationship (früher Global Transfer) nutzt deine Amex-Historie statt einer US-Kreditauskunft. Laut Amex kannst du dein ursprüngliches „Member Since“-Datum behalten.",
+        "Die US Amex Gold kostet laut Amex 325 $ Jahresgebühr, 4 Punkte je Dollar in Restaurants weltweit (bis 50.000 $ Umsatz im Jahr), 4 Punkte in US-Supermärkten (bis 25.000 $), keine Fremdwährungsgebühren (Stand 12/2026).",
+        "Ob eine ohne ITIN oder SSN eröffnete Karte an US-Auskunfteien meldet, beschreibt Amex nicht. Foren berichten Unterschiedliches.",
+        "Business-Alternativen ohne persönliche US-Kreditauskunft: Firmenkarten von Ramp oder Brex auf Basis einer US-LLC mit Kontoguthaben, oder die Karte deines US-Geschäftskontos.",
+        "Häufigster Stolperstein laut Erfahrungsberichten ist die Adressprüfung, nicht die Bonität. Eine Adresse, die du nicht wirklich nutzt, ist auch rechtlich heikel."
       ],
-      "description": "Der einzig verlässliche Weg zur US-Amex ohne SSN ist das offizielle Global-Card-Relationship-Programm: Amex überträgt deine bestehende Amex-Karten-Historie in die USA. Du brauchst eine direkt von Amex ausgegebene Karte, eine echte US-Adresse, US-Phone und Reisepass. Da deutsche Amex-Karten direkt von Amex ausgegeben werden und Deutschland in Amex' offiziellem GCR-Netz steht, versuchst du Deutschland → USA direkt; eine UK-Amex ist nur ein optionaler Fallback bei Ablehnung. Für reine Firmen-Ausgaben sind Ramp/Brex/Mercury-Cards oft einfacher."
+      "description": "Global Card Relationship ist der offizielle Weg von Amex, deine Kartenhistorie in ein neues Land mitzunehmen. Amex beschreibt ihn für Kunden, die umziehen, und lässt mit der Adresse im neuen Land beantragen. Du brauchst eine direkt von Amex ausgegebene Karte, eine US-Adresse, eine US-Telefonnummer und einen Zahlweg in USD. Für reine Firmenausgaben sind Karten von Ramp, Brex oder deinem US-Geschäftskonto oft einfacher."
     },
     "tiktok-shop-us": {
       "checklist": [
@@ -13896,11 +14389,26 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Vor dem Submit die „irreversiblen” Felder (Entity-Typ, Representative) final fixieren, nach Absenden nicht mehr änderbar."
       ],
       "externalLinks": [
-        { "label": "TikTok Seller US, University (Doku-Anforderungen)", "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=258395901675310&lang=en" },
-        { "label": "Globalfy, TikTok Shop USA als International Seller", "url": "https://globalfy.com/blog/register-tiktok-shop-usa-as-international-seller/" },
-        { "label": "YouTube: How Non-Americans Can Sell on U.S. TikTok Shop (Full Guide)", "url": "https://www.youtube.com/watch?v=xbP7XH2wO4M" },
-        { "label": "YouTube: The TRUTH About TikTok Shop Rules for Non-Residents", "url": "https://www.youtube.com/watch?v=yDDTiJ2HRzg" },
-        { "label": "YouTube: LLC For TikTok Shop (2025), Non-US & UK Resident", "url": "https://www.youtube.com/watch?v=pHdnu7LcYG0" }
+        {
+          "label": "TikTok Seller US, University (Doku-Anforderungen)",
+          "url": "https://seller-us.tiktok.com/university/essay?knowledge_id=258395901675310&lang=en"
+        },
+        {
+          "label": "Globalfy, TikTok Shop USA als International Seller",
+          "url": "https://globalfy.com/blog/register-tiktok-shop-usa-as-international-seller/"
+        },
+        {
+          "label": "YouTube: How Non-Americans Can Sell on U.S. TikTok Shop (Full Guide)",
+          "url": "https://www.youtube.com/watch?v=xbP7XH2wO4M"
+        },
+        {
+          "label": "YouTube: The TRUTH About TikTok Shop Rules for Non-Residents",
+          "url": "https://www.youtube.com/watch?v=yDDTiJ2HRzg"
+        },
+        {
+          "label": "YouTube: LLC For TikTok Shop (2025), Non-US & UK Resident",
+          "url": "https://www.youtube.com/watch?v=pHdnu7LcYG0"
+        }
       ],
       "warning": "NIEMALS eine fremde SSN „leihen” (Einkommen wird auf deren SSN als 1099 gemeldet → deren Steuerproblem, und ToS-Verstoß) oder eine Fake-ID nutzen (TikTok validiert Identitäts- & Steuer-ID-Daten inkl. Selfie/Liveness gegen die Ausweis-/Utility-Bill-Angaben → bei Mismatch Account-Shutdown, meist endgültig). Der einzige saubere Weg ist eine echte US-Person als Representative.",
       "extendedNotes": [
@@ -13913,11 +14421,20 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     },
     "target": {
       "externalLinks": [
-        { "label": "Target Plus, Marketplace (Seller-Info)", "url": "https://plus.target.com/" },
-        { "label": "US Unlocked, bei Target aus dem Ausland kaufen", "url": "https://www.usunlocked.com/how-to-shop-at-target-from-outside-the-us/" },
-        { "label": "BellaVix, Target Plus: Invite-Only & Requirements", "url": "https://www.bellavix.com/target-plus-marketplace-explained-invite-only-requirements-fulfillment-standards-and-whether-your-brand-is-ready/" }
+        {
+          "label": "Target Plus, Marketplace (Seller-Info)",
+          "url": "https://plus.target.com/"
+        },
+        {
+          "label": "US Unlocked, bei Target aus dem Ausland kaufen",
+          "url": "https://www.usunlocked.com/how-to-shop-at-target-from-outside-the-us/"
+        },
+        {
+          "label": "BellaVix, Target Plus: Invite-Only & Requirements",
+          "url": "https://www.bellavix.com/target-plus-marketplace-explained-invite-only-requirements-fulfillment-standards-and-whether-your-brand-is-ready/"
+        }
       ],
-      "warning": "Zwei völlig verschiedene Dinge nicht verwechseln: (a) Target.com Shopping-Account (Käufer) vs. (b) Target Plus Marketplace (Verkäufer). Target versendet NICHT nach Deutschland; klassische Package-Forwarder (Shipito/MyUS/Planet Express) werden offiziell nicht unterstützt und oft abgelehnt (Target behält sich das ausdrücklich vor), in der Praxis gehen viele Forwarder-Bestellungen zwar durch, zuverlässig ist es nicht. VPN-Logins werden häufig erkannt/gesperrt. Target Plus als Seller ist strikt invite-only und für frische ausländische Verkäufer effektiv nicht offen.",
+      "warning": "Zwei völlig verschiedene Dinge nicht verwechseln: (a) Target.com Shopping-Account (Käufer) vs. (b) Target Plus Marketplace (Verkäufer). Target versendet nicht nach Deutschland, klassische Package-Forwarder (Shipito/MyUS/Planet Express) werden offiziell nicht unterstützt und oft abgelehnt (Target behält sich das ausdrücklich vor), in der Praxis gehen viele Forwarder-Bestellungen zwar durch, zuverlässig ist es nicht. VPN-Logins werden häufig erkannt/gesperrt. Target Plus als Seller ist strikt invite-only und für frische ausländische Verkäufer effektiv nicht offen.",
       "extendedNotes": [
         "Target.com als Käufer: Account-Anlage von DE geht technisch mit US-VPN + US-Adresse, aber VPN-Erkennung führt oft zu Access-Denied/Lockouts. Versand nur über „Shop-for-me”-Concierge-Dienste (ein Dritter kauft für dich). Für „nur Preise/Verfügbarkeit sehen” reicht VPN + US-Adresse.",
         "Target Plus als Seller: invite-only, keine öffentliche Bewerbung, keine Fee-to-join, Target lädt Brands aktiv ein. Voraussetzung: registrierte US-Entity + US-Bankkonto + Ware physisch in den USA (24-h-Dispatch-Standard). Cross-Border-Fulfillment und Overseas-Dropshipping sind explizit ausgeschlossen.",
@@ -14565,28 +15082,57 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "amex-us-beantragen": {
     "voraussetzungen-check": {
       "checklist": [
-        "Prüfen, ob deine deutsche Amex seit mindestens 3 Monaten aktiv und sauber bezahlt ist",
-        "Entscheiden: Erst private US-Amex über Global Transfer (schnellster Start aus Deutschland) oder zusätzlich später US-Business-Amex",
-        "Einstiegskarte festlegen: Oft reicht die US Amex Gold als erster Baustein (4x Punkte auf Restaurants weltweit, 0 % Fremdwährungsgebühr)",
-        "Reisepass griffbereit halten (wird für Bank- und Identitätsprüfung gebraucht)"
+        "Prüfen, ob deine deutsche Amex direkt von American Express ausgegeben ist, du Hauptkarteninhaber bist und sie seit mindestens 3 Monaten ohne Zahlungsprobleme läuft",
+        "Lies, wie Amex den Weg selbst beschreibt: Global Card Relationship ist für Kunden gedacht, die in ein anderes Land ziehen. Beantragt wird mit der Adresse im neuen Land",
+        "Entscheiden: erst private US-Amex über Global Card Relationship, später ggf. US-Business-Amex",
+        "Einstiegskarte festlegen, z. B. US Amex Gold (325 $ Jahresgebühr, Stand 12/2026)",
+        "Reisepass griffbereit halten"
       ],
       "extendedNotes": [
-        "Stand November 2026: Erst Adresse, Utility-Nachweis, US-Telefonnummer und Bankkonto klären, danach den Antrag stellen.",
-        "Keine Steuer- oder Rechtsberatung: Konditionen, Boni und Prüfregeln der US-Banken und von American Express können sich jederzeit ändern."
+        "Stand Dezember 2026: Erst Adresse, Adressnachweis, US-Telefonnummer und Bankkonto klären, danach den Antrag stellen.",
+        "Amex schreibt: „Apply using the address in the country you are moving to“. Deine bestehenden Karten bleiben offen, du haftest für alle Konten in allen Ländern.",
+        "Keine Steuer- oder Rechtsberatung: Prüfregeln, Gebühren und Boni von American Express und US-Banken können sich jederzeit ändern."
+      ],
+      "externalLinks": [
+        {
+          "label": "American Express US: Global Card Relationship",
+          "url": "https://www.americanexpress.com/us/customer-service/global-card-relationship/"
+        },
+        {
+          "label": "American Express: Moving Abroad",
+          "url": "https://www.americanexpress.com/en-us/company/about-us/moving-abroad/"
+        }
       ]
     },
     "us-wohnadresse": {
       "checklist": [
-        "Echte US-Wohnadresse buchen (z. B. über Cloud Residence, ca. 300 € im Quartal)",
-        "Sicherstellen, dass eine Utility-Rechnung / ein Adressnachweis auf deinen Namen und diese US-Adresse verfügbar ist",
-        "Alternativ: US-Mobilfunkrechnung (z. B. Tello) auf exakt diese US-Adresse ausstellen lassen",
-        "Exakte Schreibweise (Straße, Apartment/Unit, ZIP-Code) überall einheitlich verwenden"
+        "US-Adresse wählen, die du gegenüber Amex und Bank wahrheitsgemäß als deine Adresse angeben kannst",
+        "Klären, ob der Anbieter eine Wohnadresse (residential) oder eine Mailbox-Adresse (CMRA) liefert",
+        "Klären, wie du einen Adressnachweis bekommst: Kontoauszug, Versorger- oder Kartenrechnung auf deinen Namen, nicht älter als 60 Tage",
+        "Exakte Schreibweise (Straße, Apartment/Unit, ZIP-Code) überall gleich verwenden",
+        "Weiterleitung der Kartenpost nach Deutschland klären"
       ],
-      "warning": "Viele günstige Briefkasten-Adressen sind als CMRA (Commercial Mail Receiving Agency) markiert und führen bei US-Banken oder Amex direkt zu Rückfragen oder Ablehnung.",
+      "warning": "Viele günstige Adressen sind als CMRA (Commercial Mail Receiving Agency) gekennzeichnet und führen bei US-Banken oder Amex zu Rückfragen oder Ablehnung. Eine Adresse anzugeben, an der du nicht wohnst, kann gegen die Bedingungen von Bank und Amex verstoßen. Prüfe das für deinen Fall.",
       "extendedNotes": [
-        "Cloud Residence kostet rund 300 € im Quartal und liefert in der Regel auch den passenden Adressnachweis (Utility-Bill).",
-        "Post-Weiterleitung für die physische US-Kreditkarte vorher klären, damit die Karte sicher bei dir in Deutschland ankommt."
-      ]
+        "Cloud Residence wird in Communities für Nicht-US-Bürger als Anbieter einer US-Wohnadresse mit Adressnachweis genannt, nach Angaben aus der Praxis für rund 300 € im Quartal. Eine öffentliche Website mit Preisen konnten wir im Dezember 2026 nicht finden. Lass dir Leistung und Preis vor dem Kauf schriftlich bestätigen.",
+        "Alternativen mit öffentlicher Preisliste: VirtualPostMail TruResidence (wirbt mit verifizierter US-Wohnadresse), Anytime Mailbox, US Global Mail und iPostal1. Die letzten drei sind klassische Mailbox-Dienste und als Adresse für Kreditkartenanträge oft nicht geeignet.",
+        "Post-Weiterleitung für die physische Karte vorher klären, damit sie sicher bei dir in Deutschland ankommt."
+      ],
+      "externalLinks": [
+        {
+          "label": "VirtualPostMail TruResidence",
+          "url": "https://virtualpostmail.com/truresidence/"
+        },
+        {
+          "label": "Anbieter: Anytime Mailbox",
+          "url": "/anbieter/anytime-mailbox"
+        },
+        {
+          "label": "US Global Mail",
+          "url": "https://www.usglobalmail.com"
+        }
+      ],
+      "description": "Amex prüft Adressen streng und lehnt viele Mailbox-Adressen ab. Du brauchst eine US-Wohnadresse und einen Adressnachweis auf deinen Namen, etwa eine Versorger- oder Mobilfunkrechnung. Vergleiche Anbieter und lass dir vor dem Kauf bestätigen, was du bekommst."
     },
     "us-telefonnummer-tello": {
       "checklist": [
@@ -14597,10 +15143,18 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "warning": "Nutze keine reine VoIP-Nummer: Amex ruft regelmäßig aktiv an und schickt Verifizierungs-SMS. Wenn du den Anruf nicht annehmen kannst, hängt der Antrag.",
       "externalLinks": [
-        { "label": "Tello (US eSIM)", "url": "https://tello.com" }
+        {
+          "label": "Anbieter: Tello US-eSIM",
+          "url": "/anbieter/tello-us-esim"
+        },
+        {
+          "label": "Tello (Website)",
+          "url": "https://tello.com"
+        }
       ],
       "extendedNotes": [
-        "Bei Tello aktivierst du Wi-Fi Calling (WLAN-Anrufe) auf dem iPhone oder Android-Gerät. So nimmst du US-Anrufe direkt aus Deutschland an."
+        "Tello läuft im Netz von T-Mobile US. Mit WLAN-Telefonie nimmst du US-Anrufe und SMS in Deutschland an. Aktuelle Tarifpreise auf tello.com prüfen, sie ändern sich.",
+        "Alternativen: andere US-Prepaid-Anbieter mit eSIM. VoIP-Dienste wie OpenPhone/Quo sind für Firmen praktisch, werden aber bei Kartenprüfungen öfter nicht akzeptiert."
       ]
     },
     "us-bankkonto": {
@@ -14611,38 +15165,80 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Für den Filialbesuch mitnehmen: gültigen Reisepass (ggf. zweite ID / beglaubigte Kopie), US-Adresse, Utility-Nachweis und Tello-Nummer",
         "Erste kleine Einzahlung auf das US-Konto buchen, damit das Konto aktiv und mit Routing-/Kontonummer einsatzbereit ist"
       ],
-      "warning": "Praxis-Warnung zu Wise: Du kannst es mit Wise versuchen. Kommt keine Bankprüfung von Amex, hast du Glück. Kommt jedoch eine Rückfrage bzw. Verifizierung deines US-Bankkontos, scheitert Wise in der Regel und der Antrag ist durch. Auf der sicheren Seite bist du nur mit einer echten US-Filialbank (z. B. Chase oder Bank of America) per Filialbesuch vor Ort.",
+      "warning": "Praxisbericht: Mit Wise kann es klappen. Fragt Amex aber das US-Bankkonto nach, scheitert ein Wise-Konto nach Erfahrungen aus der Praxis häufig, und der Antrag ist durch. Sicherer ist ein Konto bei einer US-Filialbank, das du meist nur mit Besuch vor Ort eröffnest.",
       "extendedNotes": [
-        "Chase und Bank of America eröffnen Konten für Non-Residents grundsätzlich nur mit persönlichem Filialbesuch in den USA und gültigem Reisepass.",
-        "Fintechs ohne eigene Filiale werden von US-Kartenherausgebern bei manuellen Bankprüfungen deutlich häufiger abgelehnt."
+        "Chase und Bank of America eröffnen Konten für Personen ohne US-Wohnsitz in der Regel nur mit Besuch in einer US-Filiale. Frag vorher bei der Filiale, welche Dokumente sie verlangt.",
+        "Wise gibt dir USD-Kontodaten mit Routing- und Kontonummer. Damit kannst du die Amex-Rechnung per ACH bezahlen. Eine Bankprüfung durch Amex ist etwas anderes als eine Zahlung.",
+        "Einzahlung und regelmäßige Nutzung halten das Konto aktiv."
+      ],
+      "externalLinks": [
+        {
+          "label": "Anbieter: Chase Business",
+          "url": "/anbieter/chase-business"
+        },
+        {
+          "label": "Anbieter: Bank of America Business",
+          "url": "/anbieter/bank-of-america-business"
+        },
+        {
+          "label": "Anbieter: Wise Business",
+          "url": "/anbieter/wise-business"
+        }
       ]
     },
     "cra-und-nachweise": {
       "description": "US-Kartenanbieter prüfen Identität, Adresse und ggf. Einträge bei US-Auskunfteien (Credit Reporting Agencies / CRA). Halte alle Nachweise konsistent bereit und prüfe aktuelle CRA-Anforderungen direkt vor dem Antrag.",
       "checklist": [
-        "Reisepass-Scan, Utility-Bill und US-Banknachweis in einem Ordner griffbereit ablegen",
-        "Prüfen, ob Name und US-Adresse in allen Dokumenten zeichengenau übereinstimmen",
-        "Hinweis zu CRA (Credit Reporting Agencies): Anforderungen je nach persönlicher Ausgangslage (mit/ohne ITIN, Global Transfer) vor dem Antrag aktuell prüfen"
+        "Reisepass-Scan, Adressnachweis und US-Bankunterlagen in einem Ordner ablegen",
+        "Name und US-Adresse in allen Dokumenten zeichengenau abgleichen",
+        "Adressnachweis aktuell halten: In Amex' Antragshilfe für die Global Dollar Card zählen u. a. Kontoauszug, Versorgerrechnung (nicht als Schlussrechnung) oder Kreditkartenabrechnung, jeweils nicht älter als 60 Tage. Für Privatkarten ist das ein guter Maßstab",
+        "Credit Reporting Agencies (Experian, Equifax, TransUnion): Ohne SSN oder ITIN hast du dort keine Akte. Rechne nicht damit, mit der ersten Karte einen US-Score aufzubauen"
       ],
       "extendedNotes": [
         "Ehrlicher Stand-Hinweis: Einzelne CRA-Regeln und interne Prüfkriterien der Auskunfteien (Experian, Equifax, TransUnion) ändern sich laufend. Wir nennen hier bewusst nur die belegten Pflicht-Bausteine und keine pauschale Zusage."
+      ],
+      "externalLinks": [
+        {
+          "label": "American Express, Antragshilfe Global Dollar Card (Nachweise, PDF)",
+          "url": "https://www.americanexpress.com/content/dam/amex/en-us/business/payment-solutions/global-dollar-card/GDCCardApplicationTipsGuide.pdf"
+        }
       ]
     },
     "global-transfer-antrag": {
       "description": "Über Amex Global Transfer nutzt American Express deine bestehende deutsche Amex-Kundenhistorie als Vertrauensbasis für deine erste private US-Amex direkt aus Deutschland heraus.",
       "checklist": [
-        "Auf americanexpress.com (US-Seite) die gewünschte Einstiegskarte wählen (oft US Amex Gold)",
-        "Im Antragsprozess mit deinem bestehenden deutschen Amex-Login anmelden (Global Card Relationship)",
-        "Deine US-Wohnadresse, deine Tello-US-Telefonnummer und deine US-Bankverbindung (ACH) angeben",
-        "Einkommen realistisch in USD umgerechnet angeben und Antrag absenden"
+        "Auf der US-Seite von American Express (Global Card Relationship) „United States“ als Zielland wählen und die Karte aussuchen, z. B. US Amex Gold",
+        "Mit deinem bestehenden deutschen Amex-Login anmelden, damit Amex deine Kontohistorie für die Entscheidung nutzen kann",
+        "US-Wohnadresse, US-Telefonnummer und US-Bankverbindung (ACH) angeben",
+        "Einkommen wahrheitsgemäß in USD umgerechnet angeben und Antrag absenden",
+        "Laut Amex kannst du dein ursprüngliches „Member Since“-Datum behalten"
       ],
       "fields": [
-        { "name": "de_amex_seit", "label": "Deutsche Amex aktiv seit (Monat/Jahr)" },
-        { "name": "ziel_karte", "label": "Gewünschte erste US-Karte (z. B. US Amex Gold)" },
-        { "name": "bank_weg", "label": "Gewählter Bankweg (Chase / BoA / Wise-Risiko)" }
+        {
+          "name": "de_amex_seit",
+          "label": "Deutsche Amex aktiv seit (Monat/Jahr)"
+        },
+        {
+          "name": "ziel_karte",
+          "label": "Gewünschte erste US-Karte (z. B. US Amex Gold)"
+        },
+        {
+          "name": "bank_weg",
+          "label": "Gewählter Bankweg (Chase / BoA / Wise-Risiko)"
+        }
       ],
       "externalLinks": [
-        { "label": "American Express US: Global Card Relationship", "url": "https://www.americanexpress.com/us/credit-cards/features-benefits/us-newcomers/" }
+        {
+          "label": "American Express US: Global Card Relationship",
+          "url": "https://www.americanexpress.com/us/customer-service/global-card-relationship/"
+        },
+        {
+          "label": "American Express US: Gold Card",
+          "url": "https://www.americanexpress.com/us/credit-cards/card/gold-card/"
+        }
+      ],
+      "extendedNotes": [
+        "US Amex Gold laut Amex (Stand 12/2026): 325 $ Jahresgebühr, 4 Punkte je Dollar in Restaurants weltweit bis 50.000 $ Umsatz im Jahr, 4 Punkte in US-Supermärkten bis 25.000 $, keine Fremdwährungsgebühren."
       ]
     },
     "amex-verifizierungsanruf": {
@@ -14658,16 +15254,17 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ]
     },
     "punkte-strategie-de-us": {
-      "description": "Sobald die private US-Amex aktiv ist, nutzt du die Vorteile direkt im Alltag in Deutschland und auf Reisen.",
+      "description": "Sobald die US-Amex aktiv ist, nutzt du sie im Alltag. Rechne vorher, ob sich 325 $ Jahresgebühr bei deinem Restaurant- und Reiseumsatz lohnen.",
       "checklist": [
-        "US-Karte in Deutschland bei Restaurants einsetzen: 4x Punkte pro Dollar (z. B. US Amex Gold) bei 0 % Fremdwährungsgebühr",
-        "Bis zu zweimal im Jahr deine deutschen Membership-Rewards-Punkte über den Amex-Support in dein US-Punktekonto übertragen (besserer Wechselkurs)",
-        "Vor jeder Einlösung Transferpartner vergleichen: u. a. 1:1 bzw. deutlich bessere Kurse zu Hilton Honors, Avios (British Airways, Iberia, Qatar Airways) und weiteren Premium-Programmen",
-        "Karten-Ausgaben monatlich per US-Bankkonto vollständig ausgleichen, damit keine US-Zinsen anfallen"
+        "US Amex Gold in Restaurants einsetzen: 4 Punkte je Dollar weltweit bis 50.000 $ im Jahr, keine Fremdwährungsgebühr",
+        "Prüfen, ob sich die Jahresgebühr von 325 $ für dich rechnet",
+        "Punkte zwischen deinem deutschen und deinem US-Konto übertragen: Einen offiziellen Weg dafür beschreibt Amex auf den öffentlichen Seiten nicht. Erfahrungsberichte aus Foren sind keine Zusage, frag den Kundenservice selbst",
+        "Vor jeder Einlösung Transferpartner und Kurse im US-Punkteprogramm vergleichen",
+        "Kartenumsätze monatlich vollständig ausgleichen, damit keine Zinsen anfallen"
       ],
       "extendedNotes": [
-        "Rechenbeispiel ohne Garantie: Schon die US Amex Gold ist ein starker Start. Wer über Zeit mehrere US-Karten-Boni sinnvoll kombiniert, kann Größenordnungen um 500.000 Punkte erreichen (je nach Route und Verfügbarkeit grob vier Business-Class-Flüge).",
-        "Keine Steuerberatung: Die steuerliche Behandlung von Punkten bei privater vs. geschäftlicher Nutzung klärst du im Einzelfall mit deinem Steuerberater."
+        "Punkte sind kein Bargeld. Ihr Wert hängt von Einlösung, Verfügbarkeit und Partnerkursen ab, die sich ändern.",
+        "Keine Steuerberatung: Die Behandlung von Punkten aus geschäftlichen Ausgaben klärst du mit deinem Steuerberater."
       ]
     },
     "us-business-amex": {
@@ -14678,9 +15275,24 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Prüfen, welche Identifikationsnummer verlangt wird (ITIN/SSN + Personal Guarantee bei Amex Business Cards; reine EIN-only-Alternativen ohne Personal Guarantee sind z. B. Mercury IO oder Ramp)",
         "Geschäftliche und private Ausgaben sauber trennen (eigene US-Business-Bankverbindung für die LLC)"
       ],
-      "warning": "US-Business-Karten von Amex verlangen in der Regel eine persönliche Haftung (Personal Guarantee) und passende US-Daten. Wenn du zunächst nur mit einer US-LLC und EIN ohne ITIN starten willst, schau dir parallel unseren US-Kreditkarten-Vergleich (Mercury IO / Ramp) an.",
+      "warning": "US-Business-Karten von Amex verlangen in der Regel eine persönliche Haftung (Personal Guarantee) und US-Steuerdaten des Antragstellers. Willst du mit einer US-LLC und EIN ohne ITIN starten, schau dir Firmenkarten von Ramp, Brex oder deines US-Geschäftskontos an.",
       "externalLinks": [
-        { "label": "US-Kreditkarten-Vergleich im Cockpit öffnen", "url": "https://gruenderx.de/cockpit/us-kreditkarten" }
+        {
+          "label": "Tool: US-Kreditkarten im Dashboard",
+          "url": "/cockpit/us-kreditkarten"
+        },
+        {
+          "label": "Anbieter: Ramp",
+          "url": "/anbieter/ramp"
+        },
+        {
+          "label": "Anbieter: Brex",
+          "url": "/anbieter/brex"
+        },
+        {
+          "label": "Anbieter: Mercury",
+          "url": "/anbieter/mercury"
+        }
       ]
     }
   }
