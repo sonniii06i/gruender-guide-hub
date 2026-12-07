@@ -293,7 +293,7 @@ const RunwayRechner = () => {
         sources={[
           { label: "Paul Graham: Default Alive or Default Dead?", url: "https://paulgraham.com/aord.html" },
         ]}
-        note="Modell-Rechnung mit konstanten Kosten und konstanter Wachstumsrate; reale Geschäfte sind saisonal und sprunghaft. Für die banktaugliche Sicht mit echten Zahlen: BWA-Generator im Cockpit."
+        note="Modell-Rechnung mit konstanten Kosten und konstanter Wachstumsrate; reale Geschäfte sind saisonal und sprunghaft. Für die banktaugliche Sicht mit echten Zahlen: BWA-Generator im Dashboard."
       />
     </CockpitShell>
   );

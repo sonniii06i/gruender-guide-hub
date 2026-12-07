@@ -123,7 +123,7 @@ const SteuerFristenKalender = () => {
       title="Dein persönlicher Steuerkalender"
       subtitle="Alle Abgabe- und Zahlungstermine der nächsten 12 Monate für deine Situation. Wochenenden und bundesweite Feiertage sind eingerechnet."
       tabs={[
-        { label: "Steuer-Cockpit", to: "/cockpit/steuer" },
+        { label: "Steuer-Dashboard", to: "/cockpit/steuer" },
         { label: "Steuerkalender", to: "/cockpit/steuerkalender" },
         { label: "USt-Voranmeldung", to: "/cockpit/ust-voranmeldung" },
         { label: "Anlage EÜR", to: "/cockpit/anlage-euer" },

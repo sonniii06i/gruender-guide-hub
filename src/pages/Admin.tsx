@@ -433,7 +433,7 @@ const Admin = () => {
 
             <Panel title={`Top-Tools nach Unique-Visitors (${stats.toolRanking.length} aktive)`} icon={TrendingUp}>
               {stats.toolRanking.length === 0 ? (
-                <EmptyState icon={MousePointerClick} title="Noch keine Tool-Views" description="In den letzten 30 Tagen wurde kein Cockpit-Tool aufgerufen." className="py-8" />
+                <EmptyState icon={MousePointerClick} title="Noch keine Tool-Views" description="In den letzten 30 Tagen wurde kein Dashboard-Tool aufgerufen." className="py-8" />
               ) : (
                 <div className="space-y-2.5">
                   {stats.toolRanking.map((t, idx) => {

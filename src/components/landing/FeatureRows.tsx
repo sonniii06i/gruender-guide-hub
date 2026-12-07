@@ -78,7 +78,7 @@ export const FeatureRows = () => (
             <br className="hidden md:block" /> Einfach Schritt für Schritt erledigen.
           </>
         }
-        lead="So sieht die Arbeit in GründerX aus: echte Oberflächen aus dem aktuellen Cockpit, direkt aus deinen Guides heraus zu öffnen."
+        lead="So sieht die Arbeit in GründerX aus: echte Oberflächen aus dem aktuellen Dashboard, direkt aus deinen Guides heraus zu öffnen."
       />
       <div className="space-y-12 md:space-y-20">
         {ZEILEN.map((z, i) => (

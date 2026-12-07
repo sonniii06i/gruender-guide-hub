@@ -372,7 +372,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
       { title: "Creator-Affiliates und Provisionen" },
       { title: "Plattform-Meldung, EU-Verkäufe und Buchhaltung" },
     ],
-    toolsTitel: "Drei Tools gratis. Der Rest im Cockpit.",
+    toolsTitel: "Drei Tools gratis. Der Rest im Dashboard.",
     toolsLead:
       "Den Verpackungslizenz-Rechner nutzt du frei und so oft du willst. Auch die TikTok-Shop-Checkliste und der WEEE-Check sind kostenlos, ohne Konto und ohne E-Mail-Adresse. Im Abo kommen die Wizards für Gewerbeanmeldung und Fragebogen dazu.",
     freeTools: [FT_TTS, FT_LUCID, FT_WEEE],
@@ -570,7 +570,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
       { title: "Listing, Marke und Freischaltung" },
       { title: "Umsatzsteuer, OSS und Marge" },
     ],
-    toolsTitel: "Drei Tools gratis. Der Rest im Cockpit.",
+    toolsTitel: "Drei Tools gratis. Der Rest im Dashboard.",
     toolsLead: "Den Rechner nutzt du frei und so oft du willst. WEEE-Check und USt-ID-Check sind ebenfalls kostenlos, ohne Konto und ohne E-Mail-Adresse. Im Abo kommen die Wizards für Gewerbeanmeldung und Fragebogen und die Amazon-Werkzeuge für die Buchhaltung dazu.",
     freeTools: [FT_LUCID, FT_WEEE, FT_USTID],
     tools: [
@@ -833,7 +833,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
     ],
     quellen: [Q_GEWO, Q_AO138, Q_USTG19, { label: "§ 11 GewStG: 24.500 € Freibetrag", url: `${GII}/gewstg/__11.html` }, PSTTG],
     ctaTitle: "Dein Nebengewerbe ohne Feierabend-Chaos",
-    ctaText: "In kurzen 10-Minuten-Schritten abends erledigen und jeden Fortschritt im Cockpit abhaken.",
+    ctaText: "In kurzen 10-Minuten-Schritten abends erledigen und jeden Fortschritt im Dashboard abhaken.",
   },
 
   // ── 7. Eigene Website oder App starten ─────────────────────────────────

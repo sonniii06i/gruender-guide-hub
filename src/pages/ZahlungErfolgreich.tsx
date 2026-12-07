@@ -157,7 +157,7 @@ const ZahlungErfolgreich = () => {
             <div className="grid gap-2">
               <Button asChild size="lg" className={kontoCta}>
                 <Link to="/dashboard">
-                  Weiter zum Cockpit <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
+                  Weiter zum Dashboard <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="h-11 rounded-xl">

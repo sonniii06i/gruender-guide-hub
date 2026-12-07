@@ -531,7 +531,7 @@ const Auth = () => {
                 <ul className="mt-2.5 grid gap-1.5 text-xs text-foreground sm:grid-cols-2">
                   {[
                     `${GUIDE_COUNT} interaktive Kurse & Checklisten`,
-                    `${TOOL_COUNT} Rechner, Wizards & Steuer-Cockpit`,
+                    `${TOOL_COUNT} Rechner, Wizards & Steuer-Dashboard`,
                     "KI-Co-Pilot Felix ohne Limit pro Frage",
                     `${ANBIETER_ANZAHL} Anbieter im Direkt-Vergleich`,
                   ].map((x) => (
@@ -606,7 +606,7 @@ const Auth = () => {
               <ul className="mt-4 space-y-1.5 border-t border-border pt-4 text-[11px] text-muted-foreground">
                 <li className="flex items-center gap-2"><Lock className="h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" /> Gesicherte Zahlung über Stripe</li>
                 <li className="flex items-center gap-2"><CreditCard className="h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" /> Apple Pay · Karte · Klarna · USt-Rechnung</li>
-                <li className="flex items-center gap-2"><ShieldCheck className="h-3.5 w-3.5 shrink-0 text-brand-green" aria-hidden="true" /> Kündigung jederzeit per 1 Klick im Cockpit</li>
+                <li className="flex items-center gap-2"><ShieldCheck className="h-3.5 w-3.5 shrink-0 text-brand-green" aria-hidden="true" /> Kündigung jederzeit per 1 Klick im Dashboard</li>
               </ul>
 
               <p className="mt-4 text-[11px] leading-relaxed text-muted-foreground">
@@ -777,7 +777,7 @@ const Auth = () => {
               <div className="min-w-0">
                 <p className="text-sm font-bold text-primary">Diese Seite liegt im Mitgliederbereich.</p>
                 <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                  Tools, Guides und der Anbieter-Vergleich im Cockpit gehören zum GründerX-Zugang. Wenn du schon dabei
+                  Tools, Guides und der Anbieter-Vergleich im Dashboard gehören zum GründerX-Zugang. Wenn du schon dabei
                   bist, melde dich an. Sonst steht unter Preise, was der Zugang kostet. Einige Rechner und alle Vorlagen
                   gehen auch ohne Konto.
                 </p>
@@ -813,7 +813,7 @@ const Auth = () => {
                 Starte mit einem klaren Fahrplan statt 20 offenen Tabs.
               </h1>
               <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
-                Wähle kurz dein Hauptziel, dann richten wir dein Cockpit direkt passend ein.
+                Wähle kurz dein Hauptziel, dann richten wir dein Dashboard direkt passend ein.
               </p>
             </div>
 

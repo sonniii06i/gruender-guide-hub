@@ -294,7 +294,7 @@ const Preise = () => {
           <div>
             <h2 id="einblick" className="text-2xl font-semibold tracking-tight">Das schaltest du frei</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Nach der Zahlung legst du dein Konto an und landest im Cockpit. Alle {LANDING_TOOLS.length} Tools, die
+              Nach der Zahlung legst du dein Konto an und landest im Dashboard. Alle {LANDING_TOOLS.length} Tools, die
               Guides und Felix sind sofort freigeschaltet, ohne Abrechnung pro Tool oder pro Frage.
             </p>
             <Link to="/tools" className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-blue hover:underline">

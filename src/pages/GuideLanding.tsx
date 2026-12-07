@@ -203,7 +203,7 @@ const GuideLanding = () => {
                         <p className="mt-2 pl-8 text-xs leading-relaxed text-muted-foreground">
                           {isSample
                             ? st.description
-                            : "Checkliste, Eingabe-Arbeitsfenster und Praxishinweise stehen im GründerX-Cockpit bereit."}
+                            : "Checkliste, Eingabe-Arbeitsfenster und Praxishinweise stehen im GründerX-Dashboard bereit."}
                         </p>
                       )}
                     </button>

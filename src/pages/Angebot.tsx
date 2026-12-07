@@ -45,7 +45,7 @@ const BEREICHE = [
   },
   {
     icon: MessageSquare,
-    title: "Felix, dein KI-Begleiter im Cockpit",
+    title: "Felix, dein KI-Begleiter im Dashboard",
     desc: "Stell deine Frage direkt im Chat: Felix antwortet mit Quellen, nächsten Schritten und konkreten Anbieter-Empfehlungen für dein Setup.",
   },
 ];

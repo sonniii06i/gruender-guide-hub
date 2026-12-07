@@ -687,7 +687,7 @@ export default function PdfInERechnung() {
             <h2 className="text-lg font-semibold tracking-tight">Rechnungen gleich als E-Rechnung schreiben</h2>
             <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">
               Statt jedes PDF umzuwandeln: Der <Link to="/tools/rechnungs-generator" className="font-medium text-foreground underline decoration-border underline-offset-4">Rechnungs-Generator</Link> im
-              GründerX-Cockpit erzeugt PDF und XRechnung aus denselben Daten. Dazu bekommst du deinen Fahrplan von Gewerbe bis Steuer und
+              GründerX-Dashboard erzeugt PDF und XRechnung aus denselben Daten. Dazu bekommst du deinen Fahrplan von Gewerbe bis Steuer und
               alle Tools unbegrenzt.
             </p>
             <Link to="/preise" data-quelle={`tool:${SLUG}`} className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-blue hover:underline">

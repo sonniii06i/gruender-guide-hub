@@ -108,7 +108,7 @@ const UstVoranmeldung = () => {
       title="Umsatzsteuer-Voranmeldung (USt 1 A) Schritt für Schritt"
       subtitle="Was bedeutet welche Kennzahl? Walkthrough des echten ELSTER-Vordrucks 2026 (USt 1 A) mit den Kennzahlen für Solo-Selbstständige und E-Commerce, plus Dauerfristverlängerung und Sondervorauszahlung (USt 1 H)."
       tabs={[
-        { label: "Steuer-Cockpit", to: "/cockpit/steuer" },
+        { label: "Steuer-Dashboard", to: "/cockpit/steuer" },
         { label: "Steuerkalender", to: "/cockpit/steuerkalender" },
         { label: "USt-Voranmeldung", to: "/cockpit/ust-voranmeldung" },
         { label: "Anlage EÜR", to: "/cockpit/anlage-euer" },

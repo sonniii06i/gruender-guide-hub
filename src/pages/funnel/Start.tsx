@@ -64,7 +64,7 @@ const Start = () => (
             Erfassung, Fristen, die richtige Reihenfolge. GründerX führt dich durch, vom Gewerbe bis zum ersten Listing.
           </p>
           <ul className="mt-6 space-y-2 text-sm">
-            {["Fragebogen: alle 24 Teilseiten mit echten ELSTER-Zeilennummern", "Gewerbeanmeldung, Fristen, LUCID, WEEE, OSS in der richtigen Reihenfolge", "Felix beantwortet Fragen mit Quellen direkt im Cockpit"].map((t) => (
+            {["Fragebogen: alle 24 Teilseiten mit echten ELSTER-Zeilennummern", "Gewerbeanmeldung, Fristen, LUCID, WEEE, OSS in der richtigen Reihenfolge", "Felix beantwortet Fragen mit Quellen direkt im Dashboard"].map((t) => (
               <li key={t} className="flex gap-2.5"><Check className="mt-0.5 h-4 w-4 shrink-0 text-brand-green" aria-hidden="true" />{t}</li>
             ))}
           </ul>

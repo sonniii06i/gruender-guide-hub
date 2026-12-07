@@ -41,7 +41,7 @@ export function toolCopyFallback(t: {
     lead: t.desc,
     urgency:
       `Als Gründer zählt jede Entscheidung, und genau hier verlieren die meisten Zeit, Geld oder Nerven. ` +
-      `Mit „${t.title}" im GründerX-Cockpit machst du es in Minuten richtig, statt teure Fehler zu riskieren. Jetzt freischalten und sofort loslegen.`,
+      `Mit „${t.title}" im GründerX-Dashboard machst du es in Minuten richtig, statt teure Fehler zu riskieren. Jetzt freischalten und sofort loslegen.`,
     outcomes: [
       `Klarheit, was bei „${t.title}" konkret zu tun ist`,
       `Ein nachvollziehbares Ergebnis statt Bauchgefühl`,

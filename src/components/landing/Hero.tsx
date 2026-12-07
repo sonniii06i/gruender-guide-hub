@@ -94,7 +94,7 @@ const ALTER_WEGE: ZielgruppePfad[] = [
     steps: [
       { nr: "01", label: "Arbeitsvertrag prüfen", detail: "Nebentätigkeit sauber anzeigen und Konkurrenz ausschließen." },
       { nr: "02", label: "GewA1 & Fragebogen", detail: "Nebenerwerb korrekt melden und Vorauszahlungen planen." },
-      { nr: "03", label: "Steuer-Cockpit", detail: "Einnahmen neben dem Gehalt ohne Nachzahlungsschock steuern." },
+      { nr: "03", label: "Steuer-Dashboard", detail: "Einnahmen neben dem Gehalt ohne Nachzahlungsschock steuern." },
     ],
     quizLink: "/quiz/nebengewerbe-check",
   },
@@ -178,7 +178,7 @@ export const Hero = () => {
               height={20}
               className="h-5 w-5 rounded-full border border-border bg-white object-cover"
             />
-            Das Lern- &amp; Gründungs-Cockpit für Website, App, Gewerbe &amp; Steuern
+            Das Lern- &amp; Gründungs-Dashboard für Website, App, Gewerbe &amp; Steuern
           </>
         }
         title="Gründen wie ein Kurs."

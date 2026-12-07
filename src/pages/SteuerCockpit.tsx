@@ -269,10 +269,10 @@ const SteuerCockpit = () => {
   return (
     <CockpitShell
       eyebrow="Steuern & Fristen"
-      title="Steuer-Cockpit"
+      title="Steuer-Dashboard"
       subtitle="Deine Fristen, geschätzte Quartals-Rücklage und IAB-Steuerersparnis auf einen Blick. Alles reagiert live auf dein Setup."
       tabs={[
-        { label: "Steuer-Cockpit", to: "/cockpit/steuer" },
+        { label: "Steuer-Dashboard", to: "/cockpit/steuer" },
         { label: "Steuerkalender", to: "/cockpit/steuerkalender" },
         { label: "USt-Voranmeldung", to: "/cockpit/ust-voranmeldung" },
         { label: "Anlage EÜR", to: "/cockpit/anlage-euer" },

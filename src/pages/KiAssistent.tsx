@@ -195,7 +195,7 @@ export default function KiAssistent() {
               </>
             }
           >
-            Im GründerX-Cockpit rechnest du Gründungszuschuss, Finanzplan, Rechtsform und Steuern durch und bekommst
+            Im GründerX-Dashboard rechnest du Gründungszuschuss, Finanzplan, Rechtsform und Steuern durch und bekommst
             Schritt-für-Schritt-Guides für deine Gründung.
           </CtaBand>
 

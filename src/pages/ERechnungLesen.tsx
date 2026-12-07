@@ -281,7 +281,7 @@ export default function ERechnungLesen() {
               </Button>
             }
           >
-            Ab 2027/2028 musst du an Unternehmen E-Rechnungen ausstellen. Der Rechnungs-Generator im GründerX-Cockpit erzeugt geprüfte XRechnungen.
+            Ab 2027/2028 musst du an Unternehmen E-Rechnungen ausstellen. Der Rechnungs-Generator im GründerX-Dashboard erzeugt geprüfte XRechnungen.
           </CtaBand>
 
           <PublicSection title="Häufige Fragen">

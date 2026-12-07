@@ -65,7 +65,7 @@ const WasSichAendert = () => {
       title="Das ändert sich für dich zum 01.01.2027"
       subtitle="Neue Grenzen in der Sozialversicherung, höherer Mindestlohn, E-Rechnung, Künstlersozialabgabe und KI-Kennzeichnung. Fünf Fragen, dann siehst du, was davon dich betrifft. Jeder Wert mit Quelle und Rechtsstand."
       tabs={[
-        { label: "Steuer-Cockpit", to: "/cockpit/steuer" },
+        { label: "Steuer-Dashboard", to: "/cockpit/steuer" },
         { label: "Steuerkalender", to: "/cockpit/steuerkalender" },
         { label: "USt-Voranmeldung", to: "/cockpit/ust-voranmeldung" },
         { label: "Anlage EÜR", to: "/cockpit/anlage-euer" },

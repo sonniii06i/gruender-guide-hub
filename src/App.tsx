@@ -304,8 +304,8 @@ const App = () => (
               <Route element={<AppLayout />}>
                 <Route path="/dashboard" element={<PaywallGate title="Dashboard"><Dashboard /></PaywallGate>} />
                 <Route path="/affiliate" element={<Affiliate />} />
-                <Route path="/cockpit/steuer" element={<PaywallGate title="Steuer-Cockpit"><SteuerCockpit /></PaywallGate>} />
-                <Route path="/cockpit/amazon-buchungen" element={<PaywallGate title="Steuer-Cockpit"><AmazonBuchungen /></PaywallGate>} />
+                <Route path="/cockpit/steuer" element={<PaywallGate title="Steuer-Dashboard"><SteuerCockpit /></PaywallGate>} />
+                <Route path="/cockpit/amazon-buchungen" element={<PaywallGate title="Steuer-Dashboard"><AmazonBuchungen /></PaywallGate>} />
                 <Route path="/cockpit/check" element={<PaywallGate title="Brand-Check"><BrandCheck /></PaywallGate>} />
                 <Route path="/cockpit/marken-wizard" element={<PaywallGate title="Marken-Wizard"><MarkenWizard /></PaywallGate>} />
                 <Route path="/cockpit/marken-monitor" element={<PaywallGate title="Marken-Monitor"><MarkenMonitor /></PaywallGate>} />

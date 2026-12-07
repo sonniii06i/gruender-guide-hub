@@ -21,7 +21,7 @@ export const StartHere = () => (
     <div className="container max-w-6xl">
       <h2 className="mb-4 text-2xl font-semibold leading-[1.1] md:text-[2rem]">Erst ausprobieren, dann entscheiden.</h2>
       <p className="mb-12 max-w-2xl text-lg leading-relaxed text-muted-foreground">
-        Alle vier Tools aus dem Cockpit kannst du direkt kostenlos, ohne Konto und ohne E-Mail-Adresse nutzen. Die Guides zeigen dir vorab,
+        Alle vier Tools aus dem Dashboard kannst du direkt kostenlos, ohne Konto und ohne E-Mail-Adresse nutzen. Die Guides zeigen dir vorab,
         was dich Schritt für Schritt erwartet.
       </p>
 

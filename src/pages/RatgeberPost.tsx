@@ -450,7 +450,7 @@ const RatgeberPost = () => {
               {tools.length > 0 && (
                 <div>
                   <h2 className="mb-4 flex items-center gap-2 text-lg font-semibold tracking-tight">
-                    <Wrench className="h-4 w-4 text-accent-blue" /> Passende Tools im GründerX-Cockpit
+                    <Wrench className="h-4 w-4 text-accent-blue" /> Passende Tools im GründerX-Dashboard
                   </h2>
                   <div className="grid sm:grid-cols-2 gap-3">
                     {tools.map((t) => (

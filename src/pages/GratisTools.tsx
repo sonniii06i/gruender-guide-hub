@@ -18,7 +18,7 @@ const SITE = "https://gruenderx.de";
 const faqs = [
   {
     q: "Sind die Gründer-Tools wirklich kostenlos?",
-    a: "Ja. Alle Generatoren (Businessplan-Generator, Gründungskosten-Rechner, Rechtsform-Finder, Amazon-Widerspruchs-Generatoren u. a.) sowie WEEE-Check, Brand-Check und LUCID-Wizard liefern dir das Ergebnis sofort kostenlos, ohne E-Mail-Adresse und ohne Konto. Weitere Cockpit-Tools, Guides und Fristen-Erinnerungen gibt es im GründerX-Abo.",
+    a: "Ja. Alle Generatoren (Businessplan-Generator, Gründungskosten-Rechner, Rechtsform-Finder, Amazon-Widerspruchs-Generatoren u. a.) sowie WEEE-Check, Brand-Check und LUCID-Wizard liefern dir das Ergebnis sofort kostenlos, ohne E-Mail-Adresse und ohne Konto. Weitere Dashboard-Tools, Guides und Fristen-Erinnerungen gibt es im GründerX-Abo.",
   },
   {
     q: "Muss ich ein Konto oder meine E-Mail-Adresse angeben?",
@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: "Wann lohnt sich das GründerX-Abo?",
-    a: "Wenn du neben den einzelnen Gratis-Tools deinen kompletten Fahrplan von Gewerbe bis Steuer, alle Schritt-für-Schritt-Guides, den Rechnungs-Generator (PDF + XRechnung) und den KI-Assistenten Felix im Cockpit nutzen willst.",
+    a: "Wenn du neben den einzelnen Gratis-Tools deinen kompletten Fahrplan von Gewerbe bis Steuer, alle Schritt-für-Schritt-Guides, den Rechnungs-Generator (PDF + XRechnung) und den KI-Assistenten Felix im Dashboard nutzen willst.",
   },
 ];
 
@@ -130,9 +130,9 @@ export default function GratisTools() {
       {/* Checks aus dem Cockpit: frei nutzbar (trialTools.frei) */}
       <section className="pb-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6">
-          <h2 className="mb-2 text-2xl font-semibold text-foreground">Checks aus dem Cockpit: {TRIAL_CLAIM}</h2>
+          <h2 className="mb-2 text-2xl font-semibold text-foreground">Checks aus dem Dashboard: {TRIAL_CLAIM}</h2>
           <p className="text-sm text-muted-foreground mb-6">
-            Diese Checks aus dem Cockpit nutzt du hier ohne Konto und ohne E-Mail-Adresse,
+            Diese Checks aus dem Dashboard nutzt du hier ohne Konto und ohne E-Mail-Adresse,
             so oft du willst.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">

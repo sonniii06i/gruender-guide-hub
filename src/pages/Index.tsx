@@ -95,7 +95,7 @@ const Index = () => (
     <Navbar />
     <main>
       {/* Aufbau nach profitpath.com (25.10.2026): Hero → Für wen → Laufband → Fahrplan →
-          Leistungen → Cockpit-Zeilen → Ablauf → Guides → Vergleich → Preise → Gründer → FAQ → CTA.
+          Leistungen → Dashboard-Zeilen → Ablauf → Guides → Vergleich → Preise → Gründer → FAQ → CTA.
           ProblemBand, SellerBand, StartHere, UseCasesShowcase, KiAssistentBand, ProductPreview und
           Assistant wiederholten Hero/„Für wen“ und sind hier bewusst nicht mehr eingebunden. */}
       <Hero />

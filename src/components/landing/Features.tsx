@@ -21,7 +21,7 @@ export const Features = () => (
   <section id="features" className="border-t border-border bg-white py-16 md:py-24">
     <div className="container max-w-6xl px-4">
       <SectionHead
-        eyebrow="Wie das Cockpit funktioniert"
+        eyebrow="Wie das Dashboard funktioniert"
         title="Kein PDF-Friedhof. Ein echtes Arbeits-System."
         lead="Kurse, direkte Eingabe-Fenster, Rechner, Quizze, Anbieter-Vergleich und Felix greifen ineinander, damit du am Ende umgesetzt hast."
       />

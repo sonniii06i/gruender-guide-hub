@@ -105,7 +105,7 @@ const QuizIndex = () => {
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-foreground tabular">
             <span className="inline-flex items-center gap-1.5 text-primary">
               <Zap className="h-4 w-4 text-brand-green" aria-hidden="true" />
-              Dein Quiz-Fortschritt im Cockpit
+              Dein Quiz-Fortschritt im Dashboard
             </span>
             <span className="text-brand-green">
               {doneCount} von {QUIZZES.length} abgeschlossen

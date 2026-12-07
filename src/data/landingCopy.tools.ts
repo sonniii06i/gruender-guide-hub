@@ -200,7 +200,7 @@ export const TOOL_COPY: Record<string, LandingCopy> = {
   "fse-wizard": {
     "seoTitle": "FsE-Begleiter: Fragebogen steuerliche Erfassung",
     "seoDescription": "Den ELSTER-Fragebogen zur steuerlichen Erfassung Feld für Feld erklärt, inkl. Empfehlungen zu Kleinunternehmer, EÜR & Ist-Versteuerung.",
-    "lead": "Ein Walkthrough durch alle 22 Teilseiten und rund 300 Felder des ELSTER-Fragebogens zur steuerlichen Erfassung, du füllst direkt in ELSTER aus, diese Seite erklärt parallel jedes Feld.",
+    "lead": "Ein Walkthrough durch alle 24 Teilseiten des ELSTER-Fragebogens zur steuerlichen Erfassung für Einzelunternehmen, mit den Zeilennummern aus ELSTER. Du füllst direkt in ELSTER aus, diese Seite erklärt parallel jedes Feld.",
     "urgency": "Der Fragebogen zur steuerlichen Erfassung entscheidet über Weichen, die du jahrelang spürst: Kleinunternehmer nach §19, EÜR oder Bilanz, Soll- oder Ist-Versteuerung. Ein falsches Kreuz hier kostet dich später Liquidität oder unnötigen Aufwand. Der FsE-Begleiter von GründerX führt dich Feld für Feld durch und gibt dir bei den vier bindenden Entscheidungen eine klare Empfehlung.",
     "outcomes": [
       "Verständnis jedes einzelnen FsE-Felds in ELSTER-Reihenfolge",

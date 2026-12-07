@@ -85,7 +85,7 @@ export const LandingPage = (p: LandingPageProps) => {
           secondary={p.secondaryHref ? { to: p.secondaryHref, label: p.secondaryLabel ?? "Mehr erfahren" } : undefined}
           trust={["Monatlich kündbar", `${GUIDE_COUNT} interaktive Guides`, `${TOOL_COUNT} Tools & Wizards`]}
         >
-          {p.heroRight ?? (p.screenshot && <ScreenshotFrame shot={p.screenshot} priority caption="Echte Ansicht aus dem GründerX-Cockpit" />)}
+          {p.heroRight ?? (p.screenshot && <ScreenshotFrame shot={p.screenshot} priority caption="Echte Ansicht aus dem GründerX-Dashboard" />)}
         </HeroCentered>
 
         {p.topSlot && <div className="container max-w-4xl px-4 pt-8">{p.topSlot}</div>}

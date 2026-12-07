@@ -336,7 +336,7 @@ export default function GruenderChancen() {
                   </>
                 }
               >
-                Pitch-Deck, Finanzplan und Businessplan baust du im GründerX-Cockpit Schritt für Schritt mit Felix.
+                Pitch-Deck, Finanzplan und Businessplan baust du im GründerX-Dashboard Schritt für Schritt mit Felix.
               </CtaBand>
 
               <PublicSection title="Häufige Fragen">

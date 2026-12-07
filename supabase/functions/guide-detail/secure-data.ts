@@ -7080,7 +7080,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.foerderdatenbank.de"
         },
         {
-          "label": "→ Förderung-Datenbank im Cockpit",
+          "label": "→ Förderung-Datenbank im Dashboard",
           "url": "/cockpit/foerderung"
         },
         {

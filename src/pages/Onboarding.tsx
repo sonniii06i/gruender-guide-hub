@@ -33,8 +33,8 @@ const ART_LABEL: Record<PlanSchritt["art"], string> = { tool: "Tool", guide: "Gu
 const TOOL_TITEL = new Map(CATEGORIES.flatMap((c) => c.features).map((f) => [f.slug, f.title]));
 
 const FRAGE: Record<OnbSchritt, { titel: string; text: string }> = {
-  name: { titel: "Wie heißt du?", text: "So sprechen wir dich im Cockpit an." },
-  modell: { titel: "Was baust du auf?", text: "Mehrere Antworten sind möglich. Danach richten sich die Tools und Guides in deinem Cockpit." },
+  name: { titel: "Wie heißt du?", text: "So sprechen wir dich im Dashboard an." },
+  modell: { titel: "Was baust du auf?", text: "Mehrere Antworten sind möglich. Danach richten sich die Tools und Guides in deinem Dashboard." },
   phase: { titel: "Wo stehst du gerade?", text: "Davon hängt ab, welche Schritte dein Fahrplan zeigt." },
   rechtsform: { titel: "Welche Rechtsform hast oder planst du?", text: "„Noch offen“ ist eine gute Antwort, wenn du dich noch nicht entschieden hast." },
   details: {
@@ -530,7 +530,7 @@ const PlanVorschau = ({ plan, merkmale }: { plan: PlanSchritt[]; merkmale: strin
         ))}
       </ol>
       <p className="border-t border-border px-4 py-2.5 text-xs leading-relaxed text-muted-foreground tabular">
-        Dazu im Cockpit: {TOOL_COUNT} Tools und {GUIDE_COUNT} Guides.
+        Dazu im Dashboard: {TOOL_COUNT} Tools und {GUIDE_COUNT} Guides.
       </p>
     </div>
   </aside>
@@ -575,7 +575,7 @@ const PlanSeite = ({
             {geaendert ? "Dein Fahrplan ist angepasst" : "Dein Fahrplan steht"}{vorname ? `, ${vorname}` : ""}.
           </h1>
           <p className="mt-2 max-w-[58ch] text-[15px] leading-relaxed text-muted-foreground text-pretty">
-            <span className="tabular">{plan.length}</span> Schritte für deine Phase. Im Cockpit hakst du sie ab und siehst immer, was als Nächstes dran ist.
+            <span className="tabular">{plan.length}</span> Schritte für deine Phase. Im Dashboard hakst du sie ab und siehst immer, was als Nächstes dran ist.
           </p>
           <Merkmale merkmale={merkmale} className="mt-4" />
         </div>
@@ -603,12 +603,12 @@ const PlanSeite = ({
                   </Button>
                 )}
                 <Button asChild size="lg" variant="outline">
-                  <Link to="/dashboard">Zum Cockpit</Link>
+                  <Link to="/dashboard">Zum Dashboard</Link>
                 </Button>
               </div>
               {rundgangHinweis && (
                 <p className="mt-3 text-[13px] leading-relaxed text-muted-foreground text-pretty">
-                  Beim ersten Besuch im Cockpit zeigen wir dir in etwa einer Minute, wo alles steht.
+                  Beim ersten Besuch im Dashboard zeigen wir dir in etwa einer Minute, wo alles steht.
                 </p>
               )}
             </>

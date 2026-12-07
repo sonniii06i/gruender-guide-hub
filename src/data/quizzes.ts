@@ -213,7 +213,7 @@ export const QUIZZES: QuizDefinition[] = [
         naechsteSchritte: [
           "UG vs. GmbH und Holding-Struktur sauber gegenrechnen",
           "Notar-Datenblatt vor dem Termin komplett ausfüllen",
-          "Steuer-Cockpit und Fristenkalender aktivieren",
+          "Steuer-Dashboard und Fristenkalender aktivieren",
         ],
         guideTo: "/guides/gmbh-gruendung",
         guideLabel: "Zum GmbH-Guide",
@@ -421,7 +421,7 @@ export const QUIZZES: QuizDefinition[] = [
       {
         key: "mid",
         titel: "Gute Basis, ein paar teure Stolpersteine waren noch dabei.",
-        kurz: "Genau diese 2 bis 3 Details (Bindungsfrist, Freibetrag, Reihenfolge) kosten in der Praxis am meisten Zeit. Im Cockpit stehen sie immer direkt am richtigen Schritt.",
+        kurz: "Genau diese 2 bis 3 Details (Bindungsfrist, Freibetrag, Reihenfolge) kosten in der Praxis am meisten Zeit. Im Dashboard stehen sie immer direkt am richtigen Schritt.",
         naechsteSchritte: [
           "5 Reihenfolge-Fehler im Listicle kurz nachlesen",
           "Fragebogen-Begleiter Schritt für Schritt durchgehen",
@@ -1055,7 +1055,7 @@ export const QUIZZES: QuizDefinition[] = [
         kurz: "Wenn du noch mindestens 150 Tage Restanspruch auf ALG I hast, kann der Gründungszuschuss deine ersten Monate absichern. Wichtig: erst mit der Agentur sprechen und tragfähigen Businessplan samt fachkundiger Stellungnahme einreichen.",
         naechsteSchritte: [
           "Kostenlosen Businessplan als Grundlage erstellen",
-          "Gründungszuschuss-Check im Cockpit durchgehen",
+          "Gründungszuschuss-Check im Dashboard durchgehen",
           "Termin bei der Arbeitsagentur vor der Gewerbeanmeldung vereinbaren",
         ],
         guideTo: "/guides/foerderung-stipendium",

@@ -82,7 +82,7 @@ const TOP_QUICK_TOOLS = [
   },
   {
     to: "/cockpit/steuer",
-    title: "Steuer-Cockpit",
+    title: "Steuer-Dashboard",
     sub: "Rücklage, USt und Fristen",
     icon: Calculator,
     bg: "bg-[#FDF6E7]",
@@ -255,7 +255,7 @@ const Dashboard = () => {
                     </span>
                   ))
                 ) : (
-                  <span className="text-muted-foreground">Dein persönliches Gründer-Cockpit</span>
+                  <span className="text-muted-foreground">Dein persönliches Gründer-Dashboard</span>
                 )}
                 <Link
                   to="/onboarding?bearbeiten=1"

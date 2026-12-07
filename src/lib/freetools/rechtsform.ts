@@ -290,7 +290,7 @@ export const baueRechtsformConfig = (rabattAktiv: boolean): ToolConfig => ({
     faqs: [
       {
         q: "Ist der Rechtsform-Finder kostenlos?",
-        a: "Die Empfehlung ist kostenlos: Du bekommst das Ergebnis samt PDF – ohne Konto, ohne E-Mail-Adresse und ohne Zahlung, so oft du willst. Die übrigen Tools und Guides im Cockpit gibt es im GründerX-Abo.",
+        a: "Die Empfehlung ist kostenlos: Du bekommst das Ergebnis samt PDF – ohne Konto, ohne E-Mail-Adresse und ohne Zahlung, so oft du willst. Die übrigen Tools und Guides im Dashboard gibt es im GründerX-Abo.",
       },
       {
         q: "Welche Rechtsform ist die beste?",

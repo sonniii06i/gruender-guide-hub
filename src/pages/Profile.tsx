@@ -354,7 +354,7 @@ const Profile = () => {
                 : "Einstellungen für deine GründerX-Oberfläche und die native iOS-App."
             }
             icon={Smartphone}
-            actions={<ToneBadge tone={inIosApp ? "success" : "info"}>{inIosApp ? "iOS-App aktiv" : "Web-Cockpit"}</ToneBadge>}
+            actions={<ToneBadge tone={inIosApp ? "success" : "info"}>{inIosApp ? "iOS-App aktiv" : "Web-Dashboard"}</ToneBadge>}
           >
             <div className="divide-y divide-border/70">
               {/* Haptik Toggle */}

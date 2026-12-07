@@ -16,7 +16,7 @@ import { MobileTopHeader } from "@/components/MobileTopHeader";
 import { GAMIFICATION_EVENT, getLevelInfo, readGamification } from "@/lib/gamification";
 
 const GGH_TOUR: TourStep[] = [
-  { title: "Einmal kurz durchs Cockpit", text: "Etwa eine Minute. Danach weißt du, wo dein Fahrplan steht, wo du Guides und Tools findest und wo du Hilfe bekommst." },
+  { title: "Einmal kurz durchs Dashboard", text: "Etwa eine Minute. Danach weißt du, wo dein Fahrplan steht, wo du Guides und Tools findest und wo du Hilfe bekommst." },
   { selector: '[data-tour="fahrplan"]', title: "Dein Fahrplan", text: "Hier steht immer dein nächster Schritt, passend zu deinen Antworten aus dem Onboarding. Erledigtes hakst du ab, der Stand gilt auf allen deinen Geräten." },
   { selector: '[data-tour="termine"]', title: "Die nächsten 14 Tage", text: "Steuertermine, Bewerbungsfristen und gemerkte Events der kommenden zwei Wochen. Steht etwas an, kannst du Felix direkt fragen, was zuerst dran ist." },
   { selector: '[data-tour="suche"]', title: "Suche", text: "Findet jeden Guide und jedes Tool. Am Rechner öffnest du sie auch mit ⌘K oder Strg+K." },
@@ -117,7 +117,7 @@ export default function AppLayout() {
               <button
                 type="button"
                 onClick={() => window.dispatchEvent(new Event("start-tour"))}
-                aria-label="Rundgang durchs Cockpit starten"
+                aria-label="Rundgang durchs Dashboard starten"
                 title="Rundgang starten"
                 className="inline-flex h-9 w-9 items-center justify-center rounded-md text-muted-foreground hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
               >

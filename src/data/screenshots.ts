@@ -44,7 +44,7 @@ const ausschnitt = (name: string, breite: number, hoehe: number, pfad: string, a
 });
 
 export const SCREENS = {
-  dashboard: rahmen("dashboard", "/dashboard", "GründerX-Cockpit: persönlicher Fahrplan mit dem nächsten Schritt, Termine der nächsten 14 Tage und Werkzeuge in der Seitenleiste"),
+  dashboard: rahmen("dashboard", "/dashboard", "GründerX-Dashboard: persönlicher Fahrplan mit dem nächsten Schritt, Termine der nächsten 14 Tage und Werkzeuge in der Seitenleiste"),
   fse: rahmen("fse-wizard", "/cockpit/fse-wizard", "Begleiter zum Fragebogen zur steuerlichen Erfassung mit allen ELSTER-Teilseiten in Reihenfolge"),
   steuerkalender: rahmen("steuerkalender", "/cockpit/steuerkalender", "Persönlicher Steuerkalender mit allen Abgabe- und Zahlungsterminen der nächsten 12 Monate"),
   guideTiktok: rahmen("guide-tiktok", "/playbook/preview/tiktok-shop-starten", "Guide „TikTok Shop starten“: Ergebnis, laufende Kosten und der Plan Schritt für Schritt"),

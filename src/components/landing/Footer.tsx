@@ -85,7 +85,7 @@ export const Footer = () => (
             <span className="text-lg font-bold tracking-tight text-primary">GründerX</span>
           </Link>
           <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
-            Das Lern- &amp; Gründungs-Cockpit für Website, App, Gewerbe, Steuern und US-Setup. In der richtigen Reihenfolge.
+            Das Lern- &amp; Gründungs-Dashboard für Website, App, Gewerbe, Steuern und US-Setup. In der richtigen Reihenfolge.
           </p>
         </div>
 
