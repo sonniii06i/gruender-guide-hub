@@ -9,7 +9,8 @@ import { Quellen, QUELLEN } from "@/components/funnel/FunnelShell";
 import { SCREENS } from "@/data/screenshots";
 import { PLANS, VAT_RATE, formatEurCents, NOT_INCLUDED } from "@/config/pricing";
 import { START_ANGEBOT } from "@/utils/startAngebot";
-import { EUER_HONORAR, STBVV, VERGLEICH_STAND } from "@/data/vergleichWege";
+import { EST_HONORAR, EUER_HONORAR, EUER_HONORAR_50K, STBVV, STBVV_EST, VERGLEICH_STAND } from "@/data/vergleichWege";
+import { ANBIETER_ANZAHL, ANBIETER_KATEGORIEN } from "@/data/kennzahlen";
 
 /**
  * /vergleich/gruendung-selbst-steuerberater-gruenderx – Vergleichsseite (08.11.2026, im Index erwünscht). Szalinski:
@@ -20,6 +21,10 @@ import { EUER_HONORAR, STBVV, VERGLEICH_STAND } from "@/data/vergleichWege";
  * unbekannt. Jetzt: Frage als H1 mit Antwort zuerst, Kostentabelle mit Rechenweg nach der Steuerberatervergütungs-
  * verordnung (StBVV, am 14.11.2026 am Verordnungstext gelesen: § 13, § 25 Abs. 1, Anlage 2 Tabelle B), Stand und Autor,
  * Produktbeleg, Einwände am CTA, Links ins Cluster. Die Honorarspanne wird in data/vergleichWege.ts gerechnet, nicht getippt.
+ *
+ * Ausbau 07.12.2026 (Guides Welle 3): vierter Weg „selbst mit Buchhaltungssoftware“ (Preis an der Lexware-Preisseite
+ * gelesen), Beispiel Einkommensteuererklärung nach § 24 StBVV/Tabelle A, Abgabefristen § 149 AO, Grenze der
+ * Lohnsteuerhilfevereine § 4 Abs. 3 StBerG, Anbieterzahl aus kennzahlen.ts.
  */
 
 const SITE = "https://gruenderx.de";
@@ -29,12 +34,20 @@ const USt = Math.round(VAT_RATE * 100);
 const EUER_NETTO = `${formatEurCents(EUER_HONORAR.nettoVon)} bis ${formatEurCents(EUER_HONORAR.nettoBis)}`;
 const EUER_BRUTTO = `${formatEurCents(EUER_HONORAR.bruttoVon)} bis ${formatEurCents(EUER_HONORAR.bruttoBis)}`;
 const ZEIT_STUNDE = `${formatEurCents(STBVV.zeitVonCents * 4)} bis ${formatEurCents(STBVV.zeitBisCents * 4)}`;
+const EUER_50K = `${formatEurCents(EUER_HONORAR_50K.nettoVon)} bis ${formatEurCents(EUER_HONORAR_50K.nettoBis)}`;
+const EST_BSP = `${formatEurCents(EST_HONORAR.nettoVon)} bis ${formatEurCents(EST_HONORAR.nettoBis)}`;
+const EST_EINKUENFTE = `${STBVV_EST.beispielEinkuenfte.toLocaleString("de-DE")} €`;
 
 const KOSTEN: { weg: string; preis: string; rechenweg: string }[] = [
   {
     weg: "Selbst mit ELSTER",
     preis: "0 €",
     rechenweg: "ELSTER kostet nichts. Du zahlst mit deiner Zeit und trägst die Verantwortung für jede Angabe selbst.",
+  },
+  {
+    weg: "Selbst mit Buchhaltungssoftware",
+    preis: "z. B. 21,90 € netto im Monat",
+    rechenweg: "Lexware Office L (Buchhaltung, EÜR und Umsatzsteuer mit ELSTER-Versand) laut Preisseite, ohne Aktionsrabatt. Die Software ordnet Belege und füllt Formulare vor; die Verantwortung für jede Angabe bleibt bei dir.",
   },
   {
     weg: "Steuerberater: Einnahmenüberschussrechnung",
@@ -44,7 +57,7 @@ const KOSTEN: { weg: string; preis: string; rechenweg: string }[] = [
   {
     weg: "Steuerberater: Steuererklärungen und Arbeit nach Zeit",
     preis: `zusätzlich; nach Zeit ${formatEurCents(STBVV.zeitVonCents)} bis ${formatEurCents(STBVV.zeitBisCents)} netto je angefangene Viertelstunde`,
-    rechenweg: `Einkommensteuer-, Umsatzsteuer- und Gewerbesteuererklärung werden einzeln nach § 24 StBVV berechnet. Die Zeitgebühr entspricht ${ZEIT_STUNDE} netto je Stunde. Statt der Verordnung kann eine Vergütung in Textform vereinbart werden.`,
+    rechenweg: `Einkommensteuer-, Umsatzsteuer- und Gewerbesteuererklärung werden einzeln nach § 24 StBVV berechnet. Beispiel Einkommensteuererklärung: 1/10 bis 6/10 einer vollen Gebühr nach Tabelle A, Gegenstandswert ist die Summe deiner positiven Einkünfte, also auch das Gehalt. Bei ${EST_EINKUENFTE} sind das ${EST_BSP} netto. Die Zeitgebühr entspricht ${ZEIT_STUNDE} netto je Stunde. Statt der Verordnung kann eine Vergütung in Textform vereinbart werden.`,
   },
   {
     weg: "GründerX",
@@ -60,6 +73,7 @@ const ZEILEN: [string, string, string, string][] = [
   ["Gewerbeanmeldung", "Formular GewA1 selbst", "Je nach Auftrag", "Wizard bis zum ausgefüllten GewA1"],
   ["Amazon/TikTok-Pflichten (LUCID, WEEE, OSS)", "Selbst recherchieren", "Je nach Auftrag", "Wizards, Rechner und Guides"],
   ["Buchhaltung und Jahresabschluss", "Selbst, mit Software", "Kernleistung", "Rechner und Generatoren, kein Jahresabschluss"],
+  ["Konto, Buchhaltungsprogramm, Versicherung auswählen", "Vergleichsportale, Foren", "Je nach Kanzlei", `Anbieter-Vergleich mit ${ANBIETER_ANZAHL} Anbietern in ${ANBIETER_KATEGORIEN} Kategorien`],
 ];
 const KOPF = ["Selbst mit ELSTER", "Steuerberater", "GründerX"] as const;
 
@@ -79,6 +93,8 @@ const FAQ: { q: string; a: string }[] = [
   { q: "Was kostet ein Steuerberater für die Einnahmenüberschussrechnung?", a: `Nach der Steuerberatervergütungsverordnung 5 bis 30 Zehntel einer vollen Gebühr nach Tabelle B, bei einem Gegenstandswert von mindestens 17.500 €. Das sind ${EUER_NETTO} netto, mit ${USt} % Umsatzsteuer ${EUER_BRUTTO}. Steuererklärungen, Auslagen und Arbeit nach Zeit kommen dazu. Lass dir vorab ein Angebot geben; eine abweichende Vergütung muss in Textform vereinbart sein.` },
   { q: "Kann ich den Fragebogen zur steuerlichen Erfassung selbst ausfüllen?", a: "Ja. Du gibst ihn über ELSTER ab, innerhalb eines Monats nach Beginn der Tätigkeit (§ 138 Abs. 4 AO). Ein Steuerberater kann das übernehmen, muss es aber nicht." },
   { q: "Wann ist ein Steuerberater klar die bessere Wahl?", a: "Bei einer UG oder GmbH: Sie gelten als Handelsgesellschaft und sind buchführungs- und bilanzierungspflichtig (§ 13 Abs. 3 GmbHG, §§ 238, 242 HGB). Dazu bei Betriebsprüfungen, Auslandsstrukturen oder wenn du eine verbindliche Auskunft für deinen Einzelfall brauchst." },
+  { q: "Hilft mir ein Lohnsteuerhilfeverein beim Nebengewerbe?", a: "Nein. Lohnsteuerhilfevereine dürfen nicht helfen, sobald du Einkünfte aus Gewerbebetrieb oder selbstständiger Arbeit hast oder umsatzsteuerpflichtige Umsätze ausführst (§ 4 Abs. 3 StBerG). Mit Nebengewerbe bleiben ELSTER, Software oder ein Steuerberater." },
+  { q: "Bis wann muss die Steuererklärung beim Finanzamt sein?", a: "Machst du sie selbst, sieben Monate nach Ablauf des Jahres, also bis 31. Juli des Folgejahres (§ 149 Abs. 2 AO). Erstellt sie ein Steuerberater, gilt der letzte Tag im Februar des zweiten Folgejahres (§ 149 Abs. 3 AO); das Finanzamt kann sie im Einzelfall früher anfordern." },
   { q: "Kann ich GründerX und Steuerberater kombinieren?", a: "Ja. GründerX hilft dir, vorbereitet zum Termin zu kommen und Belege, Fristen und Anmeldungen im Griff zu haben. Nicht enthalten: " + NOT_INCLUDED },
 ];
 
@@ -143,8 +159,8 @@ const VergleichWege = () => (
         <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
           70 % aller Gründungen 2025 liefen im Nebenerwerb. Nach der Gewerbeanmeldung bleibt ein Monat für den Fragebogen
           zur steuerlichen Erfassung, und genau dort hängen viele. Im ELSTER-Anwenderforum beschreibt es jemand so:
-          „Man kann und darf mir inhaltlich nicht helfen“, gemeint ist die ELSTER-Hotline. Es bleiben drei Wege: selbst
-          einlesen, einen Steuerberater beauftragen oder ein Werkzeug nehmen, das dich durchführt.
+          „Man kann und darf mir inhaltlich nicht helfen“, gemeint ist die ELSTER-Hotline. Es bleiben vier Wege: selbst
+          einlesen, selbst mit Buchhaltungssoftware, einen Steuerberater beauftragen oder ein Werkzeug nehmen, das dich durchführt.
         </p>
       </section>
 
@@ -152,11 +168,12 @@ const VergleichWege = () => (
         <h2 id="kosten-titel" className="text-2xl font-semibold tracking-tight">Was kostet welcher Weg?</h2>
         <p className="mt-3 max-w-3xl leading-relaxed text-muted-foreground">
           Beispiel: ein Nebengewerbe mit bis zu 17.500 € Betriebseinnahmen im Jahr. Für den Steuerberater gilt dann der
-          Mindest-Gegenstandswert der Vergütungsverordnung; bei höheren Einnahmen steigt die Gebühr.
+          Mindest-Gegenstandswert der Vergütungsverordnung; bei höheren Einnahmen steigt die Gebühr, bei 50.000 € Einnahmen
+          zum Beispiel auf {EUER_50K} netto.
         </p>
         <div className="mt-6 overflow-hidden rounded-2xl border border-border bg-card shadow-card">
           <table className="w-full text-left text-[15px]">
-            <caption className="sr-only">Kosten der drei Wege, Stand {VERGLEICH_STAND.text}</caption>
+            <caption className="sr-only">Kosten der Wege, Stand {VERGLEICH_STAND.text}</caption>
             <thead className="hidden bg-secondary/60 text-sm text-muted-foreground md:table-header-group">
               <tr>
                 <th scope="col" className="px-5 py-3.5 font-medium">Weg</th>
@@ -183,6 +200,15 @@ const VergleichWege = () => (
             Wie sich das über ein Jahr rechnet, zeigt der{" "}
             <Link to="/tools/stb-cost-benefit" className="underline underline-offset-2 hover:text-foreground">Steuerberater-Kosten-Nutzen-Check</Link>.
           </span>
+        </p>
+        <p className="mt-3 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+          Buchhaltungsprogramme mit EÜR und ELSTER-Versand findest du mit Preisen und Stand im Anbieter-Vergleich, zum Beispiel{" "}
+          <Link to="/anbieter/lexoffice" className="underline underline-offset-2 hover:text-foreground">Lexware Office</Link>,{" "}
+          <Link to="/anbieter/sevdesk" className="underline underline-offset-2 hover:text-foreground">sevdesk</Link>,{" "}
+          <Link to="/anbieter/accountable" className="underline underline-offset-2 hover:text-foreground">Accountable</Link> und{" "}
+          <Link to="/anbieter/wiso-meinbuero" className="underline underline-offset-2 hover:text-foreground">WISO MeinBüro</Link>.
+          Den Überblick gibt der{" "}
+          <Link to="/tools/vergleich-buchhaltung" className="underline underline-offset-2 hover:text-foreground">Buchhaltungs-Vergleich</Link>.
         </p>
       </section>
 
@@ -242,7 +268,7 @@ const VergleichWege = () => (
           mit den Zeilennummern der Maske. Du liest hier nach und trägst in ELSTER ein.
         </p>
         <div className="mt-6">
-          <ScreenshotFrame shot={SCREENS.fse} caption="Echte Ansicht aus dem GründerX-Cockpit" />
+          <ScreenshotFrame shot={SCREENS.fse} caption="Echte Ansicht aus dem GründerX-Dashboard" />
         </div>
       </section>
 
@@ -291,6 +317,10 @@ const VergleichWege = () => (
           { text: "Anlage 2 StBVV (Tabelle B): volle Gebühr je Gegenstandswert", url: "https://www.gesetze-im-internet.de/stbgebv/anlage_2.html" },
           { text: "§ 13 StBVV: Zeitgebühr", url: "https://www.gesetze-im-internet.de/stbgebv/__13.html" },
           { text: "§ 24 StBVV: Gebühren für Steuererklärungen", url: "https://www.gesetze-im-internet.de/stbgebv/__24.html" },
+          { text: "Anlage 1 StBVV (Tabelle A): volle Gebühr je Gegenstandswert", url: "https://www.gesetze-im-internet.de/stbgebv/anlage_1.html" },
+          { text: "§ 149 AO: Abgabefristen für Steuererklärungen", url: "https://www.gesetze-im-internet.de/ao_1977/__149.html" },
+          { text: "§ 4 StBerG: Grenzen der Lohnsteuerhilfevereine", url: "https://www.gesetze-im-internet.de/stberg/__4.html" },
+          { text: "Lexware Office: Preise (Tarif L 21,90 € netto im Monat)", url: "https://office.lexware.de/preise/" },
           { text: "§ 4 StBVV: Vergütungsvereinbarung in Textform", url: "https://www.gesetze-im-internet.de/stbgebv/__4.html" },
           { text: "§ 13 GmbHG: GmbH gilt als Handelsgesellschaft", url: "https://www.gesetze-im-internet.de/gmbhg/__13.html" },
           { text: "§ 238 HGB: Buchführungspflicht", url: "https://www.gesetze-im-internet.de/hgb/__238.html" },
