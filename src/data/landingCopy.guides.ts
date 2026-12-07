@@ -256,14 +256,14 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "email-marketing-stack": {
     "seoTitle": "Email-Marketing-Stack aufbauen 2026, Anleitung",
-    "seoDescription": "Klaviyo, MailerLite oder Brevo aufsetzen: Welcome, Cart-Recovery & Win-Back DSGVO-konform. 20-40 % vom DTC-Umsatz aus Email in 2-4 Wochen.",
+    "seoDescription": "Klaviyo, MailerLite oder Brevo einrichten: Welcome-, Warenkorb- und Win-Back-Flows mit Einwilligung nach UWG, Gmail- und Outlook-Regeln, Preise Stand 12/2026.",
     "lead": "Dieser Guide zeigt dir den Aufbau eines kompletten Email-Stacks mit allen wichtigen Flows, für D2C-Shops und Online-Händler, die wiederkehrenden Umsatz aus E-Mail holen wollen.",
-    "urgency": "Bei vielen D2C-Brands kommen 20-40 % des Umsatzes aus Email, jeder Tag ohne automatisierte Flows ist verschenkter Umsatz aus Traffic, den du längst bezahlt hast. Verlassene Warenkörbe und kalte Leads gehen ohne Welcome- und Cart-Recovery-Strecke dauerhaft verloren. Und ein nicht DSGVO-konformes Setup kann zur Abmahnung werden. Bau deinen Stack Schritt für Schritt mit GründerX auf.",
+    "urgency": "Jeder Besucher, den du über Werbung bezahlt hast und der ohne Kauf geht, ist ohne Mail-Strecke weg. Mit Welcome-, Warenkorb- und Nachkauf-Flows erreichst du ihn wieder, aber nur mit einer Einwilligung, die du nachweisen kannst (§ 7 UWG, Art. 7 DSGVO). Dazu kommen die Absender-Regeln von Gmail (seit Februar 2024) und Outlook (seit Mai 2025), ohne die deine Mails im Spam landen. Der Guide führt dich durch Tool-Wahl, Flows und Zustellung.",
     "outcomes": [
       "Ein aktiver Email-Anbieter mit verifizierter Domain und Tracking",
       "Welcome-, Cart-Recovery- und Browse-Abandonment-Flows live",
       "Post-Purchase- und Win-Back-Strecken zur LTV-Steigerung",
-      "Ein DSGVO-konformes Opt-in mit Double-Opt-in und Pop-up",
+      "Eine Anmeldung mit Double-Opt-In, bei der du jede Einwilligung belegen kannst",
       "Ein wiederholbarer Newsletter-Prozess mit Segmentierung"
     ],
     "disclaimer": "Dieser Guide bietet praktische Orientierung und ersetzt keine Rechtsberatung, datenschutzrechtliche Anforderungen können sich ändern und hängen von deinem Einzelfall ab."
@@ -356,10 +356,10 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "seoTitle": "Performance-Marketing-Stack 2026: Meta, TikTok, Google",
     "seoDescription": "Ad-Accounts, Pixel, CAPI, server-side Tracking, GA4 & Attribution sauber aufsetzen. Foundation für skalierbaren Ad-Spend in 3-6 Wochen.",
     "lead": "Dieser Guide bringt dir den kompletten Performance-Stack inklusive Tracking und Attribution bei, für D2C-Brands und Performance-Marketer, die skalierbaren Ad-Spend fahren wollen.",
-    "urgency": "Ohne sauberes Server-Side-Tracking und CAPI verlierst du durch iOS-Restriktionen und Adblocker einen relevanten Teil deiner Conversion-Signale, und blinde Algorithmen verbrennen Budget. Jeder Euro Ad-Spend auf einem fehlerhaften Setup ist schlechter optimiert als nötig. Je länger du mit lückenhaftem Tracking skalierst, desto teurer wird der spätere Umbau. Bau deinen Stack Schritt für Schritt mit GründerX auf.",
+    "urgency": "Werbeplattformen optimieren auf die Käufe, die sie gemeldet bekommen. Werbeblocker, Safari und abgelehnte Cookies lassen Lücken, doppelte Events verfälschen die Zahlen, und ohne Einwilligungsmodus nutzt Google Daten aus dem EWR nicht für personalisierte Werbung. Je später du das Tracking ordnest, desto mehr Kampagnen-Historie beruht auf falschen Zahlen. Der Guide baut die Messbasis in der richtigen Reihenfolge.",
     "outcomes": [
       "Eingerichtete Ad-Accounts in Meta, TikTok und Google",
-      "Pixel, Conversion-API und server-side GTM live",
+      "Pixel, Conversions API und serverseitiges Tagging mit Einwilligungslogik",
       "Sauber konfiguriertes GA4 mit relevanten Events",
       "Ein Attribution-Tool für ehrliche Kanal-Bewertung",
       "Ein Reporting-Dashboard als Entscheidungsgrundlage"
@@ -424,13 +424,13 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "seo-ecommerce": {
     "seoTitle": "SEO für E-Commerce: Technical, Content & Backlinks",
-    "seoDescription": "E-Commerce-SEO als Skalierungs-Hebel: Technical-SEO, Schema, Content und Backlinks aufbauen. Bei reifen Brands 30-50 % vom Umsatz aus Google.",
+    "seoDescription": "SEO für Onlineshops: Technik, Filterseiten, Product-Markup, Keywords, Inhalte und Links. Mit den Google-Änderungen 2026 zu FAQ-Rich-Results und KI-Übersichten.",
     "lead": "Dieser Guide führt dich durch Technical-SEO, Schema-Markup, Content-Strategie und Backlink-Aufbau für deinen Shop. Für E-Commerce- und D2C-Founder, die organischen Traffic als langfristigen Wachstumshebel nutzen wollen.",
-    "urgency": "Bei reifen DTC-Brands kommen oft 30-50 % vom Umsatz aus Google - aber SEO braucht 12-24 Monate Vorlauf, bis es trägt. Wer zu spät startet, bleibt dauerhaft von teurem Paid-Traffic abhängig und zahlt jeden Klick aufs Neue. Lege das Fundament jetzt, damit der Effekt eintritt, wenn du ihn brauchst. Mit GründerX arbeitest du dich strukturiert durch Technical, Content und Backlinks.",
+    "urgency": "SEO braucht Monate, bis es trägt, und viele Anleitungen sind veraltet: Google zeigt seit Mai 2026 keine FAQ-Rich-Results mehr, KI-Übersichten beantworten Fragen direkt in der Suche, und Masseninhalte stuft Google als Spam ein. Wer heute startet, sollte gleich auf das setzen, was noch wirkt. Der Guide geht Technik, Markup, Inhalte und Links für Shops in dieser Reihenfolge durch.",
     "outcomes": [
       "Technisch sauberer Shop ohne Crawling-, Index- und Ladezeit-Bremsen",
-      "Schema-Markup für Rich-Results und bessere Klickraten in der Suche",
-      "Content-Strategie mit konkretem Plan für 50+ Blog-Artikel",
+      "Product-Markup, damit Google Preis, Verfügbarkeit und Sterne anzeigen kann",
+      "Content-Plan für Kategorien und Ratgeber, abgestimmt auf echte Suchanfragen",
       "Aktiver Backlink-Aufbau, der deine Domain-Autorität wachsen lässt",
       "Wachsender organischer Traffic-Kanal, der Paid-Abhängigkeit senkt"
     ],
@@ -690,9 +690,9 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "meta-ads-setup": {
     "seoTitle": "Meta Ads Setup: Pixel, CAPI & erste Kampagne",
-    "seoDescription": "Meta Ads Manager click-by-click aufsetzen: Business Manager, Pixel, CAPI, Audiences & erste Conversion-Kampagne. Komplett in 4-6 Stunden live.",
-    "lead": "Dieser Guide führt dich click-by-click durch das komplette Meta-Ads-Setup, Business Manager, Pixel, Conversions API, Domain-Verifizierung, Custom Audiences, Lookalikes und deine erste publishbare Conversion-Kampagne. Für Shop-Betreiber und Werbetreibende, die sauber tracken wollen.",
-    "urgency": "Ohne korrekt eingerichteten Pixel und CAPI verbrennt Meta dein Budget auf falsche Zielgruppen, fehlerhaftes Tracking kostet dich täglich Geld und verfälscht jede Optimierung. Genau dieses Fundament wird im Eifer oft übersprungen. Wer Pixel, Domain und Audiences von Anfang an sauber aufsetzt, holt aus jedem Euro mehr raus. GründerX führt dich Schritt für Schritt bis zur ersten startklaren Kampagne.",
+    "seoDescription": "Meta Ads einrichten: Business-Portfolio, Pixel, Conversions API, Domain, Zielgruppen und erste Umsatz-Kampagne, mit Cookie-Einwilligung und Reverse Charge.",
+    "lead": "Dieser Guide führt dich durch das komplette Meta-Ads-Setup: Business-Portfolio (früher Business Manager), Pixel, Conversions API, Domain-Bestätigung, Zielgruppen und deine erste Umsatz-Kampagne. Für Shop-Betreiber, die sauber messen und das Konto selbst besitzen wollen.",
+    "urgency": "Meta optimiert auf die Käufe, die es gemeldet bekommt. Fehlt der Pixel oder zählt er doppelt, lernt der Algorithmus aus falschen Daten. Dazu kommen deutsche Besonderheiten, die englische Anleitungen auslassen: Einwilligung im Cookie-Banner vor dem Pixel, Reverse Charge auf Meta-Rechnungen, heikle Kundenlisten-Uploads. Der Guide geht das in der richtigen Reihenfolge durch.",
     "outcomes": [
       "Business Manager und Werbekonto sauber strukturiert angelegt",
       "Meta-Pixel und Conversions API mit verifizierter Domain installiert",
@@ -704,23 +704,23 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "klaviyo-setup": {
     "seoTitle": "Klaviyo Setup: Bis zum Welcome-Flow live",
-    "seoDescription": "Klaviyo Schritt für Schritt einrichten: Shop-Sync, DKIM-Sender-Domain, Pop-Up & Welcome-Flow. Erste Sales aus E-Mail in 7 Tagen, in 1 Tag live.",
+    "seoDescription": "Klaviyo Schritt für Schritt einrichten: Shop-Anbindung, eigene Absenderdomain mit DKIM und DMARC, Pop-up mit Double-Opt-In und Welcome-Flow. Preise Stand 12/2026.",
     "lead": "Dieser Guide bringt dein Klaviyo von null bis zum aktiven Welcome-Flow, Account, Shopify-/WooCommerce-Sync, DKIM-konforme Sender-Domain, Pop-Up und automatisierte Willkommensstrecke. Für Shop-Betreiber, die mit E-Mail wiederkehrenden Umsatz aufbauen wollen.",
-    "urgency": "Ohne authentifizierte Sender-Domain landen deine Mails im Spam, und jeder Tag ohne Pop-Up und Welcome-Flow bedeutet verlorene Subscriber und entgangene Sales, die du nie zurückholst. Diesen Hebel lassen viele Shops monatelang liegen. Einmal sauber aufgesetzt, verdient die Strecke automatisch im Hintergrund. GründerX führt dich an einem Tag durch Setup, Domain-Auth und Welcome-Flow.",
+    "urgency": "Gmail und Outlook sortieren Massenmails ohne SPF, DKIM und DMARC aus, und ohne Pop-up und Welcome-Flow verlässt jeder Besucher deinen Shop, ohne dass du ihn wieder erreichst. Beides richtest du einmal ein, danach läuft die Strecke von selbst. Der Guide führt dich in einem Arbeitstag durch Konto, DNS-Einträge, Anmeldung und Welcome-Flow.",
     "outcomes": [
       "Klaviyo-Account mit Shopify- oder WooCommerce-Sync verbunden",
       "DKIM-konforme Sender-Domain eingerichtet für hohe Zustellraten",
       "Pop-Up zur E-Mail-Sammlung auf der Webseite live",
       "Automatisierter Welcome-Flow aktiv geschaltet",
-      "Erste Sales aus E-Mail-Automation messbar"
+      "Flow-Report, in dem du Umsatz und Abmeldungen je Mail siehst"
     ],
-    "disclaimer": "Dieser Guide dient der Orientierung; Klaviyo-Oberfläche, Preise und Zustell-Anforderungen ändern sich laufend, und Versand muss DSGVO-konform mit Double-Opt-in erfolgen."
+    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Rechtsberatung. Klaviyo-Oberfläche, Preise (Stand 12/2026) und Zustell-Anforderungen können sich ändern."
   },
   "google-ads-merchant-console-setup": {
     "seoTitle": "Google Ads, Merchant Center & Console Setup",
-    "seoDescription": "Google Ads, Merchant Center & Search Console verknüpfen: Produkt-Feed, Property-Check & erste Search-Kampagne. Komplett-Setup in 1-2 Tagen.",
+    "seoDescription": "Google Ads, Merchant Center und Search Console einrichten: Feed mit Grundpreis, Consent Mode v2, Markenkampagne und Performance Max. Setup in 1-2 Tagen.",
     "lead": "Dieser Guide verknüpft alle drei Google-Properties, Ads, Merchant Center und Search Console, bis zum Produkt-Feed, verifizierter Property und erster publishbarer Search-Kampagne. Für Shop-Betreiber, die Paid, Shopping und SEO-Tracking sauber aufstellen wollen.",
-    "urgency": "Ein fehlerhafter Produkt-Feed oder eine unverknüpfte Search Console kostet dich Shopping-Sichtbarkeit und blinde SEO-Daten, Reichweite, die du ohne Fundament nie aufholst. Diese Verknüpfungen werden oft halbfertig liegengelassen. Wer alle drei Properties von Anfang an sauber koppelt, sieht jeden Klick und jeden Verkauf. GründerX führt dich Schritt für Schritt bis zur ersten aktiven Kampagne.",
+    "urgency": "Neue Shops scheitern im Merchant Center oft an Kleinigkeiten: Preis im Feed anders als im Shop, fehlender Grundpreis, kein Impressum, keine Rückgabe-Infos. Dann sperrt Google das Konto wegen falscher Darstellung. Dazu kommt der Einwilligungsmodus, ohne den Google Daten aus dem EWR nicht für personalisierte Werbung nutzt. Der Guide geht alle drei Google-Konten in der richtigen Reihenfolge durch.",
     "outcomes": [
       "Google-Ads-Konto angelegt und Abrechnung eingerichtet",
       "Merchant Center mit validem Produkt-Feed verbunden",
@@ -731,14 +731,14 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide dient der Orientierung; Google ändert Oberflächen, Feed-Vorgaben und Richtlinien regelmäßig, sodass einzelne Schritte abweichen können."
   },
   "seo-step-by-step": {
-    "seoTitle": "SEO Step-by-Step: Von Setup bis Top-3-Rankings",
-    "seoDescription": "SEO click-by-click aufbauen: Technical, Content, Backlinks & Monitoring. Bis Money-Keywords Top-10 ranken, erste Rankings in 3-6 Monaten.",
+    "seoTitle": "SEO Schritt für Schritt: Setup, Inhalte, Links 2026",
+    "seoDescription": "SEO in acht Phasen: Search Console, Technik, Keywords, Inhalte, Markup, Links und Monitoring. Mit Googles Regeln 2026 zu KI-Übersichten, FAQ-Markup und Spam.",
     "lead": "Dieser Guide baut deine SEO von Grund auf, Search Console, Sitemap, Schema-Markup, fünf Pillar-Content-Stücke und ein Backlink-Outreach-Prozess. Für Gründer und Shop-Betreiber, die organischen Traffic statt dauerhafter Ad-Kosten wollen.",
-    "urgency": "SEO ist ein Marathon: Jeder Monat ohne saubere Foundation und Content ist verlorene Zeit, die Wettbewerber nutzen, um die Top-Plätze für deine Money-Keywords zu besetzen. Wer erst spät startet, kämpft jahrelang gegen den Vorsprung anderer. Früh angefangen, kompoundiert organischer Traffic kostenlos weiter. GründerX führt dich Schritt für Schritt durch Technical, Content, Backlinks und Monitoring.",
+    "urgency": "SEO wirkt mit Verzögerung, deshalb kostet jeder Monat ohne Grundlage später Zeit. Gleichzeitig sind viele Anleitungen überholt: FAQ-Rich-Results zeigt Google seit Mai 2026 nicht mehr, gekaufte Links und Masseninhalte stuft Google als Spam ein, und für KI-Übersichten gelten laut Google die normalen SEO-Grundlagen. Der Guide führt dich durch die Schritte, die heute noch zählen.",
     "outcomes": [
       "Search Console, Sitemap und Schema-Markup sauber eingerichtet",
       "Technische SEO-Basis ohne Crawling- und Indexierungsfehler",
-      "Fünf Pillar-Content-Stücke für deine Money-Keywords erstellt",
+      "Erste Hauptseiten mit Unterartikeln für deine wichtigsten Suchbegriffe",
       "Backlink-Outreach-Prozess aufgesetzt und am Laufen",
       "Monitoring aktiv, um Rankings und Fortschritt zu verfolgen"
     ],
@@ -746,15 +746,15 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "tiktok-ads-setup": {
     "seoTitle": "TikTok Ads Setup: Konto, Pixel & erste Kampagne",
-    "seoDescription": "TikTok Ads von 0 aufsetzen: Business Center, Pixel, Events API, Werbekonto und erste Spark Ad. Click-by-click bis live in 3-5 Stunden.",
+    "seoDescription": "TikTok Ads einrichten: Business Center, Pixel, Events API, Werbekonto und erste Spark Ad, mit Mindestbudgets, Prüfregeln und Reverse Charge.",
     "lead": "Dieser Guide bringt dich click-by-click von null bis zur ersten live geschalteten TikTok-Spark-Ad: Business Center, Pixel, Events API und Werbekonto inklusive. Für Gründer, D2C-Shops und Creator, die TikTok als Paid-Kanal erschließen wollen.",
-    "urgency": "TikTok-CPMs sind in vielen Nischen noch deutlich günstiger als Meta, aber der Vorsprung schrumpft mit jedem neuen Werbetreibenden. Ein falsch aufgesetzter Pixel oder fehlendes Events-API-Tracking bedeutet, dass du Budget verbrennst, ohne Conversions sauber messen zu können, und Lookalikes nie sauber lernen. Setz das Fundament jetzt richtig auf, statt später teuer nachzubessern. Mit GründerX hast du jeden Schritt vom Business Center bis zur Spark Ad an einem Ort.",
+    "urgency": "Ein falsch eingebauter Pixel heißt, dass TikTok auf Käufe optimiert, die es nie sieht. Dazu kommen Regeln, die englische Anleitungen auslassen: Einwilligung im Cookie-Banner vor dem Pixel, Mindestbudget pro Anzeigengruppe, Reverse Charge auf die Rechnung, Nutzungsrechte bei Creator-Videos. Der Guide führt dich vom Business Center bis zur ersten Spark Ad.",
     "outcomes": [
       "Live TikTok-Werbekonto mit verifiziertem Business Center",
       "Pixel plus Events API sauber installiert und Conversions tracken korrekt",
       "Custom-Audiences und Retargeting-Basis eingerichtet",
       "Eine publishbare Conversion-Spark-Ad fertig zum Launch",
-      "Klare Test-Budget-Logik ab 30 Euro pro Tag"
+      "Test-Budget, das die Mindestbudgets von TikTok einhält"
     ],
     "disclaimer": "Dieser Guide bietet praktische Orientierung zum Setup, ersetzt keine Steuer- oder Rechtsberatung, und Plattform-Richtlinien von TikTok können sich jederzeit ändern."
   },
@@ -1082,11 +1082,11 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "erste-webseite-seo": {
     "seoTitle": "Erste Webseite erstellen & bei Google sichtbar werden",
-    "seoDescription": "Webseite live bringen und organisch ranken: Search Console verifizieren, Sitemap einreichen, On-Page-SEO setzen. Startklar in 1-2 Wochen.",
-    "lead": "Dieser Guide zeigt dir, wie du deine erste Webseite technisch sauber live bringst, in der Google Search Console verifizierst und mit On-Page-SEO startklar fürs organische Ranking machst.",
-    "urgency": "Jeder Tag ohne sichtbare Webseite ist ein Tag, an dem deine Wunschkunden bei der Konkurrenz landen - und SEO wirkt nicht sofort, sondern braucht Vorlauf, bis Google dich rankt. Wer ohne Search Console, Sitemap und saubere On-Page-Basis startet, verschenkt Monate an Sichtbarkeit, die später schwer aufzuholen sind. Je früher die Basis steht, desto früher kommt organischer Traffic. Mit GründerX gehst du von der Seite bis zur Indexierung jeden Schritt durch.",
+    "seoDescription": "Erste Webseite bauen und bei Google sichtbar werden: Baukasten oder KI-Tool, Impressum nach § 5 DDG, Cookie-Banner, Search Console, Sitemap, On-Page-SEO.",
+    "lead": "Dieser Guide zeigt dir, wie du deine erste Webseite mit Baukasten, Shopsystem oder KI-Werkzeug live bringst, die Pflichtseiten (Impressum, Datenschutz, Cookie-Banner, ggf. Barrierefreiheit) richtig anlegst, sie in der Google Search Console bestätigst und mit On-Page-SEO startklar machst.",
+    "urgency": "SEO braucht Vorlauf, deshalb lohnt es sich, Search Console, Sitemap und saubere Seitenstruktur gleich zum Start einzurichten. Dazu kommen Fehler, die Geld kosten: ein Hosting-Tarif, der kommerzielle Nutzung verbietet, ein lückenhaftes Impressum oder Tracking ohne Einwilligung, beides typische Abmahngründe. Der Guide geht vom Baukasten bis zur Indexierung jeden Schritt durch.",
     "outcomes": [
-      "Live-Webseite mit sauberer technischer Basis",
+      "Live-Webseite mit sauberer technischer Basis und vollständigen Pflichtseiten",
       "In der Google Search Console verifiziert",
       "Sitemap eingereicht und Indexierung angestoßen",
       "On-Page-SEO für deine Keywords gesetzt",
@@ -1098,14 +1098,14 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "seoTitle": "Eigene App erstellen 2026, App Store & Play Store Guide",
     "seoDescription": "Eigene App entwickeln und in Apple App Store + Google Play launchen: Tech-Stack, Developer-Accounts, Review bestehen, Monetarisierung & Steuern. Schritt für Schritt.",
     "lead": "Dieser Guide führt dich von der App-Idee bis zur Live-App in beiden Stores, Tech-Stack-Wahl, Entwicklung (auch ohne Programmierkenntnisse mit KI-Tools), Apple- und Google-Developer-Accounts, Review bestehen, Abo-Monetarisierung, DSGVO-Rechtstexte und die korrekte steuerliche Verbuchung der Store-Auszahlungen.",
-    "urgency": "2026 ist die beste Zeit aller Zeiten, eine eigene App zu launchen, mit KI-Tools und Cross-Platform-Frameworks baust du heute allein, wofür früher eine Agentur 30.000 € verlangt hat. Aber die Stores sind ein Minenfeld für Erstgründer: Googles 12-Tester-Pflicht blockiert deinen Launch um Wochen, wenn du sie zu spät entdeckst, Apples Review lehnt Template-Apps gnadenlos ab, und wer die Store-Auszahlungen falsch verbucht, zahlt doppelt Umsatzsteuer. Jeder dieser Fehler kostet Wochen oder Geld, dieser Guide räumt sie in der richtigen Reihenfolge ab, damit deine App beim ersten ernsthaften Anlauf live geht.",
+    "urgency": "Mit KI-Tools und Cross-Platform-Frameworks baust du heute vieles allein, wofür du früher eine Agentur gebraucht hättest. Aber die Stores sind ein Minenfeld für Erstgründer: Googles 12-Tester-Pflicht blockiert deinen Launch um Wochen, wenn du sie zu spät entdeckst, Apples Review lehnt Template-Apps gnadenlos ab, und wer die Store-Auszahlungen falsch verbucht, zahlt doppelt Umsatzsteuer. Jeder dieser Fehler kostet Wochen oder Geld, dieser Guide räumt sie in der richtigen Reihenfolge ab, damit deine App beim ersten ernsthaften Anlauf live geht.",
     "outcomes": [
       "Deine App live im Apple App Store und Google Play Store",
       "Developer-Accounts korrekt aufgesetzt (inkl. D-U-N-S, Trader-Status und Googles 12-Tester-Pflicht)",
       "Bestandener App-Review mit Vorab-Check gegen die häufigsten Ablehnungsgründe",
-      "Monetarisierung mit Abo/In-App-Käufen und 15 % statt 30 % Store-Provision",
+      "Monetarisierung mit Abo oder In-App-Käufen und den aktuellen Store-Gebühren für kleine Entwickler (Stand 12/2026)",
       "DSGVO-konforme Rechtstexte, Privacy-Labels und Data-Safety-Angaben",
-      "Store-Auszahlungen steuerlich korrekt verbucht (Reverse Charge, ZM, USt-IdNr.)"
+      "Store-Auszahlungen steuerlich korrekt verbucht (Reverse Charge, ZM, Sonderfall Kleinunternehmer)"
     ],
     "disclaimer": "Dieser Guide bietet strukturierte Orientierung und ersetzt keine Rechts- oder Steuerberatung, Store-Richtlinien, Gebühren und Review-Praxis von Apple und Google können sich jederzeit ändern."
   },

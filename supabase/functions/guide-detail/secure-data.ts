@@ -5122,37 +5122,75 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "email-marketing-stack": {
     "tool-wahl": {
       "checklist": [
-        "Aktuelle Kontakt-Anzahl + erwartetes Wachstum schätzen",
-        "Integration mit Shop-System prüfen (Shopify, WooCommerce, Amazon, Kaufland)",
-        "Pricing-Curve für deine Skalierung kalkulieren (Sweet-Spot bei deiner Größe)",
-        "Free-Trial mit Pilot-Flow testen (1-2 Wochen)",
-        "Entscheidung treffen, Migration später teuer"
+        "Kontakte heute und in 12 Monaten schätzen. Bei Klaviyo zählt die Zahl der aktiven Profile, bei MailerLite die Abonnenten, bei Brevo die Zahl der Mails",
+        "Integration mit deinem Shop prüfen (Shopify, WooCommerce, Shopware). Für Amazon oder Kaufland bekommst du keine Kundenmails für Werbung, dort hilft dir kein Mail-Tool",
+        "Preis für 500, 2.500 und 10.000 Kontakte im Preisrechner jedes Anbieters ablesen und mit Datum notieren",
+        "Gratis-Tarif oder Testphase mit einem echten Flow testen (1-2 Wochen), nicht nur mit einer Test-Kampagne",
+        "Entscheidung treffen und dabei bleiben: ein späterer Wechsel heißt, alle Flows, Vorlagen und Segmente neu zu bauen",
+        "Auftragsverarbeitungsvertrag (AVV, Art. 28 DSGVO) des Anbieters herunterladen und ablegen. Bei US-Anbietern prüfen, ob sie unter dem EU-US Data Privacy Framework zertifiziert sind",
+        "Gratis-Grenzen kennen (Stand 12/2026): Klaviyo 250 aktive Profile und 500 Mails im Monat, MailerLite 250 Abonnenten und 2.500 Mails, Brevo 300 Mails pro Tag"
       ],
       "externalLinks": [
         {
-          "label": "Klaviyo (E-Commerce-Standard)",
-          "url": "https://www.klaviyo.com"
+          "label": "Klaviyo Preise",
+          "url": "https://www.klaviyo.com/pricing"
         },
         {
-          "label": "MailerLite (günstig)",
-          "url": "https://www.mailerlite.com"
+          "label": "MailerLite Preise",
+          "url": "https://www.mailerlite.com/pricing"
         },
         {
-          "label": "Brevo (Sendinblue)",
-          "url": "https://www.brevo.com"
+          "label": "Brevo Preise",
+          "url": "https://www.brevo.com/de/preise/"
         },
         {
-          "label": "ActiveCampaign (Automation)",
-          "url": "https://www.activecampaign.com"
+          "label": "ActiveCampaign Preise",
+          "url": "https://www.activecampaign.com/pricing"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Klaviyo",
+          "url": "/anbieter/klaviyo"
+        },
+        {
+          "label": "GründerX-Anbieterseite: MailerLite",
+          "url": "/anbieter/mailerlite"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Brevo",
+          "url": "/anbieter/brevo"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Omnisend",
+          "url": "/anbieter/omnisend"
+        },
+        {
+          "label": "GründerX-Anbieterseite: rapidmail (Server in Deutschland)",
+          "url": "/anbieter/rapidmail"
+        },
+        {
+          "label": "GründerX-Anbieterseite: CleverReach",
+          "url": "/anbieter/cleverreach"
+        },
+        {
+          "label": "GründerX-Anbieterseite: KlickTipp",
+          "url": "/anbieter/klicktipp"
+        },
+        {
+          "label": "GründerX-Anbieterseite: ActiveCampaign",
+          "url": "/anbieter/activecampaign"
         }
       ],
       "extendedNotes": [
-        "Klaviyo: Best-in-Class für Shopify/Amazon-Integration. Pricing schnell teuer (35 €/Mon bis 1k, 60 €/Mon bis 2,5k, 200 €/Mon bis 10k Kontakte). Lohnt ab 5k+ Käufern.",
-        "MailerLite: 1k Kontakte gratis (Free-Plan), ab 9 €/Mon bis 1k. Sweet-Spot für Brands < 5k Käufer.",
-        "Brevo: 300 Emails/Tag gratis. SMS-Integration kommt mit. Gut für Multi-Channel.",
-        "ActiveCampaign: Premium-Automation (CRM-ähnlich), 15-159 €/Mon je nach Plan. Nur sinnvoll bei komplexen Customer-Journeys.",
-        "Migration zwischen Tools schmerzhaft (Templates + Flows neu bauen), Tool-Wahl gut überlegen."
-      ]
+        "Klaviyo (klaviyo.com/pricing, gelesen 07.12.2026): Gratis bis 250 aktive Profile und 500 Mails im Monat. Der E-Mail-Tarif beginnt bei 20 $ im Monat für 500 aktive Profile und 5.000 Mails. Klaviyo ist bei Shopify-Shops verbreitet, weil Bestell-, Produkt- und Surfdaten ohne Zusatzarbeit ankommen. Mit wachsender Liste steigt der Preis schnell, deshalb inaktive Profile regelmäßig aussortieren.",
+        "MailerLite (mailerlite.com/pricing, gelesen 07.12.2026): Der Gratis-Tarif gilt nur noch bis 250 Abonnenten und 2.500 Mails im Monat. Bezahlt geht es mit Comfort ab 11 € im Monat (500 Abonnenten, 9,90 € bei Jahreszahlung) los, Power kostet ab 19 €. Gut für Newsletter und einfache Automationen, schwächer bei Shop-Daten als Klaviyo.",
+        "Brevo (brevo.com/de/preise, gelesen 07.12.2026): Gratis mit bis zu 300 Mails pro Tag. Starter ab 9 $ im Monat mit 5.000 Mails, Automationen ohne Grenzen erst im Standard-Tarif ab 18 $. Die Preisseite zeigt je nach Standort US-Dollar, den Euro-Preis siehst du im Konto. SMS kaufst du dort als Guthaben dazu.",
+        "ActiveCampaign hat keinen Gratis-Tarif. Die Preise stehen nur im Rechner der Preisseite und hängen an der Kontaktzahl. Sinnvoll, wenn du Vertrieb und Mail verbinden willst (Lead-Scoring, Pipeline), für einen reinen Shop meist mehr als nötig.",
+        "Deutsche Anbieter mit Servern in Deutschland bzw. der EU: rapidmail (Essential ab 15 € netto im Monat für 500 Kontakte), CleverReach (Lite gratis bis 250 Empfänger, Basic ab 15 € netto), KlickTipp (Standard 30 € im Monat). Die Shop-Automationen sind schlichter als bei Klaviyo, dafür fällt die Frage nach Datentransfers in die USA weg. Preise laut den GründerX-Anbieterseiten, Stand 12/2026.",
+        "Omnisend ist die häufigste Klaviyo-Alternative für Shopify: gratis bis 250 Kontakte und 500 Mails, Standard ab 11,20 $ im Monat. Mailchimp gibt es auch noch (gratis bis 250 Kontakte), für Shops mit Warenkorb-Flows aber selten erste Wahl.",
+        "Selbst machen oder abgeben: Welcome-, Warenkorb- und Nachkauf-Flow baust du mit den Vorlagen der Tools in 2 bis 4 Arbeitstagen selbst. Wenn du eine Agentur oder einen Freelancer nimmst, achte auf diese Punkte im Angebot: Das Konto läuft auf deine Firma und du gibst nur Nutzerzugang; Vorlagen und Flows gehören nach Bezahlung dir; Anzahl der Flows, Mails pro Flow und Testumfang stehen schriftlich drin; der Umsatz wird pro Flow mit dem Zuordnungsfenster des Tools berichtet; Kündigung ist ohne lange Mindestlaufzeit möglich.",
+        "Ein späterer Wechsel ist aufwendig: Flows, Vorlagen, Segmente und Formulare musst du neu bauen. Kontakte darfst du mitnehmen, die Einwilligungsnachweise (Zeitpunkt, Formular, Bestätigung) musst du mitexportieren, sonst kannst du die Einwilligung nicht mehr belegen."
+      ],
+      "warning": "Wer Kontakte aus Amazon-, eBay- oder Kaufland-Bestellungen in ein Mail-Tool lädt, verstößt gegen die Marktplatz-Regeln und hat keine Einwilligung für Werbung. Bau die Liste über deinen eigenen Shop und deine eigenen Formulare auf."
     },
     "shop-integration": {
       "checklist": [
@@ -5161,55 +5199,78 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Web-Tracking-Pixel auf Webseite einbauen (für Browse-Abandonment-Flow)",
         "Custom-Properties pro Kunde definieren (LTV, Avg Order Value, Lieblings-Kategorie)",
         "Newsletter-Sign-Up-Form Shop-seitig integrieren (Footer + Pop-up)",
-        "DSGVO-Consent richtig: Double-Opt-In Pflicht in DACH"
+        "Einwilligung sauber einholen: Für Werbemails brauchst du eine ausdrückliche Einwilligung (§ 7 Abs. 2 Nr. 2 UWG), die du beweisen können musst (Art. 7 Abs. 1 DSGVO). Das übliche Mittel dafür ist Double-Opt-In",
+        "Tracking-Skript des Mail-Tools nur nach Zustimmung im Cookie-Banner laden: Es speichert Kennungen im Browser und fällt damit unter § 25 TDDDG",
+        "Prüfen, ob die Checkout-Abfrage zur Newsletter-Einwilligung ein eigenes, nicht vorangehaktes Kästchen ist"
       ],
       "externalLinks": [
         {
-          "label": "Klaviyo Shopify-Integration",
-          "url": "https://help.klaviyo.com/hc/en-us/articles/115005084787"
+          "label": "Klaviyo: Einstieg mit Shopify",
+          "url": "https://help.klaviyo.com/hc/en-us/articles/115005080407"
         },
         {
           "label": "MailerLite Shopify-App",
           "url": "https://www.mailerlite.com/integrations/shopify"
+        },
+        {
+          "label": "§ 7 UWG (Werbung per E-Mail)",
+          "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+        },
+        {
+          "label": "§ 25 TDDDG (Cookies und Tracking)",
+          "url": "https://www.gesetze-im-internet.de/ttdsg/__25.html"
         }
+      ],
+      "extendedNotes": [
+        "Warum das Tracking-Skript Zustimmung braucht: § 25 Abs. 1 TDDDG erlaubt das Speichern und Auslesen von Informationen im Browser nur mit Einwilligung, außer es ist für den vom Nutzer gewünschten Dienst unbedingt erforderlich (§ 25 Abs. 2 Nr. 2). Ein Skript für Browse- und Warenkorb-Erinnerungen ist das nicht. Folge: Wer im Banner ablehnt, löst keine Browse-Abandonment-Mail aus. Rechne das in deine Erwartungen ein.",
+        "Bei Shopify überträgt die Klaviyo-App Bestellungen, Kunden und Produkte selbst. Prüf nach dem ersten Import, ob die Einwilligungs-Felder richtig übernommen wurden: Kunden ohne Marketing-Zustimmung dürfen nicht in deiner Newsletter-Liste landen.",
+        "Bei WooCommerce und Shopware gibt es offizielle Plugins der meisten Anbieter. Teste nach der Installation einen Kauf mit einer eigenen Adresse und schau, ob Bestellung und Produkt im Profil erscheinen."
       ]
     },
     "welcome-flow-setup": {
       "checklist": [
         "Trigger definieren: Newsletter-Sign-Up via Pop-Up + Footer-Form",
-        "Double-Opt-In aktiv (DSGVO-Pflicht DACH)",
+        "Double-Opt-In aktiv: Die Bestätigungsmail ist dein Nachweis, dass die Einwilligung von der Person selbst kam (Art. 7 Abs. 1 DSGVO verlangt den Nachweis)",
         "Discount-Code-Generator: 1-time-Use pro Kunde (kein Sharing)",
         "Code-Format: WELCOME-XXXX (Tracking pro Quelle möglich)",
-        "Discount-Höhe: 10 % Standard (max 15 % bei Premium-Brands)",
-        "Code-Gültigkeit: 14 Tage (Urgency ohne Druck)",
-        "Sender-Email: hello@deinedomain.de (NICHT noreply@)",
-        "Sender-Name: Brand + Founder-Vorname (z.B. 'Sarah von Brand X')"
+        "Rabatthöhe nach Marge festlegen: 10 % ist verbreitet, rechne vorher aus, ob der Erstkauf mit Rabatt noch Gewinn bringt",
+        "Code-Gültigkeit 14 Tage, das Ablaufdatum steht ehrlich in der Mail",
+        "Absender-Adresse: hello@deinedomain.de oder ähnlich, kein noreply@ (Antworten sollen ankommen)",
+        "Absender-Name: Marke oder Marke + Vorname, wenn du selbst schreibst (z. B. 'Sarah von Brand X')",
+        "Anmeldeformular mit Pflichtangaben: wofür du mailst, wie oft ungefähr, dass Abmelden jederzeit geht, Link zur Datenschutzerklärung",
+        "Einwilligung protokollieren: Zeitpunkt der Anmeldung, Formular, Zeitpunkt der Bestätigung. Die Tools speichern das, prüf es an einem Testkontakt"
+      ],
+      "extendedNotes": [
+        "Double-Opt-In steht so nicht im Gesetz. Gesetzlich gilt: Werbung per E-Mail nur mit vorheriger ausdrücklicher Einwilligung (§ 7 Abs. 2 Nr. 2 UWG), und du musst die Einwilligung nachweisen können (Art. 7 Abs. 1 DSGVO). Ohne Bestätigungsmail kann jeder fremde Adressen eintragen, und du kannst nicht belegen, dass der Inhaber zugestimmt hat. Deshalb ist Double-Opt-In in Deutschland Standard.",
+        "Die Bestätigungsmail selbst darf keine Werbung enthalten, nur die Bitte um Bestätigung. Den Rabattcode schickst du erst nach dem Klick.",
+        "Ein Rabatt für die Anmeldung ist üblich. Schreib im Formular klar, dass es um Werbung geht und der Code mit der Anmeldung kommt."
       ]
     },
     "welcome-flow-email1": {
       "checklist": [
-        "Subject: 'Willkommen, hier ist dein 10 % Code' (Open-Rate-Hebel)",
-        "Pre-Header-Text: USP + Urgency (z.B. 'Code gilt nur 14 Tage')",
+        "Betreff: konkret und ehrlich, z. B. 'Willkommen, hier ist dein 10-%-Code'",
+        "Vorschautext (Pre-Header): ergänzt den Betreff, z. B. 'Gilt 14 Tage für deine erste Bestellung'",
         "Hero-Bild: Brand-Hauptbild oder Lifestyle-Shot",
         "Headline: 'Willkommen bei [Brand]!'",
         "Discount-Code prominent (Box + Copy-Button)",
         "3 Bestseller mit Bildern + 'Shop now'-Buttons",
         "Brand-Story-Teaser (2-3 Sätze, Link zu Story-Page)",
-        "Mobile-Test (60-70 % Öffnungen mobil)",
-        "DSGVO-Footer: Abmelde-Link + Impressum + Datenschutz"
+        "Auf dem Handy testen: Die meisten Mails werden dort geöffnet, prüf Schriftgröße, Button und Bildgröße",
+        "Fußzeile: Abmeldelink, Impressumsangaben bzw. Link zum Impressum (§ 5 DDG), Link zur Datenschutzerklärung"
       ],
-      "description": "Email 1 ist 60-80 % der Welcome-Flow-Sales. Hier am meisten Zeit investieren. Trigger: sofort nach Sign-Up."
+      "description": "Mail 1 geht sofort nach der Bestätigung raus und wird meist am häufigsten geöffnet, weil die Anmeldung gerade erst passiert ist. Hier steckst du die meiste Zeit rein: Code, drei Bestseller, kurzer Satz, wer hinter der Marke steht."
     },
     "welcome-flow-email2-4": {
       "checklist": [
         "Email 2 (+1 Tag): Subject 'Diese Produkte lieben unsere Kunden'",
-        "Email 2 Content: Top-3-Bestseller + Customer-Reviews (mit Sternen)",
+        "Mail 2 Inhalt: Top-3-Bestseller + echte Kundenbewertungen mit Sternen. Wenn du Bewertungen zeigst, sag, ob und wie du prüfst, dass sie von echten Käufern stammen (§ 5b Abs. 3 UWG)",
         "Email 3 (+3 Tage): Subject '[Founder]: Wie wir [Brand] gestartet haben'",
-        "Email 3 Content: Founder-Story (warum + wie + wohin), Trust-Hebel",
-        "Email 4 (+5 Tage): Subject 'Letzte Erinnerung, dein Code läuft bald ab'",
+        "Email 3 Content: Founder-Story (warum + wie + wohin), damit Leser wissen, wer hinter der Marke steht",
+        "Mail 4 (+5 Tage): Betreff 'Dein Code läuft in X Tagen ab', nur wenn das Ablaufdatum wirklich so gesetzt ist",
         "Email 4 Content: Discount-Reminder + Top-Produkte + 7 Tage Restzeit",
         "Jede Email: 1 klare CTA (nicht 5 verschiedene)",
-        "Jede Email: DSGVO-Footer + Mobile-First"
+        "Jede Email: DSGVO-Footer + Mobile-First",
+        "Keine erfundenen Bewertungen, keine gekauften Sterne: Gefälschte Verbraucherbewertungen sind nach dem UWG unzulässig und abmahnfähig"
       ],
       "description": "Email 2-4 trainieren Brand-Vertrauen. Bestseller + Founder-Story + Discount-Reminder."
     },
@@ -5229,7 +5290,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     "welcome-flow-test": {
       "checklist": [
         "Test-Sign-Up via Pop-Up auf eigener Webseite",
-        "Email 1 in Inbox prüfen (NICHT Spam), Mail-Tester-Score > 8/10",
+        "Mail 1 im Posteingang prüfen (nicht im Spam). Mail-Tester-Ergebnis ansehen und jede gemeldete Schwäche beheben (SPF, DKIM, DMARC, kaputte Links)",
         "Discount-Code testen: funktioniert beim Checkout?",
         "Email-Rendering in Gmail + Outlook + Apple Mail prüfen",
         "Mobile-Rendering testen (Gmail-App, Apple Mail)",
@@ -5240,15 +5301,19 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Mail-Tester (Spam-Score)",
+          "label": "Mail-Tester (Spam-Check)",
           "url": "https://www.mail-tester.com"
         },
         {
-          "label": "Litmus / Email on Acid (Rendering)",
+          "label": "Litmus (Darstellung in Mailprogrammen)",
           "url": "https://www.litmus.com"
+        },
+        {
+          "label": "Google Postmaster Tools",
+          "url": "https://postmaster.google.com"
         }
       ],
-      "warning": "Spam-Score < 8/10 = 30-50 % der Emails landen im Spam. VOR Go-Live optimieren, danach Sender-Reputation schwer zu reparieren.",
+      "warning": "Teste vor dem Start, nicht danach. Wenn viele Empfänger deine ersten Mails als Spam markieren, sinkt die Zustellung für alle folgenden Mails, und das wieder aufzubauen dauert Wochen.",
       "description": "Vor Aktivierung: kompletter Flow durchspielen + Email-Rendering testen."
     },
     "cart-recovery": {
@@ -5259,147 +5324,194 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Email 3 (3 Tage): Last-Chance + Discount läuft aus + Social-Proof (Reviews)",
         "Cart-Inhalt dynamisch in jeder Email (Produkt-Bild + Preis + Direkt-Zur-Kasse-Link)",
         "Mobile-optimierte Pre-Filled-Cart-Links",
-        "DSGVO-Konform: nur an opted-in Newsletter-Kontakte (oder Käufer mit aktivem Account)",
-        "A/B-Test Discount-Höhe: 5 % vs. 10 % vs. 15 % (Marge-Test)"
+        "Rechtlich sauber: Warenkorb-Mails sind Werbung. Schick sie nur an Kontakte mit Werbe-Einwilligung, die Ausnahme für Bestandskunden (§ 7 Abs. 3 UWG) greift bei jemandem, der noch nie gekauft hat, nicht",
+        "A/B-Test Discount-Höhe: 5 % vs. 10 % vs. 15 % (Marge-Test)",
+        "Warenkorb-Erinnerung in der Kasse ankündigen (z. B. bei der Newsletter-Checkbox: 'inkl. Erinnerung an deinen Warenkorb')",
+        "Wirkung messen: Umsatz pro Empfänger und Kaufquote je Mail im Flow-Report, nicht nur Öffnungsraten"
       ],
       "extendedNotes": [
-        "Cart-Recovery-ROI ist immer hoch: typisch 8-15 % der Abbrecher kaufen doch noch. Bei 1.000 Cart-Abbrüchen/Mon × 50 € AOV × 12 % Recovery = 6.000 €/Mon zusätzlich.",
-        "Send-Time-Optimization: TUE-DON nachmittags 14-17h beste Open-Rates für DACH."
+        "Rechnen statt glauben: Nimm deine Zahl der Warenkorb-Abbrüche mit bekannter Mailadresse und Einwilligung, multipliziere mit der Kaufquote aus dem Flow-Report und dem Ø-Bestellwert. Das ist der echte Wert des Flows. Branchenwerte aus Blogs passen selten zu deinem Shop.",
+        "Warum nicht an alle Abbrecher: Die Ausnahme in § 7 Abs. 3 UWG gilt nur, wenn du die Adresse im Zusammenhang mit einem Verkauf bekommen hast. Bei einem abgebrochenen Kauf ist das umstritten. Sicher bist du nur mit Einwilligung, Anwälte bewerten den Rest unterschiedlich. Das ist ein Spielraum, kein Freifahrtschein.",
+        "Rabatt nicht schon in Mail 1 geben: Wer merkt, dass Abbrechen einen Code bringt, bricht beim nächsten Mal absichtlich ab."
       ],
-      "description": "Warenkorb-Abbruch ist der größte Sales-Hebel. 3-Email-Flow nach Cart-Abandonment recoverte 8-15 % typisch."
+      "description": "Warenkorb-Abbrüche sind meist die größte Lücke im Shop. Drei Mails nach dem Abbruch holen einen Teil davon zurück, wie viel, zeigt dir nach vier Wochen der Flow-Report."
     },
     "post-purchase": {
       "checklist": [
         "Email 1 (sofort): Bestellung-Bestätigung + What-Next",
         "Email 2 (Versand): Tracking-Link + Vorfreude erzeugen (Anwendungs-Tipps)",
         "Email 3 (Lieferung): Anwendungs-Anleitung + Best-Practices",
-        "Email 4 (+7 Tage): Review-Anfrage (5-Sterne-Bitte) + Trust-Pilot-Link",
+        "Mail 4 (+7 Tage nach Zustellung): Bitte um eine Bewertung. Neutral formulieren, nicht um fünf Sterne bitten, und nur, wenn die Voraussetzungen von § 7 Abs. 3 UWG erfüllt sind oder eine Einwilligung vorliegt",
         "Email 5 (+14 Tage): Cross-Sell + Empfehlung passender Produkte",
         "Email 6 (+30 Tage): Re-Order-Reminder (bei Verbrauchsprodukten)",
-        "Refer-A-Friend-Programm Email mit Trackable-Link (typisch 30-60 Tage nach Kauf)"
+        "Refer-A-Friend-Programm Email mit Trackable-Link (typisch 30-60 Tage nach Kauf)",
+        "Bestandskunden-Ausnahme richtig nutzen (§ 7 Abs. 3 UWG): Werbung nur für eigene ähnliche Produkte, Kunde hat nicht widersprochen, Hinweis auf das Widerspruchsrecht schon beim Erfassen der Adresse im Checkout und in jeder Mail"
       ],
-      "description": "Nach Kauf: Bestätigung, Shipping-Update, Anwendung-Tipps, Review-Anfrage, Cross-Sell. Hebt LTV deutlich."
+      "description": "Nach Kauf: Bestätigung, Shipping-Update, Anwendung-Tipps, Review-Anfrage, Cross-Sell. Hebt LTV deutlich.",
+      "externalLinks": [
+        {
+          "label": "§ 7 UWG (Bestandskunden-Ausnahme in Abs. 3)",
+          "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+        },
+        {
+          "label": "§ 5b UWG (Angaben zu Bewertungen)",
+          "url": "https://www.gesetze-im-internet.de/uwg_2004/__5b.html"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Judge.me (Bewertungen für Shopify)",
+          "url": "/anbieter/judge-me"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Trustpilot",
+          "url": "/anbieter/trustpilot"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Okendo",
+          "url": "/anbieter/okendo"
+        }
+      ],
+      "extendedNotes": [
+        "Bestellbestätigung und Versandmail sind keine Werbung und brauchen keine Einwilligung. Sobald du dort Produktempfehlungen oder eine Bewertungsbitte einbaust, wird die Mail zur Werbung.",
+        "Der Bundesgerichtshof hat eine Zufriedenheitsabfrage in einer Rechnungsmail als Werbung eingestuft (BGH, Urteil vom 10.07.2018, VI ZR 225/17). Folge: Bewertungsbitten nur an Kunden mit Einwilligung oder unter den Bedingungen des § 7 Abs. 3 UWG, also mit Widerspruchshinweis schon beim Kauf.",
+        "Bewertungs-Tools (Stand 12/2026 laut GründerX-Anbieterseiten): Judge.me hat einen Gratis-Tarif, Awesome kostet 15 $ im Monat. Okendo ist bis 50 Bestellungen im Monat gratis. Trustpilot gratis mit 50 Einladungen im Monat, Plus ab 189 € im Monat bei Jahreszahlung.",
+        "Wenn du Bewertungen im Shop oder in Mails zeigst, musst du angeben, ob und wie du sicherstellst, dass sie von Käufern stammen (§ 5b Abs. 3 UWG). Ein Satz unter den Bewertungen reicht, z. B. 'Bewerten können nur Kunden mit Bestellung, wir prüfen das über die Bestellnummer'."
+      ]
     },
     "winback": {
       "checklist": [
-        "Trigger: 60 Tage seit letztem Kauf, kein Re-Engagement",
+        "Auslöser: 60 bis 90 Tage seit dem letzten Kauf, je nach Kaufrhythmus deiner Produkte (Verbrauchsware früher, Langlebiges später)",
         "Email 1: 'Wir vermissen dich' + 15 % Discount + Top-Empfehlung",
         "Email 2 (+7 Tage): Neue Produkte seit letztem Besuch + Customer-Reviews",
         "Email 3 (+14 Tage): Last-Chance Discount + Sentiment-Frage (Was war nicht gut?)",
-        "Inaktiv-Liste: nach 6 Monaten ohne Engagement → Suppression-List (Senderate schützen)",
-        "Re-Permission-Campaign jährlich: explizite Re-Bestätigung Newsletter-Abo (DSGVO-Hygiene)"
+        "Nach 6 Monaten ohne Öffnung oder Klick: Kontakt auf eine Sperrliste (Suppression) setzen, das schützt deine Zustellung",
+        "Einmal im Jahr inaktive Kontakte fragen, ob sie weiter Mails wollen, und wer nicht antwortet, wird gelöscht oder gesperrt",
+        "Bei Käufern ohne Newsletter-Einwilligung: nur ähnliche eigene Produkte bewerben und in jeder Mail auf das Widerspruchsrecht hinweisen (§ 7 Abs. 3 UWG)"
       ],
-      "description": "Käufer die 60-90 Tage nicht mehr gekauft haben: gezielte Reaktivierung mit Discount + Curated-Empfehlung."
+      "description": "Käufer die 60-90 Tage nicht mehr gekauft haben: gezielte Reaktivierung mit Discount + Curated-Empfehlung.",
+      "extendedNotes": [
+        "Apple Mail lädt Bilder vorab und zählt dadurch Öffnungen, die keine waren. Bewerte Inaktivität deshalb über Klicks und Käufe, nicht nur über Öffnungen.",
+        "Bei Klaviyo zahlst du nach aktiven Profilen. Wer Inaktive sperrt oder löscht, senkt also direkt die Rechnung."
+      ]
     },
     "deliverability": {
       "checklist": [
-        "DKIM (DomainKeys Identified Mail) konfigurieren, Pflicht für Gmail/Outlook seit 2024",
+        "DKIM einrichten: Gmail verlangt es seit 01.02.2024 von allen, die mehr als 5.000 Mails am Tag an Gmail-Adressen schicken, Outlook seit 05.05.2025 ebenso. Richte es trotzdem von Anfang an ein",
         "SPF (Sender Policy Framework) DNS-Eintrag",
-        "DMARC-Policy mit p=none (Monitoring) → später p=reject",
+        "DMARC-Eintrag mit mindestens p=none veröffentlichen (Gmail- und Outlook-Pflicht für Massenversender), Berichte auswerten und später auf quarantine oder reject verschärfen",
         "Eigene Sender-Domain (newsletter@deinedomain.de statt notifications@klaviyo.com)",
-        "AVV mit Email-Provider (Klaviyo DPA / MailerLite DPA)",
-        "Double-Opt-In aktiv (DSGVO-Pflicht in DACH)",
+        "AVV (Auftragsverarbeitungsvertrag, Art. 28 DSGVO) mit dem Mail-Anbieter abschließen bzw. akzeptieren und ablegen",
+        "Double-Opt-In aktiv, damit du jede Einwilligung nachweisen kannst",
         "Abmelde-Link in JEDER Mail",
-        "Datenschutz-Erklärung-Update um Email-Marketing-Section",
-        "Spam-Wort-Avoidance (KEINE 'GRATIS!!!', 'JETZT KAUFEN', etc.)",
+        "Datenschutzerklärung um den Newsletter ergänzen: Anbieter, Zweck, Öffnungs- und Klickmessung, Abmeldung",
+        "Betreff ohne Großbuchstaben-Serien und Ausrufezeichen-Ketten, Text und Bild ausgewogen, keine reinen Bildmails",
         "Engagement-Hygiene: Inaktive nach 6 Monaten suppressen",
-        "Gmail Bulk-Sender-Anforderungen (1-Klick-Unsubscribe + 0,3 % Spam-Komplain-Rate)"
+        "Gmail-Anforderungen für Massenversender: Abmeldung mit einem Klick (List-Unsubscribe-Header) und Spamrate in den Postmaster Tools unter 0,3 %, Google rät zu dauerhaft unter 0,1 %"
       ],
       "externalLinks": [
+        {
+          "label": "Google: Richtlinien für E-Mail-Absender",
+          "url": "https://support.google.com/a/answer/81126?hl=de"
+        },
+        {
+          "label": "Microsoft: Anforderungen an Massenversender (Outlook)",
+          "url": "https://techcommunity.microsoft.com/blog/microsoftdefenderforoffice365blog/strengthening-email-ecosystem-outlook%E2%80%99s-new-requirements-for-high%E2%80%90volume-senders/4399730"
+        },
+        {
+          "label": "Google Postmaster Tools",
+          "url": "https://postmaster.google.com"
+        },
         {
           "label": "Mail Tester (Spam-Check)",
           "url": "https://www.mail-tester.com"
         },
         {
-          "label": "MX Toolbox",
+          "label": "MX Toolbox (DNS-Check)",
           "url": "https://mxtoolbox.com"
         }
       ],
-      "warning": "Bei Spam-Komplain-Rate > 0,3 % (Gmail) oder > 0,1 % (Outlook): Sender-Reputation kollabiert → Mails landen automatisch im Spam.",
-      "description": "Email-Versand-Reputation, Spam-Vermeidung, DSGVO-konforme Datenverarbeitung. Wenn ignoriert: Mails landen im Spam, Bußgelder, Account-Sperre."
+      "warning": "Gmail nennt eine Spamrate von 0,3 % in den Postmaster Tools als Grenze, die du nicht erreichen solltest, und empfiehlt, dauerhaft unter 0,1 % zu bleiben. Outlook schiebt Massenmails ohne SPF, DKIM und DMARC seit 05.05.2025 in den Junk-Ordner und hat angekündigt, sie später ganz abzulehnen.",
+      "description": "Email-Versand-Reputation, Spam-Vermeidung, DSGVO-konforme Datenverarbeitung. Wenn ignoriert: Mails landen im Spam, Bußgelder, Account-Sperre.",
+      "extendedNotes": [
+        "Gmail (support.google.com/a/answer/81126): Wer mehr als 5.000 Mails am Tag an Gmail-Konten schickt, braucht seit 01.02.2024 SPF, DKIM, DMARC (Richtlinie darf 'none' sein), gültige DNS-Einträge, TLS, die Abmeldung mit einem Klick und eine Spamrate unter 0,3 %.",
+        "Outlook (Microsoft, April 2025): Für Domains mit mehr als 5.000 Mails am Tag müssen SPF und DKIM bestehen und DMARC mindestens p=none haben. Nach dem 05.05.2025 landen Mails, die das nicht erfüllen, im Junk-Ordner.",
+        "Auch unter 5.000 Mails am Tag lohnt sich das: Die Grenze zählt pro Tag an Gmail- bzw. Outlook-Adressen, und eine Kampagne an die ganze Liste reißt sie schnell.",
+        "Eine eigene Absenderdomain (z. B. news.deinedomain.de) trennt den Ruf deiner Werbemails von deinen normalen Geschäftsmails. Die meisten Tools führen dich durch die DNS-Einträge."
+      ]
     },
     "sms-list-building": {
       "checklist": [
-        "**SMS-Marketing-Stack**: Klaviyo SMS (integriert, 0,02 €/SMS DE), Postscript (US/EU-Spezialist, 25-200 $/Mon), Attentive (Enterprise, 500+ $/Mon), MessageBird (DACH-Provider für direktes API-Integration)",
-        "**SMS Use-Cases**: Cart-Recovery (CR 25-35 %, 5-10x höher als Email), Launch-Announcements, VIP-Early-Access, Browse-Abandonment-Backup",
-        "**SMS-Compliance DACH**: explizites Opt-In Pflicht (separate Klausel), TCG/UWG-konform, Abmelde-Möglichkeit per 'STOP'-SMS, max 2-4 SMS/Mon (sonst Spam-Wahrnehmung)",
-        "**Push-Notifications**: OneSignal (kostenlos bis 10k Subs), eingebaut bei Shopify Shop App. Niedrig-Cost-Reaktivierung",
-        "**List-Building Pop-Up-Stack**: Klaviyo Form Builder (eingebaut, kostenlos), Privy (mid-market), Justuno (premium), Sumo (gratis bis basic)",
-        "**Pop-Up-Strategie**: Exit-Intent-Pop-Up mit 10 % Discount-Code → Email-Capture-Rate 3-8 %. Welcome-Pop-Up nach 5 sek + Mobile-Pop-Up-Variante (anders als Desktop)",
-        "**Lead-Magnet-Ideen**: '10 % Discount auf Erst-Order', 'Quiz: Welches Produkt passt zu dir?', 'Free Style-Guide PDF', 'Early-Access zu Sale'",
-        "**Quiz-Funnel-Tools**: Octane AI (Personalization-Quiz mit Klaviyo-Sync, 50-300 $/Mon), Tolstoy (Video-Quiz, 50-200 $/Mon), Typeform (general purpose, 25-90 $/Mon)",
-        "**Quiz-ROI**: Skincare/Beauty-Quiz Lead-Conversion 30-50 %, Customer-Avg-Order +15-25 % (mehr Personalisierung). Sweet-Spot für DTC-Brands mit > 5 SKUs",
-        "**Customer-Segmentation für Personalization**: VIP-Tier (Top 10 % LTV), Frequent-Buyer (3+ Orders), Lapsed (60+ Tage inaktiv), Browse-Only (kein Order trotz Engagement). Verschiedene Flow-Strategien je Segment",
-        "**RFM-Analyse** (Recency / Frequency / Monetary): Klaviyo eingebaut, segmentiert Customers automatisch in 11 Lifecycle-Stages. Pflicht-Setup ab 1.000+ Käufern",
-        "**Browse-Abandonment-Flow** (zusätzlich zu Cart-Abandonment): Trigger bei Produkt-Page-Visit ohne Cart-Add → Email-Reminder 1-3h später mit Produkt + Reviews. Recovery 5-12 %",
-        "**A/B-Testing-Routine**: monatlich 2-3 Email-Subject-Lines testen, Welcome-Flow-Variant-Testing, Send-Time-Optimization, Discount-Höhe-Tests. Standard A/B-Tools in Klaviyo eingebaut",
-        "**Co-Reg / Lead-Generation-Quellen**: Sweepstakes mit Brand-Partner, Influencer-zu-Email-List, Quiz-Funnels, Content-Hub mit Email-Gating. DSGVO-konformes Opt-In Pflicht",
-        "**Newsletter-Cadence**: 1-2x/Woche optimal für DTC. Daily ist Spam-Wahrnehmung, Monthly verliert Engagement. Festes Send-Time (z.B. Donnerstag 14h)",
-        "**Email-Templates DSGVO-Footer**: Impressum-Link + Abmelde-Link + Datenschutz-Link in JEDER Mail Pflicht. Standard-Templates in allen Tools"
+        "SMS-Anbieter: Klaviyo SMS (im Klaviyo-Konto), Brevo (SMS-Guthaben zum E-Mail-Tarif), Bird (früher MessageBird) für eigene Anbindungen per Schnittstelle, Postscript und Attentive für Shopify-Shops. Vorher prüfen, ob Versand an deutsche Nummern unterstützt wird und was eine SMS nach Deutschland kostet",
+        "Einsatz von SMS: Warenkorb-Erinnerung, Versandinfo, Produktstart, Vorabzugang für Stammkunden. Wenige SMS im Monat, sonst melden sich die Leute ab",
+        "SMS-Recht in Deutschland: SMS zählt als elektronische Post. Werbung nur mit vorheriger ausdrücklicher Einwilligung (§ 7 Abs. 2 Nr. 2 UWG), getrennt von der E-Mail-Einwilligung abfragen, Abmeldung per 'STOP' anbieten und protokollieren",
+        "Push-Nachrichten: OneSignal oder die Push-Funktion der Shopify-Shop-App. Auch hier nur mit Zustimmung des Nutzers im Browser oder in der App",
+        "Pop-up-Tools: Klaviyo-Formulare (im Tool enthalten), Privy, Justuno, Sumo. Für den Start reicht das Formular deines Mail-Tools",
+        "Pop-up-Einstellung: nicht sofort beim Laden, sondern nach einigen Sekunden oder beim Verlassen der Seite, auf dem Handy eine eigene, kleinere Variante. Google rät in der Search-Central-Doku von Overlays ab, die den Inhalt verdecken, weil sie der Suchleistung schaden können",
+        "Anreize für die Anmeldung: Rabatt auf die erste Bestellung, Produkt-Quiz, kostenloser Ratgeber als PDF, früher Zugang zum Sale",
+        "Quiz-Tools: Octane AI und Tolstoy (Shopify-Apps mit Klaviyo-Anbindung), Typeform als allgemeines Formular-Tool. Lohnt sich ab mehreren Produkten, bei denen Kunden Beratung brauchen",
+        "Quiz-Ergebnis als Eigenschaft im Profil speichern und die Folgemails danach ausrichten",
+        "Segmente anlegen: Top-Kunden nach Umsatz, Mehrfachkäufer (3+ Bestellungen), Abgewanderte (60+ Tage ohne Kauf), Interessenten ohne Kauf. Jedes Segment bekommt andere Mails",
+        "RFM-Analyse (Recency, Frequency, Monetary = wann zuletzt, wie oft, wie viel gekauft): bei Klaviyo eingebaut, sinnvoll ab einigen hundert Käufern",
+        "Browse-Abandonment-Flow (Produkt angesehen, nicht in den Warenkorb gelegt): Erinnerung 1 bis 3 Stunden später mit Produkt und Bewertungen. Funktioniert nur bei Kontakten, die getrackt werden dürfen",
+        "Testroutine: jeden Monat zwei bis drei Betreffzeilen gegeneinander testen, dazu Versandzeit und Rabatthöhe. Erst entscheiden, wenn genug Empfänger im Test waren",
+        "Listenaufbau über Gewinnspiele, Partner oder Influencer nur mit eigener, klarer Einwilligung für deinen Newsletter. Gekaufte oder gemietete Adressen sind tabu",
+        "Newsletter-Rhythmus: ein- bis zweimal pro Woche ist bei Shops üblich, fester Tag, feste Uhrzeit. Öfter nur, wenn die Abmelde- und Spamraten stabil bleiben",
+        "Fußzeile jeder Werbemail: Abmeldelink, Impressumsangaben (§ 5 DDG) oder Link dazu, Datenschutz-Link"
       ],
       "externalLinks": [
         {
-          "label": "Klaviyo SMS (integriert in Klaviyo)",
+          "label": "Klaviyo SMS",
           "url": "https://www.klaviyo.com/sms-marketing"
         },
         {
-          "label": "Postscript (US/EU SMS-Spezialist)",
+          "label": "Bird (früher MessageBird)",
+          "url": "https://bird.com"
+        },
+        {
+          "label": "Postscript (SMS für Shopify)",
           "url": "https://postscript.io"
         },
         {
-          "label": "Attentive (Premium-SMS)",
+          "label": "Attentive (SMS)",
           "url": "https://www.attentive.com"
         },
         {
-          "label": "MessageBird (DACH-SMS-Provider)",
-          "url": "https://messagebird.com"
-        },
-        {
-          "label": "OneSignal (Push-Notifications)",
+          "label": "OneSignal (Push)",
           "url": "https://onesignal.com"
         },
         {
-          "label": "Privy (Pop-Up + Email)",
+          "label": "Privy (Pop-ups)",
           "url": "https://www.privy.com"
         },
         {
-          "label": "Justuno (Pop-Up-Spezialist)",
+          "label": "Justuno (Pop-ups)",
           "url": "https://www.justuno.com"
         },
         {
-          "label": "Sumo (Pop-Up + Lead-Capture)",
-          "url": "https://sumo.com"
-        },
-        {
-          "label": "Octane AI (Quiz-Funnel + Personalization)",
+          "label": "Octane AI (Produkt-Quiz)",
           "url": "https://www.octaneai.com"
         },
         {
-          "label": "Tolstoy (Video-Quiz)",
+          "label": "Tolstoy (Video und Quiz)",
           "url": "https://www.gotolstoy.com"
         },
         {
-          "label": "Typeform (Quiz/Survey)",
+          "label": "Typeform",
           "url": "https://www.typeform.com"
         },
         {
-          "label": "Klaviyo Form Builder (eingebaut)",
-          "url": "https://www.klaviyo.com"
-        },
-        {
-          "label": "Mail Tester (Spam-Score)",
-          "url": "https://www.mail-tester.com"
+          "label": "§ 7 UWG",
+          "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
         }
       ],
-      "warning": "SMS-Compliance DACH ist STRENGER als US: explizites Opt-In + UWG-konform + max 2-4 SMS/Mon. Verstoß = Abmahnung 1-5k € + Provider-Sperre.",
+      "warning": "Werbe-SMS ohne ausdrückliche Einwilligung sind in Deutschland unzulässig (§ 7 Abs. 2 Nr. 2 UWG). Mitbewerber und Verbände mahnen das ab. Frag SMS getrennt von der E-Mail ab und speichere, wann und wo jemand zugestimmt hat.",
       "extendedNotes": [
-        "**SMS-ROI**: SMS-Cart-Recovery konvertiert 25-35 % vs. Email 8-15 %. Bei 100 Cart-Abandonments × 50 € AOV × 30 % Recovery × 0,02 € SMS-Kosten = 1.500 € Sales × 2 € SMS = 1.498 € Profit. Pure-Hebel.",
-        "**Pop-Up-Best-Practice**: Welcome-Pop-Up mit 10-15 % Discount führt zu 3-5x höherer Email-Capture-Rate vs. statisches Footer-Form. Exit-Intent zusätzlich +1-2 % capture.",
-        "**Quiz-Funnel-Math**: 1.000 Quiz-Starts × 60 % Completion × 40 % Email-Submit × 25 % Conversion = 60 Sales aus 1.000 Quiz-Starts. Lead-Cost typisch 0,50-2 € via Meta-Ads zur Quiz-Page.",
-        "**Segmentation-ROI**: VIP-Segment (Top 10 % LTV) hat oft 3-5x höhere Open-Rate + 2-4x Conversion. Pflicht-Setup für E-Commerce > 5k Käufern.",
-        "**RFM-Praxis**: 'Lapsed High-Value' Segment (war früher VIP, jetzt 90+ Tage inaktiv) hat höchste Win-Back-Conversion via Personal-Approach + 20 % Discount."
+        "Bei SMS zahlst du pro Nachricht, und die Preise für deutsche Nummern unterscheiden sich je Anbieter stark. Hol dir vor dem Start den Preis pro SMS nach Deutschland aus dem Konto oder der Preisliste und rechne mit deinem Ø-Bestellwert, ab wie vielen zusätzlichen Käufen sich eine Warenkorb-SMS lohnt.",
+        "Ein Pop-up mit Rabatt sammelt in der Regel deutlich mehr Adressen als ein Formular im Footer. Miss es bei dir: Anmeldungen pro 100 Besucher vor und nach dem Pop-up.",
+        "Quiz-Rechnung: Quiz-Starts × Abschlussquote × Anteil mit Mailadresse × Kaufquote. Setz deine eigenen Zahlen nach zwei Wochen ein, statt Werten aus Fallstudien der Tool-Anbieter zu glauben.",
+        "Top-Kunden-Segmente haben fast immer bessere Öffnungs- und Kaufquoten als die Gesamtliste. Schick ihnen Neuheiten zuerst, nicht zwingend Rabatte.",
+        "Früher gute Kunden, die seit 90+ Tagen nichts gekauft haben, sind das wertvollste Segment für eine persönliche Rückgewinnungsmail, oft ohne großen Rabatt."
       ],
-      "description": "Email-Stack-Erweiterung: SMS für High-Conversion-Touchpoints (Cart-Recovery, Launch, Abandoned-Browse), Lead-Magnet-Strategien, Quiz-Funnels, Pop-Up-Stack, Customer-Segmentation für Personalization, A/B-Testing für Optimization."
+      "description": "Erweiterung des Mail-Stacks: SMS für wenige, wichtige Momente, Pop-ups und Quiz für mehr Anmeldungen, Segmente für passendere Mails und eine feste Testroutine."
     }
   },
   "buchhaltung-setup": {
@@ -6272,7 +6384,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "performance-marketing-stack": {
     "ad-accounts": {
       "checklist": [
-        "Meta Business Manager Account erstellen mit Firmen-Email",
+        "Meta: Business-Portfolio (früher Business Manager) mit Firmen-Mailadresse in der Meta Business Suite anlegen",
         "Pixel + Conversions API Endpoints konfigurieren (siehe nächster Step)",
         "Werbekonto unter Business Manager + Zahlungsmethode",
         "Domain-Verifizierung (Meta-Pixel benötigt)",
@@ -6281,11 +6393,12 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Google Ads + GA4-Property + Search Console verlinken",
         "Pflicht: Zugriff via Business-Manager statt persönliches Profil, sonst Account-Sperre bei Personal-Profil-Issues",
         "Backup-Admin: 2 Founders mit Business-Manager-Admin-Rechten",
-        "2FA aktivieren (Pflicht ab 2024 für Business-Accounts)"
+        "Zwei-Faktor-Anmeldung bei allen Plattformen aktivieren und für alle Admins verlangen",
+        "Rechnungsdaten mit USt-IdNr. hinterlegen: Meta und Google rechnen aus Irland ab, die Umsatzsteuer schuldest du nach § 13b UStG (auch als Kleinunternehmer, dann ohne Vorsteuerabzug)"
       ],
       "externalLinks": [
         {
-          "label": "Meta Business Manager",
+          "label": "Meta Business Suite",
           "url": "https://business.facebook.com"
         },
         {
@@ -6293,19 +6406,34 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://business.tiktok.com"
         },
         {
-          "label": "Google Ads Manager",
+          "label": "Google Ads",
           "url": "https://ads.google.com"
+        },
+        {
+          "label": "Schritt für Schritt: Guide Meta Ads Setup",
+          "url": "/playbook/meta-ads-setup"
+        },
+        {
+          "label": "Schritt für Schritt: Guide TikTok Ads Setup",
+          "url": "/playbook/tiktok-ads-setup"
+        },
+        {
+          "label": "Schritt für Schritt: Guide Google Ads + Merchant Center",
+          "url": "/playbook/google-ads-merchant-console-setup"
         }
       ],
-      "warning": "Häufiger Killer: Ad-Account ist mit Privat-Profil verbunden. Bei Privat-Profil-Sperre (z.B. wegen Algorithmus-Falschalarm) ist auch Werbekonto gesperrt. Business Manager ist Pflicht-Layer."
+      "warning": "Werbekonten gehören in dein eigenes Business-Portfolio bzw. Business Center und Google-Konto. Agenturen bekommen Partner- oder Verwaltungszugriff. Ein Konto, das im Besitz der Agentur liegt, nimmt Pixel-Daten und Zielgruppen beim Agenturwechsel mit.",
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Ein Tracking-Setup mit Shopify-Apps schaffst du mit den drei Setup-Guides selbst. Serverseitiges Tagging, eigene Event-Logik und Attribution sind der Teil, für den sich Hilfe lohnt. Prüf im Angebot: Wem gehören Konten und Container, welche Events werden gebaut, wie wird getestet (Testkauf, Deduplizierung), wer pflegt das Setup danach, und was kostet das Hosting im Monat."
+      ]
     },
     "pixel-phase1-erstellen": {
       "checklist": [
         "Meta Business Manager öffnen → 'Events Manager'",
         "'Datenquellen verbinden' → 'Web' → 'Pixel'",
         "Pixel-Name: Brand-Name (z.B. 'BrandX-Pixel')",
-        "Pixel-ID notieren (16-stellige Zahl)",
-        "Business Manager → 'Brand Safety' → 'Domains'",
+        "Pixel-ID (Datensatz-ID) notieren",
+        "Business-Einstellungen → Markensicherheit → Domains",
         "Eigene Domain hinzufügen (z.B. brandx.de)",
         "Verifizierung-Methode wählen: DNS-TXT-Record (Standard) oder Meta-Tag",
         "DNS-Record im Domain-Provider (IONOS/Cloudflare) eintragen",
@@ -6328,8 +6456,9 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "App fragt nach Pixel-ID → einfügen",
         "Pixel + CAPI werden automatisch konfiguriert (Shopify-Vorteil!)",
         "WordPress/Custom: GTM-Container installieren ODER Pixel-Code in <head>",
-        "Pixel via 'Meta Pixel Helper' (Chrome-Extension) verifizieren",
-        "PageView-Event sollte auf jeder Seite feuern"
+        "Mit der Chrome-Erweiterung 'Meta Ads Data Advisor' (früher Meta Pixel Helper) prüfen, ob der Pixel feuert",
+        "PageView-Event sollte auf jeder Seite feuern",
+        "Pixel nur nach Zustimmung im Cookie-Banner laden (§ 25 TDDDG). Bei Shopify prüfen, ob die App die Zustimmung aus dem Shopify-Banner übernimmt"
       ],
       "externalLinks": [
         {
@@ -6339,6 +6468,10 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "Google Tag Manager",
           "url": "https://tagmanager.google.com"
+        },
+        {
+          "label": "Meta Ads Data Advisor (Chrome)",
+          "url": "https://chromewebstore.google.com/detail/fdgfkebogiimcoedlicjlajpkdmockpc"
         }
       ]
     },
@@ -6347,24 +6480,25 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Standard-Events aktivieren: PageView, ViewContent, AddToCart, InitiateCheckout, Purchase",
         "Standard-Events bei Shopify: alle automatisch über Meta-App",
         "Custom-Events definieren: NewsletterSignUp, Subscribe, ApplicationSubmitted",
-        "Aggregated Event Measurement: in Events Manager max 8 Events pro Domain priorisieren",
-        "Priorität-Reihenfolge: Purchase (1) → AddToCart (2) → ViewContent (3) → ...",
+        "Messung aggregierter Events: Prüfen, ob es den Bereich im Events Manager noch gibt. In vielen Konten hat Meta die Priorisierung von acht Events abgeschafft, dann entfällt dieser Punkt",
+        "Falls die Priorisierung noch angezeigt wird: Purchase zuerst, dann InitiateCheckout, AddToCart, ViewContent",
         "Value + Currency-Parameter bei Purchase setzen (EUR)",
         "Content-IDs (Produkt-SKUs) bei AddToCart + Purchase mitsenden"
       ],
-      "warning": "Aggregated Event Measurement: max 8 Events pro Domain. Wenn mehr definiert → niedrig-priorisierte werden ignoriert.",
-      "description": "Standard-Events (PageView, AddToCart, Purchase) + Custom-Events für Funnel-Schritte. Aggregated Event Measurement Setup."
+      "warning": "Sende Kaufwerte immer mit Währung und einer eindeutigen Bestell-ID. Ohne Bestell-ID kann Meta doppelte Käufe aus Browser und Server nicht zusammenführen.",
+      "description": "Standard-Events (PageView, ViewContent, AddToCart, InitiateCheckout, Purchase) mit Werten und Produkt-IDs, dazu eigene Events für Anmeldungen. Prüfen, ob in deinem Konto noch eine Event-Priorisierung nötig ist."
     },
     "pixel-phase4-capi": {
       "checklist": [
         "Shopify-Brands: CAPI ist über Meta-App automatisch aktiv, fertig!",
-        "Non-Shopify: Stape.io Account anlegen + sGTM-Container hosten",
+        "Ohne Shopify: serverseitiges Tagging einrichten, z. B. mit Stape (sGTM-Hosting) oder dem CAPI-Plugin deines Shopsystems",
         "GTM Web-Container + Server-Container parallel aufsetzen",
         "Conversions API Gateway in Stape konfigurieren",
-        "Meta Access-Token in Events Manager generieren",
+        "Zugriffsschlüssel (Access Token) im Events Manager unter Einstellungen erzeugen",
         "Token in sGTM einfügen",
         "Server-Side-Tag in GTM publishen",
-        "Browser-Pixel + CAPI parallel laufen lassen (Deduplication automatisch)"
+        "Browser-Pixel + CAPI parallel laufen lassen (Deduplication automatisch)",
+        "Serverseitige Events nur für Besucher senden, die im Cookie-Banner zugestimmt haben. Die Conversions API ist kein Weg um die Einwilligung herum"
       ],
       "externalLinks": [
         {
@@ -6372,11 +6506,19 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://stape.io"
         },
         {
-          "label": "Meta CAPI Setup-Doku",
-          "url": "https://www.facebook.com/business/help/2041148702652965"
+          "label": "GründerX-Anbieterseite: Stape",
+          "url": "/anbieter/stape-sgtm"
+        },
+        {
+          "label": "Meta: Conversions API (Entwickler-Doku)",
+          "url": "https://developers.facebook.com/docs/marketing-api/conversions-api"
         }
       ],
-      "description": "Server-Side-Tracking via CAPI. Umgeht iOS-14.5-ATT (30-60 % Conversion-Recovery). Shopify hat es nativ, sonst sGTM-Setup."
+      "description": "Serverseitige Übertragung der Events über die Conversions API, zusätzlich zum Pixel. Shopify erledigt das über die Meta-App, sonst sGTM oder ein Shop-Plugin. Gilt nur für Besucher mit Einwilligung.",
+      "extendedNotes": [
+        "Warum CAPI: Browser-Pixel gehen durch Werbeblocker, Safari-Einschränkungen und abgebrochene Seitenaufrufe verloren. Der Server meldet den Kauf direkt aus dem Shop. Wie viel das bei dir ausmacht, siehst du im Events Manager im Vergleich Browser- zu Server-Events.",
+        "Kosten Stape (Stand 12/2026 laut GründerX-Anbieterseite): gratis bis 10.000 Anfragen, Pro ab 17 $ im Monat bei Jahreszahlung. Eigenbetrieb auf Google Cloud geht auch, kostet aber Einrichtung und Wartung."
+      ]
     },
     "pixel-phase5-emq": {
       "checklist": [
@@ -6386,49 +6528,50 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Click-ID (fbc / fbp Cookie) bei jedem Event mitsenden",
         "External-ID (Customer-ID) wenn vorhanden",
         "Events Manager → Pixel → 'Diagnose' → EMQ-Score prüfen",
-        "Ziel: EMQ-Score > 6.0 (gut), > 8.0 (exzellent)",
+        "Ziel: Meta bewertet die Match-Qualität je Event auf einer Skala bis 10 und zeigt, welche Parameter fehlen. Arbeite die Hinweise von oben nach unten ab",
         "Bei niedrigem Score: prüfen welche Parameter fehlen"
       ],
       "extendedNotes": [
-        "**EMQ-ROI**: Score 4 → 7 verbessert Targeting + Attribution um 20-40 %. Direkter Impact auf ROAS.",
-        "**Häufiger Fehler**: Email NICHT gehasht, NICHT lowercase → Match-Rate fällt drastisch."
+        "Je mehr passende Kundendaten (gehasht) ein Event mitbringt, desto mehr Käufe kann Meta Personen zuordnen. Den Wert siehst du im Events Manager als Event Match Quality pro Event.",
+        "Häufiger Fehler: E-Mail nicht kleingeschrieben und nicht von Leerzeichen befreit, bevor sie gehasht wird. Dann passt der Hash nicht."
       ],
-      "description": "EMQ-Score > 6.0 anstreben, höherer Match = bessere Attribution + günstigeres Targeting. Email/Phone/IP/UA hashen."
+      "description": "Event Match Quality im Events Manager verbessern: gehashte E-Mail und Telefonnummer, fbp- und fbc-Cookie, IP und User-Agent mitsenden, für Besucher mit Einwilligung."
     },
     "pixel-phase6-test": {
       "checklist": [
-        "Meta Pixel Helper (Chrome-Extension) installieren",
+        "Chrome-Erweiterung 'Meta Ads Data Advisor' (früher Pixel Helper) installieren",
         "Eigene Webseite besuchen → Pixel feuert?",
         "AddToCart-Event triggern → erscheint im Helper?",
         "Events Manager → 'Test Events' → Test-Code in URL einfügen",
         "Komplette Customer-Journey: PageView → ViewContent → AddToCart → Purchase",
         "Deduplication-Check: Browser-Event + CAPI-Event mit gleicher event_id",
         "Events Manager → 'Diagnose' → keine Fehler-Warnings",
-        "EMQ-Score > 6.0 verifiziert",
+        "Event Match Quality im Events Manager angesehen und fehlende Parameter ergänzt",
         "Wenn alles grün: Test-Events deaktivieren + Live-Ads starten"
       ],
       "externalLinks": [
         {
-          "label": "Meta Pixel Helper (Chrome)",
-          "url": "https://chrome.google.com/webstore/detail/meta-pixel-helper"
+          "label": "Meta Ads Data Advisor (Chrome)",
+          "url": "https://chromewebstore.google.com/detail/fdgfkebogiimcoedlicjlajpkdmockpc"
         },
         {
-          "label": "Test Events Tool",
+          "label": "Events Manager (Test-Events)",
           "url": "https://business.facebook.com/events_manager2"
         }
       ],
       "warning": "Häufigster Fehler: Browser-Pixel UND CAPI feuern OHNE gleiche event_id → Events werden doppelt gezählt → falsche Attribution. Deduplication-Check Pflicht.",
-      "description": "Vor Live-Schaltung: Test-Events + Deduplication + EMQ-Check. Pixel-Setup-Fehler kosten Tausende Euro Ad-Budget."
+      "description": "Vor dem Start: Testkauf, Test-Events, Deduplizierung über event_id und Diagnose im Events Manager prüfen."
     },
     "tiktok-pixel": {
       "checklist": [
         "Pixel in TikTok Business Center erstellen",
         "Pixel-Code auf alle Seiten installieren (analog Meta)",
-        "Standard-Events: ViewContent, AddToCart, CompletePayment",
+        "Standard-Events: ViewContent, AddToCart, InitiateCheckout, Purchase (ältere Anleitungen nennen CompletePayment)",
         "Events API für Server-Side-Tracking",
         "Event Match Quality optimieren (Email + Phone hashed)",
         "Custom-Events für Funnel + Conversion-Optimization",
-        "Test-Events-Tool: TikTok Events Manager"
+        "Test-Events-Tool: TikTok Events Manager",
+        "Pixel und Events API nur mit Einwilligung im Cookie-Banner auslösen"
       ],
       "externalLinks": [
         {
@@ -6438,9 +6581,13 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "TikTok Events API",
           "url": "https://ads.tiktok.com/help/article/events-api"
+        },
+        {
+          "label": "TikTok: Standard-Events",
+          "url": "https://ads.tiktok.com/help/article/standard-events-parameters"
         }
       ],
-      "description": "Analog Meta: TikTok Pixel (browser) + Events API (server). TikTok hat ATT-Trauma weniger, aber Events API trotzdem für Match-Quality + Custom-Audiences."
+      "description": "TikTok-Pixel im Browser plus Events API vom Server, analog zu Meta. Das Kauf-Event heißt in der aktuellen TikTok-Liste Purchase."
     },
     "ga4-phase1-property": {
       "checklist": [
@@ -6458,9 +6605,24 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "Google Analytics 4",
           "url": "https://analytics.google.com"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Google Analytics 4",
+          "url": "/anbieter/google-analytics-4"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Plausible (ohne Cookies)",
+          "url": "/anbieter/plausible-analytics"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Matomo",
+          "url": "/anbieter/matomo"
         }
       ],
-      "description": "Foundation: GA4-Property + Data Stream. UA ist seit 1.7.2023 deaktiviert, GA4 ist Standard."
+      "description": "GA4-Property und Datenstream anlegen. Universal Analytics verarbeitet seit 01.07.2023 keine Daten mehr, GA4 ist der Standard von Google.",
+      "extendedNotes": [
+        "Alternativen zu GA4: Plausible (ab 9 $ im Monat bis 10.000 Seitenaufrufe) und Matomo (selbst gehostet gratis, Cloud ab 29 € im Monat) kommen ohne Google aus. Für die Werbeplattformen brauchst du trotzdem deren Pixel, GA4 ist vor allem nötig, wenn du Google Ads mit Analytics-Zielgruppen nutzt. Preise laut GründerX-Anbieterseiten, Stand 12/2026."
+      ]
     },
     "ga4-phase2-gtm": {
       "checklist": [
@@ -6518,14 +6680,18 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "Server-Side GTM Doku",
           "url": "https://developers.google.com/tag-platform/tag-manager/server-side"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Stape",
+          "url": "/anbieter/stape-sgtm"
         }
       ],
-      "description": "sGTM für First-Party-Tracking. Reduziert Ad-Blocker-Verluste 20-40 %. Lohnt ab ~50k €/Mon Revenue."
+      "description": "Server-Side Tag Manager auf eigener Subdomain: Daten gehen zuerst an deinen Server und erst von dort an Google, Meta und TikTok. Lohnt sich, wenn du mehrere Plattformen bedienst und Daten vor der Weitergabe filtern willst."
     },
     "ga4-phase5-audiences-conversions": {
       "checklist": [
-        "Admin → 'Conversions' → purchase als Conversion markieren",
-        "Custom-Conversions: NewsletterSignUp, ApplicationSubmitted",
+        "Verwaltung → Ereignisse: purchase als Schlüsselereignis markieren (GA4 nennt Conversions heute 'Schlüsselereignisse')",
+        "Weitere Schlüsselereignisse: Newsletter-Anmeldung, Kontaktformular",
         "Admin → 'Audiences' → '+ New Audience'",
         "Audience 1: 'Cart Abandoners 24h' (add_to_cart aber kein purchase < 24h)",
         "Audience 2: 'High-Value-Visitors' (3+ Sessions, > 5 min)",
@@ -6533,35 +6699,60 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Cross-Domain-Tracking: bei Shopify-Checkout-Subdomain konfigurieren",
         "Admin → 'Datenstreams' → 'Konfigurieren' → 'List unwanted referrals'",
         "Shopify-Checkout-Domain als 'cross-domain' eintragen",
-        "Admin → 'Data Settings' → 'Data Retention' auf 14 Monate setzen (Default 2 Monate)"
+        "Verwaltung → Datenerfassung → Datenaufbewahrung auf 14 Monate stellen (Standard sind 2 Monate)"
       ],
-      "description": "Audiences für Remarketing + Conversions für Google Ads. Cross-Domain-Tracking wenn Shopify-Checkout separate Domain."
+      "description": "Zielgruppen für Remarketing und Schlüsselereignisse (früher Conversions) für Google Ads. Bei Shopify-Checkout auf eigener Domain: domainübergreifende Messung einrichten.",
+      "externalLinks": [
+        {
+          "label": "Google: Schlüsselereignisse in GA4",
+          "url": "https://support.google.com/analytics/answer/13965727?hl=de"
+        }
+      ]
     },
     "ga4-phase6-consent-test": {
       "checklist": [
-        "Cookiebot/CCM19/Borlabs Cookie-Banner aktiv",
-        "Banner muss 'Reject All'-Button haben (Pflicht)",
-        "Consent-Mode v2-Integration in GTM aktivieren",
+        "Cookie-Banner mit Consent-Mode-Unterstützung einrichten, z. B. Usercentrics, Cookiebot, CCM19 oder Borlabs (WordPress)",
+        "Banner mit 'Ablehnen' auf der ersten Ebene, gleich gut sichtbar wie 'Akzeptieren'",
+        "Einwilligungsmodus v2 im Tag Manager aktivieren: ad_storage, analytics_storage, ad_user_data, ad_personalization",
         "Tags warten auf Consent-Signal vor Feuern",
         "GA4-Tag: 'Wait for Consent'-Setting aktiv",
         "DebugView in GA4 → Real-time-Events verifizieren",
-        "Mit Ablehnung der Cookies: Events feuern als 'cookieless ping'",
+        "Bei Ablehnung: im einfachen Modus lädt das Google-Tag gar nicht, im erweiterten Modus sendet es Messungen ohne Cookies. Variante bewusst wählen",
         "Mit Annahme: volle Events mit User-ID + Demographics",
         "Looker Studio Dashboard anlegen (kostenlos, Templates verfügbar)",
         "Wenn alle Tests grün: Live-Modus + täglich Real-time prüfen Woche 1"
       ],
       "externalLinks": [
         {
-          "label": "Cookiebot (Consent-Tool)",
-          "url": "https://www.cookiebot.com"
+          "label": "Google: Einwilligungsmodus",
+          "url": "https://developers.google.com/tag-platform/security/concepts/consent-mode"
         },
         {
-          "label": "Consent Mode v2 Doku",
-          "url": "https://developers.google.com/tag-platform/security/concepts/consent-mode"
+          "label": "Google Ads: Einwilligung für EWR-Daten",
+          "url": "https://support.google.com/google-ads/answer/14310715?hl=de"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Usercentrics",
+          "url": "/anbieter/usercentrics"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Cookiebot",
+          "url": "/anbieter/cookiebot"
+        },
+        {
+          "label": "GründerX-Anbieterseite: CCM19",
+          "url": "/anbieter/ccm19"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Borlabs Cookie",
+          "url": "/anbieter/borlabs"
         }
       ],
-      "warning": "Consent Mode v2 ist seit März 2024 Pflicht für Google Ads + Analytics in EU. Ohne Setup: Google deaktiviert Audience-Sharing → Performance-Ads verlieren Targeting.",
-      "description": "DSGVO-Pflicht: Consent Mode v2. Sonst Bußgeld-Risiko + Ads-Konten-Sperre bei Google."
+      "warning": "Für Nutzer im EWR verlangt Google die Einwilligungssignale ad_user_data und ad_personalization. Ohne sie kannst du diese Daten nicht für personalisierte Werbung oder Kundenabgleich nutzen. Ob der erweiterte Modus mit Messungen ohne Cookies ohne Einwilligung zulässig ist, ist in Deutschland umstritten (§ 25 TDDDG), der einfache Modus ist die vorsichtige Wahl.",
+      "description": "Einwilligungsmodus v2 einrichten und testen, damit Google-Tags die Entscheidung aus dem Cookie-Banner kennen.",
+      "extendedNotes": [
+        "Kosten für Cookie-Banner (Stand 12/2026 laut GründerX-Anbieterseiten): Usercentrics gratis bis 1.000 Sitzungen, Essential 7 € im Monat; Cookiebot gratis für 1 Domain bis 50 Unterseiten, ab 8,33 € im Monat; CCM19 gratis, Starter 7,90 € im Monat; Borlabs ab 49 € im Jahr netto für WordPress."
+      ]
     },
     "attribution-tool": {
       "checklist": [
@@ -6573,33 +6764,47 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Triple Whale (Shopify-Standard)",
+          "label": "Triple Whale",
           "url": "https://www.triplewhale.com"
         },
         {
-          "label": "Northbeam (Premium)",
+          "label": "Northbeam",
           "url": "https://www.northbeam.io"
         },
         {
           "label": "Polar Analytics",
           "url": "https://www.polaranalytics.com"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Triple Whale",
+          "url": "/anbieter/triple-whale"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Northbeam",
+          "url": "/anbieter/northbeam"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Polar Analytics",
+          "url": "/anbieter/polar-analytics"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Hyros",
+          "url": "/anbieter/hyros"
         }
       ],
       "extendedNotes": [
-        "Triple Whale: Shopify-fokussiert, gute Mid-Tier-Attribution. Sweet-Spot 50k-500k MRR. ROI fragwürdig unter 30k MRR.",
-        "Northbeam: Enterprise-Attribution (Shopify + DTC + B2B). Pricing ab 1.500 $/Mon, lohnt ab 1M+ MRR.",
-        "Polar Analytics: EU-fokussiert, GDPR-friendlier. Mid-Tier-Pricing 250-1.500 €/Mon.",
-        "Built-in Shopify-Reports + GA4 + Triple-Whale = Sweet-Spot bis ~500k MRR.",
-        "Pixel-only-Attribution überschätzt Channels: Meta sagt ROAS 4x, GA4 sagt 2x, Triple-Whale sagt 2,5x, Wahrheit liegt meist näher bei Triple-Whale."
+        "Preise (Stand 12/2026 laut GründerX-Anbieterseiten): Northbeam Starter ab 1.500 $ im Monat; Polar Analytics und Hyros nur nach Demo bzw. abhängig vom Umsatz; bei Triple Whale waren die Preise ohne Konto nicht prüfbar. Frag im Gespräch nach Mindestlaufzeit und Preisstufen nach Umsatz.",
+        "Bis zu einem mittleren sechsstelligen Monatsumsatz reichen oft die Berichte von Shopify und GA4, eine Nachkauf-Umfrage ('Wie bist du auf uns aufmerksam geworden?') und die MER (Umsatz geteilt durch gesamte Werbeausgaben).",
+        "Jede Plattform rechnet sich Käufe zu, die auch andere Kanäle beanspruchen. Addierst du die Käufe aus Meta, Google und TikTok, kommst du fast immer über deine echten Bestellungen. Deshalb steuerst du das Gesamtbudget über die MER und die einzelnen Kanäle über Tests (Kanal eine Woche pausieren, Wirkung auf den Gesamtumsatz messen)."
       ],
-      "description": "Multi-Touch-Attribution über alle Channels (Meta/TikTok/Google/Email/Organic). Standard-Pixel-Attribution überzählt jeden Channel um 50-200 %."
+      "description": "Kanalübergreifende Zuordnung von Käufen (Meta, TikTok, Google, Mail, organisch). Die Berichte der einzelnen Plattformen zählen Käufe doppelt, ein Attributions-Tool oder eine einfache MER-Rechnung gleicht das aus."
     },
     "reporting-cadence": {
       "checklist": [
         "Daily-KPIs: Spend per Channel, ROAS per Channel, MER total, neue Customers",
         "Weekly-KPIs: nCAC, CAC-Payback-Period, LTV/CAC-Ratio, Email-Revenue-Anteil",
         "Monthly-KPIs: MoM-Wachstum, Cohort-Retention, Channel-Mix-Optimization",
-        "Looker Studio Dashboard mit Live-Daten aus GA4 + Shopify",
+        "Looker Studio (kostenlos) mit GA4- und Shop-Daten verbinden",
         "Wöchentliches Marketing-Stand-up: 30 min, KPI-Review + Action-Items",
         "Monatliches Strategie-Meeting: was funktioniert, wo skalieren, was killen",
         "Quarterly-Review: Budget-Allocation für nächstes Quartal"
@@ -6616,43 +6821,47 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Influee (UGC-Marketplace)",
+          "label": "Influee (UGC-Plattform)",
           "url": "https://influee.co"
         },
         {
           "label": "Trend.io (UGC)",
-          "url": "https://trend.io"
+          "url": "https://www.trend.io"
         },
         {
-          "label": "Insense (UGC + Whitelist)",
+          "label": "Insense (UGC und Creator)",
           "url": "https://insense.pro"
         },
         {
-          "label": "Pencil (AI-Creative)",
-          "url": "https://www.trypencil.com"
+          "label": "GründerX-Anbieterseite: Canva",
+          "url": "/anbieter/canva-pro"
+        },
+        {
+          "label": "GründerX-Anbieterseite: CapCut Pro",
+          "url": "/anbieter/capcut-pro"
         }
       ],
       "extendedNotes": [
-        "Creative-Frequenz: Meta 3-5 neue Creatives/Woche, TikTok 5-10/Woche (höhere Burn-Rate), Google 1-3 neue Creatives/Woche.",
-        "UGC ist Top-Performer: Authentizität schlägt Studio-Production bei Cold-Audience. 60-80 % der Top-Performer sind UGC.",
-        "AI-Tools (Pencil, Adcreative.ai) für schnelle Iterationen + A/B-Tests.",
-        "Whitelist-Ads (Spark Ads bei TikTok, Branded Content bei Meta): Creator-Posting wird als Ad genutzt, höhere Authentizität + CR."
+        "Wie viele neue Anzeigen du brauchst, hängt am Budget: Wenn die Frequenz (Ø-Kontakte pro Person) steigt und die Klickrate fällt, ist die Anzeige verbraucht. Diese zwei Werte zeigen dir den Zeitpunkt für neue Motive.",
+        "Videos im Stil von Nutzer-Videos (UGC) funktionieren bei kalten Zielgruppen oft besser als Studio-Produktionen. Teste beides, bevor du ein großes Budget in eine Richtung steckst.",
+        "Creator-Videos: Nutzungsrechte schriftlich regeln (Dauer, Kanäle, Nutzung als Anzeige, Rohdateien) und Werbung kennzeichnen lassen. Spark Ads (TikTok) und Partnership Ads (Meta) laufen über das Konto des Creators.",
+        "Werkzeuge (Stand 12/2026 laut GründerX-Anbieterseiten): Canva Pro ca. 12 € im Monat, CapCut Pro 23,99 € im Monat."
       ],
-      "description": "Performance-Marketing braucht 5-15 neue Creatives pro Woche. Ohne Pipeline (UGC + Studio + AI) = Ad-Fatigue + ROAS-Verlust."
+      "description": "Werbung lebt von neuen Motiven. Ohne festen Ablauf für Videos und Bilder (selbst, Creator, Varianten) nutzen sich Anzeigen ab und die Kosten pro Kauf steigen."
     },
     "google-ads-search-shopping": {
       "checklist": [
-        "**Brand-Defense-Kampagne** (Pflicht): eigener Brand-Name + Misspellings als Exact-Match",
-        "Brand-Defense-CPC 0,05-0,30 €, ROAS 10-50x, verhindert Konkurrent-Bidding",
-        "**Non-Brand-Search-Kampagne**: Top-Conversion-Keywords transaktional ('produkt kaufen', 'produkt-test')",
-        "Match-Types: Exact + Phrase + Broad-Match-Modifier",
+        "Markenkampagne: eigener Markenname und Tippfehler mit Option 'Genau passend'",
+        "Ob sich die Markenkampagne lohnt, hängt davon ab, ob Mitbewerber auf deinen Namen bieten. Im Ads Transparency Center nachsehen",
+        "Non-Brand-Search-Kampagne: Top-Conversion-Keywords transaktional ('produkt kaufen', 'produkt-test')",
+        "Keyword-Optionen: 'Genau passend', 'Passende Wortgruppe' und 'Weitgehend passend'. Den 'Modifizierer für weitgehend passende Keywords' gibt es nicht mehr",
         "Negative-Keyword-Liste anlegen (Junk-Begriffe ausschließen)",
-        "**Merchant Center** anlegen + Produkt-Feed via Shopify-App oder XML",
+        "Merchant Center anlegen + Produkt-Feed via Shopify-App oder XML",
         "Pflicht-Feed-Felder: GTIN + Brand + Price + Availability + Image",
         "Feed-Disapprovals fixen (Merchant Center zeigt Errors)",
-        "**Standard Shopping deprecated**, direkt zu PMax (siehe nächster Step)",
+        "Shopping-Kampagnen gibt es weiterhin neben Performance Max. Google schreibt: Shopping-Anzeigen werden über Shopping-Kampagnen oder Performance-Max-Kampagnen verwaltet",
         "Bidding für Search: 'Maximize Conversion Value' nach 30+ Conversions",
-        "Microsoft (Bing) Ads parallel: 30-50 % günstigere CPCs in DACH"
+        "Microsoft Advertising (Bing) parallel testen: Google-Kampagnen lassen sich importieren, die Klickpreise vergleichst du in deinem eigenen Test"
       ],
       "externalLinks": [
         {
@@ -6660,19 +6869,27 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://ads.google.com"
         },
         {
-          "label": "Google Merchant Center (Shopping-Feed)",
+          "label": "Google Merchant Center",
           "url": "https://merchants.google.com"
         },
         {
-          "label": "Keyword Planner (Search-Volume)",
-          "url": "https://ads.google.com/home/tools/keyword-planner"
+          "label": "Google: Keyword-Optionen",
+          "url": "https://support.google.com/google-ads/answer/7478529?hl=de"
         },
         {
-          "label": "Google Trends (Demand-Validation)",
-          "url": "https://trends.google.de"
+          "label": "Google: Shopping-Anzeigen",
+          "url": "https://support.google.com/google-ads/answer/2454022?hl=de"
+        },
+        {
+          "label": "Google Ads Transparency Center",
+          "url": "https://adstransparency.google.com"
+        },
+        {
+          "label": "Microsoft Advertising",
+          "url": "https://ads.microsoft.com"
         }
       ],
-      "description": "Search (Brand-Defense + Non-Brand-Bottom-Funnel) + Shopping (Product-Listing-Ads via Merchant Center). Foundation vor PMax."
+      "description": "Suchkampagnen für Markennamen und kaufnahe Suchbegriffe plus Shopping über das Merchant Center. Danach entscheidest du, ob Performance Max oder klassische Shopping-Kampagnen besser passen."
     },
     "google-ads-pmax-grundgeruest": {
       "checklist": [
@@ -6680,24 +6897,28 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Conversion-Goal: 'Käufe' priorisieren (für E-Commerce)",
         "Budget setzen: Tages-Budget × 30 = Monats-Budget (Start 30-100 €/Tag)",
         "Bidding: 'Maximize Conversion Value' (Start) → 'Target ROAS' nach 30+ Conversions",
-        "**Asset Group 1**: Top-Bestseller-Produkte (eigener Audience-Signal + eigene Creatives)",
-        "**Asset Group 2**: Neue Kategorie / Saison-Produkte (separate Signals)",
-        "**Asset Group 3**: Premium-/High-AOV-Produkte (separate Targeting)",
-        "Asset-Pflicht pro Group: 5+ Headlines, 5+ Descriptions, 5+ Bilder, 1+ Logo, 1+ Video",
-        "**Audience Signals** (als Hint für AI, NICHT hard-Targeting): Customer-List + Lookalike-Audience",
+        "Asset Group 1: Top-Bestseller-Produkte (eigener Audience-Signal + eigene Creatives)",
+        "Asset Group 2: Neue Kategorie / Saison-Produkte (separate Signals)",
+        "Asset Group 3: Premium-/High-AOV-Produkte (separate Targeting)",
+        "Assets je Gruppe laut Google: 3 bis 15 Anzeigentitel, 1 bis 5 lange Anzeigentitel, 2 bis 5 Beschreibungen, Querformat- und Quadrat-Bilder (empfohlen je 4+), ein quadratisches Logo. Videos optional, sonst erzeugt Google welche",
+        "Zielgruppensignale (Hinweise, kein festes Targeting): Kundenliste nur mit Einwilligung, Website-Besucher",
         "Audience Signals: Interest-Targets (Custom-Segments mit Brand-Konkurrenten + Themen-Keywords)",
         "Standorte: Deutschland (oder Brand-spezifische Märkte)",
-        "Sprachen: Deutsch + Englisch (für Touristen-Suchen)",
+        "Sprachen: die Sprachen deiner Zielgruppe, in der Regel Deutsch",
         "Final-URL-Expansion deaktivieren wenn du strikte Landing-Pages willst"
       ],
       "externalLinks": [
         {
-          "label": "Performance Max Insights",
-          "url": "https://support.google.com/google-ads/answer/10724817"
+          "label": "Google: Performance-Max-Spezifikationen",
+          "url": "https://support.google.com/google-ads/answer/17091269?hl=de"
         },
         {
-          "label": "PMax Best Practices Guide",
-          "url": "https://services.google.com/fh/files/misc/performance_max_playbook.pdf"
+          "label": "Google: Über Performance Max",
+          "url": "https://support.google.com/google-ads/answer/10724817?hl=de"
+        },
+        {
+          "label": "Google: Best Practices für Asset-Gruppen",
+          "url": "https://support.google.com/google-ads/answer/14528220?hl=de"
         }
       ],
       "warning": "Asset Groups NICHT mit Produkten mixen (z.B. nicht Yogamatten + Supplements in 1 Group). AI optimiert sonst gemittelt = niedrigere Performance.",
@@ -6705,19 +6926,19 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     },
     "google-ads-pmax-optimierung": {
       "checklist": [
-        "**Brand-Exclusions setzen** (KRITISCH): eigene Brand-Keywords im Account-Setting ausschließen",
-        "Ohne Brand-Exclusion: PMax bidet auf deine Brand-Searches + zählt Sales als 'New' → falsche Attribution",
-        "Brand-Exclusion-Liste in Account-Settings → Negative-Keywords → 'Account-Level' anlegen",
-        "**Search Themes** definieren (PMax-Keyword-Steuerung): 5-10 Themes pro Asset Group",
+        "Markenausschlüsse setzen: In den Kampagneneinstellungen von Performance Max eine Markenliste mit deinem Namen ausschließen",
+        "Ohne Ausschluss übernimmt PMax Suchen nach deinem Markennamen und rechnet sich diese Käufe zu, die Kampagne sieht dann besser aus, als sie ist",
+        "Zusätzlich ausschließende Keywords auf Kontoebene für Begriffe, die nirgends ausgelöst werden sollen",
+        "Search Themes definieren (PMax-Keyword-Steuerung): 5-10 Themes pro Asset Group",
         "Search Themes: konkrete Suchbegriffe die AI bevorzugen soll (z.B. 'yogamatte rutschfest', 'yogamatte naturkautschuk')",
-        "**Bidding-Optimierung**: nach 30+ Conversions Daten → 'Target ROAS' aktivieren",
+        "Bidding-Optimierung: nach 30+ Conversions Daten → 'Target ROAS' aktivieren",
         "ROAS-Ziel realistisch: Start 200 %, nach 30 Tagen Anpassung an Account-Average",
         "Wöchentlicher Search-Term-Insight-Report: welche Begriffe konvertieren?",
         "Auto-zugewiesene Junk-Keywords als Account-Level-Negatives hinzufügen",
-        "**Asset-Performance** prüfen: 'Low / Good / Best' Rating pro Asset, Low ersetzen",
-        "Conversion-Tracking: Google Tag (gtag.js) + Enhanced Conversions (Email-Hash) für iOS-14.5",
-        "**Demand Gen Kampagne** parallel: Image+Carousel auf YouTube/Discover/Gmail (Mid-Funnel)",
-        "**YouTube-Ads** für Awareness: Skippable + Bumper-Ads, CPV 0,02-0,15 €"
+        "Asset-Performance prüfen: 'Low / Good / Best' Rating pro Asset, Low ersetzen",
+        "Conversion-Messung: Google-Tag mit erweiterten Conversions und Einwilligungsmodus",
+        "Demand Gen Kampagne parallel: Image+Carousel auf YouTube/Discover/Gmail (Mid-Funnel)",
+        "YouTube-Anzeigen für Reichweite: überspringbare In-Stream- und Bumper-Anzeigen, eigenes Budget und eigene Erfolgsmessung"
       ],
       "externalLinks": [
         {
@@ -6734,26 +6955,26 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "**Brand-Kannibalisierung-Realität**: PMax ohne Brand-Exclusion claimed bis zu 30 % aller Brand-Search-Sales als 'PMax-Conversions' → ROAS sieht künstlich hoch aus, echte Incrementality niedriger. Pflicht-Setting.",
-        "**Search-Themes vs. Audience-Signals**: Themes steuern WAS für Suchen, Signals steuern WER. Beides nötig, Signals allein zu vage.",
-        "**Asset-Quality-Hebel**: Best-rated Assets bekommen 5-10x mehr Impressions. 'Low' rating ersetzen statt am Budget drehen.",
-        "**Tools Sweet-Spots**: Optmyzr (Premium-Optimization, 50-500 $/Mon) ab 30k €/Mon Ad-Spend, Adalysis (Audit) ad-hoc, Google Ads Editor (Bulk-Editing) für > 50 Kampagnen."
+        "Markensuchen kaufen fast immer, weil die Leute dich schon kennen. Wenn PMax diese Käufe mitzählt, wirkt der ROAS hoch, ohne dass neue Kunden dazukommen. Deshalb Markenausschluss und Markenkampagne getrennt.",
+        "Suchthemen sagen Google, für welche Suchen du gefunden werden willst, Zielgruppensignale sagen, wen du suchst. Beides sind Hinweise, Google darf darüber hinausgehen.",
+        "Assets mit der Bewertung 'Niedrig' austauschen, statt am Budget zu drehen.",
+        "Tools: Optmyzr und Adalysis helfen bei Prüfung und Optimierung größerer Konten, Google Ads Editor (kostenlos) bei Massenänderungen."
       ],
-      "description": "Nach 14-30 Tagen Daten: Brand-Kannibalisierung vermeiden, Search Themes für Keyword-Steuerung, Bidding-Strategie schärfen. Hier liegt der ROI-Hebel."
+      "description": "Nach zwei bis vier Wochen Daten: Markensuchen ausschließen, Suchthemen setzen, Gebotsstrategie schärfen und schwache Assets austauschen."
     },
     "alt-channels": {
       "checklist": [
-        "**Pinterest** für Beauty/Fashion/Home/DIY: 100M+ EU-Nutzer, niedriger CPC (0,30-1 €), Female-Heavy (70 %). Idea Pins + Shopping-Pins für Brand-Discovery. Sweet-Spot für aesthetic-Brands",
-        "**Reddit** für Tech/Gaming/Niche-Communities: r/SkincareAddiction (3M Members), r/MaleGrooming, r/coolguides, präzise Subreddit-Targeting + niedrige CPC. Authentic-Content > Hard-Sell",
-        "**LinkedIn** für B2B/Premium-Brands: Job-Title + Industry-Targeting, hohe CPC (5-15 €) aber höchste Quality. Sweet-Spot für Software/Coaching/Consulting",
-        "**Snapchat** für Gen-Z (US-zentriert, weniger DACH): AR-Lenses für Beauty + Apparel. Lohnt nur bei Gen-Z-fokussierten DTC-Brands",
-        "**X (Twitter) Ads** seit Elon-Übernahme volatil, niedrige Quality, aber Trends-Newsjacking-Möglichkeiten. Nicht primärer Channel, eher Brand-Awareness",
-        "**Native-Ads (Outbrain / Taboola)**: erscheinen 'als Content' auf Premium-News-Sites. Goldmine für Storytelling-Ads + Long-Form-Content. CPC 0,30-1 €",
-        "**CTV (Connected TV / Streaming)**: Roku, Samsung Ads, Disney+ Ads, Netflix Ads. CPM 25-50 € hoch, aber Premium-Audience + Brand-Awareness-Hebel. Sweet-Spot ab 1M+ Revenue",
-        "**Spotify Audio Ads**: Audio-Spots im Free-Tier. Niche-Targeting, niedriger CPM (5-15 €). Lohnt für Brand-Awareness im Hintergrund",
-        "**Manychat Click-to-Messenger-Ads**: Meta-Ad → Messenger-Bot statt Landing-Page. Conversion-Rate +30-50 % bei Quiz-/Personalization-Funnels",
-        "**Channel-Mix-Strategie**: 60-70 % Hauptchannel (Meta/TikTok), 20-30 % Google, 10-23 % Alternative-Mix (Diversifikation gegen Algorithmus-Risiko)",
-        "**iOS-14.5-Resilienz**: alle alt-Channels haben weniger ATT-Impact als Meta, Performance robuster bei iOS-Audience-Heavy-Brands"
+        "Pinterest: passt zu Wohnen, Mode, Beauty, DIY, Essen. Nutzer suchen dort nach Ideen, Shopping-Pins mit Produktkatalog sind möglich",
+        "Reddit: passt zu Technik, Gaming und Nischen mit eigenen Subreddits. Anzeigen lassen sich auf Communities ausrichten, die Nutzer reagieren empfindlich auf platte Werbung",
+        "LinkedIn: für B2B-Angebote mit Ausrichtung nach Jobtitel, Branche und Firmengröße. Klickpreise sind deutlich höher als bei Meta, lohnt bei hohem Auftragswert",
+        "Snapchat: jüngere Zielgruppe, AR-Linsen für Beauty und Mode. In Deutschland kleinere Reichweite als Instagram und TikTok",
+        "X (früher Twitter): eher für Themen mit Nachrichtenbezug und Reichweite, für Shops selten der Hauptkanal",
+        "Native Ads (Outbrain, Taboola): Anzeigen als Artikel-Empfehlungen auf Nachrichtenseiten, funktioniert mit längeren Texten und Ratgeber-Landingpages",
+        "Connected TV und Streaming (z. B. Samsung Ads, Roku, Werbung in Streaming-Diensten): teuer pro Kontakt, eher für bekannte Marken mit großem Budget",
+        "Spotify-Audio-Werbung: Audio-Spots für Nutzer der Gratis-Version, für Bekanntheit",
+        "Messenger-Anzeigen (Click-to-Messenger bzw. Click-to-WhatsApp bei Meta): Anzeige öffnet einen Chat statt einer Landingpage, gut für Beratungsprodukte. Für automatische Antworten z. B. ManyChat",
+        "Budget-Verteilung: Den Großteil in den Kanal, der nachweislich verkauft, einen kleinen festen Testanteil für neue Kanäle. Jeder Test mit klarem Ziel und Enddatum",
+        "Abhängigkeit senken: Wenn über 80 % des Budgets auf einer Plattform liegen, trifft dich eine Kontosperre dort voll"
       ],
       "externalLinks": [
         {
@@ -6762,49 +6983,48 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         },
         {
           "label": "Reddit Ads",
-          "url": "https://www.reddit.com/advertising"
+          "url": "https://www.business.reddit.com"
         },
         {
           "label": "LinkedIn Ads",
-          "url": "https://www.linkedin.com/ads"
+          "url": "https://business.linkedin.com/advertise/ads"
         },
         {
           "label": "Snapchat Ads",
           "url": "https://forbusiness.snapchat.com"
         },
         {
-          "label": "X (Twitter) Ads",
-          "url": "https://ads.twitter.com"
+          "label": "X Ads",
+          "url": "https://business.x.com/en/advertising"
         },
         {
-          "label": "Outbrain (Native)",
+          "label": "Outbrain",
           "url": "https://www.outbrain.com"
         },
         {
-          "label": "Taboola (Native)",
+          "label": "Taboola",
           "url": "https://www.taboola.com"
         },
         {
-          "label": "Roku Advertising (CTV)",
+          "label": "Roku Advertising",
           "url": "https://advertising.roku.com"
         },
         {
-          "label": "Samsung Ads (Smart-TV)",
-          "url": "https://samsungads.com"
+          "label": "Samsung Ads",
+          "url": "https://www.samsung.com/us/business/samsungads/"
         },
         {
-          "label": "Spotify Ad Studio (Audio)",
+          "label": "Spotify Ads",
           "url": "https://ads.spotify.com"
         }
       ],
       "extendedNotes": [
-        "**Pinterest-ROI**: für Beauty-Brands oft 3-8x ROAS (vs. 1,5-3x bei Meta-DTC), niedrigere Konkurrenz, höhere Intent-Quality. Massiv unterschätzter Channel.",
-        "**Reddit-Strategie**: keine direkten Sales-Ads, sondern AMA (Ask Me Anything) + Native-Posts mit Brand-Storyline. Reddit-User detect-en Sales-Ads sofort und downvoten.",
-        "**LinkedIn-CPC-Math**: 10 € CPC × 2 % Conversion = 500 € CAC. Lohnt nur bei AOV > 1.500 € (B2B/Premium-Coaching/Consulting/SaaS).",
-        "**Native-Ads-Killer**: erscheint 'organic' aber ist klar als 'Sponsored' markiert. Funktioniert nur bei langem Storytelling-Content (Long-Form-Article-Ad), nicht bei klassischen Display-Banner-Ads.",
-        "**Channel-Diversifikation-ROI**: 90 % Meta-Spend = Account-Sperre = 0 Sales. 60 % Meta + 20 % Google + 20 % Alternative = Resilienz vs. Plattform-Risiko."
+        "Teste neue Kanäle mit einem festen Budget und einem festen Zeitraum, z. B. vier Wochen. Vorher festlegen, welche Kosten pro Kauf oder pro Lead du akzeptierst, sonst wird aus dem Test ein Dauerposten.",
+        "LinkedIn-Rechnung: Klickpreis geteilt durch Conversion-Rate ergibt die Kosten pro Lead. Bei hohen Klickpreisen lohnt sich das nur, wenn ein Kunde viel wert ist (B2B, Software, Beratung).",
+        "Reddit-Nutzer erkennen und meiden plumpe Werbung. Anzeigen, die wie ein normaler Beitrag mit echtem Nutzen aussehen, kommen besser an als Rabatt-Banner.",
+        "Native Ads brauchen eine Zwischenseite (Artikel, Vergleich, Test), direkt auf die Produktseite verlinkt funktionieren sie selten."
       ],
-      "description": "Channel-Diversifikation jenseits Meta/TikTok/Google. Pinterest (Beauty/Lifestyle Goldmine), Reddit (Niche/Tech), LinkedIn (B2B/Premium), Native-Ads (Outbrain/Taboola), CTV (Roku/Samsung)."
+      "description": "Kanäle neben Meta, TikTok und Google: Pinterest, Reddit, LinkedIn, Snapchat, X, Native Ads, Connected TV, Audio. Jeder mit eigenem Testbudget und Enddatum."
     }
   },
   "hiring-erste-10": {
@@ -7443,17 +7663,19 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     "technical-seo": {
       "checklist": [
         "Page-Speed: Core-Web-Vitals grün (LCP < 2,5s, INP < 200ms, CLS < 0,1)",
-        "Mobile-First: Responsive Design, Touch-Targets > 48px",
+        "Mobil gut bedienbar: responsives Layout, ausreichend große Tippflächen, kein Inhalt breiter als der Bildschirm. Prüfen mit Lighthouse bzw. PageSpeed Insights (den Mobil-Bericht der Search Console gibt es seit 01.12.2023 nicht mehr)",
         "HTTPS überall (auch interne Links)",
         "URL-Struktur: kurz, lesbar, Keyword-haltig (z.B. /yogamatten-anti-rutsch statt /product-1234)",
         "XML-Sitemap (auto-generiert in Shopify) bei Search Console submitten",
         "robots.txt korrekt (admin-Pfade blocken, public-Pages erlauben)",
-        "Canonical-Tags bei Duplicate-Content (z.B. Filter-Pages)",
+        "Canonical-Tags bei doppelten Inhalten setzen, vor allem bei Filter- und Sortierseiten, Varianten und Paginierung",
         "404-Pages haben echte 404-Status (nicht Soft-404)",
         "Internal Linking: 3-5 interne Links pro Page zu themen-relevanten Pages",
         "Image-SEO: alt-Tags, descriptive Filenames, WebP-Format, Lazy-Loading",
         "Breadcrumbs (Schema-Markup + visuell)",
-        "JavaScript-Rendering: SSR oder SSG bevorzugt (CSR ist SEO-feindlich)"
+        "JavaScript: Wichtige Inhalte (Produkttexte, Preise, Links) müssen im ausgelieferten HTML stehen oder serverseitig gerendert werden. Reine Client-Darstellung kann Google verarbeiten, verzögert aber oft die Indexierung",
+        "Filternavigation (Farbe, Größe, Preis) nicht unkontrolliert indexieren lassen: Nur Filterseiten mit echter Suchnachfrage indexierbar machen, den Rest per Canonical oder noindex abfangen",
+        "Ausverkaufte Produkte: Seite online lassen, wenn das Produkt wiederkommt; bei endgültig entfallenen Produkten per 301 auf das Nachfolgeprodukt oder die Kategorie weiterleiten"
       ],
       "externalLinks": [
         {
@@ -7471,14 +7693,30 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "Screaming Frog",
           "url": "https://www.screamingfrog.co.uk/seo-spider/"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Screaming Frog",
+          "url": "/anbieter/screaming-frog"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Seobility",
+          "url": "/anbieter/seobility"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Google Search Console",
+          "url": "/anbieter/google-search-console"
         }
       ],
-      "warning": "Häufige Killer: Shopify-Standard-Themes mit JS-heavy Dynamic-Content, ungeoptimierten Bildern, fehlende Schema-Markup. Pre-Launch-Audit Pflicht."
+      "warning": "Häufige Probleme in Shops: tausende indexierte Filterseiten, langsame Produktbilder, Produkttexte nur per JavaScript, doppelte Produkt-URLs über mehrere Kategorien. Ein technischer Audit vor dem Start findet das, bevor Google es crawlt.",
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Screaming Frog prüft bis 500 URLs gratis, die Lizenz kostet ca. 245 € im Jahr; Seobility hat einen Gratis-Tarif (1 Projekt, 100 Seiten), Premium 59,90 € im Monat zzgl. USt (Stand 12/2026 laut GründerX-Anbieterseiten). Ein Audit durch eine Agentur lohnt sich vor einem Relaunch oder Shopwechsel. Ein gutes Angebot nennt den Umfang (Anzahl URLs, Templates), liefert eine priorisierte Liste mit konkreten Tickets für deinen Entwickler und eine Nachkontrolle.",
+        "Shopwechsel und Relaunch sind die häufigste Ursache für Traffic-Einbrüche: Vorher eine Liste aller alten URLs exportieren und jede per 301 auf die passende neue URL leiten."
+      ]
     },
     "keyword-research": {
       "checklist": [
         "Seed-Keywords definieren (5-10 core terms)",
-        "Keyword-Recherche mit Ahrefs/SEMrush, Volume + Difficulty + Intent",
+        "Keyword-Recherche mit einem Tool (Ahrefs, Semrush, Sistrix) oder kostenlos mit Google Keyword Planner, Search Console und den Suchvorschlägen",
         "Buyer-Intent-Keywords priorisieren (Money-Keywords): 'kaufen', 'beste', 'vergleich', 'günstig'",
         "Informational-Keywords für Content-Marketing: 'wie', 'was ist', 'warum'",
         "Long-Tail-Strategie: 4-6-Wort-Keywords ranken schneller (geringere Konkurrenz)",
@@ -7489,82 +7727,114 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Ahrefs",
-          "url": "https://ahrefs.com"
+          "label": "Google Keyword Planner",
+          "url": "https://ads.google.com/home/tools/keyword-planner"
         },
         {
-          "label": "SEMrush",
-          "url": "https://www.semrush.com"
+          "label": "GründerX-Anbieterseite: Ahrefs",
+          "url": "/anbieter/ahrefs"
         },
         {
-          "label": "Mangools (günstig)",
+          "label": "GründerX-Anbieterseite: Semrush",
+          "url": "/anbieter/semrush"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Sistrix",
+          "url": "/anbieter/sistrix"
+        },
+        {
+          "label": "Mangools",
           "url": "https://mangools.com"
         }
       ],
       "extendedNotes": [
-        "Sweet-Spot-Schwelle: Keywords mit Volume 100-1.000/Mon + Difficulty < 30 = realistisch in 6-12 Mon rankbar.",
-        "Beispiel D2C-Beauty: 'rosenwasser kaufen' (KD 25, Volume 600/Mon) > 'rosenwasser wirkung' (KD 18, Volume 1.500/Mon, aber pure Informational)."
+        "Preise (Stand 12/2026 laut GründerX-Anbieterseiten): Ahrefs Starter 27 € im Monat, Lite 119 € (zzgl. Steuern); Semrush SEO 134 € im Monat bzw. 112,52 € bei Jahreszahlung; Sistrix Start 149 € im Monat zzgl. MwSt., monatlich kündbar, 14 Tage Test. Sistrix hat die besten Daten für den deutschen Markt.",
+        "Kategorie-Seiten sind im Shop oft die stärksten Seiten für Begriffe wie 'yogamatte kaufen'. Blogartikel ranken eher für Fragen ('welche yogamatte für anfänger'). Plane beides und verlinke vom Artikel auf die Kategorie.",
+        "Schwierigkeitswerte sind Schätzungen des Tool-Anbieters und unterscheiden sich je Tool. Schau dir zusätzlich die aktuellen Top-10 an: Stehen dort nur große Marken und Händler, wird es für einen neuen Shop schwer."
       ]
     },
     "schema-markup": {
       "checklist": [
-        "Product-Schema auf jeder Produktseite (Name, Preis, Verfügbarkeit, Sterne, Reviews)",
+        "Product-Markup auf jeder Produktseite (Name, Bild, Preis, Währung, Verfügbarkeit, GTIN, Marke, Bewertungen). Google nutzt das für Produkt-Snippets und Händlereinträge",
         "Organization-Schema im Footer (Logo, Adresse, Kontakt, SameAs für Social)",
         "Breadcrumb-Schema (auch wenn nicht visuell sichtbar)",
-        "FAQ-Schema bei FAQ-Sections (kann FAQ direkt in Suchergebnis anzeigen)",
-        "Review-Schema bei Customer-Reviews (Sterne in Suchergebnis)",
+        "FAQ-Markup nicht mehr für Google einplanen: Google zeigt FAQ-Rich-Results seit 07.05.2026 nicht mehr an und hat die Dokumentation entfernt",
+        "Bewertungs-Sterne für Produkte über Product-Markup mit echten Kundenbewertungen. Bewertungen über dein eigenes Unternehmen (Organization, LocalBusiness), die du selbst einsammelst, bekommen keine Sterne in der Suche",
         "Article-Schema bei Blog-Posts",
         "VideoObject-Schema bei eingebetteten Videos",
         "LocalBusiness-Schema wenn lokales Geschäft",
-        "Validierung: Rich Results Test bei Google + Schema Markup Validator",
-        "Häufige Fehler: invalid Price-Format, fehlende required Properties, gestapelte JSON-LD-Blocks"
+        "Validieren mit dem Rich-Results-Test von Google und dem Schema Markup Validator",
+        "Häufige Fehler: invalid Price-Format, fehlende required Properties, gestapelte JSON-LD-Blocks",
+        "Versand- und Rückgabe-Infos in Product-Markup bzw. Organization-Markup oder im Merchant Center hinterlegen, damit Google sie im Händlereintrag zeigen kann"
       ],
       "externalLinks": [
         {
-          "label": "Schema.org",
-          "url": "https://schema.org"
+          "label": "Google: Unterstützte strukturierte Daten",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery"
         },
         {
-          "label": "Google Rich Results Test",
+          "label": "Google: Händlereinträge (Merchant listing)",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing"
+        },
+        {
+          "label": "Google: Rezensions-Snippets",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet"
+        },
+        {
+          "label": "Google Rich-Results-Test",
           "url": "https://search.google.com/test/rich-results"
         },
         {
-          "label": "Schema-Markup Generator",
-          "url": "https://technicalseo.com/tools/schema-markup-generator/"
+          "label": "Schema Markup Validator",
+          "url": "https://validator.schema.org"
+        },
+        {
+          "label": "Google: Änderungsprotokoll der Search-Doku",
+          "url": "https://developers.google.com/search/updates"
         }
       ],
       "extendedNotes": [
-        "Shopify-Standard hat begrenzte Schema-Markup. Apps wie 'Schema Plus' oder 'JSON-LD for SEO' füllen Lücken.",
-        "Realistische CTR-Wirkung: Position 1 ohne Rich Results ~30 % CTR, mit Rich Results 35-45 % CTR. Hebel-Effekt!"
+        "Google listet in der Übersicht der unterstützten strukturierten Daten (gelesen 07.12.2026) u. a. Product, Breadcrumb, Organization, Article, Review snippet, Video und Local business. FAQ und HowTo stehen nicht mehr darauf.",
+        "Shopify-Themes liefern Product-Markup meist mit, oft aber ohne GTIN, Marke oder Bewertungen. Apps wie 'JSON-LD for SEO' oder die Bewertungs-App (Judge.me, Okendo) ergänzen das. Prüf das Ergebnis immer im Rich-Results-Test.",
+        "Strukturierte Daten sind kein Ranking-Faktor an sich. Sie entscheiden, ob Google Preis, Verfügbarkeit und Sterne neben deinem Ergebnis zeigen kann."
       ]
     },
     "content-creation": {
       "checklist": [
-        "Pillar-Article: 3.000-5.000 Wörter, ALLES zu einem Topic (z.B. 'Yogamatte kaufen, der ultimative Guide')",
-        "Cluster-Articles: 1.000-2.000 Wörter, je ein Detail (z.B. 'Yogamatte für Anfänger', 'Yogamatte aus Naturkautschuk')",
+        "Ratgeber-Hauptseite zu einem Thema (z. B. 'Yogamatte kaufen: worauf achten'), so lang wie das Thema es verlangt, mit Links auf die passenden Kategorien",
+        "Unterartikel zu Einzelfragen (z. B. 'Yogamatte für Anfänger', 'Yogamatte aus Naturkautschuk'), jeder beantwortet eine Frage gründlich",
         "Internal Linking: jeder Cluster → Pillar, Pillar → alle Cluster",
         "Frequenz: 2-4 Artikel/Mon im ersten Jahr, 4-8/Mon nach SEO-Reife",
-        "AI-Hybrid-Workflow: AI schreibt Erst-Draft → Human-Editor verfeinert + faktencheckt",
+        "KI als Hilfe für Gliederung und Entwurf nutzen, aber jeden Artikel mit eigenen Erfahrungen, eigenen Fotos und geprüften Fakten anreichern. Massenhaft erzeugte Seiten ohne Mehrwert stuft Google als Spam ein (scaled content abuse)",
         "User-Intent-Mapping: jeder Artikel hat klares 'Warum sucht User das?'",
-        "Visuals: jede 300-500 Wörter Screenshot/Infografik (Engagement-Boost)",
+        "Bilder und Grafiken dort einsetzen, wo sie etwas erklären (eigene Produktfotos, Größentabellen, Vergleiche)",
         "CTAs: jeder Artikel hat Conversion-CTA (Newsletter / Produkt-Empfehlung)",
         "Update-Strategie: Top-Performing Articles alle 6-12 Monate aktualisieren"
       ],
       "externalLinks": [
         {
-          "label": "Surfer SEO (Content-Optimization)",
+          "label": "Google: Hilfreiche Inhalte erstellen",
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "Google: KI-generierte Inhalte",
+          "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
+        },
+        {
+          "label": "Google: Spam-Richtlinien",
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+        },
+        {
+          "label": "Surfer (Content-Optimierung)",
           "url": "https://surferseo.com"
         },
         {
-          "label": "Frase (AI-Content)",
+          "label": "Frase (Content-Briefings)",
           "url": "https://www.frase.io"
-        },
-        {
-          "label": "Jasper (AI-Writer)",
-          "url": "https://www.jasper.ai"
         }
       ],
-      "description": "Content-Marketing für E-Commerce: Pillar-Content (3.000+ Wörter, Master-Topic) + Cluster-Posts (1.000-2.000 Wörter, Detail-Topics). Internal Linking aufbauen."
+      "description": "Ratgeber-Inhalte für deinen Shop: eine Hauptseite pro Thema und Unterartikel zu Einzelfragen, untereinander und mit den passenden Kategorien verlinkt.",
+      "warning": "Google definiert 'scaled content abuse' als viele Seiten, die vor allem erstellt werden, um Rankings zu manipulieren, statt Nutzern zu helfen. Das gilt unabhängig davon, ob Menschen oder KI sie schreiben."
     },
     "backlinks": {
       "checklist": [
@@ -7572,20 +7842,28 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Digital-PR: spannende Studien/Reports erstellen → Journalisten zitieren",
         "Broken-Link-Building: defekte Links bei Wettbewerbern finden → eigenen Content als Replacement vorschlagen",
         "Guest-Posts in branchen-relevanten Blogs (DA > 30, traffic > 5k/Mon)",
-        "HARO (Help A Reporter Out), Journalisten suchen Quotes",
+        "Presseanfragen von Journalisten beantworten: Connectively (früher HARO, heute bei Featured.com) ist US-lastig. Für Deutschland eher eigene Pressearbeit und Fachmedien deiner Branche",
         "Resource-Page-Links: 'best of'-Listen anstreben",
         "Brand-Mentions ohne Link in Backlinks umwandeln (Outreach an Autor)",
         "Skyscraper-Strategie: viralen Content erstellen + outreachen",
-        "Vermeiden: Link-Farmen, gekaufte Links, automatische Outreach-Spam",
+        "Vermeiden: gekaufte Links, Linktausch-Netzwerke, Massen-Gastartikel, automatisierte Outreach-Mails. Google zählt 'Kauf oder Verkauf von Links für Rankingzwecke' zu Link-Spam",
         "Monitoring: Ahrefs Backlink-Profile wöchentlich checken"
       ],
       "externalLinks": [
+        {
+          "label": "Google: Spam-Richtlinien (Link-Spam)",
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+        },
+        {
+          "label": "Connectively (früher HARO)",
+          "url": "https://www.connectively.us"
+        },
         {
           "label": "Pitchbox (Outreach)",
           "url": "https://pitchbox.com"
         },
         {
-          "label": "Hunter.io (Email-Finder)",
+          "label": "Hunter.io (E-Mail-Suche)",
           "url": "https://hunter.io"
         },
         {
@@ -7593,99 +7871,129 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://ahrefs.com/backlink-checker"
         }
       ],
-      "warning": "Google-Penalty-Risiko bei Link-Spam: manuelle Penalties können Traffic auf 0 stürzen. Lieber langsam Quality aufbauen als schnell Quantity.",
-      "description": "Backlinks bleiben Top-Ranking-Faktor. Quality > Quantity. Digital-PR + Guest-Posts + Broken-Link-Building > gekaufte Links."
+      "warning": "Kauf oder Verkauf von Links für Rankingzwecke ist laut Google Link-Spam. Gekennzeichnete Werbelinks (rel=\"sponsored\") sind erlaubt, sie bringen dir aber kein Ranking. Bei manuellen Maßnahmen bekommst du eine Nachricht in der Search Console.",
+      "description": "Links von anderen Seiten sind weiter wichtig für Rankings. Sauber bekommst du sie über Pressearbeit, eigene Daten, Hersteller- und Händlerlisten und Inhalte, die andere zitieren, nicht über Linkkauf.",
+      "extendedNotes": [
+        "Kalt-Mails, mit denen du für dein Angebot wirbst, brauchen auch gegenüber Unternehmen und Redaktionen eine vorherige ausdrückliche Einwilligung (§ 7 Abs. 2 Nr. 2 UWG). Eine Mail mit der Bitte, über dein Produkt zu berichten oder es zu verlinken, kann bereits als Werbung gelten. Halte Anfragen persönlich, mit klarem Bezug zum Empfänger, und lass dich im Zweifel beraten.",
+        "Gute Linkquellen für Shops: Hersteller- und Händlerlisten ('Wo kaufen'), Branchenverbände, lokale Presse, Testberichte mit Musterprodukt (Kennzeichnung durch den Tester), eigene Daten oder Umfragen, die andere zitieren."
+      ]
     },
     "local-international": {
       "checklist": [
         "Google Business Profile (lokal): vollständig, Öffnungszeiten, Fotos, regelmäßige Posts",
-        "Local-Citations: Yelp, Yellow Pages, branchenspezifische Verzeichnisse",
+        "Einträge in Branchenverzeichnissen mit gleichem Namen, gleicher Adresse und gleicher Telefonnummer (z. B. Gelbe Seiten, Das Örtliche, branchenspezifische Portale)",
         "International-Strategie: 1) Subdirs (deinedomain.de/en/), easier für SEO, 2) Subdomains (en.deinedomain.de), 3) ccTLDs (deinedomain.com + deinedomain.fr), höchste Local-Relevance aber teuer",
         "hreflang-Tags für Multi-Sprach-/Country-Versionen",
-        "Lokale Keywords pro Land (DeepL für Erst-Übersetzung, Native-Editor für SEO-Anpassung)",
+        "Keywords pro Land neu recherchieren (DeepL für den Entwurf, Muttersprachler für die Anpassung)",
         "Country-spezifische Backlinks aufbauen (.fr-Links für FR-Version)",
-        "Currency + Pricing pro Country (impacted Conversion-Rates)"
+        "Currency + Pricing pro Country (impacted Conversion-Rates)",
+        "Pro Land und Sprache Impressum, Widerrufsbelehrung, Preise inkl. landesüblicher Umsatzsteuer und Versandkosten prüfen, bevor die Länderversion live geht"
       ],
-      "description": "Local SEO bei lokalem Geschäft (Google Business Profile). International SEO bei Multi-Country: hreflang, Subdirs vs. Subdomains vs. ccTLDs."
+      "description": "Local SEO bei lokalem Geschäft (Google Business Profile). International SEO bei Multi-Country: hreflang, Subdirs vs. Subdomains vs. ccTLDs.",
+      "externalLinks": [
+        {
+          "label": "Google Unternehmensprofil",
+          "url": "https://business.google.com/de/business-profile/"
+        },
+        {
+          "label": "Google: Lokalisierte Versionen (hreflang)",
+          "url": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+        },
+        {
+          "label": "GründerX-Anbieterseite: DeepL Pro",
+          "url": "/anbieter/deepl-pro"
+        }
+      ]
     },
     "ai-seo-geo-eeat": {
       "checklist": [
-        "**E-E-A-T-Optimierung** (Experience, Expertise, Authoritativeness, Trustworthiness): Author-Bios mit Credentials, Founder-Story-Page, Trust-Signals (Zertifikate, Awards, Pressespiegel), Reviews-Aggregation (Trusted Shops + Trustpilot)",
-        "**Author-Schema + Personal-Branding**: jeder Blog-Artikel hat Author-Markup mit verifizierter LinkedIn/Twitter/Google-Profile-Verlinkung. Steigert E-E-A-T-Score deutlich seit 2024",
-        "**GEO (Generative Engine Optimization)**, neuer SEO-Tier: Optimierung für Google AI Overviews + ChatGPT-Search + Perplexity. LLM-friendly Content (klare Struktur, FAQ-Format, Statistik-Citations)",
-        "**LLM-Visibility-Tracking**: Profound (250 $/Mon, trackt Brand-Erwähnungen in ChatGPT/Perplexity/Gemini), Otterly (Mid-Market). Pflicht für Brands die AI-Search-relevant sein wollen",
-        "**Content-Format für AI-Search**: Klare Frage-Antwort-Struktur, Definition-Boxen, Comparison-Tables, Stat-Citations mit Quellen. AI bevorzugt strukturierten Content für Snippet-Erwähnung",
-        "**FAQ-Schema überall**: nicht nur auf FAQ-Seite, auf Produkt-Pages + Kategorie-Pages + Blog-Posts. Direktes Snippet-in-Suche-Display + AI-Search-Bevorzugung",
-        "**Programmatic SEO**: Template-basierte Page-Generierung für Long-Tail-Keywords (z.B. 'Yogamatte für [Anwendung]' × 50 Anwendungen = 50 SEO-Pages). Tools: Webflow CMS + Whalesync, oder Custom-Setup",
-        "**Programmatic-Sweet-Spot**: 100-1.000+ ähnliche Keyword-Variationen mit ähnlicher Search-Intent. Standorte, Anwendungen, Größen, Eigenschaften als Variations",
-        "**Site-Search-Optimization** (interne Suche): Algolia (Premium), Klevu (E-Commerce-spezialisiert), Searchanise (Shopify). Schlechte interne Suche = 30-50 % verlorene Sales",
-        "**YouTube-SEO**: eigener Brand-Channel mit Search-optimierten Videos. Tools: TubeBuddy, VidIQ. Title + Description + Tags + Thumbnail + Chapters für SEO + Watch-Time",
-        "**Pinterest-SEO**: Pinterest ist Search-Engine (nicht Social-Media). Pinterest Trends + Keyword-optimierte Pin-Beschreibungen + Idea-Pins für Discovery",
-        "**Voice-Search-Optimization**: Long-Tail-Keywords in natürlicher Sprache ('wie wasche ich seide' statt 'seide waschen'). Featured-Snippets sind Voice-Search-Antworten",
-        "**Content-Optimization-Tools**: Surfer SEO (NLP-basierter Content-Score, 60-200 $/Mon), Clearscope (Premium-Editorial, 170+ $/Mon), Frase (AI-Briefs, 45 $/Mon)",
-        "**Helpful-Content-Update**: Google's 'Helpful Content System' priorisiert echten User-Value über AI-Mass-Content. Faktoren: Author-Expertise, Original-Forschung, Erfahrungs-basierte Insights",
-        "**SEO-Traffic-CRO**: SEO-Visitor sind 'kalt' (Awareness/Research-Phase). Andere CRO-Strategie als Paid: Trust-Signals, Vergleiche, Educational-Content vor Sales-CTA"
+        "E-E-A-T (Erfahrung, Expertise, Autorität, Vertrauen): Autorenangaben mit echter Qualifikation, Über-uns-Seite mit Gründern und Firmendaten, Impressum, nachvollziehbare Kundenbewertungen",
+        "Autorenprofile: jeder Ratgeber mit Autor, Datum und Link auf ein Profil. Sinnvoll für Leser, kein Trick für Google",
+        "Für KI-Antworten in Google (AI Overviews, AI Mode) gelten laut Google die normalen SEO-Grundlagen: indexierbare Seiten, hilfreiche Inhalte, gute Seitenerfahrung. Google schreibt, dass du dafür keine neuen maschinenlesbaren Dateien, KI-Textdateien oder spezielles Markup brauchst",
+        "llms.txt: Google Search nutzt diese Dateien laut eigener Doku nicht, sie schaden aber auch nicht. Andere Dienste können sie lesen",
+        "Sichtbarkeit in KI-Antworten messen: Google zeigt in der Search Console Daten zu AI Overviews und AI Mode. Für ChatGPT und Perplexity gibt es Tools wie Profound und Otterly",
+        "Inhalte, die nur du liefern kannst: eigene Tests, Maße, Fotos, Erfahrungen aus dem Kundenservice. Google nennt 'non-commodity content' als wichtig für KI-Funktionen",
+        "Programmatic SEO (viele Seiten aus einer Vorlage, z. B. 'Yogamatte für [Anwendung]'): nur, wenn jede Seite eigenen Nutzen hat. Sonst fällt das unter 'scaled content abuse'",
+        "Faustregel für Programmatic SEO: Gibt es für jede Variante echte Suchnachfrage und eigene Inhalte (eigene Produkte, Daten, Bilder)? Wenn nein, lieber weniger Seiten",
+        "Interne Shopsuche verbessern: Algolia, Klevu, Searchanise (Shopify). Such-Logs zeigen dir, wonach Kunden suchen und nichts finden",
+        "YouTube: eigener Kanal mit Anleitungen und Produktvideos, Titel, Beschreibung und Kapitel wie Suchtexte schreiben. Tools: TubeBuddy, vidIQ",
+        "Pinterest: funktioniert wie eine Suchmaschine für Ideen. Pinterest Trends zeigt, wonach gesucht wird",
+        "Fragen in natürlicher Sprache als Zwischenüberschriften und direkt darunter eine kurze Antwort, das hilft Lesern und Suchmaschinen",
+        "Content-Tools: Surfer, Clearscope, Frase. Sie vergleichen deinen Text mit den Top-Ergebnissen. Nützlich als Prüfliste, kein Ersatz für eigene Inhalte",
+        "Google bewertet die Hilfreichkeit von Inhalten in seinen Kern-Rankingsystemen. Masseninhalte ohne eigenen Mehrwert verlieren, egal ob von Menschen oder KI geschrieben",
+        "Besucher aus der Suche sind oft noch in der Recherche: Vergleiche, Größenberater, Bewertungen und klare Versand- und Rückgabe-Infos helfen mehr als ein harter Kauf-Button"
       ],
       "externalLinks": [
         {
-          "label": "Google Search Central E-E-A-T",
+          "label": "Google: Optimierung für KI-Funktionen (AI optimization guide)",
+          "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        },
+        {
+          "label": "Google: KI-Funktionen und deine Website",
+          "url": "https://developers.google.com/search/docs/appearance/ai-features"
+        },
+        {
+          "label": "Google: Hilfreiche Inhalte erstellen",
           "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
         },
         {
-          "label": "Profound (GEO + AI-Search-Tracking)",
+          "label": "Google: Spam-Richtlinien",
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+        },
+        {
+          "label": "Profound (Sichtbarkeit in KI-Antworten)",
           "url": "https://www.tryprofound.com"
         },
         {
-          "label": "Otterly (LLM-Visibility-Tracking)",
+          "label": "Otterly (Sichtbarkeit in KI-Antworten)",
           "url": "https://otterly.ai"
         },
         {
-          "label": "Whalesync (CMS-zu-Webflow für Programmatic)",
-          "url": "https://whalesync.com"
+          "label": "Whalesync (Daten für Programmatic SEO)",
+          "url": "https://www.whalesync.com"
         },
         {
-          "label": "Webflow CMS (Programmatic-Friendly)",
-          "url": "https://webflow.com"
+          "label": "GründerX-Anbieterseite: Webflow",
+          "url": "/anbieter/webflow-cms"
         },
         {
-          "label": "Surfer SEO (NLP-Content-Optimization)",
+          "label": "Surfer",
           "url": "https://surferseo.com"
         },
         {
-          "label": "Clearscope (Content-Score)",
+          "label": "Clearscope",
           "url": "https://www.clearscope.io"
         },
         {
-          "label": "Algolia (Site-Search-Optimization)",
+          "label": "Algolia",
           "url": "https://www.algolia.com"
         },
         {
-          "label": "Klevu (E-Commerce-Search)",
+          "label": "Klevu",
           "url": "https://www.klevu.com"
         },
         {
-          "label": "Searchanise (Shopify-Search)",
-          "url": "https://searchanise.com"
+          "label": "Searchanise",
+          "url": "https://searchanise.io"
         },
         {
-          "label": "Pinterest Trends (Pinterest-SEO)",
+          "label": "Pinterest Trends",
           "url": "https://trends.pinterest.com"
         },
         {
-          "label": "TubeBuddy (YouTube-SEO)",
+          "label": "TubeBuddy",
           "url": "https://www.tubebuddy.com"
         }
       ],
-      "warning": "AI-Search disrupiert klassisches SEO 2025-26. Brand-Owner die nur auf klassische Google-Search optimieren verlieren in 12-24 Monaten 30-50 % Organic-Traffic. GEO + E-E-A-T + Brand-Building sind neue Foundation.",
+      "warning": "Viele GEO- und AEO-Tipps sind Behauptungen von Tool-Anbietern. Google schreibt in seinem AI optimization guide, dass Optimierung für KI-Suche Teil normaler SEO ist und dass viele 'Hacks' nicht wirken. Investiere zuerst in Inhalte und Daten, die nur du hast.",
       "extendedNotes": [
-        "**AI-Search-Disruption-Realität 2026**: Google AI Overviews zeigen direkt Antworten ohne Click. Chatgpt-Search + Perplexity steigen rapide. Klassische SERP-CTR fällt 30-50 % bei Informational-Keywords. Lösung: Brand-Building + GEO + Money-Keyword-Fokus.",
-        "**E-E-A-T-Hebel**: Google's Quality Rater Guidelines explizit erwähnen Author-Expertise + First-Hand-Experience. Brands ohne Author-Profiles verlieren Ranking gegen Brands die das richtig machen.",
-        "**Programmatic-SEO-ROI**: 1.000 Long-Tail-Pages × 10 Visits/Mon × 1 % Conversion × 50 € AOV = 5.000 €/Mon zusätzlich. Setup einmalig 4-8 Wochen, danach skaliert ohne weitere Content-Kosten.",
-        "**Site-Search-ROI**: Klevu/Algolia-Implementation steigert E-Commerce-Conversion 10-30 % bei 5 % der User die internal Search nutzen. Pflicht ab 100+ SKUs.",
-        "**Content-Frequency vs. Quality 2026**: 1 hochwertiger 3.000-Wort-Pillar-Artikel mit Original-Research > 10 generic AI-Mass-Articles. Helpful-Content-Update bestraft Mass-AI-Content.",
-        "**Featured-Snippets-Praxis**: gezielte Question-Format-Sub-Headings (H2/H3) + 40-50-Wort-Antwort direkt darunter = höhere Snippet-Wahrscheinlichkeit. AI-Search bevorzugt diese Format."
+        "Google hat am 15.05.2026 einen eigenen Leitfaden zur Optimierung für KI-Funktionen veröffentlicht. Darin räumt Google mit verbreiteten AEO-/GEO-Mythen auf: keine speziellen Dateien oder Markups nötig, kein Zerstückeln von Texten in kleine Häppchen, keine ideale Seitenlänge. Strukturierte Daten sind für KI-Funktionen nicht erforderlich, für Rich Results aber weiter nützlich.",
+        "Bei Informationsfragen beantworten KI-Übersichten die Frage oft direkt in der Suche. Für Shops heißt das: Kategorie- und Produktseiten mit eigenen Daten (Maße, Material, Vergleiche, Bewertungen) werden wichtiger, generische Ratgeber verlieren eher Klicks.",
+        "Programmatic SEO rechnet sich nur mit echten Daten pro Seite. Prüf vorher an 10 Beispielseiten, ob jede für sich eine Suchanfrage besser beantwortet als die aktuellen Top-Ergebnisse.",
+        "Interne Suche: Werte einen Monat Such-Logs aus. Suchbegriffe ohne Treffer zeigen dir fehlende Produkte, fehlende Synonyme und Themen für neue Kategorie-Seiten.",
+        "Fragen als Zwischenüberschrift plus kurze Antwort direkt darunter machen Texte leichter überfliegbar. Einen Bonus nur dafür gibt es laut Google nicht."
       ],
-      "description": "SEO-Landschaft 2026: Google AI Overviews, ChatGPT-Search, Perplexity zerschneiden 30-50 % der klassischen Click-Through-Rates. GEO (Generative Engine Optimization) + E-E-A-T + Programmatic SEO sind neue Pflicht-Disziplinen."
+      "description": "Was 2026 für Suche und KI-Antworten zählt: hilfreiche Inhalte mit eigenen Daten, E-E-A-T, sauberes Messen der Sichtbarkeit in AI Overviews und ChatGPT, Programmatic SEO nur mit echtem Nutzen pro Seite."
     }
   },
   "b2b-saas-spezifika": {
@@ -11124,21 +11432,26 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "meta-ads-setup": {
     "phase1-business-manager": {
       "checklist": [
-        "business.facebook.com öffnen + 'Konto erstellen'",
-        "Unternehmens-Name (= Firmenname) + dein Name + Business-Email",
-        "Unternehmens-Adresse + USt-ID",
-        "Zeitzone + Währung (EUR) setzen",
-        "2-Faktor-Authentifizierung aktivieren (Pflicht seit 2024)",
-        "Backup-Admin hinzufügen (2. Founder mit Admin-Rechten)",
-        "Email-Bestätigung in deinem Posteingang klicken"
+        "business.facebook.com öffnen und ein Business-Portfolio anlegen (so heißt der frühere Business Manager heute, du verwaltest es in der Meta Business Suite unter Einstellungen)",
+        "Name = Firmenname wie im Impressum, dazu dein Name und eine Firmen-Mailadresse",
+        "Unternehmensadresse und USt-IdNr. eintragen",
+        "Zeitzone Europe/Berlin und Währung EUR setzen, nachträgliche Änderungen am Werbekonto sind umständlich",
+        "Zwei-Faktor-Authentifizierung für dein Facebook-Profil aktivieren und im Portfolio für alle Admins verlangen",
+        "Zweiten Admin hinzufügen (Mitgründer oder eine Vertrauensperson mit eigenem Profil), damit eine Sperre deines Profils nicht das ganze Portfolio blockiert",
+        "Bestätigungsmail im Postfach anklicken",
+        "Optional, aber hilfreich: Unternehmensverifizierung unter Sicherheitscenter starten (Handelsregisterauszug, Gewerbeanmeldung oder Rechnung mit Firmenadresse bereithalten)"
       ],
       "externalLinks": [
         {
-          "label": "Meta Business Manager",
+          "label": "Meta Business Suite",
           "url": "https://business.facebook.com"
         }
       ],
-      "warning": "NIEMALS Ad-Account direkt aus Privat-Profil heraus erstellen. Bei Profil-Sperre = Werbung sofort weg. Business Manager ist Pflicht-Layer."
+      "warning": "Leg Werbekonten immer in einem Business-Portfolio an und gib Agenturen nur Partnerzugriff auf deine Assets. Wenn eine Agentur das Konto in ihrem Portfolio anlegt, gehören ihr Pixel-Daten und Zielgruppen.",
+      "extendedNotes": [
+        "Meta sperrt Werbekonten automatisiert, oft wegen eines Problems am persönlichen Profil eines Admins. Zwei Admins mit gepflegten, echten Profilen und aktivierter Zwei-Faktor-Anmeldung sind die einfachste Absicherung.",
+        "Selbst machen oder abgeben: Das Setup in diesem Guide schaffst du an einem Tag. Wenn du eine Agentur beauftragst, achte darauf, dass Portfolio, Werbekonto, Pixel und Zielgruppen in deinem Besitz bleiben, die Agentur nur Partnerzugriff bekommt, die Vergütung schriftlich steht (Pauschale oder Prozent vom Werbebudget) und du jederzeit Lesezugriff auf alle Zahlen hast."
+      ]
     },
     "phase2-asset-setup": {
       "checklist": [
@@ -11151,14 +11464,15 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     },
     "phase3-pixel-capi": {
       "checklist": [
-        "Business Manager → 'Datenquellen' → 'Pixel' → 'Erstellen'",
+        "Events Manager öffnen → Datenquelle verbinden → Web → Pixel (heißt dort 'Datensatz') erstellen",
         "Pixel-Name: Brand-Name + '-Pixel'",
         "Webseite-URL eingeben",
         "Shopify-Brands: 'Facebook & Instagram'-App installieren → Pixel + CAPI automatisch",
         "Non-Shopify: Pixel-Code in <head>-Tag der Webseite oder via GTM",
         "Standard-Events einrichten: PageView, ViewContent, AddToCart, InitiateCheckout, Purchase",
         "CAPI aktivieren (Shopify automatisch, sonst sGTM via Stape)",
-        "Meta Pixel Helper (Chrome-Extension) installieren + Pixel auf eigener Seite testen"
+        "Chrome-Erweiterung 'Meta Ads Data Advisor' (früher Meta Pixel Helper) installieren und auf deiner Seite prüfen, ob die Events ankommen",
+        "Pixel und Conversions API nur nach Zustimmung im Cookie-Banner auslösen: Der Pixel setzt Cookies und liest Browserdaten, dafür brauchst du eine Einwilligung (§ 25 TDDDG). Auch serverseitige Events schickst du nur für Besucher mit Einwilligung"
       ],
       "externalLinks": [
         {
@@ -11166,28 +11480,48 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://business.facebook.com/events_manager2"
         },
         {
-          "label": "Shopify Meta-App (Shop-Setup)",
+          "label": "Shopify-App Facebook & Instagram",
           "url": "https://apps.shopify.com/facebook"
         },
         {
-          "label": "→ Pixel+CAPI Detail-Playbook",
+          "label": "Meta Ads Data Advisor (früher Pixel Helper)",
+          "url": "https://chromewebstore.google.com/detail/fdgfkebogiimcoedlicjlajpkdmockpc"
+        },
+        {
+          "label": "Pixel + CAPI im Detail: Guide Performance-Marketing-Stack",
           "url": "/playbook/performance-marketing-stack"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Stape (Server-Side Tagging)",
+          "url": "/anbieter/stape-sgtm"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Usercentrics (Cookie-Banner)",
+          "url": "/anbieter/usercentrics"
+        },
+        {
+          "label": "§ 25 TDDDG",
+          "url": "https://www.gesetze-im-internet.de/ttdsg/__25.html"
         }
+      ],
+      "extendedNotes": [
+        "Die Chrome-Erweiterung mit der ID fdgfkebogiimcoedlicjlajpkdmockpc heißt im Chrome Web Store inzwischen 'Meta Ads Data Advisor' (geprüft 07.12.2026). Wenn du Anleitungen zum 'Pixel Helper' liest, ist diese Erweiterung gemeint.",
+        "Conversions API ohne Shopify: Stape hostet serverseitiges Google Tag Manager, gratis bis 10.000 Anfragen, Pro ab 17 $ im Monat bei Jahreszahlung (Stand 12/2026 laut GründerX-Anbieterseite). Alternativ bieten viele Shop-Plugins eine direkte CAPI-Anbindung."
       ]
     },
     "phase4-domain-aem": {
       "checklist": [
-        "Business Manager → 'Brand Safety' → 'Domains' → 'Domain hinzufügen'",
-        "Eigene Domain (z.B. brandx.de) eingeben",
-        "Verifizierungs-Methode: DNS-TXT-Record (Standard) oder Meta-Tag",
-        "Bei DNS: TXT-Record in IONOS/Cloudflare/Namecheap einfügen",
-        "Auf 'Verifizieren' klicken (DNS-Propagation 1-48h)",
-        "Events Manager → Pixel → 'Aggregated Event Measurement'",
-        "Top-8-Events priorisieren: 1) Purchase, 2) AddToCart, 3) InitiateCheckout, 4) ViewContent, ...",
-        "Value-Optimization aktivieren für Purchase (Bidding auf Revenue statt nur Conversions)"
+        "Business-Einstellungen → Markensicherheit → Domains → Domain hinzufügen",
+        "Eigene Domain (z. B. brandx.de) eingeben",
+        "Bestätigungsweg wählen: DNS-TXT-Eintrag (empfohlen), Meta-Tag im <head> oder HTML-Datei",
+        "Bei DNS: TXT-Eintrag bei deinem Domain-Anbieter (IONOS, Strato, Cloudflare, INWX) einfügen",
+        "Auf 'Bestätigen' klicken. DNS-Änderungen sind meist nach Minuten sichtbar, manchmal erst nach Stunden",
+        "Im Events Manager prüfen, ob es bei deinem Pixel noch einen Bereich 'Messung aggregierter Events' gibt. In vielen Konten hat Meta diese Einstellung entfernt, dann ist nichts zu tun",
+        "Falls der Bereich noch da ist: Purchase ganz oben einordnen, dann InitiateCheckout, AddToCart, ViewContent",
+        "Für Kauf-Events Wert und Währung mitsenden (value, currency), damit du später auf Umsatz statt nur auf Anzahl optimieren kannst"
       ],
-      "warning": "Ohne Domain-Verifizierung: kein iOS-Tracking, Lookalike-Audiences nicht möglich, Performance -30-60 %.",
-      "description": "Pflicht seit iOS 14.5: Domain verifizieren + max 8 Conversion-Events priorisieren. Ohne das kein Tracking auf iOS-User."
+      "warning": "Die Domain-Bestätigung beweist Meta, dass die Domain dir gehört. Ohne sie kannst du Link-Vorschauen deiner Seite nicht bearbeiten, und andere könnten Inhalte deiner Domain bewerben.",
+      "description": "Domain im Business-Portfolio bestätigen und prüfen, ob die Event-Einstellungen für iOS-Messung bei dir noch nötig sind. Früher musstest du hier acht Events priorisieren, in vielen Konten hat Meta das abgeschafft."
     },
     "phase5-werbekonto": {
       "checklist": [
@@ -11195,11 +11529,21 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Werbekonto-Name: Brand-Name + Markt (z.B. 'BrandX-DE')",
         "Zeitzone: Europe/Berlin",
         "Währung: EUR",
-        "Zahlungsmethode hinzufügen: Kreditkarte (Standard) oder SEPA-Lastschrift",
-        "Rechnungsadresse + USt-ID einfügen (Pflicht für Reverse-Charge)",
-        "Spending-Limit setzen (z.B. 5.000 €/Mon Cap als Schutz)"
+        "Zahlungsart hinzufügen: Kreditkarte, Debitkarte, PayPal oder Lastschrift, je nachdem, was Meta deinem Konto anbietet",
+        "Rechnungsadresse und USt-IdNr. eintragen. Meta rechnet aus Irland ab (Meta Platforms Ireland), die Umsatzsteuer schuldest dann du nach § 13b UStG und ziehst sie als Vorsteuer wieder ab",
+        "Ausgabenlimit für das Konto setzen (Kontoausgabenlimit), z. B. das Doppelte deines geplanten Monatsbudgets"
       ],
-      "description": "Werbekonto unter Business Manager. Zahlung per Kreditkarte / SEPA / PayPal. Mehrere Werbekonten möglich (z.B. 1 pro Marktplatz)."
+      "description": "Werbekonto unter Business Manager. Zahlung per Kreditkarte / SEPA / PayPal. Mehrere Werbekonten möglich (z.B. 1 pro Marktplatz).",
+      "externalLinks": [
+        {
+          "label": "§ 13b UStG (Reverse Charge)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__13b.html"
+        }
+      ],
+      "extendedNotes": [
+        "Als Kleinunternehmer schuldest du die Umsatzsteuer auf Meta-Rechnungen ebenfalls (§ 13b Abs. 5 UStG gilt für Unternehmer), darfst sie aber nicht als Vorsteuer abziehen. Rechne die 19 % in dein Werbebudget ein und melde sie in der Umsatzsteuer-Voranmeldung des Monats.",
+        "Meta zieht Beträge oft in Teilsummen ein, sobald ein Abrechnungsschwellenwert erreicht ist. Die Rechnungen findest du im Abrechnungs-Bereich des Werbekontos, lade sie monatlich für die Buchhaltung herunter."
+      ]
     },
     "phase6-audiences": {
       "checklist": [
@@ -11207,60 +11551,115 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Custom Audience 1: 'Website-Besucher 30 Tage' (Pixel-basiert)",
         "Custom Audience 2: 'AddToCart-Visitors 30 Tage' (Cart-Abandoner-Pool)",
         "Custom Audience 3: 'Käufer 180 Tage' (Repeat-Buyer-Source)",
-        "Custom Audience 4: 'Email-Liste hochladen' (CSV-Upload, gehashte Emails)",
-        "Custom Audience 5: 'Insta-Page-Engager 90 Tage' (Organic-Reach-Reaktivierung)",
-        "Lookalike erstellen: Source = 'Käufer 180 Tage', Country = DE, Size = 1 % (kleinste = ähnlichste)",
-        "Weitere Lookalikes: 2 %, 3 %, 5 % (für Skalierung später)"
+        "Custom Audience 4: Kundenliste hochladen (Meta hasht die Daten). Nur Kunden, die dafür eingewilligt haben, siehe Hinweis unten",
+        "Custom Audience 5: Instagram- oder Facebook-Interaktionen der letzten 90 Tage",
+        "Lookalike erstellen: Quelle 'Käufer 180 Tage', Land Deutschland, Größe 1 %. Ist die Quellgruppe zu klein, lehnt Meta das Erstellen ab, dann mit Website-Besuchern als Quelle arbeiten",
+        "Alternativ ohne Lookalike starten: Advantage+-Zielgruppe bzw. breites Targeting, deine Custom Audiences nur als Vorschlag mitgeben"
       ],
-      "description": "Custom Audiences (eigene Käufer/Visitors) + Lookalike-Audiences (ähnliche User) sind die Foundation für gute Targeting-Performance."
+      "description": "Custom Audiences (eigene Besucher und Käufer) und Lookalikes (ähnliche Nutzer) als Zielgruppen oder Ausschlüsse. Bei kleinen Shops oft besser: breit starten und Custom Audiences nur ausschließen.",
+      "warning": "Kundenlisten an Meta zu übertragen ist datenschutzrechtlich heikel: Deutsche Aufsichtsbehörden halten dafür in der Regel eine Einwilligung der Kunden für nötig. Wenn du keine hast, lass die Liste weg und arbeite mit Pixel-Zielgruppen von Besuchern, die im Cookie-Banner zugestimmt haben.",
+      "extendedNotes": [
+        "Bei kleinen Shops sind die Zielgruppen oft zu klein für eigene Anzeigengruppen. Dann ist eine breite Kampagne mit Advantage+-Zielgruppe meist der bessere Start, und die Custom Audiences nutzt du als Ausschluss (z. B. Käufer der letzten 30 Tage ausschließen)."
+      ]
     },
     "phase7-erste-kampagne": {
       "checklist": [
-        "Ads Manager → '+ Erstellen' → Ziel: 'Verkäufe' (Conversion)",
-        "Performance-Goal: 'Maximize number of conversions' (Start) oder 'Maximize value' (mit Pixel-Value-Tracking)",
+        "Werbeanzeigenmanager → Erstellen → Ziel 'Umsatz'",
+        "Optimierung: 'Anzahl der Conversions maximieren' für den Start, 'Wert maximieren' erst, wenn Kaufwerte sauber ankommen",
         "Conversion-Location: Website (nicht Catalog/Shopping App)",
-        "Pixel auswählen + Pixel-Event: 'Purchase'",
+        "Datensatz (Pixel) und Conversion-Event 'Purchase' wählen. Bei wenigen Käufen pro Woche auf ein früheres Event (AddToCart oder InitiateCheckout) optimieren",
         "Ad-Set 1: Tagesbudget 30 €, Targeting Lookalike 1% Käufer, Optimierung Conversions",
         "Ad-Set 2: Tagesbudget 30 €, Targeting Custom Audience 'AddToCart-Abandoner', Retargeting",
         "Ad-Set 3 (optional): Tagesbudget 30 €, Targeting Broad (Open-Targeting für Algorithmus)",
         "Pro Ad-Set: 2 Creatives (1 UGC-Video + 1 Carousel oder Static Image)",
         "Headline + Primary Text + CTA pro Creative (max 5 Headlines, max 5 Texte für Dynamic Creative)",
         "Placement: Advantage+ Placements (Algorithmus optimiert über Reels/Feed/Stories)",
-        "Sprache: Deutsch + Englisch (für Touristen-Reach)"
+        "Sprache und Region: nur die Länder, in die du wirklich lieferst, und Anzeigentexte in der Sprache der Zielgruppe",
+        "Prüfen, ob Meta für dein Ziel eine Advantage+-Kampagne vorschlägt: weniger Einstellungen, Meta verteilt Budget und Zielgruppe selbst. Für den ersten Test mit wenig Daten oft einfacher"
       ],
-      "description": "Conversion-Kampagne (= Sales-Optimization). Struktur: Campaign → Ad Set (Targeting) → Ad (Creative). 3-2-2-Setup empfohlen für Start."
+      "description": "Umsatz-Kampagne anlegen: Kampagne → Anzeigengruppe (wen) → Anzeige (was). Für den Start reichen eine Kampagne, zwei Anzeigengruppen und je zwei bis drei Anzeigen.",
+      "extendedNotes": [
+        "Lernphase: Der Ads Manager zeigt pro Anzeigengruppe 'Lernphase' oder 'Lernen eingeschränkt'. Eingeschränkt heißt, es kommen zu wenige Conversions zusammen. Dann Anzeigengruppen zusammenlegen, Budget bündeln oder auf ein früheres Event optimieren.",
+        "Budget-Rechnung vor dem Start: Wenn dein Produkt 40 € Deckungsbeitrag bringt und ein Kauf über Werbung 30 € kostet, verdienst du 10 €. Leg dir vor dem Test fest, welche Kosten pro Kauf du höchstens zahlst.",
+        "Seit 06.10.2025 liefert Meta in der EU keine Anzeigen zu politischen, Wahl- und gesellschaftlichen Themen mehr aus (Meta-Mitteilung vom Juli 2025 wegen der EU-Verordnung TTPA). Wenn deine Anzeige ein gesellschaftliches Thema berührt (z. B. Umwelt, Arbeit), kann sie deshalb abgelehnt werden."
+      ]
     },
     "phase8-publish-review": {
       "checklist": [
         "Pre-Publish-Check: Pixel feuert? Domain verifiziert? Targeting korrekt? Budget plausibel?",
-        "Compliance-Checks: kein 'Vorher-Nachher', keine 'Du'-Anrede in Text, keine ungeprüften Health-Claims",
+        "Richtlinien-Check: keine Vorher-Nachher-Bilder bei Gesundheit und Körper, keine unbelegten Heilversprechen, keine Aussagen, die persönliche Eigenschaften des Lesers unterstellen ('Bist du übergewichtig?'). Die Du-Ansprache selbst ist erlaubt",
         "Publish-Button klicken",
         "Status checken: 'In Review' → 'Active' (1-24h)",
         "Bei 'Rejected': Klick auf Ad → Review-Begründung lesen + Fix",
         "Erste 24-48h NICHT optimieren, Algorithmus braucht Learning-Phase",
         "Day-3 erste Performance-Review: ROAS, CPM, CTR, CPC",
-        "Day-7 entscheiden: Skalieren (Tagesbudget +20-50%) oder Killen (ROAS < 1)"
+        "Nach 7 Tagen entscheiden: Budget in Schritten erhöhen, wenn die Kosten pro Kauf unter deiner Grenze liegen, sonst Anzeigen austauschen oder pausieren"
       ],
-      "warning": "Meta-Ad-Review dauert 1-24h. Falls abgelehnt: Creative anpassen + neu submitten. Bei wiederholten Ablehnungen: Account-Quality-Score sinkt.",
-      "description": "Vor Publish: Compliance-Review von Meta (1-24h). Häufigste Ablehnungs-Gründe: Vorher-Nachher, Übertreibungen, Personalisierung in Body-Text."
+      "warning": "Meta prüft Anzeigen meist innerhalb von 24 Stunden. Wiederholte Ablehnungen können zu Einschränkungen des Werbekontos führen. Lies die Begründung, korrigiere die Anzeige und beantrage nur dann eine erneute Prüfung, wenn du die Ablehnung für falsch hältst.",
+      "description": "Vor der Freischaltung prüft Meta jede Anzeige. Häufige Ablehnungsgründe: Vorher-Nachher-Bilder, übertriebene Versprechen und Texte, die dem Leser persönliche Eigenschaften unterstellen (Gesundheit, Finanzen, Herkunft).",
+      "externalLinks": [
+        {
+          "label": "Meta Werberichtlinien",
+          "url": "https://transparency.meta.com/policies/ad-standards/"
+        },
+        {
+          "label": "Meta: Datenschutzverstöße und persönliche Eigenschaften",
+          "url": "https://transparency.meta.com/policies/ad-standards/objectionable-content/privacy-violations-personal-attributes/"
+        },
+        {
+          "label": "Meta: Ende politischer Anzeigen in der EU",
+          "url": "https://about.fb.com/news/2025/07/ending-political-electoral-and-social-issue-advertising-in-the-eu/"
+        }
+      ]
     }
   },
   "klaviyo-setup": {
     "phase1-account": {
       "checklist": [
-        "klaviyo.com/sign-up öffnen",
-        "Business-Email + Passwort + Firmen-Name",
-        "Industry wählen (Beauty, Apparel, Electronics, etc., beeinflusst Templates)",
-        "Anzahl monatlicher Sends erwartet (relevant für Plan-Empfehlung)",
-        "Account-Sprache: Deutsch (für Templates), aber Klaviyo-UI primär englisch",
-        "2FA aktivieren (Pflicht seit 2024)"
+        "klaviyo.com/de/sign-up öffnen und mit einer Firmen-Mailadresse registrieren (nicht der privaten)",
+        "Firmenname, Website und Absenderadresse angeben. Die Postanschrift erscheint später in der Fußzeile jeder Mail",
+        "Branche wählen, sie beeinflusst nur die vorgeschlagenen Vorlagen",
+        "Tarif: Zum Einrichten reicht der Gratis-Tarif (bis 250 aktive Profile, 500 Mails im Monat, Stand 12/2026). Erst upgraden, wenn der Welcome-Flow steht",
+        "Sprache und Zeitzone (Europe/Berlin) in den Kontoeinstellungen setzen, Vorlagen auf Deutsch schreiben",
+        "Zwei-Faktor-Anmeldung aktivieren und einen zweiten Admin anlegen, damit du bei Verlust des Handys nicht ausgesperrt bist",
+        "Auftragsverarbeitungsvertrag (Data Processing Agreement) von Klaviyo herunterladen und ablegen"
       ],
       "externalLinks": [
         {
-          "label": "Klaviyo Anmeldung",
-          "url": "https://www.klaviyo.com/signup"
+          "label": "Klaviyo Registrierung",
+          "url": "https://www.klaviyo.com/de/sign-up"
+        },
+        {
+          "label": "Klaviyo Preise",
+          "url": "https://www.klaviyo.com/pricing"
+        },
+        {
+          "label": "Klaviyo Data Processing Agreement",
+          "url": "https://www.klaviyo.com/legal/data-processing-agreement"
+        },
+        {
+          "label": "Data Privacy Framework: Liste zertifizierter US-Firmen",
+          "url": "https://www.dataprivacyframework.gov/list"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Klaviyo",
+          "url": "/anbieter/klaviyo"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Omnisend (Alternative)",
+          "url": "/anbieter/omnisend"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Brevo (Alternative)",
+          "url": "/anbieter/brevo"
         }
-      ]
+      ],
+      "extendedNotes": [
+        "Preise (klaviyo.com/pricing, gelesen 07.12.2026): gratis bis 250 aktive Profile und 500 Mails im Monat, E-Mail-Tarif ab 20 $ im Monat für 500 aktive Profile und 5.000 Mails. SMS und Push gibt es als Zusatz. Abgerechnet wird nach aktiven Profilen, nicht nach allen gespeicherten Kontakten.",
+        "Klaviyo ist ein US-Unternehmen. Für die Datenschutzerklärung brauchst du: Name des Anbieters, Zweck, Rechtsgrundlage (Einwilligung) und die Grundlage für die Übermittlung in die USA. Ob ein Anbieter unter dem EU-US Data Privacy Framework zertifiziert ist, prüfst du in der offiziellen Liste auf dataprivacyframework.gov.",
+        "Wenn dir US-Datentransfer zu heikel ist: rapidmail und CleverReach speichern in Deutschland bzw. der EU, haben aber weniger Shop-Automationen. Vergleich im Guide 'Email-Marketing-Stack'."
+      ],
+      "warning": "Leg das Konto auf die Firma an, nicht auf eine Agentur oder einen Freelancer. Wer das Konto besitzt, besitzt die Liste und die Einwilligungsnachweise."
     },
     "phase2-shop-integration": {
       "checklist": [
@@ -11269,30 +11668,55 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Andere Shops: API-Key generieren + in Klaviyo eintragen",
         "Daten-Sync abwarten (5-30 min für Erst-Import)",
         "Verifizieren: Klaviyo-Profile-Seite zeigt jetzt deine Shop-Kunden",
-        "Browse-Tracking-Pixel auf Webseite einbauen (Shopify auto, sonst manuell in <head>)",
-        "Test: eigene Email öffnen → Klaviyo-Profil sollte 'last_email_open' tracken"
+        "Onsite-Tracking (Klaviyo-Skript) einbauen: bei Shopify über die App, sonst per Code im <head>. Das Skript nur nach Zustimmung im Cookie-Banner laden (§ 25 TDDDG)",
+        "Test: mit einer eigenen Adresse anmelden, ein Produkt ansehen und in den Warenkorb legen, dann im Klaviyo-Profil prüfen, ob 'Viewed Product' und 'Added to Cart' ankommen",
+        "Einwilligungsstatus prüfen: Shop-Kunden ohne Marketing-Zustimmung dürfen nicht in der Newsletter-Liste landen. Klaviyo übernimmt den Status aus Shopify, kontrolliere ihn an zwei Testkunden"
       ],
       "externalLinks": [
         {
-          "label": "Klaviyo Shopify-Doku",
-          "url": "https://help.klaviyo.com/hc/en-us/articles/115005084787"
+          "label": "Klaviyo: Einstieg mit Shopify",
+          "url": "https://help.klaviyo.com/hc/en-us/articles/115005080407"
+        },
+        {
+          "label": "§ 25 TDDDG (Einwilligung für Tracking)",
+          "url": "https://www.gesetze-im-internet.de/ttdsg/__25.html"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Cookie-Banner Usercentrics",
+          "url": "/anbieter/usercentrics"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Cookie-Banner Cookiebot",
+          "url": "/anbieter/cookiebot"
         }
       ]
     },
     "phase3-sender-domain": {
       "checklist": [
-        "Klaviyo → 'Settings' → 'Domains and hosting'",
-        "'Add a domain' → eigene Domain (z.B. brandx.de)",
-        "Sender-Email-Address: hello@brandx.de oder newsletter@brandx.de (NICHT noreply@)",
-        "DKIM-Records: 3 CNAME-Records in Domain-Provider (IONOS/Cloudflare) einfügen",
-        "SPF-Record: TXT-Record für 'v=spf1 include:_spf.klaviyo.com ~all'",
-        "DMARC-Record: TXT-Record 'v=DMARC1; p=none; rua=mailto:dmarc@brandx.de'",
-        "Klaviyo → 'Verify Domain' (DNS-Propagation 1-48h)",
-        "Mail-Tester-Test: Send Test-Mail an Mail-Tester-Address → Score > 8/10 anstreben"
+        "Klaviyo → Einstellungen → Domains: eine eigene Absenderdomain (Branded Sending Domain) anlegen, am besten eine Subdomain wie send.deinedomain.de",
+        "Absenderadresse festlegen: hello@deinedomain.de oder newsletter@deinedomain.de, kein noreply@",
+        "Routing wählen: 'Dynamic' heißt, du trägst NS-Einträge ein und Klaviyo pflegt die DNS-Werte selbst; 'Static' heißt, du trägst CNAME-Einträge ein. Dazu kommt bei beiden ein TXT-Eintrag zur Bestätigung",
+        "Die Werte genau so aus Klaviyo kopieren, wie sie angezeigt werden, auch Unterstriche im Namen",
+        "SPF musst du für Klaviyo nicht separat eintragen: Laut Klaviyo hängt der SPF-Eintrag an den NS- bzw. CNAME-Einträgen",
+        "DMARC als TXT-Eintrag bei _dmarc.deinedomain.de anlegen, falls noch keiner existiert, z. B. 'v=DMARC1; p=none; rua=mailto:dmarc@deinedomain.de'. Pro Domain nur ein DMARC-Eintrag",
+        "Bei Cloudflare: Proxy für die Klaviyo-Einträge ausschalten (graue Wolke), sonst schlägt die Prüfung fehl",
+        "In Klaviyo auf 'Verify' klicken, danach eine Testmail an Mail-Tester schicken und das Ergebnis Punkt für Punkt abarbeiten"
       ],
       "externalLinks": [
         {
-          "label": "Mail-Tester (Spam-Score)",
+          "label": "Klaviyo: DNS- und SPF-Einrichtung",
+          "url": "https://help.klaviyo.com/hc/en-us/articles/50941715515675"
+        },
+        {
+          "label": "Klaviyo: DMARC verstehen",
+          "url": "https://help.klaviyo.com/hc/en-us/articles/4402601857307"
+        },
+        {
+          "label": "Google: Richtlinien für E-Mail-Absender",
+          "url": "https://support.google.com/a/answer/81126?hl=de"
+        },
+        {
+          "label": "Mail-Tester (Spam-Check)",
           "url": "https://www.mail-tester.com"
         },
         {
@@ -11300,35 +11724,40 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://mxtoolbox.com"
         }
       ],
-      "warning": "DKIM/SPF/DMARC Pflicht seit Februar 2024 (Gmail/Yahoo Bulk-Sender-Anforderungen). Ohne korrekt = Mails im Spam."
+      "warning": "Gmail verlangt seit 01.02.2024 von Absendern mit mehr als 5.000 Mails am Tag SPF, DKIM, DMARC und Abmeldung mit einem Klick, Outlook seit 05.05.2025 SPF, DKIM und DMARC. Ohne eigene Absenderdomain verschickt Klaviyo über eine geteilte Domain, deren Ruf du nicht steuerst.",
+      "extendedNotes": [
+        "DNS-Änderungen brauchen meist Minuten, manchmal einige Stunden. Wenn Klaviyo nach einem Tag noch nicht bestätigt, prüf mit MX Toolbox, ob die Einträge öffentlich sichtbar sind, und ob dein DNS-Anbieter den Domainnamen doppelt angehängt hat (send.deinedomain.de.deinedomain.de).",
+        "Starte DMARC mit p=none und lies die Berichte ein paar Wochen. Wenn alle legitimen Absender (Shop, Buchhaltung, Mail-Tool, Google Workspace) bestehen, kannst du auf quarantine oder reject gehen."
+      ]
     },
     "phase4-liste-opt-in": {
       "checklist": [
         "Klaviyo → 'Lists & Segments' → '+ Create List'",
         "Liste-Name: 'Newsletter' (Brand-Email-List)",
-        "Opt-In-Process: Double-Opt-In aktivieren (DSGVO-Pflicht DACH)",
-        "Welcome-Email-After-Confirm-Template anpassen (Brand-Voice + Discount-Code)",
+        "Double-Opt-In für die Liste aktivieren: Damit kannst du jede Einwilligung nachweisen (Art. 7 Abs. 1 DSGVO)",
+        "Text der Bestätigungsmail anpassen: nur die Bitte um Bestätigung, ohne Werbung. Den Rabattcode schickt erst die Welcome-Mail",
         "Klaviyo → 'Sign-up Forms' → '+ Create Sign-up Form'",
-        "Form-Typ: 'Pop-up' (Exit-Intent oder Time-based 5 sek)",
-        "Form-Design: 1 Frage (Email) + 'Get 10% off'-Hook",
-        "Trigger: 'on exit intent' (für Cart-Abandonment-ähnliche Capture)",
+        "Form-Typ: Pop-up, ausgelöst nach einigen Sekunden oder beim Verlassen der Seite",
+        "Inhalt: ein Feld (E-Mail), klarer Satz, worum es geht ('Newsletter mit Angeboten, ca. 1× pro Woche, Abmeldung jederzeit') und der Anreiz, z. B. 10 % auf die erste Bestellung",
+        "Auf dem Handy eine eigene, kleinere Variante, die den Inhalt nicht komplett verdeckt",
         "Form publishen + auf eigener Webseite testen",
-        "DSGVO-Footer in Form: Datenschutz-Link + Klaviyo als AVV-Partner"
+        "Unter dem Formular: Link zur Datenschutzerklärung, in der Klaviyo als Dienstleister genannt ist"
       ],
-      "description": "Newsletter-Liste anlegen + DSGVO-konformes Double-Opt-In + Pop-Up auf Webseite zum Subscribe-Capture."
+      "description": "Newsletter-Liste anlegen, Double-Opt-In einschalten und ein Pop-up bauen, das sagt, wofür sich jemand anmeldet."
     },
     "phase5-welcome-flow": {
       "checklist": [
-        "Klaviyo → 'Flows' → '+ Create Flow' → 'Browse our list of flows' → 'Welcome Series'",
+        "Klaviyo → Flows → Create Flow → Vorlage 'Welcome Series' wählen",
         "Trigger: 'List Subscription' → eigene Liste wählen",
         "Email 1 (sofort): Welcome + 10 % Discount + 3 Bestseller",
-        "Email 2 (+1 Tag): Reviews + Trust-Signals",
+        "Mail 2 (+1 Tag): echte Bewertungen und Vertrauenssignale. Wenn du Bewertungen zeigst, sag, wie du prüfst, dass sie von Käufern stammen (§ 5b Abs. 3 UWG)",
         "Email 3 (+3 Tage): Founder-Story",
-        "Email 4 (+5 Tage): Discount-Reminder (läuft in 7 Tagen ab)",
+        "Mail 4 (+5 Tage): Erinnerung an den Code, nur mit dem tatsächlich eingestellten Ablaufdatum",
         "Email 5 (+14 Tage): Cross-Sell / Bundle",
-        "Pre-Header-Text bei jeder Mail (Open-Rate-Hebel)",
+        "Vorschautext (Pre-Header) bei jeder Mail ausfüllen, er steht im Posteingang direkt neben dem Betreff",
         "Discount-Code-Generator: 1-time-Use pro Kunde, 14 Tage Gültigkeit",
-        "Mobile-Render-Check: jede Email in Klaviyo-Preview prüfen"
+        "Mobile-Render-Check: jede Email in Klaviyo-Preview prüfen",
+        "Filter im Flow: Wer schon gekauft hat, bekommt die Rabatt-Erinnerung nicht mehr"
       ],
       "externalLinks": [
         {
@@ -11336,17 +11765,18 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "/playbook/email-marketing-stack"
         }
       ],
-      "description": "5-7-Email-Sequenz nach Sign-Up. Email 1 macht 60-80 % der Sales, investier am meisten Zeit hier."
+      "description": "Fünf bis sieben Mails nach der Anmeldung. Mail 1 kommt direkt nach der Bestätigung und wird meist am häufigsten geöffnet, deshalb steckst du dort die meiste Zeit rein."
     },
     "phase6-test-golive": {
       "checklist": [
         "Test-Sign-Up via Pop-Up auf eigener Webseite",
         "Confirmation-Email landet in Inbox (nicht Spam)",
         "Welcome-Flow Email 1 landet in Inbox + Discount-Code funktioniert beim Checkout",
-        "Mail-Tester-Score > 8/10",
+        "Mail-Tester-Ergebnis ansehen und jede Warnung beheben (Authentifizierung, Links, Bildanteil)",
         "GlockApps (optional) für Provider-Specific-Deliverability (Gmail, Outlook, Yahoo)",
         "Flow auf 'Live' setzen (von 'Draft')",
-        "Erste 7 Tage täglich Klaviyo-Dashboard checken: Opens, Clicks, Conversions"
+        "Die ersten 7 Tage täglich in den Flow-Report schauen: Zustellungen, Klicks, Käufe, Abmeldungen, Spam-Beschwerden",
+        "Google Postmaster Tools für deine Domain einrichten, dort siehst du die Spamrate bei Gmail"
       ],
       "externalLinks": [
         {
@@ -11354,63 +11784,129 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.mail-tester.com"
         },
         {
-          "label": "GlockApps (Deliverability-Test)",
+          "label": "GlockApps (Zustelltest je Anbieter)",
           "url": "https://glockapps.com"
+        },
+        {
+          "label": "Google Postmaster Tools",
+          "url": "https://postmaster.google.com"
         }
       ],
-      "warning": "Spam-Score < 8/10 fixen vor Go-Live. Sender-Reputation einmal kaputt = 4-12 Wochen Recovery.",
+      "warning": "Teste vor dem Start. Wenn viele Empfänger die ersten Mails als Spam markieren, leidet die Zustellung aller weiteren Mails. Gmail nennt 0,3 % Spamrate als Grenze und rät, unter 0,1 % zu bleiben.",
       "description": "Vor Live: kompletter Flow-Test + Spam-Score-Check + Deliverability."
     }
   },
   "google-ads-merchant-console-setup": {
     "phase1-google-ads-account": {
       "checklist": [
-        "ads.google.com → 'Jetzt starten' → Google-Account einloggen",
-        "WICHTIG: 'Skip to Expert Mode' (NICHT Smart-Mode wählen)",
-        "Konto-Name: Brand-Name",
-        "Zeitzone: Europe/Berlin",
-        "Währung: EUR",
-        "Rechnungs-Profil: Firmen-Daten + USt-ID + SEPA/Kreditkarte",
-        "2FA + 2 Admins (Backup gegen Lockout)"
+        "ads.google.com → Jetzt starten → mit einem Google-Konto der Firma anmelden (nicht mit dem privaten Gmail)",
+        "Den geführten Kampagnen-Assistenten überspringen: 'Zum Expertenmodus wechseln' bzw. 'Konto ohne Kampagne erstellen' wählen, sonst landest du in einer Smart-Kampagne mit wenig Kontrolle",
+        "Kontoname: Firmen- oder Markenname",
+        "Zeitzone Europe/Berlin und Währung EUR richtig wählen, nachträglich lässt sich das nicht einfach umstellen",
+        "Rechnungsprofil: Firmenname, Adresse, USt-IdNr., Zahlungsart. Google rechnet aus Irland ab (Google Ireland), die Umsatzsteuer schuldest du nach § 13b UStG",
+        "Zwei-Faktor-Anmeldung und einen zweiten Admin einrichten",
+        "Bestätigung des Werbetreibenden (Advertiser Verification) erledigen, sobald Google dazu auffordert. Bis dahin können Anzeigen eingeschränkt oder das Konto pausiert werden"
       ],
       "externalLinks": [
         {
-          "label": "Google Ads Anmeldung",
+          "label": "Google Ads",
           "url": "https://ads.google.com"
+        },
+        {
+          "label": "Google: Bestätigung von Werbetreibenden",
+          "url": "https://support.google.com/adspolicy/answer/9703665?hl=de"
+        },
+        {
+          "label": "§ 13b UStG",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__13b.html"
         }
+      ],
+      "extendedNotes": [
+        "Google bietet neuen Konten immer wieder Werbeguthaben an ('gib X aus, erhalte Y'). Die Bedingungen ändern sich, lies sie im Konto nach, bevor du Budget danach planst.",
+        "Kleinunternehmer schulden die Steuer nach § 13b UStG auf Google-Rechnungen ebenfalls, können sie aber nicht als Vorsteuer abziehen. Plane 19 % zusätzlich ein.",
+        "Selbst machen oder abgeben: Konto, Tag und Merchant Center richtest du mit diesem Guide selbst ein. Wenn du eine Agentur nimmst: Konto und Merchant Center bleiben in deinem Besitz, die Agentur bekommt Zugriff über ihr Verwaltungskonto (MCC), Vergütung und Kündigungsfrist stehen schriftlich, und du siehst alle Zahlen selbst."
       ]
     },
     "phase2-conversion-tracking": {
       "checklist": [
-        "Google Ads → 'Tools & Settings' → 'Conversions' → '+ Neue Conversion-Aktion'",
+        "Google Ads → Ziele → Conversions → Neue Conversion-Aktion",
         "Source: 'Website'",
         "Conversion-Goal: 'Käufe'",
         "Conversion-Wert: 'Use different values per conversion' (für Revenue-Tracking)",
         "Tag-Setup: Shopify hat native Integration (Google-Channel-App)",
-        "Non-Shopify: Google Tag (gtag.js) via GTM einbauen",
-        "Enhanced Conversions aktivieren (Email-Hash → besseres iOS-Match)",
-        "Conversion-Test über Tag Assistant Chrome-Extension"
+        "Ohne Shopify: Google-Tag über Google Tag Manager oder das Plugin deines Shopsystems einbauen",
+        "Erweiterte Conversions aktivieren: Die gehashte E-Mail-Adresse aus dem Bestellformular verbessert die Zuordnung, wenn Cookies fehlen. Nur für Besucher mit Einwilligung",
+        "Test mit Tag Assistant (tagassistant.google.com) und einem Testkauf",
+        "Einwilligungsmodus (Consent Mode v2) einrichten: Dein Cookie-Banner übergibt ad_storage, analytics_storage, ad_user_data und ad_personalization an Google"
+      ],
+      "externalLinks": [
+        {
+          "label": "Google Tag Assistant",
+          "url": "https://tagassistant.google.com"
+        },
+        {
+          "label": "Google: Einwilligungsmodus (Consent Mode)",
+          "url": "https://developers.google.com/tag-platform/security/concepts/consent-mode"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Usercentrics (Cookie-Banner)",
+          "url": "/anbieter/usercentrics"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Cookiebot (Cookie-Banner)",
+          "url": "/anbieter/cookiebot"
+        },
+        {
+          "label": "GründerX-Anbieterseite: CCM19 (Cookie-Banner)",
+          "url": "/anbieter/ccm19"
+        }
+      ],
+      "extendedNotes": [
+        "Google beschreibt zwei Varianten: Im einfachen Einwilligungsmodus lädt das Google-Tag erst nach der Zustimmung. Im erweiterten Modus lädt es sofort und sendet bei Ablehnung Messungen ohne Cookies. Ob der erweiterte Modus ohne Einwilligung mit § 25 TDDDG vereinbar ist, wird in Deutschland unterschiedlich bewertet. Der einfache Modus ist die vorsichtige Wahl.",
+        "Für Nutzer im EWR verlangt Google die Signale ad_user_data und ad_personalization. Ohne diese Signale kannst du Daten aus dem EWR nicht für personalisierte Werbung und Kundenabgleich nutzen."
       ]
     },
     "phase3-merchant-center": {
       "checklist": [
-        "merchants.google.com → 'Get Started'",
-        "Firmen-Daten + Webseite verifizieren (selbe Domain wie Search Console, siehe nächster Step)",
-        "'Products' → 'Feeds' → '+ Feed hinzufügen'",
-        "Country: Deutschland · Language: Deutsch",
-        "Feed-Methode: 'Shopify Integration' (Shopify Google-Channel-App nutzt diese)",
-        "Manuell-Upload: CSV mit Pflicht-Spalten (id, title, description, link, image_link, availability, price, brand, gtin, condition)",
-        "Disapprovals fixen: Klick auf jedes 'Disapproved' Produkt → Reason lesen + fix (oft fehlt GTIN oder image_link)",
-        "Schipping-Settings: Country-Pricing in 'Tools' → 'Shipping and returns'",
-        "Returns-Policy in Merchant Center hinterlegen (sonst niedrigere Ad-Position)"
+        "merchants.google.com öffnen (leitet auf Google Merchant Center im Google-Business-Bereich weiter) und Konto mit dem Firmen-Google-Konto anlegen",
+        "Firmendaten eintragen und Website bestätigen sowie beanspruchen (gleiche Domain wie in der Search Console)",
+        "Produkte hinzufügen: über die Shop-Anbindung (Shopify-App 'Google & YouTube', Plugins für WooCommerce und Shopware) oder per Feed-Datei",
+        "Land Deutschland, Sprache Deutsch",
+        "Feed-Pflichtfelder füllen: id, title, description, link, image_link, availability, price, condition, dazu brand und gtin bei Markenware mit GTIN (EAN)",
+        "Preis im Feed = Preis auf der Produktseite inklusive Umsatzsteuer. Abweichungen führen zur Ablehnung des Produkts",
+        "Grundpreis angeben, wenn du nach Gewicht, Volumen, Länge oder Fläche verkaufst (Pflicht nach § 4 PAngV), im Feed über unit_pricing_measure und unit_pricing_base_measure",
+        "Versand: Versandkosten und Lieferzeiten unter Einstellungen → Versand und Rückgabe hinterlegen",
+        "Rückgaberichtlinie hinterlegen, wie sie auf deiner Website steht",
+        "Shop-Pflichtseiten sichtbar verlinkt: Impressum, AGB, Widerrufsbelehrung, Versand- und Zahlungsinfos, Kontakt. Fehlen sie, sperrt Google Konten oft wegen 'falscher Darstellung'",
+        "Abgelehnte Produkte einzeln öffnen, Grund lesen und im Shop oder Feed beheben"
       ],
       "externalLinks": [
         {
           "label": "Google Merchant Center",
           "url": "https://merchants.google.com"
+        },
+        {
+          "label": "§ 4 PAngV (Grundpreis)",
+          "url": "https://www.gesetze-im-internet.de/pangv_2022/__4.html"
+        },
+        {
+          "label": "§ 5 DDG (Impressum)",
+          "url": "https://www.gesetze-im-internet.de/ddg/__5.html"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Channable",
+          "url": "/anbieter/channable"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Lengow",
+          "url": "/anbieter/lengow"
         }
       ],
-      "warning": "Feed-Disapprovals = Produkte erscheinen nicht in Shopping-Ads. Disapprovals MUSST du innerhalb 28 Tagen fixen."
+      "warning": "Kontosperren wegen 'falscher Darstellung' (Misrepresentation) treffen neue Shops häufig: fehlendes Impressum, keine Rückgabe-Infos, Preise im Feed anders als im Shop, nicht erreichbarer Kundenservice. Prüf die Pflichtseiten, bevor du den Feed einreichst.",
+      "extendedNotes": [
+        "Kostenlose Produkteinträge: Auch ohne Google Ads können deine Produkte im Shopping-Tab kostenlos erscheinen, wenn der Feed freigegeben ist. Das Merchant Center lohnt sich also auch ohne Werbebudget.",
+        "Feed-Tools, wenn du viele Produkte oder mehrere Kanäle hast: Channable und Lengow (siehe GründerX-Anbieterseiten) bauen und korrigieren Feeds nach Regeln."
+      ]
     },
     "phase4-search-console": {
       "checklist": [
@@ -11419,24 +11915,32 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Domain eingeben + DNS-TXT-Record im Domain-Provider verifizieren",
         "Alternative: URL-Prefix-Property + HTML-Tag/Meta-Verifizierung",
         "Sitemap einreichen: '/sitemap.xml' (Shopify auto bei domain.de/sitemap.xml)",
-        "Coverage-Report prüfen: 'Indexed' vs 'Excluded' Pages",
-        "Mobile-Usability-Report (häufige Fehler: Touch-Targets too small, Content wider than screen)",
-        "Core Web Vitals-Report: LCP, INP, CLS, Grün anstreben"
+        "Bericht 'Seitenindexierung' prüfen: welche Seiten indexiert sind und warum andere nicht",
+        "Mobile Darstellung mit Lighthouse bzw. PageSpeed Insights prüfen. Den Bericht 'Nutzerfreundlichkeit auf Mobilgeräten' hat Google am 01.12.2023 aus der Search Console entfernt",
+        "Bericht 'Core Web Vitals': LCP, INP und CLS sollen im grünen Bereich liegen"
       ],
       "externalLinks": [
         {
           "label": "Google Search Console",
           "url": "https://search.google.com/search-console"
+        },
+        {
+          "label": "PageSpeed Insights",
+          "url": "https://pagespeed.web.dev"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Google Search Console",
+          "url": "/anbieter/google-search-console"
         }
       ],
       "description": "Search Console = Free-SEO-Tool von Google. Zeigt: Search-Queries, Ranking-Positionen, Click-Through-Rate, Indexing-Issues."
     },
     "phase5-ads-merchant-link": {
       "checklist": [
-        "Google Ads → 'Tools & Settings' → 'Linked Accounts'",
+        "Google Ads → Verwaltung → Verknüpfte Konten",
         "Merchant Center suchen + 'Link' klicken",
         "Im Merchant Center die Anfrage bestätigen",
-        "Search Console + Google Ads ebenfalls verknüpfen (Search-Queries-Insights)",
+        "Search Console mit Google Ads verknüpfen, dann siehst du bezahlte und organische Suchanfragen nebeneinander",
         "GA4-Property mit Google Ads verlinken (für Audience-Sharing)"
       ],
       "description": "Damit Ads auf den Produkt-Feed zugreifen kann."
@@ -11447,12 +11951,13 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Kampagnen-Name: 'Brand-Defense'",
         "Standort: Deutschland · Sprachen: Deutsch + Englisch",
         "Budget: 10-30 €/Tag (erst Test)",
-        "Bidding: 'Maximize Conversion Value' (Start)",
+        "Gebotsstrategie: 'Klicks maximieren' mit Höchstgebot oder 'Ziel-Anteil an möglichen Impressionen' für den Markennamen. Bei Markensuchen geht es um Sichtbarkeit, nicht um viele neue Kunden",
         "Anzeigengruppe: 'Brand-Keywords'",
-        "Keywords (Exact-Match): [deine-marke], [DeineMarke], [marke kaufen], [marke + Top-Produkt]",
-        "Negative Keywords: Konkurrenz-Brand-Namen ausschließen",
-        "Anzeigen: 3 verschiedene Headlines + 2 Descriptions + Final-URL deine Homepage",
-        "Sitelinks (Erweiterungen): Top-Kategorien deines Shops"
+        "Keywords mit Option 'Genau passend': [deinemarke], [deine marke], [deinemarke shop], häufige Tippfehler",
+        "Ausschließende Keywords: Begriffe, die nicht zu dir passen (z. B. 'gebraucht', 'kostenlos', 'job'), wenn sie im Suchbegriff-Bericht auftauchen",
+        "Responsive Suchanzeige: mindestens 3 Anzeigentitel und 2 Beschreibungen, besser mehr, Finale URL deine Startseite",
+        "Sitelinks (Erweiterungen): Top-Kategorien deines Shops",
+        "Nach einer Woche im Bericht 'Suchbegriffe' prüfen, ob nur Markensuchen auslösen"
       ],
       "externalLinks": [
         {
@@ -11460,40 +11965,57 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "/playbook/performance-marketing-stack"
         }
       ],
-      "description": "Brand-Defense ist Pflicht-Kampagne, verhindert dass Konkurrenten auf deine Marke bieten. CPC 0,05-0,30 €, ROAS 10-50x."
+      "description": "Eine Suchkampagne auf deinen Markennamen, damit oben in der Google-Suche deine Anzeige steht und nicht die eines Mitbewerbers.",
+      "extendedNotes": [
+        "Ob sich eine Markenkampagne lohnt, hängt davon ab, ob Mitbewerber auf deinen Namen bieten. Such deinen Markennamen bei Google und im Ads Transparency Center. Wenn dort niemand Anzeigen schaltet, kannst du auch erst einmal ohne Markenkampagne starten.",
+        "Markenkampagnen haben meist niedrige Klickpreise und hohe Conversion-Raten, weil die Leute dich schon suchen. Rechne diese Käufe nicht als Erfolg deiner Werbung für Neukunden."
+      ]
     },
     "phase7-pmax-publish": {
       "checklist": [
         "Google Ads → '+ Neue Kampagne' → 'Performance Max'",
         "Conversion-Goal: 'Käufe'",
-        "Budget: 30-100 €/Tag",
+        "Budget: so hoch, dass mehrere Conversions pro Woche möglich sind. Rechne mit deinen Kosten pro Kauf zurück",
         "Asset-Group 1: Top-Bestseller-Produkte",
-        "Pflicht-Assets: 5 Headlines, 5 Descriptions, 1 Long-Headline, 5+ Bilder, 1+ Logo, 1+ Video (Square + Landscape)",
-        "Audience Signals: Customer-Lists + Lookalike + Interest-Targeting",
+        "Assets laut Google-Spezifikation: 3 bis 15 Anzeigentitel (empfohlen 11+), 1 bis 5 lange Anzeigentitel, 2 bis 5 Beschreibungen, Querformat- und Quadrat-Bilder (empfohlen je 4+, bis 20), mindestens ein quadratisches Logo. Videos sind optional, ohne eigenes Video erzeugt Google welche aus deinen Assets",
+        "Zielgruppensignale: Kundenliste (nur mit Einwilligung), Website-Besucher, eigene Segmente aus Suchbegriffen. Signale sind Hinweise für Google, kein festes Targeting",
         "Standorte: Deutschland",
-        "Final-URL-Expansion: deaktivieren (für strikte Landing-Page-Kontrolle)",
-        "Brand-Exclusions in Account-Setting: eigene Brand-Keywords ausschließen (gegen Kannibalisierung)",
+        "Finale URL-Erweiterung: ausschalten, wenn Google nur auf deine Produktseiten schicken soll",
+        "Markenausschlüsse für die Kampagne setzen, damit PMax nicht deine Markensuchen übernimmt",
         "Kampagne 'Aktivieren' → Review 24h",
         "Erste 14-30 Tage: NICHT optimieren (Learning-Phase). Erst dann iterativ verbessern"
       ],
       "externalLinks": [
         {
-          "label": "→ Detail PMax-Setup-Playbook",
+          "label": "Google: Performance-Max-Spezifikationen",
+          "url": "https://support.google.com/google-ads/answer/17091269?hl=de"
+        },
+        {
+          "label": "Google: Über Performance Max",
+          "url": "https://support.google.com/google-ads/answer/10724817?hl=de"
+        },
+        {
+          "label": "PMax im Detail: Guide Performance-Marketing-Stack",
           "url": "/playbook/performance-marketing-stack"
         }
       ],
-      "description": "PMax als Haupt-Kampagne für Shopping + Search + Display + YouTube. Asset-Groups + Audience-Signals."
+      "description": "Performance Max spielt Anzeigen in Shopping, Suche, YouTube, Display, Discover und Gmail aus. Du lieferst Feed, Texte, Bilder und Signale, Google verteilt das Budget.",
+      "extendedNotes": [
+        "Wenn dir PMax zu wenig Kontrolle gibt: Klassische Shopping-Kampagnen gibt es weiterhin. Google schreibt, dass Shopping-Anzeigen über Shopping-Kampagnen oder Performance Max verwaltet werden.",
+        "Ohne eigene Videos baut Google automatisch Videos aus deinen Bildern und Texten. Wenn du das nicht willst, lade eigene Videos im Quer-, Quadrat- und Hochformat hoch."
+      ]
     }
   },
   "seo-step-by-step": {
     "phase1-foundation": {
       "checklist": [
         "Google Search Console: Property anlegen + Sitemap einreichen",
-        "GA4 aktiv (siehe Google-Ads-Setup-Playbook)",
+        "Web-Analyse aktiv: GA4 (siehe Guide Google Ads + Merchant Center) oder eine Alternative wie Plausible oder Matomo, jeweils mit Cookie-Einwilligung, wo nötig",
         "robots.txt prüfen: nur admin-Bereich gesperrt, /sitemap.xml erlaubt",
         "Sitemap.xml verifizieren (Shopify auto unter /sitemap.xml)",
-        "Indexierungs-Check: site:deinedomain.de in Google → Pages indexiert?",
-        "Wenn < 50% indexiert: 'Coverage Report' in GSC analysieren + fixen"
+        "Indexierungs-Check: In der Search Console den Bericht 'Seitenindexierung' öffnen. Die Abfrage site:deinedomain.de in Google zeigt nur eine grobe Schätzung",
+        "Für nicht indexierte Seiten den Grund im Bericht lesen ('Gecrawlt, zurzeit nicht indexiert', 'Duplikat', 'Durch noindex ausgeschlossen') und gezielt beheben",
+        "Bing Webmaster Tools einrichten (Import aus der Search Console mit wenigen Klicks). Bing liefert auch Daten für Copilot und andere Suchdienste"
       ],
       "externalLinks": [
         {
@@ -11501,8 +12023,24 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://search.google.com/search-console"
         },
         {
-          "label": "→ GA4-Setup Playbook",
+          "label": "Bing Webmaster Tools",
+          "url": "https://www.bing.com/webmasters"
+        },
+        {
+          "label": "GA4 einrichten: Guide Google Ads + Merchant Center",
           "url": "/playbook/google-ads-merchant-console-setup"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Google Search Console",
+          "url": "/anbieter/google-search-console"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Plausible",
+          "url": "/anbieter/plausible-analytics"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Matomo",
+          "url": "/anbieter/matomo"
         }
       ]
     },
@@ -11510,12 +12048,12 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       "checklist": [
         "PageSpeed Insights: Homepage + Top-3-Kategorie + Top-3-Produkt-Pages testen",
         "Core Web Vitals: LCP < 2,5s, INP < 200ms, CLS < 0,1 → grün anstreben",
-        "Image-Optimization: TinyIMG/Crush Pics für Shopify, WebP-Format, Lazy-Loading",
-        "Mobile-First: jede Seite auf Smartphone testen (60-80% Traffic)",
+        "Bilder: WebP oder AVIF, passende Größe, Lazy-Loading unterhalb des sichtbaren Bereichs (bei Shopify z. B. über Apps wie TinyIMG oder Crush.pics)",
+        "Mobil prüfen: jede Vorlage (Start, Kategorie, Produkt, Artikel) auf dem Handy durchklicken und mit Lighthouse testen. Den Mobil-Bericht der Search Console gibt es seit 01.12.2023 nicht mehr",
         "URL-Struktur: kurz + keyword-haltig (z.B. /yogamatte-anti-rutsch statt /product-1234)",
         "Internal Linking: jede Page 3-5 interne Links zu themenverwandten Pages",
         "Breadcrumbs aktiv (visuell + Schema-Markup)",
-        "Screaming Frog Audit (free bis 500 URLs): 404s, Redirects, Duplicate Title-Tags fixen"
+        "Screaming Frog (gratis bis 500 URLs): 404-Fehler, Weiterleitungsketten, doppelte Titel und fehlende Canonicals finden und beheben"
       ],
       "externalLinks": [
         {
@@ -11523,38 +12061,58 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://pagespeed.web.dev"
         },
         {
-          "label": "Screaming Frog (Free bis 500 URLs)",
+          "label": "Screaming Frog (gratis bis 500 URLs)",
           "url": "https://www.screamingfrog.co.uk/seo-spider/"
         },
         {
           "label": "Sitebulb",
           "url": "https://sitebulb.com"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Screaming Frog",
+          "url": "/anbieter/screaming-frog"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Seobility",
+          "url": "/anbieter/seobility"
         }
+      ],
+      "extendedNotes": [
+        "Kosten (Stand 12/2026 laut GründerX-Anbieterseiten): Screaming Frog gratis bis 500 URLs, Lizenz ca. 245 € im Jahr; Seobility gratis für 1 Projekt mit 100 Seiten, Premium 59,90 € im Monat zzgl. USt.",
+        "Google rät von Overlays ab, die den Inhalt verdecken (Search-Central-Doku 'Avoid intrusive interstitials'). Cookie-Banner sind nötig, Newsletter-Pop-ups sollten auf dem Handy klein bleiben und sich leicht schließen lassen."
       ]
     },
     "phase3-keyword-research": {
       "checklist": [
         "Seed-Keywords definieren (5-10 core terms zu deinem Business)",
-        "Ahrefs/SEMrush: Volume + Difficulty + Intent pro Keyword",
+        "Mit einem Tool (Ahrefs, Semrush, Sistrix) Suchvolumen, Schwierigkeit und Suchabsicht je Keyword notieren. Kostenlos: Google Keyword Planner, Search Console, Suchvorschläge",
         "Money-Keywords priorisieren: 'kaufen', 'beste', 'vergleich', 'test'",
-        "Long-Tail-Keywords: 4-6-Wort-Keywords mit Difficulty < 30",
-        "Konkurrenz-Analyse: Ahrefs 'Top Pages' der Top-3-Konkurrenten kopieren",
+        "Längere Suchbegriffe (3 bis 6 Wörter) mit niedriger Schwierigkeit zuerst. Die Schwierigkeitswerte schätzt jedes Tool anders, prüf zusätzlich die echten Top-10",
+        "Mitbewerber-Analyse: die stärksten Seiten der Mitbewerber ansehen und Themen finden, die du besser abdecken kannst (nicht kopieren)",
         "100-200 Keywords sammeln in Spreadsheet (Volume + KD + Intent + Priority)",
         "Top-20 als 'Tier-1' für 1. Quartal Content-Plan"
       ],
       "externalLinks": [
         {
-          "label": "Ahrefs",
-          "url": "https://ahrefs.com"
-        },
-        {
-          "label": "SEMrush",
-          "url": "https://www.semrush.com"
-        },
-        {
           "label": "Google Keyword Planner (in Google Ads, kostenlos)",
           "url": "https://ads.google.com/home/tools/keyword-planner"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Ahrefs",
+          "url": "/anbieter/ahrefs"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Semrush",
+          "url": "/anbieter/semrush"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Sistrix",
+          "url": "/anbieter/sistrix"
         }
+      ],
+      "extendedNotes": [
+        "Preise (Stand 12/2026 laut GründerX-Anbieterseiten): Ahrefs Starter 27 € im Monat, Lite 119 €; Semrush SEO 134 € im Monat; Sistrix Start 149 € im Monat zzgl. MwSt., 14 Tage Test. Für einen Monat Recherche reicht oft ein Monat Abo, danach kündigen und mit der Search Console weiterarbeiten.",
+        "Der Keyword Planner zeigt ohne laufende Kampagne nur grobe Volumen-Spannen. Für die Reihenfolge deiner Themen reicht das trotzdem."
       ]
     },
     "phase4-content-plan": {
@@ -11562,82 +12120,121 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Pillar-Themen identifizieren (3-5 Master-Topics in deinem Nischen-Bereich)",
         "Pro Pillar: 5-10 Cluster-Topics (Detail-Artikel die zum Pillar verlinken)",
         "Content-Brief pro Artikel: Target-Keyword + Search-Intent + Wettbewerb-Top-3 + Outline",
-        "AI-Hybrid: ChatGPT/Claude für Erst-Draft, Human-Editor für Polish + Facts",
-        "Pillar-Content schreiben (3.000-5.000 Wörter, alles zu einem Topic)",
-        "Cluster-Articles (1.000-2.000 Wörter, je ein Sub-Topic)",
+        "KI als Hilfe für Gliederung und Entwurf, aber jeder Artikel bekommt eigene Erfahrung, eigene Beispiele und geprüfte Fakten. Massenhaft erzeugte Seiten ohne Mehrwert stuft Google als Spam ein ('scaled content abuse')",
+        "Hauptartikel so lang, wie das Thema es braucht. Google schreibt im AI optimization guide, dass es keine ideale Seitenlänge gibt",
+        "Unterartikel: je eine Frage gründlich beantworten",
         "Internal Linking: Cluster → Pillar, Pillar → alle Cluster",
-        "Visuals: 1 Bild/Grafik pro 300-500 Wörter (Engagement-Boost)"
+        "Bilder und Grafiken dort, wo sie etwas erklären, am besten eigene"
       ],
-      "description": "Pillar-Content (3.000+ Wörter) + Cluster-Posts (1.000-2.000 Wörter). Topic-Authority aufbauen."
+      "description": "Eine Hauptseite pro Thema und Unterartikel zu Einzelfragen, untereinander verlinkt. Länge folgt dem Thema, nicht einer Wortzahl.",
+      "externalLinks": [
+        {
+          "label": "Google: Hilfreiche Inhalte erstellen",
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "label": "Google: KI-generierte Inhalte",
+          "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
+        },
+        {
+          "label": "Google: Spam-Richtlinien",
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies"
+        }
+      ],
+      "extendedNotes": [
+        "Selbst schreiben oder abgeben: Wenn du einen Texter beauftragst, gib ihm das Content-Briefing (Keyword, Suchabsicht, Gliederung, eigene Erfahrungen und Daten) mit. Ein gutes Angebot nennt Preis pro Artikel oder Wort, Anzahl der Korrekturschleifen, Rechteübertragung und ob Quellen und Fakten geprüft werden."
+      ]
     },
     "phase5-on-page": {
       "checklist": [
-        "Title-Tag: Target-Keyword vorne, max 60 Zeichen, CTR-optimiert",
-        "Meta-Description: 150-160 Zeichen, Call-to-Action, Target-Keyword",
-        "H1: Target-Keyword + Modifier (z.B. 'beste', '2026')",
+        "Title-Tag: Haupt-Keyword möglichst vorne, so formuliert, dass er in der Suche zum Klicken einlädt. Google kürzt lange Titel in der Anzeige, rund 50 bis 60 Zeichen sind ein guter Richtwert",
+        "Meta-Description: fasst die Seite in ein bis zwei Sätzen zusammen und macht neugierig. Sie ist kein Ranking-Faktor, Google schreibt sie oft selbst um",
+        "H1: beschreibt das Thema der Seite. Jahreszahlen nur, wenn der Inhalt wirklich jedes Jahr aktualisiert wird",
         "H2/H3: Sub-Topics mit Long-Tail-Variations",
         "URL-Slug: kurz + keyword-haltig (z.B. /yogamatte-anti-rutsch)",
         "Image-Alt-Tags: descriptiv + keyword (NICHT keyword-stuffing)",
         "Image-Dateinamen: yogamatte-anti-rutsch-blau.jpg statt IMG_4567.jpg",
         "Internal Links: 3-5 zu thematisch verwandten Pages",
-        "External Links: 1-2 zu Authority-Quellen (Studien, .gov, .edu)"
+        "Externe Links auf Primärquellen (Gesetze, Behörden, Studien, Hersteller), wo sie dem Leser helfen"
       ],
-      "description": "Title, Meta, H1, H2, URL-Slug, Schema, Image-Alt-Tags. Pro Artikel ~2-3h sauber."
+      "description": "Title, Meta, H1, H2, URL-Slug, Schema, Image-Alt-Tags. Pro Artikel ~2-3h sauber.",
+      "externalLinks": [
+        {
+          "label": "Google: Titellinks in der Suche",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "label": "Google: Snippets und Meta-Descriptions",
+          "url": "https://developers.google.com/search/docs/appearance/snippet"
+        }
+      ]
     },
     "phase6-schema-markup": {
       "checklist": [
-        "Product-Schema auf jeder Produktseite (Name, Preis, Verfügbarkeit, Sterne, Reviews)",
+        "Product-Markup auf jeder Produktseite (Name, Bild, Preis, Verfügbarkeit, GTIN, Marke, Bewertungen)",
         "Organization-Schema im Footer (Logo, Adresse, Social-Links)",
         "Breadcrumb-Schema (auch wenn nicht visuell)",
-        "FAQ-Schema auf FAQ-Sektionen + Produktseiten",
+        "FAQ-Markup nicht mehr für Google einplanen: Google zeigt FAQ-Rich-Results seit 07.05.2026 nicht mehr an",
         "Article-Schema bei Blog-Posts",
-        "Review-Schema bei Customer-Reviews",
+        "Bewertungs-Sterne nur für Produkte mit echten Kundenbewertungen. Bewertungen über das eigene Unternehmen (Organization, LocalBusiness), die du selbst sammelst, zeigt Google nicht als Sterne",
         "Rich Results Test bei Google: jedes Schema validieren",
         "Häufige Fehler: invalid Price-Format, fehlende required Properties"
       ],
       "externalLinks": [
         {
-          "label": "Schema.org",
-          "url": "https://schema.org"
+          "label": "Google: Unterstützte strukturierte Daten",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery"
         },
         {
-          "label": "Google Rich Results Test",
+          "label": "Google Rich-Results-Test",
           "url": "https://search.google.com/test/rich-results"
+        },
+        {
+          "label": "Schema Markup Validator",
+          "url": "https://validator.schema.org"
         },
         {
           "label": "Schema Markup Generator",
           "url": "https://technicalseo.com/tools/schema-markup-generator/"
         }
       ],
-      "description": "Strukturierte Daten via Schema.org → Rich Snippets in SERP (Sterne, Preis, Verfügbarkeit). +20-40 % CTR."
+      "description": "Strukturierte Daten nach Schema.org, damit Google Preis, Verfügbarkeit, Sterne und Breadcrumbs zeigen kann. FAQ- und HowTo-Rich-Results gibt es bei Google nicht mehr. Für KI-Übersichten sind strukturierte Daten laut Google nicht nötig."
     },
     "phase7-backlinks": {
       "checklist": [
         "Konkurrenz-Backlinks analysieren (Ahrefs/SEMrush)",
         "Top-50 Authority-Quellen extrahieren die zu Konkurrenten verlinken",
-        "Outreach-Liste mit Hunter.io (Editor-Emails) anlegen",
+        "Kontaktadressen von Redaktionen und Autoren sammeln (z. B. Impressum, Hunter.io)",
         "Outreach-Email-Templates: Personalisiert + Wert-Angebot (Resource, Studie, Quote)",
-        "Wöchentlich 20-50 Outreach-Mails versenden",
+        "Wenige, gut passende Anfragen pro Woche statt Massenmails. Werbende Kalt-Mails brauchen auch gegenüber Unternehmen eine Einwilligung (§ 7 Abs. 2 Nr. 2 UWG), deshalb nur mit klarem Bezug und eigenem Mehrwert für den Empfänger",
         "Broken-Link-Building: kaputte Links bei Authority-Sites finden + eigenen Content als Replacement vorschlagen",
-        "HARO (Help A Reporter Out): Journalisten suchen Experten-Quotes",
-        "Guest-Posts bei Branchen-Blogs (DA > 30, traffic > 5k/Mon)"
+        "Journalistenanfragen: Connectively (früher HARO, heute bei Featured.com) ist US-lastig. Für Deutschland eher Fachmedien und lokale Presse direkt ansprechen",
+        "Gastartikel nur auf Seiten, die thematisch passen und echte Leser haben, ohne Bezahlung für den Link"
       ],
       "externalLinks": [
         {
-          "label": "Pitchbox (Outreach-Standard)",
-          "url": "https://pitchbox.com"
+          "label": "Google: Spam-Richtlinien (Link-Spam)",
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies"
         },
         {
-          "label": "Hunter.io (Email-Finder)",
+          "label": "Connectively (früher HARO)",
+          "url": "https://www.connectively.us"
+        },
+        {
+          "label": "Hunter.io (E-Mail-Suche)",
           "url": "https://hunter.io"
+        },
+        {
+          "label": "Pitchbox (Outreach)",
+          "url": "https://pitchbox.com"
         },
         {
           "label": "Ahrefs Backlink Checker",
           "url": "https://ahrefs.com/backlink-checker"
         }
       ],
-      "warning": "Gekaufte Links + Link-Farmen = Google-Penalty-Risiko (Traffic kann auf 0 fallen). Slow + clean wachsen.",
-      "description": "Backlinks sind weiterhin Top-3-Ranking-Faktor. Digital-PR + Broken-Link-Building > gekaufte Links."
+      "warning": "Google nennt 'Kauf oder Verkauf von Links für Rankingzwecke' ausdrücklich als Link-Spam. Bezahlte Links müssen als rel=\"sponsored\" oder rel=\"nofollow\" gekennzeichnet sein und bringen dann kein Ranking.",
+      "description": "Links von anderen Seiten bleiben ein wichtiges Signal. Sauber kommst du über eigene Daten, Pressearbeit, Fachmedien und kaputte Links bei anderen an, nicht über gekaufte Links."
     },
     "phase8-monitoring": {
       "checklist": [
@@ -11645,29 +12242,53 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Ahrefs/SEMrush Position-Tracker für Top-20 Target-Keywords",
         "GA4: SEO-Traffic + SEO-Conversions tracken",
         "Top-Performer-Posts identifizieren: update + erweitern",
-        "Bottom-Performer (< 10 Klicks/Mon, > 6 Monate alt): redirect oder delete",
-        "Google Algorithm-Updates verfolgen (Search Central Twitter/Blog)",
-        "Backlink-Profile-Health: keine neuen toxischen Links?",
-        "Monatlich: 1 neuer Pillar + 3-5 neue Cluster + 5 Backlinks Outreach"
+        "Seiten mit sehr wenig Klicks nach 6+ Monaten prüfen: überarbeiten, mit einer verwandten Seite zusammenlegen (301) oder entfernen, wenn sie keinen Zweck hat",
+        "Google-Updates verfolgen: Google Search Central Blog und das Änderungsprotokoll der Search-Doku",
+        "Backlink-Profil: Linkprofil im Blick behalten, das Disavow-Tool nur nach einer manuellen Maßnahme oder bei bewusst gekauften Links nutzen",
+        "Monatlich: 1 neuer Pillar + 3-5 neue Cluster + 5 Backlinks Outreach",
+        "In der Search Console auch die Daten zu KI-Funktionen (AI Overviews, AI Mode) ansehen, wenn sie für deine Property angezeigt werden"
       ],
-      "description": "Rankings + Traffic + Conversion monitoren. Top-Performer skalieren, Bottom-Performer killen oder aktualisieren."
+      "description": "Rankings + Traffic + Conversion monitoren. Top-Performer skalieren, Bottom-Performer killen oder aktualisieren.",
+      "externalLinks": [
+        {
+          "label": "Google Search Central Blog",
+          "url": "https://developers.google.com/search/blog"
+        },
+        {
+          "label": "Google: Änderungsprotokoll der Search-Doku",
+          "url": "https://developers.google.com/search/updates"
+        },
+        {
+          "label": "Google: AI optimization guide (Messen in der Search Console)",
+          "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        }
+      ]
     }
   },
   "tiktok-ads-setup": {
     "phase1-business-center": {
       "checklist": [
-        "business.tiktok.com öffnen + 'Get Started'",
-        "Business-Email + Passwort + Firmen-Daten",
-        "Zeitzone: Europe/Berlin",
-        "Industrie wählen (relevant für Audience-Defaults)",
-        "2FA aktivieren (Pflicht)",
-        "Backup-Admin hinzufügen"
+        "business.tiktok.com öffnen und ein Business Center anlegen",
+        "Firmen-Mailadresse, Firmenname wie im Impressum und Firmenadresse angeben",
+        "Zeitzone Europe/Berlin wählen",
+        "Branche wählen",
+        "Zwei-Faktor-Anmeldung aktivieren",
+        "Zweiten Admin einladen, damit du bei einer Sperre deines Logins nicht ausgesperrt bist",
+        "Eigenes TikTok-Konto der Marke als Business-Konto mit dem Business Center verbinden, damit du eigene Videos als Spark Ads nutzen kannst"
       ],
       "externalLinks": [
         {
           "label": "TikTok Business Center",
           "url": "https://business.tiktok.com"
+        },
+        {
+          "label": "TikTok: Über das Business Center",
+          "url": "https://ads.tiktok.com/help/article/about-business-center"
         }
+      ],
+      "warning": "Agenturen bekommen Zugriff als Partner auf dein Business Center, nicht umgekehrt. Werbekonto, Pixel und Zielgruppen sollen in deinem Besitz bleiben.",
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Einrichtung und erste Kampagne schaffst du an einem Tag. Was TikTok-Werbung teuer macht, sind die Videos. Wenn du abgibst, lass dir im Angebot Anzahl der Videos, Nutzungsrechte (Dauer, Kanäle, Spark-Ads-Freigabe) und Anzahl der Varianten schriftlich geben."
       ]
     },
     "phase2-tiktok-pixel": {
@@ -11676,20 +12297,36 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Pixel-Name: Brand-Name + '-Pixel'",
         "Installation: 'Shopify' (auto) oder 'Manual' (Code in <head>)",
         "Shopify-Brands: TikTok-Channel-App installieren → Pixel auto eingebunden",
-        "Standard-Events: PageView, ViewContent, AddToCart, InitiateCheckout, CompletePayment",
+        "Standard-Events: ViewContent, AddToCart, InitiateCheckout, Purchase. Ältere Anleitungen nennen 'CompletePayment', in der aktuellen TikTok-Event-Liste heißt das Kauf-Event 'Purchase'",
         "Events API aktivieren (Server-Side) für höheres Match-Quality",
-        "TikTok Pixel Helper (Chrome-Extension) auf eigener Seite testen",
-        "Event Match Quality optimieren: Email + Phone gehashed mitsenden"
+        "Chrome-Erweiterung 'TikTok Pixel Helper' installieren und auf deiner Seite testen",
+        "Event Match Quality optimieren: Email + Phone gehashed mitsenden",
+        "Pixel und Events API nur für Besucher mit Einwilligung im Cookie-Banner auslösen (§ 25 TDDDG)"
       ],
       "externalLinks": [
         {
-          "label": "TikTok Pixel Setup-Doku",
+          "label": "TikTok: Pixel einrichten",
           "url": "https://ads.tiktok.com/help/article/get-started-pixel"
         },
         {
-          "label": "TikTok Events API",
+          "label": "TikTok: Events API",
           "url": "https://ads.tiktok.com/help/article/events-api"
+        },
+        {
+          "label": "TikTok: Standard-Events und Parameter",
+          "url": "https://ads.tiktok.com/help/article/standard-events-parameters"
+        },
+        {
+          "label": "TikTok Pixel Helper (Chrome)",
+          "url": "https://chromewebstore.google.com/detail/tiktok-pixel-helper/aelgobmabdmlfmiblddjfnjodalhidnn"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Stape (Server-Side Tagging)",
+          "url": "/anbieter/stape-sgtm"
         }
+      ],
+      "extendedNotes": [
+        "Bei Shopify bindet die TikTok-App Pixel und Events API selbst ein. Bei WooCommerce oder Shopware gibt es Plugins, sonst Google Tag Manager mit der TikTok-Vorlage, serverseitig etwa über Stape (gratis bis 10.000 Anfragen, Pro ab 17 $ im Monat bei Jahreszahlung, Stand 12/2026)."
       ]
     },
     "phase3-werbekonto": {
@@ -11697,9 +12334,19 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Business Center → 'Accounts' → 'Ad Accounts' → '+ Create'",
         "Account-Name: Brand + Markt (z.B. 'BrandX-DE')",
         "Country: Germany · Currency: EUR · Timezone: Europe/Berlin",
-        "Zahlungsmethode: Kreditkarte oder PayPal",
-        "Rechnungs-Daten + USt-ID (Reverse-Charge)",
-        "Spending-Limit setzen (z.B. 2.000 €/Mon Cap als Schutz)"
+        "Zahlungsart hinzufügen: Kreditkarte oder PayPal, je nachdem, was TikTok deinem Konto anbietet. Vorkasse (manuelle Aufladung) oder automatische Abbuchung wählen",
+        "Rechnungsdaten mit USt-IdNr. eintragen. Steht auf der TikTok-Rechnung keine deutsche Umsatzsteuer, weil aus dem Ausland abgerechnet wird, schuldest du sie nach § 13b UStG",
+        "Spending-Limit setzen (z.B. 2.000 €/Mon Cap als Schutz)",
+        "Werbekonto-Prüfung abwarten: TikTok prüft neue Werbekonten, bevor Anzeigen laufen. Halte Website, Impressum und Firmendaten konsistent"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 13b UStG",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__13b.html"
+        }
+      ],
+      "extendedNotes": [
+        "Kleinunternehmer schulden die Steuer nach § 13b UStG ebenfalls, dürfen sie aber nicht als Vorsteuer abziehen. Die 19 % kommen also auf dein Werbebudget drauf."
       ]
     },
     "phase4-audiences": {
@@ -11708,10 +12355,11 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Custom Audience 1: 'Website-Visitors 30 Tage' (Pixel-basiert)",
         "Custom Audience 2: 'AddToCart-Visitors 30 Tage' (Cart-Abandoner)",
         "Custom Audience 3: 'Käufer 180 Tage'",
-        "Custom Audience 4: 'Email-Liste hochladen' (CSV gehashed)",
+        "Custom Audience 4: Kundenliste hochladen nur mit Einwilligung der Kunden, deutsche Aufsichtsbehörden sehen den Upload ohne Einwilligung kritisch",
         "Custom Audience 5: 'TikTok-Account-Engager 90 Tage' (Organic-Follower-Pool)",
-        "Lookalike: Source 'Käufer 180 Tage', Country DE, Size 1% (kleinste = ähnlichste)",
-        "Weitere Lookalikes 2%, 3%, 5% für Skalierung"
+        "Lookalike: Quelle 'Käufer 180 Tage', Land Deutschland. Kleine Quellgruppen liefern schwache Lookalikes, dann lieber breit targeten",
+        "Weitere Lookalikes 2%, 3%, 5% für Skalierung",
+        "Für den Start oft besser: breites Targeting (nur Land, Alter ab 18) und die Custom Audiences als Ausschluss, z. B. Käufer der letzten 30 Tage"
       ],
       "description": "Custom Audiences = eigene Daten (Pixel-Visitors, Käufer, Email-Liste). Lookalikes auf Käufer = beste Targeting-Quality."
     },
@@ -11721,50 +12369,88 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Hook in den ersten 3 Sekunden (Frage, Problem, Behauptung)",
         "Demo + Vorteile + USPs (10-15 Sek Mittelteil)",
         "Call-to-Action am Ende ('Link in Bio', 'Jetzt kaufen')",
-        "Captions / Subtitles eingebrannt (85 % schauen ohne Ton)",
+        "Untertitel einbrennen: Viele schauen ohne Ton",
         "UGC-Style: Phone-Aufnahme, real Person, kein Studio-Look",
-        "5-10 Variations erstellen (TikTok Algorithmus testet automatisch)",
-        "Bei Influencer-Content: 'Spark Ad'-Permission anfragen (Original-Post als Ad nutzen)"
+        "Mehrere Varianten desselben Videos erstellen (anderer Einstieg, anderer Text), damit du siehst, was wirkt",
+        "Spark Ads mit Videos von Creatorn: Der Creator erstellt einen Autorisierungscode für sein Video, du legst die Dauer der Freigabe fest. Nutzungsrechte und Kennzeichnung als Werbung vorher schriftlich regeln",
+        "Bei Creator-Videos: Werbung muss als Werbung erkennbar sein. Spark Ads zeigt TikTok als 'Gesponsert' an, im organischen Post braucht der Creator eine eigene Kennzeichnung"
       ],
       "externalLinks": [
         {
-          "label": "Influee (UGC-Marketplace DACH)",
+          "label": "TikTok: Über Spark Ads",
+          "url": "https://ads.tiktok.com/help/article/spark-ads"
+        },
+        {
+          "label": "Influee (UGC-Plattform)",
           "url": "https://influee.co"
         },
         {
-          "label": "Insense (UGC + Whitelist)",
+          "label": "Insense (UGC und Creator)",
           "url": "https://insense.pro"
+        },
+        {
+          "label": "GründerX-Anbieterseite: CapCut Pro (Videoschnitt)",
+          "url": "/anbieter/capcut-pro"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Canva (Grafik und Video)",
+          "url": "/anbieter/canva-pro"
         }
       ],
-      "description": "TikTok-Ads performen BESTE wenn sie wie organischer Content aussehen. UGC > Studio-Production. 9:16 vertikal Pflicht."
+      "description": "TikTok-Ads performen BESTE wenn sie wie organischer Content aussehen. UGC > Studio-Production. 9:16 vertikal Pflicht.",
+      "extendedNotes": [
+        "Selbst drehen oder kaufen: Mit dem Handy und einem Ansteck-Mikrofon drehst du brauchbare Videos selbst. UGC-Plattformen vermitteln Creator, die Preise pro Video verhandelst du dort selbst. Prüf im Angebot: Wie lange darfst du das Video als Werbung nutzen, auf welchen Kanälen, mit Spark-Ads-Freigabe, und gehören dir die Rohdateien?",
+        "Untertitel und Texte im Video nicht in die Ränder setzen: Oben und unten legt TikTok eigene Elemente (Profilname, Buttons, Beschreibung) über das Video."
+      ]
     },
     "phase6-erste-kampagne": {
       "checklist": [
-        "Ads Manager → '+ Create Campaign' → Ziel: 'Website Conversions'",
-        "Optimization-Event: 'Complete Payment'",
+        "Ads Manager → Kampagne erstellen → Ziel 'Website-Conversions' bzw. 'Umsatz'",
+        "Optimierungs-Event: 'Purchase'. Bei wenigen Käufen anfangs auf AddToCart oder InitiateCheckout optimieren",
         "Pixel auswählen + Event-Verification",
-        "Ad-Group 1: Tagesbudget 30 €, Targeting Lookalike 1% Käufer",
-        "Ad-Group 2: Tagesbudget 30 €, Targeting Custom Audience 'AddToCart-Abandoner'",
-        "Ad-Group 3: Tagesbudget 30 €, Targeting Broad (Algorithm-Optimization)",
+        "Anzeigengruppe 1: Tagesbudget mindestens 20 $ (bzw. Gegenwert), Zielgruppe breit oder Lookalike",
+        "Anzeigengruppe 2: Retargeting auf Besucher mit Warenkorb, nur wenn die Gruppe groß genug ist",
+        "Anzeigengruppe 3 (optional): breites Targeting ohne Interessen",
         "Placement: Automatic Placements (TikTok empfiehlt)",
         "Pro Ad-Group: 2-3 Creative-Variations (Spark Ads aus organischen Posts ideal)",
-        "Bidding-Strategie: 'Lowest Cost' (Start) → später 'Bid Cap' für Profit-Kontrolle"
+        "Bidding-Strategie: 'Lowest Cost' (Start) → später 'Bid Cap' für Profit-Kontrolle",
+        "Mindestbudgets laut TikTok-Hilfe: Tagesbudget auf Kampagnenebene über 50 $, auf Anzeigengruppenebene über 20 $ (bzw. der Gegenwert in deiner Kontowährung)"
       ],
-      "description": "Conversion-Goal 'Complete Payment'. Spark-Ad-Format (organischer Look). 3-2-2-Setup."
+      "description": "Kampagne mit Ziel Umsatz, Optimierung auf Purchase, ein bis drei Anzeigengruppen über dem Mindestbudget von 20 $ pro Tag und je zwei bis drei Videos.",
+      "externalLinks": [
+        {
+          "label": "TikTok: Budget-Regeln",
+          "url": "https://ads.tiktok.com/help/article/budget"
+        },
+        {
+          "label": "TikTok: Lernphase",
+          "url": "https://ads.tiktok.com/help/article/learning-phase"
+        }
+      ],
+      "extendedNotes": [
+        "TikTok schreibt in der Hilfe zur Lernphase, dass die Schwankungen nach etwa 25 Kampagnen-Ergebnissen oder 7 Tagen nachlassen. Bewerte deshalb nicht nach dem ersten Tag.",
+        "Mit dem Mindestbudget von 20 $ pro Anzeigengruppe kosten drei Gruppen mindestens rund 60 $ am Tag. Wenn das zu viel ist, starte mit einer Gruppe."
+      ]
     },
     "phase7-publish-review": {
       "checklist": [
         "Pre-Publish-Check: Pixel feuert? Targeting korrekt? Budget plausibel?",
-        "Creative-Compliance: keine Personalisierung, keine Übertreibungen, keine Wettbewerber-Nennung",
+        "Richtlinien-Check: keine Vorher-Nachher-Aussagen bei Gesundheit und Körper, keine unbelegten Heil- oder Gewinnversprechen, keine Aussagen, die dem Zuschauer persönliche Eigenschaften unterstellen. Die TikTok-Werberichtlinien vorher lesen",
         "Submit-Button + 'In Review'-Status",
-        "Review-Zeit: 1-4h (oft schneller als Meta)",
+        "Prüfdauer abwarten, meist wenige Stunden, im Einzelfall länger",
         "Bei 'Rejected': Klick auf Ad → Reason lesen + Fix",
         "Erste 48h NICHT optimieren (Learning-Phase)",
         "Day-3 erste Review: ROAS, CPM, CTR, CPC, View-Through-Rate",
-        "Day-7 entscheiden: Skalieren (Budget +30%) oder Killen (ROAS < 1)"
+        "Nach 7 Tagen entscheiden: Budget schrittweise erhöhen, wenn die Kosten pro Kauf unter deiner Grenze liegen, sonst Videos austauschen"
       ],
-      "warning": "TikTok-Ads-Compliance ist strenger als Meta. Keine 'Vorher-Nachher'-Aussagen, keine Health-Claims ohne Belege, keine 'Du'-Ansprache in Werbe-Kontext.",
-      "description": "TikTok-Review dauert 1-4h. Häufige Ablehnungs-Gründe: Vorher-Nachher, Übertreibungen, Wettbewerbs-Bashing."
+      "warning": "TikTok lehnt Anzeigen mit Vorher-Nachher-Darstellungen, übertriebenen Versprechen und nicht belegten Gesundheitsaussagen ab. Dazu gelten in Deutschland das UWG und bei Nahrungsergänzung und Kosmetik die Health-Claims- bzw. Kosmetik-Regeln. Die Du-Ansprache an sich ist kein Problem.",
+      "description": "TikTok prüft jede Anzeige vor dem Start. Häufige Gründe für Ablehnungen: Vorher-Nachher, übertriebene Versprechen, fehlende Belege, Landingpage passt nicht zur Anzeige.",
+      "externalLinks": [
+        {
+          "label": "TikTok Werberichtlinien",
+          "url": "https://ads.tiktok.com/help/article/tiktok-advertising-policies"
+        }
+      ]
     }
   },
   "creator-tiktok-instagram": {
@@ -13578,64 +14264,156 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "erste-webseite-seo": {
     "webseite-bauen": {
       "checklist": [
-        "Ziel klären: Landingpage / Web-App (Lovable) · Onlineshop (Shopify) · Content/Blog (WordPress)",
-        "Domain registrieren (Registrar mit fairem Verlängerungspreis, Achtung Auto-Renewal-Aufschlag)",
-        "HTTPS/SSL aktivieren (Pflicht für SEO & Vertrauen)",
-        "Backend/Datenbank bei Bedarf: Supabase (PostgreSQL/SQL, Login/Auth, Storage, API)",
-        "Entwicklung/Anpassungen mit Claude Code (KI-Coding im Terminal), Features bauen, debuggen, deployen",
-        "Saubere, sprechende URL-Struktur (keine ?id=123-Wüsten)"
+        "Ziel klären: Visitenkarte oder Landingpage, Onlineshop, Blog mit vielen Inhalten oder Web-App mit Login. Davon hängt das Werkzeug ab",
+        "Domain registrieren und auf den Verlängerungspreis achten, nicht nur auf das erste Jahr (viele Registrare locken mit Aktionspreisen im ersten Jahr)",
+        "HTTPS aktivieren. Bei Baukästen und modernen Hostern ist das Zertifikat inklusive",
+        "Werkzeug wählen: Baukasten (Wix, Jimdo, Squarespace, Framer, Webflow), Shopsystem (Shopify, Shopware, WooCommerce), WordPress beim Webhoster oder selbst gebaut mit KI-Werkzeugen (Lovable, Bolt, v0, Claude Code, Grok Build) plus Hosting",
+        "Bei selbst gebauten Seiten: Backend nur, wenn du Login oder Datenbank brauchst (z. B. Supabase). Für eine reine Infoseite reicht statisches Hosting",
+        "Sprechende URLs von Anfang an (/leistungen/steuerberatung statt /page?id=123), spätere Änderungen kosten Weiterleitungen",
+        "Hosting-Bedingungen lesen: Der Gratis-Tarif Hobby von Vercel ist laut Nutzungsbedingungen nur für persönliche oder nicht kommerzielle Nutzung erlaubt. Für eine Firmenseite brauchst du dort den Pro-Tarif oder einen anderen Hoster",
+        "Konto bei Baukasten, Hoster und Registrar auf die Firma und eine Firmen-Mailadresse anlegen, Zugangsdaten im Passwortmanager"
       ],
       "externalLinks": [
         {
-          "label": "Lovable (Web-App/Landingpage bauen)",
-          "url": "https://lovable.dev"
+          "label": "GründerX-Anbieterseite: Wix",
+          "url": "/anbieter/wix-studio"
         },
         {
-          "label": "Supabase (DB/Auth/SQL Backend)",
-          "url": "https://supabase.com"
+          "label": "GründerX-Anbieterseite: Jimdo",
+          "url": "/anbieter/jimdo-business"
         },
         {
-          "label": "Claude Code (KI-Coding-Assistent)",
-          "url": "https://www.anthropic.com/claude-code"
+          "label": "GründerX-Anbieterseite: Squarespace",
+          "url": "/anbieter/squarespace-commerce"
         },
         {
-          "label": "Shopify (Onlineshop)",
-          "url": "https://www.shopify.de"
+          "label": "GründerX-Anbieterseite: Framer",
+          "url": "/anbieter/framer"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Webflow",
+          "url": "/anbieter/webflow-cms"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Shopify",
+          "url": "/anbieter/shopify"
+        },
+        {
+          "label": "GründerX-Anbieterseite: WooCommerce",
+          "url": "/anbieter/woocommerce"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Lovable",
+          "url": "/anbieter/lovable"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Bolt",
+          "url": "/anbieter/bolt-new"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Grok Build (früher Cursor)",
+          "url": "/anbieter/cursor"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Claude (inkl. Claude Code)",
+          "url": "/anbieter/claude"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Vercel",
+          "url": "/anbieter/vercel"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Netlify",
+          "url": "/anbieter/netlify"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Cloudflare Pages",
+          "url": "/anbieter/cloudflare-cloud"
+        },
+        {
+          "label": "GründerX-Anbieterseite: ALL-INKL (Webhosting)",
+          "url": "/anbieter/all-inkl"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Supabase",
+          "url": "/anbieter/supabase"
+        },
+        {
+          "label": "GründerX-Anbieterseite: INWX (Domains)",
+          "url": "/anbieter/inwx"
+        },
+        {
+          "label": "GründerX-Anbieterseite: IONOS",
+          "url": "/anbieter/ionos"
+        },
+        {
+          "label": "GründerX-Anbieterseite: STRATO",
+          "url": "/anbieter/strato-domains"
+        },
+        {
+          "label": "Vercel Nutzungsbedingungen (Hobby-Plan)",
+          "url": "https://vercel.com/legal/terms"
         }
       ],
       "extendedNotes": [
-        "Schnellster Weg für Nicht-Coder: Lovable für die Seite + Supabase als Backend, Feinschliff/Custom-Logik per Claude Code. Für reinen Verkauf von Waren ist Shopify oft schneller am Ziel."
-      ]
+        "Baukästen (Stand 12/2026 laut GründerX-Anbieterseiten): Jimdo gratis mit Jimdo-Domain, Shop ab Grow 20 € im Monat; Wix Business ab ca. 20 € im Monat; Squarespace Core 18 € im Monat bei Jahreszahlung; Framer Basic 10 $ im Monat je Website; Webflow Site-Plan Basic 15 $ im Monat (Jahreszahlung). Vorteil: Hosting, Zertifikat und Updates sind dabei. Nachteil: Umzug zu einem anderen Anbieter heißt meist neu bauen.",
+        "Shopsysteme: Shopify Basic ab 27 € im Monat bei Jahreszahlung (36 € monatlich), WooCommerce als WordPress-Plugin gratis plus Hosting, Shopware Community Edition gratis zum Selbsthosten. Für reinen Warenverkauf ist Shopify meist am schnellsten live.",
+        "KI-Werkzeuge zum Selbstbauen (Stand 12/2026): Lovable gratis mit 5 Build-Credits am Tag, Pro ab 25 $ im Monat; Bolt gratis mit 1 Mio. Token im Monat, Pro 25 $; Grok Build (früher Cursor) im Grok-Abo ab 8 $; Claude Pro 20 $ im Monat inkl. Claude Code. Hosting dazu: Netlify gratis bzw. Personal 9 $ im Monat, Cloudflare Pages gratis, Vercel Pro 20 $ im Monat je Entwickler-Platz (Hobby nur nicht kommerziell).",
+        "Domains: INWX ab 5,02 € im Jahr für .de; bei IONOS und STRATO kostet .de im ersten Jahr wenige Cent im Monat, danach 1,30 € bzw. 1 € im Monat (Stand 12/2026 laut GründerX-Anbieterseiten). Rechne immer mit dem Verlängerungspreis.",
+        "Selbst machen oder abgeben: Eine Visitenkarten-Seite mit Baukasten schaffst du an einem Wochenende. Wenn du eine Agentur oder einen Freelancer beauftragst, sollte im Angebot stehen: Domain und Hosting laufen auf dich, du bekommst alle Zugänge, Texte und Bilder gehören dir, Impressum, Datenschutz und Cookie-Banner sind enthalten, Barrierefreiheit (falls du Verbrauchern online etwas verkaufst) ist berücksichtigt, Pflege und Updates sind getrennt mit Monatspreis ausgewiesen, Anzahl der Korrekturschleifen ist festgelegt."
+      ],
+      "warning": "Wer mit KI-Werkzeugen selbst baut, verantwortet auch Sicherheit und Datenschutz: Bei Supabase ohne Row Level Security kann jeder mit dem öffentlichen Schlüssel alle Daten lesen, und eingebundene Schriften, Karten oder Videos von Google und anderen laden oft Daten von fremden Servern, die in die Datenschutzerklärung gehören."
     },
     "technische-basis": {
       "checklist": [
         "Mobile-first: Seite muss auf dem Handy einwandfrei laufen",
-        "Ladezeit/Core Web Vitals optimieren (Bilder komprimieren, wenig Render-Blocking)",
+        "Ladezeit und Core Web Vitals prüfen (LCP unter 2,5 s, INP unter 200 ms, CLS unter 0,1): Bilder verkleinern und als WebP/AVIF ausliefern, Skripte reduzieren",
         "HTTPS überall, keine Mixed-Content-Warnungen",
         "Eine klare Seiten-Hierarchie + interne Verlinkung",
         "Aussagekräftige, kurze URLs",
-        "404-Seite + saubere Weiterleitungen (301) bei URL-Änderungen"
+        "404-Seite + saubere Weiterleitungen (301) bei URL-Änderungen",
+        "Schriften lokal einbinden statt von Google Fonts nachzuladen, das spart Ladezeit und eine Datenübertragung an Google",
+        "Grundlagen der Barrierefreiheit: Alt-Texte für Bilder, ausreichende Kontraste, Bedienung mit Tastatur, beschriftete Formularfelder"
       ],
       "externalLinks": [
         {
           "label": "PageSpeed Insights / Core Web Vitals",
           "url": "https://pagespeed.web.dev"
+        },
+        {
+          "label": "Google: Core Web Vitals",
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals"
         }
       ]
     },
     "onpage-seo": {
       "checklist": [
         "Pro Seite ein Haupt-Keyword/Thema (nicht alles auf eine Seite)",
-        "Title-Tag (ca. 50-60 Zeichen) mit Keyword vorne",
+        "Title-Tag mit Haupt-Keyword vorne, ca. 50-60 Zeichen (Google kürzt längere Titel in der Anzeige)",
         "Meta-Description (ca. 150-160 Zeichen), verkauft den Klick (kein Ranking-Faktor, aber CTR)",
         "Genau EINE H1, sinnvolle H2/H3-Struktur",
         "Hochwertiger Content, der die Suchintention WIRKLICH beantwortet (Länge folgt dem Bedarf)",
         "Bild-Alt-Texte + sprechende Dateinamen",
         "Interne Verlinkung zu thematisch passenden Unterseiten",
-        "Strukturierte Daten (Schema.org) für Produkte/FAQ/Artikel"
+        "Strukturierte Daten (Schema.org) für Organisation, Produkte, Artikel und Breadcrumbs. FAQ-Markup bringt bei Google seit 07.05.2026 keine Rich Results mehr"
       ],
       "extendedNotes": [
-        "Keyword-Recherche vorab: an welchen Begriffen suchen deine Kunden? Title/H1/Content darum bauen, nicht um interne Produktnamen."
+        "Keyword-Recherche vorab: an welchen Begriffen suchen deine Kunden? Title/H1/Content darum bauen, nicht um interne Produktnamen.",
+        "Für KI-Antworten in Google (AI Overviews, AI Mode) brauchst du laut Googles AI optimization guide keine Sonderdateien wie llms.txt und kein spezielles Markup. Es gelten die normalen Grundlagen: indexierbare Seite, hilfreicher Inhalt, klare Struktur."
+      ],
+      "externalLinks": [
+        {
+          "label": "Google: Titellinks",
+          "url": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "label": "Google: Unterstützte strukturierte Daten",
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery"
+        },
+        {
+          "label": "Google: Hilfreiche Inhalte erstellen",
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        }
       ]
     },
     "search-console-sitemap": {
@@ -13645,7 +14423,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Sitemap.xml erzeugen (CMS/Plugin oder generieren lassen), listet alle wichtigen URLs",
         "Sitemap in der Search Console einreichen (Bereich \"Sitemaps\")",
         "robots.txt anlegen: Crawling erlauben + Sitemap-URL darin referenzieren",
-        "Optional: Bing Webmaster Tools (kostenlos, schnelle Extra-Sichtbarkeit)"
+        "Bing Webmaster Tools einrichten (Import aus der Search Console möglich) und IndexNow aktivieren, falls dein System es unterstützt: Bing und andere Suchmaschinen erfahren dann sofort von neuen Seiten"
       ],
       "externalLinks": [
         {
@@ -13655,6 +14433,14 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "Bing Webmaster Tools",
           "url": "https://www.bing.com/webmasters"
+        },
+        {
+          "label": "IndexNow",
+          "url": "https://www.indexnow.org"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Google Search Console",
+          "url": "/anbieter/google-search-console"
         }
       ],
       "warning": "Stell sicher, dass die robots.txt das Crawling NICHT versehentlich blockiert (häufiger Fehler: \"Disallow: /\" aus der Testphase bleibt drin), sonst wird gar nichts indexiert.",
@@ -13666,22 +14452,40 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "In Google suchen (site:deinedomain.de) und in der Search Console unter URL-Prüfung testen, ob die Seite indexiert und als Snippet angezeigt werden darf",
         "In der robots.txt prüfen, dass Googlebot, Bingbot und OAI-SearchBot (ChatGPT-Suche) Zugriff auf alle öffentlichen Seiten haben",
         "In Bing Webmaster Tools anmelden (zeigt über Bing AI Performance, welche Seiten in KI-Antworten von Copilot und ChatGPT zitiert werden)",
-        "Konkrete Preise, eigene Vergleiche und dokumentierte Beispiele immer mit Stand-Datum und Quelle auf der Seite veröffentlichen"
+        "Konkrete Preise, eigene Vergleiche und dokumentierte Beispiele immer mit Stand-Datum und Quelle auf der Seite veröffentlichen",
+        "In der Search Console den Bericht 'Seitenindexierung' lesen: Gründe wie 'Gecrawlt, zurzeit nicht indexiert' oder 'Duplikat' zeigen, was du verbessern musst"
       ],
       "externalLinks": [
-        { "label": "Google Search Console", "url": "https://search.google.com/search-console" },
-        { "label": "Bing Webmaster Tools", "url": "https://www.bing.com/webmasters" },
-        { "label": "OpenAI Crawler (OAI-SearchBot)", "url": "https://platform.openai.com/docs/bots" }
+        {
+          "label": "Google Search Console",
+          "url": "https://search.google.com/search-console"
+        },
+        {
+          "label": "Bing Webmaster Tools",
+          "url": "https://www.bing.com/webmasters"
+        },
+        {
+          "label": "OpenAI: Crawler (OAI-SearchBot)",
+          "url": "https://developers.openai.com/api/docs/bots"
+        },
+        {
+          "label": "Google: AI optimization guide",
+          "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        }
       ],
-      "description": "Eingereicht heißt noch nicht indexiert oder von KI-Antwortmaschinen zitiert. Hier prüfst du Google Search Console, OAI-SearchBot und Bing Webmaster Tools."
+      "description": "Eingereicht heißt noch nicht indexiert oder von KI-Antwortmaschinen zitiert. Hier prüfst du Google Search Console, OAI-SearchBot und Bing Webmaster Tools.",
+      "extendedNotes": [
+        "Eine neue Seite braucht oft Tage bis Wochen, bis Google sie indexiert. Mit der URL-Prüfung in der Search Console kannst du die Indexierung beantragen, eine Garantie ist das nicht.",
+        "Google zeigt in der Search Console auch, wie Leute über KI-Funktionen (AI Overviews, AI Mode) auf deine Seiten kommen. Für ChatGPT und Copilot helfen dir die Logs deines Hosters (Zugriffe von OAI-SearchBot, Bingbot) und Bing Webmaster Tools."
+      ]
     },
     "lokal-analytics-tools": {
       "checklist": [
         "Bei einem Online-Shop: Produkte mit Preis und Verfügbarkeit im Google Merchant Center pflegen",
         "Bei einem lokalen Geschäft: Google Unternehmensprofil (Google Maps) vollständig anlegen und pflegen",
-        "Web-Analytics einrichten: datenschutzfreundlich (Plausible/Matomo) oder Google Analytics 4",
+        "Web-Analyse: Plausible oder Matomo (datensparsam, je nach Einstellung ohne Cookies) oder Google Analytics 4 mit Cookie-Einwilligung",
         "Conversion- und Event-Tracking einrichten (Käufe, Anfragen, Quiz-Abschlüsse, Newsletter)",
-        "Zahlungsanbieter integrieren: Mollie (EU-Zahlarten) oder Stripe (global)"
+        "Zahlungsanbieter: Mollie, Stripe oder die Lösung deines Shopsystems (z. B. Shopify Payments). Gebühren pro Zahlung vergleichen"
       ],
       "externalLinks": [
         {
@@ -13690,21 +14494,113 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         },
         {
           "label": "Google Unternehmensprofil",
-          "url": "https://www.google.com/business/"
+          "url": "https://business.google.com/de/business-profile/"
         },
         {
-          "label": "Plausible (Privacy-Analytics)",
-          "url": "https://plausible.io"
+          "label": "GründerX-Anbieterseite: Plausible",
+          "url": "/anbieter/plausible-analytics"
         },
         {
-          "label": "Stripe (Zahlungsanbieter)",
-          "url": "https://stripe.com/de"
+          "label": "GründerX-Anbieterseite: Matomo",
+          "url": "/anbieter/matomo"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Mollie",
+          "url": "/anbieter/mollie"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Stripe",
+          "url": "/anbieter/stripe"
         }
       ],
       "extendedNotes": [
-        "Für Google und KI-Antworten (ChatGPT, Google-KI, Copilot) zählen belegbare Fakten: konkrete Brutto-Preise, echte Vergleiche und ein sichtbares Stand-Datum."
+        "Für Google und KI-Antworten (ChatGPT, Google-KI, Copilot) zählen belegbare Fakten: konkrete Brutto-Preise, echte Vergleiche und ein sichtbares Stand-Datum.",
+        "Preise (Stand 12/2026 laut GründerX-Anbieterseiten): Plausible ab 9 $ im Monat bis 10.000 Seitenaufrufe; Matomo selbst gehostet gratis, Cloud ab 29 € im Monat; Mollie 1,80 % + 0,25 € je EWR-Privatkarte; Stripe 1,5 % + 0,25 € je EWR-Standardkarte.",
+        "Das Google Unternehmensprofil ist kostenlos. Wichtig sind gleicher Name, gleiche Adresse und Telefonnummer wie im Impressum und auf anderen Verzeichnissen, echte Fotos und Antworten auf Bewertungen."
       ],
       "description": "Shop-Sichtbarkeit im Merchant Center, lokales Unternehmensprofil, Messung und Zahlungs-Setup."
+    },
+    "rechtliches-pflichtseiten": {
+      "checklist": [
+        "Impressum anlegen: Geschäftsmäßige, in der Regel entgeltliche digitale Dienste müssen die Angaben nach § 5 DDG 'leicht erkennbar und unmittelbar erreichbar' halten. Name bzw. Firma, ladungsfähige Anschrift, E-Mail und schnelle Kontaktmöglichkeit, bei Gesellschaften Rechtsform, Vertretungsberechtigte, Register und Registernummer, USt-IdNr. falls vorhanden",
+        "Impressum von jeder Seite mit einem Klick erreichbar (Link im Footer, Bezeichnung 'Impressum')",
+        "Datenschutzerklärung nach Art. 13 DSGVO: alle eingesetzten Dienste namentlich (Hoster, Analyse, Schriften, Karten, Videos, Formulare, Newsletter, Zahlungsanbieter)",
+        "Auftragsverarbeitungsverträge (AVV, Art. 28 DSGVO) mit Hoster, Mail-Tool und Analyse-Anbieter abschließen bzw. akzeptieren und ablegen",
+        "Cookie-Banner nur, wenn du Cookies oder ähnliche Techniken einsetzt, die nicht unbedingt erforderlich sind (§ 25 TDDDG), z. B. Google Analytics, Pixel, eingebettete Videos. 'Ablehnen' genauso leicht wie 'Akzeptieren'",
+        "Ohne Tracking und ohne externe Einbindungen brauchst du kein Banner. Das ist die einfachste Lösung für viele erste Webseiten",
+        "Barrierefreiheit prüfen: Verkaufst du Verbrauchern online Waren oder Dienstleistungen (Shop, Buchung, Abo), gilt seit 28.06.2025 das Barrierefreiheitsstärkungsgesetz (BFSG). Kleinstunternehmen, die Dienstleistungen anbieten (unter 10 Beschäftigte und höchstens 2 Mio. € Jahresumsatz oder Bilanzsumme), sind ausgenommen (§ 3 Abs. 3 BFSG)",
+        "Bei einem Shop zusätzlich: AGB, Widerrufsbelehrung mit Muster-Widerrufsformular, Versand- und Zahlungsinfos, Preise inklusive Umsatzsteuer, Grundpreise wo nötig",
+        "Texte aus einem Generator nehmen oder vom Anwalt bzw. Händlerbund prüfen lassen und bei jeder Änderung an der Seite (neues Tool, neues Formular) nachziehen"
+      ],
+      "fields": [
+        {
+          "name": "impressum_url",
+          "label": "URL deines Impressums"
+        },
+        {
+          "name": "datenschutz_dienste",
+          "label": "Liste aller eingebundenen Dienste (für die Datenschutzerklärung)",
+          "type": "textarea"
+        },
+        {
+          "name": "bfsg_status",
+          "label": "BFSG: betroffen / Kleinstunternehmen-Ausnahme / kein Verbrauchergeschäft"
+        }
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 5 DDG (Impressum)",
+          "url": "https://www.gesetze-im-internet.de/ddg/__5.html"
+        },
+        {
+          "label": "§ 25 TDDDG (Cookies)",
+          "url": "https://www.gesetze-im-internet.de/ttdsg/__25.html"
+        },
+        {
+          "label": "BFSG (Barrierefreiheitsstärkungsgesetz)",
+          "url": "https://www.gesetze-im-internet.de/bfsg/"
+        },
+        {
+          "label": "Bundesfachstelle Barrierefreiheit",
+          "url": "https://www.bundesfachstelle-barrierefreiheit.de/DE/Home/home_node.html"
+        },
+        {
+          "label": "GründerX-Anbieterseite: eRecht24 (Generatoren)",
+          "url": "/anbieter/erecht24"
+        },
+        {
+          "label": "GründerX-Anbieterseite: IT-Recht Kanzlei",
+          "url": "/anbieter/it-recht-kanzlei"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Händlerbund",
+          "url": "/anbieter/haendlerbund"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Usercentrics",
+          "url": "/anbieter/usercentrics"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Cookiebot",
+          "url": "/anbieter/cookiebot"
+        },
+        {
+          "label": "GründerX-Anbieterseite: CCM19",
+          "url": "/anbieter/ccm19"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Real Cookie Banner (WordPress)",
+          "url": "/anbieter/real-cookie-banner"
+        }
+      ],
+      "warning": "Fehlendes oder unvollständiges Impressum, eine Datenschutzerklärung, die nicht zu den eingesetzten Diensten passt, und Tracking ohne Einwilligung sind typische Abmahngründe. Prüf die Pflichtseiten, bevor du die Seite bewirbst.",
+      "extendedNotes": [
+        "Generatoren und Rechtstexte-Dienste (Stand 12/2026 laut GründerX-Anbieterseiten): eRecht24 Impressum- und Datenschutz-Generator gratis, Premium ab 15 € im Monat (Aktion, regulär 30 €); IT-Recht Kanzlei ab 7,02 € im Monat brutto mit Update-Service. Bei Shops lohnt ein Paket mit Abmahnschutz bzw. Update-Service, weil sich Pflichtangaben ändern.",
+        "Cookie-Banner (Stand 12/2026): Usercentrics gratis bis 1.000 Sitzungen, Cookiebot gratis für 1 Domain bis 50 Unterseiten, CCM19 gratis mit Basisfunktionen, Real Cookie Banner für WordPress ab 59 € im Jahr.",
+        "Wer unter das BFSG fällt, muss die Seite barrierefrei gestalten und Informationen zur Barrierefreiheit der Dienstleistung bereitstellen. Die Bundesfachstelle Barrierefreiheit erklärt die Anforderungen und die Kleinstunternehmen-Ausnahme. Auch ohne Pflicht helfen Kontraste, Alt-Texte und Tastaturbedienung allen Besuchern.",
+        "Eingebundene Google Fonts, YouTube-Videos oder Google Maps übertragen beim Laden die IP-Adresse der Besucher an Google. Schriften lokal hosten und Videos sowie Karten erst nach Klick laden ist der einfache Weg."
+      ],
+      "description": "Bevor du die Seite bewirbst: Impressum nach § 5 DDG, Datenschutzerklärung, Cookie-Banner nur bei echtem Bedarf (§ 25 TDDDG) und Prüfung, ob das Barrierefreiheitsstärkungsgesetz für dich gilt."
     }
   },
   "us-accounts-deutscher": {
@@ -13941,16 +14837,43 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Guardrail: Fällt deine App in eine regulierte Kategorie (Medizin/DiGA, Finanzen/BaFin, Glücksspiel, Kinder/COPPA)? → Sonderregeln VOR dem Bauen klären"
       ],
       "fields": [
-        { "name": "app_idea", "label": "App-Idee in einem Satz (Wer + Problem + Lösung)", "type": "textarea" },
-        { "name": "top_competitors", "label": "Top-3-Konkurrenten + deren größte Schwäche", "type": "textarea" },
-        { "name": "usp", "label": "Warum lädt jemand DEINE App statt der Konkurrenz?", "type": "textarea" }
+        {
+          "name": "app_idea",
+          "label": "App-Idee in einem Satz (Wer + Problem + Lösung)",
+          "type": "textarea"
+        },
+        {
+          "name": "top_competitors",
+          "label": "Top-3-Konkurrenten + deren größte Schwäche",
+          "type": "textarea"
+        },
+        {
+          "name": "usp",
+          "label": "Warum lädt jemand DEINE App statt der Konkurrenz?",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "App Store (Web-Suche zum Recherchieren)", "url": "https://apps.apple.com/de/charts/iphone" },
-        { "label": "Google Play Charts", "url": "https://play.google.com/store/apps" },
-        { "label": "Google Trends", "url": "https://trends.google.de/trends/" },
-        { "label": "AppFigures (Konkurrenz-Downloads schätzen, Free-Tier)", "url": "https://appfigures.com/" },
-        { "label": "Sensor Tower (Markt-Daten)", "url": "https://sensortower.com/" }
+        {
+          "label": "App Store (Web-Suche zum Recherchieren)",
+          "url": "https://apps.apple.com/de/charts/iphone"
+        },
+        {
+          "label": "Google Play Charts",
+          "url": "https://play.google.com/store/apps"
+        },
+        {
+          "label": "Google Trends",
+          "url": "https://trends.google.de/trends/"
+        },
+        {
+          "label": "AppFigures (Konkurrenz-Downloads schätzen, Free-Tier)",
+          "url": "https://appfigures.com/"
+        },
+        {
+          "label": "Sensor Tower (Markt-Daten)",
+          "url": "https://sensortower.com/"
+        }
       ],
       "warning": "Der häufigste Fehler: monatelang bauen, dann validieren. Dreh es um, wenn im Store KEINE Konkurrenz existiert, ist das meist ein schlechtes Zeichen (kein Markt), kein gutes. Du willst einen bewiesenen Markt mit schwachen Playern, nicht ein Vakuum.",
       "extendedNotes": [
@@ -13970,15 +14893,48 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Entscheidung dokumentieren und NICHT mehr ändern, Stack-Wechsel mitten im Projekt ist der teuerste Fehler"
       ],
       "fields": [
-        { "name": "stack_choice", "label": "Gewählter Stack + Begründung" },
-        { "name": "build_setup", "label": "iOS-Build-Weg (eigener Mac / Cloud-Build-Service)" }
+        {
+          "name": "stack_choice",
+          "label": "Gewählter Stack + Begründung"
+        },
+        {
+          "name": "build_setup",
+          "label": "iOS-Build-Weg (eigener Mac / Cloud-Build-Service)"
+        }
       ],
       "externalLinks": [
-        { "label": "Flutter (Google)", "url": "https://flutter.dev/" },
-        { "label": "Expo (React Native)", "url": "https://expo.dev/" },
-        { "label": "Capacitor (Web-App → native App)", "url": "https://capacitorjs.com/" },
-        { "label": "FlutterFlow (No-Code mit Code-Export)", "url": "https://www.flutterflow.io/" },
-        { "label": "Codemagic (Cloud-Builds ohne Mac)", "url": "https://codemagic.io/" }
+        {
+          "label": "Flutter (Google)",
+          "url": "https://flutter.dev/"
+        },
+        {
+          "label": "Expo (React Native)",
+          "url": "https://expo.dev/"
+        },
+        {
+          "label": "Capacitor (Web-App → native App)",
+          "url": "https://capacitorjs.com/"
+        },
+        {
+          "label": "FlutterFlow (No-Code mit Code-Export)",
+          "url": "https://www.flutterflow.io/"
+        },
+        {
+          "label": "Codemagic (Cloud-Builds ohne Mac)",
+          "url": "https://codemagic.io/"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Lovable",
+          "url": "/anbieter/lovable"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Bolt",
+          "url": "/anbieter/bolt-new"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Replit",
+          "url": "/anbieter/replit"
+        }
       ],
       "warning": "\"Erst iOS, Android später\" (oder umgekehrt) klingt fokussiert, halbiert aber deinen Markt und du baust die zweite Version nie. Mit Flutter/React Native/Capacitor bekommst du beide Stores aus einer Codebase, es gibt 2026 fast keinen Grund mehr, als Solo-Gründer zwei native Codebasen zu pflegen.",
       "extendedNotes": [
@@ -14001,15 +14957,38 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Empty States + Fehler-Zustände designen (leere Liste, kein Internet), genau hier fühlen sich billige Apps billig an"
       ],
       "fields": [
-        { "name": "core_flow", "label": "Kern-Flow in Screens (z.B. Start → Eingabe → Ergebnis)", "type": "textarea" },
-        { "name": "v2_parkplatz", "label": "Gestrichene Features (Parkplatz für v2)", "type": "textarea" }
+        {
+          "name": "core_flow",
+          "label": "Kern-Flow in Screens (z.B. Start → Eingabe → Ergebnis)",
+          "type": "textarea"
+        },
+        {
+          "name": "v2_parkplatz",
+          "label": "Gestrichene Features (Parkplatz für v2)",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "Figma (kostenloses Design-Tool)", "url": "https://www.figma.com/" },
-        { "label": "Mobbin, 100.000+ echte App-Screens als Referenz", "url": "https://mobbin.com/" },
-        { "label": "Apple Human Interface Guidelines", "url": "https://developer.apple.com/design/human-interface-guidelines/" },
-        { "label": "Material Design 3 (Google)", "url": "https://m3.material.io/" },
-        { "label": "SF Symbols (Apples Icon-Bibliothek)", "url": "https://developer.apple.com/sf-symbols/" }
+        {
+          "label": "Figma (kostenloses Design-Tool)",
+          "url": "https://www.figma.com/"
+        },
+        {
+          "label": "Mobbin, 100.000+ echte App-Screens als Referenz",
+          "url": "https://mobbin.com/"
+        },
+        {
+          "label": "Apple Human Interface Guidelines",
+          "url": "https://developer.apple.com/design/human-interface-guidelines/"
+        },
+        {
+          "label": "Material Design 3 (Google)",
+          "url": "https://m3.material.io/"
+        },
+        {
+          "label": "SF Symbols (Apples Icon-Bibliothek)",
+          "url": "https://developer.apple.com/sf-symbols/"
+        }
       ],
       "warning": "Apps werden in den ersten 10 Sekunden gelöscht oder behalten. Wenn dein MVP 8 Features hat, die alle mittelmäßig sind, verlierst du gegen die App mit 1 Feature, das perfekt ist. Durchschnittliche Day-30-Retention liegt bei unter 5 %, dagegen designst du an.",
       "extendedNotes": [
@@ -14019,7 +14998,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ]
     },
     "entwicklung": {
-      "description": "Jetzt wird gebaut, und 2026 hast du drei realistische Wege. Weg 1: Selbst mit KI-Tools (Claude Code, Cursor, Lovable). Auch ohne Programmier-Hintergrund kommst du damit zu einem funktionierenden MVP; rechne mit 4-8 Wochen Lernkurve + Bauzeit. Weg 2: Freelancer (3.000-10.000 € für ein MVP via Upwork/Fiverr Pro/Malt), du briefst mit deinen Figma-Designs, zahlst nach Meilensteinen. Weg 3: Agentur (ab 15.000 €, eher 30.000 €+ in DE), nur sinnvoll, wenn Budget da ist und die App dein Kern-Business wird. Für 90 % der Gründer ist Weg 1 oder 2 richtig. Egal welcher Weg: DU besitzt den Code (GitHub-Repo auf deinen Account), sonst bist du erpressbar.",
+      "description": "Jetzt wird gebaut, und 2026 hast du drei realistische Wege. Weg 1: Selbst mit KI-Tools (Claude Code, Grok Build, früher Cursor, Lovable). Auch ohne Programmier-Hintergrund kommst du damit zu einem funktionierenden MVP; rechne mit 4-8 Wochen Lernkurve + Bauzeit. Weg 2: Freelancer (3.000-10.000 € für ein MVP via Upwork/Fiverr Pro/Malt), du briefst mit deinen Figma-Designs, zahlst nach Meilensteinen. Weg 3: Agentur (ab 15.000 €, eher 30.000 €+ in DE), nur sinnvoll, wenn Budget da ist und die App dein Kern-Business wird. Für 90 % der Gründer ist Weg 1 oder 2 richtig. Egal welcher Weg: DU besitzt den Code (GitHub-Repo auf deinen Account), sonst bist du erpressbar.",
       "checklist": [
         "GitHub-Repository auf DEINEM Account anlegen, Freelancer/Agentur arbeiten als Collaborator, nie im eigenen Repo",
         "Meilensteine definieren: 1) Kern-Flow klickbar, 2) Backend angebunden, 3) Beta-fähig, 4) Store-ready",
@@ -14030,22 +15009,62 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Secrets (API-Keys) NIE im App-Code hardcoden, Apps lassen sich dekompilieren, Keys gehören ins Backend"
       ],
       "fields": [
-        { "name": "dev_weg", "label": "Gewählter Weg (KI-selbst / Freelancer / Agentur) + Budget" },
-        { "name": "meilensteine", "label": "Deine 4 Meilensteine mit Ziel-Daten", "type": "textarea" }
+        {
+          "name": "dev_weg",
+          "label": "Gewählter Weg (KI-selbst / Freelancer / Agentur) + Budget"
+        },
+        {
+          "name": "meilensteine",
+          "label": "Deine 4 Meilensteine mit Ziel-Daten",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "Claude Code (KI-Entwicklung im Terminal)", "url": "https://claude.com/claude-code" },
-        { "label": "Cursor (KI-Code-Editor)", "url": "https://cursor.com/" },
-        { "label": "Upwork (Freelancer-Suche)", "url": "https://www.upwork.com/" },
-        { "label": "Malt (DACH-Freelancer)", "url": "https://www.malt.de/" },
-        { "label": "GitHub (kostenloses Code-Repository)", "url": "https://github.com/" }
+        {
+          "label": "Claude Code (KI-Entwicklung im Terminal)",
+          "url": "https://claude.com/product/claude-code"
+        },
+        {
+          "label": "Grok Build (früher Cursor), Preise",
+          "url": "https://grok.com/pricing"
+        },
+        {
+          "label": "Upwork (Freelancer-Suche)",
+          "url": "https://www.upwork.com/"
+        },
+        {
+          "label": "Malt (Freelancer in DACH)",
+          "url": "https://www.malt.de/"
+        },
+        {
+          "label": "GitHub (Code-Repository)",
+          "url": "https://github.com/"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Claude",
+          "url": "/anbieter/claude"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Grok Build (früher Cursor)",
+          "url": "/anbieter/cursor"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Devin Desktop (früher Windsurf)",
+          "url": "/anbieter/windsurf-codeium"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Lovable",
+          "url": "/anbieter/lovable"
+        }
       ],
       "warning": "Agentur-Falle für Erstgründer: \"App ab 5.000 €\"-Angebote enden regelmäßig bei 25.000 €+ durch Change Requests, oder du bekommst ein White-Label-Template, das Apple unter Guideline 4.3 ablehnt. Und: Wer dir eine App verspricht, ohne deine Figma-Designs oder ein Lastenheft zu verlangen, plant, dich mit Nachträgen zu melken.",
       "extendedNotes": [
         "Realistischer KI-Solo-Zeitplan für ein MVP (z.B. Tracking-/Content-/Listen-App): Woche 1-2 Kern-Flow als Web-App oder Expo-Projekt, Woche 3-4 Backend + Accounts, Woche 5-6 Politur (Empty States, Dark Mode, Icons), Woche 7-8 Beta + Store-Vorbereitung. Vollzeit halbiert das, nebenberuflich verdoppelt es.",
         "Freelancer-Briefing das funktioniert: Figma-Designs + User-Stories (\"Als Nutzer will ich X, damit Y\") + explizite NICHT-Ziele (\"kein Chat, keine Web-Version\"). Fixpreis pro Meilenstein statt Stundensatz, sonst zahlst du die Lernkurve des Freelancers.",
         "Code-Qualität als Nicht-Techniker prüfen: Lass dir wöchentlich einen Build aufs eigene Handy geben (TestFlight/APK). Wenn ein Freelancer das \"noch nicht kann\", ist das ein rotes Tuch, laufende installierbare Builds sind Standard.",
-        "Für Hardware-nahe Features (Bluetooth, HealthKit, Kamera-ML) vorher in den Framework-Docs prüfen, ob es ein gepflegtes Plugin gibt, 1 fehlendes natives Plugin kann den Stack-Entscheid kippen."
+        "Für Hardware-nahe Features (Bluetooth, HealthKit, Kamera-ML) vorher in den Framework-Docs prüfen, ob es ein gepflegtes Plugin gibt, 1 fehlendes natives Plugin kann den Stack-Entscheid kippen.",
+        "KI-Werkzeuge (Stand 12/2026 laut GründerX-Anbieterseiten): Claude Pro 20 $ im Monat inkl. Claude Code; Grok Build (früher Cursor) im Grok-Abo, Plus 8 $ im Monat; Devin Desktop (früher Windsurf) Pro 20 $ im Monat; Lovable Pro ab 25 $ im Monat. Cursor heißt inzwischen Grok Build, cursor.com/pricing leitet auf grok.com/pricing weiter.",
+        "Gutes Freelancer- oder Agentur-Angebot erkennst du an: Festpreis pro Meilenstein, Code im Repository auf deinem Konto, Übertragung aller Nutzungsrechte nach Zahlung, installierbare Test-Builds jede Woche, Store-Einreichung im Umfang, Gewährleistung für Fehler nach dem Launch (Zeitraum genannt) und ein getrenntes Angebot für Wartung."
       ]
     },
     "backend-dsgvo": {
@@ -14059,30 +15078,60 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Account-Löschung IN der App einbauen, Apple-Pflicht seit 2022: Wer Account-Erstellung anbietet, muss In-App-Löschung anbieten",
         "Verschlüsselung: HTTPS überall (Standard), sensible Felder zusätzlich verschlüsseln",
         "Push-Notifications: APNs (Apple) + FCM (Google), oder OneSignal als Abstraktion über beide",
-        "Backups des Backends aktivieren (Supabase: Point-in-Time-Recovery ab Pro-Plan)"
+        "Backups des Backends aktivieren: Supabase Pro enthält tägliche Backups, Point-in-Time-Recovery kostet als Zusatz ab 100 $ im Monat (7 Tage Aufbewahrung)"
       ],
       "fields": [
-        { "name": "backend_choice", "label": "Backend + Region (z.B. Supabase Frankfurt)" },
-        { "name": "datenliste", "label": "Liste aller erhobenen Daten + Zweck (wird deine Datenschutzerklärung)", "type": "textarea" }
+        {
+          "name": "backend_choice",
+          "label": "Backend + Region (z.B. Supabase Frankfurt)"
+        },
+        {
+          "name": "datenliste",
+          "label": "Liste aller erhobenen Daten + Zweck (wird deine Datenschutzerklärung)",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "Supabase (Backend, EU-Region)", "url": "https://supabase.com/" },
-        { "label": "Firebase (Google Backend)", "url": "https://firebase.google.com/" },
-        { "label": "Supabase DPA (AV-Vertrag)", "url": "https://supabase.com/legal/dpa" },
-        { "label": "Google Cloud / Firebase Data Processing Terms", "url": "https://cloud.google.com/terms/data-processing-addendum" },
-        { "label": "OneSignal (Push für beide Plattformen)", "url": "https://onesignal.com/" }
+        {
+          "label": "Supabase (Backend, EU-Region)",
+          "url": "https://supabase.com/"
+        },
+        {
+          "label": "Supabase Preise",
+          "url": "https://supabase.com/pricing"
+        },
+        {
+          "label": "Firebase (Google Backend)",
+          "url": "https://firebase.google.com/"
+        },
+        {
+          "label": "Supabase DPA (AV-Vertrag)",
+          "url": "https://supabase.com/legal/dpa"
+        },
+        {
+          "label": "Google Cloud / Firebase Data Processing Terms",
+          "url": "https://cloud.google.com/terms/data-processing-addendum"
+        },
+        {
+          "label": "OneSignal (Push für beide Plattformen)",
+          "url": "https://onesignal.com/"
+        },
+        {
+          "label": "GründerX-Anbieterseite: Supabase",
+          "url": "/anbieter/supabase"
+        }
       ],
       "warning": "Row Level Security (RLS) ist bei Supabase KEIN Optional: Ohne RLS-Policies kann jeder Nutzer mit dem öffentlichen API-Key die Daten ALLER Nutzer lesen. Das ist der häufigste Sicherheits-GAU bei KI-gebauten Apps. Vor dem Launch: jede Tabelle → RLS aktiv → Policy \"Nutzer sieht nur eigene Zeilen\".",
       "extendedNotes": [
         "Faustregel Datenstandort: EU-Region kostet nichts extra und erspart dir die komplette Drittland-Transfer-Diskussion (Schrems-II-Thema) für deine Kern-Daten. Bei US-Diensten (Firebase, OneSignal) auf EU-US Data Privacy Framework-Zertifizierung des Anbieters achten und in der Datenschutzerklärung erwähnen.",
-        "Kosten-Realität: Supabase Free (500 MB DB, 50k monatliche Auth-Nutzer) bzw. Firebase Spark reichen locker bis zu deinen ersten tausenden Nutzern. Plane das Upgrade (25 $/Mon Supabase Pro) erst ein, wenn Umsatz da ist.",
+        "Kosten (supabase.com/pricing, gelesen 07.12.2026): Supabase Free mit 500 MB Datenbank, 50.000 monatlich aktiven Nutzern und 2 aktiven Projekten. Achtung: Gratis-Projekte werden nach 1 Woche ohne Aktivität pausiert, für eine Live-App im Store ist das ein Risiko. Pro kostet ab 25 $ im Monat. Firebase Spark ist ebenfalls gratis mit Kontingenten.",
         "Wenn deine App KEINE Accounts braucht (Rechner, Offline-Tool): Lass das Backend komplett weg. Lokale Speicherung + keine Datenerhebung = kürzeste Datenschutzerklärung, keine AV-Verträge, schnellster Review."
       ]
     },
     "apple-developer": {
-      "description": "Ohne Apple Developer Program kein App Store: 99 $/Jahr (zzgl. USt-Behandlung, jährlich wiederkehrend). Du hast zwei Konto-Typen: Individual (läuft auf deinen Namen, im Store steht dein Klarname als Anbieter) oder Organization (läuft auf deine Firma, braucht eine D-U-N-S-Nummer und eine im Register auffindbare Rechtsform, z.B. GmbH/UG; Einzelunternehmen ohne HR-Eintrag werden oft NICHT als Organization akzeptiert). Die D-U-N-S-Nummer ist kostenlos, dauert aber bis zu 1-2 Wochen, früh beantragen! Die Anmeldung läuft über die Apple Developer App / developer.apple.com mit deiner Apple-ID + Zwei-Faktor. Apple verifiziert bei Organizations telefonisch, es muss jemand erreichbar sein, der zeichnungsberechtigt ist. Seit dem Digital Services Act (DSA) musst du als kommerzieller Anbieter in der EU zusätzlich deinen \"Trader Status\" hinterlegen: Adresse, Telefonnummer und E-Mail, die ÖFFENTLICH im App Store angezeigt werden, ohne Trader-Status fliegt deine App in der EU aus dem Store.",
+      "description": "Ohne Apple Developer Program kein App Store: 99 $/Jahr (zzgl. USt-Behandlung, jährlich wiederkehrend). Apple nennt 99 USD pro Mitgliedsjahr, Preise können je Region abweichen und werden bei der Anmeldung in Landeswährung angezeigt. Du hast zwei Konto-Typen: Individual (läuft auf deinen Namen, im Store steht dein Klarname als Anbieter) oder Organization (läuft auf deine Firma, braucht eine D-U-N-S-Nummer und eine rechtsfähige Firma, z. B. GmbH oder UG). Einzelunternehmer melden sich laut Apple als Individual an ('individual or sole proprietor/single person business'), Handelsnamen und Zweigstellen akzeptiert Apple für Organization-Konten nicht. Die D-U-N-S-Nummer ist kostenlos, dauert aber bis zu 1-2 Wochen, früh beantragen! Die Anmeldung läuft über die Apple Developer App / developer.apple.com mit deiner Apple-ID + Zwei-Faktor. Apple verifiziert bei Organizations telefonisch, es muss jemand erreichbar sein, der zeichnungsberechtigt ist. Seit dem Digital Services Act (DSA) musst du als kommerzieller Anbieter in der EU zusätzlich deinen \"Trader Status\" hinterlegen: Adresse, Telefonnummer und E-Mail, die ÖFFENTLICH im App Store angezeigt werden, ohne Trader-Status fliegt deine App in der EU aus dem Store.",
       "checklist": [
-        "Konto-Typ entscheiden: Individual (schnell, Klarname sichtbar) vs. Organization (Firmenname, braucht D-U-N-S + Rechtsform)",
+        "Konto-Typ entscheiden: Individual (schnell, Klarname sichtbar, auch für Einzelunternehmer) vs. Organization (Firmenname, braucht D-U-N-S und eine rechtsfähige Gesellschaft wie GmbH oder UG)",
         "Bei Organization: D-U-N-S-Nummer kostenlos bei Dun & Bradstreet beantragen (Vorlauf 1-2 Wochen)",
         "Apple-ID mit Zwei-Faktor-Authentifizierung anlegen/nutzen (Pflicht)",
         "Enrollment über developer.apple.com oder die Apple Developer App durchführen, 99 $/Jahr zahlen",
@@ -14092,14 +15141,36 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Team-Zugriffe: Entwickler/Freelancer als Teammitglied mit Rolle \"Developer\" einladen, NIEMALS dein Apple-ID-Passwort teilen"
       ],
       "fields": [
-        { "name": "account_typ", "label": "Konto-Typ (Individual / Organization)" },
-        { "name": "duns", "label": "D-U-N-S-Nummer (falls Organization)" }
+        {
+          "name": "account_typ",
+          "label": "Konto-Typ (Individual / Organization)"
+        },
+        {
+          "name": "duns",
+          "label": "D-U-N-S-Nummer (falls Organization)"
+        }
       ],
       "externalLinks": [
-        { "label": "Apple Developer Program, Enrollment", "url": "https://developer.apple.com/programs/enroll/" },
-        { "label": "D-U-N-S-Nummer prüfen/beantragen (Apple-Tool)", "url": "https://developer.apple.com/enroll/duns-lookup/" },
-        { "label": "App Store Connect", "url": "https://appstoreconnect.apple.com/" },
-        { "label": "Apple: EU-Trader-Anforderungen (DSA)", "url": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/" }
+        {
+          "label": "Apple Developer Program, Enrollment",
+          "url": "https://developer.apple.com/programs/enroll/"
+        },
+        {
+          "label": "D-U-N-S-Nummer prüfen/beantragen (Apple-Tool)",
+          "url": "https://developer.apple.com/enroll/duns-lookup/"
+        },
+        {
+          "label": "App Store Connect",
+          "url": "https://appstoreconnect.apple.com/"
+        },
+        {
+          "label": "Apple: EU-Trader-Anforderungen (DSA)",
+          "url": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/"
+        },
+        {
+          "label": "Apple: Anforderungen und Fristen für Einreichungen",
+          "url": "https://developer.apple.com/news/upcoming-requirements/"
+        }
       ],
       "warning": "Als Individual-Account steht dein voller Klarname für jeden sichtbar unter der App. Wenn du das nicht willst, brauchst du die Organization-Variante mit eingetragener Firma (UG reicht), plane die D-U-N-S-Wartezeit ein, sie ist der häufigste unerwartete Zeitfresser vor dem Launch. Und: Der Trader-Status mit öffentlicher Adresse gilt auch für Individuals mit kommerziellen Apps, eine ladungsfähige Anschrift (ggf. Impressum-Service) gehört zur Planung.",
       "extendedNotes": [
@@ -14119,16 +15190,37 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "DSA-Trader-Status auch hier hinterlegen (EU-Pflicht, analog Apple)",
         "Bei Personal Account: 12+ Tester organisieren (Freunde, Familie, Discord-Communities wie r/AndroidClosedTesting) und Closed Test 14 Tage laufen lassen",
         "Payments-Profil für Auszahlungen einrichten (Google Payments, IBAN + Steuerdaten)",
-        "Zwei-Faktor-Authentifizierung auf dem Google-Konto erzwingen"
+        "Zwei-Faktor-Authentifizierung auf dem Google-Konto erzwingen",
+        "Ziel-API-Level einplanen: Seit 31.08.2026 müssen neue Apps und Updates bei Google Play Android 16 (API-Level 36) oder höher ansprechen"
       ],
       "fields": [
-        { "name": "play_account_typ", "label": "Konto-Typ (Personal / Organization)" },
-        { "name": "tester_plan", "label": "Bei Personal: Woher kommen deine 12+ Tester?", "type": "textarea" }
+        {
+          "name": "play_account_typ",
+          "label": "Konto-Typ (Personal / Organization)"
+        },
+        {
+          "name": "tester_plan",
+          "label": "Bei Personal: Woher kommen deine 12+ Tester?",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "Google Play Console, Registrierung", "url": "https://play.google.com/console/signup" },
-        { "label": "Google: Anforderungen für neue Personal Accounts (Testing)", "url": "https://support.google.com/googleplay/android-developer/answer/14151465" },
-        { "label": "Play Console Hilfe: Kontotypen", "url": "https://support.google.com/googleplay/android-developer/answer/13628312" }
+        {
+          "label": "Google Play Console, Registrierung",
+          "url": "https://play.google.com/console/signup"
+        },
+        {
+          "label": "Google: Anforderungen für neue Personal Accounts (Testing)",
+          "url": "https://support.google.com/googleplay/android-developer/answer/14151465"
+        },
+        {
+          "label": "Play Console Hilfe: Kontotypen",
+          "url": "https://support.google.com/googleplay/android-developer/answer/13628312"
+        },
+        {
+          "label": "Google Play: Anforderungen an das Ziel-API-Level",
+          "url": "https://support.google.com/googleplay/android-developer/answer/11926878"
+        }
       ],
       "warning": "Die 12-Tester-Regel ist KEINE Formalie: Google prüft beim \"Production Access\"-Antrag, ob die Tester die App wirklich genutzt haben (Engagement, nicht nur Installation) und stellt dir Fragen zum Test. Karteileichen-Tester = Ablehnung = weitere 14 Tage. Rekrutiere 15-20 echte Tester mit Puffer und gib ihnen konkrete Aufgaben in der App.",
       "extendedNotes": [
@@ -14139,12 +15231,12 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ]
     },
     "monetarisierung": {
-      "description": "Vier Modelle: (1) Abo, der Standard 2026, wiederkehrender Umsatz, funktioniert für Tools/Content/Fitness; (2) Einmal-Kauf / Lifetime-IAP, Nutzer lieben es, du verkaufst jedem nur einmal; (3) Freemium mit In-App-Käufen; (4) Werbung (AdMob), braucht 6-stellige Nutzerzahlen, für Nischen-Apps meist irrelevant. Die Provisions-Mathematik: Beide Stores nehmen 30 % Standard, ABER als kleiner Entwickler zahlst du real 15 %: Apple über das Small Business Program (unter 1 Mio. $/Jahr, aktiv beantragen!), Google automatisch auf die erste 1 Mio. $/Jahr; Abos kosten bei Apple ab dem 13. Monat je Abonnent ebenfalls nur noch 15 %. Digitale Inhalte MÜSSEN über die Store-Zahlsysteme laufen (Apple Guideline 3.1.1), physische Waren/Dienstleistungen außerhalb der App (z.B. dein E-Com-Shop) dürfen dagegen normale Payment-Anbieter nutzen und zahlen keine Store-Provision. Praktisch fast immer richtig: RevenueCat als Abstraktions-Layer über beiden Stores (Free bis 2.500 $/Mon), spart dir Wochen an StoreKit/Billing-Integration und liefert Abo-Analytics gratis dazu.",
+      "description": "Vier Modelle: (1) Abo, wiederkehrender Umsatz, funktioniert für Tools, Inhalte, Fitness; (2) Einmal-Kauf bzw. Lifetime-Kauf; (3) Freemium mit In-App-Käufen; (4) Werbung (AdMob), braucht sehr viele Nutzer. Die Gebühren der Stores haben sich 2026 in der EU geändert. Apple (Stand: EU-Bedingungen ab 01.10.2026): 26 % auf Käufe über Apples In-App-Kauf, 15 % für Teilnehmer am Small Business Program (bis 1 Mio. USD Erlös im Vorjahr, Teilnahme musst du beantragen) und für Abos ab dem zweiten Jahr. Google Play (für Nutzer im EWR seit 30.06.2026): auf die erste 1 Mio. USD Jahresumsatz 10 % plus 5 % Abrechnungsgebühr bei Zahlung über Google Play Billing, darüber für Abos 10 % + 5 %, für sonstige Käufe 20 % + 5 % (neue Installationen). Außerhalb dieser Märkte gilt die 15-%-Stufe nur nach Anmeldung in der Play Console. Digitale Inhalte müssen grundsätzlich über die Store-Zahlsysteme laufen (Apple Guideline 3.1.1), physische Waren und Dienstleistungen außerhalb der App dürfen andere Zahlungsanbieter nutzen. RevenueCat als Schicht über beiden Stores ist bis 2.500 USD monatlichem Umsatz gratis, darüber 1 %.",
       "checklist": [
         "Modell festlegen: Abo / Einmal-Kauf / Freemium-IAP / Ads (oder Hybrid: Abo + Lifetime-Option)",
         "Preispunkte der Top-5-Konkurrenten notieren und dich bewusst positionieren (nicht automatisch billiger!)",
-        "Apple Small Business Program beantragen (15 % statt 30 %, App Store Connect → Small Business Program)",
-        "Bei Google: 15 %-Tier gilt automatisch für die erste 1 Mio. $, nichts zu tun, aber in der Kalkulation berücksichtigen",
+        "Apple Small Business Program beantragen (15 % statt Standardsatz, in der EU ab 01.10.2026 26 %), Voraussetzung: Account Holder, aktuelle Paid Apps Agreement akzeptiert, verbundene Entwicklerkonten angegeben",
+        "Bei Google: Für Nutzer im EWR gelten seit 30.06.2026 auf die erste 1 Mio. USD 10 % + 5 % Abrechnungsgebühr. Für andere Märkte die 15-%-Stufe in der Play Console beantragen (Kontogruppe anlegen, Bedingungen akzeptieren), sie gilt erst ab der Anmeldung",
         "RevenueCat (o.ä.) einbinden statt StoreKit/Play Billing direkt, Produkte in beiden Stores + RevenueCat anlegen",
         "Paywall designen: Jahres-Abo prominent (mit \"nur X €/Monat\"-Umrechnung), 3-7 Tage Trial testen",
         "Preise pro Markt prüfen: Stores rechnen automatisch um, aber runde Preispunkte (9,99 €) manuell setzen",
@@ -14152,22 +15244,53 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Kalkulation: Netto-Erlös = Preis ÷ 1,19 (USt) × 0,85 (Store-Cut), bei 9,99 € Abo bleiben dir ~7,14 €"
       ],
       "fields": [
-        { "name": "modell", "label": "Monetarisierungs-Modell + Preispunkte" },
-        { "name": "kalkulation", "label": "Netto-Erlös pro Nutzer nach Store-Cut + USt", "type": "textarea" }
+        {
+          "name": "modell",
+          "label": "Monetarisierungs-Modell + Preispunkte"
+        },
+        {
+          "name": "kalkulation",
+          "label": "Netto-Erlös pro Nutzer nach Store-Cut + USt",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "RevenueCat (Abo-Infrastruktur, Free-Tier)", "url": "https://www.revenuecat.com/" },
-        { "label": "Apple Small Business Program", "url": "https://developer.apple.com/app-store/small-business-program/" },
-        { "label": "Google Play Service-Fee-Übersicht", "url": "https://support.google.com/googleplay/android-developer/answer/112622" },
-        { "label": "RevenueCat State of Subscription Apps (Benchmarks)", "url": "https://www.revenuecat.com/state-of-subscription-apps/" },
-        { "label": "AdMob (falls Werbung)", "url": "https://admob.google.com/" }
+        {
+          "label": "RevenueCat Preise",
+          "url": "https://www.revenuecat.com/pricing/"
+        },
+        {
+          "label": "Apple Small Business Program",
+          "url": "https://developer.apple.com/app-store/small-business-program/"
+        },
+        {
+          "label": "Apple: Apps in der EU (Gebühren)",
+          "url": "https://developer.apple.com/support/dma-and-apps-in-the-eu/"
+        },
+        {
+          "label": "Google Play: Servicegebühren",
+          "url": "https://support.google.com/googleplay/android-developer/answer/112622"
+        },
+        {
+          "label": "Google Play: Anmeldung zur 15-%-Stufe",
+          "url": "https://support.google.com/googleplay/android-developer/answer/10632485"
+        },
+        {
+          "label": "RevenueCat State of Subscription Apps (Benchmarks)",
+          "url": "https://www.revenuecat.com/state-of-subscription-apps"
+        },
+        {
+          "label": "AdMob (falls Werbung)",
+          "url": "https://admob.google.com/"
+        }
       ],
       "warning": "Guideline 3.1.1 ist Apples meist-durchgesetzte Regel: Digitale Güter/Features am Store-Payment vorbei zu verkaufen (Stripe-Link in der App, \"kauf auf unserer Website\"-Hinweis) führt zuverlässig zur Ablehnung. Die EU-DMA-Öffnung (alternative Zahlwege/Link-outs) existiert, ist aber mit eigenen Gebühren-Modellen und Auflagen verbunden, für dein MVP: Standard-IAP nutzen, DMA-Optimierung ist ein Later-Problem.",
       "extendedNotes": [
-        "Benchmark-Realität (RevenueCat-Daten): Nur grob ~5 % der Free-Nutzer werden je zahlend, Trial-Start-zu-Paid-Conversion liegt je nach Kategorie bei 30-50 %. Rechne dein Business-Case mit diesen Zahlen, nicht mit Wunschwerten.",
+        "Benchmarks: RevenueCat veröffentlicht jährlich den Report 'State of Subscription Apps' mit Umwandlungsraten je Kategorie. Nimm die Werte deiner Kategorie aus dem aktuellen Report für deinen Business-Case, nicht Wunschwerte.",
         "Jahres-Abo schlägt Monats-Abo fast immer im LTV: Positioniere Jahr als Default (\"59,99 €/Jahr = 5 €/Monat\") und Monat als teure Alternative (9,99 €). Lifetime-IAP (z.B. 99,99 €) als drittes Angebot fängt Abo-Verweigerer ein.",
         "Kleinunternehmer-Hinweis: Die Store-Provision ist unabhängig von deiner USt-Stellung. Apple/Google treten dir gegenüber als Kommissionär auf und führen die USt auf den Endkundenpreis in den meisten Ländern selbst ab, Details und die korrekte Verbuchung kommen in Schritt 17.",
-        "Preis-Anker: Es gibt in den Stores kaum Preis-Elastizität nach unten, eine 2,99 €-App verkauft sich selten öfter als eine 4,99 €-App. Teste höhere Preise zuerst, senken kannst du immer."
+        "Preis-Anker: Es gibt in den Stores kaum Preis-Elastizität nach unten, eine 2,99 €-App verkauft sich selten öfter als eine 4,99 €-App. Teste höhere Preise zuerst, senken kannst du immer.",
+        "Apples EU-Seite nennt für Käufe über alternative Zahlungsabwicklung in der App 20 % bzw. 10 % für Programmteilnehmer und für Links zu Angeboten außerhalb der App eine Provision von 15 % bzw. 10 % auf Käufe innerhalb von 7 Tagen nach dem Klick. Für den Start ist Apples In-App-Kauf meist der einfachste Weg."
       ]
     },
     "rechtliches": {
@@ -14180,24 +15303,62 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Tracking-Consent klären: Bei Werbe-Tracking/personalisierter Werbung → Apple ATT-Popup (App Tracking Transparency) einbauen + auf Android Consent-Flow (z.B. Google UMP)",
         "Wenn KEINE Einwilligungspflicht (nur technisch nötige Daten): auch gut, dann sauber ohne Cookie/Consent-Banner bleiben, weniger ist mehr",
         "Altersgrenzen prüfen: Richtet sich die App an Kinder unter 13/16? → Sonderregeln (COPPA/Art. 8 DSGVO, Play-\"Families\"-Policy), wenn nicht, Zielgruppe klar 13+/16+ deklarieren",
-        "URLs sammeln für die Store-Listings: Datenschutz-URL, Support-URL, Marketing-URL (kann dieselbe Landing sein)"
+        "URLs sammeln für die Store-Listings: Datenschutz-URL, Support-URL, Marketing-URL (kann dieselbe Landing sein)",
+        "Barrierefreiheit prüfen: Verkaufst du in der App Verbrauchern etwas (Shop, Buchung, Abo als Vertragsabschluss), kann seit 28.06.2025 das BFSG gelten, auch für Apps auf Mobilgeräten (§ 2 Nr. 26 BFSG). Kleinstunternehmen mit Dienstleistungen (unter 10 Beschäftigte, höchstens 2 Mio. € Umsatz oder Bilanzsumme) sind ausgenommen"
       ],
       "fields": [
-        { "name": "privacy_url", "label": "Datenschutzerklärungs-URL" },
-        { "name": "support_url", "label": "Support-URL / Support-E-Mail" }
+        {
+          "name": "privacy_url",
+          "label": "Datenschutzerklärungs-URL"
+        },
+        {
+          "name": "support_url",
+          "label": "Support-URL / Support-E-Mail"
+        }
       ],
       "externalLinks": [
-        { "label": "Datenschutz-Generator.de (RA Schwenke)", "url": "https://datenschutz-generator.de/" },
-        { "label": "eRecht24 (Impressum + Datenschutz)", "url": "https://www.e-recht24.de/" },
-        { "label": "iubenda (App-Datenschutz mehrsprachig)", "url": "https://www.iubenda.com/de/" },
-        { "label": "Apple Standard-EULA", "url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" },
-        { "label": "Google UMP / Consent (AdMob)", "url": "https://support.google.com/admob/answer/10113207" }
+        {
+          "label": "Datenschutz-Generator.de (RA Schwenke)",
+          "url": "https://datenschutz-generator.de/"
+        },
+        {
+          "label": "eRecht24 (Impressum + Datenschutz)",
+          "url": "https://www.e-recht24.de/"
+        },
+        {
+          "label": "iubenda (App-Datenschutz mehrsprachig)",
+          "url": "https://www.iubenda.com/de/"
+        },
+        {
+          "label": "Apple Standard-EULA",
+          "url": "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+        },
+        {
+          "label": "Google UMP / Consent (AdMob)",
+          "url": "https://support.google.com/admob/answer/10113207"
+        },
+        {
+          "label": "BFSG (Barrierefreiheitsstärkungsgesetz)",
+          "url": "https://www.gesetze-im-internet.de/bfsg/"
+        },
+        {
+          "label": "§ 5 DDG (Impressum)",
+          "url": "https://www.gesetze-im-internet.de/ddg/__5.html"
+        },
+        {
+          "label": "GründerX-Anbieterseite: eRecht24",
+          "url": "/anbieter/erecht24"
+        },
+        {
+          "label": "GründerX-Anbieterseite: IT-Recht Kanzlei",
+          "url": "/anbieter/it-recht-kanzlei"
+        }
       ],
       "warning": "Die Datenschutzerklärung muss zur Realität passen: Apple und Google GLEICHEN deine Privacy-Labels/Data-Safety-Angaben (Schritte 10+11) mit dem tatsächlichen Netzwerkverkehr der App ab, Apps werden nachträglich gescannt. \"Wir sammeln nichts\" angeben, während Firebase Analytics mitläuft, ist der schnellste Weg zu Takedown + Strike auf dem Konto.",
       "extendedNotes": [
         "Deutsche Abmahn-Realität: Fehlendes Impressum in einer kommerziellen App ist abmahnfähig, genau wie eine Website. Der Einstellungs-Screen mit Impressum + Datenschutz + Lizenzen-Link ist Standard und in 30 Minuten eingebaut.",
         "Mehrsprachigkeit: Bietest du die App auf Deutsch UND Englisch an, sollten auch die Rechtstexte in beiden Sprachen vorliegen (iubenda kann das automatisch). Minimum: Deutsch für den DE-Store-Eintrag.",
-        "ATT nur wenn nötig: Das Apple-Tracking-Popup (\"App möchte deine Aktivität tracken\") senkt Opt-ins auf ~20-30 % und ist NUR Pflicht, wenn du wirklich über Apps/Websites Dritter trackst (Meta-Ads-SDK, AdMob personalisiert). First-Party-Analytics wie TelemetryDeck oder anonymisiertes Firebase brauchen kein ATT, Setup aus Schritt 16 entsprechend wählen."
+        "ATT nur wenn nötig: Das Apple-Tracking-Popup (\"App möchte deine Aktivität tracken\") führt dazu, dass viele Nutzer ablehnen, und ist NUR Pflicht, wenn du wirklich über Apps/Websites Dritter trackst (Meta-Ads-SDK, AdMob personalisiert). First-Party-Analytics wie TelemetryDeck oder anonymisiertes Firebase brauchen kein ATT, Setup aus Schritt 16 entsprechend wählen."
       ]
     },
     "app-store-connect": {
@@ -14211,20 +15372,46 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Screenshots 6,9\" (1320×2868): 3-5 Stück, erste 2 mit großem Text-Overlay (Nutzen, nicht Feature), die ersten 2 entscheiden",
         "Optional aber stark: App-Preview-Video (15-30 Sek., wird autoplayed)",
         "App-Privacy-Labels wahrheitsgemäß ausfüllen (Abgleich mit Datenliste aus Schritt 5/9)",
-        "Altersfreigabe-Fragebogen + Kategorie (Haupt + Sekundär) setzen",
+        "Altersfreigabe-Fragebogen im neuen System beantworten (Apple hat die Altersstufen erneuert, die neuen Fragen mussten bis 31.01.2026 beantwortet sein, sonst hängen Updates) + Kategorie (Haupt + Sekundär) setzen",
         "Preis/IAPs anlegen und mit Screenshots der Paywall einreichen (Apple will IAPs im Review sehen können)",
         "Support-URL + Datenschutz-URL + Copyright eintragen"
       ],
       "fields": [
-        { "name": "bundle_id", "label": "Bundle-ID (com.firma.app)" },
-        { "name": "app_name_store", "label": "App-Name + Untertitel (je 30 Zeichen)" },
-        { "name": "keywords", "label": "Keyword-Feld (100 Zeichen)", "type": "textarea" }
+        {
+          "name": "bundle_id",
+          "label": "Bundle-ID (com.firma.app)"
+        },
+        {
+          "name": "app_name_store",
+          "label": "App-Name + Untertitel (je 30 Zeichen)"
+        },
+        {
+          "name": "keywords",
+          "label": "Keyword-Feld (100 Zeichen)",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "App Store Connect", "url": "https://appstoreconnect.apple.com/" },
-        { "label": "Apple: Screenshot-Spezifikationen", "url": "https://developer.apple.com/help/app-store-connect/reference/screenshot-specifications/" },
-        { "label": "Apple: App-Privacy-Details (Labels)", "url": "https://developer.apple.com/app-store/app-privacy-details/" },
-        { "label": "Figma Screenshot-Templates (Community, kostenlos)", "url": "https://www.figma.com/community/search?resource_type=files&sort_by=relevancy&query=app%20store%20screenshots" }
+        {
+          "label": "App Store Connect",
+          "url": "https://appstoreconnect.apple.com/"
+        },
+        {
+          "label": "Apple: Screenshot-Spezifikationen",
+          "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications"
+        },
+        {
+          "label": "Apple: App-Privacy-Details (Labels)",
+          "url": "https://developer.apple.com/app-store/app-privacy-details/"
+        },
+        {
+          "label": "Figma Screenshot-Templates (Community, kostenlos)",
+          "url": "https://www.figma.com/community/search?resource_type=files&sort_by=relevancy&query=app%20store%20screenshots"
+        },
+        {
+          "label": "Apple: Altersfreigabe festlegen",
+          "url": "https://developer.apple.com/help/app-store-connect/manage-app-information/set-an-app-age-rating"
+        }
       ],
       "warning": "Der App-Name ist der stärkste einzelne Ranking-Faktor im App Store, aber Keyword-Stuffing im Namen (\"Kletterlog: Training, Tagebuch, Plan, Tracker, Log\") verstößt gegen Guideline 2.3.7 und wird abgelehnt. Ein Keyword im Namen, zwei im Untertitel, der Rest ins 100-Zeichen-Feld.",
       "extendedNotes": [
@@ -14249,14 +15436,32 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Kategorie + Tags wählen, Kontaktdaten (E-Mail Pflicht, öffentlich sichtbar) eintragen"
       ],
       "fields": [
-        { "name": "play_titel", "label": "Titel (30 Z.) + Kurzbeschreibung (80 Z.)" },
-        { "name": "data_safety_status", "label": "Data-Safety-Angaben konsistent mit Datenschutzerklärung? (ja/nein + offene Punkte)" }
+        {
+          "name": "play_titel",
+          "label": "Titel (30 Z.) + Kurzbeschreibung (80 Z.)"
+        },
+        {
+          "name": "data_safety_status",
+          "label": "Data-Safety-Angaben konsistent mit Datenschutzerklärung? (ja/nein + offene Punkte)"
+        }
       ],
       "externalLinks": [
-        { "label": "Google Play Console", "url": "https://play.google.com/console" },
-        { "label": "Play: Data-Safety-Sektion (Hilfe)", "url": "https://support.google.com/googleplay/android-developer/answer/10787469" },
-        { "label": "Play: Grafik-Assets-Spezifikationen", "url": "https://support.google.com/googleplay/android-developer/answer/9866151" },
-        { "label": "IARC Content-Rating", "url": "https://www.globalratings.com/" }
+        {
+          "label": "Google Play Console",
+          "url": "https://play.google.com/console"
+        },
+        {
+          "label": "Play: Data-Safety-Sektion (Hilfe)",
+          "url": "https://support.google.com/googleplay/android-developer/answer/10787469"
+        },
+        {
+          "label": "Play: Grafik-Assets-Spezifikationen",
+          "url": "https://support.google.com/googleplay/android-developer/answer/9866151"
+        },
+        {
+          "label": "IARC Content-Rating",
+          "url": "https://www.globalratings.com/"
+        }
       ],
       "warning": "Data-Safety-Falle: Dein eingebundenes SDK (Firebase, AdMob, Facebook-SDK) sammelt Daten, auch wenn DU es nicht aktiv tust, und du bist für die Deklaration verantwortlich. Jedes große SDK publiziert eine eigene Data-Safety-Hilfsseite; geh deine SDK-Liste durch und übertrage deren Angaben. Inkonsistenzen zwischen Data Safety, Datenschutzerklärung und echtem Traffic sind ein Top-Grund für Play-Rejections und nachträgliche Takedowns.",
       "extendedNotes": [
@@ -14279,14 +15484,33 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Bei Google Personal-Account: 14-Tage-Uhr läuft ab erstem Closed-Test-Release, Production-Access-Antrag direkt nach Ablauf stellen"
       ],
       "fields": [
-        { "name": "tester_count", "label": "Anzahl aktive Tester iOS / Android" },
-        { "name": "top_findings", "label": "Top-3-Findings aus dem Beta-Test", "type": "textarea" }
+        {
+          "name": "tester_count",
+          "label": "Anzahl aktive Tester iOS / Android"
+        },
+        {
+          "name": "top_findings",
+          "label": "Top-3-Findings aus dem Beta-Test",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "TestFlight (Apple Beta-Testing)", "url": "https://developer.apple.com/testflight/" },
-        { "label": "Play Console: Test-Tracks einrichten", "url": "https://support.google.com/googleplay/android-developer/answer/9845334" },
-        { "label": "Tally (kostenlose Feedback-Formulare)", "url": "https://tally.so/" },
-        { "label": "Sentry (Crash-Monitoring, Free-Tier)", "url": "https://sentry.io/" }
+        {
+          "label": "TestFlight (Apple Beta-Testing)",
+          "url": "https://developer.apple.com/testflight/"
+        },
+        {
+          "label": "Play Console: Test-Tracks einrichten",
+          "url": "https://support.google.com/googleplay/android-developer/answer/9845334"
+        },
+        {
+          "label": "Tally (kostenlose Feedback-Formulare)",
+          "url": "https://tally.so/"
+        },
+        {
+          "label": "Sentry (Crash-Monitoring, Free-Tier)",
+          "url": "https://sentry.io/"
+        }
       ],
       "warning": "Überspringe den Beta-Test nicht, um \"schneller zu launchen\": Eine App, die in Woche 1 bei echten Nutzern crasht, sammelt 1-Stern-Bewertungen, und ein Listing mit 2,8 Sternen ist praktisch tot, Bewertungen zu reparieren dauert 10× länger als der Beta-Test gedauert hätte.",
       "extendedNotes": [
@@ -14296,7 +15520,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ]
     },
     "apple-review": {
-      "description": "Build hochladen (aus Xcode oder deinem Cloud-Build-Service), Version in App Store Connect vervollständigen, \"Zur Prüfung einreichen\". Apple reviewt heute meist in 24-48 Stunden (90 % innerhalb von 24h laut Apple), ein Mensch klickt sich tatsächlich durch deine App. Die häufigsten Ablehnungsgründe, und alle sind vermeidbar: Guideline 2.1 (App crasht, Bugs, Login-Demo-Zugang fehlt oder Review-Team kommt nicht durch den Flow), 2.3 (Metadaten irreführend: Screenshots zeigen Features, die es nicht gibt), 3.1.1 (digitale Käufe am IAP vorbei), 4.3 (Spam/zu ähnlich zu tausenden anderen Apps, Template-Apps!), 5.1.1 (Datenerhebung ohne Zweck/Erlaubnis, Registrierungszwang ohne Grund), fehlender \"Käufe wiederherstellen\"-Button, Sign-in-with-Apple fehlt trotz Dritt-Login. Eine Ablehnung ist KEIN Drama: Du bekommst den konkreten Grund im Resolution Center, antwortest oder lieferst einen Fix-Build, und der Re-Review ist meist schneller. Ruhig und sachlich bleiben, Diskussionen gewinnst du im Resolution Center, nicht mit Wut-Antworten.",
+      "description": "Build hochladen (aus Xcode oder deinem Cloud-Build-Service), Version in App Store Connect vervollständigen, \"Zur Prüfung einreichen\". Apple schreibt, dass mindestens 50 % der Einreichungen in unter 24 Stunden und 90 % in unter 48 Stunden geprüft werden, ein Mensch klickt sich tatsächlich durch deine App. Die häufigsten Ablehnungsgründe, und alle sind vermeidbar: Guideline 2.1 (App crasht, Bugs, Login-Demo-Zugang fehlt oder Review-Team kommt nicht durch den Flow), 2.3 (Metadaten irreführend: Screenshots zeigen Features, die es nicht gibt), 3.1.1 (digitale Käufe am IAP vorbei), 4.3 (Spam/zu ähnlich zu tausenden anderen Apps, Template-Apps!), 5.1.1 (Datenerhebung ohne Zweck/Erlaubnis, Registrierungszwang ohne Grund), fehlender \"Käufe wiederherstellen\"-Button, Sign-in-with-Apple fehlt trotz Dritt-Login. Eine Ablehnung ist KEIN Drama: Du bekommst den konkreten Grund im Resolution Center, antwortest oder lieferst einen Fix-Build, und der Re-Review ist meist schneller. Ruhig und sachlich bleiben, Diskussionen gewinnst du im Resolution Center, nicht mit Wut-Antworten.",
       "checklist": [
         "Finalen Build hochladen (Xcode / Codemagic / EAS Submit) und in App Store Connect der Version zuordnen",
         "Demo-Account für das Review-Team hinterlegen (App-Review-Informationen → Login + Passwort), falls die App Login hat",
@@ -14305,16 +15529,41 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Sign-in-with-Apple vorhanden, falls Google/Facebook-Login angeboten wird?",
         "Placeholder-Inhalte entfernt (Lorem ipsum, \"Coming soon\"-Screens = 2.1-Ablehnung)",
         "Einreichen + Release-Option wählen: \"Manuell freigeben\" statt Auto-Release (du kontrollierst den Launch-Tag)",
-        "Bei Ablehnung: Grund im Resolution Center genau lesen, gezielt fixen oder sachlich antworten (bei Missverständnissen reicht oft eine Erklärung), erneut einreichen"
+        "Bei Ablehnung: Grund im Resolution Center genau lesen, gezielt fixen oder sachlich antworten (bei Missverständnissen reicht oft eine Erklärung), erneut einreichen",
+        "Build mit Xcode 26 oder neuer und einem SDK für iOS 26 bauen: Apple verlangt das für Uploads seit 28.04.2026"
       ],
       "fields": [
-        { "name": "demo_account", "label": "Demo-Zugang fürs Review-Team hinterlegt? (Login)" },
-        { "name": "review_status", "label": "Review-Status / Ablehnungsgrund + Fix", "type": "textarea" }
+        {
+          "name": "demo_account",
+          "label": "Demo-Zugang fürs Review-Team hinterlegt? (Login)"
+        },
+        {
+          "name": "review_status",
+          "label": "Review-Status / Ablehnungsgrund + Fix",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "App Store Review Guidelines (Pflichtlektüre-Skim)", "url": "https://developer.apple.com/app-store/review/guidelines/" },
-        { "label": "Häufige Ablehnungsgründe (Apple)", "url": "https://developer.apple.com/app-store/review/#common-app-rejections" },
-        { "label": "App Store Connect: Einreichen zur Prüfung", "url": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-for-review/" }
+        {
+          "label": "App Store Review Guidelines (Pflichtlektüre-Skim)",
+          "url": "https://developer.apple.com/app-store/review/guidelines/"
+        },
+        {
+          "label": "Häufige Ablehnungsgründe (Apple)",
+          "url": "https://developer.apple.com/app-store/review/#common-app-rejections"
+        },
+        {
+          "label": "App Store Connect: Einreichen zur Prüfung",
+          "url": "https://developer.apple.com/help/app-store-connect/manage-submissions-to-app-review/submit-for-review/"
+        },
+        {
+          "label": "Apple: App Review (Prüfzeiten)",
+          "url": "https://developer.apple.com/distribute/app-review/"
+        },
+        {
+          "label": "Apple: Anforderungen für Uploads",
+          "url": "https://developer.apple.com/news/upcoming-requirements/"
+        }
       ],
       "warning": "Guideline 4.3 (\"Spam\") trifft KI- und Template-Apps hart: Wenn deine App im Kern aussieht wie hundert andere (generischer Quiz-Klon, Wrapper um eine API, White-Label-Template), lehnt Apple ab, unabhängig von der Code-Qualität. Dein Schutz: sichtbare Eigenleistung (eigenes Design, eigene Inhalte, eigene Nische) VOR dem Einreichen, nicht als Reaktion auf die Ablehnung.",
       "extendedNotes": [
@@ -14335,17 +15584,36 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Staged Rollout auf 10-20 % setzen, NICHT 100 %",
         "Android Vitals (Crash-Rate, ANR-Rate) täglich checken, Googles Ranking bestraft schlechte Vitals direkt",
         "Nach 24-48h ohne Auffälligkeiten: Rollout auf 50 %, dann 100 %",
-        "Bei Policy-Ablehnung: E-Mail + Konsole nennen die verletzte Policy, fixen, neu einreichen; bei Fehlentscheidung Appeal-Formular nutzen"
+        "Bei Policy-Ablehnung: E-Mail + Konsole nennen die verletzte Policy, fixen, neu einreichen; bei Fehlentscheidung Appeal-Formular nutzen",
+        "Ziel-API-Level prüfen: Neue Apps und Updates müssen seit 31.08.2026 Android 16 (API-Level 36) oder höher ansprechen, sonst lehnt die Play Console den Upload ab"
       ],
       "fields": [
-        { "name": "rollout_stufe", "label": "Aktuelle Rollout-Stufe (%)" },
-        { "name": "vitals", "label": "Crash-Rate / ANR-Rate nach 48h" }
+        {
+          "name": "rollout_stufe",
+          "label": "Aktuelle Rollout-Stufe (%)"
+        },
+        {
+          "name": "vitals",
+          "label": "Crash-Rate / ANR-Rate nach 48h"
+        }
       ],
       "externalLinks": [
-        { "label": "Play Console: Releases & Staged Rollout", "url": "https://support.google.com/googleplay/android-developer/answer/6346149" },
-        { "label": "Google Play Policy Center", "url": "https://play.google.com/about/developer-content-policy/" },
-        { "label": "Android Vitals (Hilfe)", "url": "https://support.google.com/googleplay/android-developer/answer/9844486" },
-        { "label": "Play: Appeal-Formular bei Ablehnungen", "url": "https://support.google.com/googleplay/android-developer/answer/2477981" }
+        {
+          "label": "Play Console: Releases & Staged Rollout",
+          "url": "https://support.google.com/googleplay/android-developer/answer/6346149"
+        },
+        {
+          "label": "Google Play Policy Center",
+          "url": "https://play.google.com/about/developer-content-policy/"
+        },
+        {
+          "label": "Android Vitals (Hilfe)",
+          "url": "https://support.google.com/googleplay/android-developer/answer/9844486"
+        },
+        {
+          "label": "Play: Appeal-Formular bei Ablehnungen",
+          "url": "https://support.google.com/googleplay/android-developer/answer/2477981"
+        }
       ],
       "warning": "Google verteilt Policy-Strikes aufs KONTO, nicht nur auf die App, wiederholte Verstöße (auch aus Schlamperei: falsche Data-Safety-Angaben, Rating-Fragebogen geschönt) können zur Sperrung des gesamten Developer-Accounts führen, inklusive Verbot, je wieder einen zu eröffnen. Lieber eine Angabe zu konservativ als eine zu optimistisch.",
       "extendedNotes": [
@@ -14368,15 +15636,37 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Auf jede Bewertung antworten (beide Stores), sichtbar für alle, hebt Conversion und manchmal die Bewertung selbst"
       ],
       "fields": [
-        { "name": "launch_datum", "label": "Launch-Datum" },
-        { "name": "keyword_rankings", "label": "Top-5-Keywords + aktuelle Platzierung", "type": "textarea" }
+        {
+          "name": "launch_datum",
+          "label": "Launch-Datum"
+        },
+        {
+          "name": "keyword_rankings",
+          "label": "Top-5-Keywords + aktuelle Platzierung",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "AppFigures (ASO + Rank-Tracking, Free-Tier)", "url": "https://appfigures.com/" },
-        { "label": "App Radar (ASO-Tool)", "url": "https://appradar.com/" },
-        { "label": "Apple Marketing-Badges & Richtlinien", "url": "https://developer.apple.com/app-store/marketing/guidelines/" },
-        { "label": "Google Play Badge-Generator", "url": "https://play.google.com/intl/de_de/badges/" },
-        { "label": "Product Hunt", "url": "https://www.producthunt.com/" }
+        {
+          "label": "AppFigures (ASO + Rank-Tracking, Free-Tier)",
+          "url": "https://appfigures.com/"
+        },
+        {
+          "label": "App Radar (ASO-Tool)",
+          "url": "https://appradar.com/"
+        },
+        {
+          "label": "Apple Marketing-Badges & Richtlinien",
+          "url": "https://developer.apple.com/app-store/marketing/guidelines/"
+        },
+        {
+          "label": "Google Play Badge-Generator",
+          "url": "https://play.google.com/intl/de_de/badges/"
+        },
+        {
+          "label": "Product Hunt",
+          "url": "https://www.producthunt.com/"
+        }
       ],
       "warning": "Kauf niemals Bewertungen oder Downloads (Fiverr-\"ASO-Boosts\", Review-Tausch-Gruppen): Beide Stores erkennen die Muster gut, und die Strafe ist Delisting bis Konto-Bann, dein 25-$-Boost kann das ganze Projekt kosten. Incentivierte Bewertungen (\"Bewerte für Premium\") sind ebenfalls verboten.",
       "extendedNotes": [
@@ -14399,14 +15689,33 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "v1.1-Features aus Beta-Feedback + Bewertungs-Kommentaren priorisieren (was 3× genannt wird, wird gebaut)"
       ],
       "fields": [
-        { "name": "kpis", "label": "Aktuelle KPIs (D7-Retention, Conversion, Crash-Free-Rate, MRR)", "type": "textarea" },
-        { "name": "next_release", "label": "Nächstes Release: Datum + Inhalt" }
+        {
+          "name": "kpis",
+          "label": "Aktuelle KPIs (D7-Retention, Conversion, Crash-Free-Rate, MRR)",
+          "type": "textarea"
+        },
+        {
+          "name": "next_release",
+          "label": "Nächstes Release: Datum + Inhalt"
+        }
       ],
       "externalLinks": [
-        { "label": "Firebase Crashlytics", "url": "https://firebase.google.com/products/crashlytics" },
-        { "label": "TelemetryDeck (privacy-first Analytics, EU)", "url": "https://telemetrydeck.com/" },
-        { "label": "PostHog (Produkt-Analytics, Free-Tier)", "url": "https://posthog.com/" },
-        { "label": "RevenueCat Charts (Abo-KPIs)", "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts" }
+        {
+          "label": "Firebase Crashlytics",
+          "url": "https://firebase.google.com/products/crashlytics"
+        },
+        {
+          "label": "TelemetryDeck (privacy-first Analytics, EU)",
+          "url": "https://telemetrydeck.com/"
+        },
+        {
+          "label": "PostHog (Produkt-Analytics, Free-Tier)",
+          "url": "https://posthog.com/"
+        },
+        {
+          "label": "RevenueCat Charts (Abo-KPIs)",
+          "url": "https://www.revenuecat.com/docs/dashboard-and-metrics/charts"
+        }
       ],
       "warning": "Analytics-Falle Nr. 1: 40 Events tracken und keins anschauen. Definiere VOR dem Einbau die eine Frage pro Event (\"Wie viele Onboarding-Starter erreichen die Kern-Aktion?\"), ein Event ohne Frage dahinter ist Datenmüll und bläht nur deine Datenschutzerklärung auf.",
       "extendedNotes": [
@@ -14416,28 +15725,58 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ]
     },
     "steuern-buchhaltung": {
-      "description": "Die Abrechnung mit Apple/Google verwirrt jeden Steuerberater, der es zum ersten Mal sieht, so ist es richtig: Bei In-App-Käufen/Abos trittst nicht DU als Verkäufer gegenüber dem Endkunden auf, sondern Apple (Apple Distribution International Ltd., Irland) bzw. Google (Google Commerce Ltd., Irland) als Kommissionär/Eigenhändler. Die Stores berechnen und ABFÜHREN die Umsatzsteuer auf den Endkundenpreis in den jeweiligen Ländern selbst. DEINE Leistung ist eine sonstige Leistung an das irische Apple/Google-Unternehmen (B2B, Empfängerort-Prinzip §3a Abs. 2 UStG) → in Deutschland NICHT steuerbar, Reverse Charge: Du stellst keine USt in Rechnung, meldest die Umsätze aber in der USt-Voranmeldung (nicht steuerbare sonstige Leistungen, Kennziffer 21 / §18b) UND in der Zusammenfassenden Meldung (ZM) mit der USt-IdNr. des Stores. Dafür brauchst du zwingend eine eigene USt-IdNr., auch als Kleinunternehmer! Die monatlichen Auszahlungs-Reports (App Store Connect \"Payments and Financial Reports\", Play \"Umsatzberichte\") sind deine Buchungsgrundlage: Auszahlung = Endkunden-Umsatz minus Store-Provision minus ggf. einbehaltene Steuern.",
+      "description": "Die Abrechnung mit Apple/Google verwirrt jeden Steuerberater, der es zum ersten Mal sieht, so ist es richtig: Bei In-App-Käufen/Abos trittst nicht DU als Verkäufer gegenüber dem Endkunden auf, sondern Apple (Apple Distribution International Ltd., Irland) bzw. Google (Google Commerce Ltd., Irland) als Kommissionär/Eigenhändler. Die Stores berechnen und ABFÜHREN die Umsatzsteuer auf den Endkundenpreis in den jeweiligen Ländern selbst. DEINE Leistung ist eine sonstige Leistung an das irische Apple/Google-Unternehmen (B2B, Empfängerort-Prinzip §3a Abs. 2 UStG) → in Deutschland NICHT steuerbar, Reverse Charge: Du stellst keine USt in Rechnung, meldest die Umsätze aber in der USt-Voranmeldung (nicht steuerbare sonstige Leistungen, Kennziffer 21 / §18b) UND in der Zusammenfassenden Meldung (ZM) mit der USt-IdNr. des Stores. Ausnahme: Kleinunternehmer nach § 19 UStG geben keine ZM ab (§ 18a Abs. 4 UStG). Eine eigene USt-IdNr. ist trotzdem sinnvoll, weil Apple und Google danach fragen. Die monatlichen Auszahlungs-Reports (App Store Connect \"Payments and Financial Reports\", Play \"Umsatzberichte\") sind deine Buchungsgrundlage: Auszahlung = Endkunden-Umsatz minus Store-Provision minus ggf. einbehaltene Steuern.",
       "checklist": [
-        "USt-IdNr. beantragen, falls noch nicht vorhanden (beim BZSt, kostenlos, auch als Kleinunternehmer nötig für die B2B-Leistungen an Irland)",
+        "USt-IdNr. beim BZSt beantragen, falls noch nicht vorhanden (kostenlos). Apple und Google fragen danach, auch bei Kleinunternehmern",
         "Steuerformulare in beiden Konsolen vollständig: Apple (W-8BEN/W-8BEN-E + irische USt-Abfrage), Google Payments-Steuerinfo",
         "Monatliche Financial Reports herunterladen und archivieren (GoBD: 10 Jahre), App Store Connect + Play Console",
         "Buchungslogik mit StB festlegen: Erlöse als nicht steuerbare sonstige Leistung EU-B2B (SKR03: z.B. 8336 / SKR04: 4336, Konto mit StB abstimmen)",
         "USt-VA: Umsätze an Apple/Google in Zeile \"nicht steuerbare sonstige Leistungen §18b\" melden",
-        "Zusammenfassende Meldung (ZM) quartalsweise/monatlich mit den USt-IdNrn. von Apple Distribution International + Google Commerce Ltd. abgeben",
-        "Kleinunternehmer-Check: §19 UStG betrifft nur Inlandsumsätze, die ZM-/§18b-Pflichten gelten trotzdem; mit StB klären, ob §19 für dich überhaupt noch sinnvoll ist",
+        "Zusammenfassende Meldung (ZM) monatlich bzw. quartalsweise mit den USt-IdNrn. von Apple Distribution International und Google Commerce Ltd. abgeben (nicht als Kleinunternehmer, § 18a Abs. 4 UStG)",
+        "Kleinunternehmer-Check: Keine ZM (§ 18a Abs. 4 UStG), aber die Umsatzsteuer auf Leistungen aus dem EU-Ausland (z. B. Apples Jahresgebühr) schuldest du nach § 13b UStG trotzdem und kannst sie nicht als Vorsteuer abziehen. Mit dem StB klären, ob § 19 für dich sinnvoll bleibt",
         "Auszahlungs-Konten abstimmen: Auszahlung kommt 30-45 Tage versetzt (Apple: bis ~45 Tage nach Monatsende, Schwelle min. Auszahlungsbetrag beachten)",
         "Apple-/Google-Gebühren (99 $/Jahr, 25 $) als Betriebsausgabe buchen, die 99 $ von Apple kommen ebenfalls als Reverse-Charge-Leistung aus Irland (§13b: USt anmelden + als Vorsteuer ziehen)"
       ],
       "fields": [
-        { "name": "ustid", "label": "Eigene USt-IdNr. vorhanden? (DE…)" },
-        { "name": "stb_briefing", "label": "StB über Kommissionärs-Modell gebrieft? Offene Fragen", "type": "textarea" }
+        {
+          "name": "ustid",
+          "label": "Eigene USt-IdNr. vorhanden? (DE…)"
+        },
+        {
+          "name": "stb_briefing",
+          "label": "StB über Kommissionärs-Modell gebrieft? Offene Fragen",
+          "type": "textarea"
+        }
       ],
       "externalLinks": [
-        { "label": "BZSt: USt-IdNr. beantragen", "url": "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/umsatzsteuer-identifikationsnummer_node.html" },
-        { "label": "Apple: Payments and Financial Reports (Hilfe)", "url": "https://developer.apple.com/help/app-store-connect/getting-paid/view-payments-and-proceeds/" },
-        { "label": "Apple: Tax-Übersicht für Entwickler", "url": "https://developer.apple.com/help/app-store-connect/manage-tax-information/tax-overview/" },
-        { "label": "Google Play: Steuern & Compliance (Hilfe)", "url": "https://support.google.com/googleplay/android-developer/answer/10532353" },
-        { "label": "BZSt: Zusammenfassende Meldung", "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/ZusammenfassendeMeldung/zusammenfassendemeldung_node.html" }
+        {
+          "label": "BZSt: USt-IdNr. beantragen",
+          "url": "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/umsatzsteuer-identifikationsnummer_node.html"
+        },
+        {
+          "label": "Apple: Payments and Financial Reports (Hilfe)",
+          "url": "https://developer.apple.com/help/app-store-connect/getting-paid/view-payments-and-proceeds/"
+        },
+        {
+          "label": "Apple: Tax-Übersicht für Entwickler",
+          "url": "https://developer.apple.com/help/app-store-connect/manage-tax-information/tax-overview/"
+        },
+        {
+          "label": "Google Play: Steuern & Compliance (Hilfe)",
+          "url": "https://support.google.com/googleplay/android-developer/answer/10532353"
+        },
+        {
+          "label": "BZSt: Zusammenfassende Meldung",
+          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/ZusammenfassendeMeldung/zusammenfassendemeldung_node.html"
+        },
+        {
+          "label": "§ 18a UStG (Zusammenfassende Meldung)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18a.html"
+        },
+        {
+          "label": "§ 13b UStG (Reverse Charge)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__13b.html"
+        }
       ],
       "warning": "Der klassische Anfänger-Fehler: die monatliche Store-Auszahlung einfach als \"Umsatz 19 % USt\" buchen. Damit zahlst du USt doppelt (die Stores haben sie beim Endkunden schon abgeführt) und deine ZM fehlt trotzdem, das fällt bei der ersten USt-Sonderprüfung auf. Einmal sauber mit dem StB aufsetzen (dieser Guide-Schritt als Briefing), danach läuft es mechanisch.",
       "extendedNotes": [
