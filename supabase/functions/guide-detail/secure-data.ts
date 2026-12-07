@@ -1103,14 +1103,12 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     },
     "brand-domain": {
       "checklist": [
-        ".de Domain (typisch ~8-10 €/Jahr)",
-        ".com Domain (typisch ~12-15 €/Jahr)",
-        ".shop oder .io optional (oft genutzt für Brand-Identität)",
-        "Instagram-Handle gleicher Name",
-        "TikTok-Handle gleicher Name",
-        "X / Twitter Handle (optional)",
-        "LinkedIn Company Page",
-        "DPMA + EUIPO Marken-Check"
+        ".de-Domain bei einem Registrar deiner Wahl sichern (z. B. IONOS, INWX, united-domains, Cloudflare Registrar)",
+        ".com dazu, wenn du später ins Ausland willst",
+        ".shop oder .store nur, wenn die .de vergeben ist, Kunden tippen meist .de",
+        "Instagram-, TikTok- und ggf. Pinterest-Handle mit demselben Namen anlegen",
+        "Markenrecherche im DPMAregister und bei EUIPO eSearch, bevor du Logo und Verpackung druckst",
+        "Domain auf dich oder die Firma registrieren, nicht auf Agentur oder Freelancer"
       ],
       "externalLinks": [
         {
@@ -1118,20 +1116,43 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "/cockpit/check"
         },
         {
-          "label": "IONOS Domain-Provider",
-          "url": "https://www.ionos.de/domains"
+          "label": "IONOS (Anbieterprofil)",
+          "url": "/anbieter/ionos"
+        },
+        {
+          "label": "INWX (Anbieterprofil)",
+          "url": "/anbieter/inwx"
+        },
+        {
+          "label": "united-domains (Anbieterprofil)",
+          "url": "/anbieter/united-domains"
+        },
+        {
+          "label": "Cloudflare Registrar (Anbieterprofil)",
+          "url": "/anbieter/cloudflare-registrar"
+        },
+        {
+          "label": "DPMA: Marke anmelden",
+          "url": "https://www.dpma.de/marken/anmeldung/index.html"
+        },
+        {
+          "label": "→ Guide: Marke anmelden",
+          "url": "/guides/marke-anmelden"
         }
+      ],
+      "extendedNotes": [
+        "Domain selbst halten statt bei Shopify kaufen: Bei einem externen Registrar bleibt sie portabel, wenn du später das Shopsystem wechselst. Bei Shopify gekaufte Domains lassen sich zwar übertragen, der Umzug ist aber ein Extra-Schritt.",
+        "Die DPMA-Anmeldung kostet elektronisch 290 € für bis zu drei Klassen, jede weitere Klasse 100 € (DPMA-Gebührenübersicht, Stand 07.12.2026). Eine Marke brauchst du nicht für Shopify selbst, aber spätestens für Amazon Brand Registry und gegen Nachahmer."
       ]
     },
     "shopify-account": {
       "checklist": [
-        "Land: Deutschland (oder Österreich/Schweiz), bei Trial-Start setzen, später unveränderbar",
-        "Währung: EUR (für DACH)",
-        "Sprache: Deutsch (kann später um EN/FR/IT erweitert werden)",
-        "Subdomain: deine-marke.myshopify.com (später Custom-Domain davorpacken)",
-        "Email: separate Business-Email (z.B. shopify@deine-marke.de)",
-        "Passwort: Password-Manager + 2FA aktivieren",
-        "→ Plan-Wechsel ERST wenn alle weiteren Schritte (Settings, Theme, Produkte, AGB) erledigt sind"
+        "Mit Business-E-Mail registrieren, nicht mit der privaten Adresse",
+        "Land und Währung beim Start richtig setzen (Deutschland, EUR)",
+        "Sprache Deutsch, weitere Sprachen später über Shopify Markets",
+        "Zwei-Faktor-Authentifizierung sofort aktivieren",
+        "Store-Name kann später geändert werden, die myshopify.com-Adresse nicht",
+        "Plan erst wählen, wenn Theme, Produkte, Rechtstexte, Versand und Zahlung stehen"
       ],
       "externalLinks": [
         {
@@ -1140,64 +1161,91 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "Free-Trial-Strategie: erst Trial starten, dann KOMPLETTE Einrichtung (Theme, Produkte, Texte, Settings, Domain, Zahlungsanbieter, AGB/Impressum) machen, ERST DANN Plan auswählen.",
-        "Während Trial: Shop ist nur für dich sichtbar (Password-Schutz aktiv), du kannst alles testen, ohne Live-Traffic.",
-        "Plan-Wechsel-Zeitpunkt: erst wenn der Shop launch-ready ist UND du Domain anschließen oder Verkäufe tatsächlich starten willst.",
-        "ACHTUNG: Bei Account-Erstellung Land + Währung korrekt setzen, nachträgliche Änderung KOMPLEX."
+        "Testphase laut Shopify-Preisseite: 3 Tage kostenlos, danach 1 € pro Monat für 3 Monate, ohne Kreditkarte beim Start. Das ist ein Einführungsangebot und kann sich ändern; maßgeblich ist, was dir beim Anlegen angezeigt wird (Stand 07.12.2026).",
+        "In der Testphase ist der Shop im Privatmodus oder der Checkout inaktiv. Den Privatmodus kannst du abschalten, der Checkout bleibt laut Shopify-Hilfe aber inaktiv, bis du einen Plan wählst.",
+        "Verlängern lässt sich die Testphase laut Shopify nicht. Plane die Einrichtung also so, dass du in den günstigen Monaten fertig wirst.",
+        "Selbst machen oder abgeben: Ein Standard-Shop mit Gratis-Theme ist für Einsteiger in einigen Arbeitstagen machbar. Shopify-Agenturen und Freelancer findest du im Shopify-Partnerverzeichnis; lass dir vor Auftrag ein Festpreisangebot mit Liste der Seiten, Apps und Übergabe (Admin-Zugang auf dich) geben."
       ]
     },
     "plan-wahl": {
       "extendedNotes": [
-        "Plan-Wechsel-Timing: erst wenn Theme + Produkte + AGB/Impressum + Zahlungsanbieter + Versand fertig sind. Sonst zahlst du für eine leere Baustelle.",
-        "Pro-Tipp: Shopify bietet oft '1. Monat 1 €'-Promo direkt nach Trial. Wenn diese Option erscheint und du sicher launchen wirst, annehmen.",
-        "Faustregel: Bei < 50k €/Mon Umsatz → Basic-Plan + Shopify Payments. Spart vs. Plus 70 €/Mon ohne nennenswerten Verlust.",
-        "Bei 50-200k €/Mon → Shopify-Plan ($105), die 0,3 % weniger Transaktionsgebühr (2,6 % statt 2,9 %) zahlen sich ab ~25k €/Mon Umsatz aus.",
-        "Bei > 200k €/Mon → Advanced ($399), 0,5 % weniger, plus erweiterte Reports.",
-        "Shopify Plus startet bei $2.300/Mon, meist erst sinnvoll ab 80M€+ Umsatz oder spezifische Anforderungen (Wholesale, Multi-Store).",
-        "Wenn du KEIN Shopify Payments nutzt (z.B. nur Klarna direkt), zahlt Shopify zusätzliche \"Third-Party Transaction Fee\": 2 % (Basic), 1 % (Shopify), 0,5 % (Advanced). Bei 100k Mon-Umsatz: 2.000 € extra mit Basic. Lohnt fast nie."
+        "Rechenbeispiel Basic gegen Grow: Grow kostet bei jährlicher Zahlung 52 € im Monat mehr und spart 0,3 Prozentpunkte bei Shopify Payments. Das gleicht sich erst ab rund 17.000 € Kartenumsatz im Monat aus (52 € ÷ 0,003). Vorher ist Basic günstiger, außer du brauchst Funktionen aus Grow.",
+        "Jährlich zahlen spart bei Basic 9 € im Monat (27 € statt 36 €). Lohnt sich, wenn du sicher bist, dass der Shop das Jahr läuft.",
+        "Die Zusatz-Transaktionsgebühr fällt nur an, wenn du Zahlungen über einen Drittanbieter statt Shopify Payments abwickelst. Bei 10.000 € Monatsumsatz über einen Drittanbieter sind das im Basic-Plan 200 € zusätzlich.",
+        "Shopify Plus (ab 2.100 €/Monat) ist für Händler mit Großhandel, mehreren Shops oder eigenem Checkout-Code gedacht, nicht für den Start.",
+        "Preise ohne USt. Prüf vor dem Abschluss die aktuelle Preisseite, Shopify ändert Tarife und Namen (der frühere Plan \"Shopify\" heißt heute \"Grow\")."
       ],
-      "description": "Wichtig: NICHT direkt am Anfang einen Plan abschließen, die Free-Trial-Phase nutzen, um den Shop komplett aufzusetzen (Settings + Theme + Produkte + Pflicht-Texte). ERST danach Plan wählen. Basic 36$/Mon (2,9 % + 0,30 € Transaktionsgebühr) | Shopify 105$/Mon (2,6 %) | Advanced 399$/Mon (2,4 %). PLUS: Ohne Shopify Payments fallen ZUSÄTZLICH 0,5-2 % Transaction Fee an."
+      "description": "Plan erst wählen, wenn der Shop fertig ist. Preise laut Shopify-Preisseite (Stand 07.12.2026): Basic 27 €/Monat bei jährlicher Zahlung bzw. 36 € monatlich, Grow 79 €/105 €, Advanced 289 €/384 €, Plus ab 2.100 €/Monat. Shopify Payments kostet online bei Standardkarten 2,1 % + 0,30 € (Basic), 1,8 % + 0,30 € (Grow) und 1,6 % + 0,30 € (Advanced). Nutzt du einen externen Zahlungsanbieter statt Shopify Payments, kommt eine Transaktionsgebühr von 2 % (Basic), 1 % (Grow) bzw. 0,6 % (Advanced) dazu.",
+      "externalLinks": [
+        {
+          "label": "Shopify Preise (offiziell)",
+          "url": "https://www.shopify.com/de/preise"
+        },
+        {
+          "label": "Shopify (Anbieterprofil)",
+          "url": "/anbieter/shopify"
+        },
+        {
+          "label": "Shopify Payments (Anbieterprofil)",
+          "url": "/anbieter/shopify-payments"
+        },
+        {
+          "label": "→ Shop-System-Vergleich",
+          "url": "/tools/vergleich-shop"
+        }
+      ]
     },
     "settings": {
       "checklist": [
-        "Settings → General: Firmenname, Adresse, USt-ID, Telefon, wird im Impressum verwendet",
-        "Settings → Taxes and duties → 'Basic Tax' verwenden (NICHT Shopify Tax aktivieren, kostet extra und ist US-only-Feature)",
-        "Settings → Taxes and duties → Germany 'Manage': USt 19 % als Default, Product-Types für 7 %-Produkte konfigurieren",
-        "Settings → Markets: EU-Länder einzeln aktivieren wenn du dort verkaufst (jedes Land separates USt-Setup)",
-        "Settings → Shipping: Versand-Zonen (DACH, EU, Welt) + Versandkostentabelle",
-        "Settings → Customer accounts: \"Optional\" (nicht \"Required\"), sonst hohe Bounce-Rate",
-        "Settings → Files: Logo, Favicon, Brand-Bilder hochladen",
-        "Settings → Languages: Deutsch + ggf. EN/FR/IT für EU",
-        "Settings → Notifications: Bestellbestätigung etc. auf Deutsch übersetzen",
-        "Settings → Checkout: Express-Checkout (Apple/Google Pay) aktivieren"
+        "Einstellungen → Allgemein: Firmenname, Anschrift, Kontakt-E-Mail, USt-IdNr. (erscheinen auf Rechnungen und im Impressum)",
+        "Einstellungen → Steuern und Zölle: Deutschland als Steuerregion, Preise inkl. USt anzeigen",
+        "Produkte mit 7 % (z. B. Bücher, viele Lebensmittel) über Steuer-Overrides oder Produktkategorie richtig zuordnen, Standard ist 19 %",
+        "Kleinunternehmer nach § 19 UStG: Steuererhebung deaktivieren und Hinweis auf Rechnungen setzen",
+        "Einstellungen → Märkte: nur Länder aktivieren, in die du wirklich lieferst",
+        "Einstellungen → Versand und Zustellung: Versandzonen und Preise anlegen",
+        "Einstellungen → Kundenkonten: Gastbestellung erlauben",
+        "Einstellungen → Benachrichtigungen: Bestellbestätigung und Versandmail auf Deutsch prüfen",
+        "Einstellungen → Checkout: Pflichtfelder, Telefonnummer optional, Express-Checkout aktiv",
+        "Ab mehr als 10.000 € Fernverkäufen an Privatkunden in andere EU-Länder: Steuersätze der Zielländer aktivieren und OSS beim BZSt nutzen"
       ],
       "externalLinks": [
         {
-          "label": "Shopify Basic Tax DE-Guide",
+          "label": "Shopify-Hilfe: Steuern in der EU",
           "url": "https://help.shopify.com/de/manual/taxes/eu"
         },
         {
-          "label": "OSS-Anmeldung BZSt",
-          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/One-Stop-Shop_EU/one_stop_shop_EU_node.html"
+          "label": "Shopify-Hilfe: Shopify Tax",
+          "url": "https://help.shopify.com/de/manual/taxes/shopify-tax"
+        },
+        {
+          "label": "BZSt: One-Stop-Shop (OSS)",
+          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/One-Stop-Shop_EU/one_stop_shop_eu_node.html"
+        },
+        {
+          "label": "→ Guide: OSS-Anmeldung",
+          "url": "/guides/oss-anmeldung"
+        },
+        {
+          "label": "→ Ratgeber: OSS-Anmeldung",
+          "url": "/ratgeber/oss-anmeldung"
         }
       ],
-      "warning": "NICHT 'Shopify Tax' aktivieren bei DACH-Verkäufen. Das ist ein kostenpflichtiges US-Feature (Sales-Tax-Calc + Filing-Help) und bringt für DE/EU NULL Mehrwert, du zahlst dann 0,35 % aller US-Bestellungen über $100k extra.",
+      "warning": "Shopify Tax ist kein reines US-Feature mehr: Es berechnet auch EU- und UK-Steuern. Laut Shopify ist es kostenlos, bis dein Shop 100.000 € Gesamtumsatz erreicht hat; danach kostet es 0,25 % je Bestellung in Regionen mit aktivierter Steuererhebung (Basic, Grow, Advanced), höchstens 0,99 € je Bestellung (Stand 07.12.2026). Wer nur in Deutschland verkauft, kommt mit den normalen Steuereinstellungen aus. Prüf vor dem Einschalten, ob du die Funktion brauchst.",
       "extendedNotes": [
-        "Basic Tax vs. Shopify Tax: Settings → Taxes and duties → Germany → 'Manage'. Hier siehst du oben einen Schalter 'Activate Shopify Tax', NICHT klicken. Bleib bei Basic Tax (kostenlos, automatisch USt 19 %/7 % je Produkt-Kategorie). Shopify Tax ist eine US-Sales-Tax-Engine mit Rooftop-Accuracy + zusätzlichen Gebühren ab $100k US-Umsatz, für DACH/EU komplett unnötig und teuer.",
-        "USt-Sätze: Standard 19 % für Produkte. 7 % nur für Bücher, Lebensmittel, einige Druckerzeugnisse (Product Type pro Produkt-Kategorie setzen, dann zieht Shopify den richtigen Satz automatisch).",
-        "Kleinunternehmer (§19 UStG): Falls du KU bist, 'Charge tax on this product' bei jedem Produkt DEAKTIVIEREN, im Impressum + auf jeder Rechnung den §19-Hinweis einfügen.",
-        "OSS-Schwelle: ab 10.000 € EU-B2C-Umsatz pro Jahr Pflicht zu OSS-Verfahren beim BZSt anmelden, Shopify lässt sich pro EU-Land separat konfigurieren, du meldest die USt aber zentral via OSS."
+        "Steuersätze: 19 % ist der Regelsatz, 7 % gilt nur für die Waren in Anlage 2 zum UStG (u. a. viele Lebensmittel, Bücher). Im Zweifel vor dem Launch mit dem Steuerberater klären, eine falsche Einordnung musst du nachzahlen.",
+        "Kleinunternehmer (§ 19 UStG): keine USt auf Rechnungen, dafür kein Vorsteuerabzug. Sobald du Waren in andere EU-Länder verkaufst, prüf die Regeln für Fernverkäufe; die Kleinunternehmerregel gilt nur für Umsätze im Inland bzw. mit gesondertem EU-Verfahren.",
+        "10.000-€-Schwelle (§ 3c Abs. 4 UStG): Liegen deine Fernverkäufe an Privatkunden in andere EU-Länder im Vorjahr und im laufenden Jahr bei höchstens 10.000 €, rechnest du mit deutscher USt. Darüber gilt die USt des Ziellands. Das OSS-Verfahren ist dann der Weg, diese USt zentral beim BZSt zu melden, statt dich in jedem Land zu registrieren. Die Meldung ist quartalsweise.",
+        "Selbst machen oder abgeben: Die Grundeinstellungen schaffst du selbst. Für OSS und die Buchung der Shopify-Auszahlungen lohnt sich ein Steuerberater mit E-Commerce-Erfahrung oder ein Tool wie Taxdoo oder hellotax (siehe Anbieterprofile)."
       ],
-      "description": "Alle DSGVO-Pflichten + Versand + Steuern + Locale. WICHTIG: Bei Steuern auf 'Basic Tax' bleiben, NICHT 'Shopify Tax' aktivieren (kostenpflichtige US-only-Sache, für DE/EU irrelevant)."
+      "description": "Firmendaten, Steuern, Märkte, Versand, Kundenkonten, Benachrichtigungen und Checkout. Für einen reinen Deutschland-Shop reichen die normalen Steuereinstellungen. Shopify Tax kann auch EU-Steuern berechnen, ist bis 100.000 € Gesamtumsatz kostenlos und danach kostenpflichtig."
     },
     "theme-wahl": {
       "checklist": [
-        "Dawn (Default, schlicht, schnell), Standard für 80 % der Brands",
-        "Sense (Beauty/Lifestyle), für Skincare/Cosmetics",
-        "Studio (Editorial), für Content-getriebene Brands",
-        "Refresh (Mode), für Fashion/Apparel",
-        "Premium nur bei: Mega-Menu, Lookbook, Quick-View, Custom-Filter",
-        "PageFly/Zipify NICHT in ersten 3 Monaten, erst Theme-Funktionen ausreizen"
+        "Mit einem kostenlosen Shopify-Theme starten (z. B. Dawn oder ein anderes Gratis-Theme aus dem Theme Store)",
+        "Im Theme Store nach Branche filtern und die Demo am Handy ansehen",
+        "Premium-Theme nur, wenn du eine konkrete Funktion brauchst, die das Gratis-Theme nicht hat (z. B. Mega-Menü, Lookbook)",
+        "Vor dem Kauf eines Premium-Themes prüfen: letztes Update, Support-Bewertungen im Theme Store, Ladezeit der Demo",
+        "Page Builder (PageFly, GemPages u. a.) erst, wenn das Theme an Grenzen stößt"
       ],
       "externalLinks": [
         {
@@ -1205,7 +1253,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://themes.shopify.com"
         }
       ],
-      "description": "Gratis-Themes (Dawn, Sense, Studio, Refresh) decken 95 % der Use-Cases ab. Premium-Theme nur bei spezifischen Features."
+      "description": "Kostenlose Themes reichen für die meisten Starts. Ein Premium-Theme lohnt sich nur für eine bestimmte Funktion, die du sonst per App nachrüsten müsstest."
     },
     "theme-install": {
       "checklist": [
@@ -1222,30 +1270,28 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     },
     "theme-hero": {
       "checklist": [
-        "Hero-Bild: 1920×1080 px, < 500 KB (Speed-optimiert via TinyIMG)",
-        "Hero-Headline: max 8 Wörter, Brand-USP klar",
-        "Hero-CTA-Button: 'Jetzt entdecken' / 'Shop now' / produkt-spezifisch",
-        "Featured-Collection-Section: Top-3-Bestseller oder New-Arrivals",
-        "Trust-Section: Reviews (Sterne + Quote) + Logos (Press / Zertifikate)",
-        "USP-Bar: 3-4 Icons (Versand-frei ab, Retoure 30 Tage, Made in DE, etc.)",
-        "Newsletter-Sign-Up-Section mit 10 % Discount-Lead-Magnet"
+        "Hero-Bild in hoher Auflösung, aber komprimiert hochladen (Shopify liefert Bilder automatisch in passender Größe aus)",
+        "Überschrift: was du verkaufst und für wen, in einem Satz",
+        "Ein Button mit klarem Ziel (z. B. zur Bestseller-Kollektion)",
+        "Darunter: Bestseller oder Neuheiten als Produktliste",
+        "Versand, Rückgabe und Zahlarten kurz sichtbar machen",
+        "Bewertungen erst einbauen, wenn es echte gibt, keine Platzhalter-Sterne",
+        "Newsletter-Anmeldung mit Double-Opt-in; ein Rabatt als Anreiz ist erlaubt, aber dann auch einlösen können"
       ],
-      "description": "Homepage-Above-the-Fold, entscheidet über 60 % der Bounces. Hero + Featured-Products + Trust-Section."
+      "description": "Startseite oben: Hero, Produktliste, Vertrauenssignale. Ziel ist, dass ein Besucher in wenigen Sekunden versteht, was du verkaufst."
     },
     "theme-footer-mobile": {
       "checklist": [
-        "Footer-Spalte 1: Impressum + AGB + Widerruf + Datenschutz (Pflicht!)",
-        "Footer-Spalte 2: Versand + Zahlung + Kontakt",
-        "Footer-Spalte 3: Über uns + Story + Blog",
-        "Footer-Spalte 4: Social-Media-Icons + Newsletter-Form",
-        "Payment-Icons im Footer (Visa, MC, PayPal, Klarna, SEPA)",
-        "Mobile-Preview im Customizer: Hero + Sections durchscrollen",
-        "Touch-Targets > 48px (Buttons + Links)",
-        "Hamburger-Menu testen: alle Kategorien erreichbar?",
-        "Mobile-Speed-Test mit PageSpeed Insights"
+        "Footer: Impressum, AGB, Widerrufsbelehrung, Datenschutz, Versand- und Zahlungsinfos verlinken",
+        "Kontakt und Cookie-Einstellungen im Footer erreichbar machen",
+        "Zahlarten-Symbole nur für Zahlarten zeigen, die wirklich aktiv sind",
+        "Im Theme-Editor die Mobilansicht jeder Seite durchklicken",
+        "Buttons und Links am Handy gut tippbar",
+        "Menü am Handy: alle Kategorien erreichbar",
+        "Ladezeit mit PageSpeed Insights prüfen"
       ],
       "warning": "Footer-Pflicht-Links können erst nach Rechtstexte-Step (eRecht24/IT-Recht-Kanzlei) final eingebunden werden, Platzhalter setzen.",
-      "description": "Footer mit Pflicht-Links + Mobile-Test. 60 % Traffic ist Mobile, wenn Mobile broken = halbe Sales verloren."
+      "description": "Footer mit allen Pflichtlinks und ein Durchgang durch die Mobilansicht. Ein Großteil der Shop-Besuche kommt vom Handy, deshalb dort zuerst testen."
     },
     "produkte": {
       "checklist": [
@@ -1262,11 +1308,23 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Tags: für Filter + Collection-Bildung (z.B. 'gesicht', 'serum', 'bestseller')"
       ],
       "extendedNotes": [
-        "Collection-Strategie: 'All Products' + 1-2 Theme-Collections (z.B. 'Bestseller', 'Neu') + Kategorie-Collections (z.B. 'Skincare', 'Bodycare')",
-        "Bilder-SEO: Dateiname mit Keyword (acme-recovery-cream-50ml.jpg) + Alt-Text pro Bild",
-        "Praxis-Tipp für Beschreibungen: nutze ChatGPT/Claude für Bullet-Generierung aus Inhaltsstoffen, dann manuell überarbeiten"
+        "Kollektionen: eine für alle Produkte, eine für Bestseller oder Neuheiten und je Produktgruppe eine eigene. Automatische Kollektionen nach Tags sparen Pflege.",
+        "Bilder: Dateiname und Alt-Text beschreiben, was zu sehen ist. Das hilft der Bildersuche und der Barrierefreiheit.",
+        "Texte kannst du mit KI vorschreiben, musst sie aber selbst prüfen: Werbeaussagen (z. B. Gesundheits- oder Umweltversprechen) brauchen einen Beleg, sonst drohen Abmahnungen.",
+        "Barcode (EAN/GTIN) brauchst du für Marktplätze und Google Shopping. Offizielle GTINs gibt es bei GS1 Germany: SmartStarter10 mit 10 GTINs für 60 € im Jahr (für Firmen bis 250.000 € Jahresumsatz), GS1 Complete ab 160 € im Jahr plus ab 250 € einmalig für 1.000 GTINs (GS1-Preisseite, Stand 07.12.2026).",
+        "GPSR: Für Verbraucherprodukte gehören Hersteller- bzw. Verantwortlichen-Angaben und nötige Warnhinweise auch in den Online-Shop. Details im GPSR-Ratgeber."
       ],
-      "description": "Bei <20 SKUs: manuell anlegen (Title, Description, Bilder, Varianten, Preise, Inventar). Bei 50+: CSV-Import. Pflicht-Felder: Title, Description, mindestens 1 Bild, Preis, SKU, Barcode (bei FBA), Gewicht (für Versand-Calc)."
+      "description": "Bei <20 SKUs: manuell anlegen (Title, Description, Bilder, Varianten, Preise, Inventar). Bei 50+: CSV-Import. Pflicht-Felder: Title, Description, mindestens 1 Bild, Preis, SKU, Barcode (bei FBA), Gewicht (für Versand-Calc).",
+      "externalLinks": [
+        {
+          "label": "GS1 Germany: GTIN kaufen",
+          "url": "https://www.gs1-germany.de/ean-gtin-barcode/ean-kaufen/"
+        },
+        {
+          "label": "→ Ratgeber: GPSR für Händler",
+          "url": "/ratgeber/gpsr-verordnung-haendler"
+        }
+      ]
     },
     "domain": {
       "checklist": [
@@ -1279,26 +1337,51 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "SSL-Zertifikat: aktiviert sich automatisch (Let's Encrypt) sobald DNS sauber"
       ],
       "extendedNotes": [
-        "Bei Domain-Kauf direkt bei Shopify (Settings → Domains → Buy): Convenience, aber teurer als externer Provider und schwerer Migration.",
-        "Empfohlen: Domain bei IONOS/Cloudflare halten, nur DNS-Records umbiegen, bleibt portabel falls du Shopify später verlässt.",
-        "ACHTUNG: Domain anschließen ERST nach Plan-Abschluss, Custom-Domains funktionieren nicht in Free-Trial."
+        "Domain bei einem externen Registrar halten und nur die DNS-Einträge auf Shopify zeigen lassen. So bleibt die Domain portabel.",
+        "Shopify zeigt dir im Admin unter Einstellungen → Domains die genauen DNS-Einträge (A-Eintrag und CNAME). Trag genau diese ein, nicht Werte aus alten Anleitungen.",
+        "Mail-Einträge (MX, SPF, DKIM) beim Umstellen nicht löschen, sonst kommen deine E-Mails nicht mehr an.",
+        "Die Domain kannst du schon während der Einrichtung verbinden. Verkaufen kannst du erst, wenn ein Plan gewählt ist, weil der Checkout bis dahin inaktiv ist."
       ],
-      "description": "Statt deine-marke.myshopify.com → deine-marke.de. DNS-Records bei deinem Domain-Provider auf Shopify umstellen. Plan-Wechsel-Voraussetzung: erst Plan abschließen, dann Domain anschließen (Custom-Domain ist nicht in Trial)."
+      "description": "Statt deine-marke.myshopify.com läuft der Shop unter deiner eigenen Domain. Du trägst bei deinem Registrar die DNS-Einträge ein, die Shopify dir anzeigt, und setzt die Domain als Hauptdomain."
     },
     "zahlung": {
       "checklist": [
-        "Shopify Payments aktivieren (USt-ID + Bankverbindung + ggf. Geschäftsführer-PA-Kopie)",
-        "Klarna integrieren (Sofortüberweisung, Rechnung, Raten, separater Vertrag mit Klarna)",
-        "PayPal Express Checkout (Schalter im PayPal-Geschäftskonto)",
-        "Apple Pay + Google Pay (automatisch aktiv mit Shopify Payments)",
-        "ggf. SEPA-Lastschrift via Mollie / Stripe (zusätzliche Conversion-Lift bei DACH)"
+        "Shopify Payments aktivieren (Karten, Apple Pay, Google Pay); Identitäts- und Firmendaten bereithalten",
+        "PayPal anbinden (eigenes PayPal-Geschäftskonto nötig)",
+        "Klarna prüfen: läuft je nach Land über Shopify Payments oder eigenen Klarna-Vertrag",
+        "Weitere Zahlarten nur, wenn deine Zielgruppe sie nutzt",
+        "Gebühren je Zahlart in eine Tabelle schreiben und in die Preiskalkulation übernehmen",
+        "Auszahlungsrhythmus und Konto in Shopify Payments prüfen"
       ],
       "extendedNotes": [
-        "Shopify Payments verlangt: USt-ID, HR-Auszug (bei juristischer Person), GF-Personalausweis, Bankverbindung. Verifikation 1-7 Werktage.",
-        "Klarna braucht separaten Vertrag, Conditional bei Ablehnung (\"Newcomer-Quote\") nochmal nachreichen mit Umsatz-Nachweisen.",
-        "Zwei Tipps die Geld sparen: Pause \"Manual Capture\", Stripe/Shopify Payments authorisiert immer 7 Tage, auch bei Stornos. Auto-Capture vermeidet stornoabhängige Fees."
+        "Shopify Payments: online 2,1 % + 0,30 € im Basic-Plan, internationale Karten 3,2 % + 0,30 € (Shopify-Preisseite, Stand 07.12.2026).",
+        "Externe Zahlungsanbieter statt Shopify Payments kosten zusätzlich die Shopify-Transaktionsgebühr (Basic 2 %). Prüf deshalb, ob eine Zahlart innerhalb von Shopify Payments angeboten wird, bevor du einen eigenen Vertrag schließt. PayPal ist ein Sonderfall; was Shopify dafür berechnet, zeigt der Admin bei der Aktivierung.",
+        "Die Prüfung von Shopify Payments kann Rückfragen auslösen. Halte Ausweis, Handelsregisterauszug (bei GmbH/UG) und Geschäftskonto bereit.",
+        "Anbieter zum Vergleichen: Shopify Payments, PayPal, Klarna, Mollie, Stripe (siehe Anbieterprofile). Gebühren immer auf der Preisseite des Anbieters prüfen."
       ],
-      "description": "Standard für DACH: Shopify Payments (Karten + Apple/Google Pay) + Klarna (Sofort, Rechnung, Raten) + PayPal Express. Ohne PayPal verliert man 15-25 % Conversion in DACH."
+      "description": "Shopify Payments für Karten und Wallets, dazu PayPal und je nach Zielgruppe Rechnung oder Ratenkauf. Jede Zahlart hat eigene Gebühren, die gehören in deine Preiskalkulation.",
+      "externalLinks": [
+        {
+          "label": "Shopify Payments (Anbieterprofil)",
+          "url": "/anbieter/shopify-payments"
+        },
+        {
+          "label": "PayPal (Anbieterprofil)",
+          "url": "/anbieter/paypal"
+        },
+        {
+          "label": "Klarna (Anbieterprofil)",
+          "url": "/anbieter/klarna"
+        },
+        {
+          "label": "Mollie (Anbieterprofil)",
+          "url": "/anbieter/mollie"
+        },
+        {
+          "label": "Stripe (Anbieterprofil)",
+          "url": "/anbieter/stripe"
+        }
+      ]
     },
     "rechtstexte": {
       "checklist": [
@@ -1312,414 +1395,418 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "IT-Recht Kanzlei (Texte ab 9,90 €/Mon)",
-          "url": "https://www.it-recht-kanzlei.de"
+          "label": "IT-Recht Kanzlei (Anbieterprofil)",
+          "url": "/anbieter/it-recht-kanzlei"
         },
         {
-          "label": "eRecht24 (Premium ab 9,90 €/Mon)",
-          "url": "https://www.e-recht24.de"
+          "label": "Händlerbund (Anbieterprofil)",
+          "url": "/anbieter/haendlerbund"
         },
         {
-          "label": "Trusted Shops Rechtstexter",
-          "url": "https://business.trustedshops.com/rechtstexte"
+          "label": "eRecht24 (Anbieterprofil)",
+          "url": "/anbieter/erecht24"
+        },
+        {
+          "label": "Trusted Shops (Anbieterprofil)",
+          "url": "/anbieter/trusted-shops"
         }
       ],
-      "warning": "Selbstverfasste Texte sind FAST IMMER abmahnfähig. 50 € Tools wie eRecht24 sparen 1.500 € Abmahn-Kosten. Investier hier nicht.",
-      "description": "Impressum, AGB, Widerruf, Datenschutz, Versand, Zahlung. Ohne diese 6 Pflichttexte: hohes Abmahnrisiko."
+      "warning": "Kopierte oder selbst gebastelte Rechtstexte sind ein häufiger Abmahngrund. Nutze Texte von einem Anbieter, der sie bei Gesetzesänderungen aktualisiert und für Fehler haftet, und binde sie so ein, dass Updates automatisch übernommen werden.",
+      "description": "Impressum, AGB, Widerruf, Datenschutz, Versand, Zahlung. Ohne diese 6 Pflichttexte: hohes Abmahnrisiko.",
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Rechtstexte-Pakete für Online-Shops gibt es u. a. bei IT-Recht Kanzlei, Händlerbund, eRecht24 und Trusted Shops. Vergleich nach: Haftungsübernahme, automatische Aktualisierung per Shopify-App oder Schnittstelle, Abdeckung für Marktplätze (Amazon, eBay, Kaufland) im selben Paket, Abmahnschutz bzw. Hilfe im Abmahnfall.",
+        "Preise ändern sich und hängen vom Paket ab. Prüf die aktuelle Preisseite des Anbieters und ob Marktplatz-Texte extra kosten.",
+        "Barrierefreiheitsstärkungsgesetz (BFSG): Online-Shops für Verbraucher fallen grundsätzlich darunter. Kleinstunternehmen, die Dienstleistungen anbieten, sind nach § 3 Abs. 3 BFSG ausgenommen; Kleinstunternehmen sind laut § 2 Nr. 17 BFSG Firmen mit weniger als zehn Beschäftigten und höchstens 2 Mio. € Jahresumsatz oder Jahresbilanzsumme."
+      ]
     },
     "lucid": {
       "externalLinks": [
         {
-          "label": "LUCID Registrierung",
+          "label": "LUCID Verpackungsregister (Registrierung)",
           "url": "https://lucid.verpackungsregister.org"
         },
         {
-          "label": "Interseroh+ Systembeteiligung",
-          "url": "https://www.interseroh.de"
+          "label": "ZSVR: Verpackungsrecht-Durchführungsgesetz",
+          "url": "https://www.verpackungsregister.org/stiftung-und-behoerde/verpackungsrecht-durchfuehrungsgesetz"
         },
         {
-          "label": "Reclay Systembeteiligung",
-          "url": "https://www.reclay-group.com"
+          "label": "Lizenzero (Anbieterprofil)",
+          "url": "/anbieter/lizenzero"
+        },
+        {
+          "label": "Reclay (Anbieterprofil)",
+          "url": "/anbieter/reclay"
+        },
+        {
+          "label": "Der Grüne Punkt (Anbieterprofil)",
+          "url": "/anbieter/der-gruene-punkt"
+        },
+        {
+          "label": "Zentek (Anbieterprofil)",
+          "url": "/anbieter/zentek"
+        },
+        {
+          "label": "→ LUCID-Anbieter vergleichen",
+          "url": "/tools/vergleich-lucid"
+        },
+        {
+          "label": "→ Ratgeber: LUCID anmelden",
+          "url": "/ratgeber/lucid-verpackungsregister-anmelden"
         }
       ],
-      "warning": "Ohne LUCID-Registrierung: Vertriebsverbot + Bußgeld bis 200.000 €. Auch Marketplace-Verkäufer (Amazon FBA, Kaufland) müssen separat registrieren.",
-      "description": "Pflicht ab 1. verkaufter Ware. KOSTENLOS bei der Stiftung Zentrale Stelle Verpackungsregister registrieren. Plus: Systembeteiligung bei einem dualen System (Interseroh, Reclay, ...) für Verpackungsmüll."
+      "warning": "Seit dem 12.08.2026 gilt das Verpackungsrecht-Durchführungsgesetz (VerpackDG) statt des alten VerpackG. Die Pflichten bleiben im Kern: im LUCID-Register registrieren, Verpackungen bei einem Systembetreiber beteiligen, Mengen melden. Wer das nicht tut, darf die Ware nicht anbieten, und Marktplätze sperren Angebote ohne gültige Registrierung.",
+      "description": "Bevor du die erste Ware verschickst: kostenlos im Verpackungsregister LUCID der Zentralen Stelle Verpackungsregister (ZSVR) registrieren und die Versand- und Produktverpackungen bei einem Systembetreiber beteiligen (lizenzieren). Die Mengen, die du beim System meldest, meldest du identisch auch in LUCID.",
+      "checklist": [
+        "In LUCID registrieren (kostenlos), Markennamen angeben",
+        "Systembeteiligungsvertrag bei einem Systembetreiber oder Online-Lizenzierer abschließen",
+        "Mengen schätzen: Versandkarton, Füllmaterial, Produktverpackung nach Material (Papier, Kunststoff, Glas …)",
+        "Dieselben Mengen in LUCID melden wie beim System",
+        "Registriernummer bei Marktplätzen hinterlegen (Amazon, Kaufland, OTTO)",
+        "Zum Jahresende tatsächliche Mengen abgleichen und nachmelden"
+      ],
+      "extendedNotes": [
+        "Kleine Mengen kosten wenig: Der Online-Lizenzierer Lizenzero zeigt im Rechner bei 0 kg einen Jahresbetrag von 25 € zzgl. USt (Servicepauschale, Stand 07.12.2026). Mit echten Mengen steigt der Preis je kg und Material. Vergleich mehrere Anbieter, die Preise unterscheiden sich je Material.",
+        "Selbst machen oder abgeben: Registrierung und Mengenmeldung schaffst du selbst in unter einer Stunde. Abgeben lohnt sich erst bei vielen Verpackungsarten oder Ländern; Kaufland bietet für FR, IT und ES einen EPR-Service für 1,90 € je Produktkategorie und Monat (nur in Monaten mit Verkäufen)."
+      ]
     },
     "versand": {
       "checklist": [
-        "**Phase-1 Self-Ship** (< 100 Orders/Mon): DHL Geschäftskunden + Sendcloud (Multi-Carrier-Sync). Etiketten-Druck + Versand aus Garage/Büro",
-        "**Phase-2 3PL** (100-1.000 Orders/Mon): byrd / Hive (DACH), ShipBob (EU/US), Sevensenders (Cross-EU). Cost 6-12 € pro Order, spart Founder-Zeit",
-        "**Phase-3 Multi-Warehouse / Skalierung**: Shopify Fulfillment Network (US-only), oder dedizierte Warehouses in DE+UK+US. Cost 5-10 € pro Order bei Skalierung",
-        "**Tracking-Mails**: AfterShip / Shopify Native Tracking, Customer-Experience-Boost + senkt 'Where is my Order?' Tickets 30-50 %",
-        "**International Shipping**: Sendcloud + DHL Express / UPS / FedEx für USA-Versand. Sevensenders für Cross-EU-Optimization",
-        "**Returns-Logistics**: Loop Returns / AfterShip Returns mit 3PL-Integration für Restocking-Workflow",
-        "**Versand-Versicherung**: ab 100 € Warenwert sinnvoll (DHL Premium / private Versicherung)"
+        "Am Anfang selbst versenden: Geschäftskundenkonto bei DHL oder einem anderen Paketdienst, dazu ein Versandtool für Etiketten",
+        "Versandtools zum Vergleichen: Sendcloud, Packlink Pro oder das Geschäftskundenportal des Paketdienstes",
+        "Ab einer Menge, bei der dich Packen vom Verkaufen abhält: Fulfillment-Dienstleister (3PL) anfragen",
+        "Für 3PL-Angebote einholen: Einlagerung je Palette/Fach, Pick & Pack je Bestellung, Verpackungsmaterial, Retourenbearbeitung, Mindestvolumen, Vertragslaufzeit",
+        "Sendungsverfolgung automatisch an Kunden schicken (Shopify-Versandbenachrichtigung)",
+        "Retourenprozess festlegen: Etikett beilegen oder per Portal",
+        "Versicherung: bei teurer Ware Haftungsgrenzen des Paketdienstes prüfen"
       ],
       "externalLinks": [
         {
-          "label": "DHL Geschäftskunden",
-          "url": "https://www.dhl.de/business"
+          "label": "DHL Geschäftskunden (Anbieterprofil)",
+          "url": "/anbieter/dhl-geschaeftskunden"
         },
         {
-          "label": "Sendcloud (Multi-Carrier-Standard DACH)",
-          "url": "https://www.sendcloud.de"
+          "label": "Sendcloud (Anbieterprofil)",
+          "url": "/anbieter/sendcloud"
         },
         {
-          "label": "Shipcloud (Sendcloud-Alternative)",
-          "url": "https://www.shipcloud.io"
+          "label": "Packlink Pro (Anbieterprofil)",
+          "url": "/anbieter/packlink-pro"
         },
         {
-          "label": "byrd (DACH-3PL)",
-          "url": "https://www.getbyrd.com"
+          "label": "GLS (Anbieterprofil)",
+          "url": "/anbieter/gls"
         },
         {
-          "label": "Hive (DACH-3PL)",
-          "url": "https://hive.app"
+          "label": "DPD (Anbieterprofil)",
+          "url": "/anbieter/dpd"
         },
         {
-          "label": "ShipBob (US/EU 3PL)",
-          "url": "https://www.shipbob.com"
+          "label": "Hermes (Anbieterprofil)",
+          "url": "/anbieter/hermes"
         },
         {
-          "label": "ShipMonk (US 3PL)",
-          "url": "https://www.shipmonk.com"
+          "label": "byrd (Anbieterprofil)",
+          "url": "/anbieter/byrd"
         },
         {
-          "label": "Sevensenders (Cross-EU-Shipping)",
-          "url": "https://www.sevensenders.com"
+          "label": "Hive (Anbieterprofil)",
+          "url": "/anbieter/hive-fulfillment"
         },
         {
-          "label": "Shopify Fulfillment Network",
-          "url": "https://www.shopify.com/fulfillment"
+          "label": "everstox (Anbieterprofil)",
+          "url": "/anbieter/everstox"
         },
         {
-          "label": "AfterShip (Tracking-Mails an Kunden)",
-          "url": "https://www.aftership.com"
+          "label": "Amazon Multi-Channel-Versand (Anbieterprofil)",
+          "url": "/anbieter/amazon-mcf"
         },
         {
-          "label": "→ Logistik-3PL Playbook (Detail)",
-          "url": "/playbook/logistik-3pl"
+          "label": "Seven Senders (Anbieterprofil)",
+          "url": "/anbieter/seven-senders"
         },
         {
-          "label": "Anbieter-Vergleich Versand DACH",
-          "url": "/anbieter#versand"
+          "label": "→ 3PL-Vergleich",
+          "url": "/tools/vergleich-3pl"
+        },
+        {
+          "label": "→ Versand-Vergleich DE",
+          "url": "/tools/vergleich-versand-de"
+        },
+        {
+          "label": "→ Guide: Logistik und 3PL",
+          "url": "/guides/logistik-3pl"
         }
       ],
       "extendedNotes": [
-        "**3PL-Schwelle**: ab 100 Orders/Mon lohnt 3PL, Founder-Stunde (50-100 €/h) verlangsamt sonst Marketing/Strategie. byrd/Hive sind DACH-Sweet-Spot (DSGVO-konform, deutsche Kommunikation).",
-        "**ShipBob für US-Markt**: bei US-Skalierung ShipBob als 3PL setzt Inventar in 5-10 US-Warehouses → 2-Day-Shipping ohne FBA. Lohnt ab 50k $/Mon US-Sales.",
-        "**Sevensenders-Tipp**: Cross-EU-Shipping über deutsche Adresse, vermeidet lokale Carrier-Kontrakte in 7+ Ländern. ROI ab 50+ Cross-EU-Orders/Mon."
+        "Selbst versenden oder abgeben: Rechne deine Zeit fürs Packen mit. Ein 3PL kostet je Bestellung Pick & Pack plus Lagerplatz plus Material; frag mehrere Anbieter mit denselben Zahlen an (Bestellungen pro Monat, Artikel pro Bestellung, Maße, Retourenquote), sonst sind die Angebote nicht vergleichbar.",
+        "Amazon Multi-Channel-Versand (MCF) verschickt Shopify-Bestellungen aus deinem FBA-Bestand. Voraussetzung ist der Verkaufstarif Professionell bei Amazon (39 € zzgl. USt im Monat).",
+        "Gutes 3PL-Angebot erkennst du an: Preisliste je Leistung statt Paketpreis ohne Aufschlüsselung, Shopify-Anbindung ohne Zusatzkosten oder mit klarem Preis, Kündigungsfrist von höchstens wenigen Monaten, Inventur und Schwund geregelt."
       ],
-      "description": "Phase-1 Self-Ship via DHL+Sendcloud (< 100 Orders/Mon). Phase-2 3PL outsourcen (100-1.000 Orders/Mon). Phase-3 Multi-Warehouse / Shopify Fulfillment Network (skalieren)."
+      "description": "Erst selbst versenden, später an einen Fulfillment-Dienstleister abgeben. Wann der Wechsel lohnt, hängt an deiner Zeit und an den Kosten je Bestellung, nicht an einer festen Bestellzahl."
     },
     "tracking": {
       "checklist": [
-        "Cookie-Banner DSGVO-konform (Cookiebot, CCM19, Borlabs)",
-        "Meta Pixel + Conversion API (CAPI), wichtig wegen iOS 14+",
-        "GA4 mit Consent Mode v2",
-        "TikTok Pixel + Events API",
-        "Klaviyo / Brevo Tracking für Email-Flows",
-        "Hotjar / Microsoft Clarity (optional, aber Heatmap-Gold)"
+        "Consent-Banner mit Ablehnen-Button auf der ersten Ebene (z. B. Cookiebot, Usercentrics, CCM19, Shopify-eigenes Banner)",
+        "Google Analytics 4 und Google Ads nur nach Einwilligung, Consent Mode v2 aktivieren",
+        "Meta Pixel und Conversions API über den offiziellen Shopify-Kanal von Meta",
+        "TikTok Pixel über die TikTok-App für Shopify",
+        "Alle Dienste in der Datenschutzerklärung nennen",
+        "Microsoft Clarity oder Hotjar nur, wenn du die Aufnahmen auch auswertest"
       ],
       "externalLinks": [
         {
-          "label": "Cookiebot",
-          "url": "https://www.cookiebot.com"
+          "label": "Cookiebot (Anbieterprofil)",
+          "url": "/anbieter/cookiebot"
         },
         {
-          "label": "CCM19",
-          "url": "https://www.ccm19.de"
+          "label": "Usercentrics (Anbieterprofil)",
+          "url": "/anbieter/usercentrics"
         },
         {
-          "label": "Borlabs Cookie",
-          "url": "https://borlabs.io"
+          "label": "CCM19 (Anbieterprofil)",
+          "url": "/anbieter/ccm19"
         },
         {
-          "label": "Meta Pixel + CAPI Setup",
-          "url": "https://www.facebook.com/business/help/952192354843755"
+          "label": "Stape (Anbieterprofil)",
+          "url": "/anbieter/stape-sgtm"
         },
         {
-          "label": "Stape (Server-Side-Tracking)",
-          "url": "https://stape.io"
+          "label": "Microsoft Clarity (Anbieterprofil)",
+          "url": "/anbieter/microsoft-clarity"
         },
         {
-          "label": "Customers.AI (Server-Side)",
-          "url": "https://customers.ai"
+          "label": "Triple Whale (Anbieterprofil)",
+          "url": "/anbieter/triple-whale"
         },
         {
-          "label": "Triple Whale (E-Comm-Analytics)",
-          "url": "https://www.triplewhale.com"
+          "label": "Polar Analytics (Anbieterprofil)",
+          "url": "/anbieter/polar-analytics"
         },
         {
-          "label": "Northbeam (Attribution)",
-          "url": "https://www.northbeam.io"
-        },
-        {
-          "label": "Lifetimely (LTV-Analytics)",
-          "url": "https://lifetimely.io"
-        },
-        {
-          "label": "Polar Analytics",
-          "url": "https://www.polaranalytics.com"
-        },
-        {
-          "label": "Hyros (Attribution-Premium)",
-          "url": "https://hyros.com"
+          "label": "→ Tracking-Tools vergleichen",
+          "url": "/tools/vergleich-tracking"
         }
       ],
       "extendedNotes": [
-        "**Server-Side-Tracking** (iOS-14.5 ATT-Schutz): Stape oder Customers.AI als sGTM-Hosting für Meta CAPI + TikTok Events API. ROI-Boost durch genauere Attribution: Meta-Ads sehen 20-40 % mehr Conversions.",
-        "**E-Commerce-Analytics-Stack**: Triple Whale (All-in-One Dashboard, ab 100 $/Mon), Northbeam (Attribution-Spezialist, ab 500 $/Mon), Lifetimely (LTV+Cohorts, ab 50 $/Mon), Polar Analytics (Mid-Market, ab 200 $/Mon).",
-        "**Cookie-Banner-Stack DACH**: Cookiebot (Standard, 12 €/Mon), CCM19 (DACH-Tool), Borlabs Cookie (Wordpress + Shopify, ab 99 €/Jahr)."
+        "Server-seitiges Tracking (z. B. über Stape) überträgt Conversions auch, wenn der Browser Skripte blockiert. Es ersetzt die Einwilligung nicht.",
+        "Analyse-Dashboards wie Triple Whale oder Polar Analytics lohnen sich erst, wenn du mehrere Werbekanäle gleichzeitig steuerst. Am Anfang reichen Shopify-Analysen und die Werbekonten selbst.",
+        "Ein Consent-Banner ohne gleichwertigen Ablehnen-Button ist ein bekannter Abmahn- und Bußgeldgrund."
       ],
-      "description": "Meta Pixel + Conversion API + GA4 + TikTok Pixel + Cookie-Banner mit Consent Mode v2."
+      "description": "Consent-Banner, GA4 mit Consent Mode v2, Meta Pixel mit Conversions API und TikTok Pixel. Erst Einwilligung, dann Tracking."
     },
     "apps-cost": {
       "checklist": [
-        "**Email/SMS-Pflicht**: Klaviyo (150-750 €/Mon, Standard) ODER Brevo (günstiger DACH-Alternative ab 25 €/Mon) ODER ActiveCampaign",
-        "**Trusted Shops** (DACH-Pflicht): Käufersiegel + Reviews + Käuferschutz. Conversion +15-25 % nachweislich. 49-149 €/Mon je Plan",
-        "**Reviews-Stack-Vergleich**: Judge.me (günstig, 10-30 €/Mon), Loox (UGC-Bilder, 10-50 €/Mon), Yotpo (Premium-All-in-One, 50-200 €/Mon), Stamped (Reviews+Loyalty, 25-150 €/Mon)",
-        "**CRO-Apps** (Conversion-Boost): ReConvert (Post-Purchase-Upsell, 10-200 €/Mon), AfterCart/Slide Cart (Cart-Upsells), VITALS (All-in-1: Pop-ups, Trust-Badges, Currency, 30 €/Mon ersetzt 5+ Apps)",
-        "**Customer-Support-Stack**: Gorgias (E-Commerce-Standard, 50-300 €/Mon), Tidio (Live-Chat + AI-Bot, 30-200 €/Mon), Zendesk (Enterprise), Intercom (Premium)",
-        "**Returns-Management**: Loop Returns (Premium, 90-500 €/Mon), AfterShip Returns (Mid-Market), Returnly. Reduziert Customer-Support-Tickets 30-50 %",
-        "**Loyalty + Referral**: Smile.io (Standard, 30-200 €/Mon), LoyaltyLion (Mid-Market), ReferralCandy (Referrals, 50-200 €/Mon), Friendbuy (Enterprise)",
-        "**PageFly / Zipify / GemPages**: Custom Pages / Funnels, nur wenn Theme-Limits sprengen",
-        "**Subscriptions**: Recharge (Standard, ab 99 $/Mon), Bold Subscriptions, Loop Subscriptions",
-        "**Quiz-Funnel**: Octane AI (Personalization-Quiz, 50-300 €/Mon), Tolstoy (Video-Quiz)",
-        "**Wishlist**: Wishlist Plus, Smart Wishlist (kostenlos bis günstig)",
-        "**Fraud-Protection**: Shopify Fraud Analysis (eingebaut), NoFraud, Riskified (für Enterprise)",
-        "**Affiliate-Programm**: Refersion, GoAffPro, UpPromote, wenn Influencer-Marketing skaliert",
-        "WAS DU NICHT BRAUCHST: Bezahlte Theme-Apps (kostenlose wie Dawn sind für 95 % gut), Bezahlte Currency-Apps (Shopify Markets eingebaut)"
+        "E-Mail-Marketing: Shopify Email (im Plan enthalten, Kontingent prüfen), Klaviyo, Brevo, Omnisend",
+        "Bewertungen: Judge.me, Loox, Okendo, Yotpo; nur echte Bewertungen von echten Käufern",
+        "Gütesiegel und Käuferschutz: Trusted Shops; Kosten und Laufzeit vorher prüfen",
+        "Kundenservice: Shopify Inbox (kostenlos), Gorgias, Tidio, Zendesk",
+        "Retouren: Shopify-Retouren im Admin, bei vielen Retouren eigene Apps",
+        "Treueprogramm und Empfehlungen: Smile.io, LoyaltyLion, ReferralCandy",
+        "Abos: Recharge, Loop Subscriptions, Shopify Subscriptions",
+        "Jede App mit Monatspreis in eine Liste schreiben und nach 3 Monaten prüfen, ob sie Umsatz oder Zeit bringt"
       ],
       "externalLinks": [
         {
-          "label": "Trusted Shops (DACH-Pflicht-Trust-Signal)",
-          "url": "https://business.trustedshops.com"
+          "label": "Klaviyo (Anbieterprofil)",
+          "url": "/anbieter/klaviyo"
         },
         {
-          "label": "Klaviyo (Email/SMS-Standard)",
-          "url": "https://www.klaviyo.com"
+          "label": "Brevo (Anbieterprofil)",
+          "url": "/anbieter/brevo"
         },
         {
-          "label": "Brevo (DACH-Klaviyo-Alternative)",
-          "url": "https://www.brevo.com"
+          "label": "Omnisend (Anbieterprofil)",
+          "url": "/anbieter/omnisend"
         },
         {
-          "label": "Judge.me (Reviews günstig)",
-          "url": "https://judge.me"
+          "label": "Judge.me (Anbieterprofil)",
+          "url": "/anbieter/judge-me"
         },
         {
-          "label": "Loox (UGC-Reviews mit Bildern)",
-          "url": "https://loox.app"
+          "label": "Loox (Anbieterprofil)",
+          "url": "/anbieter/loox"
         },
         {
-          "label": "Yotpo (Premium-Reviews + UGC)",
-          "url": "https://www.yotpo.com"
+          "label": "Okendo (Anbieterprofil)",
+          "url": "/anbieter/okendo"
         },
         {
-          "label": "Stamped (Reviews + Loyalty)",
-          "url": "https://stamped.io"
+          "label": "Yotpo (Anbieterprofil)",
+          "url": "/anbieter/yotpo"
         },
         {
-          "label": "ReConvert (Post-Purchase-Upsell)",
-          "url": "https://reconvert.io"
+          "label": "Trusted Shops (Anbieterprofil)",
+          "url": "/anbieter/trusted-shops"
         },
         {
-          "label": "AfterCart / Slide Cart (Cart-Upsells)",
-          "url": "https://www.aftercart.com"
+          "label": "Gorgias (Anbieterprofil)",
+          "url": "/anbieter/gorgias"
         },
         {
-          "label": "Gorgias (E-Commerce-Helpdesk)",
-          "url": "https://www.gorgias.com"
+          "label": "Tidio (Anbieterprofil)",
+          "url": "/anbieter/tidio"
         },
         {
-          "label": "Tidio (Live-Chat + Bot)",
-          "url": "https://www.tidio.com"
+          "label": "Smile.io (Anbieterprofil)",
+          "url": "/anbieter/smile-io"
         },
         {
-          "label": "Smile.io (Loyalty-Programm)",
-          "url": "https://smile.io"
+          "label": "LoyaltyLion (Anbieterprofil)",
+          "url": "/anbieter/loyaltylion"
         },
         {
-          "label": "ReferralCandy (Referral-Programm)",
-          "url": "https://www.referralcandy.com"
+          "label": "ReferralCandy (Anbieterprofil)",
+          "url": "/anbieter/referralcandy"
         },
         {
-          "label": "Loop Returns (Returns-Management)",
-          "url": "https://www.loopreturns.com"
+          "label": "Recharge (Anbieterprofil)",
+          "url": "/anbieter/recharge"
         },
         {
-          "label": "AfterShip Returns",
-          "url": "https://www.aftership.com/returns"
+          "label": "Loop Subscriptions (Anbieterprofil)",
+          "url": "/anbieter/loop-subscriptions"
         },
         {
-          "label": "VITALS (All-in-One App-Bundle)",
-          "url": "https://vitals.co"
-        },
-        {
-          "label": "Octane AI (Quiz-Funnel)",
-          "url": "https://www.octaneai.com"
+          "label": "→ E-Mail-Tools vergleichen",
+          "url": "/tools/vergleich-email"
         }
       ],
       "extendedNotes": [
-        "**Cost-Trap**: Apps mit Usage-Pricing skalieren explosionsartig. Klaviyo bei 50k Subs: 750 €/Mon. Cap-Pricing-Apps (VITALS, Brevo) sind oft günstiger ab Skalierung.",
-        "**Trusted Shops ROI**: 49-149 €/Mon für Käufersiegel. Bei 30k €/Mon Revenue → +15 % Conversion = +4.500 €, pure Investition.",
-        "**Stack-Konsolidierung**: VITALS (30 €/Mon) ersetzt Pop-Up-App + Currency-App + Trust-Badges + Reviews-Lite + Wishlist. Sweet-Spot für Bootstrap-Brands.",
-        "**Yotpo vs. Judge.me**: Judge.me (10 €/Mon) reicht für Bootstrap. Yotpo (50+ €/Mon) ab 100k Revenue (UGC-Bilder + Loyalty + SMS-Integration).",
-        "**Gorgias-ROI**: 1 Customer-Support-Person Cost spart 5-10 Tickets/h vs. Email-Inbox. Lohnt ab 30+ Tickets/Tag."
+        "App-Preise steigen oft mit Kontaktzahl oder Bestellungen. Prüf auf der Preisseite, was bei doppelter Größe passiert, bevor du dich festlegst.",
+        "Jede App lädt Skripte. Deinstallierte Apps hinterlassen manchmal Code im Theme; nach dem Entfernen das Theme prüfen.",
+        "Bewertungen: Gefälschte oder gekaufte Bewertungen sind nach UWG verboten. Wer mit Bewertungen wirbt, muss angeben, ob und wie er sicherstellt, dass sie von echten Käufern stammen."
       ],
-      "description": "Shopify-App-Kosten summieren sich schnell auf 200-800 €/Mon. Filter: Was bringt direkten ROI? DACH-Brands brauchen zusätzlich Trusted Shops als Trust-Signal (Conversion +15-25 %)."
+      "description": "Apps summieren sich schnell. Starte mit dem, was du sofort nutzt (E-Mail, Bewertungen, Support), und prüf nach drei Monaten jede App gegen Umsatz oder gesparte Zeit."
     },
     "cro-international-buchhaltung": {
       "checklist": [
-        "**A/B-Testing-Stack**: Shoplift (Shopify-nativ, einfach, ab 79 $/Mon), Intelligems (A/B + Dynamic Pricing, 100-500 $/Mon), Convert.com (klassisch), VWO (Premium UX-Suite). Sweet-Spot Shoplift für DTC-Brands < 1M",
-        "**Heatmaps + Session-Replay**: Hotjar (ab 39 €/Mon), Microsoft Clarity (kostenlos!), beide identisch in Funktionalität, Clarity reicht für 95 % der Cases",
-        "**Conversion-Optimization-Routine**: monatlich 2-3 Tests laufen lassen (Hauptbild, Bullets, Pricing-Display, Cart-Reminder). Median-Lift pro winning Test: 8-15 %",
-        "**Shopify Markets** (eingebaut, kostenlos): Multi-Country-Pricing + Tax-Auto + Currency-Switch + lokale Domains. Ersatz für externe Multi-Currency-Apps",
-        "**Translation-Stack**: Shopify Translate & Adapt (kostenlos, AI-basiert, basic), Weglot (Premium, 30-300 €/Mon, 100+ Sprachen), Langify (Shopify-fokussiert, 17-50 €/Mon)",
-        "**Buchhaltungs-Sync DACH**: Lexoffice + Shopify-Integration (kostenlos), sevDesk-Sync (kostenlos), Easybill mit DATEV-Export, BillBee als Bridge-Lösung. Spart 10-30 Stunden/Mon manuelle Buchung",
-        "**DATEV-Export für Steuerberater**: BillBee oder Easybill exportieren DATEV-konform, Steuerberater-Stunden 50-70 % günstiger",
-        "**Speed-Performance**: TinyIMG / Crush Pics für Auto-Image-Compression (Page-Speed +20-40 %), Theme-Performance via PageSpeed Insights audit, JavaScript-Apps reduzieren (jede App-Installation -2-5 % Speed)",
-        "**Google Core Web Vitals**: LCP < 2,5s, FID < 100ms, CLS < 0,1. Wer das verfehlt verliert SEO-Ranking + 5-10 % Conversion",
-        "**Multi-Currency-Strategie**: Shopify Markets für 90 % der Use-Cases. Bold Multi-Currency nur bei Sonderfällen (Pre-Markets-Era)",
-        "**Affiliate-Programm-Tools**: Refersion (Standard, 89-499 $/Mon), GoAffPro (günstig, 0-49 $/Mon), UpPromote (Mid-Market). Affiliate-Programm bringt 5-15 % Revenue ohne CAC-Risiko",
-        "**TikTok Shop / Instagram Shop / Google Shopping**: Shopify hat native Channel-Apps für alle drei. Multi-Channel-Listings ohne externes Feed-Tool",
-        "**Shop App** (Shopify): Mini-App für Kunden, kostenloser zusätzlicher Channel + Push-Notifications"
+        "A/B-Tests erst, wenn genug Besucher da sind; Tools: Shoplift, Intelligems, Convert, VWO",
+        "Heatmaps: Microsoft Clarity (kostenlos) oder Hotjar",
+        "Shopify Markets für weitere Länder: Preise, Sprache, Währung je Markt",
+        "Übersetzung: Shopify Translate & Adapt, Weglot oder Langify; Texte von Muttersprachlern prüfen lassen",
+        "Buchhaltung: Shopify-Bestellungen und Auszahlungen automatisch in lexoffice, sevDesk oder über Billbee/Easybill übernehmen",
+        "DATEV-Export für den Steuerberater einrichten",
+        "Ladezeit: Bilder komprimieren, unnötige Apps entfernen, mit PageSpeed Insights messen",
+        "Google Shopping, TikTok Shop und Instagram über die offiziellen Shopify-Kanäle anbinden"
       ],
       "externalLinks": [
         {
-          "label": "Shoplift (A/B-Testing Shopify-spezifisch)",
-          "url": "https://shoplift.ai"
+          "label": "Shoplift (Anbieterprofil)",
+          "url": "/anbieter/shoplift"
         },
         {
-          "label": "Intelligems (A/B-Testing + Pricing)",
-          "url": "https://intelligems.io"
+          "label": "Intelligems (Anbieterprofil)",
+          "url": "/anbieter/intelligems"
         },
         {
-          "label": "Convert.com (klassisches A/B)",
-          "url": "https://www.convert.com"
+          "label": "Microsoft Clarity (Anbieterprofil)",
+          "url": "/anbieter/microsoft-clarity"
         },
         {
-          "label": "VWO (Premium A/B + UX)",
-          "url": "https://vwo.com"
+          "label": "Hotjar (Anbieterprofil)",
+          "url": "/anbieter/hotjar"
         },
         {
-          "label": "Hotjar (Heatmaps + Session-Replay)",
-          "url": "https://www.hotjar.com"
-        },
-        {
-          "label": "Microsoft Clarity (Heatmaps gratis)",
-          "url": "https://clarity.microsoft.com"
-        },
-        {
-          "label": "Shopify Markets (eingebaut)",
-          "url": "https://www.shopify.com/markets"
-        },
-        {
-          "label": "Weglot (Translation-App)",
-          "url": "https://www.weglot.com"
-        },
-        {
-          "label": "Langify (Shopify-Translation)",
-          "url": "https://langify-app.com"
-        },
-        {
-          "label": "Shopify Translate & Adapt (eingebaut)",
+          "label": "Shopify Translate & Adapt",
           "url": "https://apps.shopify.com/translate-and-adapt"
         },
         {
-          "label": "DeepL (Auto-Translation)",
-          "url": "https://www.deepl.com"
+          "label": "Weglot",
+          "url": "https://www.weglot.com"
         },
         {
-          "label": "Lexoffice Shopify-Integration",
-          "url": "https://www.lexoffice.de"
+          "label": "DeepL Pro (Anbieterprofil)",
+          "url": "/anbieter/deepl-pro"
         },
         {
-          "label": "sevDesk Shopify-Sync",
-          "url": "https://sevdesk.de"
+          "label": "lexoffice (Anbieterprofil)",
+          "url": "/anbieter/lexoffice"
         },
         {
-          "label": "Easybill (DATEV-Export)",
-          "url": "https://www.easybill.de"
+          "label": "sevDesk (Anbieterprofil)",
+          "url": "/anbieter/sevdesk"
         },
         {
-          "label": "BillBee → Lexoffice/sevDesk-Bridge",
-          "url": "https://www.billbee.io"
+          "label": "Billbee (Anbieterprofil)",
+          "url": "/anbieter/billbee"
         },
         {
-          "label": "TinyIMG (Bild-Komprimierung)",
-          "url": "https://www.tinyimg.io"
-        },
-        {
-          "label": "Crush Pics (Bild-Komprimierung)",
-          "url": "https://crushapps.com"
+          "label": "Easybill (Anbieterprofil)",
+          "url": "/anbieter/easybill"
         },
         {
           "label": "Google PageSpeed Insights",
           "url": "https://pagespeed.web.dev"
         },
         {
-          "label": "GTmetrix (Speed-Audit)",
-          "url": "https://gtmetrix.com"
+          "label": "→ Buchhaltungs-Software vergleichen",
+          "url": "/tools/vergleich-buchhaltung"
+        },
+        {
+          "label": "→ Shop-Profit-Rechner",
+          "url": "/tools/shop-profit-rechner"
         }
       ],
       "extendedNotes": [
-        "**A/B-Test-ROI**: Conversion-Lift 10 % bei 100k €/Mon = 10k €/Mon. Shoplift-Cost 80 $/Mon = ROI 100-fach. Tests konstant laufen lassen ist Pflicht ab 50k €/Mon Revenue.",
-        "**Buchhaltungs-Sync-ROI**: 30 Stunden/Mon manuelle Buchung × 50 €/h = 1.500 €/Mon eingespart. Setup einmalig 4-8 Stunden, danach automatisch.",
-        "**Shopify Markets vs. Multi-Store**: Markets ist 80 % der Use-Cases günstiger als Multi-Store. Multi-Store nur bei separaten Brands oder massiv unterschiedlicher Customer-Experience.",
-        "**Affiliate-Programm-Setup**: 10-30 % Commission an Influencer/Content-Creator. Refersion automatisiert Tracking + Payouts. Combiniert mit Brand-Ambassador-Programm = recurring Revenue-Channel.",
-        "**Shop App Push-Notifications**: kostenlose 'eigene App' für jeden Shopify-Brand. Re-Engagement-Tool für Bestandskunden, oft 5-10 % zusätzlicher Revenue."
+        "A/B-Tests brauchen genug Traffic, sonst ist das Ergebnis Zufall. Bei wenigen hundert Besuchern pro Woche bringen Nutzer-Interviews und Heatmaps mehr.",
+        "Buchhaltungs-Anbindung: Shopify-Auszahlungen enthalten Umsatz, Gebühren und Erstattungen in einer Summe. Ein Tool, das das aufschlüsselt, spart dir und dem Steuerberater Arbeit. Anbieter zum Vergleichen: lexoffice, sevDesk, Billbee, Easybill (siehe Anbieterprofile).",
+        "Mehrere Länder über Shopify Markets heißt auch: Rechtstexte, Widerrufsbelehrung und Versandbedingungen je Land und Sprache."
       ],
-      "description": "Skalierungs-Hebel jenseits Standard-Setup: A/B-Testing für Conversion, Shopify Markets für International, Buchhaltungs-Sync (DATEV/Lexoffice), Speed-Performance-Optimization."
+      "description": "Wenn der Shop läuft: testen, was verkauft, weitere Länder über Shopify Markets öffnen und die Buchhaltung automatisch anbinden."
     },
     "test-bestellung": {
       "checklist": [
-        "Bogus Gateway: Settings → Payments → Manual payment methods → 'Bogus Gateway' aktivieren",
-        "Kompletten Checkout durchspielen mit Bogus-Karte 1: erfolgreiche Bestellung",
-        "Bogus-Karte 2: Bestell-Ablehnung-Flow",
-        "Bestellbestätigungs-Email kontrolliert ankommen (Inbox + Spam)",
-        "Versand-Email + Tracking-Number kontrolliert ankommen",
-        "Echte Test-Bestellung mit Shopify Payments (1 € Test-Produkt anlegen), Auszahlung kontrollieren",
-        "Echte Test-Bestellung mit Klarna Sofort (falls aktiv)",
-        "Echte Test-Bestellung mit PayPal",
-        "Stornierung + Rückerstattung testen (1-Klick im Order-Detail)",
-        "Mobile-Checkout testen (60 % Traffic ist Mobile)",
-        "Bogus Gateway nach Tests WIEDER DEAKTIVIEREN, sonst können echte Kunden ohne Zahlung bestellen"
+        "Bogus Gateway (Shopify-Testzahlung) aktivieren oder den Testmodus von Shopify Payments nutzen",
+        "Erfolgreiche Testbestellung durchspielen",
+        "Abgelehnte Zahlung durchspielen",
+        "Bestellbestätigung und Versandmail prüfen (Posteingang und Spam)",
+        "Rechnung prüfen: Firmendaten, USt, fortlaufende Nummer",
+        "Eine echte Bestellung mit echter Zahlung pro Zahlart, danach erstatten",
+        "Stornierung und Erstattung testen",
+        "Checkout am Handy testen",
+        "Testmodus wieder ausschalten"
       ],
       "warning": "Bogus Gateway nach Tests SOFORT deaktivieren. Wer das vergisst, hat einen 'Gratis-Shop' bis es jemand entdeckt.",
       "description": "Bevor du Live-Traffic auf den Shop schickst: kompletten Bestell-Flow durchspielen. Shopify hat einen 'Bogus Gateway', testet ohne echte Bezahlung. Plus: Eine ECHTE Mini-Bestellung (z.B. 1 €) mit Shopify Payments + Klarna + PayPal, sichert dass die Auszahlung läuft."
     },
     "launch": {
       "checklist": [
-        "10-20 Soft-Launch-Bestellungen über Familie/Friends, Real-Tests aller Flows",
-        "Meta Ads: Engagement-Test 100-200 € → Conversion-Test 500-1.000 € → Skalierung",
-        "TikTok Ads (vor allem für jüngere Targets) parallel",
-        "Influencer-Seeding: 10-30 Micro-Influencer mit Gratis-Produkt"
+        "Erste Bestellungen aus dem eigenen Umfeld als Härtetest (ohne Bitte um Bewertungen gegen Gegenleistung)",
+        "Werbung mit kleinem Tagesbudget testen und nach Kosten je Kauf bewerten, nicht nach Klicks",
+        "Organische Inhalte auf den Kanälen deiner Zielgruppe",
+        "Produktproben an Creator nur mit klarer Werbekennzeichnung",
+        "Nach 4 Wochen: Kosten je Kauf, Warenkorbwert und Retourenquote auswerten"
       ],
-      "description": "Erste Bestellungen über Familie/Friends + Ads-Tests Meta/TikTok mit kleinem Budget."
+      "description": "Kleine Tests statt großer Budgets: erst prüfen, welcher Kanal Käufe zu tragbaren Kosten bringt, dann dort erhöhen."
     }
   },
   "amazon-fba-launch": {
     "product-research": {
       "checklist": [
-        "Keepa Chrome-Extension installieren (kostenlos): zeigt Preis-/BSR-/Verkäufer-Verlauf bei jedem ASIN, KRITISCH für Trend-Validierung (Saisonalität, Decline, Peaks, Hijacker-History)",
-        "Helium10 'Black Box' / Jungle Scout 'Product Database' nach Kriterien filtern: Reviews < 500, Preis 20-80 €, BSR Top 10.000 in Hauptkategorie",
-        "Keepa-Charts gegenchecken: BSR stabil/wachsend (Trend), Preis-Stabilität (kein Race-to-Bottom), Verkäufer-Anzahl (zu viele = gesättigt)",
-        "X-Ray pro Top-10-Listing der gewählten Keyword-Suche → Estimated Sales/Mon prüfen",
-        "Mindestens 3 verschiedene Konkurrent-Listings pro Idee analysieren (Reviews, Bilder, Bullet Points)",
-        "Patent-/Marken-Konflikt-Check: USPTO + EUIPO + DPMA (siehe Marken-Playbook)",
-        "Margen-Kalkulation: VK − Amazon-Fee (15 %) − FBA-Fee − Lager-Fee − COGS = Netto-Marge ≥ 25 %",
-        "Sample-Anfrage bei 3-5 Alibaba-Lieferanten parallel (siehe sourcing-Step)",
-        "Scoring der Top-3-Ideen nach: Demand × Margin × Differentiation"
+        "Keepa-Erweiterung installieren: Preis-, Rang- und Verkäuferverlauf jeder ASIN sehen (Saison, Preiskampf, Ausverkäufe)",
+        "Mit Helium 10, Jungle Scout oder DataDive Nischen nach Nachfrage, Bewertungszahl der Top-Angebote und Preis filtern",
+        "Pro Idee mindestens drei Wettbewerber-Listings zerlegen: Bewertungen (vor allem 1-3 Sterne), Bilder, Bullets, Preis",
+        "Kalkulation mit dem Amazon-Umsatzrechner: Verkaufspreis − Verkaufsgebühr (je Kategorie, meist 8-15 %) − FBA-Versandgebühr − Lagergebühr − Einkauf inkl. Fracht und Zoll − Werbung",
+        "Schutzrechte prüfen: Marken (DPMAregister, EUIPO eSearch) und Patente/Designs (DEPATISnet, EUIPO Designs)",
+        "Kategorie-Compliance klären (Elektro, Batterien, Kosmetik, Spielzeug, Lebensmittel), bevor du bestellst",
+        "Muster bei mehreren Lieferanten anfragen (siehe Schritt Sourcing)",
+        "Die besten drei Ideen nach Nachfrage, Marge, Unterscheidbarkeit und Compliance-Aufwand vergleichen"
       ],
       "externalLinks": [
         {
-          "label": "Keepa (Pflicht, Preis/BSR-History, Chrome-Extension free)",
+          "label": "Amazon-Umsatzrechner (offiziell)",
+          "url": "https://sellercentral-europe.amazon.com/revcalpublic"
+        },
+        {
+          "label": "Amazon: Gebühren und Verkaufsgebühren je Kategorie",
+          "url": "https://sell.amazon.de/preisgestaltung"
+        },
+        {
+          "label": "Keepa",
           "url": "https://keepa.com"
         },
         {
-          "label": "Helium10",
+          "label": "Helium 10",
           "url": "https://www.helium10.com"
         },
         {
@@ -1727,43 +1814,55 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.junglescout.com"
         },
         {
-          "label": "DataDive (Reverse-ASIN-Premium)",
+          "label": "DataDive",
           "url": "https://datadive.tools"
         },
         {
-          "label": "DataHawk",
-          "url": "https://datahawk.co"
-        },
-        {
-          "label": "Sellerboard (Profit-Tracker)",
+          "label": "Sellerboard (Gewinn-Tracking)",
           "url": "https://sellerboard.com"
         },
         {
-          "label": "Amazon BSR-Suche (manuell, kostenlos)",
-          "url": "https://www.amazon.de/bestsellers"
+          "label": "DPMAregister (Markensuche)",
+          "url": "https://register.dpma.de/DPMAregister/marke/einsteiger"
+        },
+        {
+          "label": "→ Marge-Tracker",
+          "url": "/tools/marge-tracker"
+        },
+        {
+          "label": "→ Ratgeber: Amazon FBA starten",
+          "url": "/ratgeber/amazon-fba-starten-deutschland"
         }
       ],
-      "warning": "Häufiger Anfänger-Killer: emotional verliebt in Produkt-Idee ohne Daten-Validierung. Kosten dann: 8.000-15.000 € verbrannt in Inventory das niemand kauft.",
+      "warning": "Der häufigste teure Fehler: bestellen, weil die Idee gefällt, ohne Daten zu Nachfrage, Wettbewerb und Gebühren. Die Erstbestellung ist dann gebundenes Kapital, das sich nur mit Rabatt und Werbung wieder löst.",
       "extendedNotes": [
-        "Sweet-Spot 2026: 30-60 € VK-Preis, einfache Verpackung, < 500g Versandgewicht (FBA-Fee ~3-5 €), kein Compliance-Albtraum (kein Strom, keine Lebensmittel, keine Kosmetik wenn Anfänger).",
-        "Vermeiden: gesättigte Kategorien (Yoga-Matten, Bluetooth-Kopfhörer, Standard-Wasserflaschen), Saison-Produkte (außer du planst Inventory dafür), Patent-belastete Kategorien (manche Kitchen-Gadgets).",
-        "Differenzierungs-Trick: 'Bundle' aus Hauptprodukt + Zubehör, höhere Wahrnehmung, weniger direkte Konkurrenz.",
-        "Helium10 Cerebro: Reverse-ASIN-Lookup → welche Keywords ranken die Top-Konkurrenten? Daraus Listing-Strategie ableiten.",
-        "Critical: 'Product-Market-Fit'-Validierung BEVOR Bestellung. Kein Sample = kein Bauchgefühl-Sale."
+        "Verkaufsgebühren: Amazon nennt für die meisten Kategorien 8 % bis 15 % vom Gesamtpreis inkl. Versand, mindestens 0,30 € je Artikel; Computer und Unterhaltungselektronik z. B. 7 % (sell.amazon.de/preisgestaltung, Stand 07.12.2026). Rechne mit dem Satz deiner Kategorie, nicht mit einem Pauschalwert.",
+        "Für Einsteiger einfacher: Produkte ohne Strom, Akku, Lebensmittel- oder Kosmetikrecht, klein und leicht (niedrigere FBA-Versandgebühr), kein Glas.",
+        "Unterscheidung statt Kopie: Ein Bündel aus Hauptprodukt und Zubehör oder eine Verbesserung, die in den 1-3-Sterne-Bewertungen der Konkurrenz gefordert wird.",
+        "Reverse-ASIN-Analyse (z. B. Helium 10 Cerebro) zeigt, über welche Suchbegriffe die Wettbewerber verkaufen. Daraus entsteht später dein Listing.",
+        "Selbst machen oder abgeben: Recherche-Tools haben kostenlose Einstiegsfunktionen (Keepa-Erweiterung, Amazon-Umsatzrechner). Bezahlte Abos erst, wenn du regelmäßig recherchierst; Preise auf der Seite des Anbieters prüfen."
       ]
     },
     "brand": {
       "externalLinks": [
         {
-          "label": "→ Marken-Playbook",
-          "url": "/playbook/marke-anmelden"
+          "label": "→ Guide: Marke anmelden",
+          "url": "/guides/marke-anmelden"
+        },
+        {
+          "label": "→ Guide: Amazon Brand Registry",
+          "url": "/guides/amazon-brand-registry"
+        },
+        {
+          "label": "→ DPMA-Wizard",
+          "url": "/tools/dpma-wizard"
         },
         {
           "label": "→ Marken-/Domain-Check",
           "url": "/cockpit/check"
         }
       ],
-      "warning": "OHNE eingetragene Marke = kein Brand Registry = kein A+ Content = niedrige Conversion. NICHT ohne Marke launchen."
+      "warning": "Für Amazon Brand Registry reicht laut Amazon eine aktive eingetragene Marke oder eine anhängige Markenanmeldung bei einem Markenamt eines Landes mit Amazon-Store (sell.amazon.de/brand-registry, Stand 07.12.2026). Die DPMA-Anmeldung kostet online 290 € für bis zu drei Klassen. Melde die Marke an, bevor du Verpackung druckst, damit Name und Aufdruck übereinstimmen."
     },
     "rechtsform": {
       "externalLinks": [
@@ -1779,16 +1878,16 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     },
     "sourcing": {
       "checklist": [
-        "5-10 Lieferanten kontaktieren, niemals nur einen!",
-        "Kriterien: Verified Supplier (gold/diamond), Trade Assurance, ≥ 3 Jahre auf Alibaba, Response-Rate ≥ 80 %, Response-Time < 24h",
-        "Ersten Kontakt: kurze Nachricht mit Produkt-Specs (Materialien, Maße, Verpackung, MOQ-Anfrage, FOB Shenzhen/Yiwu Preis)",
-        "Sample bestellen: 30-100 $ pro Sample, Lieferzeit 2-4 Wochen DHL/FedEx",
-        "Sample-Test: physisch prüfen, Funktion testen, Verpackung bewerten, Maße messen",
-        "Bei Mängeln: detailliertes Feedback + Re-Sample (oder Lieferant ablehnen)",
-        "Verhandlung: 10-30 % Rabatt auf Erstbestellung typisch verhandelbar",
-        "Verträge: PI (Proforma Invoice) + Trade Assurance Order (NIE per Western Union / Bitcoin / persönliche Bank-Konten zahlen!)",
-        "Custom-Branding klären: Logo auf Produkt + Verpackung + Polybag (typisch +0,10-0,50 $/Stk)",
-        "Karton-Specs definieren: Master-Karton-Größe, Inner-Box-Anzahl, Polybag-Pflicht (Amazon-Anforderung)"
+        "Mindestens 5 Lieferanten anschreiben, nie nur einen",
+        "Auf Alibaba: Verified Supplier, Trade Assurance, Jahre auf der Plattform, Antwortquote prüfen",
+        "Anfrage mit Spezifikation: Material, Maße, Verpackung, gewünschte Menge, Preis FOB (frei an Bord, Hafen in China) oder EXW",
+        "Muster von mehreren Lieferanten bestellen und nebeneinander prüfen: Funktion, Verarbeitung, Maße, Verpackung",
+        "Mängel schriftlich zurückmelden und nachbemustern lassen",
+        "Bestellung mit Proforma-Rechnung (PI), Spezifikation, Qualitätsanforderungen und Liefertermin schriftlich festhalten",
+        "Zahlung nur über Trade Assurance bzw. auf das Firmenkonto des Lieferanten, nie per Western Union oder Krypto",
+        "Logo auf Produkt und Verpackung klären (für Brand Registry muss der Markenname dauerhaft auf Produkt oder Verpackung stehen)",
+        "Kartonvorgaben von Amazon an den Lieferanten weitergeben (Kartongröße, Gewicht, Etiketten, ggf. Polybeutel mit Warnhinweis)",
+        "Nach EU-Anforderungen fragen: CE-Unterlagen, Prüfberichte, REACH, Kennzeichnung"
       ],
       "externalLinks": [
         {
@@ -1828,38 +1927,31 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.chinaimportal.com"
         },
         {
-          "label": "Sourcify (Sourcing-Manager-Service)",
-          "url": "https://www.sourcify.com"
-        },
-        {
           "label": "Foursource (B2B-Textil-Sourcing)",
           "url": "https://www.foursource.com"
         }
       ],
-      "warning": "NIEMALS außerhalb Trade Assurance zahlen. Kein 'Western Union' / 'Bitcoin' / 'persönliches Konto'. Bei Streit hat die Plattform sonst keine Handhabe.",
+      "warning": "Zahl nie außerhalb der Plattform oder auf private Konten. Bei Streit hat Alibaba sonst keine Handhabe, und dein Geld ist weg.",
       "extendedNotes": [
-        "Roter-Flagge-Liste: keine Trade Assurance, fragt nach Western Union, Preis 50% unter Markt, Englisch sehr schlecht (Übersetzungs-Mängel deuten auf Trading Company statt Factory hin), keine Telefonnummer/Adresse.",
-        "Trading Company vs. Factory: Factory ist günstiger (10-23 %) aber strenger bei MOQ. Trading Company ist flexibler bei kleinen Mengen + besseres Englisch. Trade-Off.",
-        "Zahlungsmodalitäten: 30 % Anzahlung bei Order + 70 % nach Inspection (vor Versand) ist Standard. Wenn Lieferant 100 % vorab will: Red Flag.",
-        "Sourcing-Agent: Pingpong, ChinaImportal etc. nehmen 5-8 % Provision aber sind oft Geld wert (Sprache, Verhandlung, vor-Ort-QC). Für Anfänger empfohlen.",
-        "1688-Trick: ChineseSourcing.com / DAIGOU-Plattformen erlauben 1688-Käufe mit englischem Interface + Bezahlung in USD/EUR. Preise oft 30-50 % unter Alibaba.",
-        "Pro-Tipp: gleiches Produkt bei 3 Lieferanten parallel sampeln, vergleichen, dann Bulk-Order beim besten.",
-        "**ImportYeti / Panjiva Tipp**: zeigt welche US/EU-Brands welche China-Lieferanten nutzen (basiert auf öffentlichen Zoll-Daten). Konkurrent-Lieferant finden = oft 30-50 % günstiger als Erst-Sourcing-Versuch.",
-        "**Yiwugo + 52WMB**: Yiwu-Markt-Direktverkauf (kleine Mengen, sehr günstig für Accessoires/Home-Goods). 52WMB für tieferes China-Trade-Daten-Mining.",
-        "**Sourcing-Agent-Tier**: Junior-Agent 200-500 $/Mon (Übersetzung + Order-Management), Senior-Agent 500-2k $/Mon (Qualitäts-Audit + Verhandlung + Factory-Visits). ROI ab 50k+ Order-Volumen klar positiv."
+        "Warnsignale: keine Trade Assurance, Zahlung per Western Union, Preis weit unter allen anderen, keine prüfbare Firmenadresse, Druck zur schnellen Zahlung.",
+        "Fabrik oder Handelsfirma: Fabriken sind oft günstiger, verlangen aber höhere Mindestmengen. Handelsfirmen sind flexibler bei kleinen Mengen. Beides kann funktionieren, frag offen nach.",
+        "Zahlungsbedingung: Eine Anzahlung bei Bestellung und der Rest nach bestandener Qualitätskontrolle ist üblich. 100 % vorab ist ein Risiko.",
+        "Selbst machen oder abgeben: Sourcing-Agenten in China übernehmen Lieferantensuche, Verhandlung und Kontrolle vor Ort gegen Provision oder Pauschale. Lass dir Referenzen, Vertrag und Abrechnung schriftlich geben und prüf, ob der Agent von Lieferanten mitbezahlt wird.",
+        "Zolldaten-Dienste wie ImportYeti oder Panjiva zeigen, welche Firmen bei welchen Lieferanten einkaufen (überwiegend US-Importdaten).",
+        "1688.com ist der chinesische Inlandsmarktplatz, meist nur mit Agent oder chinesischem Konto nutzbar."
       ],
       "description": "Alibaba (englisch, B2B-Fokus, Verified Suppliers) für Anfänger. 1688 (chinesisch-only) für 30-50 % günstigere Preise wenn du Mandarin / Sourcing-Agent hast. Made-in-China alternative Plattform. Trade Assurance (Alibaba) ist Pflicht für Geld-zurück-Garantie."
     },
     "moq-bestellung": {
       "checklist": [
-        "Erwartete Verkäufe pro Tag schätzen (aus Helium10 X-Ray Top-10-Konkurrenten / 10 = realistischer Anfang)",
-        "Bestellmenge = (Erwartete Verkäufe/Tag) × 90 Tage + 20 % Sicherheits-Puffer",
-        "Cashflow-Check: Inventory-Kosten + 30-60 Tage bis Verkauf + 14-30 Tage Amazon-Auszahlungs-Delay",
-        "Versand-Methode kalkulieren: Sea Freight FCL (40' Container ~3.000-5.000 $, 30-45 Tage), Sea LCL (1-5 m³, ~500-2.000 $, 35-50 Tage), Air Freight (~5-8 $/kg, 7-14 Tage)",
-        "Zoll + EUSt: ~12-25 % auf FOB-Preis je nach HS-Code (Zolltarif-Suche bei zoll.de)",
-        "Customs Broker / Forwarder beauftragen: Flexport, Forto, Freightos, kühne+Nagel (~50-200 € Service-Gebühr pro Sendung)",
-        "Versand-Adresse: Amazon-Lager DIREKT (FBA Inbound) ODER 3PL-Vorlager + Repacking",
-        "Insurance: 0,3-0,5 % vom Warenwert, lohnt bei > 5.000 € Wert"
+        "Erwartete Verkäufe pro Tag aus Recherche-Daten schätzen, eher vorsichtig",
+        "Erstmenge für etwa 2-3 Monate Verkauf plus Puffer für die Nachbestellzeit planen",
+        "Liquidität prüfen: Ware, Fracht, Zoll, Einfuhrumsatzsteuer, Werbung und die Zeit bis zur Auszahlung",
+        "Transportweg wählen: Seefracht (FCL = ganzer Container, LCL = Teilladung), Luftfracht oder Bahn; Angebote mit Laufzeit einholen",
+        "Zolltarifnummer bestimmen und Zollsatz in EZT-Online prüfen; dazu kommt die Einfuhrumsatzsteuer (19 % bzw. 7 %)",
+        "Spediteur bzw. Zollagent beauftragen und Incoterm (FOB, EXW, DDP) klar vereinbaren",
+        "Lieferziel: direkt an Amazon oder erst an einen Dienstleister zum Prüfen und Etikettieren",
+        "Transportversicherung prüfen"
       ],
       "fields": [
         {
@@ -1884,30 +1976,33 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Flexport (Forwarder)",
+          "label": "Flexport (Spediteur)",
           "url": "https://www.flexport.com"
         },
         {
-          "label": "Forto (DE Forwarder)",
+          "label": "Forto (Spediteur)",
           "url": "https://forto.com"
         },
         {
-          "label": "Freightos (Versand-Vergleich)",
+          "label": "Freightos (Frachtvergleich)",
           "url": "https://www.freightos.com"
         },
         {
-          "label": "Zoll.de TARIC-Suche",
-          "url": "https://www.zoll.de/DE/Fachthemen/Zoelle/EZT-Online-Anwendung/EZT-Online-Anwendung_node.html"
+          "label": "EZT-Online (Elektronischer Zolltarif)",
+          "url": "https://auskunft.ezt-online.de/"
+        },
+        {
+          "label": "Zoll: EORI-Nummer",
+          "url": "https://www.zoll.de/DE/Fachthemen/Zoelle/EORI-Nummer/eori-nummer_node.html"
         }
       ],
       "extendedNotes": [
-        "Häufiger Anfänger-Fehler: 6.000 Stk bestellen 'für 6 Monate' aber nur 50 % verkaufen → Lager-Fee bei Amazon 9 €/m³/Mon explodiert + Cashflow blockiert.",
-        "Faustregel Cashflow: Plane für 3-fache Initial-Investition Liquidität. Bestellung 8.000 € → halt 25.000 € Buffer für Re-Order + Werbung + Lebenshaltung.",
-        "Sea LCL ist Sweet-Spot bei 50-200 kg / 0,5-2 m³ Sendungen. Air Freight nur bei < 50 kg ODER Zeit-Druck.",
-        "HS-Code (Zolltarif-Nummer) korrekt bestimmen, falsche HS-Code = Zollkontrolle + Strafzahlung. Tool: zolltarifnummern.de oder zoll.de TARIC-Suche.",
-        "Re-Order-Timing: bei 30-Tage-Versand-Vorlauf + 90-Tage-Inventory: Re-Order spätestens bei 50 Tage Restbestand."
+        "Zu viel bestellen kostet doppelt: gebundenes Geld und Lagergebühren bei Amazon (monatlich je Kubikmeter, dazu Langzeit- und Überbestandsgebühren). Zu wenig bestellen heißt ausverkauft und Ranking-Verlust.",
+        "Einfuhrumsatzsteuer kannst du als Vorsteuer zurückholen, sie muss aber erst bezahlt werden. Plane sie in die Liquidität ein.",
+        "Falsche Zolltarifnummer kann zu Nachzahlungen führen. Bei Unsicherheit eine verbindliche Zolltarifauskunft (vZTA) beim Zoll beantragen oder den Spediteur einbinden.",
+        "Nachbestellung: Produktionszeit plus Transport plus Einlagerung bei Amazon rückwärts rechnen und rechtzeitig auslösen."
       ],
-      "description": "MOQ (Minimum Order Quantity) typisch 500-2.000 Stk je nach Produkt. Erstbestellung sollte 60-90 Tage Verkauf abdecken, nicht mehr (Cashflow), nicht weniger (Stock-Out-Risiko vor Re-Order-Lieferzeit)."
+      "description": "Die Mindestbestellmenge (MOQ) verhandelst du mit dem Lieferanten. Die Erstbestellung sollte einige Monate Verkauf abdecken, aber nicht so viel, dass Geld und Lagerplatz lange gebunden sind."
     },
     "inspection": {
       "checklist": [
@@ -1920,158 +2015,186 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "QIMA (Asia Quality Focus)",
+          "label": "QIMA",
           "url": "https://www.qima.com"
         },
         {
-          "label": "SGS Asia",
+          "label": "SGS",
           "url": "https://www.sgs.com"
         },
         {
-          "label": "Asia Inspection",
-          "url": "https://www.asiainspection.com"
+          "label": "TÜV SÜD",
+          "url": "https://www.tuvsud.com"
         },
         {
-          "label": "TÜV Süd / TÜV Rheinland",
-          "url": "https://www.tuvsud.com"
+          "label": "TÜV Rheinland",
+          "url": "https://www.tuv.com"
+        },
+        {
+          "label": "Bureau Veritas",
+          "url": "https://www.bureauveritas.com"
         }
       ],
       "warning": "Lieferant + QC-Firma müssen UNABHÄNGIG sein. NIE Inspection vom Lieferanten selbst organisieren lassen, Interessenkonflikt.",
       "extendedNotes": [
-        "AQL = Acceptance Quality Limit (ISO 2859). Statistik-basierte Stichproben-Prüfung. Z.B. bei 10.000 Stk → 200 Stk geprüft, max. 5 Major-Defects bei AQL 2.5 für 'Pass'.",
-        "Pre-Production Inspection: vor Massen-Produktion sample-Run mit ~10 Stk prüfen. Verhindert dass die ganze Charge Mängel hat.",
-        "During Production: 30-50 % der Bestellung produziert, Stichprobe, letzte Chance für Korrektur ohne komplette Reproduktion.",
-        "Final Random Inspection (FRI): direkt vor Versand, 100 % Charge produziert. Standard-Inspection.",
-        "Container Loading Check: Versand-Kontrolle, vermeidet 'short shipment' (weniger Karton als bezahlt).",
-        "Trick: erste 1-2 Bestellungen IMMER inspecten, danach bei bekanntem zuverlässigem Lieferant nur noch stichprobenartig."
+        "AQL (Acceptance Quality Limit, ISO 2859-1) legt fest, wie viele Stück geprüft werden und wie viele Fehler erlaubt sind. Die Stichprobengröße richtet sich nach der Losgröße; der Prüfdienst nennt sie dir im Angebot.",
+        "Prüfzeitpunkte: vor Produktionsstart (Material, Muster), während der Produktion und vor dem Versand (Final Random Inspection, am häufigsten).",
+        "Containerbeladung kontrollieren lassen, wenn du einen ganzen Container bestellst.",
+        "Gutes Angebot erkennst du an: festem Preis je Prüftag inkl. Anreise, Bericht mit Fotos am selben oder nächsten Tag, Prüfung nach deiner Checkliste.",
+        "Selbst machen oder abgeben: Vor Ort selbst prüfen ist für die meisten nicht machbar. Bei den ersten Bestellungen immer einen unabhängigen Prüfdienst beauftragen."
       ],
-      "description": "Bevor Lieferant verschickt: 3rd-Party-QC vor Ort in China. Kostet 200-400 $ pro Inspection, spart 5.000-15.000 € Schaden bei Defekt-Charge. AQL 2.5 = Industrie-Standard."
+      "description": "Bevor der Lieferant verschickt, prüft ein unabhängiger Dienstleister eine Stichprobe vor Ort. Den Preis je Prüftag nennen die Anbieter im Angebot; die Kosten sind klein im Vergleich zu einer fehlerhaften Lieferung."
     },
     "seller-account": {
       "checklist": [
-        "Email + Passwort + Telefon",
-        "Firmen-Daten (HR-Auszug, Geschäftsadresse, USt-ID)",
-        "Personalausweis + Reisepass des wirtschaftlich Berechtigten",
-        "Bankverbindung",
-        "Kreditkarte (wird belastet bei Erstanmeldung, Plan-Gebühr 39 €/Mon ab Monat 1)",
-        "Steuerinformations-Interview (USt-ID, Steuernummer, OSS-Status)"
+        "E-Mail-Adresse und Telefonnummer",
+        "Kredit- oder Debitkarte (für die Gebühren)",
+        "Bankdaten für die Auszahlungen",
+        "USt-IdNr., wenn dein Unternehmen umsatzsteuerlich registriert ist",
+        "Ausweis bzw. Reisepass und Firmendaten (bei GmbH/UG Handelsregisterauszug, wirtschaftlich Berechtigte)",
+        "Steuerinterview in Seller Central ausfüllen"
       ],
       "externalLinks": [
         {
-          "label": "Amazon Seller Central DE",
-          "url": "https://services.amazon.de/services/sell-on-amazon/start-selling.html"
+          "label": "Amazon: Verkaufen bei Amazon",
+          "url": "https://sell.amazon.de/informationen"
         },
         {
-          "label": "Amazon Seller Central EU",
-          "url": "https://sellercentral.amazon.de"
+          "label": "Amazon: Preise und Tarife",
+          "url": "https://sell.amazon.de/preisgestaltung"
+        },
+        {
+          "label": "Amazon Seller Central (Anbieterprofil)",
+          "url": "/anbieter/amazon-seller-central"
+        },
+        {
+          "label": "→ Guide: Verkäuferkonto komplett einrichten",
+          "url": "/guides/amazon-verkaeuferkonto-setup"
         }
       ],
-      "description": "Professional Plan = 39 €/Monat (Pflicht für Brand Registry). Einzelartikelverkauf-Plan kostenlos, aber 0,99 € pro verkauftem Artikel + kein A+ Content."
+      "description": "Tarif Professionell: 39 € zzgl. USt pro Monat, Einzelanbieter: 0,99 € zzgl. USt je verkauftem Artikel, jeweils plus Verkaufsgebühr (sell.amazon.de, Stand 07.12.2026). Werbung, Berichte, APIs, mehrere Nutzer und Kategorien mit Freischaltung gibt es nur im Tarif Professionell.",
+      "extendedNotes": [
+        "Amazon nennt als Faustregel: ab mehr als 40 verkauften Artikeln im Monat ist Professionell günstiger.",
+        "Neue Verkäufer bekommen laut Amazon Anreize, u. a. 10 % Rückerstattung auf die ersten 45.000 € qualifizierter Markenverkäufe (danach 5 % im ersten Jahr bis 900.000 €), 180 € Vine-Guthaben und automatische Teilnahme an FBA New Selection mit kostenloser monatlicher Lagerung für berechtigte neue ASINs. Bedingungen in Seller Central prüfen."
+      ]
     },
     "verifikation": {
       "checklist": [
-        "Termin via Email einplanen (Amazon schickt Link)",
-        "Pass / Personalausweis als PDF + im Video-Call hochheben",
-        "HR-Auszug aktuell (< 90 Tage)",
-        "Adressnachweis (Stromrechnung / Kontoauszug, < 90 Tage)",
-        "Stabile Internet-Verbindung + ruhiger Hintergrund",
-        "Englisch oder Deutsch im Call (deine Wahl)"
+        "Ausweis oder Reisepass im Original bereithalten",
+        "Kontoauszug oder Kreditkartenabrechnung, auf der Name und Anschrift stehen",
+        "Bei GmbH/UG: aktueller Handelsregisterauszug",
+        "Videotermin mit Amazon wahrnehmen, wenn er angeboten wird; Originaldokumente vorzeigen",
+        "Ggf. Postkarte mit Code an die Geschäftsadresse abwarten und Code eingeben",
+        "Alle Angaben exakt wie in den Dokumenten (Schreibweise, Adresse, Rechtsform)"
       ],
-      "warning": "Bei Ablehnung 2x: Account 3 Monate gesperrt. Bereite ALLE Dokumente perfekt vor, keine Hochladen-Fehler.",
-      "description": "Video-Call mit Amazon-Mitarbeiter + Dokumenten-Upload. Dauert 2-6 Wochen. Bereite Pass + HR-Auszug + Adressnachweis (Stromrechnung etc.) vor."
+      "warning": "Abweichungen zwischen Eingaben und Dokumenten sind der häufigste Grund für Verzögerungen. Lade nur unbearbeitete Originale hoch und nutze für Amazon nur ein Verkäuferkonto.",
+      "description": "Amazon prüft Identität, Adresse und Firma, teils per Videotermin. Die Dauer schwankt; plane einige Wochen Puffer ein und starte die Verifizierung früh."
     },
     "brand-registry": {
       "checklist": [
-        "Voraussetzung 1: Marke beim DPMA/EUIPO eingetragen (nicht nur angemeldet, eingetragen)",
-        "Voraussetzung 2: Marken-Registrierungsnummer + Schutzländer parat",
-        "Voraussetzung 3: Bilder der Marke auf Produkt + Verpackung (Foto-Nachweis)",
-        "brandservices.amazon.de → 'Apply for enrollment'",
-        "Schritt 1: Brand-Information eingeben (Name, Logo, Kategorien)",
-        "Schritt 2: Markenregistrierungs-Daten (Land, Nummer, Anmeldedatum)",
-        "Schritt 3: Marken-Verifikations-Code-Prozess: Amazon kontaktiert Marken-Anwalt/Eingetragene-Person",
-        "Marken-Anwalt antwortet mit Verifikations-Code → in Brand Registry einfügen",
-        "Schritt 4: Produktkategorien wählen (für die Marken-Schutz gelten soll)",
-        "Schritt 5: Verteilungsländer wählen (DE, FR, IT, ES, UK, US, etc.)",
-        "Schritt 6: User-Rollen anlegen (Admin / Rights Owner / Registered Agent)",
-        "Bearbeitungszeit: 2-10 Werktage typisch",
-        "Nach Freischaltung: A+ Content + Storefront + Vine sofort verfügbar",
-        "Project Zero beantragen (nach 6 Monaten Brand-Registry-Aktivität + sauberer Track-Record)",
-        "Transparency Programm beantragen (für Premium-Brands mit hohem Plagiat-Risiko)"
+        "Voraussetzung: aktive eingetragene Marke oder anhängige Markenanmeldung (z. B. DPMA oder EUIPO), Wortmarke oder Wort-Bildmarke",
+        "Markenname bzw. Logo dauerhaft auf Produkt oder Verpackung, Fotos davon bereit",
+        "Registrier- oder Anmeldenummer der Marke parat",
+        "Du musst Markeninhaber sein; Vertreter werden später als Nutzer hinzugefügt",
+        "Mit denselben Zugangsdaten wie Seller Central bei Brand Registry anmelden",
+        "Marke, Markenamt, Nummer, Produktkategorien und Länder angeben",
+        "Verifizierungscode an den im Markenregister eingetragenen Kontakt abwarten und eingeben",
+        "Nach Freischaltung: A+ Content, Markenshop, Sponsored Brands, Brand Analytics, Verstöße melden",
+        "Später: Project Zero und Transparency prüfen (eigene Guides)"
       ],
       "externalLinks": [
         {
-          "label": "Amazon Brand Registry Portal",
-          "url": "https://brandservices.amazon.de"
+          "label": "Amazon Brand Registry (offiziell)",
+          "url": "https://sell.amazon.de/brand-registry"
         },
         {
-          "label": "Brand Registry Anwendung",
-          "url": "https://brandservices.amazon.de/brandregistry"
+          "label": "Amazon IP Accelerator",
+          "url": "https://sell.amazon.de/brand-registry/ip-accelerator"
         },
         {
-          "label": "→ Marke-Anmelden Playbook (Voraussetzung)",
-          "url": "/playbook/marke-anmelden"
+          "label": "→ Guide: Amazon Brand Registry",
+          "url": "/guides/amazon-brand-registry"
+        },
+        {
+          "label": "→ Guide: Marke anmelden",
+          "url": "/guides/marke-anmelden"
         }
       ],
-      "warning": "Markenanmeldung ALLEIN reicht NICHT, Marke muss EINGETRAGEN sein. Bearbeitung beim DPMA dauert 6-8 Monate. Plane das ein vor Amazon-Launch.",
+      "warning": "Der Verifizierungscode geht an den Kontakt, der im Markenregister steht. Hat ein Anwalt die Marke angemeldet, geht der Code an ihn. Klär vorher, dass er ihn schnell weiterleitet.",
       "extendedNotes": [
-        "**Brand Registry vs IP Accelerator**: ohne eingetragene Marke kann man via Amazon IP Accelerator (kostenpflichtig, ~1.500 $) verkürztes Verfahren starten, Marke-Anmeldung über Amazon-Partner-Anwälte, parallel Brand Registry. Lohnt bei Zeitdruck.",
-        "**Verifikations-Code-Falle**: Amazon kontaktiert die Adresse der eingetragenen Marken-Person (NICHT deine Seller-Adresse). Bei DPMA-Eintragung muss der eingetragene Vertreter den Code an dich weitergeben. Häufige Verzögerungs-Ursache.",
-        "**A+ Content nach Freischaltung**: 7 Module Standard (Hero + Features + Comparison + etc.). Premium A+ ab Brand-Registry mit 6+ Monaten Aktivität, bis zu 14 Module + Video. Conversion +5-15 %.",
-        "**Storefront-Aufbau**: Mini-Website auf Amazon mit eigener URL (amazon.de/brandX). Multi-Page-Hierarchie. Kostenlos via Brand Registry. Cross-Selling + Brand-Story-Hub."
+        "Amazon akzeptiert laut eigener Seite neben eingetragenen Marken auch anhängige Markenanmeldungen; in einigen Fällen ist die Registrierung mit einer noch ausstehenden Eintragung möglich (sell.amazon.de/brand-registry, Stand 07.12.2026). Du musst also nicht auf die Eintragung warten.",
+        "IP Accelerator vermittelt geprüfte Kanzleien für die Markenanmeldung. Teilnehmer bekommen laut Amazon Markenschutz-Funktionen schneller, auch wenn die Eintragung noch aussteht. Die Kanzleien rechnen selbst ab; Preise vorher schriftlich geben lassen.",
+        "Ein Brand-Registry-Konto gilt weltweit. Du wählst bei der Registrierung eine Markenbehörde und kannst Marken weiterer Länder später hinzufügen.",
+        "A+ Content und Markenshop sind mit Brand Registry kostenlos."
       ],
-      "description": "Pflicht-Step für Brand-Owner: Brand Registry schaltet A+ Content, Storefront, Vine, Project Zero, Transparency frei. Kostenlos, aber Marken-Eintragung Pflicht."
+      "description": "Brand Registry schaltet A+ Content, Markenshop, Sponsored Brands, Brand Analytics und Markenschutz-Tools frei. Das Programm ist kostenlos; eine angemeldete Marke reicht laut Amazon für den Antrag."
     },
     "compliance-pflicht-basics": {
       "checklist": [
-        "EORI-Nummer beim Bundeszollamt beantragen (kostenlos, 1-2 Wochen), Pflicht für China-Import",
-        "EAN/GTIN bei GS1 Germany kaufen (~250 €/Jahr für 10 Codes), pro ASIN eigener EAN",
-        "LUCID-Account bei Stiftung Zentrale Stelle Verpackungsregister anlegen (kostenlos)",
-        "Marken-Registrierung in LUCID + verwendete Verpackungsmaterialien angeben",
-        "Systembeteiligung beim dualen System abschließen (Interseroh / Reclay / Landbell, ab 30 €/Jahr)",
-        "Jährliche Mengen-Meldung in LUCID + bei System (Verpackungsgewichte)",
-        "GPSR-Risk-Assessment pro Produkt erstellen (Risikoanalyse + Hersteller-Adresse + Foto)",
-        "GPSR-Responsible-Person mit EU-Adresse benennen (eigene Adresse bei EU-Seller, sonst Service)",
-        "Non-EU-Seller (UK/US/CN/HK): EU Responsible Person via Service-Provider (eurp.eu, ars-eu.com, Belysse) buchen, 30-80 €/Mon",
-        "Konformitätserklärung (DoC) erstellen + im Listing-Backend hinterlegen",
-        "Bedienungsanleitung in Deutsch + weitere Verkaufs-Sprachen (EU-Vorschrift)"
+        "EORI-Nummer beim Zoll beantragen, bevor die erste Importsendung ankommt",
+        "GTINs (EAN) bei GS1 Germany kaufen, eine je Produktvariante, oder GTIN-Befreiung bei Amazon beantragen",
+        "Im Verpackungsregister LUCID registrieren (kostenlos), Marke angeben",
+        "Systembeteiligung bei einem Systembetreiber abschließen und dieselben Mengen in LUCID melden",
+        "LUCID-Registriernummer in Seller Central hinterlegen",
+        "GPSR: Hersteller bzw. verantwortliche Person in der EU, Kontaktdaten, Produktkennzeichnung und Warnhinweise auf Produkt oder Verpackung",
+        "GPSR: Sicherheitsinformationen und Hersteller-/Verantwortlichen-Angaben im Listing hinterlegen",
+        "Technische Unterlagen und ggf. EU-Konformitätserklärung (z. B. bei CE-Produkten) bereithalten",
+        "Gebrauchsanleitung und Sicherheitsinformationen in der Sprache des Verkaufslands"
       ],
       "externalLinks": [
         {
-          "label": "Bundeszollamt EORI-Antrag",
+          "label": "Zoll: EORI-Nummer",
           "url": "https://www.zoll.de/DE/Fachthemen/Zoelle/EORI-Nummer/eori-nummer_node.html"
         },
         {
-          "label": "GS1 Germany (EAN/GTIN)",
-          "url": "https://www.gs1-germany.de"
+          "label": "GS1 Germany: GTIN kaufen",
+          "url": "https://www.gs1-germany.de/ean-gtin-barcode/ean-kaufen/"
         },
         {
           "label": "LUCID Verpackungsregister",
           "url": "https://lucid.verpackungsregister.org"
         },
         {
-          "label": "Interseroh+ (System-Beteiligung)",
-          "url": "https://interseroh.de"
+          "label": "ZSVR: Verpackungsrecht-Durchführungsgesetz",
+          "url": "https://www.verpackungsregister.org/stiftung-und-behoerde/verpackungsrecht-durchfuehrungsgesetz"
         },
         {
-          "label": "Reclay (System-Alternative)",
-          "url": "https://www.reclay-group.com"
+          "label": "Lizenzero (Anbieterprofil)",
+          "url": "/anbieter/lizenzero"
         },
         {
-          "label": "GPSR Volltext (EU 2023/988)",
+          "label": "Reclay (Anbieterprofil)",
+          "url": "/anbieter/reclay"
+        },
+        {
+          "label": "Der Grüne Punkt (Anbieterprofil)",
+          "url": "/anbieter/der-gruene-punkt"
+        },
+        {
+          "label": "GPSR-Verordnung (EU) 2023/988",
           "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32023R0988"
         },
         {
-          "label": "EU Responsible Person Service",
-          "url": "https://eurp.eu"
+          "label": "→ Ratgeber: GPSR für Händler",
+          "url": "/ratgeber/gpsr-verordnung-haendler"
+        },
+        {
+          "label": "→ Ratgeber: LUCID anmelden",
+          "url": "/ratgeber/lucid-verpackungsregister-anmelden"
+        },
+        {
+          "label": "→ LUCID-Wizard",
+          "url": "/tools/lucid-wizard"
         }
       ],
-      "warning": "GPSR seit 13.12.2024 SCHARF, Amazon prüft + sperrt Listings ohne Responsible Person. EORI vor Erstbestellung beantragen (1-2 Wochen), sonst Container hängt im Hamburg-Hafen mit Storage-Fees.",
+      "warning": "Die GPSR gilt seit dem 13.12.2024, Amazon fragt Hersteller- und Sicherheitsangaben im Listing ab. Seit dem 12.08.2026 gilt in Deutschland das Verpackungsrecht-Durchführungsgesetz (VerpackDG); LUCID-Registrierung und Systembeteiligung bleiben Pflicht. Ohne EORI-Nummer kann der Zoll deine Importsendung nicht abfertigen.",
       "extendedNotes": [
-        "**LUCID-Falle**: Bagatell-Mengen erlauben theoretisch 0 € System-Beteiligung, aber dann KEIN gültiger Compliance-Nachweis. Fast immer trotzdem Pflicht via Mindest-Lizenzgebühr (~30 €/Jahr).",
-        "**EORI-Trick**: VOR der Erstbestellung beantragen. Bei Container-Ankunft ohne EORI: Lagergebühren 30-80 €/Tag im Hamburg-Hafen + Verzögerung 2-4 Wochen.",
-        "**GPSR-Realität für Non-EU-Seller**: kein 'einmal Setup', Service-Vertrag läuft 12 Monate, verlängert sich. Bei Service-Wechsel: alle Listings müssen aktualisiert werden (Pflicht-Adresse ändert sich)."
+        "GTIN-Preise bei GS1 Germany: SmartStarter10 mit 10 GTINs 60 € im Jahr ohne Bereitstellungspreis (für Firmen bis 250.000 € Jahresumsatz), GS1 Complete ab 160 € im Jahr plus ab 250 € einmalig für 1.000 GTINs (Stand 07.12.2026). Billige EANs von Wiederverkäufern passen oft nicht zu deiner Marke und führen bei Amazon zu Problemen.",
+        "Systembeteiligung: Online-Lizenzierer zeigen für Kleinstmengen niedrige Jahresbeträge (Lizenzero-Rechner bei 0 kg: 25 € zzgl. USt, Stand 07.12.2026). Ohne Systembeteiligung gibt es keinen gültigen Nachweis, egal wie klein die Menge ist.",
+        "Verkäufer mit Sitz außerhalb der EU brauchen für die GPSR einen Wirtschaftsakteur in der EU (z. B. einen Bevollmächtigten). Für Verkäufer mit Sitz in Deutschland ist das meist der eigene Betrieb.",
+        "Selbst machen oder abgeben: EORI, LUCID und GS1 schaffst du selbst. Für GPSR-Risikoanalyse und Unterlagen bei technischen Produkten lohnt sich ein Prüflabor oder Compliance-Dienstleister."
       ],
-      "description": "Pflicht-Setup für jeden Amazon-Seller, unabhängig von Produkt-Kategorie. EORI für Import, EAN pro SKU, LUCID für Verpackung, GPSR seit 13.12.2024 für alle Produkte."
+      "description": "Pflicht für jedes Produkt: EORI für den Import, GTIN je Variante, LUCID-Registrierung mit Systembeteiligung nach VerpackDG und GPSR-Angaben seit 13.12.2024."
     },
     "compliance-kategorie-spezifisch": {
       "checklist": [
@@ -2091,66 +2214,54 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "WEEE/EAR (stiftung-ear.de)",
+          "label": "stiftung ear (WEEE und Batterien)",
           "url": "https://www.stiftung-ear.de"
-        },
-        {
-          "label": "BattDG (Infos UBA)",
-          "url": "https://www.umweltbundesamt.de/themen/abfall-ressourcen/produktverantwortung-in-der-abfallwirtschaft/batterien"
         },
         {
           "label": "CPNP-Portal",
           "url": "https://webgate.ec.europa.eu/cpnp/"
         },
         {
-          "label": "TÜV Süd (Spielzeug-Tests)",
-          "url": "https://www.tuvsud.com"
-        },
-        {
-          "label": "TÜV Rheinland",
-          "url": "https://www.tuv.com"
-        },
-        {
-          "label": "BVL (Lebensmittel/NEM)",
+          "label": "BVL (Nahrungsergänzungsmittel)",
           "url": "https://www.bvl.bund.de"
+        },
+        {
+          "label": "→ Guide: WEEE-Registrierung",
+          "url": "/guides/weee-registrierung"
+        },
+        {
+          "label": "→ WEEE-Check",
+          "url": "/tools/weee-check"
+        },
+        {
+          "label": "→ CE/RoHS-Check",
+          "url": "/tools/ce-rohs"
+        },
+        {
+          "label": "→ Prüflabore vergleichen",
+          "url": "/tools/labor-vergleich"
         }
       ],
-      "warning": "WEEE / BattDG / CPNP Verstöße = Bußgeld bis 100k € + Listing-Sperre. Bei Non-EU-Seller: lokaler Bevollmächtigter Pflicht zusätzlich.",
+      "warning": "Fehlende Registrierungen bei Elektro, Batterien oder Kosmetik führen zu Vertriebsverboten, Bußgeldern und gesperrten Angeboten. Händler mit Sitz außerhalb Deutschlands brauchen für ElektroG und Batterierecht einen Bevollmächtigten.",
       "extendedNotes": [
-        "**WEEE-Trick**: bei Wiederverkauf (Rebranding existierender Produkte) kann man als 'Bevollmächtigter' für Hersteller-WEEE auftreten statt eigene Marke-Registrierung.",
-        "**CPNP-Realität**: Sicherheitsbewertung dauert 2-4 Wochen pro Produkt. Bei 10 SKUs = 2-3 Monate Vorlauf + 2-8k € Kosten. JETZT starten, nicht erst nach Listing-Sperre.",
-        "**Spielzeug-Tests**: TÜV/SGS-Labore 500-3.000 € pro Produkt-Variante. Bei Bundle-Produkten alle Komponenten testen. Vorlauf 4-8 Wochen.",
-        "**Lebensmittel-Komplexität**: nicht DIY-fähig. Steuerberater + Lebensmittel-Rechtsanwalt vor Markteintritt konsultieren (1.500-5.000 € einmalig)."
+        "WEEE (ElektroG): Registrierung bei der stiftung ear je Marke und Geräteart, vor dem ersten Verkauf. Details im WEEE-Guide.",
+        "Kosmetik: Vor dem Verkauf braucht es eine verantwortliche Person in der EU, einen Sicherheitsbericht durch eine qualifizierte Person, eine Produktinformationsdatei (PIF) und die Notifizierung im CPNP. Plane dafür Vorlauf ein.",
+        "Spielzeug: Tests nach EN 71 bei einem akkreditierten Labor und CE-Kennzeichnung. Bei Sets alle Teile prüfen lassen.",
+        "Lebensmittel und Nahrungsergänzung: Anzeige bei der zuständigen Behörde (Nahrungsergänzung beim BVL), Kennzeichnung nach LMIV, nur zugelassene gesundheitsbezogene Angaben. Lass dich vor dem Start fachlich beraten."
       ],
       "description": "Zusätzliche Compliance je nach Produkt-Kategorie. Nur relevant wenn du eine dieser Kategorien verkaufst, nicht alle gleichzeitig nötig."
     },
     "produkt": {
       "checklist": [
-        "Hauptbild: reines Weiß #FFFFFF, Produkt füllt 85 % des Frames, mind. 2.000 × 2.000 px (Zoom-Fähig)",
-        "Bild 2: Anwendung in Alltagssituation (Lifestyle, Hand-im-Bild)",
-        "Bild 3: Detail-/Material-Closeup mit Beschriftungen",
-        "Bild 4: Maße + Vergleichsobjekt (Hand, Münze, Smartphone)",
-        "Bild 5: Verpackung + 'What's in the box' Setup-Shot",
-        "Bild 6: USPs als Infografik (3-5 Key-Benefits visuell)",
-        "Bild 7: Brand-Story / Vergleich zu Konkurrent (rechtlich vorsichtig, keine Marken-Nennung)",
-        "Optional Video: 30-60s Lifestyle + Demo, Mobil-First-Format (1:1 oder 9:16)",
-        "Titel-Formel: [Marke] [Produktname] - [USP1] [USP2] [Größe/Variante] (180-200 Zeichen, alle wichtigen Keywords vorne)",
-        "Bullet 1: HAUPT-USP / Pain-Point-Solution",
-        "Bullet 2: Material/Qualität/Premium-Aspekt",
-        "Bullet 3: Anwendungs-Vielfalt / Multi-Use",
-        "Bullet 4: Sicherheit / Garantie / Support",
-        "Bullet 5: Garantie + Brand-Vertrauen + CTA",
-        "Backend Keywords: 250 Bytes (Suchbegriffe-Feld), KEINE Wiederholung von Titel-Wörtern, nur ergänzende Keywords",
-        "A+ Content Module 1: Hero-Image + Markentitel + Tagline (Branding)",
-        "A+ Content Module 2: 4-Image-Grid mit USPs (Visuell + Text)",
-        "A+ Content Module 3: Comparison-Table eigene Produktlinie (Cross-Selling!)",
-        "A+ Content Module 4: Lifestyle-Bilder + Storytelling-Text",
-        "A+ Content Module 5: Specs-Tabelle / How-to-Use",
-        "A+ Content Module 6: Trust-Badges (Testlabor, Zertifikate, Garantie)",
-        "A+ Content Module 7: FAQ + Brand-Story + Brand-Logo-Footer",
-        "Hersteller-Angabe Pflicht: '[Marke] - [Adresse]' (im Listing-Backend + auf Verpackung)",
-        "Compliance-Hinweise (Warnungen, CE-Zeichen, GPSR-Responsible-Person) wenn relevant",
-        "FBA SKUs erstellen + Barcodes (FNSKU für Stickering oder GTIN für Stickerless)"
+        "Hauptbild: reinweißer Hintergrund, Produkt füllt den Großteil des Bildes, mind. 1.000 px an der längsten Seite für die Zoomfunktion",
+        "Weitere Bilder: Anwendung, Details, Maße mit Vergleich, Lieferumfang, Vorteile als Grafik",
+        "Optional ein kurzes Video",
+        "Titel: Marke, Produkt, wichtigste Merkmale, Größe/Variante; Kategorie-Vorgaben zur Länge beachten",
+        "Fünf Bullet Points: je ein Nutzen mit Beleg (Material, Maße, Anwendung, Lieferumfang, Garantie)",
+        "Suchbegriffe-Feld: nur ergänzende Begriffe, keine Wiederholung aus dem Titel, keine fremden Markennamen",
+        "A+ Content (mit Brand Registry): Markenstory, Vorteile, Vergleichstabelle deiner Produkte, Anwendung",
+        "Hersteller- und GPSR-Angaben, Warnhinweise und Konformitätsangaben im Listing",
+        "FBA-Etikettierung wählen: Amazon-Barcode (FNSKU) oder Hersteller-Barcode, wenn berechtigt"
       ],
       "externalLinks": [
         {
@@ -2166,10 +2277,6 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://copymonkey.ai"
         },
         {
-          "label": "BeatSteller (DACH AI-Listings)",
-          "url": "https://www.beatsteller.com"
-        },
-        {
           "label": "Claid.ai (AI-Bild-Enhancement)",
           "url": "https://claid.ai"
         },
@@ -2182,16 +2289,8 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://pebblely.com"
         },
         {
-          "label": "Pickfu (A/B-Test Bilder)",
-          "url": "https://www.pickfu.com"
-        },
-        {
           "label": "ProductPhotographer.de (DACH-Studio)",
           "url": "https://www.productphotographer.de"
-        },
-        {
-          "label": "LovePics (Lifestyle-Fotos DACH)",
-          "url": "https://www.lovepics.de"
         },
         {
           "label": "Fiverr (Listing-Texter)",
@@ -2211,46 +2310,42 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "Hauptbild-Test mit Pickfu: 50 $ für 50 Tester-Votes vs. Top-3-Konkurrenten, VOR Launch absolute Pflicht.",
-        "A+ Content nutzt 'Premium A+ Content' (gratis seit 2023 für Brand Registry), Module bis zu 14 statt 7, höhere Bildqualität, Video-Module.",
-        "Mobile-First: 70-80 % der Amazon-Käufer auf Mobilgerät. JEDES Bild auf 600 × 600 px Vorschau testen (Lesbarkeit).",
-        "Backend-Keywords-Tipp: Synonyme + Schreibvarianten + englische Begriffe (für Touristen-Suchen). Konkurrent-Markennamen NICHT nutzen (Verstoß).",
-        "Listing-Score in Helium10 / Datadive: 'Health Score' > 80 % anstreben, Hinweise auf fehlende Felder.",
-        "Listing nach 30 Tagen: Reviews + Sales-Data analysieren → Bullets optimieren basierend auf Customer-Q&A + häufigen Reviews.",
-        "**AI-Listing-Tools 2026**: Helium10 Listing Builder + CopyMonkey + BeatSteller (DACH) generieren Bullets/Title aus Keyword-Liste. Output IMMER manuell editieren, AI-Listings ohne Polish konvertieren 30-50% schlechter.",
-        "**AI-Bild-Tools**: Claid.ai (Background-Replace + Upscaling), Photoroom (Hintergrund + Lifestyle-Compositing), Pebblely (Produkt-in-Szene-AI). Sweet-Spot für Bild 2-7, Hauptbild bleibt Profi-Foto.",
-        "**Profi-Photography DACH**: ProductPhotographer.de (München, 50-150 €/Bild), LovePics (Berlin, Lifestyle-Spezialist), Studio-DACH-Marketplace via Fotograf.de, Hauptbild + 3 Hero-Bilder beim Profi, Rest mit AI/DIY.",
-        "**Listing-Texter-Senior**: Upwork (DACH-Specialists 200-800 €/Listing) > Fiverr (50-200 €) bei Premium-Brands. Native German + Amazon-SEO-Erfahrung sind Pflicht-Filter."
+        "Die meisten Käufer sehen dein Listing auf dem Handy. Prüf jedes Bild in der kleinen Vorschau: Ist der Text noch lesbar?",
+        "Suchbegriffe-Feld: Synonyme, Schreibvarianten, Anwendungsfälle. Fremde Markennamen sind dort nicht erlaubt.",
+        "Nach den ersten Wochen: Fragen und Bewertungen der Käufer lesen und Bullets und Bilder danach anpassen.",
+        "KI-Tools für Texte und Bildbearbeitung sparen Zeit, das Ergebnis muss aber geprüft werden: Werbeaussagen brauchen Belege, Bildbearbeitung darf das Produkt nicht besser zeigen, als es ist.",
+        "Selbst machen oder abgeben: Produktfotografen und Listing-Texter findest du lokal oder auf Plattformen wie Fiverr und Upwork. Vor dem Auftrag festlegen: Anzahl Bilder, Formate, Nutzungsrechte, Korrekturschleifen, Festpreis."
       ],
-      "description": "Listing besteht aus: Hauptbild + 6 Sekundär-Bilder + Titel + 5 Bullets + Description + A+ Content (7 Module) + Backend-Keywords. Conversion-Rate >15 % (Mobil) ist Ziel, alles drunter = PPC-Geld verbrennen."
+      "description": "Listing aus Hauptbild, weiteren Bildern, Titel, fünf Bullet Points, Beschreibung bzw. A+ Content und Suchbegriffen. Dazu die Pflichtangaben zu Hersteller und Sicherheit."
     },
     "fba-shipment": {
       "checklist": [
-        "Shipping Plan: Produkte + Mengen auswählen",
-        "Lager-Standort wird von Amazon bestimmt (DE: meist Werne, Bad Hersfeld, Brieselang, Pforzheim)",
-        "FNSKU-Labels drucken + auf jedes Produkt kleben (oder 2D-Barcode falls Stickerless aktiv)",
-        "Karton-Labels drucken (1 Label pro Karton)",
-        "Karton-Maße & Gewichte korrekt angeben (Differenzen → Gebühr)",
-        "Versand-Plan einreichen (Amazon Partnered Carrier oder selbst per DHL)",
-        "Tracking-Nummer in Shipping Plan eintragen"
+        "In Seller Central \"Versand an Amazon\" starten: Produkte und Mengen wählen",
+        "Verpackungsvorgaben je Produkt prüfen (Polybeutel, Luftpolster, Etikett)",
+        "Produktetiketten drucken und aufkleben, oder Hersteller-Barcode nutzen, wenn berechtigt",
+        "Kartoninhalt, Maße und Gewichte korrekt angeben",
+        "Kartonetiketten drucken, eines je Karton",
+        "Versand über das Amazon-Partnerspediteur-Programm oder eigenen Spediteur buchen",
+        "Sendungsnummer eintragen und Eingang im Lager verfolgen",
+        "Nach dem Einlagern: empfangene gegen versendete Menge abgleichen und Differenzen per Fall klären"
       ],
-      "warning": "Falsch beschriftete Produkte = Stickering-Service durch Amazon (~20 Cent / Einheit) ODER Komplett-Rückversand auf deine Kosten.",
-      "description": "Shipping Plan in Seller Central → Labels drucken → Karton packen → Versand zu Amazon-Lager."
+      "warning": "Falsch etikettierte oder schlecht verpackte Ware kann Amazon gegen Gebühr nachbearbeiten oder zurückweisen. Prüf die Vorgaben vor dem Versand und gib dem Lieferanten die Anforderungen schriftlich.",
+      "description": "Shipping Plan in Seller Central → Labels drucken → Karton packen → Versand zu Amazon-Lager.",
+      "extendedNotes": [
+        "Neue Verkäufer bekommen laut Amazon 90 € Guthaben für Versandgebühren bei Nutzung des Amazon-Partnerspediteur-Programms (sell.amazon.de/preisgestaltung, Stand 07.12.2026).",
+        "Selbst machen oder abgeben: Prep-Dienstleister in Deutschland nehmen Ware aus China an, prüfen, etikettieren und schicken sie zu Amazon. Lohnt sich, wenn die Ware nicht schon beim Lieferanten fertig für Amazon vorbereitet wird."
+      ]
     },
     "ppc": {
       "checklist": [
-        "PHASE 1 Tag 0-7 (Indexierung): Auto-Kampagne 20 €/Tag (Amazon entdeckt Keywords) + Manual Broad 20 €/Tag (10-20 Top-Keywords aus Helium10)",
-        "PHASE 1 Tag 0-7: Niedriges Gebot starten (CPC 0,30-0,50 €), tägliche Bid-Adjustment um +20 % bis Impressions kommen",
-        "PHASE 2 Tag 8-30 (Aggressive): Manual Exact für Top-5-Keywords mit hohem Bid (2-3x Auto-CPC), Ranking-Push",
-        "PHASE 2 Tag 8-30: Sponsored Brands für Brand-Defense (eigener Markenname-Suche) + Headline-Search (15-25 €/Tag)",
-        "PHASE 2 Tag 8-30: ACoS-Ziel 60-100 % (Marge wird verbrannt für Reviews + BSR-Aufstieg), Investition, nicht Profit",
-        "PHASE 3 Tag 31-60 (Optimierung): Negative Keywords aus Search-Term-Report ziehen (Spending ohne Sale = Negative)",
-        "PHASE 3 Tag 31-60: Keyword-Bidding nach Conversion-Rate optimieren, Top-Performer pushen, schlechte pausieren",
-        "PHASE 3 Tag 31-60: Sponsored Display Retargeting starten (View-Remarketing), typisch profitabelster Kampagnen-Typ",
-        "PHASE 4 Tag 61-90 (Skalierung): Day-Parting (Werbung nur in Conversion-Stunden), Placement-Multiplier (Top-of-Search +50-100 %)",
-        "PHASE 4 Tag 61-90: TACoS < 15 % erreichen (Werbe-Ausgabe / Total Sales, inkl. organischer Sales)",
-        "Wöchentlich: Search-Term-Report auswerten, Negative Keywords pflegen, Bids anpassen",
-        "Monatlich: ASIN-Targeting prüfen (Sponsored Display auf Konkurrent-Listings)"
+        "Start: automatische Sponsored-Products-Kampagne, um Suchbegriffe zu finden",
+        "Parallel manuelle Kampagne mit den wichtigsten Suchbegriffen aus der Recherche",
+        "Nach 1-2 Wochen: Suchbegriff-Bericht auswerten, gute Begriffe in exakte Kampagnen übernehmen",
+        "Begriffe mit Klicks ohne Kauf als negative Keywords ausschließen",
+        "Eigenen Markennamen mit Sponsored Brands schützen",
+        "Sponsored Display für Retargeting und Produkt-Targeting testen",
+        "Ziel festlegen: Wie viel Werbekosten pro Verkauf trägt deine Marge (Break-even-ACoS)?",
+        "Wöchentlich Gebote, Budgets und Suchbegriffe prüfen"
       ],
       "externalLinks": [
         {
@@ -2270,20 +2365,8 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://sponsoredprofit.com"
         },
         {
-          "label": "M19 (AI-PPC, Enterprise)",
-          "url": "https://m19.com"
-        },
-        {
           "label": "Pacvue (Enterprise-PPC + DSP)",
           "url": "https://www.pacvue.com"
-        },
-        {
-          "label": "Trellis (AI-PPC + Pricing)",
-          "url": "https://gotrellis.com"
-        },
-        {
-          "label": "Quartile (AI-PPC)",
-          "url": "https://www.quartile.com"
         },
         {
           "label": "Jungle Scout",
@@ -2294,42 +2377,31 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://sellerboard.com"
         }
       ],
-      "warning": "PPC ohne CR-Optimierung (siehe Listing-Step) verbrennt Geld. Erst Listing > 12 % CR machen, DANN PPC skalieren, sonst Skalierung von negativem Profit.",
+      "warning": "Werbung auf ein schwaches Listing kostet viel und bringt wenig. Erst Bilder, Titel und Preis prüfen, dann das Budget erhöhen.",
       "extendedNotes": [
-        "Launch-Realität: erste 30 Tage SUBVENTIONIEREN den Launch, typisch 50-70 % der Marge wird in PPC + Vine + Promotion gepumpt für BSR-Aufstieg.",
-        "BSR-Rank-Math: Top-1.000 BSR braucht 5-15 Sales/Tag (kategorienabhängig). Top-100 BSR: 30-100 Sales/Tag.",
-        "ACoS vs. TACoS: ACoS = Werbung / Werbe-Sales. TACoS = Werbung / Total-Sales. TACoS sinkt mit organischem Anteil, KPI für Skalierung.",
-        "Bid-Strategie 'Dynamic Bids, Down Only' im Launch (Amazon senkt Gebot wenn Conversion unwahrscheinlich) → 'Dynamic Bids, Up & Down' nach 30 Tagen (mehr Skalierung).",
-        "Tools-Vergleich: Helium10 Adtomic ($249/Mon, All-in-One-Plattform-User), Perpetua (Mid-Enterprise), Ad Badger (Mid-Market, regelbasiert), Sponsored Profit (DACH-Tool mit DE-Marketplace-Fokus), M19 (AI-fokussiert, premium), Pacvue (Enterprise + DSP-Integration), Trellis (AI-PPC + Dynamic-Pricing-Combo), Quartile (AI-PPC für Mid-Market). Sellerboard (19 €/Mon) parallel als Profit-Tracker.",
-        "Kritischer KPI: 'Profit per Click', nicht ACoS allein. ACoS 80 % bei VK 50 € + 30 € Marge = 26 € Profit/Click. ACoS 20 % bei VK 15 € + 5 € Marge = 4 € Profit/Click. ACoS-Ziel hängt vom AOV ab."
+        "ACoS = Werbekosten ÷ Werbeumsatz. TACoS = Werbekosten ÷ Gesamtumsatz. Der Break-even-ACoS entspricht deiner Marge vor Werbung; darunter verdienst du mit Werbeverkäufen Geld.",
+        "In der Startphase nehmen viele Verkäufer bewusst einen höheren ACoS in Kauf, um Verkäufe und Bewertungen aufzubauen. Leg vorher fest, wie lange und bis zu welchem Betrag.",
+        "Neue Verkäufer erhalten laut Amazon bis zu 850 € Guthaben für Sponsored Products (sell.amazon.de/preisgestaltung, Stand 07.12.2026).",
+        "Tools für Gebotssteuerung (z. B. Helium 10 Adtomic, Perpetua, Ad Badger, Pacvue) lohnen sich erst bei mehreren Kampagnen. Preise auf der Seite des Anbieters prüfen; viele rechnen nach Werbebudget ab."
       ],
-      "description": "Strategie nach Tagen: 0-7 = Indexierung, 8-30 = Aggressive Ausgabe für BSR + Reviews, 31-60 = ACoS-Optimierung, 61-90 = Skalierung profitabler Keywords. Ziel: TACoS (Total ACoS) < 15 % nach 90 Tagen."
+      "description": "Sponsored Products zum Start, dann Suchbegriffe auswerten, gute Begriffe gezielt bewerben und schlechte ausschließen. Maßstab ist dein Break-even-ACoS."
     },
     "launch-strategy": {
       "checklist": [
-        "**Pre-Launch (4-8 Wochen vor Listing-Live)**: Email-Liste über Brand-Website / Insert-Cards / Social-Media aufbauen. Ziel: 500-2.000 warme Leads für Day-1-Push",
-        "**Pre-Launch-Audience-Build**: ManyChat-Bot auf Insta/Facebook für DM-basiertes Lead-Capture, Beehiiv/ConvertKit für Email-Liste, Brand-Discord/Telegram-Channel",
-        "**Day-1-Launch-Push**: Email-Blast an Warm-Leads + Off-Amazon-Traffic via Amazon-Attribution-Links (10 % Brand-Referral-Bonus + BSR-Boost)",
-        "**Honeymoon-Period (Tag 0-30)**: Amazon boosted neue Listings organisch, aggressive PPC + Vine + Promotions in dieser Phase = 3-6 Monate Vorsprung",
-        "**Coupon-Stack (kontinuierlich)**: 5 % / 7 % / 10 % parallel auf verschiedenen ASINs, Click-Rate-Boost durch grünes Coupon-Badge im Listing (selbst ohne Conversion-Coupon-Use)",
-        "**Lightning Deal** (150 $ Gebühr, 4-12h Promotion): qualifiziert sich nach 5+ Reviews + 3,5 Sterne. Sweet-Spot Tag 30-60 für BSR-Push-Phase 2",
-        "**7-Day Deal** (500 $ Gebühr, 7 Tage): Premium-Promotion-Slot. Lohnt bei Q4 / Prime Day / Black Friday + bei geplanter Launch-Skalierung",
-        "**Prime Exclusive Discount**: Mindest 10 % Rabatt für Prime-Member, Standard-Conversion-Boost ohne Gebühr (nur Marge-Verlust)",
-        "**Subscribe & Save aktivieren** (für Verbrauchsgüter): 5-15 % Discount für Auto-Reorder. Repeat-Customer-Rate steigt 30-50 %, LTV explodiert",
-        "**Brand-Posts** (kostenlos via Brand Registry): Lifestyle-Posts mit eigenen Produkt-Tags, organische Reach in Amazon-Brand-Feed",
-        "**Brand-Story** auf Listing (kostenlos via Brand Registry): persönliche Founder-Story + Werte → Conversion +5-10 % bei mid-AOV-Produkten",
-        "**Bundle-Strategie**: Multipack-Variante als zusätzliche ASIN, höherer AOV + besserer Margen-Hebel + weniger PPC-Konkurrenz",
-        "**Q4-Launch-Strategy** (Sept-Nov-Launches profitieren von Holiday-Volumen): Inventar 2-3x normal stocken, Coupon-Aggression bei Black Friday/Cyber Monday",
-        "**Launch-Konkurrenz-Angriff**: Sponsored Display auf Top-3-Konkurrent-ASINs (Targeting-Strategie), Buy-Box-Konkurrenz direkt in deren Listing"
+        "Vor dem Start: eigene Kanäle aufbauen (Website, E-Mail-Liste, Social Media), damit du zum Launch Besucher schicken kannst",
+        "Externen Traffic mit Amazon Attribution messen",
+        "Coupons oder Rabatte für die ersten Wochen einplanen und in die Marge rechnen",
+        "Deals (Blitzangebote, Top-Angebote) prüfen; Gebühren und Voraussetzungen zeigt Seller Central je Aktion",
+        "Prime-exklusive Rabatte prüfen",
+        "Spar-Abo (Subscribe & Save) für Verbrauchsprodukte aktivieren",
+        "Brand Story und A+ Content nutzen (mit Brand Registry)",
+        "Bundles oder Mehrfachpackungen als eigene ASIN prüfen",
+        "Saisonalität einplanen: Bestand vor Spitzenzeiten rechtzeitig einlagern"
       ],
       "externalLinks": [
         {
           "label": "Amazon Promotions (Seller Central)",
           "url": "https://sellercentral.amazon.de/promotions"
-        },
-        {
-          "label": "Lightning Deals + 7-Day Deals",
-          "url": "https://sellercentral.amazon.de/deals/dealsdashboard"
         },
         {
           "label": "Subscribe & Save Programm",
@@ -2348,27 +2420,23 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://manychat.com"
         }
       ],
-      "warning": "Honeymoon-Period verpasst = 6-12 Monate länger PPC-Geld verbrennen für gleiche BSR-Position. Pre-Launch + Day-1-Push + Promotion-Stack sind nicht 'nice-to-have' sondern Skalierungs-Pflicht.",
+      "warning": "Rabatte und Deals kosten Marge. Rechne vor jeder Aktion aus, was ein zusätzlicher Verkauf nach Rabatt, Gebühren und Werbung noch bringt.",
       "extendedNotes": [
-        "**Honeymoon-Math**: Amazon gibt neuen ASINs typisch 30 Tage extra organisches Ranking-Boost. 50 Sales in den ersten 30 Tagen = BSR Top 5.000 (Mittelklasse-Kategorie), Top 1.000 mit aggressivem Push. Diese Position hält oft 6-12 Monate ohne nochmal so viel PPC zu brauchen.",
-        "**Pre-Launch-ROI**: 500 warme Email-Leads × 30 % Day-1-Conversion = 150 Sales am Launch-Day = sofort Top-1.000-BSR. Spart 2.000-5.000 € PPC-Budget.",
-        "**Subscribe & Save Sweet-Spot**: Verbrauchsgüter mit 30-90-Tage-Verbrauch (Supplements, Hygiene, Kaffee, Pet-Food). Bei Lifestyle-Produkten wenig sinnvoll.",
-        "**Coupon-Strategie-Erkenntnis 2026**: 5 %-Coupon hat fast gleichen Click-Boost wie 15 %, aber bessere Marge. Coupon ist Visual-Cue, nicht primär Discount-Mechanism.",
-        "**Brand-Referral-Bonus**: 10 % Bonus auf Sales aus Off-Amazon-Traffic via Amazon Attribution. Beantragen sobald Brand-Registry aktiv. Direkter Cashflow-Hebel bei TikTok/Insta-Ads.",
-        "**Vine-Timing**: Tag 0 nach Inventory-Eingang Vine-Anmeldung. 30 Tage später kommen Reviews. Perfekt timing für Honeymoon-Phase 2."
+        "Viele Verkäufer beobachten, dass neue Listings in den ersten Wochen besonders auf Verkaufsgeschwindigkeit reagieren. Amazon veröffentlicht dazu keine Regeln; plane den Start trotzdem so, dass Bestand, Werbung und Bewertungen gleichzeitig bereit sind.",
+        "Spar-Abo lohnt sich bei Produkten, die regelmäßig nachgekauft werden (z. B. Pflege, Tierbedarf, Verbrauchsmaterial).",
+        "Bonus für Markenverkäufe: Amazon schreibt Gutschriften für Verkäufe gut, die über Marketing außerhalb von Amazon entstehen (mit Brand Registry und Amazon Attribution). Höhe und Bedingungen in Seller Central prüfen.",
+        "Neue Marken erhalten laut Amazon 10 % Rückerstattung auf die ersten 45.000 € qualifizierter Markenverkäufe, danach 5 % im ersten Jahr bis 900.000 € (Stand 07.12.2026)."
       ],
-      "description": "Amazon gibt neuen Listings einen 'Honeymoon-Period'-Boost in den ersten 30 Tagen, wer das richtig nutzt, etabliert BSR-Position für 6-12 Monate. Promotion-Stack (Coupons, Deals, Subscribe & Save) maximiert Velocity in dieser Phase."
+      "description": "Für den Start brauchst du gleichzeitig Bestand, ein fertiges Listing, Werbung und erste Bewertungen. Aktionen wie Coupons und Deals kosten Marge und sollten vorher durchgerechnet sein."
     },
     "vine-reviews": {
       "checklist": [
-        "Vine-Voraussetzung: Brand Registry + min. 30 Stk Inventory + 0 vorhandene Reviews",
-        "Erstmal 10 Vine-Einheiten anbieten, wenn Bewertung > 4,3 Sterne, später 20-30 nachlegen",
-        "Vine-Anmeldung: Seller Central → Brand Registry → Vine Voice Program",
-        "Amazon Email-Flow aktivieren (Request a Review), manuell pro Bestellung ODER automatisch via Tool",
-        "FeedbackWhiz/Aura: automatischer Email nach Lieferung + Erinnerungs-Email nach 7 Tagen",
-        "Email-Inhalt: NUR neutral fragen ('Wie ist deine Erfahrung?'), KEINE Anreize ('5-Sterne für Geschenk' = Account-Sperrung)",
-        "Bei negativem Review: Customer-Service-Outreach (Lösung anbieten) → oft Update zu 5-Sterne",
-        "Review-Velocity: Ziel 5-10 organische Reviews/Mon nach Vine-Phase"
+        "Vine-Voraussetzungen in Seller Central prüfen (u. a. Brand Registry, FBA-Bestand, wenige vorhandene Bewertungen)",
+        "Anzahl der Vine-Einheiten festlegen und Gebühr in Seller Central prüfen",
+        "Vine-Guthaben für neue Marken nutzen, falls verfügbar",
+        "Funktion \"Bewertung anfordern\" in Seller Central nutzen oder eine Amazon-konforme Automatisierung",
+        "Nur neutral um Feedback bitten, keine Gegenleistung, keine Bitte um gute Bewertungen",
+        "Negative Bewertungen auswerten und Produkt oder Listing verbessern"
       ],
       "externalLinks": [
         {
@@ -2382,10 +2450,6 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "Aura (Email-Automation)",
           "url": "https://www.goaura.com"
-        },
-        {
-          "label": "FeedbackFive (Feedback-Solicitation)",
-          "url": "https://www.feedbackfive.com"
         },
         {
           "label": "ManageByStats (All-in-One inkl. Email)",
@@ -2404,50 +2468,30 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.zonguru.com"
         }
       ],
-      "warning": "Amazon-Reviewing-Policy ist STRENG. Auch unschuldige 'request feedback' Tools können bei Verstoß Account sperren. Lieber langsamer + sauber wachsen als schnell + risikoreich.",
+      "warning": "Amazon geht hart gegen manipulierte Bewertungen vor. Jede Verknüpfung von Rabatt, Geschenk oder Rückerstattung mit einer Bewertung kann zur Kontosperre führen.",
       "extendedNotes": [
-        "Vine-Reviewer dürfen alles bewerten, auch negativ. Ihre Reviews sind 'verified' + sehr glaubwürdig (oft mit Foto/Video).",
-        "Statistik: Vine-Reviews durchschnittlich 0,3-0,5 Sterne unter normalen organischen Reviews (kritischere Reviewer). Plane das ein.",
-        "Praxis-Alternative: 'Inserts' in Verpackung mit QR-Code zu Brand-Email-List + nach Email-Sammlung zu Review-Anfrage. Rechtlich sauber wenn KEINE Bewertung im Tausch versprochen wird.",
-        "Verbotene Praktiken (Suspension-Risiko): Bezahlte Reviews, Family/Friends-Reviews, Buy-Off-Service, Anreize für 5-Sterne, Fake-Reviewers.",
-        "Pro-Tipp: bei 30+ Reviews + 4,2+ Sterne kann man PPC-Skalierung starten ohne Geld zu verbrennen. Davor: Vine + organische Reviews aufbauen.",
-        "**Vine-Alternativen, TOS-Warnung**: Vipon, Get Reviewed, Tomoson, Snagshout bieten 'Discount-in-Exchange-für-Review'. Amazon-TOS-Risiko: jegliche Verknüpfung Discount↔Review = Suspension. Nur nutzen wenn Discount KEINE Review-Bedingung hat (rein Audience-Building).",
-        "**Customer-Service-Stack**: ManageByStats (All-in-One, 30-200 €/Mon), eDesk (Multi-Channel, 60-300 €/Mon), Replyco (Marketplace-fokussiert, 30-200 €/Mon), ZonGuru (Amazon-only Suite). Reduziert Customer-Response-Time → Account-Health-KPI.",
-        "**Insert-Cards-Strategie** (TOS-konform): Mini-Karte in Verpackung mit QR-Code → Brand-Email-Liste. KEINE 'Bewerten gegen Geschenk'-Klausel, NUR 'Sign-up für Updates / Garantie-Verlängerung'. Email-Liste später für Reviews fragen (neutral, ohne Anreiz).",
-        "**Brand-Insert-Idee**: Setup-Manual + FAQ-Karte + 'Reach out before bad review' Direkt-Kontakt-Email. Reduziert negative Reviews um 30-50 %, da Customers erst Support kontaktieren statt 1-Sterne-Review zu hinterlassen."
+        "Vine-Tester bewerten frei, auch negativ. Die Bewertungen sind als Vine gekennzeichnet.",
+        "Neue Marken erhalten laut Amazon 180 € Guthaben für Vine (sell.amazon.de/preisgestaltung, Stand 07.12.2026). Die aktuelle Vine-Gebühr siehst du bei der Anmeldung in Seller Central.",
+        "Verboten (Sperrgrund): bezahlte Bewertungen, Bewertungen von Familie, Freunden oder Mitarbeitern, Rabatte oder Geschenke gegen Bewertung, Bitte nur an zufriedene Kunden.",
+        "Beilagen in der Verpackung dürfen auf Kundenservice und Anleitung hinweisen, aber nicht zu einer (positiven) Bewertung auffordern oder dafür etwas versprechen."
       ],
-      "description": "Amazon Vine: bis zu 30 Produkte gratis an Vine-Reviewer (echte Käufer mit hoher Review-Qualität). 200 € Gebühr/Produkt. Pflicht für gute Conversion (4+ Sterne, 30+ Reviews vor Launch-PPC-Skalierung)."
+      "description": "Amazon Vine liefert erste Bewertungen von ausgewählten Testern. Die Gebühr zeigt Seller Central; neue Marken bekommen laut Amazon 180 € Vine-Guthaben."
     },
     "amazon-power-tooling": {
       "checklist": [
-        "Keepa Pro (19 €/Mon): API-Zugriff für Helium10/JS-Integration + Tracking + Drop-Alerts. Foundation-Tool für ernsthafte Skalierung",
-        "Reimbursement-Tools (GETIDA / Refully / Helium10 Refund Genie): Amazon schuldet dir typisch Geld für: verlorenen Inventar (Lost), beschädigt im Lager (Damaged), Customer-Returns nicht zurückgegeben (Customer Returns Not Refunded), FBA-Fee-Überberechnung. 1-3 % vom Revenue typisch wiedererhältlich, meist 25 % Provision auf Recovery",
-        "Inventory-Forecasting (SoStocked, Restock.Pro, Helium10 IM, InventoryLab): vermeidet Stockouts (= BSR-Crash + organischer Rank-Verlust 2-3 Monate Recovery) + Über-Lagerung (= Long-Term-Storage-Fees ab 365 Tage). Pflicht ab 5+ aktiven SKUs",
-        "FBA-Tax-Automation (hellotax / Taxdoo / Avalara): bei Pan-EU-FBA Pflicht, automatisierte USt-Registrierung in 7 EU-Ländern + Quartals-Meldungen + Intrastat. Eigene Verwaltung praktisch unmöglich, Steuerberater wäre 500-2k €/Mon",
-        "Brand Analytics nativ (Seller Central, kostenlos für Brand-Registered): Search-Query-Performance, Demographics, Repeat-Buy-Behavior, Top-Search-Terms, wertvollste Daten gratis, oft komplett ignoriert",
-        "Search-Query-Performance-Report konkret: zeigt für DEINE Marke welche Suchbegriffe Klicks bringen + Conversion-Rate vs. Wettbewerb, direkter PPC-Bid-Optimierungs-Hebel",
-        "Amazon DSP (Display-Werbung): Cross-Marketplace-Targeting, Off-Amazon-Reach (CTV, Audio, Display-Network), Audience-Buying. Skalierungs-Hebel jenseits Sponsored Products. Mindest-Budget meist 5k €/Mon, lohnt ab ~50k €/Mon Revenue",
-        "Storefront / Brand-Store (kostenlos via Brand Registry): Mini-Website auf Amazon mit eigener URL, Branded-Traffic-Destination, Cross-Selling, Story-Telling, Multi-Page-Hierarchie",
-        "Amazon Attribution: Off-Amazon-Traffic (Meta-Ads, Google-Ads, Influencer) zu Amazon tracken → BSR-Boost durch externen Traffic + Brand-Referral-Bonus 10 %",
-        "Pickfu für Bilder-A/B-Test vor Listing-Updates (50 Tester, 50 $), saving 1.000 € PPC bei schlechtem Hauptbild",
-        "DataDive als Premium-Helium10-Alternative für Reverse-ASIN-Forschung + Niche-Hunting + Profitabilitäts-Forecasting"
+        "Gewinn-Tracking: Sellerboard oder ähnliches Tool, um Gebühren, Werbung und Erstattungen je Produkt zu sehen",
+        "FBA-Erstattungen prüfen: verlorene oder beschädigte Ware, nicht zurückgeschickte Retouren, falsch berechnete Gebühren; selbst per Fall oder über einen Dienstleister",
+        "Bestandsplanung: Nachbestellpunkte je Produkt festlegen, ab mehreren Produkten mit Tool",
+        "Steuer: Bei Lagerung im Ausland (Pan-EU, Mitteleuropa-Programm) Registrierungen und Meldungen mit Steuerberater oder Tool klären",
+        "Brand Analytics (mit Brand Registry, kostenlos): Suchanfragen-Leistung, Warenkorbanalyse, Wiederholungskäufe",
+        "Markenshop und Beiträge (mit Brand Registry, kostenlos)",
+        "Amazon Attribution: Verkäufe aus externer Werbung messen",
+        "Amazon DSP erst, wenn Sponsored Ads ausgereizt sind"
       ],
       "externalLinks": [
         {
           "label": "Keepa Pro (API + Tracking)",
           "url": "https://keepa.com"
-        },
-        {
-          "label": "GETIDA (FBA-Reimbursement, Erfolgs-basiert)",
-          "url": "https://getida.com"
-        },
-        {
-          "label": "Refully (FBA-Reimbursement)",
-          "url": "https://refully.ai"
-        },
-        {
-          "label": "Helium10 Refund Genie",
-          "url": "https://www.helium10.com/refund-genie/"
         },
         {
           "label": "SoStocked (Inventory-Forecasting)",
@@ -2456,10 +2500,6 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "Restock.Pro (FBA-Restock-AI)",
           "url": "https://www.restockpro.com"
-        },
-        {
-          "label": "Forecastly (Inventory-Forecasting Alt)",
-          "url": "https://forecast.ly"
         },
         {
           "label": "Inventory Planner (Multi-Channel-Forecasting)",
@@ -2508,583 +2548,637 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "DataDive (Reverse-ASIN-Premium)",
           "url": "https://datadive.tools"
+        },
+        {
+          "label": "→ Amazon-Erstattungen prüfen",
+          "url": "/tools/amazon-erstattungen"
+        },
+        {
+          "label": "→ Amazon-USt-Tool",
+          "url": "/tools/amazon-ust"
+        },
+        {
+          "label": "Taxdoo (Anbieterprofil)",
+          "url": "/anbieter/taxdoo"
+        },
+        {
+          "label": "hellotax (Anbieterprofil)",
+          "url": "/anbieter/hellotax"
         }
       ],
-      "warning": "Reimbursement-Recovery + Tax-Automation + Inventory-Forecasting werden oft erst nach 12-24 Monaten implementiert, verbrennt 5-stellige Beträge. Setup VOR Skalierung.",
+      "warning": "Erstattungsansprüche gegenüber Amazon haben Fristen, die Amazon in Seller Central nennt. Wer erst nach einem Jahr prüft, verliert einen Teil.",
       "extendedNotes": [
-        "**ROI-Realität Reimbursement**: Brand mit 500k €/Jahr Amazon-Revenue bekommt typisch 5-15k €/Jahr via GETIDA wieder, Setup einmalig (1-2h), danach automatisiert.",
-        "**Stockout-Killer**: 14 Tage out-of-stock → BSR fällt 5-10x, organischer Rank-Verlust = 2-3 Monate Recovery. Inventory-Forecasting verhindert das, Cost 99-499 $/Mon vs. 5-stelliger Sales-Verlust.",
-        "**Pan-EU-FBA-Tax-Fallen**: Lokale USt-Registrierung in 7 EU-Ländern + Intrastat-Meldungen. hellotax/Taxdoo automatisieren Steuerberater-Aufgaben gegen 79-279 €/Mon, Steuerberater wäre 500-2k €/Mon plus oft fehlerhaft bei FBA-Spezifika.",
-        "**Brand Analytics Search-Query-Performance**: zeigt für Marken-Owner welche Suchbegriffe Klicks bringen + Conversion-Rate vs. Wettbewerb, direkter PPC-Optimierungs-Hebel, kostenlos. 80 % der Brand-Owner ignorieren das.",
-        "**Amazon DSP-Schwelle**: lohnt erst ab ~50k €/Mon Revenue. Mindest-Budget 5k €/Mon. Self-Service oder Managed-Service via Agency (Perpetua, Ad Badger, Sponsored Profit).",
-        "**Brand-Referral-Bonus**: 10 % Bonus auf Sales die durch Amazon Attribution-Links generiert werden (von Off-Amazon-Traffic). Direkt in Brand-Registry beantragen."
+        "Erstattungen selbst fordern oder abgeben: Dienstleister arbeiten meist gegen einen Prozentsatz der erstatteten Summe. Vergleich Prozentsatz, Mindestlaufzeit und ob sie mit deinen echten Einkaufspreisen rechnen (Amazon erstattet oft nach eigenem Schätzwert).",
+        "Bestandsplanung: Ausverkauf kostet Ranking, Überbestand kostet Lager-, Langzeit- und Überbestandsgebühren. Beides vermeidet eine einfache Tabelle mit Verkäufen pro Tag, Lieferzeit und Sicherheitsbestand.",
+        "Brand Analytics zeigt dir, bei welchen Suchbegriffen du Impressionen, Klicks und Käufe im Vergleich zum Gesamtmarkt bekommst."
       ],
-      "description": "Über die Launch-Tools hinaus: Stack der oft 5-15k €/Jahr Revenue rettet oder schützt. Reimbursement-Recovery (1-3 % vom Revenue zurück), Inventory-Forecasting (Stockout-Schutz), FBA-Tax-Automation, native Brand Analytics, Amazon DSP für Skalierung jenseits Sponsored Products."
+      "description": "Wenn die ersten Produkte laufen: Gewinn je Produkt messen, Erstattungen einfordern, Bestand planen, Steuern bei Auslandslagerung klären und die kostenlosen Brand-Registry-Daten nutzen."
     },
     "multi-channel-external": {
       "checklist": [
-        "**Multi-Channel-Listing-Stack**: Channable (Mid-Market-Standard, 39-1.000 €/Mon), Lengow (Enterprise, 600+ €/Mon), Sellercloud (US-Standard), Plytix (PIM + Channel-Combo), GoDataFeed (US-fokussiert)",
-        "**Multi-Channel-Strategie für Brand-Owner**: gleicher Listing auf eigenem Shop (Shopify) + Amazon + eBay + Kaufland + idealo via Feed-Tool. Spreitet Risiko + maximiert Reichweite",
-        "**Pan-EU-FBA-Multi-Marketplace**: gleicher Listing in DE/UK/FR/IT/ES für 5x Reach. Helium10 Magnet pro Marketplace für Keyword-Recherche (jedes Land hat andere Top-Keywords)",
-        "**Amazon Attribution Setup**: Tracking-Links für Meta-Ads, Google-Ads, TikTok, Influencer → zeigt welche Off-Amazon-Channels echten Amazon-Sales generieren",
-        "**Brand-Referral-Bonus aktivieren**: 10 % Bonus auf Sales die über Attribution-Links generiert werden, direkter Cashflow-Hebel bei externer Werbung. Beantragen via Brand Registry",
-        "**TikTok/Insta-zu-Amazon-Strategie**: organisches Content + ManyChat-Bot für DM-basierte Amazon-Link-Verteilung. Linktree/Stan.store als Bio-Link-Hub mit Tracking",
-        "**Influencer-Marketing zu Amazon**: SourceKnowledge / Aspire / Tribe für Influencer-Discovery, Amazon Attribution für Tracking. Top-Skalierungs-Hebel ab 100k+ Revenue",
-        "**TikTok-Shop parallel**: ab 2024 in DE verfügbar, eigener Channel mit gleichem Listing-Asset. Geringe Inkrementalität von Amazon, aber zusätzlicher Sales-Channel",
-        "**Returns-Reduction durch Insert-Cards**: Setup-Manual mit Foto-Anleitung in jeder Verpackung, reduziert Returns 20-40 % bei Tech/Setup-intensive Produkten",
-        "**FAQ-Karte 'Häufige Probleme'**: 5-10 häufigste Customer-Fragen mit Lösung in Verpackung. Reduziert sowohl Returns als auch negative Reviews",
-        "**'Reach Out Before Bad Review'-Karte**: direkter Founder-Email mit Versprechen 'Wir lösen es in 24h'. Reduziert 1-Sterne-Reviews 30-50 %",
-        "**Quality-Cards / Origin-Story**: Zertifikate (Bio, Fair-Trade, Made-in-X) + Brand-Story-Postcard → erhöht Brand-Loyalty + Repeat-Purchase",
-        "**Returns-Pattern-Analyse**: monatlich Return-Reasons im Seller Central prüfen → Top-3 Reasons als Listing-Update + Insert-Card-Update"
+        "Weitere Marktplätze prüfen: Kaufland, OTTO, eBay, eigener Shop (eigene Guides)",
+        "Bestände zentral führen, z. B. mit JTL, plentymarkets, Xentral, Billbee oder einem Feed-Tool wie Channable",
+        "Amazon Multi-Channel-Versand (MCF): Bestellungen aus anderen Kanälen aus deinem FBA-Bestand verschicken lassen (Tarif Professionell nötig)",
+        "Amazon Attribution für externe Werbung einrichten",
+        "Beilagen mit Anleitung und Kundenservice-Kontakt, um Retouren zu senken",
+        "Monatlich Rücksendegründe in Seller Central auswerten und Listing oder Produkt anpassen"
       ],
       "externalLinks": [
         {
-          "label": "Channable (Multi-Channel-Feeds)",
-          "url": "https://www.channable.com"
+          "label": "Amazon Multi-Channel-Versand",
+          "url": "https://sell.amazon.de/versand-durch-amazon/multi-channel-versand"
         },
         {
-          "label": "Lengow (Enterprise-Multi-Channel)",
-          "url": "https://www.lengow.com"
+          "label": "Amazon MCF (Anbieterprofil)",
+          "url": "/anbieter/amazon-mcf"
         },
         {
-          "label": "Sellercloud",
-          "url": "https://www.sellercloud.com"
+          "label": "Channable (Anbieterprofil)",
+          "url": "/anbieter/channable"
         },
         {
-          "label": "Plytix (PIM + Channel-Sync)",
-          "url": "https://www.plytix.com"
+          "label": "Lengow (Anbieterprofil)",
+          "url": "/anbieter/lengow"
         },
         {
-          "label": "GoDataFeed",
-          "url": "https://www.godatafeed.com"
+          "label": "JTL-Wawi (Anbieterprofil)",
+          "url": "/anbieter/jtl-wawi"
         },
         {
-          "label": "Amazon Attribution (Off-Amazon-Tracking)",
+          "label": "plentymarkets (Anbieterprofil)",
+          "url": "/anbieter/plentymarkets"
+        },
+        {
+          "label": "Xentral (Anbieterprofil)",
+          "url": "/anbieter/xentral"
+        },
+        {
+          "label": "Billbee (Anbieterprofil)",
+          "url": "/anbieter/billbee"
+        },
+        {
+          "label": "Amazon Attribution",
           "url": "https://advertising.amazon.de/products/amazon-attribution"
         },
         {
-          "label": "Brand-Referral-Bonus (10 % auf Off-Amazon-Sales)",
-          "url": "https://brandservices.amazon.de/brandreferral"
+          "label": "→ Guide: Kaufland launchen",
+          "url": "/guides/kaufland-launch"
         },
         {
-          "label": "ManyChat (Insta/FB DM-zu-Amazon)",
-          "url": "https://manychat.com"
-        },
-        {
-          "label": "Linktree (Bio-Link mit Amazon-Tracking)",
-          "url": "https://linktr.ee"
-        },
-        {
-          "label": "Stan.store (Creator-Storefront-zu-Amazon)",
-          "url": "https://stan.store"
-        },
-        {
-          "label": "Sourcegraph (Influencer-zu-Amazon)",
-          "url": "https://www.sourceknowledge.com"
+          "label": "→ Guide: OTTO Market",
+          "url": "/guides/otto-produkt-anlegen"
         }
       ],
-      "warning": "Brand-Referral-Bonus ist 10 % gratis Geld das 80 % der Brand-Owner ignorieren. Multi-Channel ohne Feed-Tool führt zu Bestandsdiskrepanzen + Listing-Inkonsistenz. Returns-Reduction kein Optional sondern direkter Marge-Hebel.",
+      "warning": "Mehrere Kanäle ohne zentrale Bestandsführung führen zu Überverkäufen und Stornos, die auf allen Marktplätzen die Kennzahlen drücken.",
       "extendedNotes": [
-        "**Multi-Channel-ROI**: gleiches Inventar auf 5 Channels = 30-100 % Revenue-Boost ohne Inventory-Verdopplung. Channable-Cost amortisiert sich ab 30k €/Mon Multi-Channel-Revenue.",
-        "**Brand-Referral-Bonus konkret**: bei 50k €/Mon Off-Amazon-Sales (via Meta-Ads) zu Amazon-Listing = 5k € pure Bonus-Auszahlung quartalsweise. Niemand sollte das ignorieren.",
-        "**TikTok-Influencer-zu-Amazon**: 2026-Sweet-Spot, Micro-Influencer (10-100k Follower) mit UGC-Content + Amazon-Attribution-Link. CPA oft 30-50 % unter Meta-Ads in DACH.",
-        "**Returns-Math**: 1 % Returns-Reduktion bei 500k €/Mon Revenue = 5k € + niedrigere Account-Health-Risiko. Insert-Cards (50 ct/Stk) amortisieren sich nach 1-2 Monaten.",
-        "**TikTok-Shop-vs-Amazon**: TikTok-Shop hat geringere Marge (10-23 % Plattform-Fee + Versand-Subvention) aber unique Audience. NICHT Amazon-Ersatz, sondern Inkrementell."
+        "MCF setzt den Verkaufstarif Professionell (39 € zzgl. USt/Monat) voraus. Die MCF-Gebühren je Paket findest du in der Gebührenübersicht von Amazon.",
+        "Jeder weitere Marktplatz bringt eigene Pflichten: Rechtstexte, Registriernummern (LUCID, WEEE), Kundenservice in der Landessprache."
       ],
-      "description": "Brand-Skalierung jenseits Amazon: Multi-Channel-Listing-Tools (eigener Shop + eBay + Kaufland parallel), External-Traffic von Social-Media zu Amazon (mit Brand-Referral-Bonus 10 %), Returns-Reduction durch Insert-Cards + Setup-Manuals."
+      "description": "Über Amazon hinaus verkaufen: weitere Marktplätze, eigener Shop mit Versand aus dem FBA-Bestand (MCF) und externe Werbung, die du mit Amazon Attribution misst."
     },
     "account-health": {
       "checklist": [
-        "Wöchentlich: Account Health Dashboard prüfen (Notifications + Performance Metrics)",
-        "Bei A-to-Z-Claim: SOFORT mit Kunde Kontakt (Refund/Replace), Claim selbst beilegen, bevor Amazon entscheidet",
-        "Customer-Messages binnen 24h beantworten (Amazon-KPI: Response Time)",
-        "Negative Reviews unter 2 Sterne: höflicher Customer-Outreach + Lösung anbieten + Update-Bitte",
-        "Bei Listing-Suspension (Policy-Violation): Plan of Action (POA) schreiben, Ursache + Fix + Prevention, 500-2.000 Wörter, faktenbasiert",
-        "Bei Account-Suspension: 17-Tage-Frist beachten, ggf. Anwalt mit Amazon-Erfahrung (Riggio Legal, EcommerceAttorney) konsultieren",
-        "POA-Struktur: 'Root Cause Analysis' + 'Immediate Corrective Actions' + 'Long-Term Preventive Measures'",
-        "Backup-Plan: Stock auf Amazon EU-Marketplaces verteilen (UK, FR, IT, ES), single-account-suspension stoppt nicht alle",
-        "Customer-Service-Excellence-Setup: SLA für Antwort-Zeiten, Eskalations-Plan, Refund-Threshold (z.B. < 5 € automatisch refunden)",
-        "Insurance prüfen: Amazon Pro Account ab Q4-2024 verlangt Produkthaftpflicht-Versicherung ab 10.000 $/Mon Sales (z.B. Hiscox, ProSight ab 30 €/Mon)"
+        "Wöchentlich das Dashboard Kontozustand prüfen",
+        "Zielwerte von Amazon kennen: Rate fehlerhafter Bestellungen unter 1 %, Stornorate vor Versand unter 2,5 %, Rate verspäteter Lieferungen unter 4 % (Selbstversand)",
+        "Käufernachrichten innerhalb von 24 Stunden beantworten",
+        "A-bis-z-Garantieanträge schnell lösen, bevor Amazon entscheidet",
+        "Bei gesperrtem Angebot: Grund lesen, Ursache beheben, Unterlagen (Rechnungen, Prüfberichte) einreichen",
+        "Bei Kontosperre: Maßnahmenplan mit Ursache, Sofortmaßnahmen und Vorbeugung schreiben",
+        "Lieferkette dokumentieren: Rechnungen, Lieferantendaten, Prüfberichte für jede ASIN ablegen",
+        "Produkthaftpflicht-Versicherung prüfen"
       ],
       "externalLinks": [
         {
-          "label": "Amazon Account Health Dashboard",
-          "url": "https://sellercentral.amazon.de/performance/dashboard"
+          "label": "Hiscox (Anbieterprofil)",
+          "url": "/anbieter/hiscox"
         },
         {
-          "label": "Amazon Performance-Notifications",
-          "url": "https://sellercentral.amazon.de/gp/customer-experience/perf-notifications.html"
+          "label": "exali (Anbieterprofil)",
+          "url": "/anbieter/exali"
         },
         {
-          "label": "Sellerboard (Health-Monitoring)",
-          "url": "https://sellerboard.com"
+          "label": "Red Points (Anbieterprofil)",
+          "url": "/anbieter/red-points"
         },
         {
-          "label": "Hiscox (Produkthaftpflicht)",
-          "url": "https://www.hiscox.de"
+          "label": "BrandShield (Anbieterprofil)",
+          "url": "/anbieter/brandshield"
         },
         {
-          "label": "ProSight Specialty (Amazon-konform)",
-          "url": "https://www.prosightspecialty.com"
+          "label": "→ Guide: Amazon Transparency",
+          "url": "/guides/amazon-transparency"
         },
         {
-          "label": "Insureon (Online-Insurance-Marketplace)",
-          "url": "https://www.insureon.com"
-        },
-        {
-          "label": "baseline-insurance (DACH Online-Händler)",
-          "url": "https://baseline.insure"
-        },
-        {
-          "label": "Riggio Legal (Amazon Suspension Defense)",
-          "url": "https://riggiolegal.com"
-        },
-        {
-          "label": "Ecommerce Attorney",
-          "url": "https://ecommerceattorneys.com"
-        },
-        {
-          "label": "Red Points (Brand-Protection)",
-          "url": "https://www.redpoints.com"
-        },
-        {
-          "label": "BrandShield (Counterfeit-Detection)",
-          "url": "https://www.brandshield.com"
-        },
-        {
-          "label": "TrademarkVault (Markenüberwachung)",
-          "url": "https://trademarkvault.com"
-        },
-        {
-          "label": "Tracer (Brand-Protection-AI)",
-          "url": "https://www.tracer.ai"
+          "label": "→ Guide: Versicherungen",
+          "url": "/guides/insurance-stack"
         }
       ],
-      "warning": "Account-Suspension = 100 % Sales-Stop + Inventory-Lock-In bei Amazon (Lager-Fees laufen weiter). Average Recovery: 30-90 Tage. Insurance ist gegen Worst-Case essenziell.",
+      "warning": "Bei einer Kontosperre werden Auszahlungen zurückgehalten, und FBA-Lagergebühren laufen weiter. Halte Rechnungen und Lieferkettenbelege jederzeit griffbereit.",
       "extendedNotes": [
-        "Häufigste Suspension-Gründe 2026: Inauthentic Complaints (Fake-Produkt-Vorwurf), IP-Complaints (Marken-/Patentstreit), Safety Complaints (Produkt gefährlich), Counterfeit (Marken-Plagiat).",
-        "Inauthentic-Suspension: Lieferketten-Doku JETZT vorbereiten (Original-Rechnungen vom Hersteller mit Marken-Autorisierung). Bei Suspension ohne Doku: ~30-Tage-Recovery, mit Doku: ~5-Tage.",
-        "POA-Quality: AI-generiert oder Template = automatische Ablehnung. Echte Root-Cause-Analyse + spezifische Maßnahmen = 70 % Erfolgsrate beim ersten Versuch.",
-        "Pro-Tipp: ZSR (Brand Registry) Tickets haben höhere Priorität als normale Seller-Tickets. Bei dringenden Issues: über Brand Registry-Support gehen.",
-        "Versicherungs-Pflicht ab $10k/Mon: gilt seit 2021, oft übersehen. Hiscox/ProSight/Insureon bieten Amazon-konforme Policen ab 30 €/Mon.",
-        "Eskalations-Weg: bei festgefahrenen Cases 'jeff@amazon.com' (Bezos-Email), landet bei Executive Customer Relations, oft schnellere Lösung. Aber sparsam einsetzen.",
-        "**Insurance-Stack-Vergleich 2026**: Hiscox (DACH-Standard, 30-100 €/Mon), ProSight Specialty (US-zentriert, Amazon-konform), Insureon (Marketplace mit US-Quotes), baseline-insurance (DACH Online-Händler-Spezialist). Mindest-Deckung 1M $ Produkthaftpflicht (Amazon-Pflicht ab 10k $/Mon Sales).",
-        "**Brand-Protection-Stack** (für Brand-Owner mit Plagiats-Risiko): Red Points (Enterprise, 500-3k €/Mon, automatisierte Takedowns), BrandShield (Mid-Market), TrademarkVault (DPMA/EUIPO-Monitoring), Tracer (AI-basierte Counterfeit-Detection). ROI: Brand mit 1M+ Revenue verliert typisch 5-15 % an Plagiate ohne Brand-Protection.",
-        "**Anwalts-Pool für Suspension-Defense**: Riggio Legal (US-Top-Tier, 500-2k $ pro POA), Ecommerce Attorneys (DACH-Spezialist), Suspension-Hero, Thompson-Burton. Bei komplexer Suspension lohnt 1-3k € Anwalt vs. 30-90 Tage Sales-Loss.",
-        "**Project Zero Programm** (Amazon Brand-Registry): Self-Service-Tool zum sofortigen Listing-Removal von Plagiaten. Nur für brand-registered + Trust-Track-Record. Beantragen sobald Brand-Registry 6+ Monate aktiv.",
-        "**Transparency Programm** (Amazon): Code-basierte Authentizitäts-Verifikation pro Einheit. Setup-Aufwand hoch (Code-Sticker auf jeder Einheit), aber Anti-Counterfeit-Goldstandard. Lohnt ab 1M+ Revenue."
+        "Häufige Sperrgründe: Beschwerden wegen angeblicher Fälschung oder nicht authentischer Ware, Rechteverletzungen (Marke, Patent, Design), Sicherheitsbeschwerden, fehlende Compliance-Nachweise.",
+        "Maßnahmenplan: konkrete Ursache, was du sofort geändert hast, wie du es künftig verhinderst. Allgemeine Vorlagen werden oft abgelehnt.",
+        "Selbst machen oder abgeben: Bei komplexen Sperren oder Rechteverletzungsvorwürfen lohnt eine Kanzlei mit Erfahrung im Marktplatzrecht. Lass dir vorab Honorar und Leistungsumfang schriftlich geben.",
+        "Markenschutz-Dienste wie Red Points oder BrandShield suchen automatisch nach Fälschungen; für den Start reichen meist Brand Registry, \"Einen Verstoß melden\" und ggf. Transparency."
       ],
-      "description": "Amazon-Account-Performance hat 5 Kern-Metriken: Order Defect Rate (ODR < 1 %), Cancellation Rate (< 2,5 %), Late Shipment Rate (< 4 %), Pre-Fulfillment Cancel Rate (< 2,5 %), Customer Response Time (< 24h). Verstoß = Suspension."
+      "description": "Amazon misst u. a. die Rate fehlerhafter Bestellungen (Ziel unter 1 %), die Stornorate vor Versand (unter 2,5 %), verspätete Lieferungen (unter 4 %) und die Antwortzeit (24 Stunden). Dauerhafte Verstöße führen zu Sperren."
     }
   },
   "kaufland-launch": {
     "voraussetzungen": {
       "checklist": [
-        "Eingetragene juristische Person (UG, GmbH, AG, KG, OHG) ODER eingetragener Kaufmann (e.K.)",
-        "Aktive USt-ID + Steuernummer",
-        "Geschäftskonto (kein Privatkonto)",
-        "EU-Sitz (Drittländer wie UK/USA → komplexere Anmeldung)",
-        "Mindestens 5 Produkte (Kaufland akzeptiert sehr kleine Sortimente nicht zuverlässig)"
+        "Gewerbe angemeldet (Einzelunternehmen mit Gewerbeschein reicht, ein Handelsregistereintrag ist nicht nötig)",
+        "Offizielle EAN (GTIN) für jedes Produkt",
+        "Telefonisch und per E-Mail gut erreichbar",
+        "Keine Artikel aus verbotenen Kategorien",
+        "Retourenadresse innerhalb der EU",
+        "Kundenkommunikation in der Sprache des jeweiligen Marktplatzes",
+        "Unterlagen nach Rechtsform: Einzelunternehmen Ausweis (Prüfung per IDnow) + Gewerbeschein; e.K. Ausweis; GmbH/UG/OHG/KG Ausweise aller Vertreter + Handelsregisterauszug + Nachweis der Beteiligungsverhältnisse; GbR Ausweise + Gewerbeschein + Beteiligungsnachweis",
+        "Wirtschaftlich Berechtigte (ab 25 % Anteil oder Stimmrechte) mit Name, Geburtsdatum und -ort, Privatanschrift und Anteil angeben"
       ],
-      "warning": "Wenn du nur Einzelunternehmer bist → erst e.K.-Eintragung im HR (~250 € Notar) ODER Switch zu UG/GmbH."
+      "warning": "Ohne offizielle EAN kannst du bei Kaufland nicht listen. Kauf GTINs bei GS1, bevor du die Produktdaten vorbereitest.",
+      "externalLinks": [
+        {
+          "label": "Kaufland: Voraussetzungen und Registrierung",
+          "url": "https://www.kauflandglobalmarketplace.com/haendler-registrierung/"
+        },
+        {
+          "label": "Kaufland Marketplace (Anbieterprofil)",
+          "url": "/anbieter/kaufland-marketplace"
+        },
+        {
+          "label": "GS1 Germany: GTIN kaufen",
+          "url": "https://www.gs1-germany.de/ean-gtin-barcode/ean-kaufen/"
+        }
+      ],
+      "extendedNotes": [
+        "Frühere Anleitungen behaupten, Kaufland nehme nur Firmen mit Handelsregistereintrag. Das stimmt laut Kauflands eigener Registrierungsseite nicht: Für Einzelunternehmen reichen Ausweis und Gewerbeschein (Stand 07.12.2026)."
+      ]
     },
     "konditionen": {
       "extendedNotes": [
-        "Provisions-Tabelle 2026 (Auszug): Mode/Schuhe/Taschen 11-14 % · Beauty/Kosmetik 11 % · Schmuck/Uhren 11 % · Möbel 9-11 % · Kinderbedarf/Spielzeug 9-11 % · Sport 8-10 % · Lebensmittel 7-8 % · Elektronik 6-8 % · Computer/Laptops 6 % · Bücher/Medien 8 %",
-        "Auszahlungs-Rhythmus: wöchentlich (Mittwochs) für angekommene Lieferungen + Retoure-Frist abgelaufen (14 Tage). Cashflow-Lag: ~3-4 Wochen vom Verkauf bis Auszahlung.",
-        "Bestseller-Boost: Kaufland pusht aktiv Newcomer in den ersten 90 Tagen, gute Chance auf Top-Sichtbarkeit.",
-        "Im Vergleich zu Amazon: kleinere Konkurrenz (Kaufland ~60M Listings vs. Amazon DE ~500M), aber auch kleineres Volumen (3-5M MAU vs. 50M+ Amazon DE).",
-        "Vorteile vs. Amazon: niedrigere Provision (6-14 % vs. 15 %), kein FBA-Zwang, faires Buy-Box-System (siehe nächster Step), kein 'Inauthentic'-Schreckgespenst.",
-        "Nachteile vs. Amazon: kein Prime-Programm, geringere Conversion-Rate (~3-5 % vs. 12-15 % bei Amazon), kleineres Trust-Branding bei Endkunden.",
-        "Mehrwert für DACH-Brands: Kaufland Global Marketplace deckt seit 2023 auch CZ/SK/PL ab, eine Anmeldung, mehrere Märkte (siehe expansion-Step)."
-      ]
-    },
-    "registrierung": {
-      "checklist": [
-        "HR-Auszug (< 3 Monate)",
-        "USt-ID + Steuernummer",
-        "Personalausweis / Pass des Geschäftsführers",
-        "Bankverbindung der Firma (IBAN + BIC)",
-        "Geschäftsanschrift",
-        "Liste der Produktkategorien",
-        "Geschätzter Monatsumsatz",
-        "AGB der Firma (für Kaufland-Verkauf)",
-        "Widerrufsbelehrung für B2C",
-        "Datenschutzerklärung"
+        "Grundgebühr laut Kaufland (Stand 07.12.2026): Basic 39,95 € zzgl. USt im Monat, Plus 59,95 € zzgl. USt (zusätzlich Verlinkung auf deinen Onlineshop). Beide enthalten 30 € Guthaben im Monat für Sponsored Product Ads und gelten für alle Kaufland-Marktplätze zusammen. Ein Upgrade wirkt sofort, ein Downgrade vier Wochen nach Antrag.",
+        "Provision je Kategorie auf den Brutto-Verkaufspreis inkl. Versandkosten, zzgl. USt. Beispiele für DE, AT, CZ, SK, FR, IT, ES, NL: Computer und Unterhaltungselektronik 7 %, Werkzeug und Gartengeräte 10 %, Parfüm 10 %, Kleingeräte und Elektronik-Zubehör 13 %, Möbel, Sport, Spielwaren, Babyprodukte, Lebensmittel 13 %, Küche und Haushalt, Bekleidung, Schuhe, Tierbedarf 14 %, Schmuck 16 %, alle anderen Kategorien 13 %. Medien 13 % plus 0,70 € je Artikel. In Polen gelten niedrigere Sätze (4-12 %).",
+        "Auszahlung: Die Erlöse werden 14 Tage nach Zustellung laut Sendungsnummer freigegeben, ohne Sendungsnummer 21 Tage nach Versandmarkierung. Ein offenes Ticket unterbricht die Frist. Die Überweisung auf dein Konto löst du im Seller Portal unter Buchhaltung aus.",
+        "Rechenbeispiel: Verkaufspreis 50 € inkl. Versand in einer 13-%-Kategorie ergibt 6,50 € Provision zzgl. 1,24 € USt. Als vorsteuerabzugsberechtigter Händler holst du die USt zurück; als Kleinunternehmer nicht.",
+        "Vergleich zu Amazon: Kaufland bietet kein eigenes Prime-Programm und keine FBA-Pflicht. Ob sich der Kanal lohnt, hängt von deiner Kategorie ab; teste mit einem Teil des Sortiments."
       ],
       "externalLinks": [
         {
-          "label": "Kaufland Seller Anmeldung",
-          "url": "https://verkaeufer.kaufland.de/registrierung.html"
+          "label": "Kaufland: Konditionen und Provisionen",
+          "url": "https://www.kauflandglobalmarketplace.com/konditionen/"
         },
         {
-          "label": "Kaufland Seller Center",
+          "label": "Kaufland: Zahlungsabwicklung",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/zahlungsabwicklung/"
+        },
+        {
+          "label": "Kaufland Marketplace (Anbieterprofil)",
+          "url": "/anbieter/kaufland-marketplace"
+        }
+      ],
+      "warning": "Die Grundgebühr läuft unabhängig davon, ob du verkaufst. Plane den Start so, dass Produktdaten und Versand fertig sind, bevor du das Abo abschließt."
+    },
+    "registrierung": {
+      "checklist": [
+        "Registrierung über die Kaufland-Seite für Händler starten",
+        "Firmendaten exakt wie in Gewerbeanmeldung bzw. Handelsregister",
+        "Identitätsprüfung per IDnow durchführen",
+        "Unterlagen nach Rechtsform hochladen (siehe Voraussetzungen)",
+        "Wirtschaftlich Berechtigte angeben",
+        "USt-IdNr. und ggf. OSS-Nummer angeben (OSS-Nummer kann auch später in den Onboarding-Einstellungen ergänzt werden)",
+        "Zwei-Faktor-Authentifizierung einrichten",
+        "Bankverbindung je Vertriebskanal unter Einstellungen → Shop-Einstellungen → Zahlungsdaten hinterlegen",
+        "Rechtstexte (AGB, Widerrufsbelehrung, Datenschutz, Impressum) je Verkaufsland hinterlegen"
+      ],
+      "externalLinks": [
+        {
+          "label": "Kaufland: Voraussetzungen und Registrierung",
+          "url": "https://www.kauflandglobalmarketplace.com/haendler-registrierung/"
+        },
+        {
+          "label": "Kaufland Seller University: Onboarding",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/anmeldung/onboarding/"
+        },
+        {
+          "label": "Kaufland: Rechtstexte je Verkaufsland",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/rechtstexte-je-verkaufsland/"
+        },
+        {
+          "label": "Kaufland Seller Portal (Login)",
           "url": "https://sellerportal.kaufland.de"
         }
+      ],
+      "extendedNotes": [
+        "Namen und Adressen müssen exakt zu deinen Unterlagen passen, sonst verzögert sich die Prüfung.",
+        "Rechtstexte für Kaufland bieten u. a. IT-Recht Kanzlei, Händlerbund und Trusted Shops an (siehe Anbieterprofile). Achte darauf, dass das Paket alle Länder abdeckt, in denen du verkaufst."
       ]
     },
     "produktdaten": {
       "checklist": [
-        "EAN/GTIN für jedes Produkt (GS1 Germany, ~250 € für 10 Codes/Jahr)",
-        "Produkttitel: 80-150 Zeichen, Marke + Produktname + Hauptmerkmal (z.B. 'Marke X Yogamatte 6mm rutschfest 183cm')",
-        "Beschreibung: 200-500 Wörter, max. 5 HTML-Tags (h2, p, ul, li, strong), kein div/script/iframe",
-        "Hauptbild: 1500 × 1500 px, weißer Hintergrund #FFFFFF, Produkt füllt 80% des Frames",
-        "4 weitere Bilder: Lifestyle, Detail, Verpackung, Größenvergleich",
-        "Bilder-URL ODER Direkt-Upload (max. 8 MB pro Bild, JPG/PNG)",
-        "Verkaufspreis BRUTTO (inkl. USt)",
-        "UVP (für %-Rabatt-Anzeige im Listing)",
-        "Lagerbestand pro SKU + Lager-Standort",
-        "Versandgruppe (DHL Standard, DHL Sperrgut, Paketdienst-Express, etc.)",
-        "Lieferzeit in Werktagen (z.B. '1-3 Werktage')",
-        "Hersteller-Angaben: Name + Adresse + Kontakt (Pflicht ab GPSR 12-2024)",
-        "Kategorie-Zuordnung (Kaufland-Taxonomie 5-stufig, Tool 'Kategorie-Suche' nutzen)",
-        "Variantengruppen: Eltern-Produkt + Kinder pro Größe/Farbe, gleiche EAN bei reinen Mengenvarianten erlaubt",
-        "Optional: Eigenschaften (Farbe, Größe, Material) für Filter-Indexierung",
-        "Optional: SEO-Tags + Schlagwörter für interne Suche"
+        "Pflichtattribute für alle Kategorien: EAN, Kategorie, Titel, Beschreibung, Hersteller, Bild",
+        "Kategoriespezifische Pflichtattribute prüfen (z. B. Textilkennzeichnung, Grundpreis, Lebensmittel, Spielwaren, Leuchtmittel) laut Kaufland-Übersicht",
+        "Titel: Marke, Produkt, wichtigstes Merkmal; Vorgaben der Produktdaten-Guideline beachten",
+        "Bilder: Hauptbild freigestellt, weitere Bilder mit Anwendung und Details",
+        "Beschreibung vollständig und korrekt, keine Werbeversprechen ohne Beleg",
+        "Varianten (Größe, Farbe) als Variantengruppe anlegen",
+        "GPSR: Hersteller- bzw. Verantwortlichen-Angaben und Sicherheitsinformationen",
+        "Angebotsdaten: Preis, Bestand, Bearbeitungszeit, Versandgruppe"
       ],
       "externalLinks": [
         {
-          "label": "Kaufland Produkt-CSV-Vorlage",
-          "url": "https://verkaeufer.kaufland.de/produkte/produktdaten.html"
+          "label": "Kaufland: Pflichtattribute je Kategorie",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/produktdaten/produktdaten-pflichtattribute/"
         },
         {
-          "label": "Kaufland Kategorien-Suche",
-          "url": "https://verkaeufer.kaufland.de/produkte/kategorien.html"
+          "label": "Kaufland: Produktdaten-Guideline",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/produktdaten/produkdaten-guideline/"
         },
         {
-          "label": "Mirakl Connect API-Doku",
-          "url": "https://help.mirakl.net"
+          "label": "Kaufland: Produktvarianten",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/produktdaten/produktvarianten/"
         },
         {
-          "label": "GS1 Germany (EAN-Codes)",
-          "url": "https://www.gs1-germany.de"
+          "label": "Kaufland: GPSR",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/gpsr/"
+        },
+        {
+          "label": "GS1 Germany: GTIN kaufen",
+          "url": "https://www.gs1-germany.de/ean-gtin-barcode/ean-kaufen/"
         }
       ],
       "extendedNotes": [
-        "Kaufland-CSV-Format hat 50+ Spalten, händisch ist Zeitverschwendung. Connector-Tools (siehe nächster Step) sparen 80% Aufwand.",
-        "Konsolidiertes Listing-Prinzip: Wenn ein anderer Verkäufer dein Produkt schon listet, ANDOCKEN per EAN-Match, du erscheinst auf bestehender Listing-Seite + bietest deinen Preis (siehe Buy-Box-Step).",
-        "Bilder-Trick: Kaufland nutzt erste Bild für Such-Thumbnail. Hauptbild MUSS auf reinweißem Hintergrund + Produkt-Crop sein (sonst geringere Sichtbarkeit).",
-        "Variantengruppen-Fehler: zu wenig Varianten = jedes Produkt eigene SKU = unübersichtliche Listings. Idealfall: 1 Eltern-Produkt mit 5-15 Kindern."
+        "Kaufland arbeitet mit einem EAN-basierten Katalog: Gibt es das Produkt schon, hängst du nur dein Angebot an. Sonst legst du die Produktdaten neu an.",
+        "Kaufland schreibt, dass eine grobe Missachtung der Produktdaten-Guideline zu Einschränkungen deiner Verkaufsaktivitäten führen kann.",
+        "Berichte \"ungültige Artikel\" und \"nicht gefundene EANs\" im Seller Portal regelmäßig prüfen und abarbeiten.",
+        "GTINs: GS1 SmartStarter10 mit 10 GTINs 60 € im Jahr (für Firmen bis 250.000 € Jahresumsatz), GS1 Complete ab 160 € im Jahr plus ab 250 € einmalig (GS1, Stand 07.12.2026)."
       ],
-      "description": "Kaufland nutzt Mirakl-Marketplace-Engine. Pflicht-Felder: EAN, Titel, Beschreibung, Bilder, Preis, Bestand, Versandgruppe, Kategorie. Upload via CSV / Mirakl-API / Connector (Plenty/Shopware)."
+      "description": "Für jede Kategorie gelten die Pflichtattribute EAN, Kategorie, Titel, Beschreibung, Hersteller und Bild, dazu kategoriespezifische Angaben. Hochladen kannst du im Seller Portal, per Datei-Import (CSV/XML) oder über die Marketplace Seller API."
     },
     "mirakl-integration": {
       "checklist": [
-        "Connector-Wahl: Plentymarkets (E-Commerce-zentriert), Shopware (Shop-First), JTL (DACH-Klassiker), Tradebyte (Mode/Premium), Channable (Feed-Management)",
-        "Im Kaufland Seller Center: 'API-Schlüssel' generieren (Profil → API-Settings → Token erzeugen)",
-        "Connector mit API-Schlüssel verbinden (typisch via Plugin-Settings)",
-        "Mapping-Tabelle erstellen: eigene Kategorien → Kaufland-Kategorien (1x Setup)",
-        "Mapping: eigene Attribute (Farbe, Größe, Material) → Kaufland-Attribute",
-        "Test-Sync: 5-10 Produkte als Pilot, manuell prüfen, dann Bulk-Import",
-        "Bestand-Sync-Frequenz: 15 min (Standard) bis 1 min (bei hoher Out-of-Stock-Frequenz)",
-        "Bestellungs-Pull: alle 5-15 min (Connector zieht neue Bestellungen aus Kaufland)",
-        "Tracking-Push: nach Versand-Eintrag im Connector → automatisch zu Kaufland",
-        "Rechnung-Push: Connector schickt PDF an Kaufland → Kunde bekommt Rechnung im Account"
+        "Weg wählen: Seller Portal von Hand (wenige Artikel), Datei-Import CSV/XML (mittleres Sortiment), Software-Partner oder eigene API-Anbindung (größeres Sortiment, mehrere Kanäle)",
+        "Im Technologiepartner-Netzwerk prüfen, ob deine Warenwirtschaft oder dein Shopsystem eine Kaufland-Schnittstelle hat",
+        "Kategorien und Attribute einmal sauber zuordnen (Mapping)",
+        "Mit wenigen Testartikeln starten, Ergebnis im Portal prüfen, dann den Rest",
+        "Bestandsabgleich automatisieren, damit du nicht überverkaufst",
+        "Bestellungen, Sendungsnummern und Rechnungen automatisch übertragen",
+        "Eigene Entwicklung: Marketplace Seller API mit OpenAPI-Spezifikation und Seller API Playground nutzen"
       ],
       "externalLinks": [
         {
-          "label": "Mirakl Connect",
-          "url": "https://connect.mirakl.com"
+          "label": "Kaufland: Technologiepartner-Netzwerk",
+          "url": "https://www.kauflandglobalmarketplace.com/home/technologiepartner/"
         },
         {
-          "label": "Plentymarkets Kaufland-Anbindung",
-          "url": "https://www.plentymarkets.com/"
+          "label": "Kaufland: Datenpflege per API/Schnittstelle",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/datenpflege-per-api-schnittstelle/"
         },
         {
-          "label": "Shopware Kaufland-Plugin",
-          "url": "https://store.shopware.com"
+          "label": "Kaufland: Seller API Playground",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/seller-api-playground/"
         },
         {
-          "label": "JTL eazyAuction (Marketplace)",
-          "url": "https://www.jtl-software.de/jtl-eazyauction"
+          "label": "JTL-Wawi (Anbieterprofil)",
+          "url": "/anbieter/jtl-wawi"
         },
         {
-          "label": "Tradebyte (Multichannel)",
-          "url": "https://www.tradebyte.com"
+          "label": "plentymarkets (Anbieterprofil)",
+          "url": "/anbieter/plentymarkets"
         },
         {
-          "label": "Channable",
-          "url": "https://www.channable.com"
+          "label": "Billbee (Anbieterprofil)",
+          "url": "/anbieter/billbee"
+        },
+        {
+          "label": "Afterbuy (Anbieterprofil)",
+          "url": "/anbieter/afterbuy"
+        },
+        {
+          "label": "Xentral (Anbieterprofil)",
+          "url": "/anbieter/xentral"
+        },
+        {
+          "label": "Tradebyte (Anbieterprofil)",
+          "url": "/anbieter/tradebyte"
+        },
+        {
+          "label": "Channable (Anbieterprofil)",
+          "url": "/anbieter/channable"
+        },
+        {
+          "label": "Lengow (Anbieterprofil)",
+          "url": "/anbieter/lengow"
+        },
+        {
+          "label": "Shopware (Anbieterprofil)",
+          "url": "/anbieter/shopware"
         }
       ],
-      "warning": "Manueller CSV-Workflow bei > 100 SKUs ist Selbstmord. Connector ist Pflicht-Investition. Plenty/JTL sparen 5-15h Pflege/Woche.",
+      "warning": "Wer auf mehreren Marktplätzen verkauft und den Bestand von Hand pflegt, überverkauft früher oder später. Händlerbedingte Stornos zählen bei Kaufland in die Stornoquote, Zielwert unter 1 %.",
       "extendedNotes": [
-        "Direkter manueller Upload: möglich aber bei > 50 SKUs unrealistisch. Bei < 50 SKUs + niedriger Update-Frequenz: CSV-Upload reicht (gratis).",
-        "Plentymarkets vs. Shopware: Plenty wenn Multi-Marketplace (Amazon + Kaufland + eBay + eigener Shop) zentral. Shopware wenn primärer eigener Shop, Marketplaces als Add-On.",
-        "JTL eazyAuction ist DE-Standard für viele kleine Händler, günstig + alle Marktplätze (eBay, Amazon, Kaufland, Otto, Hood, Real, Idealo) inkludiert.",
-        "Tradebyte ist Premium-Connector für Fashion/Lifestyle-Brands, PIM + Multichannel + EDI in einem, ab ~79 €/Mon.",
-        "Channable ist Feed-Management-Tool: ideal für Listing-Optimierung + Multi-Marketplace-Push, weniger für Bestellungs-Sync.",
-        "Bestands-Tipp: gleiche Lager-Quelle für Amazon + Kaufland + Shop → automatisches Multi-Channel-Stock-Management. Vermeidet Out-of-Stock-Strafen bei Kaufland."
+        "Kaufland betreibt eine eigene Schnittstelle (Marketplace Seller API). Kaufland nennt als Anbindungswege die eigene API und die Partner im Technologiepartner-Netzwerk. Ältere Anleitungen sprechen von einem Mirakl-Connector; auf Kauflands Seiten taucht Mirakl nicht auf.",
+        "Warenwirtschaft (JTL, plentymarkets, Xentral, Billbee, Afterbuy) lohnt sich, wenn du mehrere Kanäle aus einem Bestand bedienst. Feed-Tools (Channable, Lengow) sind stark bei Produktdaten, Bestellungen laufen dann meist über ein anderes System.",
+        "Selbst machen oder abgeben: Für die Einrichtung gibt es im Kaufland-Agenturpartner-Netzwerk Dienstleister. Lass dir vorher zeigen, welche Prozesse (Artikel, Bestand, Bestellungen, Retouren, Rechnungen) automatisch laufen.",
+        "Kosten: Preise der Software-Anbieter auf deren Preisseiten prüfen; viele rechnen nach Bestellungen oder Kanälen ab."
       ],
-      "description": "Kaufland läuft auf Mirakl. Direkter API-Zugang über Mirakl Connect. Connector-Tools (Plentymarkets, Shopware, JTL, Tradebyte, Channable) automatisieren Produkt-Sync, Bestand, Bestellungen, Tracking-Updates, sonst manueller CSV-Upload."
+      "description": "Kaufland bietet das Seller Portal, Datei-Import (CSV/XML) und die eigene Marketplace Seller API. Warenwirtschaften und Shopsysteme aus dem Technologiepartner-Netzwerk binden Produkte, Bestand, Bestellungen und Rechnungen automatisch an."
     },
     "buy-box": {
       "checklist": [
-        "Konkurrenz auf bestehenden Kaufland-Listings analysieren, Preise + Lieferzeit + Bewertung",
-        "Repricer-Tool einrichten: Min-Preis (= Marge ≥ 15%), Max-Preis (= UVP), Strategie (Match Lowest, Beat Lowest, etc.)",
-        "Performance-Score über 95% halten (siehe performance-Step), schlägt Preis bei knappem Buy-Box-Race",
-        "Lieferzeit auf 1-2 Werktage halten, kürzere Lieferzeit = Buy-Box-Vorteil",
-        "Bestand niemals unter 5 Stk fallen lassen, Out-of-Stock = automatischer Buy-Box-Verlust",
-        "Bei dünnen Margen: höherer Preis + bessere Lieferzeit beats Lowest-Preis",
-        "Eigene Listings (Solo-Verkäufer) = automatische Buy-Box, keine Konkurrenz"
+        "Prüfen, ob andere Händler dasselbe Produkt (gleiche EAN) anbieten",
+        "Preis, Versandkosten und Lieferzeit wettbewerbsfähig halten",
+        "Smart Pricing aktivieren: Tiefstpreis hinterlegen, dann zwischen Standard und Plus wählen",
+        "Bestand aktuell halten, ausverkaufte Angebote verlieren die BuyBox",
+        "Keine ungültigen Artikel und keine nicht gefundenen EANs im Konto",
+        "Preise, Lieferkosten und Lieferzeiten möglichst gleich wie auf anderen Plattformen"
       ],
       "externalLinks": [
         {
-          "label": "Repricer.com",
-          "url": "https://www.repricer.com"
+          "label": "Kaufland: BuyBox",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/ihre-performance/buybox/"
         },
         {
-          "label": "Bqool (EU)",
-          "url": "https://www.bqool.com"
-        },
-        {
-          "label": "RepricerExpress",
-          "url": "https://www.repricerexpress.com"
+          "label": "Kaufland: Smart Pricing",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/smart-pricing/"
         }
       ],
       "extendedNotes": [
-        "Buy-Box-Algorithmus ist NICHT öffentlich, aber Kaufland-eigenes Whitepaper bestätigt: Preis nicht alleiniger Faktor (Hervorhebung von Performance + Lieferzeit).",
-        "Solo-Verkäufer-Strategie: eigene SKUs ohne Mitbewerb (Bundle, Brand-USPs), keine Buy-Box-Konkurrenz, eigene Marge schützen.",
-        "Konsolidierter-Listing-Strategie: andocken auf bestehenden hochfrequenten Listings → Volumen mit niedrigerer Marge, aber höhere Sichtbarkeit.",
-        "Repricing-Modi: 'Match Lowest' (gleicher Preis wie günstigster), 'Beat Lowest' (1 Cent unter günstigstem), 'Velocity' (Preis-Optimierung nach Verkaufs-Geschwindigkeit).",
-        "Trick: Repricer lässt sich pausieren wenn alle Konkurrenten Out-of-Stock, dann kannst du Preis hochsetzen ohne Buy-Box zu verlieren."
+        "Smart Pricing Standard passt deinen Preis so an, dass er beim Gewinn der BuyBox dem zweitbesten Angebot entspricht (wie eine Zweitpreis-Auktion). Bei gleichem Mindestpreis gewinnt das Angebot mit der schnellsten Lieferzeit.",
+        "Smart Pricing Plus berücksichtigt zusätzlich den günstigsten online verfügbaren Preis inkl. Versand (aus Preisvergleichern) und kann deinen Preis senken oder erhöhen, nie unter deinen Tiefstpreis.",
+        "Aktiviert wird Smart Pricing, sobald du einen Tiefstpreis hinterlegst (Portal, Datei-Import Spalte minimum_price oder API).",
+        "Externe Repricer brauchst du dafür nicht zwingend. Wer mehrere Marktplätze zentral repricen will, vergleicht Anbieter wie SELLERLOGIC oder BQool.",
+        "Bist du der einzige Anbieter einer EAN (z. B. Eigenmarke), hast du die BuyBox ohne Preiskampf."
       ],
-      "description": "Kaufland-Buy-Box (= Verkäufer mit 'Jetzt kaufen'-Button) wird vergeben nach: Preis (50%), Lieferzeit (20%), Performance-Score (20%), Bestand (10%). Bei mehreren Anbietern auf gleicher Listing-Seite."
+      "description": "Teilen sich mehrere Händler ein Produkt, bekommt eines die BuyBox. Kaufland nennt Preis, Lieferzeit und gleiche Angaben wie auf anderen Plattformen als Hebel und bietet mit Smart Pricing eine eingebaute Preisanpassung."
     },
     "compliance": {
       "checklist": [
-        "LUCID Verpackungsregister (Pflicht ALLE Verkäufer)",
-        "Systembeteiligung beim dualen System",
-        "WEEE/EAR-Registrierung (Elektronik)",
-        "BattDG-Registrierung (Batterien)",
-        "CPNP-Notifikation (Kosmetik EU)",
-        "Hersteller-Adresse + Kontakt korrekt im Listing"
+        "LUCID-Registrierung (Verpackungsregister, nach VerpackDG) und Systembeteiligung",
+        "Elektrogeräte: WEEE-Registrierungsnummer der stiftung ear",
+        "Batterien: Registrierung nach Batterierecht",
+        "Kosmetik: CPNP-Notifizierung und verantwortliche Person",
+        "GPSR: Hersteller bzw. verantwortliche Person und Sicherheitsinformationen",
+        "Für FR, IT, ES, NL: eigene EPR-Registrierungen je Land oder EPR-Service by Kaufland",
+        "Energielabel bei elektronischen Produkten, wo vorgeschrieben",
+        "Konformitätserklärungen bereithalten"
       ],
       "externalLinks": [
         {
-          "label": "LUCID",
+          "label": "Kaufland: EPR-Richtlinien",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/epr-richtlinien/"
+        },
+        {
+          "label": "Kaufland: EPR-Service by Kaufland",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/epr-richtlinien/epr-service-by-kaufland/"
+        },
+        {
+          "label": "Kaufland: GPSR",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/gpsr/"
+        },
+        {
+          "label": "Kaufland: EU-Verpackungsverordnung (PPWR)",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/eu-ppwr/"
+        },
+        {
+          "label": "LUCID Verpackungsregister",
           "url": "https://lucid.verpackungsregister.org"
         },
         {
-          "label": "WEEE/EAR",
-          "url": "https://www.stiftung-ear.de"
+          "label": "→ Guide: WEEE-Registrierung",
+          "url": "/guides/weee-registrierung"
+        },
+        {
+          "label": "→ Ratgeber: LUCID anmelden",
+          "url": "/ratgeber/lucid-verpackungsregister-anmelden"
         }
       ],
-      "description": "Wie Amazon: LUCID, WEEE, BattDG, CPNP, Kaufland prüft bei Onboarding und kann Account sperren."
+      "description": "LUCID, WEEE, Batterien, Kosmetik und GPSR wie bei Amazon. Für Frankreich, Italien, Spanien und die Niederlande brauchst du zusätzlich EPR-Registrierungen je Land, die Kaufland gegen Gebühr übernehmen kann.",
+      "extendedNotes": [
+        "EPR-Service by Kaufland: Kaufland übernimmt in einigen Ländern Registrierung, Berechnung und Meldung der Öko-Beiträge. Servicegebühr 1,90 € je Produktkategorie und Monat, nur in Monaten mit Verkäufen; die Öko-Beiträge selbst werden ohne Aufschlag weiterberechnet (Stand 07.12.2026).",
+        "Seit dem 12.08.2026 gilt in Deutschland das Verpackungsrecht-Durchführungsgesetz (VerpackDG). Die LUCID-Registrierung bleibt Pflicht."
+      ]
     },
     "versand": {
       "checklist": [
-        "Versand-Tarif Kaufland-konform (Standard 4,99 €, Express 7,99 €)",
-        "DHL Geschäftskunden / Hermes / DPD anbinden",
-        "Sendcloud-Integration (Multi-Carrier + automatische Tracking-Updates)",
-        "Tracking-Pflicht: Nummer in Seller Center binnen 2 Tagen eintragen",
-        "Optional: Kaufland Fulfillment (KFS), Lager + Versand durch Kaufland"
+        "Versandgruppen im Seller Portal anlegen: Transportzeit je Region",
+        "Bearbeitungszeit je Angebot realistisch setzen (Lieferfenster = Bearbeitungszeit + Transportzeit)",
+        "Jede Sendung mit gültiger Sendungsnummer versenden",
+        "Paketdienst anbinden (DHL, DPD, GLS, Hermes, UPS) oder Versandtool wie Sendcloud",
+        "Retourenadresse in der EU hinterlegen und Retouren-Einstellungen prüfen",
+        "Optional: Fulfillment by Kaufland prüfen"
       ],
       "externalLinks": [
         {
-          "label": "Kaufland Fulfillment Service",
-          "url": "https://verkaeufer.kaufland.de/produkte/kaufland-fulfillment.html"
+          "label": "Kaufland: Versand-Einstellungen",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/einstellungen/versand-einstellungen/"
         },
         {
-          "label": "Sendcloud",
-          "url": "https://www.sendcloud.de"
+          "label": "Kaufland: Retouren-Einstellungen",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/einstellungen/retouren-einstellungen/"
+        },
+        {
+          "label": "Kaufland: Liefer-Performance KPI",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/ihre-performance/service-performance/liefer-performance-kpi/"
+        },
+        {
+          "label": "Sendcloud (Anbieterprofil)",
+          "url": "/anbieter/sendcloud"
+        },
+        {
+          "label": "DHL Geschäftskunden (Anbieterprofil)",
+          "url": "/anbieter/dhl-geschaeftskunden"
+        },
+        {
+          "label": "→ Versand-Vergleich DE",
+          "url": "/tools/vergleich-versand-de"
         }
       ],
-      "description": "Kaufland erwartet Versand binnen 2 Werktagen ab Bestellung. Tracking-Nummer Pflicht. Eigener Versand (DHL via Sendcloud) oder Kaufland Fulfillment (KFS)."
+      "description": "Das Lieferfenster für Kunden ergibt sich aus Bearbeitungszeit und Transportzeit. Kaufland erwartet, dass höchstens 10 % zu spät und höchstens 10 % zu früh ankommen und mindestens 80 % der Sendungen eine Sendungsnummer haben.",
+      "extendedNotes": [
+        "Zielwerte laut Kaufland: verfrüht und verspätet zugestellte Bestelleinheiten jeweils höchstens 10 %, Rate verfolgbarer Sendungen mindestens 80 % (Stand 07.12.2026).",
+        "Verzögert dein Paketdienst, verlängere die Lieferzeit vorübergehend, statt Verspätungen zu sammeln.",
+        "Versandkosten für Kunden legst du selbst fest. Die Provision wird auch auf die Versandkosten berechnet."
+      ]
     },
     "rechnung": {
       "checklist": [
-        "Rechnung pro Bestellung (Kaufland sendet Daten via API)",
-        "Easybill / Lexoffice / sevDesk integrieren",
-        "USt-Behandlung: 19 % Standard / 7 % Lebensmittel/Bücher",
-        "OSS-Anmeldung wenn EU-Verkäufe geplant",
-        "Rechnungsnummer fortlaufend"
+        "Rechnung an Kunden selbst ausstellen und per Seller Portal, Schnittstelle oder API hochladen",
+        "USt-Satz des Landes, in dem der Kunde sitzt (bei EU-Fernverkäufen über 10.000 €)",
+        "Fortlaufende Rechnungsnummern",
+        "Polen: BDO-Nummer auf der Rechnung angeben",
+        "Recyclingabgaben in Ländern, die das verlangen, separat ausweisen",
+        "Buchhaltungs-Tool anbinden (z. B. lexoffice, sevDesk, Easybill)"
       ],
       "externalLinks": [
         {
-          "label": "Easybill (Marketplace-Rechnungen)",
-          "url": "https://www.easybill.de"
+          "label": "Kaufland: Kundenrechnungen",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/kundenrechnungen/"
         },
         {
-          "label": "→ Anbieter-Vergleich Buchhaltung",
-          "url": "/anbieter#buchhaltung"
+          "label": "Kaufland: Steuersätze",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/steuersaetze/"
+        },
+        {
+          "label": "Easybill (Anbieterprofil)",
+          "url": "/anbieter/easybill"
+        },
+        {
+          "label": "lexoffice (Anbieterprofil)",
+          "url": "/anbieter/lexoffice"
+        },
+        {
+          "label": "sevDesk (Anbieterprofil)",
+          "url": "/anbieter/sevdesk"
+        },
+        {
+          "label": "Billbee (Anbieterprofil)",
+          "url": "/anbieter/billbee"
         }
       ],
-      "description": "Pflicht: Rechnung mit Kunden-Adresse + USt-Ausweis + USt-ID. Idealerweise per Buchhaltungs-Tool wie Lexoffice/sevDesk + Easybill für Marketplace-Rechnungen."
+      "description": "Rechnungen an Kunden stellst du selbst aus und lädst sie hoch. Kaufland stellt dir die Provision in Rechnung und liefert am 1. jedes Monats die Monatsabrechnung.",
+      "extendedNotes": [
+        "Kunden-Tickets mit dem Grund \"Rechnung\" zählen in die händlerbedingte Ticketrate. Lade die Rechnung deshalb direkt beim Versand hoch.",
+        "Landessprache ist laut Kaufland nicht Pflicht, lokale Behörden können bei einer Prüfung aber Rechnungen in der Landessprache verlangen."
+      ]
     },
     "ppc": {
       "checklist": [
-        "Auto-Kampagne starten: 10-15 €/Tag, Amazon-ähnlich entdeckt Kaufland Keywords automatisch",
-        "Search-Term-Report nach 7 Tagen analysieren: gut konvertierende Begriffe in Manual-Kampagne übernehmen",
-        "Manual-Kampagne: Top-10-Keywords aus Helium10/Sellerboard mit höherem Bid (CPC 0,30-0,80 €)",
-        "Sponsored Brands (Logo + 3-Produkte oben in der Suche): 10-20 €/Tag, Brand-Awareness-Push",
-        "Negative Keywords pflegen wöchentlich (Klicks ohne Sale aussortieren)",
-        "Listing-SEO: Titel mit Top-Keyword vorne, Bullet Points mit Long-Tail-Keywords, Beschreibung mit semantischen Verwandten",
-        "Kategorie-Page-Sichtbarkeit: in 'Top-Verkauft'-Filter erscheinen, Verkäufe + Reviews + Performance-Score treiben Ranking",
-        "Conversion-Optimierung: A/B-Test Hauptbild (mit Kaufland-Tool oder manuell)"
+        "Sponsored Product Ads im Seller Portal starten, die 30 € Monatsguthaben aus Basic/Plus nutzen",
+        "Mit automatischer Kampagne beginnen, dann manuelle Gebote auf Produktebene testen",
+        "Gebote: Mindestgebot 0,01 €; du zahlst den Preis des zweithöchsten Gebots",
+        "Sponsored Brand Ads für deine Marke prüfen",
+        "Produktdaten zuerst vollständig machen: Kaufland verknüpft Suchbegriffe anhand deiner Produkte",
+        "Wöchentlich Kosten je Verkauf prüfen und schwache Produkte aus Kampagnen nehmen"
       ],
       "externalLinks": [
         {
-          "label": "Kaufland Sponsored Products",
-          "url": "https://werbung.kaufland.de"
+          "label": "Kaufland: Sponsored Product Ads",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/ihre-performance/sponsored-ads/sponsored-product-ads/"
         },
         {
-          "label": "Kaufland Marketing Cloud",
-          "url": "https://werbung.kaufland.de/de/login"
-        },
-        {
-          "label": "Kaufland Seller-Insights (Reports)",
-          "url": "https://sellerportal.kaufland.de"
+          "label": "Kaufland: Sponsored Brand Ads",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/ihre-performance/sponsored-ads/sponsored-brand-ads/"
         }
       ],
       "extendedNotes": [
-        "Kaufland-PPC-Vorteil vs. Amazon: deutlich niedrigere CPC (0,15-0,50 € vs. 0,80-2,00 € bei Amazon DE) bei vergleichbarer Conversion-Rate (3-6%).",
-        "Sweet-Spot-Tagesbudget Launch: 20-40 € verteilt über Auto + Manual + Sponsored Brands.",
-        "Skalierungs-Faustregel: TACoS 10-15% nach 60 Tagen ist erreichbar (vs. 15-20% bei Amazon).",
-        "Kaufland Marketing Cloud: zentrales Tool für Sponsored-Products-Verwaltung + Reports + Bid-Management. Login mit Seller-Account.",
-        "Algorithmus-Fakt: Kaufland gibt aktiven Sellers (täglich Bestand-Updates, schneller Versand) Sichtbarkeits-Boost."
+        "Sponsored Product Ads erscheinen auf Kategorie-, Suchergebnis- und Produktdetailseiten. Abgerechnet wird pro Klick in einer Auktion; laut Kaufland zahlst du den Preis des zweithöchsten Gebots (Stand 07.12.2026).",
+        "Wie hoch die Klickpreise in deiner Kategorie sind, zeigt nur ein Test. Starte klein und erhöhe dort, wo Verkäufe kommen."
       ],
-      "description": "Eigenes Werbeformat ähnlich Amazon PPC. Auto + Manual Keywords. Klick-basiert, CPC ab 0,15 € (vs. Amazon DE ~0,80 €). Kleines Budget reicht oft für Top-Sichtbarkeit (kleinere Konkurrenz). SEO über Listing-Optimierung."
+      "description": "Kaufland Sponsored Product Ads werden pro Klick abgerechnet, das Mindestgebot liegt bei 0,01 €. Beide Tarife enthalten 30 € Werbeguthaben im Monat."
     },
     "tooling-reviews-cs": {
       "checklist": [
-        "**Reviews-Strategie Kaufland**: nach Lieferung manuelle Bewertungs-Anfrage via Seller Center ODER automatisiert via eDesk/Replyco. KEINE Anreize für 5-Sterne (TOS-Verstoß)",
-        "**Insert-Card-Strategie** (TOS-konform): in Verpackung Setup-Manual + 'Kontaktiere uns vor Bewertung'-Karte → reduziert negative Reviews 30-50 %",
-        "**Customer-Service-Tools**: eDesk (Multi-Marketplace-Helpdesk inkl. Kaufland, 60-300 €/Mon), Replyco (DACH-fokussiert, 30-200 €/Mon), Gorgias (E-Commerce-Standard, 50-300 €/Mon). Pflicht für SLA < 24h",
-        "**Multi-Marketplace-Sync** (Amazon + Kaufland + eBay + Idealo + Otto + eigener Shop): Channable (Mid-Market, 39-1.000 €/Mon), Lengow (Enterprise), Tradebyte (Fashion-Spezialist), JTL eazyAuction (DACH-Klassiker)",
-        "**Repricer für Multi-Marketplace**: Sellerlogic (DACH-Standard, regelbasiert für Kaufland + Amazon), BqoolEU (KI-basiert), RepricerExpress (günstig)",
-        "**Returns-Management**: Loop Returns oder AfterShip Returns mit Multi-Marketplace-Support, automatisiert Refund-Workflow + Restocking",
-        "**Performance-Boost**: Kaufland gibt Sellers mit täglichen Bestand-Updates Sichtbarkeits-Boost, automatisierter Sync via Connector ist nicht optional",
-        "**Account-Manager-Beziehung**: ab > 5.000 €/Mon Revenue Kaufland-Account-Manager kontaktieren (Email an Onboarding-Team), direkter Support für Issues"
+        "Kundenanfragen innerhalb von 48 Stunden beantworten (Kaufland erwartet 100 %), Wochenenden und Feiertage zählen nicht",
+        "Vertretung für Urlaub und Krankheit regeln",
+        "Helpdesk mit Kaufland-Anbindung prüfen, z. B. eDesk, Replyco oder Zendesk",
+        "Keine Gegenleistung für Bewertungen anbieten",
+        "Bestand über alle Kanäle zentral führen (Warenwirtschaft oder Multichannel-Tool)",
+        "Retourenprozess so aufsetzen, dass Erstattungen schnell laufen"
       ],
       "externalLinks": [
         {
-          "label": "Kaufland Bewertungs-Anfrage (manuell im Seller Center)",
-          "url": "https://sellerportal.kaufland.de"
+          "label": "Kaufland: Kundenservice-KPIs",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/ihre-performance/service-performance/kundenservice-kpis/"
         },
         {
-          "label": "FeedbackFive (Multi-Marketplace-Reviews)",
-          "url": "https://www.feedbackfive.com"
+          "label": "eDesk (Anbieterprofil)",
+          "url": "/anbieter/edesk"
         },
         {
-          "label": "eDesk (Multi-Channel-Helpdesk DACH)",
-          "url": "https://www.edesk.com"
+          "label": "Replyco (Anbieterprofil)",
+          "url": "/anbieter/replyco"
         },
         {
-          "label": "Replyco (Marketplace-Helpdesk)",
-          "url": "https://www.replyco.com"
+          "label": "Zendesk (Anbieterprofil)",
+          "url": "/anbieter/zendesk"
         },
         {
-          "label": "Gorgias (E-Commerce-Helpdesk)",
-          "url": "https://www.gorgias.com"
+          "label": "Channable (Anbieterprofil)",
+          "url": "/anbieter/channable"
         },
         {
-          "label": "Channable (Multi-Channel-Feeds)",
-          "url": "https://www.channable.com"
-        },
-        {
-          "label": "Lengow (Enterprise Multi-Channel)",
-          "url": "https://www.lengow.com"
-        },
-        {
-          "label": "Tradebyte (Fashion/Premium)",
-          "url": "https://www.tradebyte.com"
-        },
-        {
-          "label": "Sellerlogic Repricer (auch Kaufland)",
-          "url": "https://www.sellerlogic.com"
-        },
-        {
-          "label": "Loop Returns / AfterShip Returns",
-          "url": "https://www.loopreturns.com"
-        },
-        {
-          "label": "→ Reseller Marketplace-Setup Playbook",
-          "url": "/playbook/reseller-marketplace-setup"
+          "label": "JTL-Wawi (Anbieterprofil)",
+          "url": "/anbieter/jtl-wawi"
         }
       ],
       "extendedNotes": [
-        "**Reviews-Math Kaufland**: nach 6 Monaten konstanter Bewertungs-Anfrage typisch 5-15 % Customer geben Review. Pflicht für Buy-Box-Score-Rate (siehe performance-Step).",
-        "**eDesk vs. Replyco**: eDesk hat tieferes Kaufland-Integration (Bestellungs-Sync direkt aus Seller Portal), Replyco ist günstiger aber weniger Kaufland-Features.",
-        "**Multi-Channel-ROI**: gleiches Inventar auf Amazon + Kaufland + eBay + Idealo via Channable = 100-300 % Revenue-Boost ohne Marketing-Cost. Connector amortisiert sich ab 30k €/Mon.",
-        "**Kaufland-Reviews-Boost-Period**: in den ersten 90 Tagen sind Reviews extrem ranking-relevant (Newcomer-Boost-Algorithmus). Aktive Bewertungs-Anfrage in Phase-1 = 6-12 Monate Vorsprung."
+        "Händlerbedingte Tickets entstehen durch Lieferverzug, nicht erhaltene, unvollständige oder falsche Lieferung, Defekt/Schaden und fehlende Rechnung. Kaufland zeigt dir die Rate wöchentlich im Seller Portal.",
+        "Ein Helpdesk lohnt sich, sobald du mehrere Marktplätze bedienst. Prüf vor dem Kauf, ob Kaufland-Tickets direkt angebunden sind und was das Tool je Nutzer kostet."
       ],
-      "description": "Kaufland-Skalierung jenseits Listing: Review-Building (Kaufland-eigenes System), Customer-Service-Tools für SLA < 24h, Multi-Marketplace-Sync mit Amazon/eBay/Idealo via Channel-Tools."
+      "description": "Kundenservice ist bei Kaufland eine gemessene Kennzahl: Erstantwort innerhalb von 48 Stunden bei allen Tickets. Dazu kommen Bestandsabgleich über alle Kanäle und ein sauberer Retourenprozess."
     },
     "expansion": {
       "checklist": [
-        "Im Seller Center: 'Global Marketplace' aktivieren, Pflicht-Update zu USt-Daten + Versand-Settings",
-        "OSS-Anmeldung beim BZSt (kostenlos, 1-2 Wochen Bearbeitung), Pflicht ab 10.000 € EU-Verkäufen/Jahr",
-        "Listing-Übersetzungen: AT (DE-Version reicht), CZ (Tschechisch), SK (Slowakisch), PL (Polnisch)",
-        "Kategorien + Attribute pro Marktplatz validieren, leichte Unterschiede in Klassifikation",
-        "Versand-Tarife setzen: AT (DHL Standard ~5,99 €), CZ/SK (Zásilkovna/PPL ~6,99 €), PL (InPost/DPD ~7,99 €)",
-        "Lieferzeit kommunizieren: AT 2-4 Werktage, CZ/SK 3-5, PL 3-5",
-        "Retouren-Adresse je Land klären (oder zentrale Adresse mit Retouren-Service wie ReBOUND/Returnista)",
-        "USt-Sätze in Listing-Backend pro Land: AT 20%, CZ 21%, SK 20%, PL 23% (Standard)",
-        "OSS-Quartals-Meldung in DE einrichten (alle EU-Verkäufe gesammelt deklarieren)",
-        "Kundenservice mehrsprachig (Englisch reicht für CZ/SK/PL, lokale Sprachen optional aber Conversion-treibend)"
+        "Länder wählen: Kaufland betreibt Marktplätze in DE, AT, CZ, SK, PL, FR, IT, ES und NL; die Grundgebühr gilt für alle",
+        "Steuer klären: als EU-Händler OSS-Verfahren oder eine USt-IdNr. je Land; für Kaufland.es ist eine im VIES gültige USt-IdNr. Pflicht",
+        "Ab mehr als 10.000 € Fernverkäufen an Privatkunden in andere EU-Länder gilt die USt des Ziellands",
+        "Rechtstexte je Verkaufsland hinterlegen",
+        "Produktdaten übersetzen; Kundenkommunikation in der Landessprache des Marktplatzes",
+        "EPR-Pflichten je Land (FR, IT, ES, NL) erfüllen oder EPR-Service by Kaufland nutzen",
+        "Polen: BDO-Nummer auf Rechnungen",
+        "Versand und Retouren je Land festlegen"
       ],
       "externalLinks": [
         {
-          "label": "Kaufland Global Marketplace",
-          "url": "https://verkaeufer.kaufland.de/global/"
+          "label": "Kaufland: Steuerliche Registrierung",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/steuerliche-registrierung/"
         },
         {
-          "label": "OSS-Anmeldung (BZSt)",
-          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/UStOSS/ustoss_node.html"
+          "label": "Kaufland: International verkaufen",
+          "url": "https://www.kauflandglobalmarketplace.com/expand-your-business/"
         },
         {
-          "label": "DeepL Pro (Übersetzung)",
-          "url": "https://www.deepl.com/pro"
+          "label": "BZSt: One-Stop-Shop (OSS)",
+          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/One-Stop-Shop_EU/one_stop_shop_eu_node.html"
         },
         {
-          "label": "Sendcloud International",
-          "url": "https://www.sendcloud.de"
+          "label": "→ Guide: OSS-Anmeldung",
+          "url": "/guides/oss-anmeldung"
+        },
+        {
+          "label": "DeepL Pro (Anbieterprofil)",
+          "url": "/anbieter/deepl-pro"
         }
       ],
-      "warning": "OSS-Pflicht ab 10.000 € EU-grenzüberschreitend Pflicht. Bei Versäumnis: ausländische USt-IDs in jedem EU-Land separat (extrem teuer + komplex). OSS JETZT anmelden, bevor du expandierst.",
+      "warning": "OSS ist keine Pflicht, sondern ein Meldeverfahren: Über 10.000 € EU-Fernverkäufen schuldest du die USt des Ziellands. Entweder meldest du sie zentral über OSS beim BZSt (quartalsweise) oder du registrierst dich in jedem Land einzeln.",
       "extendedNotes": [
-        "Kaufland Global Marketplace ist DAS Argument für Kaufland: Amazon EU verlangt separate Konten pro Land + EFN/PAN-EU komplex. Kaufland: 1 Account, 5 Märkte.",
-        "Tschechische Republik (CZ): 10,5 Mio. Einwohner, ~30 % E-Commerce-Wachstum/Jahr 2024-25. Niedriger Wettbewerb auf Kaufland.cz.",
-        "Slowakei (SK): 5,5 Mio. Einwohner, 20 % E-Commerce-Wachstum. Versand günstig via Zásilkovna (~3-5 €).",
-        "Polen (PL): 38 Mio. Einwohner, größter CEE-Markt, schnell wachsend. Allegro ist dominanter Marktplatz, Kaufland.pl als Alternative für deutsche Brands.",
-        "Österreich (AT): 9 Mio. Einwohner, deutsches Listing reicht, Versand DHL Standard. Quick-Win wenn DE bereits läuft.",
-        "OSS-Trick: für Verkäufe < 10.000 € EU-grenzüberschreitend reicht DE-USt (Cleinunternehmer-USt). Über 10k jährlich: OSS-Pflicht (Quartals-Meldung in DE für alle EU).",
-        "Realistische Skalierung: nach 6-12 Monaten DE-Erfolg → AT zuschalten (kein Aufwand) → nach 12-18 Monaten CZ + SK testen → PL als großer Markt erst wenn klare Skalierung."
+        "10.000-€-Schwelle (§ 3c Abs. 4 UStG): Liegen die Fernverkäufe an Privatkunden in andere EU-Länder im Vorjahr und im laufenden Jahr nicht über 10.000 €, gilt deutsche USt. Kleinunternehmer-Regeln sind davon getrennt zu prüfen.",
+        "Österreich ist für deutsche Händler der einfachste Einstieg (gleiche Sprache). Für CZ, SK, PL, FR, IT, ES und NL brauchst du Übersetzungen und Kundenservice in der Landessprache.",
+        "Selbst machen oder abgeben: Übersetzungen mit DeepL vorbereiten und von Muttersprachlern prüfen lassen. Für OSS und ausländische Registrierungen lohnt ein Steuerberater oder ein Dienst wie Taxdoo oder hellotax."
       ],
-      "description": "Kaufland Global Marketplace (gestartet 2023) deckt seit 2024 auch CZ + SK + PL ab. Eine Anmeldung, 5 Märkte. Pflicht für Expansion: OSS-Anmeldung in DE + Übersetzungen + lokale Versand-Tarife."
+      "description": "Eine Grundgebühr deckt alle neun Kaufland-Marktplätze (DE, AT, CZ, SK, PL, FR, IT, ES, NL). Für jedes weitere Land brauchst du Steuerregistrierung oder OSS, Rechtstexte, Übersetzungen, Kundenservice in der Landessprache und ggf. EPR-Registrierungen."
     },
     "performance": {
       "checklist": [
-        "Wöchentlich Performance-Dashboard prüfen (Score + Notifications)",
-        "Lieferzeit-Einhaltung: Tracking-Nummer binnen 2 Werktagen eintragen + Status 'Versendet' setzen",
-        "Stornierungs-Vermeidung: Bestand sauber synchronisieren (Out-of-Stock-Stornos sind Score-Killer)",
-        "Reklamationen: Customer-Service binnen 24h antworten, kulant agieren bei Bagatell-Beträgen",
-        "A-bis-Z-Garantie-Fälle: präventiv Refund anbieten bevor Kaufland eingreift",
-        "Customer-Messages-Dashboard: SLA 24h Antwortzeit (Werktage)",
-        "Bei Score-Drop: SOFORT Ursachenanalyse + Plan-of-Action ans Kaufland-Onboarding-Team senden",
-        "Versicherung: Produkthaftpflicht (Hiscox, Allianz ab ~30 €/Mon) + Versand-Versicherung (Sendcloud-inklusive)"
+        "Wöchentlich die Service-Performance im Seller Portal prüfen",
+        "Ticketreaktionszeit: alle Tickets innerhalb von 48 Stunden beantworten (Ziel 100 %)",
+        "Händlerbedingte Stornoquote unter 1 % halten (Monatswert)",
+        "Verspätete und verfrühte Zustellungen jeweils höchstens 10 %",
+        "Rate verfolgbarer Sendungen mindestens 80 %",
+        "Händlerbedingte Ticketrate beobachten (Lieferverzug, fehlende Lieferung, Falschlieferung, Defekt, Rechnung)",
+        "Feiertage im Verkaufsland bei Lieferzeiten berücksichtigen"
       ],
       "externalLinks": [
         {
-          "label": "Kaufland Performance-Dashboard",
-          "url": "https://sellerportal.kaufland.de"
+          "label": "Kaufland: Service-Performance",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/ihre-performance/service-performance/"
         },
         {
-          "label": "Kaufland Verkäufer-Hilfe",
-          "url": "https://verkaeufer.kaufland.de/hilfe.html"
+          "label": "Kaufland: Kundenservice-KPIs",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/ihre-performance/service-performance/kundenservice-kpis/"
+        },
+        {
+          "label": "Kaufland: Liefer-Performance KPI",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/ihre-performance/service-performance/liefer-performance-kpi/"
         }
       ],
-      "warning": "Performance-Score < 70 % = Suspension-Risiko. Kaufland ist strenger als Amazon bei Lieferzeit-Einhaltung. Versand-Logistik ist Pflicht-Optimierung.",
+      "warning": "Kaufland kontaktiert Händler bei konkretem Handlungsbedarf und kann Verkaufsaktivitäten einschränken. Ausverkaufte Ware, falsche Preise und fehlerhafte Produktdaten zählen als händlerbedingte Stornos.",
       "extendedNotes": [
-        "Performance-Score-Formel 2026: Lieferzeit 40 % + Stornorate 25 % + Reklamations-/Retoure-Quote 20 % + Antwortzeit 15 %.",
-        "Lieferzeit ist KEY-Faktor: Versand-Lag > 2 Werktage drückt Score signifikant. Sendcloud-Tracking-Auto-Sync ist Pflicht.",
-        "Stornorate-Tipp: Bestand mit 5 Stk Sicherheits-Puffer fahren, vermeidet Out-of-Stock-Stornos die mehrfach Score belasten.",
-        "Reklamations-Quote-Reduktion: Listing-Klarheit (richtige Maße/Material), Verpackung-Schutz (Bruch vermeiden), realistische Bilder (Erwartungs-Management).",
-        "Bei Suspension: schneller als bei Amazon (typisch 5-14 Tage Recovery), aber Inventory-Lock-In bei KFS-Lager (siehe versand-Step).",
-        "Pro-Tipp: Kaufland-Account-Manager ab > 5.000 €/Mon Umsatz, direkter Kontakt für Issues, deutlich schnellere Suspension-Recovery."
+        "Händlerbedingte Stornogründe laut Kaufland: Ware nicht auf Lager, Preis falsch angegeben, Stornierung ohne Grund, fehlerhafte Produktdaten, Ware nicht erhalten, keine Reaktion des Händlers, Lieferverzug.",
+        "Ältere Anleitungen nennen einen \"Performance-Score\" mit festen Gewichtungen. Kaufland veröffentlicht stattdessen einzelne Kennzahlen mit Zielwerten; an diesen solltest du dich orientieren.",
+        "Produkthaftpflicht-Versicherung prüfen (Anbieter z. B. Hiscox, exali, siehe Anbieterprofile)."
       ],
-      "description": "Kaufland-Performance-Score (0-100): Lieferzeit-Einhaltung (40%), Stornierungsrate (25%), Reklamationsquote (20%), Antwortzeit (15%). Unter 80 % → Account-Warnung, unter 70 % → Suspension."
+      "description": "Kaufland misst einzelne Service-Kennzahlen: Ticketantwort binnen 48 Stunden (Ziel 100 %), händlerbedingte Stornos unter 1 %, verspätete bzw. verfrühte Zustellungen je höchstens 10 % und mindestens 80 % Sendungen mit Sendungsnummer."
     }
   },
   "creator-setup": {
@@ -4880,164 +4974,221 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "pan-eu-fba": {
     "modus-wahl": {
       "checklist": [
-        "Aktuelle EU-Verkäufe pro Land der letzten 6 Monate aus Seller Central exportieren",
-        "ROI-Kalkulation: Pan-EU spart 15-25 % FBA-Fees + Prime-Boost vs. USt-Setup-Kosten in 6 Ländern",
-        "Prüfen: Hauptkunden-Länder konzentriert oder verteilt? Bei Konzentration auf 2-3 Länder: gezielte Einzel-Reg statt Pan-EU",
-        "Modus für die nächsten 12 Monate festlegen (Wechsel ist möglich aber aufwendig)"
+        "Verkäufe der letzten Monate je Land aus Seller Central exportieren",
+        "Drei Wege vergleichen: EFN (Lager nur in DE, Versand ins EU-Ausland gegen grenzüberschreitende Gebühr), Programm Mitteleuropa (Lager in DE, PL, CZ für den deutschen Markt), Pan-EU (Lager in mehreren EU-Ländern)",
+        "Mit dem Amazon-Umsatzrechner die Versandgebühren je Weg für deine Top-Produkte vergleichen",
+        "USt-Aufwand dagegenrechnen: jedes Lagerland braucht eine eigene Registrierung und Meldungen",
+        "Prüfen, ob deine Produkte in allen Lagerländern verkehrsfähig sind (Sprache, Kennzeichnung, EPR)",
+        "Entscheidung für die nächsten 12 Monate treffen und Steuerberater einbinden"
       ],
       "externalLinks": [
         {
-          "label": "Amazon Pan-EU FBA Hilfe",
-          "url": "https://sellercentral.amazon.de/help"
+          "label": "Amazon: Versand in Europa (EFN, Pan-EU)",
+          "url": "https://sell.amazon.de/versand-durch-amazon/europa"
+        },
+        {
+          "label": "Amazon: Programm Mitteleuropa",
+          "url": "https://sell.amazon.de/versand-durch-amazon/central-europe-program"
+        },
+        {
+          "label": "Amazon-Umsatzrechner",
+          "url": "https://sellercentral-europe.amazon.com/revcalpublic"
+        },
+        {
+          "label": "→ Amazon-USt-Tool",
+          "url": "/tools/amazon-ust"
         }
       ],
       "extendedNotes": [
-        "EFN (Standard): Lager nur in DE, Verkauf nach EU mit höheren Versandkosten + längerer Lieferzeit. Vorteil: nur 1 USt-Registrierung (DE) + OSS.",
-        "Pan-EU: Amazon verteilt Inventory automatisch auf 7 Länder (DE/UK/FR/IT/ES/NL/PL). Vorteil: Prime-Versand in alle Länder + 25 % niedrigere FBA-Fees. Nachteil: USt-Registrierung in 6 zusätzlichen Ländern Pflicht.",
-        "CEE (DE+PL+CZ): Mid-Tier-Option. USt-Reg nur DE + PL + CZ. Schnellerer EU-Versand als EFN, weniger komplex als Pan-EU.",
-        "Sweet-Spot: bei < 500k € EU-Umsatz/Jahr → EFN + OSS. Bei 500k-2M € → CEE. Ab 2M € → Pan-EU.",
-        "Brexit-Auswirkung: UK ist NICHT mehr in Pan-EU enthalten, separate Pflicht-Registrierung + Setup für Amazon UK."
+        "EFN (Europäisches Versandnetzwerk): Amazon lagert nur lokal, du zahlst lokale Gebühren in Lagerländern und grenzüberschreitende EFN-Gebühren in den übrigen EU-Ländern. Steuerlich am einfachsten: deutsche Registrierung plus ggf. OSS.",
+        "Pan-EU laut Amazon (Stand 07.12.2026): Shops in Deutschland, Frankreich, Italien, Spanien, den Niederlanden, Polen, Schweden, Belgien und Irland. Du ermöglichst die Lagerung in mindestens zwei Ländern (aus Frankreich, Deutschland, Italien, Spanien), schickst den Bestand in ein EU-Logistikzentrum, und Amazon verteilt ihn ohne Zusatzkosten um. Amazon wirbt mit bis zu 53 % niedrigeren Versandgebühren gegenüber EFN.",
+        "Neue Pflicht: Ab dem 3. September 2026 brauchen alle Pan-EU-Produkte ein aktives Angebot in den Niederlanden, ab dem 26. Februar 2027 bei der Anmeldung auch in Belgien (Amazon, Stand 07.12.2026).",
+        "Programm Mitteleuropa: Amazon lagert Bestand für den deutschen Markt auch in Polen und Tschechien und nennt eine Ersparnis von mindestens 0,26 € je Einheit. Dafür brauchst du USt-Registrierungen in PL und CZ.",
+        "UK gehört nicht zu Pan-EU. Wer in UK lagert, braucht eine UK-VAT-Registrierung; für Firmen ohne Sitz in UK gilt laut HMRC (VAT Notice 700/1) keine Umsatzschwelle.",
+        "Faustregel statt Umsatzgrenze: Pan-EU lohnt sich, wenn die gesparten Versandgebühren in den Zielländern die laufenden Steuerkosten (Berater oder Dienst je Land) deutlich übersteigen. Rechne das mit deinen eigenen Zahlen."
       ]
     },
     "ust-registrierungen": {
       "checklist": [
-        "DE USt-ID: typisch schon vorhanden (Standardfall)",
-        "UK VAT: post-Brexit Pflicht-Reg ab £85k Umsatz (UK Gov Portal, ~6-8 Wochen)",
-        "FR Numéro de TVA: mit Fiscal-Representative (Pflicht für Non-FR), ~6-12 Wochen",
-        "IT Partita IVA: mit Fiscal-Representative, ~3-6 Monate (langsamster Prozess)",
-        "ES NIF-IVA: mit Fiscal-Representative, ~6-10 Wochen",
-        "NL BTW: relativ schnell, ~4-6 Wochen",
-        "PL NIP-EU: ~4-6 Wochen",
-        "Alle USt-IDs in Amazon Seller Central → 'Tax Settings' eintragen",
-        "Bei Pan-EU-Aktivierung: Amazon prüft Vollständigkeit der USt-IDs"
+        "Deutsche USt-IdNr. vorhanden",
+        "Für jedes Land, in dem Amazon deine Ware lagert, eine USt-Registrierung beantragen (Amazon: mit zwei Ländern starten möglich)",
+        "Frankreich: Registrierung beim Service des impôts des entreprises étrangères (SIEE); für Firmen mit Sitz in der EU ist kein Fiskalvertreter nötig",
+        "Italien: für EU-Firmen direkte Identifizierung statt Fiskalvertreter möglich; Formular und Zuständigkeit beim Agenzia delle Entrate prüfen",
+        "Spanien, Polen, Tschechien: Registrierung je Land, Unterlagen meist mit beglaubigter Übersetzung",
+        "Registrierungsnummern in Seller Central unter Steuereinstellungen eintragen",
+        "Fristen und Meldezeiträume je Land in einem Kalender festhalten"
       ],
       "externalLinks": [
         {
-          "label": "Avalara EU VAT Service",
-          "url": "https://www.avalara.com/eu/"
+          "label": "Amazon: Versand in Europa (EFN, Pan-EU)",
+          "url": "https://sell.amazon.de/versand-durch-amazon/europa"
         },
         {
-          "label": "Hellotax",
-          "url": "https://hellotax.com/de/"
+          "label": "impots.gouv.fr: TVA für EU-Unternehmen",
+          "url": "https://www.impots.gouv.fr/international-professionnel/tva-entreprise-dans-lue"
+        },
+        {
+          "label": "HMRC VAT Notice 700/1 (UK)",
+          "url": "https://www.gov.uk/government/publications/vat-notice-7001-should-i-be-registered-for-vat/vat-notice-7001-should-i-be-registered-for-vat"
+        },
+        {
+          "label": "Taxdoo (Anbieterprofil)",
+          "url": "/anbieter/taxdoo"
+        },
+        {
+          "label": "hellotax (Anbieterprofil)",
+          "url": "/anbieter/hellotax"
+        },
+        {
+          "label": "Avalara EU",
+          "url": "https://www.avalara.com/eu/"
         },
         {
           "label": "AVASK",
           "url": "https://www.avaskgroup.com"
         },
         {
-          "label": "TaxDoo (DE)",
-          "url": "https://taxdoo.com/de/"
+          "label": "→ Steuerberater-Marktplatz",
+          "url": "/tools/stb-marketplace"
         }
       ],
-      "warning": "Filing-Versäumnis in einem Land = Strafgebühr (typisch 250-2.500 € pro Versäumnis) + Verzugszinsen. Bei wiederholten Verstößen: Listing-Sperre durch Marketplace.",
+      "warning": "Verspätete oder fehlende Meldungen im Ausland kosten Säumniszuschläge und Zinsen nach dem Recht des jeweiligen Landes. Aktiviere Pan-EU erst, wenn die Registrierungen in allen gewählten Lagerländern vorliegen.",
       "extendedNotes": [
-        "Service-Anbieter-Vergleich 2026: Avalara (Premium, US-Konzern), Hellotax (DE-fokussiert, günstig), AVASK (UK-fokussiert), TaxDoo (DE-Mid-Tier).",
-        "Pricing-Beispiel Pan-EU 6 Länder: Avalara ~6.000-9.000 €/Jahr · Hellotax ~3.500-5.000 €/Jahr · AVASK ~4.000-6.000 €/Jahr.",
-        "DIY-Risiko: pro Land separate Anmeldung + monatliche/quartalsweise Filings + lokale Sprach-Korrespondenz. Sweet-Spot DIY: nur 1-2 zusätzliche Länder."
-      ]
+        "Fiskalvertreter: Frankreich verlangt laut impots.gouv.fr von Unternehmen mit Sitz in einem anderen EU-Staat keinen Fiskalvertreter. Ältere Anleitungen, die ihn für FR, IT oder ES pauschal als Pflicht nennen, meinen Händler mit Sitz außerhalb der EU.",
+        "Selbst machen oder abgeben: Registrierung und laufende Meldungen in mehreren Ländern machen die meisten nicht selbst. Anbieter zum Vergleichen: Taxdoo, hellotax, Avalara, AVASK oder ein Steuerberater mit EU-Netzwerk. Lass dir einen Festpreis je Land für Registrierung und je Meldung geben und frag, ob ZM, Intrastat und OSS enthalten sind.",
+        "Gutes Angebot erkennst du an: Preis je Land und Meldung statt Paket ohne Aufschlüsselung, Datenimport direkt aus Amazon, klare Haftung für Fristversäumnisse, Kündigung ohne lange Bindung."
+      ],
+      "description": "Für jedes Land, in dem Amazon deine Ware lagert, brauchst du eine eigene USt-Registrierung. Amazon erlaubt den Start mit zwei Lagerländern. Firmen mit Sitz in der EU brauchen in Frankreich keinen Fiskalvertreter."
     },
     "lager-aktivierung": {
       "checklist": [
-        "Im Seller Central: 'Inventory → Pan-European FBA → Aktivieren'",
-        "Bestätigung der USt-IDs in allen 6 Pan-EU-Ländern",
-        "Inventory-Placement-Service (IPS) optional buchen, Amazon optimiert Lager-Standorte",
-        "Erste FBA-Sendung an DE-Lager senden → Amazon verteilt automatisch",
-        "Bei spezifischen Produkten: 'NIE in Land X' (z.B. NL bei diätetischen Lebensmitteln) → Block-Setting",
-        "Inventory-Verteilung via 'Stranded Inventory Report' überwachen",
-        "Bei Prime-Boost: Lieferung in alle 7 Länder = Best-Seller-Rang-Vorteil + höherer Buy-Box-Anteil"
+        "In Seller Central die Einstellungen für den Versand in Europa öffnen und die Lagerländer wählen (mindestens zwei)",
+        "USt-Nummern der Lagerländer hinterlegt?",
+        "Produkte mit derselben SKU in allen erforderlichen EU-Shops anbieten (inkl. Niederlande, ab 26.02.2027 auch Belgien)",
+        "Produktkonformität je Land prüfen (Sprache, Kennzeichnung, EPR)",
+        "Bestand an ein EU-Logistikzentrum senden, Amazon verteilt um",
+        "Bestandsberichte nach Land wöchentlich prüfen",
+        "Produkte, die in einem Land nicht verkauft werden dürfen, dort ausschließen"
       ],
       "extendedNotes": [
-        "FBA-Fees Pan-EU: ~25 % günstiger als EFN-grenzüberschreitend (lokales Lager = lokaler Versand). Beispiel: BTC-Versand DE→FR via EFN ~6 €, via Pan-EU ~3,80 €.",
-        "Stranded Inventory: Lager in nicht-aktiviertem Land oder ohne USt-ID → Amazon kann nicht verkaufen, Lager-Fee läuft trotzdem. Wöchentlich prüfen."
-      ]
-    },
-    "uebersetzungen": {
-      "checklist": [
-        "Master-Listing in DE als Vorlage",
-        "DeepL Pro für Erst-Übersetzung (Vor-Lauf)",
-        "Native-Editor pro Sprache (Fiverr / Marktplätze für Amazon-Übersetzer)",
-        "Keyword-Recherche pro Sprache mit Helium10 Magnet (jedes Land hat andere Top-Keywords!)",
-        "Title + 5 Bullet Points + Description + Backend-Keywords pro Sprache anpassen",
-        "A+ Content auf Englisch (universal) + lokale Anpassung wenn Brand-spezifische Begriffe",
-        "Lokale Maße: cm/inch, Gewicht in kg/lbs, Spannung 230V/120V, pro Land anpassen",
-        "Local Pricing: lokale Wettbewerber-Analyse, Kaufkraft-Anpassung"
+        "Amazon übernimmt laut eigener Seite die Umverteilung ohne zusätzliche Kosten; du zahlst die inländischen FBA-Versandgebühren des jeweiligen Lands.",
+        "Jede Umlagerung aus Deutschland in ein anderes Land ist umsatzsteuerlich ein innergemeinschaftliches Verbringen (§ 3 Abs. 1a UStG) und muss gemeldet werden, siehe Schritt USt-Meldungen."
       ],
       "externalLinks": [
         {
-          "label": "DeepL Pro",
-          "url": "https://www.deepl.com/pro"
+          "label": "Amazon: Versand in Europa (EFN, Pan-EU)",
+          "url": "https://sell.amazon.de/versand-durch-amazon/europa"
+        }
+      ],
+      "description": "Lagerländer in Seller Central wählen, Angebote in allen nötigen EU-Shops mit gleicher SKU anlegen und den Bestand an ein EU-Logistikzentrum schicken. Amazon verteilt ihn danach selbst."
+    },
+    "uebersetzungen": {
+      "checklist": [
+        "Deutsches Listing als Vorlage fertig optimieren",
+        "Maschinell vorübersetzen (z. B. DeepL), dann von Muttersprachlern prüfen lassen",
+        "Suchbegriffe je Land neu recherchieren, nicht nur übersetzen",
+        "Titel, Bullets, Beschreibung und Suchbegriffe je Sprache anpassen",
+        "A+ Content je Sprache anlegen",
+        "Gebrauchsanleitung und Sicherheitsinformationen in der Landessprache beilegen",
+        "Preise je Land am lokalen Wettbewerb ausrichten"
+      ],
+      "externalLinks": [
+        {
+          "label": "DeepL Pro (Anbieterprofil)",
+          "url": "/anbieter/deepl-pro"
         },
         {
-          "label": "Helium10 Magnet (Multi-Language)",
+          "label": "Helium 10 Magnet (Keyword-Recherche je Land)",
           "url": "https://www.helium10.com/tools/magnet/"
         },
         {
-          "label": "Etsy/Amazon Translation Services (Fiverr)",
+          "label": "Fiverr (Übersetzer)",
           "url": "https://www.fiverr.com"
         }
       ],
       "extendedNotes": [
-        "Häufiger Fehler: nur DeepL ohne Native-Editor → schlechte Conversion in IT/FR (sehr Sprach-sensitive Kulturen). 1 € extra pro Listing für Native-Edit ROI: oft 20-50 % mehr Sales.",
-        "Polnisch ist Top-Untergeschätzte-Markt: 38M Einwohner, Amazon.pl boomt, niedrigerer Wettbewerb."
+        "Reine Maschinenübersetzung übersieht oft die Begriffe, nach denen Käufer im Land tatsächlich suchen. Ein Muttersprachler mit Amazon-Erfahrung prüft Übersetzung und Suchbegriffe zusammen.",
+        "Für Pan-EU brauchst du Angebote in mehreren Sprachen: Französisch, Italienisch, Spanisch, Niederländisch, Polnisch, Schwedisch und für Belgien ggf. Französisch bzw. Niederländisch."
       ],
-      "description": "Pan-EU braucht Listings in EN/FR/IT/ES/NL/PL. DeepL-Übersetzung als Start, dann muttersprachlicher Editor für SEO + lokale Idiome."
+      "description": "Jedes Pan-EU-Land braucht ein Listing in der Landessprache. Erst maschinell vorübersetzen, dann Suchbegriffe je Land recherchieren und von Muttersprachlern prüfen lassen."
     },
     "compliance-pro-land": {
       "checklist": [
-        "DE: LUCID + duales System ✓ (schon aktiv)",
-        "FR: Citeo (Eco-Emballage), 0,1-1 €/kg Verpackung/Jahr",
-        "IT: CONAI (Consorzio Nazionale Imballaggi) ähnlich LUCID",
-        "ES: Ecoembes Verpackungs-Reg",
-        "UK: Producer Responsibility Obligations (Packaging Waste) seit Brexit",
-        "PL: Reglementacja Wypakowań",
-        "NL: Afvalfonds Verpakkingen",
-        "WEEE-Pflicht pro Land separat (jeder hat eigenes Register)",
-        "BattDG-Pflicht pro Land separat",
-        "Bedienungsanleitung in JEDER Verkaufs-Sprache pflicht (sonst Verkaufsverbot)",
-        "Konformitätserklärung (DoC) verfügbar in EN + lokale Sprache",
-        "Local Responsible Person: viele Länder fordern lokalen RP zusätzlich zu EU-RP"
+        "Verpackung: in jedem Verkaufsland die Registrierungs- und Lizenzpflicht klären (DE: LUCID nach VerpackDG; FR z. B. Citeo; IT CONAI; ES Ecoembes; NL Verpact (früher Afvalfonds Verpakkingen); PL BDO-Register)",
+        "Elektrogeräte: WEEE-Registrierung je Land, in dem du verkaufst",
+        "Batterien: Registrierung nach Batterierecht je Land",
+        "GPSR: Hersteller bzw. verantwortliche Person in der EU, Sicherheitsinformationen in der Landessprache",
+        "Gebrauchsanleitung und Warnhinweise in der Sprache des Verkaufslands",
+        "Konformitätserklärung bereithalten",
+        "EPR-Nummern dort hinterlegen, wo Amazon sie abfragt"
       ],
       "externalLinks": [
         {
-          "label": "Citeo France",
+          "label": "Citeo (Frankreich)",
           "url": "https://www.citeo.com"
         },
         {
-          "label": "CONAI Italia",
+          "label": "CONAI (Italien)",
           "url": "https://www.conai.org"
         },
         {
-          "label": "Ecoembes Spain",
+          "label": "Ecoembes (Spanien)",
           "url": "https://www.ecoembes.com"
         },
         {
-          "label": "UK PRO (Packaging)",
-          "url": "https://www.gov.uk/guidance/packaging-producer-responsibilities"
+          "label": "Verpact, früher Afvalfonds Verpakkingen (Niederlande)",
+          "url": "https://www.verpact.nl"
+        },
+        {
+          "label": "LUCID Verpackungsregister (DE)",
+          "url": "https://lucid.verpackungsregister.org"
         }
       ],
-      "warning": "Marketplace-Sperre seit 2024 verschärft: ohne Verpackungs-Reg im Verkaufs-Land → Listing wird in dem Land deaktiviert.",
-      "description": "Pro EU-Land unterschiedliche Pflichten: Verpackungs-Reg (analog LUCID), Hersteller-Adresse, Sprach-Versionen Pflichtfelder, Hygiene/Lebensmittel-Zulassungen."
+      "warning": "Fehlt die Registrierung in einem Land, kann Amazon dort deine Angebote sperren. Die Pflichten gelten für das Land, in das du verkaufst, nicht nur für Deutschland.",
+      "description": "Jedes Verkaufsland hat eigene Pflichten für Verpackung, Elektro und Batterien (EPR), dazu Sprachvorgaben für Anleitung und Sicherheitshinweise.",
+      "extendedNotes": [
+        "Selbst machen oder abgeben: EPR-Registrierungen in mehreren Ländern bündeln Dienstleister (z. B. Lizenzero, Reclay, Zentek, Der Grüne Punkt für Teile davon; siehe Anbieterprofile). Frag nach Preis je Land und Kategorie und ob die Mengenmeldung enthalten ist.",
+        "Die EU-Verpackungsverordnung (PPWR) vereinheitlicht schrittweise die Regeln; bis dahin gelten die nationalen Systeme."
+      ]
     },
     "consolidated-vat": {
       "checklist": [
-        "Direkte Verkäufe (Shopify + EFN-Sales) → über OSS abrechnen",
-        "Pan-EU-Stockpile-Bewegungen (Amazon verschiebt Inventory zwischen Ländern) → lokale USt-Returns pro Land",
-        "Service-Provider (Avalara/Hellotax/TaxDoo) übernimmt automatisches Filing",
-        "Monatliche/Quartals-Filings in jedem Pan-EU-Land",
-        "Intrastat-Meldung Pflicht ab 800k € EU-Versand-Volumen (DE-Schwelle 2024+)",
-        "ECSL (EC Sales List) Pflicht für B2B-EU-Verkäufe"
+        "Verkäufe aus einem Lagerland an Kunden im selben Land: lokale USt-Erklärung dort",
+        "Verkäufe aus einem Lagerland an Privatkunden in andere EU-Länder: über OSS melden (Schwelle 10.000 € beachten)",
+        "Umlagerungen zwischen Ländern: innergemeinschaftliches Verbringen in der deutschen USt-Voranmeldung und Zusammenfassenden Meldung (ZM) bis zum 25. des Folgemonats",
+        "Gegenstück im Zielland: innergemeinschaftlicher Erwerb in der dortigen Erklärung",
+        "Intrastat: Meldepflicht ab 1 Mio. € Versendungen bzw. 3 Mio. € Eingängen im Vorjahr oder laufenden Jahr (seit Januar 2025)",
+        "B2B-Verkäufe in andere EU-Länder ebenfalls in die ZM",
+        "Amazon-Umsatzsteuer-Transaktionsbericht monatlich an Steuerberater oder Dienst übergeben"
       ],
       "externalLinks": [
         {
-          "label": "TaxDoo (Pan-EU-spezialisiert)",
-          "url": "https://taxdoo.com/de/"
+          "label": "Destatis: Intrastat-Anmeldeschwellen ab 2025",
+          "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Aussenhandel/anmeldeschwellen-2025.html"
+        },
+        {
+          "label": "BZSt: One-Stop-Shop (OSS)",
+          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/One-Stop-Shop_EU/one_stop_shop_eu_node.html"
+        },
+        {
+          "label": "Taxdoo (Anbieterprofil)",
+          "url": "/anbieter/taxdoo"
+        },
+        {
+          "label": "hellotax (Anbieterprofil)",
+          "url": "/anbieter/hellotax"
+        },
+        {
+          "label": "→ Guide: OSS-Anmeldung",
+          "url": "/guides/oss-anmeldung"
         }
       ],
       "extendedNotes": [
-        "Häufiger Fehler bei Pan-EU: nur OSS gemeldet, lokale Returns vergessen. BZSt + lokale Behörden gleichen Daten ab → Diskrepanz wird auffällig.",
-        "TaxDoo-Spezialität: integriert sich direkt mit Amazon-API + zieht Bewegungs-Daten automatisch → Filings ohne manuellen Eingriff."
+        "Häufiger Fehler: nur OSS gemeldet, Umlagerungen und lokale Verkäufe vergessen. Die Finanzverwaltungen gleichen die Daten ab, und Amazon meldet Verkäuferdaten zusätzlich nach DAC7.",
+        "Rechtsgrundlagen: Verbringen § 3 Abs. 1a UStG, Zusammenfassende Meldung § 18a UStG, Fernverkaufsschwelle § 3c Abs. 4 UStG.",
+        "Tools, die den Amazon-Transaktionsbericht direkt verarbeiten, sparen viel Handarbeit. Prüf, ob dein Steuerberater damit arbeitet."
       ],
-      "description": "OSS deckt direkte Verkäufe ab. Aber Pan-EU-FBA hat Stockpile-Bewegungen zwischen Ländern → diese sind NICHT OSS-fähig, brauchen lokale Filings."
+      "description": "OSS deckt nur Fernverkäufe an Privatkunden in andere EU-Länder ab. Lokale Verkäufe aus einem Lagerland und Umlagerungen zwischen Ländern brauchen lokale Erklärungen, Zusammenfassende Meldung und ggf. Intrastat."
     }
   },
   "tiktok-shop-launch": {
@@ -13374,109 +13525,186 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "amazon-brand-registry": {
     "voraussetzungen": {
       "checklist": [
-        "Eingetragene Wort- oder Bildmarke (DPMA für DE, EUIPO für EU, USPTO für US), Registernummer parat",
-        "Markenname = exakt der Name, der auf deinen Produkten/Verpackung steht",
-        "Aktives Amazon-Verkäufer- ODER Vendor-Konto",
-        "Marke muss in dem Land/Region eingetragen sein, in dem du verkaufst (EU-Marke deckt alle EU-Marktplätze)",
-        "Alternativ: über IP Accelerator auch mit nur ANGEMELDETER Marke möglich (schneller, aber Anwaltskosten)"
+        "Aktive eingetragene Marke oder anhängige Markenanmeldung bei einem Markenamt eines Landes mit Amazon-Store (z. B. DPMA, EUIPO, USPTO)",
+        "Wortmarke oder Wort-Bildmarke mit Wörtern, Buchstaben oder Ziffern; eine reine Bildmarke ohne Text reicht nicht",
+        "Markenname im Antrag = Text der eingetragenen bzw. angemeldeten Marke",
+        "Du bist Markeninhaber; Agenturen oder Vertreter fügt der Inhaber später als Nutzer hinzu",
+        "Registrier- oder Anmeldenummer der Marke parat",
+        "Seller-Central- oder Vendor-Central-Zugang (dieselben Zugangsdaten für Brand Registry nutzen)"
       ],
       "externalLinks": [
         {
-          "label": "Amazon Brand Registry",
-          "url": "https://brandservices.amazon.com"
+          "label": "Amazon Brand Registry (offiziell)",
+          "url": "https://sell.amazon.de/brand-registry"
         },
         {
-          "label": "DPMA Markenanmeldung (DE)",
-          "url": "https://www.dpma.de/marken/anmeldung/"
+          "label": "Amazon IP Accelerator",
+          "url": "https://sell.amazon.de/brand-registry/ip-accelerator"
         },
         {
-          "label": "EUIPO Markenanmeldung (EU)",
+          "label": "DPMA: Marke anmelden",
+          "url": "https://www.dpma.de/marken/anmeldung/index.html"
+        },
+        {
+          "label": "DPMA: Gebühren Marken",
+          "url": "https://www.dpma.de/service/gebuehren/marken/index.html"
+        },
+        {
+          "label": "EUIPO",
           "url": "https://euipo.europa.eu"
+        },
+        {
+          "label": "→ Guide: Marke anmelden",
+          "url": "/guides/marke-anmelden"
+        },
+        {
+          "label": "→ DPMA-Wizard",
+          "url": "/tools/dpma-wizard"
         }
       ],
-      "warning": "Wenn dein Markenname nicht exakt mit dem Aufdruck auf deinem Produkt übereinstimmt, lehnt Amazon die Verifizierung ab. Erst Marke = Produktaufdruck angleichen."
+      "warning": "Weicht der Markenname im Antrag vom Text der Marke oder vom Aufdruck auf dem Produkt ab, lehnt Amazon ab. Bei einer Wort-Bildmarke muss das hochgeladene Bild genau dem Registereintrag entsprechen.",
+      "extendedNotes": [
+        "Amazon akzeptiert laut eigener Seite eine aktive eingetragene Marke oder eine anhängige Markenanmeldung (sell.amazon.de/brand-registry, Stand 07.12.2026). Du musst also nicht bis zur Eintragung warten. Die genauen Anforderungen je Markenamt zeigt Amazon nach dem Login.",
+        "DPMA-Gebühr: 290 € bei elektronischer Anmeldung für bis zu drei Klassen, jede weitere Klasse 100 € (DPMA, Stand 07.12.2026).",
+        "Selbst machen oder abgeben: Eine DPMA-Anmeldung schaffen viele selbst. Über IP Accelerator vermittelt Amazon geprüfte Kanzleien; die Kanzlei rechnet selbst ab, lass dir Festpreis und Leistungsumfang (Recherche, Klassen, Widerspruchsbetreuung) schriftlich geben."
+      ]
     },
     "produkt-vorbereiten": {
       "checklist": [
-        "Foto: Markenname dauerhaft auf dem PRODUKT angebracht (eingraviert/gedruckt/genäht)",
-        "Foto: Markenname auf der VERPACKUNG",
+        "Foto: Markenname oder Logo dauerhaft auf dem Produkt (gedruckt, graviert, eingenäht)",
+        "Foto: Markenname auf der Verpackung",
+        "Bilder müssen das echte Produkt zeigen, keine Entwürfe oder Renderings",
         "Liste der Produktkategorien, in denen die Marke verkauft wird",
-        "Liste der Länder/Marktplätze, in denen vertrieben wird",
-        "Offizielle Markenurkunde (PDF) als Nachweis bereithalten"
+        "Länder bzw. Amazon-Shops, in denen du verkaufst",
+        "Markenurkunde oder Anmeldebestätigung als PDF"
       ],
-      "warning": "Reine Etiketten/Sticker werden oft abgelehnt. Der Markenname sollte fest zum Produkt gehören (z.B. Logo aufgedruckt)."
+      "warning": "Amazon verlangt, dass Markenname oder Logo dauerhaft auf Produkt oder Verpackung angebracht ist. Nachträglich aufgeklebte Etiketten reichen oft nicht."
     },
     "einreichen": {
       "checklist": [
-        "Bei brandservices.amazon.com mit Seller/Vendor-Konto einloggen",
-        "Marke anlegen: Name, Markenamt + Registernummer, Kategorien, Länder",
-        "Produkt-/Verpackungsbilder hochladen",
-        "Verifizierungsmethode wählen, Amazon sendet Code an den im Marken-Register hinterlegten Korrespondenten",
-        "Code im Brand Registry eingeben → Prüfung läuft (i.d.R. wenige Tage)"
+        "Brand Registry mit den Seller-Central-Zugangsdaten öffnen",
+        "Marke anlegen: Name, Markenamt, Registrier- oder Anmeldenummer, Kategorien, Länder",
+        "Produkt- und Verpackungsfotos hochladen",
+        "Bei Wort-Bildmarke: Bild hochladen, das exakt dem Registereintrag entspricht",
+        "Amazon schickt einen Verifizierungscode an den Kontakt im Markenregister",
+        "Code im Fall in Brand Registry zurückmelden",
+        "Weitere Marken anderer Länder später im selben Konto hinzufügen"
       ],
       "externalLinks": [
         {
-          "label": "Brand Registry, Marke anmelden",
-          "url": "https://brandservices.amazon.com/brandapplication"
+          "label": "Amazon Brand Registry (offiziell)",
+          "url": "https://sell.amazon.de/brand-registry"
         }
       ],
       "extendedNotes": [
-        "Der Verifizierungscode geht an den \"Correspondent\"/Vertreter, der im DPMA/EUIPO-Register zur Marke steht, nicht an dich direkt. Falls du die Marke selbst angemeldet hast, bist das du; bei Anwalts-Anmeldung der Anwalt.",
-        "Bearbeitungszeit der Freischaltung: meist 2-10 Werktage nach Code-Eingabe."
+        "Der Code geht an den Kontakt, der im Register steht. Hast du selbst angemeldet, bist das du; hat eine Kanzlei angemeldet, geht er an die Kanzlei. Klär vorher, dass sie den Code schnell weiterleitet.",
+        "Ein Brand-Registry-Konto gilt weltweit. Bei der Registrierung wählst du eine Markenbehörde, weitere Marken kannst du nach der Freigabe ergänzen.",
+        "Die Prüfung dauert meist einige Tage nach Code-Eingabe; Rückfragen beantwortet Amazon im Fall."
       ]
     },
     "tools-aktivieren": {
       "checklist": [
-        "A+ Content (erweiterte Produktbeschreibungen mit Bildern) anlegen",
-        "Brand Store (eigene Markenseite) aufbauen",
-        "Sponsored Brands / Sponsored Display freischalten",
-        "Brand Analytics (Such- & Wettbewerbsdaten) nutzen",
-        "\"Report a Violation\"-Tool gegen Hijacker/Counterfeits aktivieren",
-        "Transparency-Programm erwägen (siehe eigener Guide), nur mit Brand Registry möglich"
+        "A+ Content für die wichtigsten Produkte anlegen",
+        "Markenshop (Brand Store) aufbauen",
+        "Sponsored Brands und Sponsored Display einrichten",
+        "Brand Analytics öffnen: Suchanfragen-Leistung, Warenkorbanalyse",
+        "\"Einen Verstoß melden\" gegen Fälschungen und Rechteverletzungen nutzen",
+        "Anreize für neue Marken prüfen: 10 % Rückerstattung auf die ersten 45.000 € Markenverkäufe, danach 5 % im ersten Jahr bis 900.000 €, 180 € Vine-Guthaben (Bedingungen in Seller Central)",
+        "Amazon Vine für erste Bewertungen",
+        "Später: Project Zero (Voraussetzung: \"Einen Verstoß melden\" in den letzten sechs Monaten mit mindestens 90 % Akzeptanz) und Transparency"
       ],
-      "description": "Sobald die Marke aktiv ist, schalten sich die wertvollen Brand-Features frei."
+      "description": "Nach der Freigabe stehen A+ Content, Markenshop, Sponsored Brands, Brand Analytics und \"Einen Verstoß melden\" zur Verfügung. Neue Marken bekommen laut Amazon zusätzlich Rückerstattungen auf Markenverkäufe und Vine-Guthaben.",
+      "externalLinks": [
+        {
+          "label": "Amazon: Project Zero",
+          "url": "https://sell.amazon.de/brand-registry/project-zero"
+        },
+        {
+          "label": "Amazon: Transparency",
+          "url": "https://sell.amazon.de/brand-registry/transparency"
+        },
+        {
+          "label": "→ Guide: Amazon Transparency",
+          "url": "/guides/amazon-transparency"
+        },
+        {
+          "label": "→ Marken-Monitor",
+          "url": "/tools/marken-monitor"
+        }
+      ],
+      "extendedNotes": [
+        "Project Zero erlaubt es, Fälschungsangebote selbst zu entfernen. Wer es nutzt, muss laut Amazon eine Genauigkeit von mindestens 99 % halten.",
+        "Markenschutz-Dienste wie Red Points oder BrandShield (siehe Anbieterprofile) lohnen sich meist erst, wenn Fälschungen regelmäßig auftauchen."
+      ]
     }
   },
   "amazon-transparency": {
     "voraussetzungen": {
       "checklist": [
-        "Marke im Amazon Brand Registry freigeschaltet (siehe Guide \"Amazon Marke freischalten\")",
-        "Eigene GS1-GTINs/EANs für die Produkte",
-        "Produkte mit Verpackung, auf die ein Code gedruckt/geklebt werden kann",
-        "Drucker/Dienstleister für die Code-Etiketten"
+        "Marke in Brand Registry mit der Rolle Rechteinhaber",
+        "Aktives registriertes Markenzeichen (so nennt es Amazon auf der Transparency-Seite; eine nur angemeldete Marke ist dort nicht als Voraussetzung genannt)",
+        "GTIN für jedes Produkt, das du registrieren willst",
+        "Du kannst auf jede hergestellte Einheit einen Code bringen, unabhängig davon, wo sie verkauft wird",
+        "Drucker oder Etikettendienst bzw. Lieferant, der die Codes in den Verpackungsdruck übernimmt"
       ],
       "externalLinks": [
         {
-          "label": "Amazon Transparency",
-          "url": "https://transparency.amazon.com"
+          "label": "Amazon Transparency (DE)",
+          "url": "https://sell.amazon.de/brand-registry/transparency"
+        },
+        {
+          "label": "Amazon Transparency: Preise (US-Seite)",
+          "url": "https://sell.amazon.com/brand-registry/transparency"
+        },
+        {
+          "label": "→ Guide: Amazon Brand Registry",
+          "url": "/guides/amazon-brand-registry"
+        },
+        {
+          "label": "GS1 Germany: GTIN kaufen",
+          "url": "https://www.gs1-germany.de/ean-gtin-barcode/ean-kaufen/"
         }
       ],
-      "warning": "Transparency-Codes vergibt ausschließlich Amazon. Sie lassen sich NICHT selbst \"generieren\" oder ableiten, gefälschte Codes sind Betrug und führen zu Account-Sperrung."
+      "warning": "Transparency-Codes vergibt nur Amazon (oder Amazon verknüpft deine eigenen Seriennummern). Codes selbst zu erzeugen oder zu kopieren ist Betrug und führt zur Sperre.",
+      "extendedNotes": [
+        "Wichtig: Nimmst du ein Produkt in Transparency auf, muss jede Einheit einen Code tragen, auch Ware, die du außerhalb von Amazon verkaufst. Einheiten ohne gültigen Code lehnt Amazon beim Wareneingang ab.",
+        "Laut Amazon wurden über 2,7 Milliarden Produkteinheiten mit Transparency geschützt (sell.amazon.de, Stand 07.12.2026)."
+      ]
     },
     "anmelden": {
       "checklist": [
-        "Bei transparency.amazon.com mit dem Brand-Registry-Konto einloggen",
-        "Marke auswählen / verknüpfen",
-        "GTINs der zu schützenden Produkte eintragen",
-        "Pro Produkt festlegen, ob Codes vom Hersteller oder dir aufgebracht werden"
+        "Im Transparency-Portal mit den Brand-Registry-Zugangsdaten anmelden",
+        "Marke für das Programm registrieren",
+        "GTINs der Produkte eintragen, die du schützen willst",
+        "Weg festlegen: Amazon-Codes (26 Zeichen, 2D-Code) oder eigene Seriennummern verknüpfen",
+        "Weitere Nutzer (z. B. Lieferant, Druckerei) im Transparency-Konto hinzufügen"
       ],
       "externalLinks": [
         {
-          "label": "Transparency, Anmeldung",
+          "label": "Amazon Transparency (DE)",
+          "url": "https://sell.amazon.de/brand-registry/transparency"
+        },
+        {
+          "label": "Transparency-Portal",
           "url": "https://transparency.amazon.com"
         }
+      ],
+      "extendedNotes": [
+        "Eigene Seriennummern lassen sich verbinden, wenn jede Einheit einen eindeutigen Code hat, die Codes extern scanbar sind (1D, QR oder 2D) und auf derselben Verpackungsseite wie die GTIN stehen, und die Nummern 7 bis 20 Zeichen lang sind (Amazon, Stand 07.12.2026)."
       ]
     },
     "codes-bestellen-anbringen": {
       "checklist": [
-        "Code-Menge je Charge bestellen (entsprechend deiner Produktionsmenge)",
-        "Codes als Etiketten drucken (lassen), scharf, ausreichend groß, scanbar",
-        "Auf jede Einzeleinheit/Verpackung anbringen, gut sichtbar, nicht über Falz/Kante",
-        "Stichprobe: Codes mit der Transparency-App testweise scannen"
+        "Codes je Produktionscharge in passender Menge bestellen",
+        "Codes in den Verpackungsdruck oder als Etikett beim Lieferanten einplanen",
+        "Gut sichtbar, scharf, nicht über Kante oder Falz",
+        "Stichprobe vor dem Versand mit der Transparency-App scannen",
+        "FBA: Überprüfung im Transparency-Portal starten; beim Selbstversand Codes bei der Bestellbestätigung in Seller Central angeben"
       ],
       "extendedNotes": [
-        "Bei FBA scannt Amazon die Codes beim Wareneingang/Versand und authentifiziert jede Einheit. Fehlende/unlesbare Codes können zu Wareneingangs-Problemen führen.",
-        "Plane die Codes IN den Produktions-/Verpackungsprozess ein, nachträgliches Bekleben tausender Einheiten ist teuer."
+        "Kosten laut Amazons US-Seite: keine Anmelde- oder Abogebühr, nur ein Preis je Code: 0,05 $ für 1 bis 1.000.000 Codes, 0,03 $ bis 10.000.000, 0,01 $ darüber; die Mengenstufe gilt kumuliert pro Jahr ab Kontoerstellung. Amazon schreibt, dass die Gebühren nach Menge und Region variieren; den Preis für dein Konto siehst du im Portal (Stand 07.12.2026).",
+        "Plane die Codes in die Produktion ein. Tausende Einheiten nachträglich zu bekleben ist teuer und fehleranfällig.",
+        "Selbst machen oder abgeben: Etikettendruck übernehmen Druckereien oder Prep-Dienstleister. Prüf, dass jedes Etikett genau einer Einheit zugeordnet wird und keine Codes doppelt verwendet werden."
       ]
     }
   },
@@ -13528,15 +13756,16 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "amazon-produkt-anlegen": {
     "gtin": {
       "checklist": [
-        "Eigene Marke? → GS1-GTINs von GS1 Germany kaufen (offiziell, von Amazon akzeptiert)",
-        "KEINE wiederverkauften/Billig-EANs aus Drittquellen, Amazon prüft den GS1-Eigentümer und sperrt sonst",
-        "Alternativ: GTIN-Befreiung im Seller Central beantragen (für markenlose/handgemachte Produkte)",
-        "GTINs den jeweiligen Produktvarianten zuordnen"
+        "Eigene Marke: GTINs bei GS1 Germany kaufen (SmartStarter10: 10 GTINs, 60 €/Jahr für Firmen bis 250.000 € Umsatz; GS1 Complete ab 160 €/Jahr plus ab 250 € einmalig)",
+        "Keine gebrauchten oder weiterverkauften EANs aus Drittquellen; Amazon prüft, ob die GTIN zur Marke passt",
+        "Alternativ: GTIN-Befreiung in Seller Central beantragen (z. B. Eigenmarke ohne Barcode, Handarbeit)",
+        "Jeder Variante (Größe, Farbe, Menge) eine eigene GTIN zuordnen",
+        "GTIN-Zuordnung in einer Tabelle festhalten"
       ],
       "externalLinks": [
         {
-          "label": "GS1 Germany (GTIN/EAN)",
-          "url": "https://www.gs1-germany.de"
+          "label": "GS1 Germany: GTIN kaufen",
+          "url": "https://www.gs1-germany.de/ean-gtin-barcode/ean-kaufen/"
         },
         {
           "label": "Amazon GTIN-Befreiung beantragen",
@@ -13547,10 +13776,21 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     },
     "match-oder-neu": {
       "checklist": [
-        "Im Katalog nach GTIN/Produkt suchen, existiert die ASIN bereits?",
-        "Identisches Produkt vorhanden → als Angebot an bestehende ASIN andocken (kein neues Listing)",
-        "Wirklich neues Produkt/eigene Marke → neues Listing anlegen",
-        "Bei eigener Marke: vorher Brand Registry (sonst kein A+/Schutz), siehe Guide"
+        "Im Katalog nach GTIN, Marke und Produkt suchen",
+        "Identisches Produkt vorhanden: Angebot an die bestehende ASIN anhängen, kein neues Listing",
+        "Nicht identisch (andere Menge, Farbe, Ausführung): eigene ASIN bzw. Variante",
+        "Eigene Marke: vorher Brand Registry beantragen (angemeldete Marke reicht laut Amazon), damit du die Produktdaten kontrollierst",
+        "Gesperrte Marke oder Kategorie? Erst Freischaltung beantragen (eigener Guide)"
+      ],
+      "externalLinks": [
+        {
+          "label": "→ Guide: Amazon Brand Registry",
+          "url": "/guides/amazon-brand-registry"
+        },
+        {
+          "label": "→ Guide: Freischaltung (Ungating)",
+          "url": "/guides/reseller-freischaltung"
+        }
       ]
     },
     "keyword-recherche": {
@@ -13568,36 +13808,52 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "Kostenlos starten: Amazon-Suchschlitz-Autocomplete + Wettbewerber-Listings reichen für den Anfang. Tools wie Helium 10 / Sellics liefern Suchvolumen, sind aber kein Muss.",
-        "Mit Brand Registry: Brand Analytics zeigt dir echte Such-Frequenz-Ränge, Gold wert für Keyword-Priorisierung."
+        "Kostenlos starten: Autovervollständigung im Amazon-Suchfeld, Wettbewerber-Listings und deren Bewertungen. Tools wie Helium 10 oder Jungle Scout liefern geschätztes Suchvolumen, sind aber am Anfang kein Muss.",
+        "Mit Brand Registry zeigt Brand Analytics echte Suchbegriff-Ränge und deine Anteile an Impressionen, Klicks und Käufen."
       ]
     },
     "listing-erstellen": {
       "checklist": [
-        "Titel: Marke + Produkt + wichtigste Merkmale, keine Werbephrasen/Großbuchstaben-Spam",
-        "Hauptbild: Produkt freigestellt auf REINEM WEISS, mind. 1000×1000 px (Zoom-fähig)",
-        "Weitere Bilder: Anwendung, Größe/Maße, Lieferumfang, Detailaufnahmen",
-        "5 Bullet Points: Nutzen statt nur Features, scanbar",
-        "Beschreibung bzw. A+ Content (nur mit Brand Registry)",
-        "Backend-Suchbegriffe / Keywords sinnvoll füllen (keine Wiederholungen)",
-        "Korrekte Kategorie + Produktattribute (Material, Maße, Zielgruppe)"
+        "Titel: Marke, Produkt, wichtigste Merkmale; Kategorie-Vorgaben zur Länge beachten, keine Werbephrasen",
+        "Hauptbild: Produkt auf reinem Weiß, mind. 1.000 px an der längsten Seite für die Zoomfunktion",
+        "Weitere Bilder: Anwendung, Maße, Lieferumfang, Details",
+        "Fünf Bullet Points: Nutzen mit Beleg",
+        "Beschreibung bzw. A+ Content (A+ mit Brand Registry)",
+        "Suchbegriffe-Feld: ergänzende Begriffe, keine Wiederholung, keine fremden Markennamen",
+        "Richtige Produktart und alle Pflichtattribute (Material, Maße, Zielgruppe)"
       ],
       "warning": "Falsche Kategorie oder fehlende Pflichtattribute = Listing wird unterdrückt (\"suppressed\") und ist nicht auffindbar.",
       "description": "Titel, Bilder und Bullets entscheiden über Sichtbarkeit und Conversion. Amazon hat klare Bild-/Text-Vorgaben."
     },
     "angebot-compliance": {
       "checklist": [
-        "Preis + Zustand (neu) festlegen",
-        "Fulfillment wählen: FBA (Amazon versendet) oder FBM (du versendest)",
-        "GPSR: Verantwortliche Person + Sicherheits-/Warnhinweise hinterlegen (EU-Pflicht)",
-        "Bei Elektrogeräten: WEEE-Reg.-Nr. hinterlegen (siehe WEEE-Guide)",
-        "Verpackungsrecht (VerpackDG): LUCID-Registriernr. hinterlegen",
-        "Veröffentlichen → nach Freischaltung Listing live prüfen (Bilder, Variationen, Buy-Box)"
+        "Preis und Zustand (neu) festlegen",
+        "Versand wählen: FBA (Amazon versendet) oder selbst",
+        "GPSR: Hersteller bzw. verantwortliche Person und Sicherheits-/Warnhinweise hinterlegen",
+        "Elektrogeräte: WEEE-Registrierungsnummer hinterlegen (siehe WEEE-Guide)",
+        "Verpackung: LUCID-Registriernummer hinterlegen (seit 12.08.2026 nach VerpackDG)",
+        "Batterien: Registrierung nach Batterierecht, falls zutreffend",
+        "Veröffentlichen und Listing live prüfen (Bilder, Varianten, BuyBox)"
       ],
       "extendedNotes": [
-        "Compliance-Felder (GPSR, WEEE, LUCID) sind seit 2024/2025 zunehmend Pflicht, fehlen sie, blockiert Amazon das Listing oder den Verkauf in der EU."
+        "Fehlen GPSR-, WEEE- oder Verpackungsangaben, kann Amazon das Angebot sperren oder den Verkauf in einzelnen EU-Ländern blockieren.",
+        "Neue Verkäufer werden laut Amazon automatisch für FBA New Selection angemeldet, wenn die erste Lieferung eines neuen Markenartikels innerhalb von 90 Tagen nach Erstellung des Angebots im Logistikzentrum eingeht; das bringt u. a. kostenlose monatliche Lagerung für berechtigte neue ASINs (Stand 07.12.2026)."
       ],
-      "description": "Preis, Versandart und, wichtig, die regulatorischen Nachweise, bevor du veröffentlichst."
+      "description": "Preis, Versandart und, wichtig, die regulatorischen Nachweise, bevor du veröffentlichst.",
+      "externalLinks": [
+        {
+          "label": "→ Ratgeber: GPSR für Händler",
+          "url": "/ratgeber/gpsr-verordnung-haendler"
+        },
+        {
+          "label": "→ Ratgeber: LUCID anmelden",
+          "url": "/ratgeber/lucid-verpackungsregister-anmelden"
+        },
+        {
+          "label": "→ Guide: WEEE-Registrierung",
+          "url": "/guides/weee-registrierung"
+        }
+      ]
     },
     "launch-conversion": {
       "checklist": [
@@ -13609,8 +13865,9 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Nach 2-4 Wochen: Keywords nachschärfen, schlechte PPC-Suchbegriffe als negativ ausschließen"
       ],
       "extendedNotes": [
-        "Reihenfolge der Hebel: (1) gute Bilder + Bewertungen → (2) PPC auf Hauptkeyword → (3) Preis-/Coupon-Push. Ohne Bewertungen verpufft PPC.",
-        "Vine (Brand Registry) ist der sauberste Weg zu ersten Bewertungen, Anreiz-Reviews/Fake-Reviews sind Account-gefährdend."
+        "Reihenfolge der Hebel: gute Bilder und erste Bewertungen, dann Werbung auf das Hauptkeyword, dann Preis- oder Coupon-Aktion. Ohne Bewertungen bringt Werbung wenig.",
+        "Vine (mit Brand Registry) ist der zulässige Weg zu ersten Bewertungen. Neue Marken bekommen laut Amazon 180 € Vine-Guthaben; Gegenleistungen für Bewertungen sind verboten.",
+        "Neue Verkäufer bekommen laut Amazon bis zu 850 € Guthaben für Sponsored Products (Stand 07.12.2026)."
       ],
       "description": "Ein neues Listing ohne Bewertungen und Sichtbarkeit verkauft sich kaum. Diese ersten Wochen entscheiden über das Ranking."
     }
@@ -13621,9 +13878,15 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Produkt/ASIN anlegen versuchen → Marktplatz zeigt \"Freischaltung beantragen\" / \"Genehmigung erforderlich\"",
         "Pro Marktplatz separat prüfen: Amazon, Kaufland, eBay, OTTO, jeder hat eigene Gates",
         "Notieren, was konkret verlangt wird (Rechnung? Mindestmenge? Autorisierung? Seriennummern?)",
-        "Manche Kategorien (z.B. bestimmte Elektronik, Marken-Restriktionen) brauchen zusätzlich Hersteller-Erlaubnis"
+        "Manche Kategorien (z.B. bestimmte Elektronik, Marken-Restriktionen) brauchen zusätzlich Hersteller-Erlaubnis",
+        "Amazon: Anträge für Kategorien mit Freischaltung gibt es nur im Tarif Professionell",
+        "OTTO: nur Neuware mit EAN; Kaufland: offizielle EAN für jedes Produkt"
       ],
-      "warning": "Nicht auf gut Glück listen, ein abgelehnter/auffälliger Antrag erschwert spätere Freischaltungen. Erst Anforderungen sauber sammeln."
+      "warning": "Nicht auf gut Glück listen, ein abgelehnter/auffälliger Antrag erschwert spätere Freischaltungen. Erst Anforderungen sauber sammeln.",
+      "extendedNotes": [
+        "Laut Amazons Tarifvergleich kannst du nur mit dem Tarif Professionell (39 € zzgl. USt/Monat) Produkte in Kategorien verkaufen, die eine Freischaltung erfordern (sell.amazon.de/preisgestaltung, Stand 07.12.2026).",
+        "Ist ein Produkt in Amazon Transparency, brauchst du für jede Einheit einen gültigen Code. Ohne Code nimmt Amazon die Ware nicht an, auch wenn die Marke freigeschaltet ist."
+      ]
     },
     "rechnung": {
       "checklist": [
@@ -13676,6 +13939,18 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "Amazon, Verkaufsbeschränkungen/Freischaltung",
           "url": "https://sellercentral.amazon.de/help/hub/reference/external/G201817360"
+        },
+        {
+          "label": "→ Guide: Amazon Transparency",
+          "url": "/guides/amazon-transparency"
+        },
+        {
+          "label": "→ Guide: Kaufland launchen",
+          "url": "/guides/kaufland-launch"
+        },
+        {
+          "label": "→ Guide: OTTO Market",
+          "url": "/guides/otto-produkt-anlegen"
         }
       ],
       "warning": "Jeder Marktplatz prüft separat, eine Amazon-Freischaltung gilt NICHT für Kaufland/eBay. Pro Plattform denselben Nachweis-Stack einreichen.",
@@ -13717,33 +13992,73 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "amazon-verkaeuferkonto-setup": {
     "konto-registrieren": {
       "checklist": [
-        "Professionellen Verkaufstarif wählen (39 €/Mon), Basis (0,99 €/Verkauf) nur für Mini-Mengen",
-        "Firmendaten exakt wie in Gewerbeanmeldung/Handelsregister eingeben",
-        "Identitätsnachweis (Ausweis/Reisepass) + Kontoauszug/Kreditkarte für Adressverifizierung bereithalten",
-        "Geschäftsadresse, auf die Amazon eine Postkarte mit Code schickt (Adressverifizierung)",
-        "Ansprechpartner/wirtschaftlich Berechtigte angeben (bei GmbH/UG)",
-        "Video-Verifizierung kann verlangt werden, Original-Dokumente bereithalten"
+        "Tarif Professionell wählen (39 € zzgl. USt/Monat); Einzelanbieter (0,99 € zzgl. USt je verkauftem Artikel) nur bei sehr wenigen Verkäufen",
+        "Bereithalten: E-Mail, Telefonnummer, Kredit- oder Debitkarte, Bankdaten, USt-IdNr. (falls registriert)",
+        "Firmendaten exakt wie in Gewerbeanmeldung bzw. Handelsregister eingeben",
+        "Ausweis oder Reisepass und einen Nachweis mit Name und Anschrift (z. B. Kontoauszug)",
+        "Bei GmbH/UG: wirtschaftlich Berechtigte und Vertreter angeben",
+        "Videotermin oder Adressprüfung per Code abwarten, Originale bereithalten"
       ],
       "externalLinks": [
         {
-          "label": "Amazon Seller Central Registrierung",
+          "label": "Amazon: Verkaufen bei Amazon",
+          "url": "https://sell.amazon.de/informationen"
+        },
+        {
+          "label": "Amazon: Preise und Tarife",
+          "url": "https://sell.amazon.de/preisgestaltung"
+        },
+        {
+          "label": "Amazon Seller Central",
           "url": "https://sellercentral.amazon.de/"
         }
       ],
-      "warning": "Daten müssen 1:1 zu deinen offiziellen Unterlagen passen (Name, Adresse, Rechtsform). Abweichungen blockieren die Verifizierung und kosten Wochen."
+      "warning": "Daten müssen 1:1 zu deinen offiziellen Unterlagen passen (Name, Adresse, Rechtsform). Abweichungen blockieren die Verifizierung und kosten Wochen.",
+      "extendedNotes": [
+        "Nur der Tarif Professionell erlaubt laut Amazon Werbung, Berichte und APIs, mehrere Nutzer, Massen-Upload, eigene Versandkosten und Anträge für Kategorien mit Freischaltung. Auch der Multi-Channel-Versand (MCF) setzt Professionell voraus.",
+        "Amazon nennt als Faustregel: ab mehr als 40 verkauften Artikeln im Monat ist Professionell günstiger. Den Tarif kannst du jederzeit wechseln.",
+        "Neue Verkäufer bekommen laut Amazon Anreize im Wert von über 47.250 €, u. a. Rückerstattungen auf Markenverkäufe, 180 € Vine-Guthaben, 90 € Versandguthaben beim Partnerspediteur-Programm, bis zu 850 € Werbeguthaben (Stand 07.12.2026). Viele davon setzen Brand Registry oder FBA voraus."
+      ]
     },
     "steuer-ust": {
       "checklist": [
-        "Deutsche USt-IdNr im Steuerbereich hinterlegen",
-        "Steuereinstellungen: Standard-Steuersätze/Produktsteuercodes korrekt setzen",
-        "Bei Pan-EU/Lagerung im Ausland: USt-Registrierung in jedem Lagerland nötig (FR/IT/ES/PL/CZ …)",
-        "OSS (One-Stop-Shop) für Fernverkäufe an EU-Privatkunden über 10.000 € prüfen/anmelden",
-        "Kleinunternehmer? Dann KEINE USt ausweisen, Einstellungen entsprechend (Vorsicht bei B2B/Reverse-Charge)",
-        "Steuerberater mit Amazon-Erfahrung einbinden, DATEV-Export/amazon-Reports abstimmen"
+        "Deutsche USt-IdNr. im Steuerbereich hinterlegen",
+        "Steuerinterview ausfüllen und Produktsteuercodes (19 %/7 %) korrekt setzen",
+        "Lagerung im Ausland (Pan-EU, Programm Mitteleuropa mit PL und CZ): in jedem Lagerland eine USt-Registrierung, bevor du die Lagerung aktivierst",
+        "Fernverkäufe an Privatkunden in andere EU-Länder über 10.000 € im Jahr: USt des Ziellands, Meldung über OSS beim BZSt oder Registrierung je Land",
+        "Kleinunternehmer: keine USt ausweisen, Einstellungen entsprechend; Fernverkäufe ins EU-Ausland gesondert prüfen",
+        "Steuerberater mit Amazon-Erfahrung einbinden und den Umsatzsteuer-Transaktionsbericht monatlich übergeben"
       ],
       "warning": "Wer FBA-Pan-EU aktiviert, lagert automatisch in mehreren Ländern → dort sofort USt-pflichtig. Erst Registrierungen klären, DANN Pan-EU einschalten, sonst drohen Nachzahlungen.",
       "extendedNotes": [
-        "OSS ersetzt NICHT die lokale Registrierung im Lagerland, OSS ist nur für grenzüberschreitende B2C-Verkäufe, nicht für lokale Lagerung."
+        "OSS ersetzt nicht die Registrierung im Lagerland. OSS deckt nur Fernverkäufe an Privatkunden in andere EU-Länder ab, nicht Verkäufe aus einem ausländischen Lager an Kunden im selben Land und nicht Umlagerungen.",
+        "10.000-€-Schwelle nach § 3c Abs. 4 UStG: Liegen die EU-Fernverkäufe im Vorjahr und im laufenden Jahr nicht darüber, gilt deutsche USt."
+      ],
+      "externalLinks": [
+        {
+          "label": "BZSt: One-Stop-Shop (OSS)",
+          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/One-Stop-Shop_EU/one_stop_shop_eu_node.html"
+        },
+        {
+          "label": "→ Guide: Pan-EU FBA",
+          "url": "/guides/pan-eu-fba"
+        },
+        {
+          "label": "→ Guide: OSS-Anmeldung",
+          "url": "/guides/oss-anmeldung"
+        },
+        {
+          "label": "→ Amazon-USt-Tool",
+          "url": "/tools/amazon-ust"
+        },
+        {
+          "label": "Taxdoo (Anbieterprofil)",
+          "url": "/anbieter/taxdoo"
+        },
+        {
+          "label": "hellotax (Anbieterprofil)",
+          "url": "/anbieter/hellotax"
+        }
       ]
     },
     "auto-rechnung": {
@@ -13810,7 +14125,10 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "FBA-Artikel laufen im Urlaub weiter (Amazon versendet), nur FBM muss pausiert werden"
       ],
       "warning": "\"Build International Listings\" aktiviert oft automatisch alle EU-Marktplätze → dort sofort USt-/Compliance-Pflichten. Wenn du nur DE willst, lass es AUS.",
-      "description": "Festlegen, in welchen Ländern du verkaufst, und wie du das Konto pausierst, ohne Kennzahlen zu ruinieren."
+      "description": "Festlegen, in welchen Ländern du verkaufst, und wie du das Konto pausierst, ohne Kennzahlen zu ruinieren.",
+      "extendedNotes": [
+        "Wer FBA nutzt und nur in Deutschland lagern will, prüft in den Versandeinstellungen, ob die Lagerung in anderen Ländern (Pan-EU, Programm Mitteleuropa) deaktiviert ist."
+      ]
     },
     "erste-schritte": {
       "checklist": [
@@ -13829,102 +14147,257 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "kaufland-produkt-anlegen": {
     "onboarding": {
       "checklist": [
-        "Im Kaufland Seller-Portal registrieren (Firmendaten, USt-IdNr, Ansprechpartner)",
-        "Gewerbe-/Handelsregisternachweis + Identität hinterlegen",
-        "Bankdaten für Auszahlung + 2FA einrichten",
-        "Marktplätze wählen: DE und optional CZ/SK/PL/AT (Kaufland-Expansion)",
-        "Auf Freischaltung warten (Prüfung durch Kaufland)"
+        "Gewerbe angemeldet; Einzelunternehmen mit Gewerbeschein reicht",
+        "Registrierung mit Firmendaten, USt-IdNr. und Ansprechpartner",
+        "Identitätsprüfung per IDnow, Unterlagen nach Rechtsform",
+        "Wirtschaftlich Berechtigte angeben",
+        "Bankverbindung je Vertriebskanal und Zwei-Faktor-Authentifizierung einrichten",
+        "Tarif wählen: Basic 39,95 € oder Plus 59,95 € zzgl. USt/Monat, gilt für alle Kaufland-Marktplätze",
+        "Länder wählen: DE und optional AT, CZ, SK, PL, FR, IT, ES, NL"
       ],
       "externalLinks": [
         {
-          "label": "Kaufland Seller-Portal",
+          "label": "Kaufland: Voraussetzungen und Registrierung",
+          "url": "https://www.kauflandglobalmarketplace.com/haendler-registrierung/"
+        },
+        {
+          "label": "Kaufland: Konditionen und Provisionen",
+          "url": "https://www.kauflandglobalmarketplace.com/konditionen/"
+        },
+        {
+          "label": "Kaufland Seller Portal (Login)",
           "url": "https://sellerportal.kaufland.de"
+        },
+        {
+          "label": "→ Guide: Kaufland launchen",
+          "url": "/guides/kaufland-launch"
         }
       ]
     },
     "produkt": {
       "checklist": [
-        "EAN/GTIN prüfen: Produkt schon im Katalog? → nur Angebot anlegen",
-        "Neu: Produktdaten anlegen (Titel, Kategorie, Attribute, Bilder, EAN)",
-        "Bilder nach Kaufland-Vorgaben (freigestellt, ausreichend Auflösung)",
-        "Upload-Weg wählen: Inventory Manager (CSV), Web-Oberfläche oder API/Connector",
-        "Pflicht-Attribute der Kategorie vollständig füllen (sonst keine Veröffentlichung)"
+        "EAN prüfen: Produkt schon im Katalog? Dann nur ein Angebot anhängen",
+        "Neues Produkt: Pflichtattribute EAN, Kategorie, Titel, Beschreibung, Hersteller, Bild",
+        "Kategoriespezifische Pflichtattribute ergänzen (laut Kaufland-Übersicht)",
+        "Bilder nach Produktdaten-Guideline",
+        "Upload-Weg: Seller Portal, Datei-Import (CSV/XML) oder API bzw. Software-Partner",
+        "Berichte \"ungültige Artikel\" und \"nicht gefundene EANs\" prüfen"
       ],
-      "warning": "Falsche/abweichende EAN führt zu Fehlmatch mit einem fremden Produkt, immer die korrekte GS1-EAN deines Produkts verwenden."
+      "warning": "Falsche/abweichende EAN führt zu Fehlmatch mit einem fremden Produkt, immer die korrekte GS1-EAN deines Produkts verwenden.",
+      "externalLinks": [
+        {
+          "label": "Kaufland: Pflichtattribute je Kategorie",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/produktdaten/produktdaten-pflichtattribute/"
+        },
+        {
+          "label": "Kaufland: Produktdaten-Guideline",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/produktdaten/produkdaten-guideline/"
+        }
+      ]
     },
     "angebot-versand": {
       "checklist": [
-        "Preis + Bestand setzen",
-        "Versandgruppen/Lieferzeiten definieren",
-        "Fulfillment wählen: Selbstversand (FBM) oder Kaufland Fulfillment",
-        "Sendungsverfolgung/Tracking pflegen (Service-Kennzahlen)"
+        "Preis, Bestand und Bearbeitungszeit je Angebot setzen",
+        "Optional Tiefstpreis hinterlegen, um Smart Pricing zu aktivieren",
+        "Versandgruppen mit Transportzeit je Region anlegen",
+        "Jede Sendung mit Sendungsnummer verschicken (Ziel mindestens 80 %)",
+        "Selbstversand oder Fulfillment by Kaufland"
+      ],
+      "externalLinks": [
+        {
+          "label": "Kaufland: Smart Pricing",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/smart-pricing/"
+        },
+        {
+          "label": "Kaufland: Versand-Einstellungen",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/verkaufen/einstellungen/versand-einstellungen/"
+        }
       ]
     },
     "compliance": {
       "checklist": [
-        "LUCID-Registriernummer (Verpackungsregister) hinterlegen",
-        "Bei Elektrogeräten: WEEE-Reg.-Nr. hinterlegen (siehe WEEE-Guide)",
-        "USt-IdNr + ggf. OSS für grenzüberschreitende Verkäufe",
-        "GPSR: verantwortliche Person + Sicherheitshinweise",
-        "Gated Kategorien ggf. freischalten lassen"
+        "LUCID-Registriernummer (Verpackungsregister, VerpackDG) hinterlegen",
+        "Elektrogeräte: WEEE-Registrierungsnummer (siehe WEEE-Guide)",
+        "USt-IdNr. und ggf. OSS-Nummer für grenzüberschreitende Verkäufe",
+        "GPSR: Hersteller bzw. verantwortliche Person und Sicherheitsinformationen",
+        "Für FR, IT, ES, NL: EPR-Registrierungen je Land oder EPR-Service by Kaufland"
       ],
-      "description": "Kaufland prüft Verpackungs- und Elektro-Registrierung, ohne Nachweise wird gesperrt."
+      "description": "Kaufland verlangt die Registriernummern für Verpackung (LUCID) und ggf. Elektrogeräte (WEEE), dazu GPSR-Angaben. Für Frankreich, Italien, Spanien und die Niederlande kommen eigene EPR-Registrierungen dazu.",
+      "externalLinks": [
+        {
+          "label": "Kaufland: EPR-Richtlinien",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/epr-richtlinien/"
+        },
+        {
+          "label": "Kaufland: GPSR",
+          "url": "https://www.kauflandglobalmarketplace.com/seller-university/formale-rahmenbedingungen/gpsr/"
+        },
+        {
+          "label": "LUCID Verpackungsregister",
+          "url": "https://lucid.verpackungsregister.org"
+        },
+        {
+          "label": "→ Guide: WEEE-Registrierung",
+          "url": "/guides/weee-registrierung"
+        }
+      ]
     }
   },
   "otto-produkt-anlegen": {
     "voraussetzungen": {
       "checklist": [
-        "Deutsche Rechtsform (Firma) + deutsche USt-IdNr",
-        "Versand aus einem deutschen Lager",
+        "Firmensitz in Deutschland, den Niederlanden, Polen, Österreich, Frankreich oder Dänemark (Dänemark als Pilot)",
+        "Zugelassene Rechtsform; in Deutschland u. a. Einzelunternehmen ohne Handelsregistrierung, e.K., GbR, GmbH, UG, KG, OHG, AG",
+        "Kleinunternehmer nach § 19 UStG sind ausgeschlossen",
+        "Eigene USt-IdNr. des Sitzlands; Organschaften mit gemeinsamer USt-IdNr. können nicht angebunden werden; Firmen außerhalb Deutschlands nehmen am OSS teil",
+        "Versand aus einem Lager in Deutschland oder der EU",
+        "Retouren in ein Lager in Deutschland oder in DK, FR, IT, NL, AT, PL, ES, CZ",
         "Deutschsprachiger Kundenservice",
-        "Du trittst gegenüber dem Endkunden als Verkäufer auf",
-        "Auf otto.market registrieren (Firmendaten + Sortiment angeben)",
-        "Bei erfüllten Voraussetzungen: Einladung zum OTTO Partner Connect Portal"
+        "Nur Neuware, jedes Produkt mit EAN, Sortiment aus den freigegebenen Produktgruppen",
+        "Bewerbung über das Registrierungsformular auf otto.market"
       ],
       "externalLinks": [
         {
-          "label": "OTTO Market, Verkäufer werden",
-          "url": "https://www.otto.market"
+          "label": "OTTO Market: Checkliste",
+          "url": "https://www.otto.market/de/checkliste.html"
+        },
+        {
+          "label": "OTTO Market: Formalien",
+          "url": "https://www.otto.market/de/sofunktionierts/formalien.html"
+        },
+        {
+          "label": "OTTO Market: Sortimente und Provisionen",
+          "url": "https://www.otto.market/de/sofunktionierts/sortimente-uebersicht.html"
+        },
+        {
+          "label": "OTTO Market: Bewerbung",
+          "url": "https://www.otto.market/de/registrierungsformular.html"
+        },
+        {
+          "label": "OTTO Market (Anbieterprofil)",
+          "url": "/anbieter/otto-market"
         }
       ],
-      "warning": "Ohne deutsches Lager + deutschen Kundenservice + deutsche USt-IdNr lehnt OTTO i.d.R. ab. Das ist strenger als bei den meisten anderen Marktplätzen."
+      "warning": "Kleinunternehmer nach § 19 UStG nimmt OTTO nicht auf, ebenso Organschaften mit gemeinsamer USt-IdNr. Ein deutsches Lager ist dagegen nicht mehr nötig, Versand aus der EU ist erlaubt.",
+      "extendedNotes": [
+        "Kosten laut OTTO-FAQ (Stand 07.12.2026): Grundgebühr 99,90 € zzgl. USt im Monat, erstmals berechnet ab dem Monat nach der technischen Verkaufsfähigkeit, auch wenn noch keine Produkte eingespielt sind. Kündigung mit einem Monat Frist zum Monatsende.",
+        "Provision je Produktgruppe auf Verkaufspreis und Versandkosten (jeweils inkl. MwSt.), Payment-Gebühr von 2,7 % bereits enthalten. Beispiele: Elektronik 7 %, PC-Komponenten 7 %, Spielekonsolen 8 %, Kopfhörer 12 %, Küchenkleingeräte 15 %, Technik-Zubehör 15 %, Schmuck 22 % auf den Anteil bis 100 €. Einige Gruppen haben preisabhängige Staffeln.",
+        "OTTO prüft jede Bewerbung einzeln. Ältere Anleitungen nennen ein deutsches Lager und eine deutsche Rechtsform als Pflicht; das gilt seit der Öffnung für EU-Händler nicht mehr."
+      ]
     },
     "anbindung": {
       "checklist": [
-        "Zugang zum OTTO Partner Connect Portal aktivieren + 2-Faktor-Authentifizierung",
-        "Vertragliche Details mit dem zugewiesenen Ansprechpartner klären",
-        "Technische Anbindung wählen: Partner-Connect-API direkt ODER über ERP/Connector (z.B. Xentral, plentymarkets, Tradebyte, Channel-Tools)",
-        "Test-Produkte/Test-Bestellungen durchspielen, bevor du live gehst"
+        "Zugangsdaten zu OTTO Partner Connect per E-Mail erhalten",
+        "Zwei-Faktor-Authentifizierung mit Authenticator-App einrichten (Pflicht bei jedem Login)",
+        "Nutzungsbedingungen (Otto GmbH & Co. KGaA) und Zahlungsdiensterahmenvertrag (OTTO Payments) zustimmen; Firmenname und USt-IdNr. werden mit dem BZSt abgeglichen",
+        "Legitimationsprüfung von OTTO Payments: Angaben zu Antragsteller, Firma, gesetzlichen Vertretern, wirtschaftlich Berechtigten und Dokumente hochladen (Dauer bis zu 15 Werktage)",
+        "Ab Anbindung an OTTO Payments läuft die Grundgebühr",
+        "Technische Anbindung: direkt über die OTTO Market API oder über einen Dienstleister bzw. Connector",
+        "Testprodukte anlegen und Prozesse (Bestellung, Versand, Retoure) durchspielen"
       ],
       "externalLinks": [
         {
+          "label": "OTTO Market: Anmeldung (Ablauf)",
+          "url": "https://www.otto.market/de/sofunktionierts/anmeldung.html"
+        },
+        {
           "label": "OTTO Partner Connect",
-          "url": "https://www.otto.market"
+          "url": "https://www.otto.market/de/sofunktionierts/otto-partner-connect.html"
+        },
+        {
+          "label": "OTTO Market API (Dokumentation)",
+          "url": "https://api.otto.market/docs"
+        },
+        {
+          "label": "OTTO Market: Dienstleister",
+          "url": "https://www.otto.market/de/vorteile-und-services/dienstleister.html"
+        },
+        {
+          "label": "plentymarkets (Anbieterprofil)",
+          "url": "/anbieter/plentymarkets"
+        },
+        {
+          "label": "JTL-Wawi (Anbieterprofil)",
+          "url": "/anbieter/jtl-wawi"
+        },
+        {
+          "label": "Xentral (Anbieterprofil)",
+          "url": "/anbieter/xentral"
+        },
+        {
+          "label": "Tradebyte (Anbieterprofil)",
+          "url": "/anbieter/tradebyte"
+        },
+        {
+          "label": "Channable (Anbieterprofil)",
+          "url": "/anbieter/channable"
+        },
+        {
+          "label": "Billbee (Anbieterprofil)",
+          "url": "/anbieter/billbee"
         }
       ],
       "extendedNotes": [
-        "Kleinere Händler binden sich oft über einen Connector/Middleware an, größere direkt per Partner-Connect-API. Plane Zeit fürs technische Setup ein."
-      ]
+        "Kleinere Händler binden OTTO meist über ihre Warenwirtschaft oder einen Connector an, größere direkt über die API. Frag beim Anbieter nach, ob OTTO-Bestellungen, Versandmeldungen, Retouren und Bestände automatisch laufen und was der Kanal kostet.",
+        "Weil die Grundgebühr ab der Anbindung an OTTO Payments läuft, lohnt es sich, Produktdaten und Anbindung vorher fertig vorzubereiten."
+      ],
+      "description": "Nach der Zusage bekommst du Zugang zu OTTO Partner Connect. Es folgen Zwei-Faktor-Authentifizierung, Vertragszustimmung, die Legitimationsprüfung von OTTO Payments (bis zu 15 Werktage) und die technische Anbindung über API oder Dienstleister."
     },
     "produkt": {
       "checklist": [
-        "Korrekte OTTO-Kategorie + alle Pflicht-Attribute der Kategorie befüllen",
-        "EAN/GTIN je Variante, sauberer Titel + ausführliche Beschreibung",
-        "Bilder nach OTTO-Bildrichtlinien (Freisteller, Auflösung, Anzahl)",
-        "Varianten (Größe/Farbe) korrekt strukturieren",
-        "Datenqualität prüfen, OTTO weist fehlerhafte/unvollständige Produkte zurück"
+        "Produktgruppe prüfen: Ist sie auf OTTO Market verkaufsfähig? (Sortimente-Übersicht)",
+        "Korrekte Kategorie und alle Pflichtattribute füllen",
+        "EAN je Variante, nur Neuware",
+        "Titel und ausführliche Beschreibung, keine unbelegten Werbeaussagen",
+        "Bilder nach OTTO-Bildrichtlinien",
+        "Varianten (Größe, Farbe) sauber strukturieren",
+        "Nachhaltigkeits- und Ausschlussregeln beachten (z. B. kein Echtpelz, kein PVC in Verpackungen und Textilien)"
+      ],
+      "externalLinks": [
+        {
+          "label": "OTTO Market: Sortimente und Provisionen",
+          "url": "https://www.otto.market/de/sofunktionierts/sortimente-uebersicht.html"
+        },
+        {
+          "label": "OTTO Market: Checkliste (Ausschlüsse)",
+          "url": "https://www.otto.market/de/checkliste.html"
+        }
       ]
     },
     "service-compliance": {
       "checklist": [
-        "Service-Level einhalten: schnelle Lieferzeiten, saubere Retourenabwicklung, Erreichbarkeit",
-        "LUCID (Verpackungsregister) + bei Elektro WEEE hinterlegen",
-        "GPSR: verantwortliche Person + Sicherheits-/Warnhinweise",
-        "USt-IdNr / OSS korrekt",
-        "Kennzahlen (Stornoquote, Lieferpünktlichkeit) im Blick behalten, OTTO sanktioniert schwache Performance"
+        "Versand mit DHL, DHL Express, GLS, Hermes, DPD oder UPS",
+        "Retouren nach Deutschland nur mit DHL, GLS oder Hermes; in EU-Länder nur DHL eCommerce",
+        "Jede Sendung, auch Retouren, mit Sendungsnummer",
+        "LUCID (Verpackungsregister, VerpackDG) und bei Elektro WEEE hinterlegen",
+        "GPSR: Hersteller bzw. verantwortliche Person und Sicherheitsinformationen",
+        "USt-IdNr. und ggf. OSS korrekt",
+        "Kundenanfragen im Partner Connect zügig beantworten, Lieferzeiten einhalten"
       ],
       "warning": "OTTO ist service-getrieben: schlechte Liefer-/Stornoquoten führen schnell zu Sichtbarkeitsverlust oder Sperrung. Erst mit sauberer Logistik starten.",
-      "description": "OTTO erwartet hohe Service-Standards und prüft die übliche EU-Compliance."
+      "description": "OTTO erwartet hohe Service-Standards und prüft die übliche EU-Compliance.",
+      "externalLinks": [
+        {
+          "label": "OTTO Market: Versand und Retouren",
+          "url": "https://www.otto.market/de/sofunktionierts/versand-retouren.html"
+        },
+        {
+          "label": "OTTO Market: Abrechnung",
+          "url": "https://www.otto.market/de/vorteile-und-services/abrechnung.html"
+        },
+        {
+          "label": "LUCID Verpackungsregister",
+          "url": "https://lucid.verpackungsregister.org"
+        },
+        {
+          "label": "→ Guide: WEEE-Registrierung",
+          "url": "/guides/weee-registrierung"
+        }
+      ],
+      "extendedNotes": [
+        "Auszahlung laut OTTO: wöchentlich donnerstags, mit einer Fälligkeit von 14 Tagen. Gebühren und Provisionen werden mit deinem Guthaben verrechnet.",
+        "Für Retouren in EU-Länder ohne eigenes Retourenlager bietet OTTO eine DHL-Konsolidierung über Göttingen an."
+      ]
     }
   },
   "erste-webseite-seo": {

@@ -144,21 +144,21 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     ]
   },
   "kaufland-launch": {
-    "titel": "Kaufland Global Marketplace launchen (DE/AT/CZ/SK/PL)",
+    "titel": "Kaufland Global Marketplace launchen (DE + 8 EU-Länder)",
     "schritte": [
       "Voraussetzungen prüfen",
-      "Konditionen + Provisions-Tabelle 2026",
+      "Konditionen + Provisions-Tabelle",
       "Verkäuferkonto registrieren",
-      "Produktdaten + Listing-Felder (Mirakl-CSV)",
-      "Mirakl-Connector / Plentymarkets / Shopware-Anbindung",
+      "Produktdaten + Pflichtattribute (Portal, CSV/XML oder API)",
+      "Anbindung: Seller Portal, Datei-Import, API oder Software-Partner",
       "Buy-Box-Logik + Repricing-Strategie",
       "Compliance-Anmeldungen",
       "Versand-Setup",
       "Rechnungsstellung & Buchhaltung",
       "Kaufland Sponsored Products + SEO",
       "Tool-Stack: Reviews + Customer-Service + Multi-Marketplace-Sync",
-      "Kaufland Global Marketplace: AT/CZ/SK/PL Expansion",
-      "Performance-Score + Account-Suspension verhindern"
+      "Weitere Kaufland-Länder: AT, CZ, SK, PL, FR, IT, ES, NL",
+      "Service-Kennzahlen im Blick (Lieferung, Tickets, Stornos)"
     ]
   },
   "creator-setup": {
@@ -286,14 +286,14 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     ]
   },
   "pan-eu-fba": {
-    "titel": "Pan-EU FBA Setup (Amazon DE → 7-Länder-Skalierung)",
+    "titel": "Pan-EU FBA Setup (Amazon DE → Lager in mehreren EU-Ländern)",
     "schritte": [
-      "Pan-EU vs. EFN vs. CEE, Welcher Modus?",
+      "Pan-EU, EFN oder Programm Mitteleuropa: welcher Weg?",
       "USt-Registrierungen in EU-Ländern (Pan-EU-Pflicht)",
       "Lager-Aktivierung + Inventory-Verteilung",
-      "Listing-Übersetzungen für 6 Sprachen",
+      "Listing-Übersetzungen je Marktplatz",
       "Compliance + Listing-Pflichten pro Land",
-      "USt-Filings konsolidieren (vermeide Country-by-Country)"
+      "USt-Meldungen: lokal, OSS, ZM und Intrastat richtig trennen"
     ]
   },
   "tiktok-shop-launch": {
