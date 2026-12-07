@@ -88,43 +88,43 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "shopify-launch": {
     "seoTitle": "Shopify-Store erstellen 2026, Anleitung & Kosten",
-    "seoDescription": "Shopify-Brand launchen: vom Account bis zum ersten Sale. Alle Settings, Apps, DACH-Rechtstexte & Cost-Tipps für deinen Live-Store in 4-8 Wochen.",
+    "seoDescription": "Shopify-Store aufsetzen: Plan (ab 27 €/Monat), Steuern, Rechtstexte, LUCID, Zahlung, Versand und Tracking. Schritt für Schritt bis zur ersten Bestellung.",
     "lead": "Dieser Guide bringt dich Schritt für Schritt vom leeren Shopify-Account zum ersten Sale, mit Zahlungs-Setup, allen DACH-Compliance-Anmeldungen, Tracking, App-Auswahl und Spar-Optionen bei der Plan-Wahl. Für angehende D2C-Brands.",
-    "urgency": "Ein Shopify-Store ist schnell aufgesetzt, aber genau die Settings, die niemand zeigt, kosten dich Geld und Sichtbarkeit. Falscher Plan? Du verschenkst 0,3-2 % an Transaction-Fees bei jedem Verkauf. Fehlende Rechtstexte oder Cookie-Banner? Direkte Abmahnung, bevor der erste Kunde kauft. Jeder Tag offline ist kein Umsatz. Bau deinen Store Schritt für Schritt mit GründerX, compliant, kostenoptimiert und mit funktionierendem Tracking ab dem ersten Klick.",
+    "urgency": "Ein Shopify-Store ist schnell angelegt. Teuer werden die Details: ein Plan, der nicht zu deinem Umsatz passt, eine externe Zahlart, für die Shopify zusätzlich bis zu 2 % nimmt, fehlende Rechtstexte oder eine vergessene LUCID-Registrierung. Dieser Guide geht die Einrichtung in der Reihenfolge durch, in der du sie brauchst, mit Preisen von den offiziellen Seiten und Anbietern zum Vergleichen.",
     "outcomes": [
       "Live geschalteter Shopify-Store mit eigener Domain und Theme",
-      "Eingerichtetes Zahlungs-Setup (Shopify Payments / PayPal / Klarna)",
-      "Alle Pflicht-Rechtstexte: Impressum, Datenschutz, AGB, Widerruf, Cookie-Banner",
-      "Funktionierendes Conversion-Tracking (Meta, Google, GA4)",
-      "Optimal gewählter Plan mit 0,3-2 % gesparter Transaction-Fee"
+      "Zahlungsarten mit bekannten Gebühren (Shopify Payments, PayPal, Klarna)",
+      "Rechtstexte, Consent-Banner und LUCID-Registrierung nach VerpackDG",
+      "Versand selbst oder über einen Fulfillment-Dienstleister, mit Vergleichskriterien",
+      "Ein Plan, der zu deinem Umsatz passt, mit Rechenbeispiel Basic gegen Grow"
     ],
     "disclaimer": "Dieser Guide ist strukturierte Orientierung, keine Rechtsberatung, plattform- und rechtliche Anforderungen für den Online-Handel können sich ändern."
   },
   "amazon-fba-launch": {
     "seoTitle": "Amazon FBA starten 2026, Anleitung & Kosten",
-    "seoDescription": "Amazon FBA Brand launchen (DE/EU): von Produkt-Recherche über Sourcing & QC bis zum ersten Sale. End-to-End-Bauanleitung mit Listing, A+ & PPC.",
+    "seoDescription": "Amazon FBA mit eigener Marke starten: Produktrecherche, Sourcing, Qualitätskontrolle, Brand Registry, GPSR, LUCID, Listing, Werbung. Mit Gebühren von Amazon selbst.",
     "lead": "Dieser Guide führt dich Schritt für Schritt durch den kompletten Amazon-FBA-Launch, von Produkt-Recherche über Sourcing, Qualitätskontrolle und Versand bis zum ersten organischen Sale mit eigener Marke, A+ Content und PPC. Für Seller, die in DE/EU eine Brand aufbauen.",
-    "urgency": "Amazon FBA ist die schnellste Bühne für eine Produkt-Marke, aber auch die teuerste, wenn man Fehler macht. Eine 5.000-15.000 € Erstbestellung beim falschen Lieferanten, ein Listing ohne EAN-Strategie oder vergessene LUCID/WEEE/BattDG-Registrierungen können dein Geld binden, das Listing sperren oder Bußgelder auslösen. Geh den Launch Schritt für Schritt mit GründerX, mit sauberem Sourcing, QC und Compliance, damit dein Kapital in Verkäufe fließt, nicht in vermeidbare Fehler.",
+    "urgency": "Bei FBA steckt das meiste Geld in der Erstbestellung. Ein Lieferant ohne Qualitätskontrolle, fehlende GPSR-Angaben, eine vergessene LUCID-Registrierung oder eine Kalkulation ohne alle Amazon-Gebühren binden Kapital, das du für Nachbestellung und Werbung brauchst. Der Guide führt durch die Schritte in der richtigen Reihenfolge, mit Gebühren von Amazons eigener Preisseite und Anbietern, die du für einzelne Schritte beauftragen kannst.",
     "outcomes": [
-      "Live geschaltetes Amazon-FBA-Listing mit eigener angemeldeter Marke",
-      "Eingelagerte, qualitätsgeprüfte Ware im Amazon-Fulfillment-Center",
-      "Optimiertes Listing inkl. A+ Content, Bildern und Keyword-Recherche",
-      "Laufende PPC-Kampagnen und Account-Health-Monitoring",
-      "Alle Compliance-Registrierungen: LUCID/VerpackDG, WEEE und BattDG"
+      "Kalkulation mit echten Amazon-Gebühren (Tarif, Verkaufsgebühr, FBA)",
+      "Lieferant mit Muster, schriftlicher Spezifikation und unabhängiger Qualitätskontrolle",
+      "Brand Registry mit angemeldeter Marke, A+ Content und Markenshop",
+      "GTIN, LUCID nach VerpackDG und GPSR-Angaben vor dem ersten Verkauf",
+      "Werbung mit Break-even-ACoS statt Bauchgefühl"
     ],
     "disclaimer": "Dieser Guide bietet strukturierte Orientierung und ersetzt keine Rechts-, Steuer- oder Compliance-Beratung, Amazon-Richtlinien und gesetzliche Pflichten können sich ändern."
   },
   "kaufland-launch": {
     "seoTitle": "Kaufland Marketplace verkaufen, Anleitung 2026",
-    "seoDescription": "Auf Kaufland Global Marketplace verkaufen (DE/AT/CZ/SK/PL): Seller-Account, Mirakl-Connector, Buy-Box & OSS. Live in 3-6 Wochen, schneller als FBA.",
-    "lead": "Dieser Guide zeigt dir Schritt für Schritt den Verkaufsstart auf dem Kaufland Global Marketplace, vom Seller-Account über Sortiment-Listing und Mirakl-Connector bis Buy-Box-Optimierung und OSS für EU-Verkäufe nach DE/AT/CZ/SK/PL. Für Händler, die über eine Plattform expandieren wollen.",
-    "urgency": "Kaufland ist Deutschlands drittgrößter Marktplatz und öffnet dir mit einem Account gleich fünf DACH+CEE-Märkte, schneller und günstiger als ein FBA-Aufbau. Doch wer EANs falsch listet, den Mirakl-Connector unsauber anbindet oder OSS für die EU-Verkäufe vergisst, riskiert Performance-Score-Abstürze und Steuerprobleme in mehreren Ländern. Geh den Launch Schritt für Schritt mit GründerX und verkaufe in Wochen statt Monaten, sauber integriert und EU-steuerlich korrekt aufgestellt.",
+    "seoDescription": "Auf Kaufland verkaufen: Voraussetzungen (Gewerbeschein reicht), Gebühren ab 39,95 €/Monat, Provision 7-16 %, Anbindung, Smart Pricing, Service-Kennzahlen und 9 Länder.",
+    "lead": "Dieser Guide führt dich vom Händlerkonto bis zum laufenden Verkauf auf Kaufland: Voraussetzungen, Gebühren, Produktdaten, Anbindung über Portal, Datei oder Software, BuyBox mit Smart Pricing und die Service-Kennzahlen, an denen Kaufland dich misst.",
+    "urgency": "Kaufland verlangt für jedes Produkt eine offizielle EAN, misst Lieferzeit, Ticketantwort und Stornos wöchentlich und berechnet die Provision auch auf die Versandkosten. Wer das vorher weiß, kalkuliert richtig und startet ohne Ärger mit den Kennzahlen. Alle Zahlen im Guide stammen von Kauflands eigenen Seiten.",
     "outcomes": [
-      "Freigeschalteter Kaufland-Seller-Account mit gelistetem Sortiment",
-      "Angebundener Mirakl-Connector (z. B. Plentymarkets/Shopware)",
-      "Buy-Box-optimierte Angebote mit Performance-Score-Monitoring",
-      "Eingerichtetes OSS-Verfahren für deine EU-Verkäufe nach AT/CZ/SK/PL",
-      "Versand-Setup (z. B. Sendcloud) und korrekte Rechnungsstellung"
+      "Freigeschaltetes Händlerkonto (Einzelunternehmen mit Gewerbeschein reicht)",
+      "Produkte mit allen Pflichtattributen, angebunden über Portal, Datei-Import oder Software",
+      "BuyBox-Strategie mit Kauflands Smart Pricing",
+      "Service-Kennzahlen im Ziel: 48-Stunden-Antwort, Stornos unter 1 %, Tracking ab 80 %",
+      "Steuerlich sauberer Verkauf in weitere Kaufland-Länder (OSS oder lokale USt-IdNr.)"
     ],
     "disclaimer": "Dieser Guide ist strukturierte Orientierung, keine Steuer- oder Rechtsberatung, Marktplatz-Regeln und EU-Steuerpflichten (OSS) können sich ändern."
   },
@@ -213,16 +213,16 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuerberatung, steuerliche Anforderungen und Schwellenwerte können sich ändern und hängen von deinem Einzelfall ab."
   },
   "pan-eu-fba": {
-    "seoTitle": "Pan-EU FBA Setup 2026, Anleitung, Kosten & USt",
-    "seoDescription": "Amazon Pan-EU FBA aufsetzen: USt-Registrierungen, OSS, Übersetzungen & Pricing für 7 Länder. Pan-EU vs. EFN vs. CEE, was wann lohnt.",
-    "lead": "Dieser Guide erklärt dir die komplette Pan-EU-FBA-Einrichtung samt USt-IDs, Übersetzungen und Compliance, für Amazon-Seller, die von DE aus auf bis zu 7 EU-Länder skalieren wollen.",
-    "urgency": "Aktivierst du Pan-EU ohne die nötigen USt-Registrierungen, verschickt Amazon deine Ware in fremde Lager und du bist sofort in mehreren Ländern meldepflichtig, fehlende Registrierungen führen zu Account-Risiken und Nachzahlungen. Die USt-Bearbeitung in EU-Ländern dauert Wochen bis Monate, das lässt sich nicht kurzfristig nachholen. Plan deine Länder-Reihenfolge Schritt für Schritt mit GründerX.",
+    "seoTitle": "Pan-EU FBA einrichten 2026: Länder, USt & Kosten",
+    "seoDescription": "Amazon Pan-EU aufsetzen: neun EU-Shops, Lager in mindestens zwei Ländern, USt-Registrierung je Lagerland, OSS, ZM, Intrastat, EPR. Pan-EU, EFN oder Programm Mitteleuropa?",
+    "lead": "Dieser Guide erklärt die Pan-EU-Einrichtung mit allem, was steuerlich und rechtlich dazugehört: welche Länder Amazon anbietet, welche Registrierungen du brauchst, welche Meldungen anfallen und wann EFN oder das Programm Mitteleuropa die einfachere Wahl ist.",
+    "urgency": "Sobald Amazon deine Ware in einem anderen Land lagert, bist du dort umsatzsteuerpflichtig. OSS hilft dabei nur teilweise: lokale Verkäufe und Umlagerungen brauchen eigene Meldungen. Seit September 2026 verlangt Amazon für Pan-EU zudem ein aktives Angebot in den Niederlanden. Der Guide zeigt die Reihenfolge, in der du das sauber aufsetzt.",
     "outcomes": [
-      "Eine bewusste Entscheidung zwischen Pan-EU, EFN und CEE",
-      "USt-Registrierungen in allen relevanten Ziel-Ländern plus OSS",
-      "Übersetzte, lokal optimierte Listings je Marktplatz",
-      "Länderspezifisches Pricing inklusive korrekter Umsatzsteuer",
-      "Eine aktive Pan-EU-FBA-Konfiguration mit sauberer Compliance"
+      "Begründete Wahl zwischen Pan-EU, EFN und Programm Mitteleuropa",
+      "USt-Registrierung in jedem Lagerland, ohne unnötigen Fiskalvertreter",
+      "Klare Trennung der Meldungen: lokal, OSS, ZM, Intrastat",
+      "Übersetzte Listings mit Suchbegriffen je Land",
+      "EPR-Pflichten (Verpackung, Elektro, Batterien) je Verkaufsland erfüllt"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Steuer- oder Rechtsberatung, USt-Pflichten und Amazon-Vorgaben unterscheiden sich je Land und können sich ändern."
   },
@@ -956,9 +956,9 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "amazon-brand-registry": {
     "seoTitle": "Amazon Brand Registry freischalten: Anleitung 2026",
-    "seoDescription": "Eingetragene Marke im Amazon Brand Registry freischalten: A+ Content, Brand Store, Markenschutz. Schritt für Schritt in 1-3 Wochen.",
+    "seoDescription": "Amazon Brand Registry freischalten: angemeldete Marke reicht, Wort- oder Wort-Bildmarke, Verifizierungscode, A+ Content, Markenshop und Anreize für neue Marken.",
     "lead": "Dieser Guide zeigt dir, wie du deine eingetragene Marke im Amazon Brand Registry freischaltest und damit Zugriff auf A+ Content, Brand Store, Sponsored Brands und Markenschutz-Tools bekommst.",
-    "urgency": "Ohne Brand Registry stehst du Produktpiraten und Listing-Hijackern praktisch schutzlos gegenüber - jeder kann sich an dein Listing hängen und deine Marge kaputtmachen. Gleichzeitig lässt du ohne A+ Content und Brand Store täglich Conversion liegen. Je länger du wartest, desto mehr Umsatz und Markenkontrolle verschenkst du. Mit GründerX gehst du den Freischalt-Prozess sauber durch und nutzt von Anfang an alle Marken-Tools.",
+    "urgency": "Ohne Brand Registry hast du keine Kontrolle über die Produktdaten deiner Marke, kein A+ Content und kein Werkzeug gegen Fälschungen. Laut Amazon reicht inzwischen eine anhängige Markenanmeldung, du musst also nicht monatelang auf die Eintragung warten. Der Guide zeigt, woran Anträge scheitern und wie du sie gleich beim ersten Mal durchbekommst.",
     "outcomes": [
       "Marke im Amazon Brand Registry freigeschaltet",
       "Zugriff auf A+ Content für höhere Conversion",
@@ -970,15 +970,15 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "amazon-transparency": {
     "seoTitle": "Amazon Transparency einrichten: Schutz vor Fälschungen",
-    "seoDescription": "Amazon Transparency einrichten: Echtheitscodes pro Einheit gegen Counterfeits und Hijacker. Anleitung Schritt für Schritt in 1-2 Wochen.",
+    "seoDescription": "Amazon Transparency einrichten: Voraussetzungen, Codes pro Einheit, eigene Seriennummern, Kosten je Code und was beim Druck und bei FBA zu beachten ist.",
     "lead": "Dieser Guide erklärt dir, wie du deine Produkte im Amazon-Transparency-Programm anmeldest und mit eindeutigen Echtheitscodes pro Einheit gegen Fälschungen und Hijacker absicherst.",
-    "urgency": "Schon eine einzige Counterfeit-Charge unter deinem Listing kann Bewertungen ruinieren, Retouren auslösen und deine Marke nachhaltig beschädigen. Transparency vergibt für jede Einheit einen eindeutigen Echtheitscode - fälscht jemand dein Produkt, fliegt es beim Scan sofort auf. Wartest du, bis der erste Hijacker da ist, ist der Schaden meist schon entstanden. Mit GründerX richtest du Transparency strukturiert ein und schließt die Lücke, bevor sie ausgenutzt wird.",
+    "urgency": "Transparency gibt jeder Einheit einen eigenen Code, den Amazon beim Wareneingang prüft. Einheiten ohne gültigen Code werden abgelehnt, auch deine eigenen. Deshalb gehört die Planung in die Produktion, bevor die nächste Charge gedruckt wird. Der Guide zeigt Voraussetzungen, Kosten je Code und den Ablauf bis zum Scan.",
     "outcomes": [
-      "Produkte im Transparency-Programm angemeldet",
-      "Eindeutige Echtheitscodes pro produzierter Einheit",
-      "Schutz vor Counterfeits direkt am Produkt",
-      "Hijacker werden beim Code-Scan erkannt",
-      "Höheres Kundenvertrauen durch verifizierte Echtheit"
+      "Produkte im Transparency-Programm registriert",
+      "Eindeutiger Code auf jeder produzierten Einheit",
+      "Fälschungen werden beim Wareneingang bei Amazon abgefangen",
+      "Codes im Druck- und Produktionsprozess eingeplant",
+      "Kosten je Code bekannt und kalkuliert"
     ],
     "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Rechtsberatung; Amazon-Programmbedingungen und Code-Gebühren können sich ändern."
   },
@@ -998,7 +998,7 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "amazon-produkt-anlegen": {
     "seoTitle": "Amazon-Listing erstellen: Titel, Bilder, A+ & Keywords",
-    "seoDescription": "Conversion-starkes Amazon-Listing anlegen: Keyword-Recherche, Titel, Bilder, A+, GTIN und Compliance. Bereit zum Ranken in 2-4 Tagen.",
+    "seoDescription": "Amazon-Listing anlegen: GTIN (GS1 ab 60 €/Jahr) oder Befreiung, andocken oder neu, Keywords, Titel, Bilder, A+, GPSR, LUCID und die ersten Wochen nach dem Start.",
     "lead": "Dieser Guide zeigt dir, wie du ein conversion-optimiertes Amazon-Listing erstellst - keyword-recherchiert, mit starken Bildern und A+, korrekter GTIN und sauberer Compliance.",
     "urgency": "Ein schwaches Listing verbrennt jeden Euro PPC, den du reinsteckst: schlechter Titel, lahme Bilder und falsche Keywords kosten dich Ranking und Conversion ab der ersten Stunde. Wer hier schlampt, kämpft später monatelang gegen ein totes Listing - und Änderungen am Ranking sind mühsam. Bau dein Listing einmal richtig auf, bevor du Traffic darauf lenkst. Mit GründerX hast du die komplette Reihenfolge von Keyword bis Compliance an der Hand.",
     "outcomes": [
@@ -1020,7 +1020,7 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
       "Korrekte Distributor-Rechnung für den Antrag vorbereitet",
       "Passende Echtheitsnachweise zusammengestellt",
       "Antrag formal sauber und akzeptierbar eingereicht",
-      "Schneller Verkaufsstart ohne gebundenes Kapital"
+      "Weniger Ablehnungen und damit weniger Ware, die du nicht listen darfst"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung; Freischaltungskriterien der Marktplätze können sich jederzeit ändern."
   },
@@ -1040,7 +1040,7 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "amazon-verkaeuferkonto-setup": {
     "seoTitle": "Amazon-Verkäuferkonto einrichten: komplette Anleitung",
-    "seoDescription": "Amazon-Verkäuferkonto komplett einrichten: Steuer, USt, Rechnungen, Versand, Rechtstexte, Sicherheit. Startklar für dein erstes Produkt in 1-2 Wochen.",
+    "seoDescription": "Amazon-Verkäuferkonto einrichten: Tarif (39 € zzgl. USt), Verifizierung, Steuern und OSS, Rechnungen, Versand, Retouren, Rechtstexte und Sicherheit.",
     "lead": "Dieser Guide führt dich Schritt für Schritt durch die komplette Einrichtung deines Amazon-Verkäuferkontos - von Steuer- und USt-Einstellungen über Versand und Rechtstexte bis zur Absicherung.",
     "urgency": "Ein lückenhaft eingerichtetes Konto rächt sich früh: fehlende USt-Einstellungen, falsche Rechnungen oder unvollständige Rechtstexte führen zu Abmahnungen, Steuerproblemen und im schlimmsten Fall zur Konto-Sperrung samt eingefrorenen Guthaben. Die Verifizierung dauert ohnehin oft Wochen - jeder Fehler verlängert das. Richte das Konto einmal vollständig und sauber ein, bevor das erste Produkt live geht. Mit GründerX arbeitest du jeden der Einrichtungsschritte strukturiert ab.",
     "outcomes": [
@@ -1054,29 +1054,29 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "kaufland-produkt-anlegen": {
     "seoTitle": "Produkt auf Kaufland Marketplace anlegen: Anleitung",
-    "seoDescription": "Kaufland-Angebot anlegen: EAN-Katalog andocken, Preis, Bestand, Versand und LUCID/WEEE/USt-Compliance. Veröffentlicht in 1-2 Wochen.",
+    "seoDescription": "Produkt auf Kaufland anlegen: EAN-Katalog, Pflichtattribute, Angebot, Smart Pricing, Versand, LUCID, WEEE, GPSR und EPR für FR, IT, ES, NL.",
     "lead": "Dieser Guide zeigt dir, wie du über das Kaufland Seller-Portal ein Produkt anlegst - am EAN-Katalog andockst oder neu erfasst, inklusive Preis, Bestand und korrekter Compliance.",
-    "urgency": "Kaufland prüft LUCID-, WEEE- und USt-Angaben streng - fehlt etwas, wird dein Angebot gar nicht erst freigeschaltet oder später offline genommen. Dockst du falsch an den EAN-Katalog an, landest du auf der falschen Produktseite und verlierst Sichtbarkeit und Bewertungen. Mach es von Anfang an konform, statt nachzuarbeiten. Mit GründerX gehst du Katalog-Anbindung und Compliance Schritt für Schritt durch.",
+    "urgency": "Ohne offizielle EAN und vollständige Pflichtattribute geht ein Produkt bei Kaufland nicht online, und fehlende Registriernummern führen zu Sperren. Mit der falschen EAN hängst du dein Angebot an ein fremdes Produkt. Der Guide geht Katalog, Angebot und Compliance in der richtigen Reihenfolge durch.",
     "outcomes": [
-      "Veröffentlichtes Kaufland-Angebot im Seller-Portal",
-      "Korrekt am zentralen EAN-Katalog angedockt oder neu angelegt",
-      "Preis, Bestand und Versand sauber hinterlegt",
-      "LUCID-, WEEE- und USt-Compliance erfüllt",
-      "Zweiter Marktplatz-Kanal neben Amazon aktiv"
+      "Veröffentlichtes Angebot im Kaufland Seller Portal",
+      "Richtig an den EAN-Katalog angehängt oder mit allen Pflichtattributen neu angelegt",
+      "Preis, Bestand, Lieferzeit und optional Smart Pricing eingerichtet",
+      "LUCID, WEEE, GPSR und ggf. EPR-Pflichten erfüllt",
+      "Zweiter Marktplatz-Kanal neben Amazon"
     ],
     "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Rechts- oder Steuerberatung; Kaufland-Vorgaben und Compliance-Pflichten können sich ändern."
   },
   "otto-produkt-anlegen": {
     "seoTitle": "Produkt auf OTTO Market anlegen: Bewerbung & Connect",
-    "seoDescription": "Auf OTTO Market verkaufen: Partner-Bewerbung, Partner-Connect-Anbindung und datenstarke Listings. Schritt für Schritt durchs Onboarding.",
+    "seoDescription": "Auf OTTO Market verkaufen: Voraussetzungen (EU-Lager reicht, keine Kleinunternehmer), 99,90 €/Monat, Provisionen, Partner Connect, API und Versandregeln.",
     "lead": "Dieser Guide begleitet dich durch den Verkaufsstart auf OTTO Market - von der Partner-Bewerbung über die technische Partner-Connect-Anbindung bis zu konformen, datenvollständigen Listings.",
-    "urgency": "OTTO kuratiert hart: Bewerbungen mit dünnem Sortiment oder unvollständigen Produktdaten werden abgelehnt, und das Onboarding zieht sich oft mehrere Wochen. Wer die Partner-Connect-Anbindung und die Datenqualität unterschätzt, verliert Wochen, bevor der erste Verkauf läuft. Bereite Bewerbung und Datenfeed sauber vor, statt in der Warteschleife zu hängen. Mit GründerX gehst du jeden Schritt des OTTO-Onboardings strukturiert an.",
+    "urgency": "OTTO prüft jede Bewerbung, schließt Kleinunternehmer aus und berechnet die Grundgebühr ab dem Monat nach der technischen Anbindung, auch wenn noch nichts verkauft wird. Wer Bewerbung, Produktdaten und Anbindung vorbereitet, zahlt nicht für Leerlauf. Der Guide nennt die aktuellen Voraussetzungen und Gebühren von OTTO selbst.",
     "outcomes": [
-      "Als OTTO-Partner freigeschaltet",
-      "Technisch über Partner Connect angebunden",
-      "Konforme, datenvollständige Produkte gelistet",
-      "Bewerbung mit überzeugendem Sortiment eingereicht",
-      "Zugang zu einem kaufkräftigen, kuratierten Marktplatz"
+      "Bewerbung mit erfüllten Voraussetzungen eingereicht",
+      "OTTO Partner Connect und OTTO Payments eingerichtet",
+      "Anbindung über API oder Dienstleister",
+      "Vollständige Produktdaten in freigegebenen Produktgruppen",
+      "Versand- und Retourenprozess nach OTTO-Vorgaben"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung; OTTO-Aufnahmekriterien und technische Anforderungen können sich ändern."
   },
