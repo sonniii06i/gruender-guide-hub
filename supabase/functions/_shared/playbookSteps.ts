@@ -521,10 +521,10 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     ]
   },
   "crowdfunding-token": {
-    "titel": "Alternative Financing: Crowdfunding + Token-Launch (DACH/EU)",
+    "titel": "Crowdfunding oder Token-Launch: Finanzierung ohne VC (DACH/EU)",
     "schritte": [
       "Modell-Wahl: Equity-CF vs. Reward-CF vs. Token",
-      "Equity-Crowdfunding (Companisto / Seedmatch)",
+      "Equity-Crowdfunding (Companisto, ECSP-Plattformen)",
       "Reward-Crowdfunding: Kickstarter / Indiegogo",
       "Token-Launch unter MiCAR (White-Paper-Pflicht, Lizenz je nach Token-Klasse)",
       "Compliance: ECSP-VO / WpPG + WpHG + MiCAR",
@@ -595,7 +595,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
   "agency-services-setup": {
     "titel": "Agency / Service-Business: Founder-Setup",
     "schritte": [
-      "Solo-Freelance vs. Agency vs. Productized-Service",
+      "Freelancer, Agentur oder produktisierte Dienstleistung",
       "Rechtsform-Wahl Agency",
       "Service-Verträge + AGB",
       "Pricing-Modelle: Hour, Project, Retainer, Performance",
@@ -626,10 +626,10 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
   "coach-experte-setup": {
     "titel": "Coach / Experte / Online-Kurse: Founder-Setup",
     "schritte": [
-      "Coach vs. Consultant vs. Online-Kurs vs. Mastermind",
+      "1:1, Gruppe, Kurs oder Membership",
       "Rechtsform + Freiberufler-Check",
-      "FernUSG-Falle: Online-Kurse mit Lehrziel = ZFU-Pflicht",
-      "Kurs-Plattform-Wahl: Elopage, Kajabi, ablefy, Coachy",
+      "FernUSG-Falle: Wann brauchst du eine ZFU-Zulassung?",
+      "Kurs-Plattform: Reseller oder eigener Verkauf",
       "AGB + Widerruf (B2C vs B2B)",
       "Pricing-Modelle: 1:1, Group, Course, Membership",
       "Launch-Funnel: Webinar / Email-Sequenz / Live-Launch",
@@ -666,24 +666,24 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Restaurant / Gastronomie eröffnen",
     "schritte": [
       "Konzept, Standort & Businessplan",
-      "Rechtsform wählen (UG/GmbH dringend empfohlen)",
-      "Gaststättenkonzession beantragen (§ 2 GastG)",
-      "Hygiene-Schulung IfSG § 43 (Gesundheitsamt)",
+      "Rechtsform wählen",
+      "Gaststättenerlaubnis oder Anzeige (Landesrecht prüfen)",
+      "Hygiene: Belehrung, Registrierung, HACCP",
       "TSE-Kasse einrichten (Pflicht!)",
-      "GEMA & Künstlersozialabgabe anmelden",
-      "Personal anmelden + Allergen-Kennzeichnung"
+      "GEMA, Rundfunkbeitrag und Künstlersozialabgabe",
+      "Personal anmelden, Mindestlohn, Preise und Steuersätze"
     ]
   },
   "handwerk-gruenden": {
     "titel": "Handwerksbetrieb gründen (HWK)",
     "schritte": [
       "Anlage A oder B? (Meisterpflicht prüfen)",
-      "Falls kein Meister: Alternativen prüfen",
+      "Kein Meister? Alternativen prüfen",
       "Eintragung in die Handwerksrolle (HWK)",
-      "Gewerbeanmeldung (NACH HWK-Eintragung!)",
-      "Berufsgenossenschaft anmelden (BG BAU / BGHM)",
+      "Gewerbeanmeldung und Steuer",
+      "Berufsgenossenschaft anmelden (binnen einer Woche)",
       "Betriebshaftpflicht + Werkzeug-Versicherung",
-      "Einkaufs-Konditionen aufbauen"
+      "Einkauf und Liquidität"
     ]
   },
   "immobilien-gmbh": {
@@ -841,8 +841,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Pricing + Klienten-Profil definieren",
       "Booking-System + Coaching-Vertrag",
-      "FernUSG-Falle: bei 1:1 prüfen",
-      "Rechtsform: Freiberufler-Status möglich",
+      "FernUSG: Wann auch 1:1 Fernunterricht wird",
+      "Freier Beruf oder Gewerbe, Kleinunternehmer?",
       "Skalierung: 1:1 → Group oder Course"
     ]
   },
@@ -850,7 +850,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Coach-Track: Group-Coaching / Mastermind",
     "schritte": [
       "Programm-Format + Pricing",
-      "FernUSG: bei Group-Programmen KRITISCH",
+      "FernUSG: Gruppenprogramme prüfen",
       "Community-Platform: Skool / Circle / Mighty Networks",
       "Launch + Sales-Pipeline",
       "Delivery-Cadence + Klienten-Erfolg"
@@ -859,8 +859,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
   "coach-online-course": {
     "titel": "Coach-Track: Online-Course-Creator (Self-Paced)",
     "schritte": [
-      "FernUSG: bei Online-Kursen FAST IMMER Pflicht",
-      "Kurs-Plattform: DACH vs International",
+      "FernUSG und ZFU-Zulassung für Selbstlernkurse",
+      "Kurs-Plattform: Reseller oder eigener Verkauf",
       "Kurs-Aufbau + Module-Struktur",
       "AGB + Widerruf + Datenschutz",
       "Launch-Funnel: Webinar / Live-Launch / Evergreen"
@@ -870,40 +870,40 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Coach-Track: Membership / Community (Recurring)",
     "schritte": [
       "Membership-Modell: Content vs Community vs Hybrid",
-      "Plattform: Skool / Circle / Mighty Networks",
-      "FernUSG: bei Membership weniger streng (meist)",
+      "Plattform: Skool, Circle, Mighty Networks oder ablefy",
+      "FernUSG: Community oder Kurs im Abo?",
       "Content-Cadence + Member-Engagement",
       "Churn + Retention-Optimierung"
     ]
   },
   "crowdfunding-equity": {
-    "titel": "Crowdfunding-Track: Equity (Companisto / Seedmatch)",
+    "titel": "Crowdfunding-Track: Equity (Companisto, ECSP-Plattformen)",
     "schritte": [
-      "Plattform: Companisto vs Seedmatch",
-      "KIIS (Anlagebasisinformationsblatt) und ggf. WIB",
-      "Kampagnen-Marketing + Pre-Launch-Audience",
-      "Pooling-Vehicle für VC-Compatibility (Pflicht-Schritt)",
+      "Plattform wählen: Companisto, ECSP-Plattformen und Alternativen",
+      "Informationsblatt: Anlagebasisinformationsblatt, VIB oder WIB",
+      "Kampagnen-Marketing und Interessentenliste",
+      "Crowd bündeln: Pool oder Darlehensmodell",
       "Post-Funding: Investor-Reporting + Cashflow"
     ]
   },
   "crowdfunding-reward": {
-    "titel": "Crowdfunding-Track: Reward (Kickstarter / Indiegogo)",
+    "titel": "Crowdfunding-Track: Reward (Startnext, Kickstarter, Indiegogo)",
     "schritte": [
-      "Plattform: Kickstarter vs Indiegogo vs Startnext",
-      "Pre-Launch-Audience: 5-50k Email-Subs aufbauen",
-      "Reward-Tier-Strategie + Stretch-Goals",
-      "Post-Campaign: Backerkit + Fulfillment-Strategie",
+      "Plattform: Startnext, Kickstarter oder Indiegogo",
+      "Interessentenliste vor dem Start aufbauen",
+      "Belohnungsstufen und Zusatzziele",
+      "Nach der Kampagne: Umfrage, Produktion, Versand",
       "Post-Launch: Brand-Shop launchen"
     ]
   },
   "crowdfunding-token-launch": {
     "titel": "Crowdfunding-Track: Token-Launch (MiCA-konform EU)",
     "schritte": [
-      "MiCAR-Applicability: Welche Token-Klasse?",
-      "White-Paper + BaFin-Notification",
-      "KYC/AML + Custody-Provider",
-      "Marketing in EU: streng reguliert",
-      "Alternative: Non-EU-Launch (Schweiz, Singapur)"
+      "Token einordnen: MiCA, Finanzinstrument oder Stablecoin?",
+      "Whitepaper erstellen und an die BaFin übermitteln",
+      "KYC, Widerruf und Verwahrung",
+      "Marketing nach Art. 7 MiCA",
+      "Launch außerhalb der EU: Was es bringt"
     ]
   },
   "hiring-festanstellung": {

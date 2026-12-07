@@ -479,18 +479,18 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine M&A-, rechts- oder steuerberatende Begleitung; Marktbedingungen und Anforderungen können sich ändern."
   },
   "crowdfunding-token": {
-    "seoTitle": "Crowdfunding & Token-Launch: Financing in DACH/EU",
-    "seoDescription": "Alternative Finanzierung ohne VC: Equity-Crowdfunding, Reward-CF oder MiCAR-konformer Token-Launch in der EU - Setup, Kampagne und Compliance.",
-    "lead": "Dieser Guide zeigt dir alternative Finanzierungswege jenseits klassischer VCs: Equity-Crowdfunding (Companisto/Seedmatch), Reward-Crowdfunding (Kickstarter) und MiCAR-konformer Token-Launch. Für Gründer, die Kapital ohne Standard-VC-Runde sammeln wollen.",
-    "urgency": "Jede Finanzierungsform hat eigene Regeln - ein Token-Launch ohne MiCAR-Konformität oder eine Equity-Kampagne ohne saubere Vorbereitung kann teuer scheitern oder rechtliche Probleme auslösen. Wer ohne Plan startet, verbrennt Marketing-Budget und Reputation in der Community. Wähle das passende Modell und bereite es sauber vor. Mit GründerX gehst du Kampagne oder Token-Launch Schritt für Schritt durch.",
+    "seoTitle": "Crowdfunding oder Token-Launch: Finanzierung ohne VC",
+    "seoDescription": "Equity-Crowdfunding, Reward-Crowdfunding oder Token nach MiCA: Regeln, Grenzen (5 Mio €, 6 Mio €, 8 Mio €), Gebühren und Pflichtdokumente im Vergleich.",
+    "lead": "Dieser Guide hilft dir, zwischen Equity-Crowdfunding, Reward-Crowdfunding und einem Token-Launch zu wählen und den gewählten Weg sauber vorzubereiten. Für Gründer, die Kapital von vielen Unterstützern statt von einem Investor holen wollen.",
+    "urgency": "Jede der drei Formen hat eigene Regeln: Beim Equity-Crowdfunding entscheidet das Instrument über Informationsblatt und Obergrenze, beim Reward-Crowdfunding wird Umsatzsteuer schon auf die Vorauszahlungen fällig, und ein Token braucht nach MiCA ein Whitepaper, für dessen Angaben du haftest. Wer das erst nach dem Start merkt, muss Kampagnen anpassen oder stoppen. Der Guide zeigt dir für jeden Weg die Pflichten, die Gebühren der Plattformen und die Dokumente, bevor du Geld einsammelst.",
     "outcomes": [
-      "Klare Entscheidung zwischen Equity-CF, Reward-CF und Token-Launch",
-      "Vorbereitete Crowdfunding-Kampagne mit Story, Zielsumme und Community-Plan",
-      "MiCAR-konformer Token-Launch mit White-Paper und Smart-Contract-Audit",
-      "Überblick über Plattform-Fees und realistische Setup-Kosten",
-      "Verständnis der laufenden Compliance- und Liquiditäts-Pflichten"
+      "Begründete Wahl zwischen Equity, Reward und Token",
+      "Überblick über Obergrenzen: ECSP 5 Mio €, § 2a VermAnlG 6 Mio €, WIB 8 Mio €",
+      "Plattformgebühren durchgerechnet (Companisto, Startnext, Kickstarter)",
+      "Pflichtdokumente je Weg: Informationsblatt oder MiCA-Whitepaper",
+      "Plan für Berichte und Lieferung nach der Finanzierung"
     ],
-    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine rechts- oder finanzaufsichtsrechtliche Beratung; MiCAR und regulatorische Anforderungen können sich ändern."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Kapitalmarkt- und Kryptorecht ändern sich, Gebühren der Plattformen ebenfalls (Stand 12/2026)."
   },
   "elster-fse-fillout": {
     "seoTitle": "ELSTER FsE ausfüllen: Fragebogen steuerliche Erfassung",
@@ -535,18 +535,18 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine individuelle Steuer- oder Rechtsberatung; Marketplace-Regeln, Gebühren und OSS-Vorgaben können sich ändern."
   },
   "agency-services-setup": {
-    "seoTitle": "Agentur & Service-Business: Founder-Setup",
-    "seoDescription": "Agentur oder Consulting gründen: Rechtsform, AGB, Pricing-Modell und Akquise-Pipeline in 1-3 Monaten aufsetzen - subunternehmer-konform.",
-    "lead": "Dieser Guide hilft dir, ein Service-Business sauber aufzusetzen: Rechtsform, AGB und Service-Verträge, Pricing-Modell, PM-Tool-Stack und Akquise-Pipeline. Für Founder von Marketing-, Dev-, Design-Agenturen oder Consulting.",
-    "urgency": "Ohne saubere AGB und Service-Verträge haftest du bei Scope-Creep und Zahlungsausfällen schnell selbst - und falsch eingebundene Subunternehmer können dir Scheinselbstständigkeit einbrocken. Wer planlos pricet, verschenkt Marge ab dem ersten Kunden. Setze Verträge, Pricing und Prozesse jetzt richtig auf. Mit GründerX gehst du den Aufbau Schritt für Schritt durch.",
+    "seoTitle": "Agentur gründen: Verträge, Preise, Freelancer",
+    "seoDescription": "Agentur oder Service-Business gründen: Rechtsform, Dienst- oder Werkvertrag mit Abnahme, Preismodell, Freelancer ohne Scheinselbstständigkeit, Akquise im Rahmen des UWG.",
+    "lead": "Dieser Guide hilft dir, ein Service-Business sauber aufzusetzen: Rechtsform, Verträge, Preismodell, Tools, Freelancer und Akquise. Für Gründer von Marketing-, Design- und Entwicklungsagenturen sowie Beratungen.",
+    "urgency": "In Agenturen entsteht Ärger meist an drei Stellen: ein Werkvertrag ohne Abnahmeregel, Freelancer, die wie Angestellte arbeiten, und Kaltakquise per E-Mail, die auch gegenüber Firmen nur mit Einwilligung erlaubt ist. Stellt die Rentenversicherung eine Beschäftigung fest, werden Beiträge für bis zu vier Jahre nachgefordert. Der Guide geht diese Punkte vor dem ersten großen Kunden mit dir durch.",
     "outcomes": [
-      "Passende Rechtsform für dein Service-Business gewählt",
-      "AGB und Service-Verträge, die dich bei Streit und Scope-Creep schützen",
-      "Durchdachtes Pricing-Modell, das deine Marge sichert",
-      "PM-Tool-Stack für planbare Projekt-Abwicklung eingerichtet",
-      "Subunternehmer-konforme Zusammenarbeit und laufende Akquise-Pipeline"
+      "Rechtsform und Steuer-Einordnung für dein Service-Business",
+      "Vertragsvorlagen mit Leistungsumfang, Abnahme und Nutzungsrechten",
+      "Preismodell auf Basis eines durchgerechneten Stundensatzes",
+      "Freelancer-Setup, das die Statusprüfung besteht",
+      "Akquise und Tool-Stack im Rahmen von UWG, DSGVO und E-Rechnungspflicht"
     ],
-    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine individuelle Rechts- oder Steuerberatung; Vorgaben etwa zur Scheinselbstständigkeit können sich ändern."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Tool-Preise und rechtliche Vorgaben können sich ändern (Stand 12/2026)."
   },
   "creator-influencer-setup": {
     "seoTitle": "Creator & Influencer: Founder-Setup & Steuer-Trap",
@@ -563,18 +563,18 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine individuelle Rechts- oder Steuerberatung; Kennzeichnungspflichten und steuerliche Vorgaben können sich ändern."
   },
   "coach-experte-setup": {
-    "seoTitle": "Coaching-Business gründen: Setup & FernUSG-Check",
-    "seoDescription": "Coaching- oder Online-Kurs-Business sauber aufsetzen: Rechtsform, FernUSG-Falle, Plattform, AGB, Pricing & Launch-Funnel. In 2-8 Wochen live.",
-    "lead": "Dieser Guide bringt dein Wissens-Business sauber aufgesetzt an den Start, von Rechtsform und Freiberuf-Check über die gefürchtete FernUSG-Falle bis zu Kurs-Plattform, Verträgen, Pricing und Launch-Funnel. Für Coaches, Experten und Kursverkäufer, die nicht ins offene Messer laufen wollen.",
-    "urgency": "Wer Online-Kurse ohne FernUSG-Prüfung verkauft, riskiert nichtige Verträge und Rückzahlungen über Monate, ein Urteil kann das ganze Business kippen. Genau diese Lücke übersehen die meisten Coaches im Launch-Rausch. Je früher du Verträge, AGB und Plattform sauber aufsetzt, desto weniger musst du später teuer reparieren. Mit GründerX gehst du Schritt für Schritt durch das komplette Founder-Setup, bevor der erste Euro fließt.",
+    "seoTitle": "Coaching-Business gründen: FernUSG-Check & Setup",
+    "seoDescription": "Coaching oder Online-Kurs aufsetzen: FernUSG nach den BGH-Urteilen 2025/2026, ZFU-Zulassung (150 % des Kurspreises, mind. 1.050 €), Steuer, Plattform, Widerruf.",
+    "lead": "Dieser Guide bringt dein Wissens-Business sauber an den Start: Format, Steuer-Einordnung, FernUSG und ZFU, Kursplattform, Widerruf, Preise und Launch. Für Coaches, Berater und Kursanbieter.",
+    "urgency": "Seit 2025 hat der Bundesgerichtshof mehrfach entschieden: Coaching- und Mentoring-Programme mit Videos und Fragemöglichkeit können Fernunterricht sein, und ohne ZFU-Zulassung sind die Verträge nichtig, auch mit Unternehmern. Reine Live-Kommunikation zählt dagegen nicht als Fernunterricht. Der Guide zeigt dir, wie du dein Angebot einordnest, was eine Zulassung kostet und welche Widerrufsregeln für Videokurse gelten.",
     "outcomes": [
-      "Rechtsform gewählt und Freiberuf-vs-Gewerbe-Frage für dein Coaching geklärt",
-      "FernUSG-Compliance geprüft, du weißt, ob dein Kurs zulassungspflichtig ist",
-      "Kurs-Plattform aufgesetzt mit rechtskonformen AGB und Widerrufsbelehrung",
-      "Pricing-Modell und Zahlungsabwicklung stehen",
-      "Launch-Funnel skizziert und startklar für den ersten Verkauf"
+      "FernUSG-Frage für dein Angebot geklärt, bei Bedarf ZFU-Antrag vorbereitet",
+      "Freiberuf oder Gewerbe und Kleinunternehmerregelung geprüft",
+      "Kursplattform gewählt: Reseller oder eigener Verkauf",
+      "Widerruf, Widerrufsfunktion und Kündigungsbutton umgesetzt",
+      "Preismodell und Launch-Plan"
     ],
-    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung; gerade beim FernUSG können sich Auslegung und Anforderungen ändern und hängen vom Einzelfall ab."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Ob dein Angebot unter das FernUSG fällt, ist eine Einzelfallfrage. Stand 12/2026."
   },
   "freiberufler-anmelden": {
     "seoTitle": "Freiberufler anmelden: Ohne Gewerbeschein starten",
@@ -605,32 +605,32 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung; gerade beim Gesellschaftsvertrag und der Haftung lohnt sich im Zweifel anwaltliche Prüfung."
   },
   "restaurant-eroeffnen": {
-    "seoTitle": "Restaurant eröffnen: Konzession, TSE & Genehmigungen",
-    "seoDescription": "Restaurant eröffnen Schritt für Schritt: Gaststättenkonzession, Hygiene, TSE-Kasse, GEMA & alle Schulungen. Komplett-Setup in 3-6 Monaten.",
-    "lead": "Dieser Guide führt dich durch die komplette Gastro-Eröffnung, Gaststättenkonzession, Hygienevorschriften, TSE-Kasse, GEMA und alle Pflichtschulungen und Versicherungen. Für angehende Gastronomen, die jede Sondergenehmigung im Griff haben wollen.",
-    "urgency": "In der Gastronomie kostet jede fehlende Genehmigung bares Geld: Ohne Konzession, TSE-Kasse oder Belehrung droht die Schließung am Eröffnungstag, und das Lebensmittelrecht kennt kein Pardon. Viele unterschätzen die Monate für Behördengänge und Schulungen. Wer früh plant, vermeidet teuren Leerstand und Bußgelder. GründerX führt dich Schritt für Schritt durch alle Konzessionen, Schulungen und die Kassenpflicht.",
+    "seoTitle": "Restaurant eröffnen: Erlaubnis, Hygiene, Kasse",
+    "seoDescription": "Restaurant eröffnen in Deutschland: Gaststättenerlaubnis oder Anzeige je Bundesland, Belehrung nach § 43 IfSG, TSE-Kasse mit ELSTER-Meldung, GEMA, Personal, 7 % auf Speisen.",
+    "lead": "Dieser Guide führt dich durch die Eröffnung eines Restaurants: Standort und Mietvertrag, Rechtsform, Gaststättenerlaubnis oder Anzeige, Hygiene, Kasse, GEMA und Personal. Für Gründer in der Gastronomie.",
+    "urgency": "Welche Genehmigung du brauchst, hängt vom Bundesland ab: Das Bundesgaststättengesetz verlangt eine Erlaubnis nur beim Alkoholausschank, mehrere Länder haben eigene Gesetze, Berlin stellt ab 2027 auf eine Anzeige um. Dazu kommen Belehrungen vor dem ersten Arbeitstag, die Meldung der Kasse beim Finanzamt binnen eines Monats und Sofortmeldungen für jeden Mitarbeiter. Der Guide bringt diese Schritte in die richtige Reihenfolge, damit am Eröffnungstag nichts fehlt.",
     "outcomes": [
-      "Gaststättenkonzession und Standort-Genehmigungen beantragt",
-      "TSE-konforme Kasse eingerichtet und Belegpflicht erfüllt",
-      "Hygienebelehrung, HACCP-Konzept und Personalschulungen abgehakt",
-      "GEMA-Anmeldung und Pflichtversicherungen geklärt",
-      "Restaurant mit allen Sondergenehmigungen eröffnungsbereit"
+      "Mietfläche vor der Unterschrift auf Gaststättennutzung geprüft",
+      "Erlaubnis oder Anzeige nach dem Recht deines Bundeslands",
+      "Belehrung, Registrierung und HACCP-Eigenkontrollen",
+      "TSE-Kasse gemeldet, Belegausgabe und Steuersätze eingestellt",
+      "GEMA, Rundfunkbeitrag und Personal korrekt angemeldet"
     ],
-    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Rechtsberatung; konkrete Auflagen zu Konzession, Hygiene und Kasse variieren je nach Kommune und können sich ändern."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung. Gaststättenrecht ist teilweise Landesrecht, Gebühren und Auflagen legt deine Kommune fest. Stand 12/2026."
   },
   "handwerk-gruenden": {
-    "seoTitle": "Handwerksbetrieb gründen: HWK & Meisterpflicht",
-    "seoDescription": "Handwerksbetrieb gründen: Anlage A vs. B, Meisterpflicht & Handwerksrolle korrekt anmelden. Mit allen HWK- & BG-Pflichten, in 2-6 Wochen.",
-    "lead": "Dieser Guide bringt deinen Handwerksbetrieb sauber in die Handwerksrolle, Abgrenzung Anlage A vs. B, Meisterpflicht, HWK-Eintragung und BG-Anmeldung. Für Handwerker, die ihren Betrieb von Beginn an sauber aufgesetzt anmelden wollen.",
-    "urgency": "Wer ein zulassungspflichtiges Handwerk ohne Meistereintrag betreibt, riskiert ein Verbot und Bußgelder, und die falsche Einordnung in Anlage A oder B blockiert deinen Start. Diese Hürde übersehen viele bis zur ersten Kontrolle. Klärst du Meisterpflicht und Handwerksrolle vorab, sparst du dir Stillstand und Strafen. GründerX führt dich Schritt für Schritt durch Einstufung, HWK-Eintrag und alle BG-Pflichten.",
+    "seoTitle": "Handwerksbetrieb gründen: Meisterpflicht & HWK",
+    "seoDescription": "Handwerk gründen: Anlage A (53 Handwerke) oder B, Alternativen zum Meister (Altgesellen, Ausnahmebewilligung), Handwerksrolle, Gewerbe, Berufsgenossenschaft binnen einer Woche.",
+    "lead": "Dieser Guide bringt deinen Handwerksbetrieb in die Handwerksrolle: Einordnung nach Anlage A oder B, Wege ohne Meisterbrief, Eintragung, Gewerbe, Berufsgenossenschaft, Versicherungen und Einkauf. Für Gesellen, Meister und Quereinsteiger.",
+    "urgency": "Wer ein zulassungspflichtiges Handwerk ohne Eintragung betreibt, riskiert ein Bußgeld bis 10.000 €, bei Leistungen in erheblichem Umfang bis 50.000 € nach dem Schwarzarbeitsgesetz. Gleichzeitig gibt es mehr Wege in die Handwerksrolle, als viele kennen: Altgesellenregelung, Ausnahmebewilligung, Ausübungsberechtigung oder ein angestellter Betriebsleiter. Der Guide zeigt dir, welcher Weg für dich passt, und führt dich danach durch Gewerbe, Berufsgenossenschaft und Versicherungen.",
     "outcomes": [
-      "Geklärt, ob dein Handwerk in Anlage A, B1 oder B2 fällt",
-      "Meisterpflicht geprüft und passende Ausübungsberechtigung gefunden",
-      "Eintragung in die Handwerksrolle bei der HWK erledigt",
-      "Gewerbe angemeldet und Steuernummer beantragt",
-      "BG BAU bzw. zuständige Berufsgenossenschaft angemeldet"
+      "Einordnung deines Gewerks nach Anlage A, B1 oder B2",
+      "Passender Weg zur Eintragung, mit oder ohne Meisterbrief",
+      "Eintragung in die Handwerksrolle mit Gründer-Beitragsbefreiung",
+      "Gewerbe, Steuer und Bauabzugsteuer geklärt",
+      "Berufsgenossenschaft binnen einer Woche angemeldet, Versicherungen abgeschlossen"
     ],
-    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung; die Zuordnung zur Meisterpflicht und Anlage entscheidet die Handwerkskammer im Einzelfall."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung. Über die Zuordnung zur Meisterpflicht entscheidet die Handwerkskammer im Einzelfall. Gebühren je Kammer, Stand 12/2026."
   },
   "immobilien-gmbh": {
     "seoTitle": "Immobilien-GmbH gründen: erweiterte Kürzung nutzen",
@@ -815,102 +815,102 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Steuer- oder Rechtsberatung, und Pinterest-Richtlinien sowie Tool-Preise können sich jederzeit ändern."
   },
   "coach-1-on-1": {
-    "seoTitle": "1:1-Coaching starten: Premium-Setup ohne FernUSG",
-    "seoDescription": "1:1-Coaching aufsetzen: Premium-Pricing 250-500 Euro/h, klare Verträge, sauberer Booking-Flow und 8-15 Klienten. In 1-2 Wochen live.",
-    "lead": "Dieser Guide bringt dein 1:1-Coaching in 1-2 Wochen live: Premium-Pricing, klare Verträge und ein sauberer Booking-Flow, ohne FernUSG-Risiko bei rein synchroner Arbeit. Für Experten und Solo-Selbstständige, die ihr Wissen hochpreisig anbieten wollen.",
-    "urgency": "Rein synchrones 1:1-Coaching ist der schnellste Weg in profitables Coaching, weil es bei korrektem Setup nicht unter das FernUSG fällt, das asynchrone Kurse zulassungspflichtig macht. Wer ohne klare Verträge und sauberen Booking-Flow startet, riskiert No-Shows, Streit über Leistungsumfang und unbezahlte Stunden. Ein durchdachtes Setup erlaubt dir, ab Tag eins 250-500 Euro pro Stunde sauber abzurechnen. Mit GründerX setzt du Pricing, Verträge und Booking strukturiert auf.",
+    "seoTitle": "1:1-Coaching starten: Vertrag, Preis, FernUSG",
+    "seoDescription": "1:1-Coaching aufsetzen: Stundensatz rechnen, Buchungstool, Vertrag mit Widerruf, Freiberuf oder Gewerbe und wann auch ein 1:1-Programm unter das FernUSG fällt.",
+    "lead": "Dieser Guide bringt dein 1:1-Coaching in ein bis zwei Wochen an den Start: Zielgruppe, Stundensatz, Buchungstool, Vertrag und die Steuerfrage. Für Experten, die individuell beraten wollen.",
+    "urgency": "Individuelles Coaching live per Video ist nach der BGH-Rechtsprechung meist kein Fernunterricht, weil Live-Kommunikation in beide Richtungen nicht als räumliche Trennung gilt. Das ändert sich, sobald du Videomodule, Workbooks oder aufgezeichnete Calls zum Abruf ergänzt. Der Guide zeigt dir, wo die Grenze liegt, und setzt Vertrag, Widerrufsregeln und Buchung so auf, dass du ohne Streit über Absagen und Leistungsumfang abrechnen kannst.",
     "outcomes": [
-      "Live 1:1-Coaching-Setup in 1-2 Wochen",
-      "Premium-Pricing von 250-500 Euro pro Stunde definiert",
-      "Klare Verträge, die Leistungsumfang und Bezahlung absichern",
-      "Sauberer Booking-Flow gegen No-Shows",
-      "8-15 aktive Klienten pro Monat als realistisches Auslastungsziel"
+      "Zielgruppe und Stundensatz festgelegt",
+      "Buchungstool mit Puffer und Absageregel",
+      "Coaching-Vertrag mit Widerrufsbelehrung und Zustimmung zum vorzeitigen Beginn",
+      "FernUSG-Grenze für dein Format geklärt",
+      "Freiberuf oder Gewerbe und Kleinunternehmerregelung geprüft"
     ],
-    "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Steuer- oder Rechtsberatung; ob dein Angebot unter das FernUSG fällt, solltest du im Einzelfall rechtlich prüfen lassen, da sich Anforderungen ändern können."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Ob dein Angebot unter das FernUSG fällt, ist eine Einzelfallfrage. Stand 12/2026."
   },
   "coach-group-mastermind": {
-    "seoTitle": "Group-Coaching & Mastermind aufbauen: 1:n skalieren",
-    "seoDescription": "Group-Coaching statt 1:1: 8-12 Klienten parallel, 12-Wochen-Format, Community-Backend und Sales-Pipeline. In 4-8 Wochen zum Launch.",
-    "lead": "Dieser Guide zeigt dir den Aufbau eines Group-Coachings oder Masterminds mit 8-12 Klienten parallel: 12-Wochen-Format, Community-Backend und Sales-Pipeline. Für Coaches, die ihr 1:1-Modell um den 5- bis 20-fachen Hebel skalieren wollen.",
-    "urgency": "Group-Coaching multipliziert deinen Stundensatz, weil du dieselbe Zeit an viele Klienten gleichzeitig verkaufst und ein Community-Effekt entsteht, der die Ergebnisse verbessert. Wer aber ohne klares Format und Sales-Pipeline launcht, füllt die erste Cohort nicht voll und verbrennt seinen Launch-Schwung. Ein strukturiertes 12-Wochen-Programm mit passendem Community-Backend macht aus deinem Wissen ein skalierbares, teils wiederkehrendes Einkommen. Mit GründerX planst du Format, Backend und Pipeline Schritt für Schritt.",
+    "seoTitle": "Gruppencoaching & Mastermind aufbauen",
+    "seoDescription": "Gruppenprogramm oder Mastermind starten: Format, Preis, Community-Plattform (Skool, Circle), Verkauf und die FernUSG-Frage bei Modulen und Aufzeichnungen.",
+    "lead": "Dieser Guide zeigt dir, wie du ein Gruppenprogramm oder eine Mastermind aufbaust: Format, Preis, Community-Plattform, Verkauf und Ablauf. Für Coaches, die mehrere Kunden pro Termin betreuen wollen.",
+    "urgency": "Gruppenprogramme mit Videomodulen, Workbooks und aufgezeichneten Calls sind genau die Fälle, die der Bundesgerichtshof 2025 und 2026 als zulassungspflichtigen Fernunterricht eingestuft hat, auch gegenüber Selbstständigen. Live-Gruppentermine mit Austausch in beide Richtungen sind anders zu bewerten. Der Guide hilft dir, das Format bewusst zu wählen, und plant Plattform, Verkauf und Ablauf darum herum.",
     "outcomes": [
-      "Live Group-Coaching-Programm in 4-8 Wochen",
-      "8-12 aktive Klienten pro Cohort als realistisches Launch-Ziel",
-      "Klares 12-Wochen-Format mit definierten Meilensteinen",
-      "Community-Backend auf Discord, Circle oder Skool aufgesetzt",
-      "Sales-Pipeline zur Befüllung der nächsten Cohorts"
+      "Format mit Laufzeit, Gruppengröße und Terminrhythmus",
+      "FernUSG-Frage geklärt: Live-Format oder ZFU-Zulassung",
+      "Community-Plattform mit durchgerechneten Gebühren",
+      "Verkaufsprozess mit Warteliste, Gespräch und Vertrag",
+      "Ablauf, der Teilnehmer bis zum Ende hält"
     ],
-    "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Steuer- oder Rechtsberatung; je nach Aufbau können FernUSG-Fragen relevant werden, und Anforderungen können sich ändern."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Ob dein Programm unter das FernUSG fällt, ist eine Einzelfallfrage. Stand 12/2026."
   },
   "coach-online-course": {
-    "seoTitle": "Online-Kurs erstellen: FernUSG & ZFU richtig meistern",
-    "seoDescription": "Self-Paced-Kurs aufbauen: FernUSG-Compliance, ZFU-Zulassung, Plattform-Wahl und Launch-Funnel. Schritt für Schritt, rechtlich sauber.",
-    "lead": "Dieser Guide führt dich durch den Aufbau eines asynchronen Online-Kurses inklusive der kritischen FernUSG-Falle: ZFU-Zulassung, Plattform-Wahl, Launch-Funnel und Customer-Success-Process. Für Coaches und Experten, die ihr Wissen maximal skalierbar verkaufen wollen.",
-    "urgency": "Self-Paced-Kurse skalieren am stärksten, aber genau hier liegt die teuerste Falle im Coaching-Markt: Wer einen asynchronen Lehrgang ohne ZFU-Zulassung verkauft, riskiert nach FernUSG nichtige Verträge und Abmahnungen. Viele Anbieter erfahren davon erst, wenn Rückforderungen oder ein Wettbewerber-Anwalt vor der Tür stehen. Wer Compliance, Plattform und Funnel von Anfang an zusammen aufsetzt, baut ein sicheres und skalierbares Produkt. Mit GründerX gehst du den Setup-Pfad inklusive ZFU-Schritten strukturiert durch.",
+    "seoTitle": "Online-Kurs verkaufen: FernUSG & ZFU-Zulassung",
+    "seoDescription": "Selbstlernkurs rechtssicher verkaufen: ZFU-Zulassung (150 % des Kurspreises, mind. 1.050 €, bis 3 Monate), Plattformwahl, Widerruf bei Videokursen, Launch.",
+    "lead": "Dieser Guide führt dich durch den Aufbau eines Online-Kurses mit Videos: FernUSG und ZFU-Zulassung, Plattformwahl, Kursaufbau, Widerruf und Launch. Für Experten, die ihr Wissen als Kurs verkaufen wollen.",
+    "urgency": "Ein Videokurs mit Fragemöglichkeit ist in aller Regel Fernunterricht. Ohne Zulassung der ZFU sind die Verträge nichtig, und Kunden können ihr Geld zurückverlangen, auch Unternehmer. Die ZFU entscheidet innerhalb von drei Monaten nach vollständigem Antrag, die Gebühr liegt bei 150 % des Kurspreises, mindestens 1.050 €. Der Guide plant Antrag, Plattform und Launch so, dass du nicht vor der Zulassung verkaufst.",
     "outcomes": [
-      "Live Online-Kurs auf Elopage, Kajabi oder Coachy",
-      "FernUSG-Compliance geklärt und ZFU-Zulassung angestoßen",
-      "Passende Plattform statt teurer Fehlentscheidung",
-      "Launch-Funnel und Customer-Success-Process aufgesetzt",
-      "100-1.000+ Käufer pro Launch als realistische Größenordnung"
+      "FernUSG-Einordnung und ZFU-Antrag vorbereitet",
+      "Plattform gewählt: Reseller oder eigener Verkauf",
+      "Kurs mit Lernzielen, Lektionen und geregeltem Fragen-Kanal",
+      "Widerrufsregelung für Videokurse, die wirklich greift",
+      "Launch-Plan mit E-Mail-Liste und Webinar"
     ],
-    "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Steuer- oder Rechtsberatung; ob und in welcher Form eine ZFU-Zulassung nötig ist, musst du im Einzelfall rechtlich prüfen lassen, da sich Anforderungen ändern können."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. ZFU-Gebühren und Plattformpreise Stand 12/2026."
   },
   "coach-membership": {
-    "seoTitle": "Membership aufbauen: Recurring Revenue mit Community",
-    "seoDescription": "Membership-Site starten: 47-97 Euro/Mon Sweet-Spot, Community-Backend, niedrige Churn und 100-1.000+ Members. In 4-8 Wochen live.",
-    "lead": "Dieser Guide zeigt dir den Aufbau einer Membership mit planbaren monatlichen Einnahmen: 47-97 Euro Sweet-Spot, Community-Backend und Churn-Kontrolle. Für Coaches und Creator, die wiederkehrendes Einkommen statt Einmal-Verkäufen aufbauen wollen.",
-    "urgency": "Eine Membership verwandelt schwankende Projekt-Einnahmen in planbaren Monthly-Recurring-Revenue, der mit jedem Member wächst. Der häufigste Fehler ist hohe Churn, weil der laufende Mehrwert und das Community-Erlebnis fehlen, sodass Members nach zwei Monaten wieder kündigen. Wer Pricing, Content-Rhythmus und Community-Hebel von Anfang an richtig aufsetzt, baut ein Einkommen, das sich Monat für Monat stabilisiert. Mit GründerX strukturierst du Setup, Pricing und Retention Schritt für Schritt.",
+    "seoTitle": "Membership aufbauen: Community, Abo, Recht",
+    "seoDescription": "Membership oder Community im Abo starten: Modell, Plattform (Skool, Circle, Mighty Networks), Kündigungsbutton, FernUSG-Frage und Kündigungsquote senken.",
+    "lead": "Dieser Guide zeigt dir den Aufbau einer Membership mit monatlichen Einnahmen: Modell, Plattform, Rechtliches, Wochenrhythmus und Kündigungen. Für Coaches und Creator mit einer Community.",
+    "urgency": "Eine Membership lebt davon, dass Mitglieder bleiben. Dafür brauchst du einen festen Rhythmus, und rechtlich einen Kündigungsbutton, eine Widerrufsfunktion und eine geklärte FernUSG-Frage, sobald die Bibliothek wie ein Kurs aufgebaut ist. Die Plattformpreise haben sich 2026 geändert: Viele kombinieren Grundgebühr und Transaktionsgebühr. Der Guide rechnet das mit deinem erwarteten Umsatz durch.",
     "outcomes": [
-      "Live Membership-Site in 4-8 Wochen",
-      "Pricing im 47-97 Euro Sweet-Spot festgelegt",
-      "Aktives Community-Backend als Bindungs-Hebel",
-      "Churn unter 5 Prozent pro Monat als Zielgröße",
-      "100-1.000+ aktive Members als skalierbares Ziel"
+      "Membership-Modell mit Monats- und Jahrespreis",
+      "Plattform gewählt und Gebühren mit deinem Umsatz verglichen",
+      "Kündigungsbutton und Widerrufsfunktion umgesetzt",
+      "FernUSG-Frage für deine Bibliothek geklärt",
+      "Wochenrhythmus und Messung der Kündigungsquote"
     ],
-    "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Steuer- oder Rechtsberatung; je nach Content-Form können FernUSG-Fragen relevant werden, und Anforderungen können sich ändern."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Plattformpreise Stand 12/2026."
   },
   "crowdfunding-equity": {
-    "seoTitle": "Equity-Crowdfunding: Companisto & Seedmatch starten",
-    "seoDescription": "Equity-Crowdfunding aufsetzen: bis 6 Mio Euro ECSP-frei, VIB/WIB-Doku, Investor-Reporting und Pooling-Vehicle für spätere VCs.",
-    "lead": "Dieser Guide führt dich durch eine Equity-Crowdfunding-Kampagne auf Plattformen wie Companisto oder Seedmatch: Funding-Goal, VIB/WIB-Dokumentation, Investor-Reporting und ein Pooling-Vehicle für spätere VC-Kompatibilität. Für Gründer mit Kapitalbedarf von 500k bis 3 Mio Euro.",
-    "urgency": "Equity-Crowdfunding bringt nicht nur Kapital, sondern auch hunderte Marken-Botschafter, doch ein schlecht strukturiertes Cap-Table oder fehlendes Pooling-Vehicle kann dich später in VC-Runden ausbremsen oder unmöglich machen. Fehler bei VIB/WIB-Dokumentation oder Investor-Reporting sind teuer und rechtlich heikel. Wer die Struktur vor dem Launch sauber aufsetzt, hält sich alle Finanzierungs-Optionen offen. Mit GründerX gehst du Pre-Kampagne, Doku und Reporting strukturiert durch.",
+    "seoTitle": "Equity-Crowdfunding starten: Plattform, Regeln, Kosten",
+    "seoDescription": "Equity-Crowdfunding in Deutschland: ECSP-Plattform (bis 5 Mio €) oder Vermögensanlage (bis 6 Mio €), Informationsblatt, Pool für VC-Runden und Gebühren wie 15 % bei Companisto.",
+    "lead": "Dieser Guide führt dich durch eine Equity-Crowdfunding-Kampagne: Plattformwahl, Instrument, Informationsblatt, Kampagne und die Bündelung der Anleger für spätere Finanzierungsrunden. Für GmbHs und UGs, die von vielen Kleinanlegern Kapital einsammeln wollen.",
+    "urgency": "Beim Equity-Crowdfunding entscheiden Plattform und Instrument über die Regeln: ECSP-Plattformen erlauben bis 5 Mio € in 12 Monaten, Vermögensanlagen nach § 2a VermAnlG bis 6 Mio € mit Anlegergrenzen. Für das Informationsblatt haftest du, und ohne Pool stehen später viele Kleinanleger in deinem Gesellschafterkreis. Der Guide zeigt dir, welche Fragen du der Plattform vor der Unterschrift stellst und was nach der Kampagne an Pflichten bleibt.",
     "outcomes": [
-      "Live Equity-Crowdfunding-Kampagne mit 500k-3 Mio Euro Funding-Goal",
-      "VIB/WIB-Dokumentation vorbereitet",
-      "ECSP-Befreiung bis 6 Mio Euro genutzt",
-      "Investor-Reporting-Process aufgesetzt",
-      "Pooling-Vehicle für spätere VC-Kompatibilität eingerichtet"
+      "Plattform passend zum Instrument gewählt",
+      "Informationsblatt (Anlagebasisinformationsblatt, VIB oder WIB) vorbereitet",
+      "Anleger über Pool oder Darlehensmodell gebündelt",
+      "Interessentenliste vor dem Kampagnenstart",
+      "Berichtspflichten nach der Finanzierung im Kalender"
     ],
-    "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Rechts- oder Steuerberatung; Equity-Crowdfunding ist stark reguliert und sollte rechtlich begleitet werden, da sich Schwellen und Anforderungen ändern können."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Equity-Crowdfunding ist reguliert, lass Verträge und Informationsblatt anwaltlich prüfen. Gebühren Stand 12/2026."
   },
   "crowdfunding-reward": {
-    "seoTitle": "Reward-Crowdfunding: Kickstarter & Indiegogo starten",
-    "seoDescription": "Reward-Crowdfunding planen: Pre-Launch-Liste, Funding-Goal, Fulfillment-Plan und Backerkit-Sales. Pre-Order-Modell ohne Anteils-Transfer.",
-    "lead": "Dieser Guide zeigt dir eine Reward-Crowdfunding-Kampagne auf Kickstarter oder Indiegogo nach dem Pre-Order-Modell: Pre-Launch-Email-Liste, Funding-Goal, Fulfillment-Plan und Post-Campaign-Sales via Backerkit. Für Hardware- und Innovations-Gründer, die ihren Markt validieren und finanzieren wollen.",
-    "urgency": "Reward-Crowdfunding validiert deinen Markt und finanziert die erste Produktion, ohne dass du Anteile abgibst, aber der Erfolg entscheidet sich Wochen vor dem Launch über deine Pre-Launch-Email-Liste. Kampagnen ohne aufgewärmtes Publikum starten ins Leere und scheitern in den ersten 48 Stunden. Und wer Fulfillment unterschätzt, liefert verspätet und beschädigt seine Marke dauerhaft. Mit GründerX planst du Pre-Kampagne, Funding und Fulfillment Schritt für Schritt.",
+    "seoTitle": "Reward-Crowdfunding: Startnext & Kickstarter planen",
+    "seoDescription": "Reward-Crowdfunding mit Startnext oder Kickstarter: Gebühren (5–14 % bzw. 5 % plus Zahlung), Belohnungsstufen mit Marge, Umsatzsteuer auf Vorauszahlungen, Lieferung.",
+    "lead": "Dieser Guide zeigt dir eine Reward-Kampagne vom Vorlauf bis zur Lieferung: Plattformwahl, Interessentenliste, Belohnungsstufen mit Marge, Umsatzsteuer und Versand. Für Gründer mit einem Produkt, das Unterstützer vorab kaufen sollen.",
+    "urgency": "Reward-Crowdfunding finanziert die erste Produktion, ohne dass du Anteile abgibst. Die meisten Probleme entstehen danach: Belohnungsstufen ohne Marge, Versandkosten ins Ausland, Umsatzsteuer auf die Vorauszahlungen und Lieferverzögerungen. Der Guide rechnet die Gebühren von Startnext und Kickstarter mit dir durch und plant Produktion, Versand und Updates, bevor die Kampagne startet.",
     "outcomes": [
-      "Live Reward-Crowdfunding-Kampagne mit 50-500k Euro Funding-Ziel",
-      "Pre-Launch-Email-Liste von 5-50k Subscribern aufgebaut",
-      "Realistischer Fulfillment-Plan vor dem Launch",
-      "Post-Campaign-Sales via Backerkit vorbereitet",
-      "Marktvalidierung und Finanzierung ohne Anteils-Transfer"
+      "Plattform passend zur Zielgruppe gewählt",
+      "Gebühren und Marge je Belohnungsstufe durchgerechnet",
+      "Interessentenliste mit Double-Opt-in vor dem Start",
+      "Plan für Umfrage, Produktion, Versand und Updates",
+      "Umsatzsteuer und Verpackungsregistrierung eingeplant"
     ],
-    "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Rechts- oder Steuerberatung; Plattform-Bedingungen, Gebühren und Verbraucherschutz-Pflichten können sich ändern."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Plattformgebühren und Bedingungen können sich ändern (Stand 12/2026)."
   },
   "crowdfunding-token-launch": {
-    "seoTitle": "Token-Launch in der EU: MiCAR-konform aufsetzen",
-    "seoDescription": "Krypto-Token MiCAR-konform launchen: White-Paper, BaFin-Notification, Smart-Contract-Audit und KYC/AML. Realistisch ab 5 Mio Euro Ziel.",
-    "lead": "Dieser Guide führt dich durch einen MiCAR-konformen Token-Launch in der EU: White-Paper, BaFin-Notification, Smart-Contract-Audit und KYC/AML-Setup. Für Gründer mit ernsthaftem Krypto-Vorhaben und einem Funding-Ziel ab 5 Mio Euro.",
-    "urgency": "Seit MiCAR ist ein Token-Launch in der EU streng reguliert: Ohne korrektes White-Paper, BaFin-Notification, Smart-Contract-Audit und KYC/AML-Setup riskierst du Vertriebsverbote und persönliche Haftung. Die Compliance-Kosten sind hoch und der Setup-Pfad zieht sich über Monate, weshalb sich das Modell realistisch erst ab mehreren Millionen Euro Funding-Ziel rechnet. Wer den Pfad strukturiert plant, vermeidet teure Fehlstarts. Mit GründerX behältst du jeden Compliance-Schritt im Blick.",
+    "seoTitle": "Token-Launch nach MiCA: Whitepaper & BaFin",
+    "seoDescription": "Utility-Token in der EU nach MiCA anbieten: Einordnung, Whitepaper, Übermittlung an die BaFin 20 Arbeitstage vorher, Werbung nach Art. 7, Widerruf, Haftung.",
+    "lead": "Dieser Guide führt dich durch ein öffentliches Token-Angebot nach der EU-Verordnung MiCA: Einordnung des Tokens, Whitepaper, Übermittlung an die BaFin, Werbung, Widerruf und Verwahrung. Für Gründer mit einer GmbH oder UG und einem Token, der im Produkt eine Funktion hat.",
+    "urgency": "Seit dem 30.12.2024 gilt MiCA vollständig. Für Utility-Token brauchst du keine Lizenz, aber ein Whitepaper, das spätestens 20 Arbeitstage vor der Veröffentlichung an die BaFin geht. Die BaFin genehmigt es nicht, du haftest für jede Angabe, und Werbung ist erst danach erlaubt. Der Guide zeigt, wie du den Token einordnest, welche Ausnahmen es gibt und welche Pflichten nach dem Start bleiben.",
     "outcomes": [
-      "Live Token-Launch MiCAR-konform aufgesetzt",
-      "Rechtskonformes White-Paper erstellt",
-      "BaFin-Notification vorbereitet",
-      "Smart-Contract-Audit eingeplant",
-      "KYC/AML-Setup für regulatorische Anforderungen"
+      "Token sauber eingeordnet: MiCA, Stablecoin oder Finanzinstrument",
+      "Ausnahmen geprüft (unter 150 Personen je Land, unter 1 Mio €, nur qualifizierte Anleger)",
+      "Whitepaper nach Art. 6 MiCA erstellt und an die BaFin übermittelt",
+      "Werbung mit Pflichthinweis nach Art. 7 MiCA",
+      "Widerrufs-, KYC- und Verwahrungsprozess geklärt"
     ],
-    "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Rechts- oder Steuerberatung; ein Token-Launch ist hochreguliert, MiCAR-Anforderungen entwickeln sich weiter und sollten zwingend mit spezialisierten Anwälten umgesetzt werden."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Ein Token-Angebot ist reguliert und gehört in die Hände einer spezialisierten Kanzlei. Stand 12/2026."
   },
   "hiring-festanstellung": {
     "seoTitle": "Ersten Mitarbeiter einstellen: Festanstellung-Guide",
