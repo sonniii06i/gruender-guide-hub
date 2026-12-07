@@ -4,6 +4,12 @@
   "outputDirectory": "dist",
   "redirects": [
     { "source": "/index.html", "destination": "/", "statusCode": 301 },
+    { "source": "/anbieter/gorgias-helpdesk", "destination": "/anbieter/gorgias", "statusCode": 301 },
+    { "source": "/anbieter/tidio-helpdesk", "destination": "/anbieter/tidio", "statusCode": 301 },
+    { "source": "/anbieter/leaseplan", "destination": "/anbieter/ald-automotive", "statusCode": 301 },
+    { "source": "/anbieter/fulfillment-box", "destination": "/anbieter/warehousing1", "statusCode": 301 },
+    { "source": "/anbieter/alaiko", "destination": "/anbieter/zenfulfillment", "statusCode": 301 },
+    { "source": "/anbieter/logward", "destination": "/anbieter", "statusCode": 301 },
     {
       "source": "/pricing",
       "destination": "/preise",

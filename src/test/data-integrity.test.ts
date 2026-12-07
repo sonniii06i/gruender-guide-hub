@@ -130,11 +130,9 @@ describe("anbieter.ts — globale Slug-Eindeutigkeit (Regression)", () => {
   it("Cross-gelistete Tools haben eindeutige Kategorie-Suffix-Slugs", () => {
     const expected = [
       "discord-community",
-      "gorgias-helpdesk",
       "mailerlite-newsletter",
       "northbeam-attribution",
       "polar-analytics-attribution",
-      "tidio-helpdesk",
       "triple-whale-attribution",
     ];
     expected.forEach((slug) => {

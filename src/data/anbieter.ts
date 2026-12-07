@@ -102,7 +102,6 @@ export const LEGAL_URLS: Record<string, { impressum?: string; terms?: string; pr
 
   // ============ FULFILLMENT ============
   "warehousing1": { impressum: "https://www.warehousing1.com/impressum", terms: "https://www.warehousing1.com/agb", privacy: "https://www.warehousing1.com/datenschutz" },
-  "logward": { impressum: "https://logward.com/imprint/", privacy: "https://logward.com/privacy-policy/" },
 };
 
 export interface Provider {
@@ -262,12 +261,10 @@ export const FULL_DESCRIPTIONS: Record<string, string> = {
   "mercedes-benz-bank": "Die Mercedes-Benz Bank ist die Finanzdienstleistungs-Tochter der Mercedes-Benz Group und bietet Leasing/Finanzierung exklusiv für Mercedes-Benz und smart. Premium-positioniert, mit soliden Restwert-Garantien und stabilen B2B-Konditionen.",
   "bmw-financial-services": "BMW Financial Services ist die Finanztochter der BMW Group und vermarktet Leasing und Finanzierung für BMW und MINI. Für Gewerbekunden gibt es regelmäßig Aktionsangebote der Hersteller. Raten nennt BMW je Modell im Konfigurator oder beim Händler.",
   "vehiculum": "Vehiculum wurde 2015 in Berlin als Online-Marktplatz für Auto-Leasing gegründet. Im Dezember 2026 zeigt vehiculum.de nur noch eine Seite für Auto-Abos mit Versicherung, Steuer, Wartung und Überführung inklusive; die Angebote verlinken auf den Abo-Anbieter Sport Auto Plus. Einen markenübergreifenden Leasing-Vergleich gibt es dort nicht mehr.",
-  "leaseplan": "LeasePlan wurde 1963 in den Niederlanden gegründet und ist 2023 mit ALD Automotive zu Ayvens fusioniert. Flotten-Anbieter mit globalem Netzwerk in 40+ Ländern. Stark bei Großflotten und international agierenden Mittelständlern.",
   "finn": "FINN wurde 2019 in München gegründet und ist nach eigenen Angaben Deutschlands führender Anbieter für Auto-Abos. Modell: 6-24 Monate Laufzeit, alles inklusive (Versicherung, Steuer, Wartung). Effektiv teurer als klassisches Leasing bei langfristiger Nutzung, dafür maximale Flexibilität ohne Restwert-Risiko.",
 
   // ============ FULFILLMENT ============
   "warehousing1": "Warehousing1 aus Berlin vermittelt Lager- und Fulfillment-Kapazität über ein zentrales Portal: buchen, verwalten, erweitern. Laut Website nutzen mehr als 500 Kunden das Netzwerk aus über 1.000 Standorten in Deutschland, Europa und den USA. Preise gibt es auf Anfrage, dazu Kostenrechner (Stand 12/2026). Die Brand bucht Kapazität über Warehousing1 und hat weniger direkten Einfluss auf das einzelne Lager.",
-  "logward": "Logward ist eine Software für die Steuerung und Verfolgung von Transporten in der Lieferkette, kein Fulfillment-Lager. Laut Website ist Logward inzwischen Teil von Shippeo. Für Gründer, die ein Lager für Pakete suchen, ist Logward die falsche Adresse; relevant ist es für Importeure mit vielen Seefracht- oder Lkw-Sendungen (Stand 12/2026).",
 };
 
 /** Coop-Deal nur anzeigen wenn nicht abgelaufen (expires ≥ heute). */
@@ -2295,7 +2292,7 @@ export const PROVIDERS: Provider[] = [
   },
   {
     slug: "ald-automotive",
-    name: "Ayvens (ehem. ALD Automotive)",
+    name: "Ayvens (ehem. ALD Automotive und LeasePlan)",
     category: "Geschäftsfahrzeug",
     region: "DE/EU",
     starting: "auf Anfrage",
@@ -2364,20 +2361,6 @@ export const PROVIDERS: Provider[] = [
     url: "https://www.vehiculum.de",
   },
   {
-    slug: "leaseplan",
-    name: "LeasePlan (jetzt Ayvens)",
-    category: "Geschäftsfahrzeug",
-    region: "DE/EU/global",
-    starting: "auf Anfrage",
-    rating: 3.9,
-    tagline: "Internationaler Flotten-Anbieter",
-    pros: ["Globales Netzwerk (40+ Länder)", "Stark bei Großflotten"],
-    cons: ["Raten nur im Angebot", "Seit 2023 mit ALD Automotive zu Ayvens fusioniert, Website leitet auf ayvens.com weiter"],
-    forumNotes: "Trustpilot leaseplan.de 2026 (~162 Bewertungen) + autoflotte.de: 'Nach LeasePlan/ALD-Fusion zu Ayvens dominante Klagen über kleinkarierte Rückgabe-Abrechnung (Schäden plötzlich, die im Übernahmeprotokoll nicht standen), schwache Kommunikation, ständig wechselnde Ansprechpartner. Flottenseite lobt operative Skalierung, Endnutzer 1-2 Sterne.'",
-    signupTime: "2-3 Wochen + Lieferzeit",
-    url: "https://www.leaseplan.com/de-de/",
-  },
-  {
     slug: "finn",
     name: "FINN (Auto-Abo)",
     category: "Geschäftsfahrzeug",
@@ -2405,19 +2388,6 @@ export const PROVIDERS: Provider[] = [
     cons: ["Lager wird vermittelt, nicht selbst ausgewählt", "Preise nur auf Anfrage"],
     signupTime: "1-2 Wochen Match",
     url: "https://www.warehousing1.com",
-  },
-  {
-    slug: "logward",
-    name: "Logward",
-    category: "Fulfillment",
-    region: "EU",
-    starting: "auf Anfrage",
-    rating: 3.5,
-    tagline: "Software für Transport-Steuerung, kein Lagerbetreiber; jetzt Teil von Shippeo",
-    pros: ["Sendungsverfolgung über globale Routen", "Transportaufträge aus dem ERP automatisieren"],
-    cons: ["Kein Lager und kein Pick & Pack", "Preise nur nach Demo", "Für kleine Shops ohne Importvolumen nicht relevant"],
-    signupTime: "2-3 Wochen",
-    url: "https://www.logward.com",
   },
 
   // ============ PRODUCTIVITY / TASKS ============
@@ -2975,21 +2945,6 @@ export const PROVIDERS: Provider[] = [
 
   // ============ HELPDESK (Brand-Stack) ============
   {
-    slug: "gorgias-helpdesk",
-    name: "Gorgias",
-    category: "Helpdesk",
-    region: "US/Global",
-    starting: "Starter 10 $/Mon (50 Tickets) · Basic 50 $/Mon (Jahreszahlung) · Pro 300 $/Mon",
-    rating: 4.6,
-    tagline: "Shop-Helpdesk mit Ticketpreis statt Preis pro Agent",
-    fullDescription: "Gorgias rechnet nach Tickets ab, nicht nach Agents: Starter kostet 10 $ im Monat für 50 Tickets, Basic 50 $ bei Jahreszahlung für 300 Tickets, Pro 300 $ für 2.000 Tickets; jedes Ticket darüber kostet 0,36–0,40 $. Damit lohnt es sich für Shops mit mehreren Leuten im Support, aber überschaubarem Volumen. Im Ticket stehen Shopify-Bestellung und Versandstatus, Makros beantworten wiederkehrende Fragen wie Lieferstatus oder Rücksendung. KI-Antworten kosten zusätzlich. Stand 12/2026.",
-    pros: ["Beliebig viele Agents, bezahlt wird nach Tickets", "Tiefe Shopify-Integration mit Aktionen im Ticket", "E-Mail, Chat, Social und Telefon in einer Oberfläche"],
-    cons: ["Ticketvolumen in Aktionszeiten (Black Friday) schwer planbar", "Einrichtung komplexer Regeln aufwendig", "KI-Antworten extra berechnet"],
-    forumNotes: "Trustpilot (rund 160 Bewertungen, TrustScore 2,1/5): Lob für Shopify-Integration und Makros, Kritik an Stabilität nach dem UI-Update, am Support hinter dem KI-Bot und an Zusatzkosten für KI.",
-    signupTime: "1-2 Wochen",
-    url: "https://www.gorgias.com",
-  },
-  {
     slug: "edesk",
     name: "eDesk",
     category: "Helpdesk",
@@ -3002,20 +2957,6 @@ export const PROVIDERS: Provider[] = [
     cons: ["Preis pro Platz und Begrenzung der angebundenen Kanäle", "Für einen einzigen Shop teurer als Gorgias Starter", "Kündigungsfristen genau lesen (Kritik in Bewertungen)"],
     signupTime: "1-2 Wochen",
     url: "https://www.edesk.com",
-  },
-  {
-    slug: "tidio-helpdesk",
-    name: "Tidio",
-    category: "Helpdesk",
-    region: "EU",
-    starting: "Free (50 Konversationen) · Starter 32,50 $/Mon (390 $/Jahr)",
-    rating: 4.5,
-    tagline: "Chat-Widget mit KI-Agent als erster Helpdesk für kleine Shops",
-    fullDescription: "Tidio ist eher Chat als klassisches Ticketsystem: Website-Chat, Chatbot-Flows und KI-Agent Lyro, dazu Messenger-Kanäle. Für einen kleinen Shop reicht das oft als erster Helpdesk. Free enthält 50 Konversationen, Starter kostet 390 $ im Jahr für 50 Konversationen, Growth ab 750 $ im Jahr für 100; KI und Menschen teilen sich das Kontingent. Stand 12/2026.",
-    pros: ["In Minuten eingebunden", "Chatbot-Flows ohne Code", "Kostenloser Einstieg"],
-    cons: ["Kleine Kontingente, wächst schnell in teurere Pläne", "Ticket-Workflows einfacher als bei Zammad oder Freshdesk", "Weniger Shop-Tiefe als Gorgias"],
-    signupTime: "Sofort",
-    url: "https://www.tidio.com",
   },
   {
     slug: "replyco",
