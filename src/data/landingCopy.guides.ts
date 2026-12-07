@@ -130,15 +130,15 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "creator-setup": {
     "seoTitle": "Creator werden 2026, Setup, Steuer & Monetization",
-    "seoDescription": "Creator-/Influencer-Setup: Gewerbe, Monetization (TikTok Shop/YT/Meta), Mediakit, Pricing & Werbekennzeichnung. In 2-4 Wochen sauber aufgestellt.",
-    "lead": "Dieser Guide bringt dich Schritt für Schritt zum sauberen Creator-Setup, von der Gewerbe-Anmeldung über Plattform-Monetization (TikTok Shop, YouTube, Meta) bis Mediakit, Pricing pro Follower-Range, Brand-Deal-Verträgen und korrekter Werbekennzeichnung. Für Creator, die professionell monetarisieren.",
-    "urgency": "Sobald du Geld mit Content verdienst, bist du gewerblich tätig, und das Finanzamt sowie die Wettbewerbszentrale schauen genau hin. Vergessene Anmeldung, fehlende Werbekennzeichnung oder ein schwammiger Brand-Deal-Vertrag können Abmahnungen, Steuernachzahlungen und geplatzte Deals bedeuten. Und ohne Pricing-Tabelle verkaufst du dich unter Wert. Bau dein Setup Schritt für Schritt mit GründerX, angemeldet, korrekt gekennzeichnet und mit Preisen, die deinen Wert abbilden.",
+    "seoDescription": "Creator-Setup 2026: Gewerbe und Fragebogen, Kleinunternehmer-Frage, Creator Rewards und YouTube-Partnerprogramm, Affiliate, Mediakit, Vertrag, Werbekennzeichnung und KSK.",
+    "lead": "Dieser Guide bringt dich Schritt für Schritt zum sauberen Creator-Setup: Gewerbe und Fragebogen, Umsatzsteuer-Entscheidung, Plattform-Programme wie TikTok Creator Rewards und YouTube-Partnerprogramm, Affiliate und TikTok Shop, Mediakit, Kooperationsvertrag, Werbekennzeichnung und Künstlersozialkasse. Für Creator, die mit Content Geld verdienen oder gerade damit anfangen.",
+    "urgency": "Wer regelmäßig für Marken wirbt und dafür Geld, Provisionen oder Produkte bekommt, erzielt nach Ansicht der Finanzverwaltung Einkünfte aus Gewerbebetrieb, und das ab dem ersten Euro, nicht erst ab einer Follower-Zahl. Gratis-Produkte, die du behältst, zählen als Einnahme. Eine fehlende Werbekennzeichnung ist unlauter und kann abgemahnt werden. Und die Künstlersozialkasse führt Influencer ausdrücklich in ihrem Katalog. Mit GründerX gehst du alles in der richtigen Reihenfolge durch, mit Quellen zu jedem Schritt.",
     "outcomes": [
-      "Angemeldete gewerbliche Tätigkeit mit Steuernummer und Konto-Setup",
-      "Mediakit und Pricing-Tabelle pro Follower-Range",
-      "Aktivierte Plattform-Monetization und Affiliate (TikTok Shop/YT/Meta)",
-      "Saubere Brand-Deal-Vertragsvorlage und korrekte Werbekennzeichnung",
-      "Geklärte Steuersituation inkl. Kleinunternehmer-Frage"
+      "Gewerbe angemeldet und Fragebogen zur steuerlichen Erfassung abgegeben",
+      "Kleinunternehmer oder Regelbesteuerung durchgerechnet, inklusive Reverse Charge bei Werbung im Ausland",
+      "Plattform-Programme, Affiliate und TikTok Shop mit den aktuellen Voraussetzungen eingerichtet",
+      "Mediakit mit Preisen aus deiner echten Reichweite und ein Kooperationsvertrag mit klaren Nutzungsrechten",
+      "Werbekennzeichnung nach § 5a UWG, KSK geprüft und Steuer-Rücklage eingerichtet"
     ],
     "disclaimer": "Dieser Guide gibt strukturierte Orientierung und ersetzt keine Rechts- oder Steuerberatung, Kennzeichnungspflichten und Plattform-Regeln können sich ändern."
   },
@@ -230,7 +230,7 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "seoTitle": "TikTok Shop starten 2026, Anmeldung & Pflichten",
     "seoDescription": "TikTok Shop in Deutschland starten: Gewerbe, Steuernummer, Registrierungsweg, LUCID, WEEE, Plattform-Meldung und Affiliate-Provisionen, Schritt für Schritt.",
     "lead": "Dieser Guide bringt dich in der richtigen Reihenfolge zum ersten Verkauf oder zur ersten Provision im TikTok Shop, Gewerbe, Fragebogen, der passende Registrierungsweg, Produktpflichten und eine saubere Buchhaltung inklusive. Für Verkäufer:innen, Creator-Affiliates und alle, die beides machen.",
-    "urgency": "TikTok Shop läuft in Deutschland seit März 2025, laut TikTok sind über 25.000 Verkäufer:innen aktiv. Wer ohne Steuernummer, ohne LUCID-Registrierung oder mit dem falschen Registrierungsweg startet, bleibt in der Verifizierung hängen oder darf betroffene Produkte gar nicht anbieten. Und ab 30 Verkäufen oder 2.000 € im Jahr meldet die Plattform deine Umsätze ans Bundeszentralamt für Steuern. Bau dein Setup mit GründerX Schritt für Schritt, bevor das erste Video viral geht.",
+    "urgency": "TikTok Shop läuft in Deutschland seit März 2025, laut TikTok sind über 25.000 Verkäufer:innen aktiv. TikTok berechnet 9 % Provision auf abgeschlossene Bestellungen, neue Shops können bis zu 60 Tage 4 % bekommen. Wer ohne Steuernummer, ohne LUCID-Registrierung oder mit dem falschen Registrierungsweg startet, bleibt in der Verifizierung hängen oder darf betroffene Produkte gar nicht anbieten. Und ab 30 Verkäufen oder 2.000 € im Jahr meldet die Plattform deine Umsätze ans Bundeszentralamt für Steuern. Bau dein Setup mit GründerX Schritt für Schritt, bevor das erste Video viral geht.",
     "outcomes": [
       "Gewerbe und Steuernummer, und der richtige Registrierungsweg bei TikTok",
       "Erledigte Produktpflichten: LUCID, bei Elektro WEEE, Produktsicherheit",
@@ -242,15 +242,15 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "tiktok-shop-launch": {
     "seoTitle": "TikTok Shop Launch 2026, Anleitung für Brands",
-    "seoDescription": "TikTok Shop in DACH/EU starten: Shop-Tab, Produkt-Listings, Live-Shopping & Affiliate-Programm aufsetzen. In 3-6 Wochen zu den ersten Sales.",
-    "lead": "Dieser Guide bringt dich Schritt für Schritt zum aktiven TikTok-Shop-Brand-Account mit Listings, Live-Shopping und Affiliate-Programm, für Brands, Creator und D2C-Händler im DACH-Raum.",
-    "urgency": "TikTok Shop ist aktuell einer der reichweitenstärksten neuen Verkaufskanäle mit hoher Discovery-Conversion, wer früh sauber aufsetzt, profitiert von günstiger organischer Reichweite, bevor der Kanal teurer wird. Ein chaotischer Launch mit fehlerhaften Listings kostet dich Sichtbarkeit und Vertrauen, die du später teuer zurückkaufen musst. Bau deinen Shop Schritt für Schritt mit GründerX auf.",
+    "seoDescription": "TikTok Shop für Marken: Registrierung ohne Handelsregister, Listings mit GPSR-Angaben, Shop-Tab, LIVE-Shopping, Creator-Affiliates und Spark Ads. 9 % Provision einkalkuliert.",
+    "lead": "Dieser Guide bringt dich Schritt für Schritt zum aktiven TikTok Shop für deine Marke: Registrierung, Produkt-Listings mit allen Pflichtangaben, Shop-Tab, LIVE-Shopping, Creator-Affiliates und Spark Ads. Für Marken, Händler mit eigenen Produkten und Creator mit eigenem Sortiment.",
+    "urgency": "TikTok Shop gibt es in Deutschland seit März 2025. TikTok berechnet 9 % Provision auf abgeschlossene Bestellungen, dazu kommt die Provision für Creator, die du selbst festlegst. Wer das nicht einrechnet, verkauft mit Verlust. Und für Produkte im TikTok Shop gelten dieselben Pflichten wie überall: LUCID, GPSR, bei Elektro WEEE. Mit GründerX gehst du Registrierung, Listings, LIVE und Creator-Programm in der richtigen Reihenfolge durch.",
     "outcomes": [
-      "Ein verifizierter TikTok Shop Brand-Account mit aktivem Shop-Tab",
-      "Konvertierende Produkt-Listings mit Bildern und Videos",
-      "Ein einsatzbereites Live-Shopping-Setup",
-      "Ein laufendes Affiliate-Programm mit Creator-Provisionen",
-      "Deine ersten nachvollziehbaren Sales über den Kanal"
+      "Verifizierter TikTok-Shop-Account mit aktivem Shop-Tab",
+      "Produkt-Listings mit EAN, Video und GPSR-Angaben",
+      "LIVE-Shopping mit festem Ablauf und Terminen",
+      "Creator-Affiliate-Programm mit Provision aus deiner echten Marge",
+      "Spark Ads mit Testbudget und klarer Kennzahl"
     ],
     "disclaimer": "Dieser Guide dient der Orientierung, TikTok-Shop-Richtlinien, Gebühren und Verfügbarkeit in einzelnen Ländern können sich jederzeit ändern."
   },
@@ -508,29 +508,29 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "brand-owner-d2c-setup": {
     "seoTitle": "Brand-Owner & D2C: Komplett-Setup für eigene Brand",
-    "seoDescription": "Eigene D2C-Brand aufbauen: Rechtsform, IP-Schutz, Compliance, Shop und Marketing-Stack in 3-9 Monaten orchestriert live bringen.",
+    "seoDescription": "Eigene Marke aufbauen: Rechtsform und Holding, Marke beim DPMA ab 290 €, Produktpflichten (GPSR, LUCID, WEEE, CPNP), Shop, Amazon Markenregistrierung, Marketing und Logistik.",
     "lead": "Dieser Guide orchestriert den kompletten Brand-Owner-Stack: Rechtsform, IP-Schutz, Produkt-Compliance, eigener Shop und Performance-Marketing samt Logistik. Für Founder, die eine eigene Brand aufbauen und direkt an Endkunden verkaufen wollen.",
-    "urgency": "Beim D2C-Aufbau hängt alles zusammen - eine falsche Rechtsform, ungeschützte Marke oder fehlende Produkt-Compliance kann dich später teuer korrigieren oder abmahnen lassen. Wer ohne Reihenfolge baut, reißt Lücken, die im Skalieren auffliegen. Setze den Stack jetzt in der richtigen Sequenz auf. Mit GründerX gehst du von der Rechtsform bis zum Marketing Schritt für Schritt durch.",
+    "urgency": "Beim Aufbau einer eigenen Marke hängt alles zusammen. Ein Name ohne Markenrecherche kann nach dem Launch Verpackung und Listings kosten. Ohne LUCID- oder WEEE-Registrierung dürfen betroffene Produkte nicht angeboten werden. Und wer die Holding erst später einzieht, läuft in eine Sperrfrist von sieben Jahren. Mit GründerX gehst du von der Rechtsform bis zur Logistik Schritt für Schritt durch.",
     "outcomes": [
-      "GmbH oder UG (optional mit Holding) sauber gegründet und strukturiert",
-      "Marke und Design geschützt, IP-Strategie steht",
-      "Produkt-Compliance erfüllt, bevor du in den Verkauf gehst",
-      "Eigener Shop mit Performance-Marketing-Stack live",
-      "Skalierbare Logistik angebunden und bereit fürs Wachstum"
+      "Passende Rechtsform, Holding-Frage mit Steuerberater geklärt",
+      "Marke und ggf. Design angemeldet, Amazon Markenregistrierung möglich",
+      "Produktpflichten erledigt, bevor du verkaufst",
+      "Eigener Shop mit Rechtstexten, Zahlarten und Messung",
+      "Logistik, die vom Selbstversand bis zum Fulfillment-Dienstleister mitwächst"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine individuelle Rechts- oder Steuerberatung; Compliance-Vorgaben und Plattform-Anforderungen können sich ändern."
   },
   "reseller-marketplace-setup": {
     "seoTitle": "Reseller & Marketplace-Arbitrage: Komplett-Setup",
-    "seoDescription": "Reseller-Setup für Amazon, eBay & Kaufland: Rechtsform, Repricing, OSS und Cash-Cycle in 1-3 Monaten aufbauen - mit Source-Diversification.",
-    "lead": "Dieser Guide führt dich durch das komplette Reseller-Setup für Amazon, eBay und Kaufland - inklusive Source-Diversification, Repricing, OSS und Cash-Cycle-Management. Für Founder, die mit Buy & Resell ein skalierbares Marketplace-Business aufbauen.",
-    "urgency": "Beim Reselling killt dich oft nicht die Marge, sondern der Cash-Cycle - wer Inventar falsch plant oder OSS ignoriert, bindet Kapital tot oder bekommt Steuer-Ärger über Grenzen hinweg. Wer ohne Repricing und diversifizierte Quellen startet, verliert die Buy-Box und Margen. Bau das Fundament jetzt richtig auf. Mit GründerX gehst du Rechtsform, Steuer und Tooling Schritt für Schritt durch.",
+    "seoDescription": "Reseller-Setup für Amazon, eBay, Kaufland und OTTO: Kleinunternehmer-Rechnung, Warenwirtschaft, Repricing, OSS, Bezugsquellen mit Rechnung und Kapitalumschlag.",
+    "lead": "Dieser Guide führt dich durch das Reseller-Setup für Amazon, eBay, Kaufland und OTTO: Rechtsform und Umsatzsteuer, Marktplatz-Konten, Warenwirtschaft am Beispiel Billbee, Repricing, OSS, Bezugsquellen und Kapitalumschlag. Für Gründer, die Markenware einkaufen und über Marktplätze verkaufen.",
+    "urgency": "Im Handel entscheidet nicht nur die Marge, sondern wie schnell dein Geld aus der Ware zurückkommt. Die Kleinunternehmerregel zählt Umsatz, nicht Gewinn, und ist im Handel schnell vorbei. Über 10.000 € Verkäufe in andere EU-Länder gilt die Umsatzsteuer des Ziellands. Und ohne Rechnungen kannst du Markenbeschwerden nicht widerlegen. Mit GründerX gehst du Steuer, Marktplätze, Tools und Bezugsquellen Schritt für Schritt durch.",
     "outcomes": [
-      "Rechtsform und Steuer-Setup passend zum Reselling aufgesetzt",
-      "Marketplace-Accounts auf Amazon, eBay und Kaufland startklar",
-      "Warenwirtschaft und Repricing-Stack für stabile Margen live",
-      "OSS-konforme Abwicklung des EU-weiten Verkaufs",
-      "Diversifizierte Source-Pipeline und bewusstes Cash-Cycle-Management"
+      "Rechtsform und Umsatzsteuer-Entscheidung mit echter Rechnung",
+      "Konten auf Amazon, eBay, Kaufland und OTTO mit bekannten Gebühren",
+      "Warenwirtschaft und Repricer mit Mindestpreisen",
+      "OSS-Plan für Verkäufe in andere EU-Länder",
+      "Mehrere Bezugsquellen mit sauberen Rechnungen und Kapitalumschlag im Blick"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine individuelle Steuer- oder Rechtsberatung; Marketplace-Regeln, Gebühren und OSS-Vorgaben können sich ändern."
   },
@@ -549,16 +549,16 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Tool-Preise und rechtliche Vorgaben können sich ändern (Stand 12/2026)."
   },
   "creator-influencer-setup": {
-    "seoTitle": "Creator & Influencer: Founder-Setup & Steuer-Trap",
-    "seoDescription": "Creator-Business sauber aufsetzen: Werbekennzeichnung, Steuer-Setup, Sample-Tax und Sponsoring-Verträge in 2-6 Wochen - sauber aufgesetzt monetarisieren.",
-    "lead": "Dieser Guide zeigt dir, wie du dein Creator-Business sauber aufsetzt: Werbekennzeichnung, Steuer-Setup, Sponsoring-Vertrags-Templates, Affiliate-Stack und die korrekte Behandlung von Geschenken und Samples. Für Creator, Influencer und Affiliates, die professionell monetarisieren wollen.",
-    "urgency": "Fehlende Werbekennzeichnung kostet Abmahnungen, und kostenlose PR-Samples sind oft steuerpflichtige Einnahmen - eine Falle, die viele Creator erst bei der Nachzahlung bemerken. Wer ohne Verträge mit Brands arbeitet, steht bei Zahlungsausfall ohne Handhabe da. Setze Compliance und Steuer jetzt sauber auf. Mit GründerX gehst du das Creator-Setup Schritt für Schritt durch.",
+    "seoTitle": "Creator & Influencer: Setup, Steuern und PR-Samples",
+    "seoDescription": "Creator-Business sauber aufsetzen: Gewerbe statt Hobby-Mythos, Werbekennzeichnung nach UWG, PR-Samples und Pauschalsteuer nach § 37b EStG, Verträge, Affiliate und KSK.",
+    "lead": "Dieser Guide zeigt dir, wie du dein Creator-Business sauber aufsetzt: Anmeldung, Umsatzsteuer-Entscheidung, Werbekennzeichnung, Kooperationsverträge, Affiliate-Programme, die richtige Behandlung von PR-Samples und Reisen und die Künstlersozialkasse. Für Creator, Influencer und Affiliates.",
+    "urgency": "Eine Hobby-Grenze in Euro gibt es nicht: Wer mit Content dauerhaft Geld verdienen will, ist unternehmerisch tätig. Gratis-Produkte, die du nach der Werbung behältst, und Hotelnächte gegen Werbung sind Betriebseinnahmen, außer die Marke versteuert sie pauschal nach § 37b EStG und sagt dir das. Fehlende Kennzeichnung ist unlauter und kann abgemahnt werden. Mit GründerX gehst du das Setup Schritt für Schritt durch, mit Quellen zu jeder Regel.",
     "outcomes": [
-      "Geklärte Rechtsform für dein Creator-Business",
-      "Saubere Werbekennzeichnung gegen Abmahnungen",
-      "Sponsoring-Vertrags-Templates für faire Brand-Deals",
-      "Affiliate-Stack sauber aufgesetzt und tracking-fähig",
-      "Steuer-Setup mit korrekter Behandlung von Geschenken und Sample-Tax"
+      "Gewerbe angemeldet, Fragebogen abgegeben, keine offenen Altlasten",
+      "Werbekennzeichnung nach § 5a UWG für Kooperation, Affiliate und Gratisprodukt",
+      "Kooperationsvertrag mit Zeitraum für Nutzungsrechte und Anzeigen-Nutzung",
+      "Affiliate-Programme mit aktuellen Vergütungssätzen eingerichtet",
+      "PR-Samples, Reisen und Pauschalsteuer der Marke korrekt erfasst, KSK geprüft"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine individuelle Rechts- oder Steuerberatung; Kennzeichnungspflichten und steuerliche Vorgaben können sich ändern."
   },
@@ -760,57 +760,57 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "creator-tiktok-instagram": {
     "seoTitle": "TikTok & Instagram Creator werden: Short-Form-Guide",
-    "seoDescription": "Short-Form auf TikTok & Instagram aufbauen: Algo-Mechanik, 4-Tage-Routine, erste 10k Follower und alle Monetarisierungs-Pfade bis Brand-Deals.",
-    "lead": "Dieser Guide zeigt dir den Aufbau profitabler Short-Form-Accounts auf TikTok und Instagram: Algorithmus-Mechanik, Posting-Routine und jeden Monetarisierungs-Pfad vom Creator-Fund bis zu Brand-Deals. Für angehende Creator und Solo-Selbstständige, die mit Video Reichweite aufbauen wollen.",
-    "urgency": "Short-Form-Reichweite baut sich langsam auf, aber jeder Tag ohne Posting-Routine ist verlorene Lernzeit für den Algorithmus und für dich. Wer ohne System startet, postet wahllos, sieht keine Muster und gibt nach drei Wochen frustriert auf. Ein klarer 4-Tage-Rhythmus mit Format-Logik bringt dich schneller an die ersten 10k Follower, ab denen echte Monetarisierung greift. Mit GründerX hast du Routine, Hooks und Monetarisierungs-Pfade strukturiert vor dir.",
+    "seoDescription": "Short-Form auf TikTok & Instagram aufbauen: Nische, Profil, fester Posting-Rhythmus, eigene Auswertung und alle Einnahmewege bis Creator Rewards und Kooperationen.",
+    "lead": "Dieser Guide zeigt dir den Aufbau von TikTok- und Instagram-Konten mit kurzen Videos: Nische und Format, Profil, Posting-Rhythmus, Auswertung deiner Zahlen und die Einnahmewege mit ihren aktuellen Voraussetzungen. Für angehende Creator und Selbstständige, die mit Video Reichweite aufbauen wollen.",
+    "urgency": "Reichweite mit kurzen Videos baut sich über Wochen auf, nicht über einen Glückstreffer. Wer ohne festen Rhythmus und ohne eigene Auswertung postet, sieht keine Muster und gibt schnell auf. Die Einnahmewege haben feste Schwellen: Das TikTok Creator Rewards Program verlangt zum Beispiel 10.000 Follower und 100.000 Aufrufe in 30 Tagen. Mit GründerX hast du Routine, Auswertung und Einnahmewege strukturiert vor dir.",
     "outcomes": [
-      "Live TikTok- und Instagram-Accounts mit festem 4-Tage-Posting-Rhythmus",
-      "Verständnis der Algo-Mechanik für Reichweite statt Glückstreffer",
-      "Erste 10k Follower als realistisches Etappenziel",
-      "Aktivierte Monetarisierung: Creator-Fund, Live-Gifts, Affiliate, Brand-Deals",
-      "Schlankes Equipment- und Editing-Setup ab 100 Euro"
+      "TikTok- und Instagram-Konto mit klarer Nische und gleichem Auftritt",
+      "Fester Posting-Rhythmus mit Produktionstag",
+      "Eigene Auswertung statt Algorithmus-Mythen",
+      "Einnahmewege mit aktuellen Voraussetzungen: Affiliate, TikTok Shop, Creator Rewards, LIVE, Kooperationen",
+      "Schlankes Setup mit kostenlosen Schnitt-Tools"
     ],
     "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Steuer- oder Rechtsberatung, und Plattform-Programme sowie Monetarisierungs-Bedingungen können sich jederzeit ändern."
   },
   "creator-youtube-longform": {
     "seoTitle": "YouTube Channel aufbauen: Long-Form & Monetarisierung",
-    "seoDescription": "YouTube Long-Form starten: 1.000 Abos und 4.000 Watch-Hours für AdSense, Mid-Rolls, Sponsoring und Newsletter-Funnel. Schritt für Schritt.",
-    "lead": "Dieser Guide führt dich durch den Aufbau eines monetarisierbaren YouTube-Channels mit Long-Form-Content: von der AdSense-Eligibility über Sponsoring bis zu eigenen Produkten. Für Creator und Gründer, die auf tiefe Audience-Bindung und hohe CPMs setzen.",
-    "urgency": "Long-Form auf YouTube ist das Format mit den höchsten CPMs und der tiefsten Audience-Bindung, aber bis zur AdSense-Schwelle aus 1.000 Abos und 4.000 Watch-Hours vergehen oft Monate. Jedes Video ohne klare Thumbnail-, Titel- und Retention-Strategie kostet dich Reichweite, die sich kaum zurückholen lässt. Wer früh strukturiert startet, baut einen Asset auf, der jahrelang Views und Umsatz trägt. Mit GründerX planst du Channel, Funnel und Monetarisierung von Anfang an sauber.",
+    "seoDescription": "YouTube Long-Form starten: 1.000 Abos und 4.000 Stunden für das Partnerprogramm, Mid-Rolls ab 8 Minuten, US-Steuerangaben, Sponsoring-Preise und Shorts als Zubringer.",
+    "lead": "Dieser Guide führt dich durch den Aufbau eines YouTube-Kanals mit langen Videos: Nische und Serie, Ton und Licht, Titel und Thumbnails, Partnerprogramm und AdSense, Sponsoring und Shorts. Für Creator und Gründer, die auf Suche und treue Zuschauer setzen.",
+    "urgency": "Bis zum YouTube-Partnerprogramm brauchst du 1.000 Abonnenten und 4.000 Stunden Wiedergabezeit in 12 Monaten oder 10 Millionen Shorts-Aufrufe in 90 Tagen. Das dauert meist Monate. Wer ohne Themenplan, ohne A/B-Tests für Titel und Thumbnails und ohne US-Steuerangaben in AdSense startet, verliert Zeit oder Geld: Ohne Steuerangaben kann Google bis zu 24 % der YouTube-Einnahmen einbehalten. Mit GründerX planst du Kanal, Monetarisierung und Sponsoring von Anfang an sauber.",
     "outcomes": [
-      "Live YouTube-Channel mit klarer Nischen- und Format-Strategie",
-      "1.000+ Abonnenten und 4.000 Watch-Hours als AdSense-Schwelle",
-      "Mid-Roll-Ads aktiviert für wiederkehrende AdSense-Einnahmen",
-      "Sponsoring-Pipeline und Newsletter-Funnel aufgebaut",
-      "Skalierbares Produktions-Setup vom Solo-Dreh bis zum Editor"
+      "YouTube-Kanal mit Nische, Serie und 20 geplanten Themen",
+      "Ton und Licht, die Zuschauer halten",
+      "Titel und Thumbnails mit A/B-Test in YouTube Studio",
+      "Partnerprogramm, AdSense mit US-Steuerangaben und Mid-Rolls ab 8 Minuten",
+      "Sponsoring-Preis aus deinen durchschnittlichen Aufrufen"
     ],
     "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Steuer- oder Rechtsberatung, und die Monetarisierungs-Bedingungen des YouTube-Partnerprogramms können sich jederzeit ändern."
   },
   "creator-twitter-reddit": {
     "seoTitle": "Twitter (X) & Reddit aufbauen: Text-First Creator-Guide",
-    "seoDescription": "Audience auf X und Reddit aufbauen: Threads, Insights, Niche-Authority und Karma. Funnel zu Newsletter und Coaching Schritt für Schritt.",
+    "seoDescription": "Audience auf X und Reddit aufbauen: eigene Beobachtungen, gute Antworten, Subreddit-Regeln, Newsletter mit Double-Opt-in und Geld über eigene Angebote.",
     "lead": "Dieser Guide zeigt dir, wie du auf Twitter (X) über Insights und Threads sowie auf Reddit über Niche-Authority eine Audience aufbaust und sie in Newsletter und Coaching überführst. Für text-affine Gründer, Experten und Solo-Selbstständige.",
-    "urgency": "Text-First-Plattformen belohnen Konstanz und echte Substanz, aber genau hier scheitern die meisten, weil sie sporadisch posten oder auf Reddit als Werbung wahrgenommen werden und ihr Karma verbrennen. Ohne klaren Funnel sammelst du Follower, die nie zu Einnahmen werden. Wer Audience und Monetarisierung von Anfang an zusammen denkt, baut eine Liste auf, die unabhängig vom Algorithmus trägt. Mit GründerX hast du Posting-Logik und Funnel-Aufbau strukturiert vor dir.",
+    "urgency": "Text-Plattformen belohnen Ausdauer und eigene Beobachtungen. Viele scheitern, weil sie sporadisch posten oder auf Reddit gegen die Regeln zur Eigenwerbung verstoßen und gesperrt werden. Ohne eigenen Newsletter bleiben Follower ein Konto auf einer fremden Plattform. Mit GründerX hast du Posting-Logik, Subreddit-Regeln und Newsletter-Aufbau strukturiert vor dir.",
     "outcomes": [
-      "Live X- und Reddit-Profile mit klarer Positionierung",
-      "Aktive Community statt stiller Follower",
-      "5k+ X-Follower oder 10k+ Karma in 2-3 Subreddits als Etappenziel",
-      "Funnel zu Newsletter und Coaching aufgesetzt",
-      "Verständnis für Reddit-Regeln, das Bans vermeidet"
+      "X- und Reddit-Profil mit klarer Positionierung",
+      "Routine aus eigenen Beiträgen und Antworten",
+      "Kenntnis der Subreddit-Regeln, die Sperren vermeidet",
+      "Newsletter mit Double-Opt-in, AVV und Impressum",
+      "Weg zu eigenen Angeboten, Sponsoren und Affiliate"
     ],
     "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Steuer- oder Rechtsberatung, und die Plattform- und Subreddit-Regeln können sich jederzeit ändern."
   },
   "creator-pinterest": {
-    "seoTitle": "Pinterest Marketing: Traffic-Maschine für Gründer",
-    "seoDescription": "Pinterest als Search-Engine nutzen: Business-Account, Boards, Idea-Pins und Long-Lifetime-Traffic zu Shop und Newsletter. In 3-9 Monaten.",
-    "lead": "Dieser Guide nutzt Pinterest als Such-Maschine mit langlebigem Traffic statt als Social-Feed: Business-Account, Boards, Idea-Pins und automatischer Traffic-Flow zu Shop und Newsletter. Für Brand-Owner und Affiliate-Creator, die einen ruhigen Top-Funnel-Kanal wollen.",
-    "urgency": "Ein Pinterest-Pin lebt im Schnitt 3-6 Monate, ein TikTok-Video oft nur 24-72 Stunden, doch viele unterschätzen Pinterest komplett und lassen diesen passiven Traffic-Strom links liegen. Wer jetzt eine saubere Board- und Pin-Struktur aufbaut, sammelt Traffic, der noch in einem Jahr Besucher in deinen Funnel spült. Jeder Monat ohne Pinterest-Präsenz ist verschenkte Sichtbarkeit in einer Suchmaschine mit klarer Kaufabsicht. Mit GründerX baust du den Kanal Schritt für Schritt strategisch auf.",
+    "seoTitle": "Pinterest Marketing: Pins, SEO und Traffic für Gründer",
+    "seoDescription": "Pinterest als visuelle Suchmaschine: Unternehmenskonto, Website beanspruchen, Pins im Format 2:3, Suchbegriffe, Affiliate-Regeln und Traffic zu Shop und Newsletter.",
+    "lead": "Dieser Guide nutzt Pinterest als visuelle Suchmaschine: Unternehmenskonto, beanspruchte Website, Boards nach Suchbegriffen, Pins im empfohlenen Format und Wege zu Shop, Newsletter und Affiliate. Für Marken mit eigenem Shop und Creator mit visuellen Themen.",
+    "urgency": "Auf Pinterest suchen Menschen nach Ideen und speichern Pins für später. Wer Board-Namen, Titel und Beschreibungen nicht auf Suchbegriffe ausrichtet, wird dort kaum gefunden. Seit 2023 gibt es ein einheitliches Pin-Format mit Links in allen Pins, viele Anleitungen sind veraltet. Mit GründerX baust du den Kanal mit den aktuellen Vorgaben von Pinterest auf.",
     "outcomes": [
-      "Live Pinterest-Business-Account mit 50+ thematischen Boards",
-      "200+ Idea- und Standard-Pins als Traffic-Basis",
-      "Automatischer Traffic-Flow zu Newsletter und Shop",
-      "Pin-Lifetime von Monaten statt Stunden ausgenutzt",
-      "Schlanker Workflow mit optionalen Tools wie Tailwind und Canva"
+      "Pinterest-Unternehmenskonto mit beanspruchter Website",
+      "Boards nach echten Suchbegriffen",
+      "Pins im Format 2:3 mit passendem Titel und Beschreibung",
+      "Affiliate-Links und Kooperationen nach den Pinterest-Richtlinien gekennzeichnet",
+      "Messbare Klicks zu Shop, Newsletter oder Affiliate-Zielen"
     ],
     "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Steuer- oder Rechtsberatung, und Pinterest-Richtlinien sowie Tool-Preise können sich jederzeit ändern."
   },

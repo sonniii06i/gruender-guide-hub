@@ -172,10 +172,10 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "TikTok Shop einrichten (Affiliate + Brand)",
       "Affiliate-Programme aktivieren (Amazon / Awin / TradeTracker / impact)",
       "Influencer-Plattformen anmelden (Brand-Deal-Marketplace)",
-      "Mediakit + Pricing-Tabelle (nach Follower-Range)",
+      "Mediakit + Preise aus deiner echten Reichweite",
       "Brand-Deal-Vertragsvorlage",
       "Werbekennzeichnung lernen",
-      "KSK prüfen (nur bei künstlerisch/publizistischer Tätigkeit)",
+      "Künstlersozialkasse (KSK) prüfen",
       "Steuer-Rücklage einrichten"
     ]
   },
@@ -569,8 +569,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Reseller vs. Brand-Owner: passt Reseller zu dir?",
       "Rechtsform-Wahl Reseller",
-      "Kleinunternehmer-Trap bei Reseller",
-      "Marketplace-Setup: Amazon, eBay, Kaufland, idealo",
+      "Kleinunternehmer-Regel im Handel: wo der Haken liegt",
+      "Marktplätze: Amazon, eBay, Kaufland, OTTO",
       "OSS-Anmeldung + EU-USt-Strategie",
       "Warenwirtschaft wählen (Tool-Entscheidung)",
       "Billbee Phase 1: Account + Firmendaten (30 min)",
@@ -613,11 +613,11 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Hobby vs. Gewerbe vs. Freiberuf-Klassifikation",
       "Rechtsform & Anmeldung mit Beginn der Tätigkeit",
       "Werbekennzeichnung Pflicht (MStV + UWG)",
-      "Kleinunternehmer-Trap bei Equipment-Investments",
+      "Kleinunternehmer oder Regelbesteuerung: Technik und Werbung gegenrechnen",
       "Sponsoring-Verträge mit Brands",
       "Plattform-Stack: TikTok, Instagram, YouTube, X, LinkedIn",
       "Affiliate-Setup: Awin, Amazon, Direct-Brands",
-      "Steuer-Pitfalls Creator (Geschenke + Sample-Tax)",
+      "Steuer-Fallen Creator: PR-Samples, Reisen, Pauschalsteuer, US-Steuer",
       "Skalierung: Eigenes Produkt + Media-Buying",
       "Creator-Stack: Brand-CRM + Content-Production + Email-Liste + Analytics + Community",
       "Top-Pitfalls Creator"
@@ -799,9 +799,9 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Niche + Format wählen (Pre-Posting)",
       "Account-Setup (Brand-Konsistenz)",
-      "Content-Routine: 4-Tage-Posting-Rhythmus",
-      "Algo-Mechanik 2026 (was wirklich pusht)",
-      "Monetarisierung: 5 Pfade (in dieser Reihenfolge)",
+      "Content-Routine: fester Posting-Rhythmus",
+      "Algorithmus: was du aus deinen Zahlen lernst",
+      "Einnahmewege nach Reichweite",
       "Skalierung: eigene Brand vs Multi-Channel"
     ]
   },
@@ -811,8 +811,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Niche + Series-Strategie",
       "Equipment + Production-Quality",
       "YouTube-SEO + Thumbnails (CTR-Hebel)",
-      "AdSense-Monetarisierung + Mid-Roll-Strategy",
-      "Sponsoring auf YouTube (höchste Pro-Sub-Revenue)",
+      "Partnerprogramm, AdSense und Mid-Rolls",
+      "Sponsoring auf YouTube",
       "YouTube Shorts als Funnel zu Long-Form"
     ]
   },
@@ -822,7 +822,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "X (Twitter) Strategy: Threads + Insights + Community",
       "Reddit Strategy: Subreddit-Authority statt Self-Promo",
       "Newsletter als Monetarisierungs-Backbone",
-      "X-Monetarisierung 2026: Subscriptions + Creator-Revenue-Share",
+      "Geld von X: Revenue Sharing und Abos",
       "Build-in-Public-Strategie (X-spezifisch)"
     ]
   },
@@ -830,8 +830,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Creator-Track: Pinterest (Search + Inspiration)",
     "schritte": [
       "Pinterest-Fit: Welche Brands/Topics passen?",
-      "Pinterest Business-Account + Rich Pins",
-      "Pin-Strategy: Standard + Idea + Video",
+      "Pinterest-Unternehmenskonto + Website beanspruchen",
+      "Pins erstellen: Format, Text, Rhythmus",
       "Pinterest-SEO: Keywords + Boards-Hierarchy",
       "Pinterest-Monetarisierung: Affiliate + Eigener Shop + Sponsoring"
     ]
