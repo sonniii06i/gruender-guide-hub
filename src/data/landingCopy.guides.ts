@@ -3,88 +3,88 @@ import type { LandingCopy } from "./landingCopy";
 // Bespoke-Landing-Copy pro Guide-Slug. Generiert; fehlt ein Slug, greift der Fallback.
 export const GUIDE_COPY: Record<string, LandingCopy> = {
   "gmbh-gruendung": {
-    "seoTitle": "GmbH gründen 2026, Anleitung, Ablauf & Kosten",
-    "seoDescription": "GmbH in Deutschland gründen: vom Notar bis zum Handelsregister-Eintrag. Schritt für Schritt zu Konto, Steuernummer & Gewerbeschein in 4-6 Wochen.",
-    "lead": "Dieser Guide führt dich Schritt für Schritt von der Idee zur eingetragenen GmbH, Notartermin, Stammkapital, Handelsregister und alle Pflicht-Anmeldungen inklusive. Für Gründer, die sauber mit Haftungsbeschränkung starten wollen.",
-    "urgency": "Die GmbH ist die Rechtsform für ernsthaftes Wachstum, aber genau hier passieren die teuren Fehler. Ein schiefer Gesellschaftsvertrag, eine vergessene Anmeldung oder ein falsch eingezahltes Stammkapital kosten dich Wochen, zusätzliche Notargebühren und im schlimmsten Fall die persönliche Haftung. Jede verschobene Woche ist Umsatz, den du nicht abrechnen kannst. Geh den Weg Schritt für Schritt mit GründerX und hab am Ende eine GmbH, die rechtlich und steuerlich von Tag eins sauber steht.",
+    "seoTitle": "GmbH gründen 2026: Ablauf, Kosten, Notar & Register",
+    "seoDescription": "GmbH gründen Schritt für Schritt: Name, Notar oder Video-Gründung, Stammkapital, Handelsregister (300 € Gericht), Steuernummer, Transparenzregister.",
+    "lead": "Dieser Guide führt dich von der Namensprüfung bis zur eingetragenen GmbH: Musterprotokoll oder eigener Gesellschaftsvertrag, Notar oder Online-Gründung per Video, Einzahlung, Handelsregister und alle Anmeldungen danach. Mit echten Gebühren aus GNotKG und Handelsregistergebührenverordnung.",
+    "urgency": "Bei der GmbH-Gründung hängt viel an den Schritten vor und nach dem Notartermin: ein Name, den das Registergericht beanstandet, ein Konto, das die Einzahlungsbestätigung nicht rechtzeitig liefert, ein vergessener Eintrag im Transparenzregister. Bis zur Eintragung haftest du für Geschäfte im Namen der GmbH persönlich. Der Guide zeigt dir, was du vorbereiten musst, was es kostet und wo du Arbeit abgeben kannst.",
     "outcomes": [
-      "Eine im Handelsregister eingetragene GmbH mit eigener Rechtspersönlichkeit",
-      "Geschäftskonto mit eingezahltem Stammkapital und Einzahlungsbestätigung",
-      "Steuernummer vom Finanzamt und ausgefüllter Fragebogen zur steuerlichen Erfassung",
-      "Gewerbeschein und alle Pflicht-Anmeldungen (IHK, ggf. Berufsgenossenschaft)",
-      "Notariell beurkundeter Gesellschaftsvertrag und Geschäftsführer-Bestellung"
+      "Geprüfter Firmenname und vorbereitete Eckdaten für den Notar",
+      "Notariell beurkundete Gründung, im Büro oder per Video",
+      "Eingezahltes Stammkapital mit Bankbestätigung und eingetragene GmbH",
+      "Steuernummer, Gewerbeanmeldung und Eintrag im Transparenzregister",
+      "Geklärter Sozialversicherungsstatus als Geschäftsführer"
     ],
-    "disclaimer": "Dieser Guide ist eine strukturierte Orientierung, keine Rechts- oder Steuerberatung, Notar-, Handelsregister- und Behörden-Anforderungen können sich ändern."
+    "disclaimer": "Dieser Guide ist eine strukturierte Orientierung, keine Rechts- oder Steuerberatung. Gebühren und Anforderungen von Notar, Registergericht und Behörden können sich ändern, Stand der Gebührenangaben: Dezember 2026."
   },
   "ug-gruendung": {
-    "seoTitle": "UG gründen 2026, Anleitung, Kosten & Ablauf",
-    "seoDescription": "UG (haftungsbeschränkt) gründen ab 1 € Stammkapital: schnell & günstig zur eingetragenen Mini-GmbH mit Konto und Steuernummer in 3-5 Wochen.",
-    "lead": "Dieser Guide zeigt dir Schritt für Schritt, wie du eine UG (haftungsbeschränkt) günstig per Musterprotokoll oder mit Individualsatzung gründest, inklusive Geschäftskonto, Steuernummer und Roadmap zur späteren GmbH. Ideal für Gründer mit kleinem Budget.",
-    "urgency": "Die UG ist der schnellste Weg zur Haftungsbeschränkung, schon ab 1 € Stammkapital. Doch wer beim Musterprotokoll falsch abbiegt oder die Rücklagenpflicht ignoriert, baut sich Probleme ein, die später bei der GmbH-Umwandlung teuer werden. Jede Woche ohne Haftungsschutz ist ein vermeidbares Risiko für dein Privatvermögen. Geh die Gründung Schritt für Schritt mit GründerX und starte mit einer UG, die sauber sitzt und auf Wachstum vorbereitet ist.",
+    "seoTitle": "UG gründen 2026: Kosten, Musterprotokoll & Ablauf",
+    "seoDescription": "UG (haftungsbeschränkt) gründen ab 1 € Stammkapital: Musterprotokoll, Notar oder Video-Gründung, 300 € Handelsregister, Rücklagenpflicht und Weg zur GmbH.",
+    "lead": "Dieser Guide zeigt dir Schritt für Schritt, wie du eine UG (haftungsbeschränkt) gründest: mit Musterprotokoll oder eigenem Gesellschaftsvertrag, beim Notar oder per Video, inklusive Konto, Steuernummer, Transparenzregister und Plan für die Rücklage bis zur GmbH.",
+    "urgency": "Die UG startet mit wenig Kapital, hat aber eigene Regeln: Das Stammkapital muss vor der Anmeldung voll eingezahlt sein, Sacheinlagen sind ausgeschlossen, und jedes Jahr fließt ein Viertel des Überschusses in eine Rücklage. Wer im Briefkopf \"GmbH\" schreibt, riskiert die persönliche Haftung. Der Guide zeigt dir, worauf du achten musst und was die Gründung wirklich kostet.",
     "outcomes": [
-      "Eine im Handelsregister eingetragene UG (haftungsbeschränkt)",
-      "Geschäftskonto mit eingezahltem Stammkapital",
-      "Steuernummer und ausgefüllter Fragebogen zur steuerlichen Erfassung",
-      "Gewerbe- und IHK-Anmeldung sowie Eintrag im Transparenzregister",
-      "Konkrete Roadmap und Rücklagen-Plan zur späteren Umwandlung in eine GmbH"
+      "Eingetragene UG (haftungsbeschränkt) mit korrektem Namenszusatz",
+      "Bewusste Wahl zwischen Musterprotokoll und eigenem Gesellschaftsvertrag",
+      "Voll eingezahltes Stammkapital und Geschäftskonto",
+      "Steuernummer, Gewerbeanmeldung und Eintrag im Transparenzregister",
+      "Plan für die gesetzliche Rücklage und die spätere Kapitalerhöhung auf 25.000 €"
     ],
-    "disclaimer": "Dieser Guide bietet strukturierte Orientierung und ersetzt keine Rechts- oder Steuerberatung, Musterprotokoll- und Behörden-Vorgaben können sich ändern."
+    "disclaimer": "Dieser Guide bietet strukturierte Orientierung und ersetzt keine Rechts- oder Steuerberatung. Gebühren und Vorgaben können sich ändern, Stand: Dezember 2026."
   },
   "einzelunternehmen-gruendung": {
-    "seoTitle": "Einzelunternehmen gründen, Anleitung & Kosten",
-    "seoDescription": "Einzelunternehmen anmelden, der schnellste Weg ins Business. Mit GewA1, Steuernummer & Konto in 1-3 Wochen, inkl. Familiengericht-Antrag für U18.",
-    "lead": "Dieser Guide bringt dich Schritt für Schritt zum angemeldeten Einzelunternehmen, mit ausgefülltem GewA1-Formular, Steuernummer und Geschäftskonto. Inklusive Spezial-Track für Minderjährige mit familiengerichtlicher Genehmigung.",
-    "urgency": "Ein Einzelunternehmen ist in Tagen angemeldet, aber genau die scheinbar simplen Schritte stolpern viele: falsch ausgefülltes GewA1, vergessene Finanzamt-Anmeldung oder bei U18 ein fehlender Familiengerichts-Beschluss, der das ganze Business blockiert. Jeder Tag ohne Anmeldung ist Umsatz, den du nicht legal abrechnen kannst, und Verzug kann ein Bußgeld kosten. Geh die Anmeldung Schritt für Schritt mit GründerX und sei in Tagen statt Wochen offiziell startklar.",
+    "seoTitle": "Einzelunternehmen gründen: Anleitung, Kosten, U18",
+    "seoDescription": "Einzelunternehmen anmelden: Gewerbe oder freier Beruf, Gewerbeanmeldung, Fragebogen beim Finanzamt, Kleinunternehmer-Check. Mit Familiengericht-Antrag für U18.",
+    "lead": "Dieser Guide bringt dich zum angemeldeten Einzelunternehmen: Tätigkeit festlegen, Gewerbe oder freier Beruf klären, Gewerbeanmeldung, Fragebogen zur steuerlichen Erfassung, Konto und Buchhaltung. Mit eigenem Weg für Minderjährige, die eine Genehmigung des Familiengerichts brauchen.",
+    "urgency": "Ein Einzelunternehmen ist schnell angemeldet, aber zwei Fristen werden oft übersehen: Das Gewerbe musst du gleichzeitig mit dem Start anmelden, den Fragebogen beim Finanzamt binnen eines Monats abgeben. Als Minderjähriger brauchst du vorher die Genehmigung des Familiengerichts. Der Guide sagt dir, in welcher Reihenfolge du vorgehst und was du mitbringen musst.",
     "outcomes": [
-      "Angemeldetes Einzelunternehmen mit ausgefülltem GewA1 und Gewerbeschein",
-      "Steuernummer und eingereichter Fragebogen zur steuerlichen Erfassung",
-      "Getrenntes Geschäftskonto für saubere Buchhaltung",
-      "Klärung der Kleinunternehmer-Frage nach §19 UStG",
-      "Bei U18: gestellter Familiengericht-Antrag und Genehmigungs-Beschluss"
+      "Klare Einordnung: Gewerbe oder freier Beruf",
+      "Gewerbeanmeldung mit vorbereiteten Daten",
+      "Abgegebener Fragebogen zur steuerlichen Erfassung",
+      "Entscheidung zur Kleinunternehmerregelung",
+      "Bei U18: Antrag ans Familiengericht nach § 112 BGB"
     ],
-    "disclaimer": "Dieser Guide ist strukturierte Orientierung, keine Rechts- oder Steuerberatung, Gewerbeamt- und Familiengericht-Anforderungen können je nach Bundesland abweichen."
+    "disclaimer": "Dieser Guide ist strukturierte Orientierung, keine Rechts- oder Steuerberatung. Gebühren und Abläufe bei Gewerbeamt und Familiengericht unterscheiden sich je nach Gemeinde und Gericht."
   },
   "holding": {
-    "seoTitle": "Holding gründen 2026, Struktur, Steuer & Kosten",
-    "seoDescription": "Holding-Struktur aufbauen: Holding-GmbH + operative GmbH für ~1,5 % Steuer auf Ausschüttungen (§ 8b KStG, ab 15 % Beteiligung). Schritt für Schritt zur 2-Stufen-Struktur in 6-10 Wochen.",
-    "lead": "Dieser Guide erklärt dir Schritt für Schritt, wie du eine Holding-GmbH über deiner operativen GmbH aufbaust, für rund 1,5 % Steuer auf Ausschüttungen und gezielten Vermögensaufbau in der Holding. Für Gründer, die langfristig clever strukturieren.",
-    "urgency": "Eine Holding-Struktur spart bei Ausschüttungen und Exit massiv Steuern, aber nur, wenn die Reihenfolge stimmt. Wer die operative GmbH zuerst gründet und die Holding nachschiebt, verschenkt das Steuerprivileg oder löst eine Schenkungssteuer aus. Solche Fehler lassen sich später kaum noch heilen und kosten fünfstellig. Bau die zweistufige Struktur Schritt für Schritt mit GründerX in der richtigen Abfolge auf und sichere dir die steuerlichen Vorteile von Anfang an.",
+    "seoTitle": "Holding gründen 2026: Struktur, Steuern & Kosten",
+    "seoDescription": "Holding-GmbH aufbauen: rund 1,5 % Steuer auf Ausschüttungen ab 10 % bzw. 15 % Beteiligung (§ 8b KStG, § 9 GewStG), Anteilstausch und Sperrfrist.",
+    "lead": "Dieser Guide erklärt dir, wie du eine Holding-GmbH über deiner operativen GmbH aufbaust: neu gründen oder bestehende Anteile einbringen, welche Beteiligungsquoten zählen und wie Ausschüttungen und ein späterer Verkauf besteuert werden.",
+    "urgency": "Der Steuervorteil einer Holding hängt an Details: Für die Körperschaftsteuer braucht die Holding mindestens 10 %, für die Gewerbesteuer 15 % Beteiligung, jeweils zum Jahresbeginn. Bringst du eine bestehende GmbH ein, läuft danach sieben Jahre eine Sperrfrist für einen Verkauf. Am einfachsten ist es, die Holding vor der operativen GmbH zu gründen. Der Guide zeigt dir beide Wege und was du mit deinem Steuerberater klären solltest.",
     "outcomes": [
-      "Eingetragene Holding-GmbH mit 25.000 € Stammkapital als Muttergesellschaft",
-      "Operative GmbH, deren Anteile von der Holding gehalten werden",
-      "Steuerlich optimierte 2-Stufen-Struktur mit ~1,5 % Last auf Ausschüttungen",
-      "Saubere Beteiligungs-Dokumentation und Konzern-Buchhaltungs-Setup",
-      "Strategie für Vermögensaufbau und Reinvestition innerhalb der Holding"
+      "Entscheidung, ob sich eine Holding für dich rechnet",
+      "Gegründete Holding-GmbH als Gesellschafterin der operativen GmbH",
+      "Sauber dokumentierter Anteilstausch mit Blick auf die Sperrfrist",
+      "Ausschüttungen mit rund 1,5 % Steuerlast in der Holding",
+      "Plan für Wiederanlage und späteren Verkauf"
     ],
-    "disclaimer": "Dieser Guide gibt strukturierte Orientierung und ersetzt keine Steuer- oder Rechtsberatung, Holding-Gestaltungen sind komplex und steuerliche Rahmenbedingungen können sich ändern."
+    "disclaimer": "Dieser Guide gibt strukturierte Orientierung und ersetzt keine Steuer- oder Rechtsberatung. Holding-Gestaltungen sind komplex, klär die Umsetzung mit einem Steuerberater."
   },
   "kleinunternehmer": {
-    "seoTitle": "Kleinunternehmer-Regelung §19 UStG nutzen",
-    "seoDescription": "Kleinunternehmer-Regelung clever nutzen: keine Umsatzsteuer nach §19 UStG. Saubere Anmeldung & Roadmap zur Regelbesteuerung, in 1 Woche erledigt.",
-    "lead": "Dieser Guide führt dich Schritt für Schritt durch die Kleinunternehmer-Regelung nach §19 UStG, von der korrekten Anmeldung bis zur Roadmap, wann sich der Wechsel zur Regelbesteuerung lohnt. Für Gründer mit kleinem Umsatz, die es einfach halten wollen.",
-    "urgency": "Die Kleinunternehmer-Regelung spart dir Umsatzsteuer-Voranmeldungen und Bürokratie, aber sie ist nicht für jeden die richtige Wahl. Wer sie blind ankreuzt, verschenkt bei hohen Anfangsinvestitionen den Vorsteuerabzug oder rutscht unbemerkt über die Umsatzgrenze und schuldet dem Finanzamt rückwirkend USt. Diese Fehler kosten bares Geld. Triff die Entscheidung Schritt für Schritt mit GründerX, mit klarer Anmeldung und einer Roadmap, die zu deinem Geschäft passt.",
+    "seoTitle": "Kleinunternehmerregelung 2026: Grenzen & Rechnung",
+    "seoDescription": "Kleinunternehmerregelung nach § 19 UStG: 25.000 € Vorjahr, 100.000 € laufendes Jahr, Rechnungen nach § 34a UStDV, Vorsteuer-Falle und Wechsel.",
+    "lead": "Dieser Guide führt dich durch die Kleinunternehmerregelung in der Fassung seit 2025: ob sie für dich passt, wie du sie im Fragebogen wählst, was auf deine Rechnungen gehört und was passiert, wenn du die Grenzen überschreitest.",
+    "urgency": "Seit 2025 gelten neue Regeln: Wer im laufenden Jahr 100.000 € oder im Gründungsjahr 25.000 € überschreitet, ist ab genau diesem Umsatz regelbesteuert, nicht erst im Folgejahr. Wer auf die Regelung verzichtet, ist fünf Jahre gebunden. Und wer zu Beginn viel einkauft, verschenkt ohne Regelbesteuerung die Vorsteuer. Der Guide hilft dir, die Entscheidung mit Zahlen zu treffen.",
     "outcomes": [
-      "Korrekt im Fragebogen zur steuerlichen Erfassung gewählte §19-Option",
-      "Verständnis, wann sich die Regelung lohnt, und wann nicht",
-      "Rechnungs-Vorlage mit dem korrekten §19-UStG-Hinweis",
-      "Überblick über die aktuellen Umsatzgrenzen und Folgen beim Überschreiten",
-      "Klare Roadmap für den Wechsel zur Regelbesteuerung"
+      "Klare Entscheidung für oder gegen die Kleinunternehmerregelung",
+      "Richtige Auswahl im Fragebogen zur steuerlichen Erfassung",
+      "Rechnungsvorlage mit den Pflichtangaben nach § 34a UStDV",
+      "Überblick über die Grenzen und was beim Überschreiten passiert",
+      "Plan für den Wechsel zur Regelbesteuerung"
     ],
-    "disclaimer": "Dieser Guide ist strukturierte Orientierung, keine Steuerberatung, Umsatzgrenzen und Vorgaben des §19 UStG können sich ändern."
+    "disclaimer": "Dieser Guide ist strukturierte Orientierung, keine Steuerberatung. Grenzen und Vorgaben des § 19 UStG können sich ändern, Stand: Dezember 2026."
   },
   "marke-anmelden": {
-    "seoTitle": "Marke anmelden 2026, DPMA, EUIPO & Kosten",
-    "seoDescription": "Marke anmelden bei DPMA, EUIPO oder WIPO: Schritt für Schritt zu 10 Jahren Schutz für deine Brand ab 290 €. Inkl. Domain-Check & Watch-Setup.",
-    "lead": "Dieser Guide zeigt dir Schritt für Schritt, wie du deine Marke bei DPMA, EUIPO oder international über Madrid (WIPO) anmeldest, inklusive Marken-Typ-Wahl, Domain-Check, Klassen-Auswahl und Watch-Setup. Für Brands, die ihren Namen sauber aufgesetzt schützen wollen.",
-    "urgency": "Ein Markenname ohne Schutz ist offen für jeden, und im E-Commerce wird genau das ausgenutzt. Meldet ein anderer deine Brand zuerst an, kannst du Abmahnungen kassieren oder musst deinen eigenen Namen aufgeben, nachdem du Tausende in Marketing gesteckt hast. Falsch gewählte Nizza-Klassen lassen den Schutz ins Leere laufen. Sichere deine Marke Schritt für Schritt mit GründerX, sauber recherchiert, richtig klassifiziert und mit Watch-Strategie für die nächsten 10 Jahre.",
+    "seoTitle": "Marke anmelden 2026: DPMA, EUIPO & Kosten",
+    "seoDescription": "Marke anmelden beim DPMA ab 290 € (bis 3 Klassen), als EU-Marke oder international über Madrid. Recherche, Klassen, Widerspruch, Verlängerung.",
+    "lead": "Dieser Guide zeigt dir Schritt für Schritt, wie du deine Marke anmeldest: Recherche nach ähnlichen Marken, Markenform, Waren- und Dienstleistungsklassen, Anmeldung beim DPMA oder EUIPO, Umgang mit Beanstandung und Widerspruch und der Ausbau über das Madrid-System.",
+    "urgency": "Das Markenamt prüft bei der Anmeldung nicht, ob es schon ähnliche ältere Marken gibt. Das musst du selbst tun, sonst droht nach der Eintragung ein Widerspruch oder eine Abmahnung. Und eine Marke, die du fünf Jahre lang nicht benutzt, kann jeder für 100 € angreifen. Der Guide zeigt dir, wie du recherchierst, die richtigen Klassen wählst und die Marke danach behältst.",
     "outcomes": [
-      "Eingetragene Marke bei DPMA (290 €), EUIPO (850 €) oder Madrid (ab 653 CHF)",
-      "10 Jahre Markenschutz, sauber in den richtigen Nizza-Klassen abgesichert",
-      "Durchgeführte Ähnlichkeits- und Verfügbarkeits-Recherche inkl. Domain-Check",
-      "Anmeldefähig vorbereitete Wort- oder Wort-Bild-Marke mit Logo-Datei",
-      "Eingerichteter Marken-Watch und Strategie zur rechtserhaltenden Benutzung"
+      "Recherche nach ähnlichen Marken und freien Domains",
+      "Passende Markenform und konkret formulierte Klassen",
+      "Eingereichte Anmeldung beim DPMA (290 €) oder EUIPO",
+      "Plan für Beanstandung, Widerspruch und Auslandsschutz",
+      "Überwachung und Benutzungsnachweise für die nächsten zehn Jahre"
     ],
-    "disclaimer": "Dieser Guide bietet strukturierte Orientierung und ersetzt keine markenrechtliche Beratung, Ähnlichkeits-Beurteilungen und Amtsanforderungen können im Einzelfall abweichen."
+    "disclaimer": "Dieser Guide bietet strukturierte Orientierung und ersetzt keine markenrechtliche Beratung. Ähnlichkeitsfragen und Amtsanforderungen können im Einzelfall abweichen, Gebührenstand Dezember 2026."
   },
   "shopify-launch": {
     "seoTitle": "Shopify-Store erstellen 2026, Anleitung & Kosten",
@@ -577,32 +577,32 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Ob dein Angebot unter das FernUSG fällt, ist eine Einzelfallfrage. Stand 12/2026."
   },
   "freiberufler-anmelden": {
-    "seoTitle": "Freiberufler anmelden: Ohne Gewerbeschein starten",
-    "seoDescription": "Als Freiberufler anmelden ohne Gewerbeschein, nur Finanzamt nötig. Steuernummer, KSK- & Haftpflicht-Check und erste Rechnung in 1-3 Wochen.",
-    "lead": "Dieser Guide zeigt dir, wie du dich als Freiberufler oder Freelancer korrekt beim Finanzamt anmeldest, ohne Gewerbeschein. Für Selbstständige in Katalogberufen wie Designer, Texter, Entwickler, Berater und kreative Köpfe.",
-    "urgency": "Wer sich fälschlich als Gewerbe statt freiberuflich anmeldet, zahlt unnötig Gewerbesteuer und IHK-Beiträge, Geld, das du nie zurückbekommst. Auch die Abgrenzung zur KSK und eine fehlende Haftpflicht werden oft zu spät bedacht. Klärst du das vor dem Start, sparst du dir Nachzahlungen und Ärger mit dem Finanzamt. GründerX führt dich Schritt für Schritt durch Anmeldung, Status-Check und deine erste saubere Rechnung.",
+    "seoTitle": "Freiberufler anmelden: ohne Gewerbeschein starten",
+    "seoDescription": "Als Freiberufler anmelden: § 18 EStG prüfen, Fragebogen beim Finanzamt, Kleinunternehmer-Check, KSK, Haftpflicht und Rechnung mit allen Pflichtangaben.",
+    "lead": "Dieser Guide zeigt dir, wie du dich als Freiberufler beim Finanzamt anmeldest, ohne Gewerbeschein. Für Tätigkeiten aus § 18 EStG: wissenschaftlich, künstlerisch, schriftstellerisch, unterrichtend und Katalogberufe wie Ingenieure, Journalisten oder Übersetzer.",
+    "urgency": "Ob du freiberuflich oder gewerblich arbeitest, entscheidet nicht die Berufsbezeichnung, sondern die konkrete Tätigkeit. Stuft das Finanzamt dich später als Gewerbe ein, kommen Gewerbesteuer und IHK-Beitrag rückwirkend. Wer künstlerisch oder publizistisch arbeitet, sollte außerdem die Künstlersozialkasse prüfen. Der Guide geht diese Fragen der Reihe nach mit dir durch.",
     "outcomes": [
-      "Steuernummer als Freiberufler beim Finanzamt beantragt",
-      "Geklärt, ob du wirklich freiberuflich oder doch gewerblich bist",
-      "KSK-Pflicht und mögliche Mitgliedschaft geprüft",
-      "Sinnvolle Berufshaftpflicht für deine Tätigkeit eingeordnet",
-      "Erste saubere Rechnung mit allen Pflichtangaben erstellt"
+      "Geprüft, ob deine Tätigkeit unter § 18 EStG fällt",
+      "Abgegebener Fragebogen zur steuerlichen Erfassung",
+      "Entscheidung zur Kleinunternehmerregelung",
+      "KSK-Pflicht und Haftpflicht geklärt",
+      "Rechnung mit allen Pflichtangaben"
     ],
-    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuer- oder Rechtsberatung; die Einstufung als freiberuflich entscheidet im Zweifel das Finanzamt und kann sich je nach Tätigkeit unterscheiden."
+    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuer- oder Rechtsberatung. Ob du freiberuflich tätig bist, entscheidet im Zweifel das Finanzamt anhand deiner Tätigkeit."
   },
   "gbr-gruenden": {
-    "seoTitle": "GbR gründen: Schritt für Schritt mit Mitgründer",
-    "seoDescription": "GbR mit Mitgründer gründen ohne Notar: Vertrag, Steuernummer, Geschäftskonto & GmbH-Roadmap. Schnellste Rechtsform für 2+ Personen, in 1-2 Wochen.",
-    "lead": "Dieser Guide bringt dich und deinen Mitgründer mit der GbR schnell an den Start, Gesellschaftsvertrag, Steuernummer, Geschäftskonto und eine Roadmap zur späteren GmbH-Umwandlung. Für Teams ab zwei Personen, die ohne Notar loslegen wollen.",
-    "urgency": "Die GbR ist schnell gegründet, aber ihr haftet beide unbeschränkt mit eurem Privatvermögen, ohne sauberen Vertrag wird jeder Streit über Gewinne oder Ausstieg zur Falle. Genau hier scheitern viele Gründerteams. Ein klarer Gesellschaftsvertrag von Anfang an schützt euch vor teuren Konflikten und legt den Pfad zur GmbH schon fest. GründerX führt euch Schritt für Schritt durch Vertrag, Anmeldung und Konto.",
+    "seoTitle": "GbR gründen: Vertrag, Steuern & eGbR-Eintrag",
+    "seoDescription": "GbR mit Mitgründer gründen: Gesellschaftsvertrag ohne Notar, Gewerbe, Steuernummer, Konto, optional eGbR im Gesellschaftsregister und Weg zur GmbH.",
+    "lead": "Dieser Guide bringt dich und deine Mitgründer mit der GbR an den Start: Gesellschaftsvertrag, Gewerbeanmeldung, Steuernummer, Konto und, wo nötig, die Eintragung als eGbR. Dazu der Plan, wie ihr später in eine GmbH wechselt.",
+    "urgency": "In der GbR haftet jeder Gesellschafter persönlich für alle Schulden der Gesellschaft, auch für die, die der andere gemacht hat. Ohne schriftlichen Vertrag gelten bei Streit die gesetzlichen Regeln, die selten zu eurer Verteilung von Geld und Arbeit passen. Der Guide zeigt euch, was in den Vertrag gehört und wann sich der Wechsel in eine GmbH lohnt.",
     "outcomes": [
-      "GbR-Gesellschaftsvertrag mit klaren Regeln zu Gewinn, Stimmen und Ausstieg",
-      "Gewerbe angemeldet und Steuernummer für die GbR beantragt",
-      "Geschäftskonto auf die GbR eröffnet",
-      "Haftungsrisiken verstanden und bewusst akzeptiert",
-      "Roadmap für die spätere Umwandlung in eine GmbH skizziert"
+      "Gesellschaftsvertrag mit Regeln zu Beteiligung, Geschäftsführung und Ausstieg",
+      "Gewerbeanmeldung und Steuernummer der GbR",
+      "Geschäftskonto auf den Namen der GbR",
+      "Entscheidung, ob ihr euch als eGbR eintragen lasst",
+      "Plan für Einbringung oder Formwechsel in eine GmbH"
     ],
-    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung; gerade beim Gesellschaftsvertrag und der Haftung lohnt sich im Zweifel anwaltliche Prüfung."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Beim Gesellschaftsvertrag und bei der Haftung lohnt sich im Zweifel anwaltliche Prüfung."
   },
   "restaurant-eroeffnen": {
     "seoTitle": "Restaurant eröffnen: Erlaubnis, Hygiene, Kasse",
@@ -647,32 +647,32 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuer- oder Rechtsberatung; die erweiterte Kürzung ist fehleranfällig und die Voraussetzungen können sich durch Rechtsprechung ändern."
   },
   "ag-gruenden": {
-    "seoTitle": "AG gründen: Aktiengesellschaft für VC & ESOP",
-    "seoDescription": "AG gründen Schritt für Schritt: Aufsichtsrat, Vorstand, Aktienregister & Gründungsprüfung. Für Startups mit VC-Plänen oder Aktien-Programmen.",
-    "lead": "Dieser Guide führt dich durch die Gründung einer Aktiengesellschaft, mit Aufsichtsrat, Vorstand, Aktienregister und Gründungsprüfung. Für ambitionierte Startups mit VC-Plänen, IPO-Ambitionen oder Mitarbeiter-Aktien-Programmen.",
-    "urgency": "Die AG bietet maximale Flexibilität für VC-Runden und Aktienprogramme, ist aber formaler und teurer als jede GmbH, Fehler bei Satzung, Gründungsprüfung oder Aufsichtsrat verzögern die Eintragung um Monate. Wer das unterschätzt, verbrennt Anwalts- und Notarkosten und verpasst Investoren-Timing. Sauber geplant gehst du runden-ready an den Markt. GründerX führt dich Schritt für Schritt durch Gründung, Organe und Aktienregister.",
+    "seoTitle": "AG gründen: Ablauf, Kosten & Gründungsprüfung",
+    "seoDescription": "Aktiengesellschaft gründen: 50.000 € Grundkapital, Satzung, Aufsichtsrat, Gründungsprüfung, 600 € Handelsregister und Aktienregister Schritt für Schritt.",
+    "lead": "Dieser Guide führt dich durch die Gründung einer Aktiengesellschaft: Satzung, Aufsichtsrat und Vorstand, Gründungsbericht und Gründungsprüfung, Einzahlung, Handelsregister und Aktienregister. Für Gründer, die die AG bewusst der GmbH vorziehen.",
+    "urgency": "Die AG-Gründung hat mehr Pflichtschritte als die GmbH: mindestens drei Aufsichtsräte, ein Gründungsbericht und fast immer eine externe Gründungsprüfung, weil der Gründer meist selbst im Vorstand sitzt. Wer das nicht einplant, wartet länger auf die Eintragung. Der Guide zeigt dir jeden Schritt mit den gesetzlichen Grundlagen und den Kosten.",
     "outcomes": [
-      "AG mit klarer abgegrenzt Satzung notariell gegründet",
-      "Vorstand und Aufsichtsrat korrekt bestellt",
-      "Gründungsprüfung durchlaufen und Eintragung im Handelsregister erreicht",
-      "Aktienregister und Kapitalstruktur sauber aufgesetzt",
-      "Struktur vorbereitet für VC-Runde, ESOP oder späteren IPO"
+      "Begründete Entscheidung zwischen AG und GmbH",
+      "Notariell festgestellte Satzung mit bestelltem Aufsichtsrat",
+      "Durchgeführte Gründungsprüfung und eingetragene AG",
+      "Eingezahltes Grundkapital mit Bankbestätigung",
+      "Aktienregister und Plan für die erste Hauptversammlung"
     ],
-    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung; die AG-Gründung ist komplex und sollte von Notar und Fachanwalt begleitet werden."
+    "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Die AG-Gründung sollte von Notar und Fachanwalt begleitet werden."
   },
   "verein-gug": {
     "seoTitle": "Verein (e.V.) oder gUG gründen: Gemeinnützigkeit",
-    "seoDescription": "e.V. oder gemeinnützige UG gründen: Satzung, Anerkennung der Gemeinnützigkeit & Spendenquittungen. Für Social Impact & NGOs, in 6-12 Wochen.",
-    "lead": "Dieser Guide zeigt dir, wie du einen e.V. oder eine gemeinnützige UG gründest und die Anerkennung der Gemeinnützigkeit beim Finanzamt erhältst, inklusive Berechtigung für Spendenquittungen. Für Social-Impact-Projekte, NGOs und Sportclubs.",
-    "urgency": "Ohne wasserdichte Satzung verweigert das Finanzamt die Gemeinnützigkeit, dann darfst du keine Spendenquittungen ausstellen und verlierst Förderungen und Steuervorteile. Genau an der Satzungsformulierung scheitern viele Initiativen. Wer die Mustervorgaben von Anfang an einhält, bekommt die Anerkennung sauber durch. GründerX führt dich Schritt für Schritt durch Satzung, Eintragung und Gemeinnützigkeits-Antrag.",
+    "seoDescription": "e.V. oder gemeinnützige UG gründen: Satzung nach Mustersatzung, Eintragung (e.V. 75 €), Feststellung nach § 60a AO und Zuwendungsbestätigungen.",
+    "lead": "Dieser Guide zeigt dir, wie du einen e.V. oder eine gemeinnützige UG gründest und die Gemeinnützigkeit beim Finanzamt bekommst: Satzung, Gründungsversammlung oder Notar, Registereintragung, Feststellung nach § 60a AO und Zuwendungsbestätigungen.",
+    "urgency": "Ob ihr gemeinnützig seid, entscheidet das Finanzamt zuerst an der Satzung. Fehlen die Festlegungen der Mustersatzung aus der Abgabenordnung, gibt es keine Feststellung, und ohne Feststellung dürft ihr keine Zuwendungsbestätigungen ausstellen. Der Guide zeigt euch, was in die Satzung gehört, was die Eintragung kostet und wie ihr Spenden korrekt bestätigt.",
     "outcomes": [
-      "Rechtsform e.V. vs. gUG bewusst für dein Vorhaben gewählt",
-      "Mustersatzung mit gemeinnützigem Zweck erstellt",
-      "Eintragung ins Vereins- bzw. Handelsregister erledigt",
-      "Anerkennung der Gemeinnützigkeit beim Finanzamt beantragt",
-      "Berechtigung zum Ausstellen von Spendenquittungen erhalten"
+      "Bewusste Wahl zwischen e.V. und gUG",
+      "Satzung mit allen Festlegungen der Mustersatzung",
+      "Eintragung im Vereins- oder Handelsregister",
+      "Feststellung der Satzungsmäßigkeit nach § 60a AO",
+      "Zuwendungsbestätigungen nach amtlichem Muster"
     ],
-    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Rechts- oder Steuerberatung; über die Gemeinnützigkeit entscheidet das Finanzamt anhand deiner Satzung und tatsächlichen Tätigkeit."
+    "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Rechts- oder Steuerberatung. Über die Gemeinnützigkeit entscheidet das Finanzamt anhand eurer Satzung und tatsächlichen Arbeit."
   },
   "unternehmenskauf": {
     "seoTitle": "Unternehmen kaufen: Asset vs. Share Deal & DD",

@@ -6,14 +6,14 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "gmbh-gruendung": {
     "name": {
       "checklist": [
-        "Name + Rechtsform-Zusatz \"GmbH\" muss enthalten sein (§4 GmbHG)",
-        "Geographische Bezeichnungen (Deutsche / Bayerische / Berliner) nur mit IHK-Vorabprüfung",
-        "Keine irreführenden Begriffe (z.B. \"Bank\", \"Versicherung\" → Sonder-Erlaubnis)",
-        "Im Handelsregister vor Ort suchen: gleicher Name desselben Amtsgerichtsbezirks blockiert",
-        "DPMA-Suche: identische + ähnliche Marke in deinen Klassen",
-        "EUIPO eSearch: EU-Marke prüfen",
-        "Domain-Verfügbarkeit (.de, .com, ggf. .shop / .io) prüfen",
-        "Social-Handles parallel sichern (IG, TikTok, X, LinkedIn)"
+        "Rechtsformzusatz \"GmbH\" oder \"Gesellschaft mit beschränkter Haftung\" im Namen (§ 4 GmbHG)",
+        "Name muss sich von allen Firmen am selben Ort bzw. in derselben Gemeinde deutlich unterscheiden (§ 30 HGB): Handelsregister-Suche nach deinem Sitz",
+        "Keine irreführenden Angaben: Begriffe wie \"Bank\", \"Versicherung\", \"Steuerberatung\" oder Orts- und Größenangaben (\"Deutsche ...\", \"Europa ...\") nur, wenn sie stimmen und erlaubt sind",
+        "Namen vor dem Notartermin der IHK zur Prüfung schicken, die meisten IHKs machen das ohne Gebühr",
+        "DPMA-Register: gleiche und ähnlich klingende Marken in deinen Waren- und Dienstleistungsklassen",
+        "EUIPO eSearch bzw. TMview: EU-Marken und Marken anderer Ämter",
+        "Domain-Verfügbarkeit (.de, .com, ggf. weitere Endungen) prüfen",
+        "Social-Handles parallel sichern (Instagram, TikTok, X, LinkedIn)"
       ],
       "fields": [
         {
@@ -23,7 +23,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Handelsregister-Suche",
+          "label": "Handelsregister-Suche (kostenlos)",
           "url": "https://www.handelsregister.de/rp_web/welcome.xhtml"
         },
         {
@@ -31,36 +31,42 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://register.dpma.de/DPMAregister/marke/einsteiger"
         },
         {
-          "label": "EUIPO eSearch (EU-Marke)",
+          "label": "EUIPO eSearch (EU-Marken)",
           "url": "https://euipo.europa.eu/eSearch"
         },
         {
-          "label": "Domain-Check denic (.de)",
+          "label": "TMview (DPMA, EUIPO und weitere Ämter in einer Suche)",
+          "url": "https://www.tmdn.org/tmview"
+        },
+        {
+          "label": "Domain-Check DENIC (.de)",
           "url": "https://www.denic.de/webwhois/"
         },
         {
-          "label": "IHK-Vorabprüfung Firmennamen",
-          "url": "https://www.ihk.de/themenfelder/recht-steuern/handels-gesellschaftsrecht/firmenrecht-firmenbezeichnung-1147110"
+          "label": "IHK-Finder (Firmennamen vorab prüfen lassen)",
+          "url": "https://www.ihk.de/ihk-finder"
         }
       ],
       "extendedNotes": [
-        "IHK-Vorabprüfung ist KOSTENFREI und in 1-3 Werktagen zurück. Mach das BEVOR du den Notartermin buchst.",
-        "Marken-Recherche-Tipp: such nach phonetischen Ähnlichkeiten (z.B. \"Krea\" findet auch \"Kreya\", \"Crea\"), nicht nur exakter Match."
+        "Die Handelsregister-Suche ist seit 1. August 2022 kostenlos, auch der Abruf von Auszügen und Gesellschaftsverträgen.",
+        "Der Registerrichter prüft nur das Firmenrecht (Unterscheidbarkeit am Ort, keine Irreführung). Markenrechte prüft er nicht. Ein im Register eingetragener Name schützt dich deshalb nicht vor einer Abmahnung aus einer älteren Marke.",
+        "Such nach Klang und Schreibweise, nicht nur nach dem exakten Wort: \"Krea\" kollidiert auch mit \"Kreya\" oder \"Crea\".",
+        "Wenn der Name als Marke wichtig ist: Marke vor oder direkt nach der Gründung anmelden (siehe Guide \"Marke anmelden\"). Der Notartermin wartet darauf nicht."
       ]
     },
     "satzung": {
       "checklist": [
-        "Firmenname final (mit \"GmbH\"-Zusatz)",
-        "Sitz der Gesellschaft (Stadt, nicht ganze Adresse)",
-        "Geschäftsanschrift (Straße, PLZ, Ort), muss tatsächliche Adresse sein, kein Postfach",
-        "Geschäftsgegenstand (möglichst weit gefasst, aber nicht \"beliebige Tätigkeit\")",
-        "Stammkapital (mind. 25.000 €, davon 12.500 € sofort einzuzahlen)",
-        "Gesellschafter mit voller Namen, Geburtsdatum, Anschrift, Steuer-ID",
-        "Gesellschafter-Anteile in EUR (jeder Anteil min. 1 €, müssen sich zu Stammkapital aufaddieren)",
-        "Geschäftsführer benennen (Gesellschafter selbst oder externer GF)",
-        "Vertretungsregelung (Einzel-Vertretung ja/nein)",
-        "Geschäftsjahr (Standard: Kalenderjahr)",
-        "Bei Sacheinlage: Sacheinlage-Vereinbarung + Werthaltigkeitsnachweis"
+        "Musterprotokoll oder eigener Gesellschaftsvertrag? Musterprotokoll geht nur mit höchstens 3 Gesellschaftern und 1 Geschäftsführer, ohne abweichende Regeln (§ 2 Abs. 1a GmbHG)",
+        "Firmenname final (mit \"GmbH\")",
+        "Sitz der Gesellschaft (Gemeinde)",
+        "Inländische Geschäftsanschrift (Straße, PLZ, Ort), kein Postfach",
+        "Unternehmensgegenstand: konkret genug, dass man erkennt, was die GmbH tut, aber nicht auf ein einzelnes Produkt verengt",
+        "Stammkapital mind. 25.000 €, Aufteilung in Geschäftsanteile (jeder Anteil volle Euro, mind. 1 €)",
+        "Gesellschafter mit vollem Namen, Geburtsdatum, Wohnort",
+        "Geschäftsführer benennen (Gesellschafter oder Fremd-GF) und Vertretung regeln (allein oder gemeinsam, Befreiung von § 181 BGB ja/nein)",
+        "Geschäftsjahr (meist Kalenderjahr)",
+        "Bei mehreren Gesellschaftern: Ausscheiden, Vorkaufsrecht, Zustimmung zur Anteilsübertragung (Vinkulierung), Abfindung, Tod eines Gesellschafters",
+        "Bei Sacheinlage: Sacheinlagevereinbarung, Sachgründungsbericht und Wertnachweis"
       ],
       "fields": [
         {
@@ -82,24 +88,62 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "label": "Geschäftsanschrift"
         }
       ],
-      "warning": "Wenn der Geschäftsgegenstand zu eng ist (z.B. \"Vertrieb von Sneakern Marke X\"), brauchst du bei jeder Erweiterung eine Satzungsänderung mit Notar (~600 €). Lieber breit fassen."
+      "externalLinks": [
+        {
+          "label": "Musterprotokoll (Anlage 1 GmbHG)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/anlage_1.html"
+        },
+        {
+          "label": "Notarsuche der Bundesnotarkammer",
+          "url": "https://www.notar.de/notarsuche"
+        },
+        {
+          "label": "Gründungsservice firma.de (Anbieterprofil)",
+          "url": "/anbieter/firma-de"
+        },
+        {
+          "label": "Gründungsservice beglaubigt.de (Anbieterprofil)",
+          "url": "/anbieter/beglaubigt-de"
+        }
+      ],
+      "warning": "Ist der Unternehmensgegenstand zu eng (\"Verkauf von Sneakern der Marke X\"), brauchst du für jede Erweiterung eine Satzungsänderung mit Notar und Registereintrag. Formulier ihn so, dass deine nächsten zwei, drei Geschäftsideen noch hineinpassen.",
+      "extendedNotes": [
+        "Selbst machen: Du schickst dem Notar die Eckdaten, er entwirft den Gesellschaftsvertrag. Der Entwurf ist in seiner Gebühr enthalten. Für eine Solo-GmbH reicht oft das Musterprotokoll.",
+        "Abgeben: Gründungsservices wie firma.de oder beglaubigt.de sammeln deine Daten und organisieren den Notar. Ihr Honorar kommt zu den Notar- und Registerkosten dazu. firma.de verkauft das seit 2026 als Monatspaket mit Buchhaltung (ab 99 € netto im Monat, im Dezember 2026 nur über eine Warteliste buchbar, Stand 12/2026).",
+        "Anwalt dazunehmen lohnt sich, wenn mehrere Gründer Vesting, Leaver-Klauseln (wer bei Ausscheiden was zurückgeben muss) oder Investoren-Rechte regeln wollen. Das steht oft in einer separaten Gesellschaftervereinbarung, die nicht ins Handelsregister geht.",
+        "Notarkosten richten sich nach dem GNotKG: Beim eigenen Gesellschaftsvertrag ist der Geschäftswert mindestens 30.000 € (§ 107 Abs. 1 GNotKG), beim Musterprotokoll gilt dieser Mindestwert nicht. Lass dir vorab eine Kostenberechnung geben, alle Notare rechnen nach derselben Tabelle."
+      ]
     },
     "notar-vorbereitung": {
       "checklist": [
-        "Personalausweis (Original, gültig) ODER gültiger Reisepass, jeder Gesellschafter persönlich!",
-        "Steuer-ID jeder Person (11-stellig, vom BZSt), für das Transparenzregister",
-        "Bei ausländischen Gesellschaftern: Reisepass + ggf. Apostille / Übersetzung",
-        "Vollmacht (notariell beglaubigt!) falls einer der Gesellschafter sich vertreten lässt",
-        "Bei Sacheinlage: Sacheinlage-Vereinbarung + Werthaltigkeitsbescheinigung",
-        "Eheliche Güterstand-Erklärung NUR falls Gesellschafter \"Vermögen im Ganzen\" einbringt (§1365 BGB), bei normaler Beteiligung NICHT nötig",
-        "Geschäftsanschrift schriftlich vorbereitet (Straße, PLZ, Ort)",
-        "Geld für Notarkosten (i.d.R. Lastschrift / Überweisung im Nachgang, kein Bargeld)"
+        "Gültiger Personalausweis oder Reisepass jedes Gesellschafters und Geschäftsführers",
+        "Steuer-ID jeder Person: der Notar fragt sie ab, weil er die Gründung dem Finanzamt meldet",
+        "Ausländische Gesellschafter: Reisepass, ggf. Meldebescheinigung, Dolmetscher, wenn jemand nicht ausreichend Deutsch versteht",
+        "Vertretung: nur mit notariell beglaubigter oder notariell errichteter Vollmacht (§ 2 Abs. 2 GmbHG), die Vollmacht kann auch per Video beim Notar errichtet werden",
+        "Gesellschafter ist eine Firma: aktueller Registerauszug, Vertretungsnachweis, ggf. Gesellschafterliste",
+        "Bei Sacheinlage: Vereinbarung, Sachgründungsbericht, Wertnachweis (z. B. Gutachten, Rechnungen)",
+        "Geschäftsanschrift, Unternehmensgegenstand, Anteilsaufteilung schriftlich vorbereitet",
+        "Ehegatten: Zustimmung nach § 1365 BGB nur, wenn jemand im Wesentlichen sein ganzes Vermögen einbringt, im Normalfall nicht nötig"
       ],
-      "warning": "Persönliches Erscheinen aller Gesellschafter ist Pflicht, eine Vollmacht funktioniert nur, wenn sie selbst notariell beglaubigt wurde (was ggf. einen Vor-Termin erfordert). Plane das ein, wenn ein Mitgesellschafter im Ausland sitzt.",
+      "externalLinks": [
+        {
+          "label": "Notarsuche der Bundesnotarkammer",
+          "url": "https://www.notar.de/notarsuche"
+        },
+        {
+          "label": "Online-Gründung per Video (Bundesnotarkammer)",
+          "url": "https://online-verfahren.notar.de/"
+        },
+        {
+          "label": "Online-Beglaubigung von Vollmachten: notarity (Anbieterprofil)",
+          "url": "/anbieter/notarity"
+        }
+      ],
+      "warning": "Wer nicht kommt, muss sich mit notarieller Vollmacht vertreten lassen. Eine einfache schriftliche Vollmacht reicht nicht. Sitzt ein Mitgründer im Ausland, plan dafür extra Zeit ein oder gründet gleich per Video.",
       "extendedNotes": [
-        "Notarkosten (Bargründung 25k Stammkapital, 1 Gesellschafter, 1 GF): typisch 800-1.200 € inkl. HR-Anmeldung. Mehrere Gesellschafter / Sacheinlage: 1.500-2.500 €.",
-        "Falls einer der Gesellschafter eine juristische Person ist: HR-Auszug + aktueller Gesellschaftsvertrag + Vertretungsbescheinigung dieser Gesellschaft mitbringen.",
-        "Manche Notare wollen zusätzlich eine Meldebescheinigung, meist reicht aber der Personalausweis. Vorab beim Notar kurz nachfragen."
+        "Seit 1. August 2022 geht die Bargründung auch online: Alle Beteiligten melden sich per Video im System der Bundesnotarkammer an, die Identität wird mit dem Online-Ausweis geprüft, unterschrieben wird mit qualifizierter elektronischer Signatur (§ 2 Abs. 3 GmbHG). Du brauchst Personalausweis mit Online-Funktion, die NotarApp und ein Smartphone mit NFC.",
+        "Bei einer per Video beurkundeten Gründung soll das Registergericht in der Regel binnen 10 Werktagen nach vollständiger Anmeldung eintragen, mit Musterprotokoll und nur natürlichen Personen binnen 5 Werktagen (§ 25 Abs. 3 HRV).",
+        "Manche Notare wollen zusätzlich eine Meldebescheinigung. Frag beim Vorgespräch kurz nach, welche Unterlagen er von dir braucht."
       ]
     },
     "notar": {
@@ -119,147 +163,177 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "type": "number"
         }
       ],
-      "extendedNotes": [
-        "Nach Beurkundung gilt deine Gesellschaft als \"GmbH i.G.\" (in Gründung). Du darfst Geschäfte machen, aber jede Vereinbarung haftet bis HR-Eintrag noch persönlich (Handelnden-Haftung §11 GmbHG).",
-        "Nimm im Termin sofort die Bank-Eröffnungsunterlagen mit (Notar-Bescheinigung, Beurkundung als PDF), viele Banken brauchen das."
+      "externalLinks": [
+        {
+          "label": "Notarsuche der Bundesnotarkammer",
+          "url": "https://www.notar.de/notarsuche"
+        },
+        {
+          "label": "Online-Gründung per Video (Bundesnotarkammer)",
+          "url": "https://online-verfahren.notar.de/"
+        },
+        {
+          "label": "Musterprotokoll (Anlage 1 GmbHG)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/anlage_1.html"
+        }
       ],
-      "description": "Der Notar liest den Gesellschaftsvertrag vor (Pflicht, ca. 30-60 Min), du unterschreibst. Direkt anschließend reicht der Notar via beA-Postfach die Anmeldung beim Amtsgericht ein."
+      "extendedNotes": [
+        "Richtwerte Notar (brutto, inkl. Anmeldung zum Handelsregister und Gesellschafterliste): Musterprotokoll mit 25.000 € Stammkapital rund 256 € bei einem Gründer, rund 393 € bei zwei oder drei Gründern. Mit eigenem Gesellschaftsvertrag liegst du wegen des Mindest-Geschäftswerts von 30.000 € und weiterer Entwürfe (Geschäftsführerbestellung, Gesellschafterliste) eher bei 600 bis 1.000 €. Sacheinlagen und Sonderregeln kosten mehr.",
+        "Ab der Beurkundung gibt es die \"GmbH in Gründung\" (GmbH i.G.). Als GmbH besteht sie erst mit der Eintragung (§ 11 Abs. 1 GmbHG). Wer vorher im Namen der Gesellschaft handelt, haftet persönlich (§ 11 Abs. 2 GmbHG). Größere Verträge also erst nach Eintragung oder mit Klausel \"vorbehaltlich der Eintragung\".",
+        "Lass dir im Termin eine beglaubigte Abschrift oder PDF der Urkunde geben. Die Bank will sie für die Kontoeröffnung sehen."
+      ],
+      "description": "Der Notar liest den Gesellschaftsvertrag vor, klärt Fragen und ihr unterschreibt. Das dauert je nach Vertrag 30 bis 90 Minuten, beim Musterprotokoll meist weniger. Statt im Büro geht die Bargründung auch per Video über das System der Bundesnotarkammer. Die Anmeldung zum Handelsregister unterschreibst du gleich mit, der Notar reicht sie aber erst ein, wenn die Einzahlung des Stammkapitals nachgewiesen ist."
     },
     "konto": {
       "checklist": [
-        "Notar-Beurkundung als PDF",
-        "Personalausweise / Pässe aller wirtschaftlich Berechtigten (≥ 25 % Anteil)",
-        "Steuer-ID aller wirtschaftlich Berechtigten",
-        "Geschäftsadresse + Mietvertrag / Coworking-Bestätigung (manche Banken)",
-        "Geschäftsmodell-Beschreibung + geschätzter Umsatz Jahr 1",
-        "Liste der wirtschaftlich Berechtigten (für GwG-Pflicht)",
-        "Bei mehreren GFs: Kopien aller Pässe + Vertretungsregelung"
+        "Urkunde (Gesellschaftsvertrag bzw. Musterprotokoll) als beglaubigte Abschrift oder PDF",
+        "Ausweis aller Geschäftsführer und aller wirtschaftlich Berechtigten (mehr als 25 % Anteile oder Stimmrechte)",
+        "Liste der wirtschaftlich Berechtigten, die Bank muss sie nach dem Geldwäschegesetz prüfen",
+        "Geschäftsanschrift, bei manchen Banken Miet- oder Coworking-Vertrag",
+        "Kurze Beschreibung des Geschäftsmodells und erwarteter Umsatz",
+        "Vorab fragen: Eröffnet die Bank Konten für eine GmbH in Gründung? Nicht jede Bank, vor allem nicht jede Online-Bank, macht das"
       ],
       "externalLinks": [
         {
           "label": "Anbieter-Vergleich Geschäftskonten",
-          "url": "/anbieter#banking-de"
+          "url": "/anbieter?cat=Banking%20DE"
+        },
+        {
+          "label": "Sparkasse (Anbieterprofil)",
+          "url": "/anbieter/sparkasse"
+        },
+        {
+          "label": "Volksbank / Raiffeisenbank (Anbieterprofil)",
+          "url": "/anbieter/volksbank"
+        },
+        {
+          "label": "Commerzbank Business (Anbieterprofil)",
+          "url": "/anbieter/commerzbank-business"
+        },
+        {
+          "label": "Qonto (Anbieterprofil)",
+          "url": "/anbieter/qonto"
+        },
+        {
+          "label": "Finom (Anbieterprofil)",
+          "url": "/anbieter/finom"
         }
       ],
       "extendedNotes": [
-        "Hausbanken (Sparkasse, Volksbank, Commerzbank) brauchen 2-4 Wochen für das Konto, bauen aber Kreditbeziehung auf. Neobanken (Finom, Qonto, Holvi) öffnen in 24-72h, sind aber für Bargründung & klassische Hausbankrolle weniger geeignet.",
-        "Achte darauf, dass die Bank explizit \"GmbH i.G.\"-Konten eröffnet, nicht alle Neobanken können das (Commerzbank Geschäftskonto, Postbank, Sparkassen ja; manche Neos nicht).",
-        "Du brauchst das KEIN reguläres Geschäftskonto, ein dezidiertes \"Treuhandkonto i.G.\" reicht zur Stammkapitaleinzahlung. Viele Banken bieten beides parallel."
+        "Filialbanken brauchen für die Eröffnung meist länger, du bekommst dafür einen Ansprechpartner für spätere Kredite. Online-Banken sind meist schneller und günstiger, aber prüf vor dem Antrag, ob sie Gesellschaften in Gründung annehmen und eine Einzahlungsbestätigung für den Notar ausstellen.",
+        "Auf das Konto kommt das Stammkapital. Ohne Einzahlungsbeleg reicht der Notar die Anmeldung nicht ein, deshalb ist das Konto oft der langsamste Schritt der ganzen Gründung.",
+        "Nach der Eintragung stellt die Bank das Konto auf die eingetragene GmbH um. Schick ihr dafür den Registerauszug."
       ],
-      "description": "Konto eröffnest du auf den Namen \"[Firma] i.G.\" (in Gründung). Sobald HR-Eintrag durch ist, wird das Konto auf den Endnamen umgestellt. Stammkapital wird hier eingezahlt."
+      "description": "Das Konto läuft zuerst auf \"[Firma] GmbH i.G.\" (in Gründung). Nach der Eintragung stellt die Bank es auf die eingetragene GmbH um. Hierhin zahlt ihr das Stammkapital ein."
     },
     "einzahlung": {
       "checklist": [
-        "Mind. 12.500 € auf das GmbH-i.G.-Konto überwiesen (≥ 50 % bei Bargründung)",
-        "Bei Sacheinlage: 100 % erbracht + Sachgründungsbericht beim Notar",
-        "Bestätigung der Bank über Eingang anfordern (formlos via Online-Banking-Postfach möglich, bei Hausbanken meist physischer Brief)",
-        "Bestätigung als PDF an Notar weitergeleitet",
-        "Notar reicht beglaubigte HR-Anmeldung beim zuständigen Amtsgericht ein (per beA)"
+        "Auf jeden Geschäftsanteil mind. ein Viertel einzahlen, insgesamt mind. 12.500 € (§ 7 Abs. 2 GmbHG)",
+        "Überweisung vom Konto des Gesellschafters, Verwendungszweck \"Stammeinlage [Name]\"",
+        "Sacheinlagen vor der Anmeldung vollständig an die GmbH übertragen (§ 7 Abs. 3 GmbHG)",
+        "Einzahlungsbestätigung der Bank anfordern (bei Online-Banken meist als PDF im Banking)",
+        "Bestätigung an den Notar schicken, erst dann reicht er die Anmeldung ein"
       ],
-      "warning": "Bis HR-Eintrag DARFST du das Stammkapital nicht ausgeben (außer für Gründungskosten gemäß Satzung). Sonst Strafe wegen verdeckter Einlagenrückgewähr (§30 GmbHG).",
+      "warning": "Das Geld muss endgültig der GmbH gehören. Fließt es gleich wieder an dich zurück, etwa als \"Darlehen\" an den Gesellschafter, gilt die Einlage nur unter engen Voraussetzungen als geleistet (§ 19 Abs. 5 GmbHG), du schuldest sie im Zweifel noch einmal. Für Ausgaben der Firma darfst du das Geld nutzen, Gründungskosten aber nur bis zu dem Betrag, den der Gesellschaftsvertrag festlegt.",
       "extendedNotes": [
-        "Die restlichen 12.500 € der GmbH (Differenz zwischen Mindesteinzahlung und Stammkapital) müssen lt. Gesetz noch nicht eingezahlt sein, in der Praxis fast immer trotzdem komplett einzahlen, um Rest-Forderung zu vermeiden."
+        "Den nicht eingezahlten Rest (bei 25.000 € Stammkapital bis zu 12.500 €) schuldest du der GmbH weiter. Im Insolvenzfall fordert ihn der Verwalter ein. Viele zahlen deshalb gleich alles ein.",
+        "Der Geschäftsführer versichert in der Anmeldung, dass das Geld eingezahlt ist und zu seiner freien Verfügung steht. Eine falsche Versicherung ist strafbar (§ 82 GmbHG)."
       ],
-      "description": "Nach Konto-Eröffnung mind. 12.500 € (50%) auf das GmbH-i.G.-Konto einzahlen. Bank bestätigt, diese Bestätigung braucht der Notar, BEVOR er die HR-Anmeldung abschickt."
+      "description": "Nach der Kontoeröffnung zahlt jeder Gesellschafter mindestens ein Viertel seines Anteils ein, insgesamt mindestens 12.500 €. Die Bank bestätigt den Eingang, diese Bestätigung braucht der Notar, bevor er die Anmeldung zum Handelsregister abschickt."
     },
     "hr": {
       "externalLinks": [
         {
-          "label": "Status prüfen (Handelsregister)",
+          "label": "Handelsregister-Suche (kostenlos)",
           "url": "https://www.handelsregister.de/rp_web/welcome.xhtml"
         },
         {
-          "label": "Bekanntmachungen suchen (Unternehmensregister)",
-          "url": "https://www.unternehmensregister.de"
+          "label": "Registergebühren (HRegGebV, Gebührenverzeichnis)",
+          "url": "https://www.gesetze-im-internet.de/hreggebv/anlage.html"
         }
       ],
       "extendedNotes": [
-        "Tipp: Du kannst beim zuständigen Amtsgericht (i.d.R. Handelsregister beim Amtsgericht der Stadt) anrufen und nach dem Stand fragen, hilft bei Verzögerungen.",
-        "Sobald HR-Eintrag durch ist, fällt der Zusatz \"i.G.\" weg. Bestelle dann gleich einen kostenpflichtigen HR-Auszug (~5 €) bei handelsregister.de, du brauchst ihn für Bank, Gewerbeamt, Marken-Anmeldung."
+        "Gerichtskosten: 225 € für die Eintragung einer GmbH oder UG (Nr. 2100 HRegGebV), 360 € mit Sacheinlage (Nr. 2101). Dazu kommt ein Drittel davon für die Bereitstellung zum Abruf (Nr. 6000), zusammen also 300 € bzw. 480 €. Die Rechnung schickt die Gerichtskasse, nicht der Notar.",
+        "Eine Bekanntmachungsgebühr gibt es nicht mehr. Seit 1. August 2022 gilt die Eintragung mit ihrer ersten Abrufbarkeit im Registerportal als bekannt gemacht (§ 10 HGB).",
+        "Registerauszüge kannst du seit 1. August 2022 kostenlos auf handelsregister.de abrufen. Für Bank, Gewerbeamt und Marken-Anmeldung reicht dieser Ausdruck meist.",
+        "Hängt die Eintragung, ruf beim Registergericht an oder frag den Notar. Häufige Gründe: Unternehmensgegenstand unklar, Firmenname zu nah an einer bestehenden Firma, Stellungnahme der IHK steht noch aus."
       ],
-      "description": "Notar reicht via beA ein, Amtsgericht prüft Form (Sitz, Name, Stammkapital, Vertretungsregel). Dauert 1-3 Wochen, bei kompletten Unterlagen typisch 5-10 Werktage. Eintragungsgebühr ~150 € + Bekanntmachungs-Gebühr ~5 € (von Notar weiterberechnet)."
+      "description": "Der Notar reicht die Anmeldung elektronisch ein, das Registergericht prüft und trägt ein. Bei einer Gründung per Video soll das in der Regel binnen 10 Werktagen passieren, mit Musterprotokoll und nur natürlichen Personen binnen 5 Werktagen (§ 25 Abs. 3 HRV). Bei Präsenzgründungen gibt es keine feste Frist, mit vollständigen Unterlagen sind 1 bis 3 Wochen üblich. Gerichtskosten: 300 € (225 € Eintragung plus 75 € Abrufgebühr)."
     },
     "gewerbe": {
       "checklist": [
-        "Aktueller HR-Auszug (Original oder beglaubigte Kopie, < 4 Wochen alt)",
-        "Personalausweis / Reisepass des Geschäftsführers",
-        "Geschäftsführer-Bestellungsbeschluss (kommt vom Notar)",
-        "Bei nicht-EU-Geschäftsführer: Aufenthaltstitel mit Erlaubnis zur selbstständigen/unselbständigen Erwerbstätigkeit",
-        "Bei reglementierten Tätigkeiten (Handwerk, Gastronomie, Finanzdienstleistung): zusätzliche Genehmigungen",
-        "20-60 € Gebühr (Bar / EC-Karte vor Ort, online Lastschrift)"
+        "Anmelden spätestens, wenn die GmbH ihre Tätigkeit beginnt (§ 14 GewO). Viele Gewerbeämter nehmen auch schon die GmbH i.G. an",
+        "Registerauszug (nach Eintragung) bzw. Gesellschaftsvertrag (vor Eintragung)",
+        "Ausweis des Geschäftsführers",
+        "Nicht-EU-Geschäftsführer: Aufenthaltstitel, der die Tätigkeit erlaubt",
+        "Erlaubnispflichtige Tätigkeit (z. B. Makler § 34c GewO, Versicherungsvermittler § 34d, Bewachung § 34a, Gaststätte, zulassungspflichtiges Handwerk): Erlaubnis bzw. Handwerksrolle vorher klären",
+        "Gebühr je nach Gemeinde, oft 20 bis 60 €"
       ],
       "externalLinks": [
         {
-          "label": "Gewerbeamt-Suche (BMWK)",
-          "url": "https://www.bmwk.de/Redaktion/DE/Artikel/Existenzgruendung/gewerbeanmeldung.html"
+          "label": "Gewerbe anmelden: Online-Antrag je Gemeinde (Verwaltungsportal des Bundes)",
+          "url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99050012104000"
         },
         {
           "label": "Online: Berlin",
           "url": "https://service.berlin.de/dienstleistung/305235/"
         },
         {
-          "label": "Online: Hamburg",
-          "url": "https://www.hamburg.de/gewerbeanmeldung/"
-        },
-        {
           "label": "Online: München",
-          "url": "https://stadt.muenchen.de/service/info/gewerbeamt/10261550/"
-        },
-        {
-          "label": "Online: Köln",
-          "url": "https://www.stadt-koeln.de/leben-in-koeln/wirtschaft/online-gewerbeanmeldung"
-        },
-        {
-          "label": "Online: Frankfurt",
-          "url": "https://frankfurt.de/service-und-rathaus/online-services/gewerbeamt"
+          "url": "https://stadt.muenchen.de/service/info/gewerbeanmeldung/1063423/"
         }
       ],
+      "warning": "Wer das Gewerbe nicht oder zu spät anmeldet, riskiert ein Bußgeld bis 1.000 € (§ 146 Abs. 2 Nr. 1, Abs. 3 GewO).",
       "extendedNotes": [
-        "Das Gewerbeamt informiert AUTOMATISCH: Finanzamt (für Steuernummer-Anschreiben), IHK, Berufsgenossenschaft. Du musst diese drei NICHT separat anmelden.",
-        "Trotzdem: Du musst aktiv den ELSTER-Fragebogen ausfüllen (siehe nächster Schritt) und ggf. proaktiv die USt-ID beim BZSt beantragen."
+        "Das Gewerbeamt leitet die Anmeldung unter anderem an Finanzamt und IHK weiter. Den Fragebogen zur steuerlichen Erfassung musst du trotzdem selbst abgeben.",
+        "Berufsgenossenschaft: Eine Gewerbeanmeldung binnen einer Woche nach Beginn gilt als Meldung an die Unfallversicherung (§ 192 Abs. 1 SGB VII). Welche BG zuständig ist, erfährst du danach per Post. Stellt die GmbH Leute ein, prüf trotzdem, ob die Anmeldung angekommen ist."
       ],
-      "description": "Nach HR-Eintrag innerhalb 1 Woche beim örtlichen Gewerbeamt der Stadt anmelden. 20-60 € Gebühr. Online-Portale gibt's in den meisten Großstädten."
+      "description": "Die GmbH meldet ihr Gewerbe bei der Gemeinde an, in der sie ihren Sitz hat, spätestens wenn sie loslegt (§ 14 GewO). Fast alle Großstädte haben dafür ein Online-Formular, die Gebühr legt die Gemeinde fest."
     },
     "fa": {
       "checklist": [
-        "ELSTER-Konto erstellen (Zertifikat dauert 2-4 Wochen per Post, JETZT machen!)",
-        "Fragebogen FsE für juristische Personen ausfüllen",
-        "Geschätzter Umsatz Jahr 1 + Jahr 2 (realistisch, Finanzamt richtet danach Voranmeldungs-Pflichten ein)",
-        "Geschätzter Gewinn Jahr 1 (für KSt-Vorauszahlungen)",
+        "ELSTER-Benutzerkonto für die GmbH anlegen, der Aktivierungsbrief kommt per Post, also früh starten",
+        "Fragebogen zur steuerlichen Erfassung \"Gründung einer Kapitalgesellschaft\" ausfüllen",
+        "Geschätzter Umsatz und Gewinn für das Gründungs- und das Folgejahr (danach richten sich die Vorauszahlungen)",
         "Bankverbindung der GmbH",
-        "Wahl: Ist-Versteuerung (USt erst bei Geldeingang, max 800k Vorjahresumsatz) vs. Soll-Versteuerung (USt sofort bei Rechnungstellung)",
-        "Wahl: Monatliche oder quartalsweise USt-Voranmeldung (ab 7.500 € USt-Schuld monatlich Pflicht)",
-        "USt-ID separat beim BZSt beantragen wenn EU-Geschäfte geplant",
-        "Kleinunternehmer-Wahl (§19 UStG) erwägen wenn Umsätze < 25k Vorjahr & < 100k laufend (Reform 2025, siehe Kleinunternehmer-Playbook)"
+        "Ist-Versteuerung beantragen (Umsatzsteuer erst bei Zahlungseingang), möglich bis 800.000 € Vorjahresumsatz (§ 20 UStG)",
+        "USt-IdNr. direkt im Fragebogen mit beantragen, wenn du an Firmen in der EU verkaufst oder dort einkaufst",
+        "Kleinunternehmerregelung (§ 19 UStG) geht auch für eine GmbH, lohnt sich aber selten, weil du dann keine Vorsteuer ziehst",
+        "Bei Mitarbeitern: Lohnsteuer-Anmeldung und Betriebsnummer einplanen"
       ],
       "externalLinks": [
         {
-          "label": "ELSTER: Fragebogen FsE (jur. Personen)",
-          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsegewjur"
+          "label": "ELSTER: Fragebogen zur steuerlichen Erfassung, Gründung einer Kapitalgesellschaft",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsekapg"
         },
         {
-          "label": "ELSTER-Konto erstellen",
+          "label": "ELSTER-Benutzerkonto erstellen",
           "url": "https://www.elster.de/eportal/registrierung-auswahl"
         },
         {
-          "label": "USt-ID beantragen (BZSt)",
+          "label": "USt-IdNr. beim BZSt beantragen",
           "url": "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/umsatzsteuer-identifikationsnummer_node.html"
+        },
+        {
+          "label": "Mein ELSTER (Anbieterprofil)",
+          "url": "/anbieter/mein-elster"
         }
       ],
-      "warning": "Frist 1 Monat ab Tätigkeitsaufnahme = ab HR-Eintrag oder erstem Auftrag. Säumniszuschlag möglich.",
+      "warning": "Der Fragebogen ist binnen eines Monats nach Aufnahme der Tätigkeit fällig (§ 138 Abs. 4 AO). Ohne Steuernummer kannst du keine ordentlichen Rechnungen schreiben.",
       "extendedNotes": [
-        "Realistische Umsatzschätzung im FsE: zu hoch = hohe KSt-Vorauszahlungen die du jeden Quartal entrichtest. Zu niedrig = ggf. später Nachzahlung + Verzugszinsen. Sprich kurz mit StB.",
-        "Ist-Versteuerung lohnt fast immer (USt erst zahlen, wenn Geld da ist), wähle das bei FsE wenn Vorjahresumsatz < 800k."
+        "Umsatzsteuer-Voranmeldung: Grundsätzlich vierteljährlich, monatlich ab mehr als 9.000 € Umsatzsteuer im Vorjahr (§ 18 Abs. 2 UStG). Für Gründungen bis einschließlich 2026 richtet sich das nach der voraussichtlichen Steuer des laufenden Jahres. Ab 2027 sieht das Gesetz für Neugründer wieder den Monat als Voranmeldungszeitraum vor.",
+        "Schätz realistisch. Zu hoch angesetzt zahlt die GmbH unnötig hohe Vorauszahlungen. Zu niedrig angesetzt kommt später eine Nachzahlung mit Zinsen.",
+        "Selbst machen oder abgeben: Den Fragebogen schaffen viele selbst in ein bis zwei Stunden. Ein Steuerberater rechnet so etwas oft nach Zeit ab, die Zeitgebühr liegt bei 16,50 bis 41 € je angefangene Viertelstunde (§ 13 StBVV). Da er später ohnehin Buchhaltung und Jahresabschluss macht, übernimmt er den Fragebogen oft gleich mit."
       ],
-      "description": "Pflicht innerhalb 1 Monat ab Aufnahme der Tätigkeit. Fragebogen zur steuerlichen Erfassung (FsE) → Finanzamt vergibt Steuernummer (für Rechnungen) und ggf. USt-ID (parallel). Ohne Steuernummer keine Rechnungen."
+      "description": "Binnen eines Monats nach Beginn der Tätigkeit gibst du über ELSTER den Fragebogen zur steuerlichen Erfassung ab. Das Finanzamt teilt dann die Steuernummer mit, die USt-IdNr. kommt vom Bundeszentralamt für Steuern, wenn du sie im Fragebogen beantragt hast."
     },
     "transparenzregister": {
       "checklist": [
-        "Bundesanzeiger-Konto erstellen (kostenlos)",
-        "Wirtschaftlich Berechtigte identifizieren (jeder ≥ 25 % Anteil oder Stimmrecht)",
-        "Pro Person: Vorname, Nachname, Geburtsdatum, Wohnort (Stadt), Staatsangehörigkeit, Art und Umfang des wirtschaftlichen Interesses",
-        "Eintragung im Transparenzregister",
-        "Eintragung jährlich aktualisieren (oder bei Änderung)"
+        "Auf transparenzregister.de ein Konto anlegen (eigenes Konto, nicht das des Bundesanzeigers)",
+        "Wirtschaftlich Berechtigte bestimmen: jede natürliche Person mit mehr als 25 % Anteilen oder Stimmrechten oder sonstiger Kontrolle; gibt es keine, gilt der Geschäftsführer als fiktiv wirtschaftlich Berechtigter",
+        "Je Person: Vor- und Nachname, Geburtsdatum, Wohnort, alle Staatsangehörigkeiten, Art und Umfang des wirtschaftlichen Interesses (§ 19 Abs. 1 GwG)",
+        "Mitteilung unverzüglich nach der Eintragung abgeben, Eingangsbestätigung speichern",
+        "Bei jeder Änderung (Anteilsverkauf, neuer Gesellschafter, Umzug ins Ausland) neu mitteilen"
       ],
       "externalLinks": [
         {
@@ -267,37 +341,44 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.transparenzregister.de"
         },
         {
-          "label": "Hilfe-Center",
+          "label": "Transparenzregister: Hilfe",
           "url": "https://www.transparenzregister.de/treg/de/hilfe"
+        },
+        {
+          "label": "Transparenzregister-Gebühr (TrGebV, Gebührenverzeichnis)",
+          "url": "https://www.gesetze-im-internet.de/trgebv_2020/anlage.html"
         }
       ],
-      "warning": "Bußgelder ab 1.000 €, in Extremfällen bis 1 Mio. €. Auch bei kleinen Verstößen wird gemahnt.",
-      "description": "Pflicht seit 2021 für ALLE GmbHs. Wirtschaftlich Berechtigte (≥ 25 % Anteil oder Kontrolle) eintragen. Bei Versäumnis: Bußgeld i.d.R. bis 100.000 €, in schweren/wiederholten Fällen bis 1 Mio. € (§ 56 GwG)."
+      "warning": "Wer nicht, falsch oder zu spät meldet, riskiert ein Bußgeld bis 150.000 € bei Vorsatz und bis 100.000 € bei Leichtfertigkeit, in schweren, wiederholten oder systematischen Fällen bis 1 Mio. € (§ 56 GwG).",
+      "extendedNotes": [
+        "Seit August 2021 gilt die Mitteilung nicht mehr automatisch über das Handelsregister als erledigt. Jede GmbH muss selbst melden.",
+        "Das Transparenzregister kostet eine Jahresgebühr von 19,80 € (TrGebV, ab Gebührenjahr 2024). Der Bescheid kommt per Post oder E-Mail, das ist keine Abzocke.",
+        "Banken gleichen ihre Daten mit dem Register ab. Fehlt der Eintrag oder weicht er ab, fragen sie nach und können die Kontoeröffnung verzögern."
+      ],
+      "description": "Jede GmbH muss ihre wirtschaftlich Berechtigten selbst ins Transparenzregister melden (§ 20 Abs. 1 GwG). Das dauert online etwa 30 Minuten. Laufend kostet das Register 19,80 € im Jahr."
     },
     "ihk": {
       "externalLinks": [
         {
-          "label": "IHK-Suche (deine zuständige IHK)",
-          "url": "https://www.ihk.de/finden"
-        },
-        {
-          "label": "Beitragsrechner (DIHK)",
-          "url": "https://www.dihk.de"
+          "label": "IHK-Finder",
+          "url": "https://www.ihk.de/ihk-finder"
         }
       ],
       "extendedNotes": [
-        "Solo-Gründer mit Gewinn < 5.200 € im 1. Jahr sind oft beitragsbefreit (variabel je IHK). Frag direkt nach.",
-        "Bei IHK-Mitgliedschaft kannst du kostenlose Beratung, Existenzgründungs-Seminare, Außenwirtschafts-Hilfe nutzen."
+        "Die Beitragsbefreiungen im IHK-Gesetz gelten nur für natürliche Personen, nicht eingetragene Personengesellschaften und kleine Vereine (§ 3 Abs. 3 IHKG): bis 5.200 € Gewerbeertrag beitragsfrei, Existenzgründer zwei Jahre frei von Grundbeitrag und Umlage. Eine GmbH fällt nicht darunter und zahlt vom ersten Jahr an mindestens den Grundbeitrag.",
+        "Höhe von Grundbeitrag und Umlage legt jede IHK in ihrer Beitragsordnung selbst fest. Die steht auf der Website deiner IHK.",
+        "Für den Beitrag bekommst du Gründungsberatung, die Prüfung deines Firmennamens, Ursprungszeugnisse für Exporte und Veranstaltungen."
       ],
-      "description": "Automatische Pflichtmitgliedschaft ab Gewerbeanmeldung. Du musst nichts tun, die IHK kommt auf dich zu. Im 1. Jahr meist nur Grundbeitrag (50-300 €), ab Gewinn-Schwelle umlageabhängig."
+      "description": "Mit der Gewerbeanmeldung wird die GmbH automatisch Mitglied der IHK. Du musst nichts tun, der Beitragsbescheid kommt per Post. Für eine GmbH gibt es keine Gründerbefreiung, sie zahlt ab dem ersten Jahr mindestens den Grundbeitrag deiner IHK."
     },
     "sv-ag": {
       "checklist": [
-        "Berufsgenossenschaft eintragen (binnen 1 Woche nach AN-Einstellung)",
-        "Betriebsnummer bei Agentur für Arbeit beantragen (für Lohnsteuer-Anmeldung)",
-        "Bei Solo-GF mit ≥ 50 % Anteilen: meist sozialversicherungsfrei, aber freiwillige KV/RV erwägen",
-        "Bei Solo-GF mit < 50 % Anteilen: Status-Feststellung bei DRV-Clearingstelle (Pflicht)",
-        "Bei AG einstellen: Lohnsteuerabführung in ELSTER + KV/RV/AV/PV in DEÜV-Verfahren"
+        "Berufsgenossenschaft: Meldung binnen einer Woche nach Beginn (§ 192 SGB VII), eine rechtzeitige Gewerbeanmeldung zählt als Meldung",
+        "Betriebsnummer bei der Bundesagentur für Arbeit beantragen, sobald jemand angestellt wird (auch Minijob)",
+        "Gesellschafter-Geschäftsführer mit mind. 50 % oder Sperrminorität: meist nicht sozialversicherungspflichtig, Kranken- und Altersvorsorge selbst organisieren",
+        "Gesellschafter-Geschäftsführer mit weniger als 50 % ohne Sperrminorität: meist abhängig beschäftigt. Wird er als Beschäftigter gemeldet, muss die Krankenkasse eine Statusfeststellung bei der Deutschen Rentenversicherung beantragen (§ 7a Abs. 1 SGB IV)",
+        "Anderer Status unklar: Statusfeststellung selbst beantragen",
+        "Arbeitnehmer: Anmeldung zur Sozialversicherung, Lohnsteuer-Anmeldung über ELSTER, Lohnabrechnung (selbst oder über Steuerberater bzw. Lohnsoftware)"
       ],
       "externalLinks": [
         {
@@ -305,26 +386,38 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.dguv.de/de/bg-uk-lv/index.jsp"
         },
         {
-          "label": "Betriebsnummer beantragen (BA)",
+          "label": "Betriebsnummer beantragen (Bundesagentur für Arbeit)",
           "url": "https://www.arbeitsagentur.de/unternehmen/betriebsnummern-service"
         },
         {
-          "label": "Statusfeststellung Clearingstelle DRV (Form V0027)",
+          "label": "Statusfeststellung (Deutsche Rentenversicherung)",
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Experten/Arbeitgeber-und-Steuerberater/Statusfeststellung/statusfeststellung_node.html"
+        },
+        {
+          "label": "Antragsformular Statusfeststellung V0027",
           "url": "https://www.deutsche-rentenversicherung.de/SharedDocs/Formulare/DE/_pdf/V0027.html"
+        },
+        {
+          "label": "Mindest- und Höchstbeiträge 2026 (Bundesgesundheitsministerium)",
+          "url": "https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/z/zusatzbeitraege-der-gesetzlichen-krankenversicherung"
         }
       ],
-      "warning": "Status-Feststellung lieber proaktiv durchführen, bevor das Finanzamt oder die Krankenkasse 5 Jahre rückwirkend Sozialversicherungspflicht feststellt = teurer Albtraum.",
-      "description": "Berufsgenossenschaft: Pflicht binnen 1 Woche ab Anmeldung des ersten Mitarbeiters (oder bei manchen Branchen sofort). Geschäftsführer-Status beim Sozialversicherungsrecht klären (Status-Feststellung Clearingstelle)."
+      "warning": "Stellt die Rentenversicherung bei einer Betriebsprüfung fest, dass dein Geschäftsführer doch abhängig beschäftigt war, fordert sie Beiträge für bis zu vier Kalenderjahre nach, bei Vorsatz bis zu 30 Jahre (§ 25 SGB IV). Klär den Status deshalb am Anfang.",
+      "extendedNotes": [
+        "Bist du als Geschäftsführer nicht sozialversicherungspflichtig, kannst du dich freiwillig gesetzlich oder privat krankenversichern. Der Mindestbeitrag zur gesetzlichen Krankenversicherung für Selbstständige liegt 2026 laut Bundesgesundheitsministerium bei 222,80 € im Monat ohne und 230,71 € mit Krankengeldanspruch (Bemessungsgrundlage 1.318,33 €). Pflegeversicherung und Zusatzbeitrag deiner Kasse kommen je nach Kasse dazu.",
+        "Lohnabrechnung selbst machen geht mit Lohnsoftware, für die erste Anstellung nehmen viele einen Steuerberater oder ein Lohnbüro dazu."
+      ],
+      "description": "Sobald die GmbH arbeitet: Berufsgenossenschaft (gilt mit rechtzeitiger Gewerbeanmeldung als gemeldet), Betriebsnummer vor der ersten Einstellung und vor allem die Frage, ob du als Geschäftsführer sozialversicherungspflichtig bist. Das hängt von deinem Anteil und deinen Stimmrechten ab."
     }
   },
   "ug-gruendung": {
     "name": {
       "checklist": [
-        "Voll ausgeschriebener Zusatz \"UG (haftungsbeschränkt)\" Pflicht",
-        "Handelsregister-Suche im Amtsgerichtsbezirk",
-        "DPMA + EUIPO Marken-Recherche",
-        "Domain-Verfügbarkeit (.de, .com, ggf. weitere TLDs)",
-        "IHK-Vorabprüfung (kostenfrei, 1-3 Werktage)"
+        "Zusatz \"Unternehmergesellschaft (haftungsbeschränkt)\" oder \"UG (haftungsbeschränkt)\", genau so (§ 5a Abs. 1 GmbHG)",
+        "Unterscheidbarkeit von Firmen am selben Ort prüfen (§ 30 HGB): Handelsregister-Suche",
+        "DPMA, EUIPO bzw. TMview: gleiche und ähnliche Marken in deinen Klassen",
+        "Domain-Verfügbarkeit (.de, .com, ggf. weitere Endungen)",
+        "Namen vorab der IHK zur Prüfung schicken"
       ],
       "fields": [
         {
@@ -334,7 +427,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "Handelsregister-Suche",
+          "label": "Handelsregister-Suche (kostenlos)",
           "url": "https://www.handelsregister.de/rp_web/welcome.xhtml"
         },
         {
@@ -342,15 +435,27 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://register.dpma.de/DPMAregister/marke/einsteiger"
         },
         {
-          "label": "EUIPO eSearch",
+          "label": "EUIPO eSearch (EU-Marken)",
           "url": "https://euipo.europa.eu/eSearch"
         },
         {
-          "label": "Domain-Check denic",
+          "label": "TMview (DPMA, EUIPO und weitere Ämter in einer Suche)",
+          "url": "https://www.tmdn.org/tmview"
+        },
+        {
+          "label": "Domain-Check DENIC (.de)",
           "url": "https://www.denic.de/webwhois/"
+        },
+        {
+          "label": "IHK-Finder (Firmennamen vorab prüfen lassen)",
+          "url": "https://www.ihk.de/ihk-finder"
         }
       ],
-      "warning": "\"MeinUnternehmen UG\" ohne Klammer-Zusatz ist abmahnfähig (Wettbewerbsverstoß § 5a UWG). Konsistent immer \"UG (haftungsbeschränkt)\" verwenden."
+      "warning": "Tritt die UG als \"GmbH\" auf (Briefkopf, Website, Verträge), haften die Handelnden nach der Rechtsprechung des BGH persönlich, weil Geschäftspartner von mindestens 25.000 € Haftkapital ausgehen dürfen. Nutz überall den vollen Zusatz \"UG (haftungsbeschränkt)\". Ein nacktes \"UG\" ohne Klammerzusatz erlaubt § 5a GmbHG ebenfalls nicht.",
+      "extendedNotes": [
+        "Die Handelsregister-Suche ist seit 1. August 2022 kostenlos.",
+        "Der Registerrichter prüft nur das Firmenrecht, keine Markenrechte. Ein eingetragener Name schützt dich nicht vor einer Abmahnung aus einer älteren Marke."
+      ]
     },
     "stammkapital": {
       "fields": [
@@ -361,36 +466,55 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "Mit 1 € UG sieht man dich nicht ernst (Banken, Kunden), und Notarkosten / Bürokratie sind gleich. Praktischer Mindestbetrag: 500 €.",
-        "Bei 5.000 € Stammkapital: noch deutlich unter den 25.000 € einer GmbH, aber \"echtes Kapital\" für Banken-Onboarding und Lieferanten-Bonität.",
-        "Sacheinlage bei UG ist VERBOTEN (§5a Abs 2 GmbHG), nur Bargeld möglich."
+        "Rechtlich reicht 1 €. Praktisch muss die UG mit dem Kapital ihre ersten Rechnungen zahlen können, auch die Gründungskosten. Reicht es nicht, droht schnell eine Überschuldung. Viele wählen 500 bis 5.000 €.",
+        "Das Stammkapital muss vor der Anmeldung vollständig eingezahlt sein (§ 5a Abs. 2 Satz 1 GmbHG), nicht nur die Hälfte wie bei der GmbH.",
+        "Sacheinlagen sind ausgeschlossen (§ 5a Abs. 2 Satz 2 GmbHG). Laptop, Auto oder Warenbestand kannst du nicht als Einlage einbringen, nur Geld. Willst du sie der UG überlassen, verkaufst oder vermietest du sie ihr zu marktüblichen Preisen.",
+        "Gründungskosten: Im Musterprotokoll trägt die Gesellschaft sie bis 300 €, höchstens bis zur Höhe des Stammkapitals. Bei 1 € Stammkapital zahlst du die Gründung also praktisch selbst."
       ]
     },
     "musterprotokoll": {
       "externalLinks": [
         {
-          "label": "Musterprotokoll-Vorlage (BMJ)",
-          "url": "https://www.bmj.de/SharedDocs/Gesetzgebungsverfahren/Dokumente/RegE_Musterprotokoll.pdf"
+          "label": "Musterprotokoll (Anlage 1 GmbHG)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/anlage_1.html"
+        },
+        {
+          "label": "Musterprotokolle für Online-Gründung (Anlage 2 GmbHG)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/anlage_2.html"
+        },
+        {
+          "label": "Notarsuche der Bundesnotarkammer",
+          "url": "https://www.notar.de/notarsuche"
         }
       ],
       "extendedNotes": [
-        "Notarkosten Musterprotokoll-UG (1 GF, 1 Gesellschafter, 500 € Stammkapital): ca. 200-300 € all-in.",
-        "Notarkosten Individualsatzung-UG (z.B. Vesting, mehrere Klassen): 600-1.200 €.",
-        "Wenn du später Investoren aufnehmen willst (Wandeldarlehen, SAFE), brauchst du fast immer Individualsatzung, Musterprotokoll lässt das nicht zu."
+        "Musterprotokoll: höchstens 3 Gesellschafter und 1 Geschäftsführer, keine vom Gesetz abweichenden Regeln (§ 2 Abs. 1a GmbHG). Es ersetzt zugleich die Gesellschafterliste.",
+        "Kostenvorteil: Beim Musterprotokoll gilt der Mindest-Geschäftswert von 30.000 € nicht (§ 105 Abs. 6, § 107 Abs. 1 GNotKG), der Notar rechnet nach deinem tatsächlichen Stammkapital. Bei einer UG mit kleinem Kapital bleibt die Notarrechnung deshalb meist im niedrigen dreistelligen Bereich. Mit eigenem Gesellschaftsvertrag rechnet er mindestens mit 30.000 €.",
+        "Eigener Gesellschaftsvertrag lohnt sich, wenn ihr mehr als einen Geschäftsführer wollt, Anteilsverkäufe an Zustimmung knüpfen wollt (Vinkulierung), Ausscheiden und Abfindung regeln wollt oder später Investoren aufnehmt.",
+        "Das Musterprotokoll befreit den Geschäftsführer von § 181 BGB. Er darf also auch Verträge zwischen sich und der UG schließen. Das ist praktisch, Banken und Investoren fragen aber manchmal danach."
       ]
     },
     "notar-vorbereitung": {
       "checklist": [
-        "Personalausweis (Original) ODER Reisepass jedes Gesellschafters, persönliches Erscheinen",
-        "Steuer-ID jeder Person (für Transparenzregister)",
-        "Geschäftsanschrift schriftlich",
-        "Geschäftsgegenstand (möglichst weit fassen)",
-        "Stammkapital + Aufteilung pro Gesellschafter",
+        "Gültiger Personalausweis oder Reisepass jedes Gesellschafters",
+        "Steuer-ID jeder Person (der Notar meldet die Gründung dem Finanzamt)",
+        "Geschäftsanschrift, Unternehmensgegenstand, Stammkapital und Aufteilung schriftlich",
         "Geschäftsführer benennen",
-        "Vollmacht (notariell beglaubigt) bei Vertretung"
+        "Vertretung nur mit notariell beglaubigter oder notariell errichteter Vollmacht (§ 2 Abs. 2 GmbHG)",
+        "Für die Online-Gründung: Personalausweis mit Online-Funktion, NotarApp, Smartphone mit NFC"
       ],
-      "warning": "100 % Stammkapital muss bar einzahlbar sein. Sacheinlage NICHT zulässig.",
-      "description": "Wie GmbH: Personalausweis, Steuer-ID, vorbereitete Daten. Bei Musterprotokoll: alles vereinfacht."
+      "externalLinks": [
+        {
+          "label": "Notarsuche der Bundesnotarkammer",
+          "url": "https://www.notar.de/notarsuche"
+        },
+        {
+          "label": "Online-Gründung per Video (Bundesnotarkammer)",
+          "url": "https://online-verfahren.notar.de/"
+        }
+      ],
+      "warning": "Das Stammkapital muss vor der Anmeldung voll in Geld eingezahlt sein. Sacheinlagen sind bei der UG ausgeschlossen.",
+      "description": "Wie bei der GmbH: Ausweis, Steuer-ID und die vorbereiteten Eckdaten. Mit Musterprotokoll gibt es kaum etwas zu verhandeln, der Notar füllt das Formular mit deinen Daten aus. Die Gründung geht auch per Video über das System der Bundesnotarkammer."
     },
     "notar": {
       "fields": [
@@ -409,92 +533,139 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "type": "number"
         }
       ],
-      "description": "Beurkundung + HR-Anmeldung. Bei Musterprotokoll: deutlich kürzer (15-30 Min)."
+      "externalLinks": [
+        {
+          "label": "Notarsuche der Bundesnotarkammer",
+          "url": "https://www.notar.de/notarsuche"
+        },
+        {
+          "label": "Online-Gründung per Video (Bundesnotarkammer)",
+          "url": "https://online-verfahren.notar.de/"
+        }
+      ],
+      "extendedNotes": [
+        "Ab der Beurkundung gibt es die UG in Gründung. Bis zur Eintragung haftet persönlich, wer in ihrem Namen handelt (§ 11 Abs. 2 GmbHG).",
+        "Bei einer Gründung per Video mit Musterprotokoll und nur natürlichen Personen als Gesellschaftern soll das Registergericht in der Regel binnen 5 Werktagen nach vollständiger Anmeldung eintragen (§ 25 Abs. 3 HRV)."
+      ],
+      "description": "Der Notar beurkundet das Musterprotokoll oder den Gesellschaftsvertrag und beglaubigt deine Unterschrift unter der Anmeldung zum Handelsregister. Mit Musterprotokoll dauert der Termin meist 15 bis 30 Minuten. Eingereicht wird die Anmeldung erst, wenn die Einzahlung nachgewiesen ist."
     },
     "konto": {
       "checklist": [
-        "Notar-Beurkundung als PDF",
-        "Personalausweise / Pässe aller wirtschaftlich Berechtigten",
-        "Steuer-ID aller wirtschaftlich Berechtigten",
-        "100 % Stammkapital eingezahlt",
-        "Bank-Bestätigung an Notar weitergeleitet"
+        "Urkunde als beglaubigte Abschrift oder PDF",
+        "Ausweis aller Geschäftsführer und wirtschaftlich Berechtigten",
+        "Vorab fragen, ob die Bank Konten für eine UG in Gründung eröffnet",
+        "100 % des Stammkapitals einzahlen",
+        "Einzahlungsbestätigung an den Notar schicken"
       ],
       "externalLinks": [
         {
           "label": "Anbieter-Vergleich Geschäftskonten",
-          "url": "/anbieter#banking-de"
+          "url": "/anbieter?cat=Banking%20DE"
+        },
+        {
+          "label": "Sparkasse (Anbieterprofil)",
+          "url": "/anbieter/sparkasse"
+        },
+        {
+          "label": "Volksbank / Raiffeisenbank (Anbieterprofil)",
+          "url": "/anbieter/volksbank"
+        },
+        {
+          "label": "Qonto (Anbieterprofil)",
+          "url": "/anbieter/qonto"
+        },
+        {
+          "label": "Finom (Anbieterprofil)",
+          "url": "/anbieter/finom"
         }
       ],
-      "warning": "Bis HR-Eintrag DARFST du das Stammkapital nicht ausgeben (außer Gründungskosten gemäß Satzung). Strafe wegen Einlagenrückgewähr.",
-      "description": "Konto auf \"[Firma] UG (haftungsbeschränkt) i.G.\". 100 % Stammkapital sofort einzahlen (anders als GmbH!). Bank bestätigt Eingang."
+      "warning": "Das eingezahlte Geld muss der UG gehören. Fließt es als \"Darlehen\" an dich zurück, gilt die Einlage nur unter engen Voraussetzungen als geleistet (§ 19 Abs. 5 GmbHG). Für Firmenausgaben darfst du es verwenden.",
+      "description": "Konto auf \"[Firma] UG (haftungsbeschränkt) i.G.\" eröffnen und das Stammkapital vollständig einzahlen (§ 5a Abs. 2 GmbHG). Die Bank bestätigt den Eingang, der Notar braucht diese Bestätigung."
     },
     "hr": {
       "externalLinks": [
         {
-          "label": "Status prüfen (Handelsregister)",
+          "label": "Handelsregister-Suche (kostenlos)",
           "url": "https://www.handelsregister.de/rp_web/welcome.xhtml"
+        },
+        {
+          "label": "Registergebühren (HRegGebV, Gebührenverzeichnis)",
+          "url": "https://www.gesetze-im-internet.de/hreggebv/anlage.html"
         }
       ],
-      "description": "1-3 Wochen typisch. Bei Musterprotokoll oft schneller (5-7 Werktage)."
+      "extendedNotes": [
+        "Gerichtskosten: 225 € Eintragung (Nr. 2100 HRegGebV, gilt ausdrücklich auch für die UG) plus 75 € Abrufgebühr (Nr. 6000), zusammen 300 €. Die Rechnung schickt die Gerichtskasse.",
+        "Den Registerauszug kannst du nach der Eintragung kostenlos auf handelsregister.de abrufen."
+      ],
+      "description": "Das Registergericht prüft die Anmeldung und trägt ein. Bei Präsenzgründungen sind mit vollständigen Unterlagen 1 bis 3 Wochen üblich. Bei Video-Gründung mit Musterprotokoll soll das Gericht in der Regel binnen 5 Werktagen eintragen (§ 25 Abs. 3 HRV). Gerichtskosten: 300 €."
     },
     "gewerbe": {
       "externalLinks": [
         {
-          "label": "Gewerbeamt-Suche (BMWK)",
-          "url": "https://www.bmwk.de/Redaktion/DE/Artikel/Existenzgruendung/gewerbeanmeldung.html"
+          "label": "Gewerbe anmelden: Online-Antrag je Gemeinde (Verwaltungsportal des Bundes)",
+          "url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99050012104000"
         },
         {
           "label": "Online: Berlin",
           "url": "https://service.berlin.de/dienstleistung/305235/"
         },
         {
-          "label": "Online: Hamburg",
-          "url": "https://www.hamburg.de/gewerbeanmeldung/"
-        },
-        {
           "label": "Online: München",
-          "url": "https://stadt.muenchen.de/service/info/gewerbeamt/10261550/"
+          "url": "https://stadt.muenchen.de/service/info/gewerbeanmeldung/1063423/"
         }
       ],
-      "description": "Wie GmbH. HR-Auszug + PA + 20-60 € beim Gewerbeamt. Online-Portale verfügbar."
+      "warning": "Wer das Gewerbe nicht oder zu spät anmeldet, riskiert ein Bußgeld bis 1.000 € (§ 146 GewO).",
+      "description": "Wie bei der GmbH: spätestens bei Beginn der Tätigkeit beim Gewerbeamt des Sitzes anmelden (§ 14 GewO). Registerauszug oder Gesellschaftsvertrag, Ausweis des Geschäftsführers, Gebühr je nach Gemeinde oft 20 bis 60 €. Eine rechtzeitige Gewerbeanmeldung gilt auch als Meldung an die Berufsgenossenschaft (§ 192 SGB VII)."
     },
     "elster": {
       "externalLinks": [
         {
-          "label": "ELSTER: Fragebogen FsE",
-          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsegewjur"
+          "label": "ELSTER: Fragebogen zur steuerlichen Erfassung, Gründung einer Kapitalgesellschaft",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsekapg"
         },
         {
-          "label": "ELSTER-Konto",
+          "label": "ELSTER-Benutzerkonto erstellen",
           "url": "https://www.elster.de/eportal/registrierung-auswahl"
         },
         {
-          "label": "USt-ID (BZSt)",
+          "label": "USt-IdNr. beim BZSt beantragen",
           "url": "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/umsatzsteuer-identifikationsnummer_node.html"
         }
       ],
       "extendedNotes": [
-        "UG kann auch Kleinunternehmer-Regelung nutzen, siehe Kleinunternehmer-Playbook."
+        "Fällig binnen eines Monats nach Beginn der Tätigkeit (§ 138 Abs. 4 AO).",
+        "Die UG kann die Kleinunternehmerregelung nutzen, siehe Guide \"Kleinunternehmer\". Bei Geschäft mit Firmen und hohen Anfangsinvestitionen lohnt sie sich selten.",
+        "Umsatzsteuer-Voranmeldung: vierteljährlich, monatlich ab mehr als 9.000 € Umsatzsteuer im Vorjahr (§ 18 Abs. 2 UStG). Für Gründungen bis einschließlich 2026 zählt die voraussichtliche Steuer des laufenden Jahres.",
+        "Ein Steuerberater rechnet den Fragebogen oft nach Zeit ab: 16,50 bis 41 € je angefangene Viertelstunde (§ 13 StBVV)."
       ],
-      "description": "Fragebogen FsE für jur. Personen. Steuernummer + USt-ID parallel beantragen. ELSTER-Zertifikat 2-4 Wochen Postlaufzeit, direkt nach HR-Eintrag starten."
+      "description": "Fragebogen zur steuerlichen Erfassung für Kapitalgesellschaften über ELSTER abgeben, USt-IdNr. dort gleich mit beantragen. Das ELSTER-Konto der UG braucht einen Aktivierungsbrief per Post, also früh anlegen."
     },
     "transparenzregister": {
       "externalLinks": [
         {
           "label": "Transparenzregister",
           "url": "https://www.transparenzregister.de"
+        },
+        {
+          "label": "Transparenzregister: Hilfe",
+          "url": "https://www.transparenzregister.de/treg/de/hilfe"
+        },
+        {
+          "label": "Transparenzregister-Gebühr (TrGebV, Gebührenverzeichnis)",
+          "url": "https://www.gesetze-im-internet.de/trgebv_2020/anlage.html"
         }
       ],
-      "warning": "Bußgelder bis 100.000 €, in schweren Fällen bis 1 Mio. € (§ 56 GwG), bei Versäumnis.",
-      "description": "Pflicht, wirtschaftlich Berechtigte eintragen. Wie GmbH."
+      "warning": "Bußgeld bis 150.000 € bei Vorsatz, bis 100.000 € bei Leichtfertigkeit, in schweren Fällen bis 1 Mio. € (§ 56 GwG).",
+      "description": "Wie bei der GmbH: Die UG meldet ihre wirtschaftlich Berechtigten selbst (mehr als 25 % Anteile oder Stimmrechte; gibt es keine, der Geschäftsführer). Jahresgebühr 19,80 €."
     },
     "ruecklage": {
       "extendedNotes": [
-        "Beispiel: 12.000 € Gewinn Jahr 1 → 3.000 € müssen in Rücklage. Dürfen NICHT ausgeschüttet werden, NICHT an Gesellschafter zurückgezahlt werden.",
-        "Solange das Stammkapital unter 25.000 € liegt: Ausschüttungen nur aus dem Gewinnteil, der nach Bildung der Rücklage übrig bleibt.",
-        "Die Rücklagenpflicht endet erst, wenn du das Stammkapital per notarieller Kapitalerhöhung (z. B. aus der Rücklage, § 57c GmbHG) auf mindestens 25.000 € erhöhst (§ 5a Abs. 5 GmbHG). Danach darfst du als GmbH firmieren. Notarkosten ~600 €."
+        "Rechenweg (§ 5a Abs. 3 GmbHG): Jahresüberschuss minus Verlustvortrag aus dem Vorjahr, davon ein Viertel in die Rücklage. Beispiel: 12.000 € Überschuss, kein Verlustvortrag, ergibt 3.000 € Rücklage.",
+        "Verwenden darfst du die Rücklage nur für eine Kapitalerhöhung aus Gesellschaftsmitteln oder zum Ausgleich von Verlusten. Ausschütten darfst du sie nicht.",
+        "Die Pflicht endet, sobald das Stammkapital auf mindestens 25.000 € erhöht ist (§ 5a Abs. 5 GmbHG). Das geht mit Bargeld oder aus der Rücklage, beides mit Notar und Registereintrag. Den Namen \"UG (haftungsbeschränkt)\" darfst du danach behalten oder auf GmbH ändern.",
+        "Die Rücklage ist eine Bilanzposition, kein gesperrtes Konto. Du musst kein Geld separat parken, darfst den Betrag aber nicht ausschütten."
       ],
-      "description": "UG-Spezifikum (§5a Abs 3 GmbHG): jährlich 25 % des Jahresgewinns als gesetzliche Rücklage bilden, so lange, bis das Stammkapital per Kapitalerhöhung auf 25.000 € angehoben ist (§ 5a Abs. 5 GmbHG). Automatisch wird die UG nicht zur GmbH."
+      "description": "Jedes Jahr fließt ein Viertel des Jahresüberschusses (nach Abzug eines Verlustvortrags) in eine gesetzliche Rücklage (§ 5a Abs. 3 GmbHG). Das gilt so lange, bis das Stammkapital per Kapitalerhöhung bei mindestens 25.000 € liegt. Von allein wird die UG nicht zur GmbH."
     }
   },
   "einzelunternehmen-gruendung": {
@@ -515,254 +686,403 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "Als Einzelunternehmer brauchst du KEINEN Firmennamen, du firmierst unter deinem eigenen Namen (z.B. \"Max Mustermann\"). Optional ist ein Geschäfts-Zusatz erlaubt (\"Max Mustermann · NaturKosmetik\").",
-        "Wenn du einen abweichenden Firmennamen führen willst, geht das nur über Eintragung als \"eingetragener Kaufmann\" (e.K.) im Handelsregister, Notar nötig, ~250 €.",
-        "Tipp: schreib die Tätigkeit so konkret wie möglich. \"Online-Handel\" reicht nicht, \"Online-Handel mit selbst hergestellten Naturkosmetik-Produkten via Etsy und Shopify\" ist Gewerbeamt-tauglich."
+        "Als Einzelunternehmer trittst du unter deinem bürgerlichen Vor- und Nachnamen auf. Eine Geschäftsbezeichnung darfst du dazu führen (\"Max Mustermann, NaturKosmetik\"), solange sie nicht wie eine eingetragene Firma oder eine andere Rechtsform aussieht.",
+        "Einen eigenen Firmennamen ohne deinen Namen gibt es nur als eingetragener Kaufmann (e.K.) im Handelsregister. Das kostet beim Gericht 105 € plus 35 € Abrufgebühr (Nr. 1100 und 6000 HRegGebV) und dazu die Beglaubigung der Anmeldung beim Notar. Ab einer bestimmten Größe ist der Eintrag Pflicht, weil du dann Kaufmann bist (§ 1 HGB): Das hängt nicht an einer festen Umsatzgrenze, sondern daran, ob dein Betrieb eine kaufmännische Organisation braucht.",
+        "Schreib die Tätigkeit so konkret wie möglich. \"Online-Handel\" reicht dem Gewerbeamt oft nicht. \"Online-Handel mit selbst hergestellter Naturkosmetik über Etsy und eigenen Shop\" schon."
       ]
     },
     "freiberufler-check": {
       "extendedNotes": [
-        "Klassische Freiberufe (§18 EStG): Ärzte, Anwälte, Steuerberater, Architekten, Journalisten, Schriftsteller, Künstler, Dolmetscher, IT-Beratung (umstritten, oft Gewerbe).",
-        "Klares Gewerbe: Online-Shop, Affiliate-Marketing, Print-on-Demand, Social-Media-Werbung, Coaching mit konkretem Methoden-Verkauf, Influencer-Brand-Deals.",
-        "Hybrid: viele Creator + Coaches haben sowohl-als-auch, dann meist beim Finanzamt klären lassen.",
-        "Vorteil Freiberuf: keine GewSt, keine IHK-Pflicht, kein Gewerbeamt-Termin."
+        "Freiberuflich sind die in § 18 Abs. 1 Nr. 1 EStG genannten Tätigkeiten: wissenschaftlich, künstlerisch, schriftstellerisch, unterrichtend oder erziehend, dazu Katalogberufe wie Ärzte, Rechtsanwälte, Steuerberater, Architekten, Ingenieure, Journalisten, Dolmetscher, Übersetzer, Heilpraktiker und ähnliche Berufe.",
+        "Klar gewerblich: Online-Shop, Dropshipping, Print-on-Demand, Affiliate-Marketing, Agenturen, die vor allem vermitteln. Creator mit Werbedeals werden häufig als gewerblich eingestuft, entscheidend ist der Einzelfall.",
+        "Grauzone: IT-Beratung, Softwareentwicklung, Coaching, Design. Entscheidend ist die konkrete Tätigkeit, nicht die Berufsbezeichnung. Im Zweifel meldest du ein Gewerbe an, das kostet dich höchstens Gewerbesteuer über dem Freibetrag und den IHK-Beitrag. Andersherum kann das Finanzamt später nachträglich Gewerbesteuer festsetzen.",
+        "Mischt du beides (z. B. Texte schreiben und Merch verkaufen), trenn die Bereiche sauber in Buchhaltung und Rechnungen. Details im Guide \"Freiberufler anmelden\"."
       ]
     },
     "altersgrenze": {
-      "warning": "Ohne familiengerichtliche Genehmigung darf ein Minderjähriger KEIN Gewerbe selbständig betreiben (§112 BGB). Das Gewerbeamt prüft das Geburtsdatum und lehnt sonst ab.",
+      "warning": "Ohne Genehmigung des Familiengerichts darfst du als Minderjähriger kein Erwerbsgeschäft selbstständig betreiben (§ 112 BGB). Viele Gewerbeämter verlangen den Beschluss, bevor sie die Anmeldung annehmen.",
       "extendedNotes": [
-        "Volljährig (≥18): überspringe den nächsten Schritt \"Familiengericht\".",
-        "U18 (auch wenn 17 + 11 Monate): du brauchst die Genehmigung. Das ist KEIN Beinbruch, viele Jugendliche bekommen sie problemlos. Aber 4-12 Wochen Bearbeitungszeit einplanen!",
-        "Eltern müssen den Antrag stellen (gesetzliche Vertreter), du selbst kannst nicht eigenständig beantragen."
+        "Volljährig: Überspring den nächsten Schritt \"Familiengericht\".",
+        "Minderjährig, auch mit 17 Jahren und 11 Monaten: Du brauchst die Genehmigung. Plan mehrere Wochen ein, die Dauer hängt vom Gericht ab.",
+        "Den Antrag stellen deine Eltern als gesetzliche Vertreter, bei gemeinsamem Sorgerecht beide. Sie ermächtigen dich zum Betrieb des Geschäfts, das Familiengericht genehmigt diese Ermächtigung."
       ]
     },
     "familiengericht": {
-      "warning": "Ohne diese Genehmigung verweigert das Gewerbeamt die Anmeldung. Plane 4-12 Wochen Bearbeitungszeit ein.",
+      "warning": "Ohne den Beschluss nimmt das Gewerbeamt die Anmeldung in der Regel nicht an. Plan mehrere Wochen Vorlauf ein und frag beim Familiengericht nach, welche Unterlagen es sehen will.",
       "extendedNotes": [
-        "Bearbeitungszeit Familiengericht: 4-12 Wochen je nach Gericht-Auslastung.",
-        "Falls Eltern nicht beide unterschreiben können (geschieden, im Ausland): Sorgerechts-Beschluss / Vollmacht beilegen.",
-        "Die Genehmigung wirkt teilweise, das Kind ist nur im Geschäftsbereich beschränkt geschäftsfähig (§112 Abs 1 BGB). Außerhalb (z.B. Auto kaufen privat) brauchst du weiterhin Eltern-Zustimmung bis zum 18.",
-        "Tipp: Der Antrag wird mit höherer Wahrscheinlichkeit genehmigt, wenn du Risiko-Begrenzungen reinschreibst (z.B. \"kein Wareneinkauf > 500 € ohne Eltern-Freigabe\", \"keine Kreditaufnahme\", \"kein Mietvertrag\")."
+        "Mit der Genehmigung bist du für alle Geschäfte unbeschränkt geschäftsfähig, die dein Geschäftsbetrieb mit sich bringt (§ 112 Abs. 1 Satz 1 BGB). Für private Geschäfte außerhalb des Betriebs brauchst du weiter die Zustimmung deiner Eltern.",
+        "Ausgenommen bleiben Geschäfte, für die auch deine Eltern eine Genehmigung des Familiengerichts bräuchten (§ 112 Abs. 1 Satz 2 BGB), etwa bestimmte Kredite oder Verträge über Grundstücke.",
+        "Kosten: Das Verfahren kostet eine halbe Gerichtsgebühr nach dem FamGKG (Nr. 1310 Kostenverzeichnis). Die Höhe richtet sich nach dem Verfahrenswert, den das Gericht festsetzt. Von dir als Minderjährigem werden Gebühren nur unter engen Voraussetzungen erhoben (Vorbemerkung 1.3.1 Abs. 2 FamGKG-KV). Frag beim Gericht nach der voraussichtlichen Höhe.",
+        "Das Gericht will sehen, dass du das Geschäft verstehst und das Risiko überschaubar ist: kurzer Geschäftsplan, geplante Ausgaben, wie viel Geld du einsetzt, wie du Schule oder Ausbildung weiterführst. Selbst gesetzte Grenzen (\"keine Kredite\", \"Einkäufe über 500 € nur mit Freigabe der Eltern\") helfen.",
+        "Sind die Eltern geschieden oder lebt ein Elternteil im Ausland: Sorgerechtsnachweis beilegen. Zurücknehmen können die Eltern die Ermächtigung später nur mit Genehmigung des Familiengerichts (§ 112 Abs. 2 BGB)."
       ],
-      "description": "Nur durchführen wenn du minderjährig bist. Antrag auf Genehmigung des selbständigen Erwerbsgeschäfts nach §112 BGB. Hier kannst du alle Daten erfassen → fertiger PDF-Antrag zum Ausdrucken + Unterschreiben + Einreichen."
+      "description": "Nur wenn du minderjährig bist. Deine Eltern ermächtigen dich zum selbstständigen Betrieb deines Geschäfts, das Familiengericht genehmigt das (§ 112 BGB). Hier erfasst du alle Daten und bekommst einen fertigen Antrag als PDF, den deine Eltern unterschreiben und beim Familiengericht an deinem Wohnort einreichen."
     },
     "gewa1-pdf": {
       "extendedNotes": [
-        "Das Vorbereitungs-PDF ist KEIN offizielles Formular, es ist eine sortierte Datensammlung mit Mitbring-Liste, die du beim Online-Portal kopierst oder zum Termin mitbringst.",
-        "Wer einen abweichenden Firmen-Zusatz nutzen will (z.B. \"Max Mustermann · KreaShop\"), trägt das im Feld \"Familienname\" mit ein.",
-        "Bei mehreren Tätigkeiten: alle in einem Satz mit Komma getrennt eintragen."
+        "Das Vorbereitungs-PDF ist kein amtliches Formular. Es sammelt deine Angaben in der Reihenfolge der Gewerbeanmeldung (Vordruck GewA 1), damit du sie im Online-Portal deiner Stadt nur noch abtippst oder zum Termin mitnimmst.",
+        "Dein bürgerlicher Name ist Pflicht. Eine Geschäftsbezeichnung kannst du zusätzlich angeben, frag das Gewerbeamt, in welches Feld sie bei ihm gehört.",
+        "Mehrere Tätigkeiten trägst du alle ein. Nimmst du später eine neue Tätigkeit auf, die nicht zur angemeldeten passt, musst du das ummelden (§ 14 Abs. 1 Nr. 2 GewO)."
       ],
-      "description": "Erfasse hier alle GewA1-Felder strukturiert. Tool generiert ein Vorbereitungs-PDF mit deinen Daten + Mitbring-Liste. Daten kannst du dann beim Online-Portal deiner Stadt einfach kopieren."
+      "description": "Erfasse hier alle Angaben der Gewerbeanmeldung. Das Tool erstellt daraus ein Vorbereitungs-PDF mit deinen Daten und einer Mitbringliste. Die Daten kopierst du dann ins Online-Portal deiner Stadt."
     },
     "gewerbeamt-termin": {
       "checklist": [
-        "Personalausweis / Reisepass (Original)",
-        "Bei nicht-EU: Aufenthaltstitel mit Erwerbserlaubnis",
-        "Bei U18: familiengerichtliche Genehmigung (Original)",
-        "Bei reglementierten Tätigkeiten: zusätzliche Erlaubnis (z.B. §34c GewO)",
-        "Bei Handwerk: Handwerksrollen-Eintragung",
-        "20-60 € (Bar / EC-Karte / Online-Lastschrift)"
+        "Personalausweis oder Reisepass",
+        "Nicht-EU-Staatsangehörige: Aufenthaltstitel, der die selbstständige Tätigkeit erlaubt",
+        "Minderjährig: Beschluss des Familiengerichts",
+        "Erlaubnispflichtige Tätigkeit: Erlaubnis vorher beantragen (z. B. § 34c GewO Makler, § 34d Versicherungsvermittler, § 34a Bewachung, Gaststätte)",
+        "Zulassungspflichtiges Handwerk: Eintragung in die Handwerksrolle",
+        "Gebühr je nach Gemeinde oft 20 bis 60 €"
       ],
       "externalLinks": [
         {
-          "label": "Gewerbeamt-Suche (BMWK)",
-          "url": "https://www.bmwk.de/Redaktion/DE/Artikel/Existenzgruendung/gewerbeanmeldung.html"
+          "label": "Gewerbe anmelden: Online-Antrag je Gemeinde (Verwaltungsportal des Bundes)",
+          "url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99050012104000"
         },
         {
           "label": "Online: Berlin",
           "url": "https://service.berlin.de/dienstleistung/305235/"
         },
         {
-          "label": "Online: Hamburg",
-          "url": "https://www.hamburg.de/gewerbeanmeldung/"
-        },
-        {
           "label": "Online: München",
-          "url": "https://stadt.muenchen.de/service/info/gewerbeamt/10261550/"
-        },
-        {
-          "label": "Online: Köln",
-          "url": "https://www.stadt-koeln.de/leben-in-koeln/wirtschaft/online-gewerbeanmeldung"
-        },
-        {
-          "label": "Online: Frankfurt",
-          "url": "https://frankfurt.de/service-und-rathaus/online-services/gewerbeamt"
+          "url": "https://stadt.muenchen.de/service/info/gewerbeanmeldung/1063423/"
         }
       ],
-      "description": "Mit dem Vorbereitungs-PDF zum Gewerbeamt, entweder online (viele Großstädte) oder physisch. 20-60 € Gebühr."
+      "warning": "Anmelden musst du gleichzeitig mit dem Beginn, nicht erst nach dem ersten Verkauf (§ 14 GewO). Sonst droht ein Bußgeld bis 1.000 € (§ 146 GewO).",
+      "extendedNotes": [
+        "Das Gewerbeamt schickt die Daten an Finanzamt, IHK bzw. Handwerkskammer und weitere Stellen. Den Fragebogen zur steuerlichen Erfassung gibst du trotzdem selbst ab.",
+        "Eine Gewerbeanmeldung binnen einer Woche nach Beginn gilt auch als Meldung an die Berufsgenossenschaft (§ 192 SGB VII)."
+      ],
+      "description": "Mit dem Vorbereitungs-PDF meldest du dich online oder vor Ort beim Gewerbeamt an. Online geht es in den meisten Städten, oft mit Online-Ausweis oder BundID. Die Gebühr legt die Gemeinde fest."
     },
     "elster": {
       "checklist": [
-        "ELSTER-Konto erstellen (Zertifikat dauert 2-4 Wochen per Post, JETZT machen!)",
-        "Fragebogen FsE für natürliche Personen",
-        "Geschätzter Umsatz Jahr 1 + 2 (realistisch)",
-        "Geschätzter Gewinn Jahr 1 (für ESt-Vorauszahlungen)",
+        "ELSTER-Benutzerkonto anlegen, der Aktivierungsbrief kommt per Post, also früh starten",
+        "Fragebogen zur steuerlichen Erfassung für Einzelunternehmen ausfüllen (gilt für Gewerbe und Freiberufler)",
+        "Geschätzter Umsatz und Gewinn für das Gründungs- und das Folgejahr",
         "Bankverbindung",
-        "Wahl: Ist-Versteuerung (USt erst bei Geldeingang)",
-        "Wahl: Kleinunternehmer §19 UStG (siehe nächster Schritt)",
-        "USt-ID separat beim BZSt beantragen wenn EU-Geschäfte geplant"
+        "Ist-Versteuerung wählen (Umsatzsteuer erst bei Zahlungseingang, bis 800.000 € Vorjahresumsatz, § 20 UStG)",
+        "Kleinunternehmerregelung ja oder nein (siehe nächster Schritt)",
+        "USt-IdNr. gleich mit beantragen, wenn du Waren oder Leistungen mit Firmen in der EU austauschst"
       ],
       "externalLinks": [
         {
-          "label": "ELSTER FsE (natürliche Person)",
-          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsegewnatp"
+          "label": "ELSTER: Fragebogen zur steuerlichen Erfassung für Einzelunternehmen (Gewerbe und Freiberufler)",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fseeun"
         },
         {
-          "label": "ELSTER-Konto erstellen",
+          "label": "ELSTER-Benutzerkonto erstellen",
           "url": "https://www.elster.de/eportal/registrierung-auswahl"
         },
         {
-          "label": "USt-ID beantragen (BZSt)",
+          "label": "USt-IdNr. beim BZSt beantragen",
           "url": "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/umsatzsteuer-identifikationsnummer_node.html"
+        },
+        {
+          "label": "Mein ELSTER (Anbieterprofil)",
+          "url": "/anbieter/mein-elster"
         }
       ],
-      "warning": "Frist 1 Monat ab Tätigkeitsaufnahme. Säumniszuschlag möglich.",
-      "description": "Pflicht innerhalb 1 Monat ab Tätigkeitsaufnahme. ELSTER-Konto erstellen → Fragebogen FsE (natürliche Person) ausfüllen. Steuernummer kommt 2-6 Wochen später per Post."
+      "warning": "Der Fragebogen ist binnen eines Monats nach Beginn der Tätigkeit fällig (§ 138 Abs. 4 AO). Lässt du dir Zeit, mahnt das Finanzamt und kann ein Zwangsgeld festsetzen.",
+      "extendedNotes": [
+        "Schätz realistisch. Ein zu hoher Gewinn bedeutet hohe Einkommensteuer-Vorauszahlungen, ein zu niedriger eine Nachzahlung im Folgejahr.",
+        "Selbst machen oder abgeben: Die meisten schaffen den Fragebogen selbst. Ein Steuerberater rechnet ihn oft nach Zeit ab: 16,50 bis 41 € je angefangene Viertelstunde (§ 13 StBVV)."
+      ],
+      "description": "Binnen eines Monats nach Beginn gibst du über ELSTER den Fragebogen zur steuerlichen Erfassung für Einzelunternehmen ab. Die Steuernummer kommt danach per Post, meist nach einigen Wochen. Bis dahin darfst du Rechnungen schreiben und die Steuernummer nachreichen."
     },
     "kleinunternehmer-check": {
       "externalLinks": [
         {
-          "label": "→ Kleinunternehmer-Playbook",
+          "label": "Guide Kleinunternehmer-Regelung",
           "url": "/playbook/kleinunternehmer"
         }
       ],
       "extendedNotes": [
-        "Faustregel: B2C (Privatkunden) + niedriges Investitions-Bedarf → KU lohnt.",
-        "B2B (Unternehmen kaufen) + hohe Eingangs-Rechnungen → Regelbesteuerung lohnt (Vorsteuerabzug).",
-        "Wahl bindet 5 Jahre, nicht jährlich umschwenken."
+        "Seit 2025 gilt (§ 19 UStG): Vorjahresumsatz bis 25.000 € und im laufenden Jahr nicht über 100.000 €. Im Gründungsjahr gibt es keinen Vorjahresumsatz, dann zählt die Grenze von 25.000 € im laufenden Jahr. Der Umsatz, mit dem du sie überschreitest, ist schon regelbesteuert.",
+        "Verkaufst du vor allem an Privatleute und hast wenige Ausgaben mit Umsatzsteuer, spart dir die Regelung Arbeit und macht dich günstiger.",
+        "Verkaufst du an Firmen oder investierst viel (Ware, Technik, Werbung), ist die Regelbesteuerung meist besser, weil du die Vorsteuer zurückbekommst.",
+        "Verzichtest du auf die Regelung, bindet dich das fünf Kalenderjahre (§ 19 Abs. 3 UStG)."
       ],
-      "description": "Bis 25k €/Jahr Umsatz: keine USt → einfacher. Aber bei B2B-Kunden / großen Investitionen: oft NACHTEILIG. Quick-Check + Verlinkung zum Detail-Playbook."
+      "description": "Bis 25.000 € Umsatz im Gründungsjahr musst du keine Umsatzsteuer berechnen und keine Voranmeldungen abgeben. Bei Geschäft mit Firmen oder hohen Anfangsinvestitionen ist das oft ein Nachteil. Kurzer Check hier, die Details im Guide \"Kleinunternehmer\"."
     },
     "konto": {
       "checklist": [
-        "Personalausweis + Steuer-ID",
-        "Bei U18: ggf. Eltern-Mit-Onboarding nötig (Bank-Sache)",
-        "Anschrift-Nachweis (Stromrechnung / Mietvertrag)",
-        "Geschäftsmodell-Kurzbeschreibung"
+        "Personalausweis und Steuer-ID",
+        "Minderjährig: Eltern müssen meist mit unterschreiben, und nicht jede Bank eröffnet Geschäftskonten für Minderjährige",
+        "Gewerbeanmeldung, manche Banken wollen sie sehen",
+        "Kurze Beschreibung deines Geschäfts"
       ],
       "externalLinks": [
         {
-          "label": "→ Anbieter-Vergleich",
-          "url": "/anbieter#banking-de"
+          "label": "Anbieter-Vergleich Geschäftskonten",
+          "url": "/anbieter?cat=Banking%20DE"
+        },
+        {
+          "label": "Kontist (Anbieterprofil)",
+          "url": "/anbieter/kontist"
+        },
+        {
+          "label": "Holvi (Anbieterprofil)",
+          "url": "/anbieter/holvi"
+        },
+        {
+          "label": "Finom (Anbieterprofil)",
+          "url": "/anbieter/finom"
+        },
+        {
+          "label": "Sparkasse (Anbieterprofil)",
+          "url": "/anbieter/sparkasse"
         }
       ],
       "extendedNotes": [
-        "Einige Neobanken (z.B. Kontist) lehnen U18-Konten kategorisch ab. Holvi und Finom sind hier offener.",
-        "Hausbank-Konto (Sparkasse, Volksbank): bei U18 zwingend mit Eltern-Mit-Unterschrift."
+        "Ein separates Konto ist für Einzelunternehmer nicht Pflicht, macht aber die Buchhaltung und eine Prüfung durch das Finanzamt viel einfacher. Manche Banken verbieten in ihren Bedingungen, ein Privatkonto geschäftlich zu nutzen.",
+        "Bist du minderjährig, frag vor dem Antrag, ob die Bank dich annimmt und was sie von deinen Eltern braucht. Die Regeln unterscheiden sich von Bank zu Bank."
       ],
-      "description": "Auch als Einzelunternehmer wichtig, saubere Trennung privat/business. Holvi/Finom/Qonto/Kontist für schnellen Onboarding."
+      "description": "Nicht Pflicht, aber sinnvoll: ein eigenes Konto für das Geschäft. Online-Banken eröffnen meist schneller, Filialbanken bieten einen festen Ansprechpartner."
     },
     "buchhaltung": {
       "checklist": [
-        "Buchhaltungs-Tool wählen (Lexoffice, sevDesk, Buchhaltungsbutler, Easybill)",
-        "Bank-Konto verknüpfen",
-        "Belege digital sammeln (Drive/Dropbox + Tool-Upload)",
-        "Rechnungs-Template (mit Pflichtangaben)",
-        "EÜR jährlich an Finanzamt via ELSTER",
-        "Bei > 25k Umsatz: USt-Voranmeldung quartalsweise / monatlich"
+        "Buchhaltungs-Tool wählen (z. B. Lexoffice, sevDesk, BuchhaltungsButler, Accountable) oder einen Steuerberater beauftragen",
+        "Geschäftskonto mit dem Tool verbinden",
+        "Belege digital sammeln, Buchungsbelege 8 Jahre aufbewahren (§ 147 Abs. 3 AO)",
+        "Rechnungsvorlage mit allen Pflichtangaben anlegen",
+        "Einmal im Jahr: Einnahmen-Überschuss-Rechnung (Anlage EÜR) mit der Einkommensteuererklärung über ELSTER",
+        "Ohne Kleinunternehmerregelung: Umsatzsteuer-Voranmeldungen vierteljährlich, monatlich ab mehr als 9.000 € Umsatzsteuer im Vorjahr",
+        "Seit 2025 musst du E-Rechnungen von Firmen empfangen können, ein E-Mail-Postfach reicht dafür"
       ],
       "externalLinks": [
         {
-          "label": "→ Anbieter-Vergleich Buchhaltung",
-          "url": "/anbieter#buchhaltung"
+          "label": "Anbieter-Vergleich Buchhaltung",
+          "url": "/anbieter?cat=Buchhaltung"
+        },
+        {
+          "label": "Lexoffice (Anbieterprofil)",
+          "url": "/anbieter/lexoffice"
+        },
+        {
+          "label": "sevDesk (Anbieterprofil)",
+          "url": "/anbieter/sevdesk"
+        },
+        {
+          "label": "BuchhaltungsButler (Anbieterprofil)",
+          "url": "/anbieter/buchhaltungsbutler"
+        },
+        {
+          "label": "Accountable (Anbieterprofil)",
+          "url": "/anbieter/accountable"
         }
       ],
-      "description": "Pflicht: EÜR (Einnahmen-Überschuss-Rechnung) jährlich an Finanzamt. Lexoffice / sevDesk / Buchhaltungsbutler ab 9 €/Mon."
+      "extendedNotes": [
+        "Selbst machen: Bei einem Einzelunternehmen mit überschaubar vielen Belegen schaffen viele die EÜR mit einem Tool selbst. Abgeben: Ein Steuerberater rechnet nach der Steuerberatervergütungsverordnung ab, die Höhe hängt von Umsatz und Belegmenge ab. Frag vorher nach einem Festpreis-Angebot.",
+        "Neben Steuern läuft die Krankenversicherung: Als hauptberuflich Selbstständiger zahlst du sie allein. Der Mindestbeitrag zur gesetzlichen Krankenversicherung liegt 2026 laut Bundesgesundheitsministerium bei 222,80 € im Monat ohne und 230,71 € mit Krankengeldanspruch, Pflegeversicherung kommt dazu."
+      ],
+      "description": "Pflicht ist die Einnahmen-Überschuss-Rechnung (EÜR) einmal im Jahr, dazu Umsatzsteuer-Voranmeldungen, wenn du nicht Kleinunternehmer bist. Buchhaltungs-Tools kosten meist 10 bis 30 € im Monat, ein Steuerberater mehr."
     },
     "ihk": {
       "externalLinks": [
         {
-          "label": "IHK finden",
-          "url": "https://www.ihk.de/finden"
+          "label": "IHK-Finder",
+          "url": "https://www.ihk.de/ihk-finder"
         }
       ],
       "extendedNotes": [
-        "Bei Freiberuflern: keine IHK-Pflicht, ggf. zuständige Berufskammer (Ärztekammer, Anwaltskammer).",
-        "Bei reinen Online-Verkäufern (Amazon FBA, Shopify) ohne IHK-Bezug zur Region: trotzdem Pflicht-Mitglied wenn Gewerbe."
+        "Freiberufler sind nicht IHK-Mitglied. Für manche Berufe gibt es stattdessen eine Kammer (Ärzte, Anwälte, Steuerberater, Architekten).",
+        "Beitragsfrei bist du als Einzelunternehmer ohne Handelsregistereintrag, solange dein Gewerbeertrag bzw. Gewinn 5.200 € nicht übersteigt (§ 3 Abs. 3 IHKG).",
+        "Existenzgründer zahlen im Jahr der Gründung und im Folgejahr weder Grundbeitrag noch Umlage, im dritten und vierten Jahr keine Umlage, solange der Gewinn 25.000 € nicht übersteigt. Voraussetzung: In den fünf Jahren davor hattest du keine Einkünfte aus Gewerbe, selbstständiger Arbeit oder Land- und Forstwirtschaft und warst an keiner Kapitalgesellschaft mit mehr als 10 % beteiligt (§ 3 Abs. 3 IHKG).",
+        "Auch wenn du nur online verkaufst, bist du Mitglied der IHK an deinem Betriebssitz."
       ],
-      "description": "Pflichtmitgliedschaft ab Gewerbeanmeldung. Du musst nichts tun. Im 1. Jahr meist 0 € Beitrag bei < 5.200 € Gewinn."
+      "description": "Mit der Gewerbeanmeldung wirst du automatisch IHK-Mitglied, bei Handwerk Mitglied der Handwerkskammer. Als Gründer ohne Handelsregistereintrag zahlst du in den ersten beiden Jahren meist nichts, wenn dein Gewinn unter 25.000 € bleibt."
     }
   },
   "holding": {
+    "ist-pruefen": {
+      "checklist": [
+        "Gibt es die operative GmbH schon? Dann bringst du deine Anteile später in die Holding ein (Anteilstausch)",
+        "Gibt es noch keine GmbH? Dann zuerst die Holding gründen und die operative GmbH von der Holding gründen lassen. Das ist der einfachste Weg",
+        "Wie viel wird die operative GmbH ausschütten oder irgendwann verkauft? Ohne nennenswerte Gewinne lohnt der Aufwand selten",
+        "Willst du Geld privat entnehmen? Ausschüttungen von der Holding an dich werden noch einmal besteuert",
+        "Hält die operative GmbH Grundstücke? Dann Grunderwerbsteuer beim Anteilstausch mit dem Steuerberater prüfen"
+      ],
+      "extendedNotes": [
+        "Der Vorteil entsteht nur, wenn Gewinne in der Holding bleiben und dort wieder angelegt werden. Brauchst du das Geld privat, zahlst du bei der Ausschüttung von der Holding an dich Abgeltungsteuer bzw. Teileinkünfteverfahren, und der Vorteil schrumpft.",
+        "Zwei GmbHs heißen doppelte Kosten: zwei Jahresabschlüsse, zwei Steuererklärungen, zwei IHK-Beiträge, zwei Einträge im Transparenzregister."
+      ]
+    },
     "holding-name": {
       "fields": [
         {
           "name": "holding_name",
           "label": "Holding-Name"
         }
+      ],
+      "extendedNotes": [
+        "Für den Namen gelten dieselben Regeln wie bei jeder GmbH: Zusatz \"GmbH\", Unterscheidbarkeit von Firmen am selben Ort (§ 30 HGB), nichts Irreführendes.",
+        "Ein neutraler Name ohne Bezug zum operativen Geschäft ist praktisch, wenn die Holding später weitere Beteiligungen hält oder die operative GmbH verkauft wird."
+      ]
+    },
+    "holding-gruenden": {
+      "checklist": [
+        "Gründung wie im Guide \"GmbH gründen\": Notar, Konto, Einzahlung, Handelsregister",
+        "Unternehmensgegenstand passend wählen, z. B. Erwerb, Halten und Verwalten von Beteiligungen und eigenem Vermögen",
+        "Stammkapital: mind. 25.000 € (oder als UG ab 1 €, dann gilt die Rücklagenpflicht)",
+        "Fragebogen zur steuerlichen Erfassung für die Holding, Transparenzregister, ggf. IHK",
+        "Reine Holding ohne Gewerbebetrieb: beim Gewerbeamt klären, ob eine Gewerbeanmeldung nötig ist"
+      ],
+      "externalLinks": [
+        {
+          "label": "Guide GmbH gründen",
+          "url": "/playbook/gmbh-gruendung"
+        },
+        {
+          "label": "Holding-Designer im Dashboard",
+          "url": "/cockpit/holding-designer"
+        }
+      ],
+      "extendedNotes": [
+        "Registerkosten: 225 € Eintragung plus 75 € Abrufgebühr (Nr. 2100 und 6000 HRegGebV). Mit Sacheinlage, also wenn du die Anteile an der operativen GmbH gleich bei der Gründung einbringst, 360 € plus 120 € (Nr. 2101).",
+        "Gründet die Holding danach die operative GmbH, ist die Holding deren Gesellschafterin. Die Beteiligungsquote stimmt dann von Anfang an, und es gibt keine Sperrfrist aus einer Einbringung."
       ]
     },
     "anteile-einbringen": {
-      "warning": "7-Jahres-Sperrfrist: Verkauf der eingebrachten Anteile innerhalb 7 Jahren = rückwirkende Versteuerung.",
-      "description": "Nach §21 UmwStG steuerneutral, aber 7 Jahre Sperrfrist beachten."
+      "checklist": [
+        "Anteilstausch: Du überträgst deine Anteile an der operativen GmbH auf die Holding und bekommst dafür neue Holding-Anteile (§ 21 UmwStG)",
+        "Antrag auf Buchwertansatz beim Finanzamt der Holding, sonst gilt der gemeine Wert und du versteuerst die stillen Reserven",
+        "Voraussetzung für den Buchwert: Die Holding hat danach die Mehrheit der Stimmrechte an der operativen GmbH (qualifizierter Anteilstausch)",
+        "Übertragung der GmbH-Anteile notariell beurkunden (§ 15 Abs. 3 GmbHG), neue Gesellschafterliste über den Notar",
+        "Transparenzregister beider Gesellschaften aktualisieren"
+      ],
+      "warning": "Verkauft die Holding die eingebrachten Anteile innerhalb von sieben Jahren, wird der Einbringungsgewinn rückwirkend bei dir versteuert, je abgelaufenem Jahr um ein Siebtel weniger (§ 22 Abs. 2 UmwStG). Plan einen Verkauf in dieser Zeit mit dem Steuerberater.",
+      "extendedNotes": [
+        "Notar und Register: Kosten für die Beurkundung der Einbringung und für die Kapitalerhöhung bzw. Sachgründung der Holding. Lass dir vorher eine Kostenberechnung geben.",
+        "Für diesen Schritt lohnt ein Steuerberater oder Fachanwalt. Ein Formfehler beim Antrag auf Buchwertansatz lässt sich später kaum reparieren. Viele rechnen so etwas nach Stunden ab, die Zeitgebühr liegt bei 16,50 bis 41 € je angefangene Viertelstunde (§ 13 StBVV)."
+      ],
+      "description": "Gibt es die operative GmbH schon, bringst du deine Anteile gegen neue Anteile in die Holding ein. Das geht ohne Steuer zum Buchwert, wenn die Holding danach die Stimmenmehrheit hat und du den Antrag stellst (§ 21 UmwStG). Danach läuft eine Sperrfrist von sieben Jahren."
     },
     "ausschuettung": {
       "checklist": [
-        "Beteiligung ≥ 10 % Pflicht",
-        "Schachtelprivileg dokumentieren",
-        "Ausschüttungsbeschluss notarieren",
-        "Kapitalertragsteuer-Anmeldung"
+        "Beteiligung zu Beginn des Kalenderjahres mind. 10 % für die Körperschaftsteuer-Befreiung (§ 8b Abs. 4 KStG)",
+        "Beteiligung zu Beginn des Erhebungszeitraums mind. 15 % für die Gewerbesteuer-Kürzung (§ 9 Nr. 2a GewStG)",
+        "Gewinnverwendungsbeschluss der operativen GmbH schriftlich protokollieren, ein Notar ist dafür nicht nötig",
+        "Die operative GmbH behält Kapitalertragsteuer ein und meldet sie, auch bei Ausschüttung an die Holding (§ 43 Abs. 1 Satz 3 EStG)",
+        "Die Holding lässt sich die einbehaltene Kapitalertragsteuer über ihre Körperschaftsteuererklärung anrechnen"
       ],
-      "description": "Operative GmbH schüttet an Holding aus → ~1,5 % effektive Steuer (95 % Steuerbefreiung §8b KStG, 5 % als nicht-abzugsfähige BA)."
+      "extendedNotes": [
+        "95 % der Ausschüttung bleiben bei der Holding steuerfrei, 5 % gelten als nicht abziehbare Betriebsausgaben (§ 8b Abs. 1 und 5 KStG). Auf diese 5 % fallen Körperschaft- und Gewerbesteuer an, je nach Hebesatz rund 30 %. So entsteht die Belastung von etwa 1,5 % auf die Ausschüttung.",
+        "Die einbehaltene Kapitalertragsteuer ist Liquidität, die bis zur Veranlagung der Holding fehlt. Plan das bei der Höhe der Ausschüttung ein."
+      ],
+      "description": "Die operative GmbH schüttet an die Holding aus. Mit mindestens 10 % (Körperschaftsteuer) bzw. 15 % Beteiligung (Gewerbesteuer) bleiben 95 % steuerfrei, effektiv rund 1,5 % Steuer (§ 8b KStG, § 9 Nr. 2a GewStG). Kapitalertragsteuer wird trotzdem erst einbehalten und später angerechnet."
     },
     "vermoegensaufbau": {
-      "description": "Holding investiert in ETFs, Immobilien, andere Beteiligungen."
+      "extendedNotes": [
+        "Was die Holding mit dem Geld macht, wird bei ihr besteuert: Zinsen und Mieten voll mit Körperschaft- und ggf. Gewerbesteuer, Dividenden aus Streubesitz unter 10 % ebenfalls voll (§ 8b Abs. 4 KStG). Der 1,5-%-Vorteil gilt nur für Beteiligungen ab 10 bzw. 15 %.",
+        "Gewinne aus dem Verkauf von Aktien bleiben unabhängig von der Beteiligungshöhe zu 95 % steuerfrei (§ 8b Abs. 2 und 3 KStG). Laufende Ausschüttungen aus ETFs und Fonds folgen eigenen Regeln nach dem Investmentsteuergesetz, frag dazu deinen Steuerberater.",
+        "Hält die Holding vor allem Immobilien, prüf mit dem Steuerberater, ob eine eigene vermögensverwaltende GmbH mit erweiterter Gewerbesteuerkürzung sinnvoller ist (siehe Guide \"Immobilien-GmbH\")."
+      ],
+      "description": "Die Holding legt das Geld wieder an: weitere Beteiligungen, Wertpapiere, Immobilien. Achte darauf, welche Erträge begünstigt sind. Streubesitz-Dividenden unter 10 % Beteiligung sind es zum Beispiel nicht."
     },
     "exit-vorbereitung": {
-      "description": "Bei Verkauf operative GmbH durch Holding: nur 5 % steuerpflichtig (§8b KStG)."
+      "extendedNotes": [
+        "Verkauft die Holding ihre Anteile an der operativen GmbH, bleiben 95 % des Gewinns steuerfrei, 5 % gelten als nicht abziehbare Betriebsausgaben (§ 8b Abs. 2 und 3 KStG). Das wirkt auch für die Gewerbesteuer.",
+        "Hast du die Anteile per Anteilstausch eingebracht, achte auf die siebenjährige Sperrfrist (§ 22 Abs. 2 UmwStG). Ein Verkauf in dieser Zeit löst rückwirkend Steuer bei dir aus.",
+        "Käufer prüfen bei der Due Diligence Gesellschafterlisten, Beschlüsse und Verträge zwischen den Gesellschaften. Halte das von Anfang an sauber."
+      ],
+      "description": "Verkauft die Holding die operative GmbH, sind 95 % des Gewinns steuerfrei (§ 8b Abs. 2 und 3 KStG). Bei eingebrachten Anteilen gilt vorher die Sperrfrist von sieben Jahren."
     }
   },
   "kleinunternehmer": {
     "disclaimer": {
-      "warning": "Lies erst den nächsten Schritt (\"Bin ich überhaupt geeignet?\") bevor du irgendwas in ELSTER ankreuzt."
+      "warning": "Lies erst den nächsten Schritt (\"Bin ich überhaupt geeignet?\"), bevor du in ELSTER etwas ankreuzt.",
+      "extendedNotes": [
+        "Seit 1. Januar 2025 sind Umsätze von Kleinunternehmern steuerfrei (§ 19 Abs. 1 UStG). Folge in der Praxis: keine Umsatzsteuer auf deinen Rechnungen, keine Voranmeldungen, aber auch kein Vorsteuerabzug.",
+        "Die Grenze gilt für dein ganzes Unternehmen. Hast du mehrere Tätigkeiten als Einzelunternehmer, zählen alle Umsätze zusammen. Eine GbR oder GmbH, an der du beteiligt bist, ist dagegen ein eigenes Unternehmen."
+      ]
     },
     "check": {
       "checklist": [
-        "Vorjahresumsatz < 25.000 € (bei Neugründung: hochgerechnet aufs Jahr)",
-        "Laufendes Jahr voraussichtlich < 100.000 €",
-        "Hauptkunden = Privatpersonen (B2C)? → KU sinnvoll, weil sie keine Vorsteuer ziehen können",
-        "Hauptkunden = B2B (andere Unternehmen)? → KU eher nachteilig, weil Kunden Vorsteuer wollen",
-        "Hohe Investitionen geplant (Lager, Maschinen, Auto, Werbung)? → Regelbesteuerung lohnt, weil Vorsteuerabzug",
-        "Hohe Vorlieferanten-Rechnungen mit USt? → Regelbesteuerung lohnt"
+        "Vorjahresumsatz höchstens 25.000 € und im laufenden Jahr nicht über 100.000 € (§ 19 Abs. 1 UStG)",
+        "Gründungsjahr: Es zählt die Grenze von 25.000 € im laufenden Jahr, eine Prognose oder Hochrechnung musst du nicht abgeben",
+        "Kunden vor allem Privatleute? Dann bist du ohne Umsatzsteuer günstiger, die Regelung passt oft",
+        "Kunden vor allem Firmen? Die ziehen sich die Umsatzsteuer als Vorsteuer zurück, für sie macht es keinen Unterschied. Dir fehlt aber der Vorsteuerabzug",
+        "Größere Anschaffungen geplant (Ware, Technik, Auto, Werbung)? Mit Regelbesteuerung bekommst du die Vorsteuer zurück",
+        "Verkauf an Firmen in anderen EU-Ländern oder über Marktplätze ins Ausland? Dann vorher mit dem Steuerberater klären"
       ],
-      "warning": "Bei juristischen Personen (UG/GmbH) ist KU-Regelung SELTEN sinnvoll, weil B2B-Geschäft typisch und Vorsteuer-Abzug bei laufenden Kosten wertvoll. Faustregel: KU-Regel passt zu Solo-Selbstständigen mit B2C-Fokus + niedrigen laufenden Kosten."
+      "warning": "Wer im Gründungsjahr die 25.000 € überschreitet, ist ab genau diesem Umsatz regelbesteuert. Die Umsätze davor bleiben steuerfrei. Im laufenden Jahr gilt dasselbe für die 100.000 €. Behalte deinen Umsatz deshalb monatlich im Blick.",
+      "extendedNotes": [
+        "Beispiel aus dem IHK-Merkblatt: Gründung im Mai, bis November 25.000 € Umsatz, im Dezember 5.000 €. Die Umsätze bis November sind steuerfrei, der Dezember-Umsatz ist regelbesteuert.",
+        "Im Folgejahr zählt der tatsächliche Umsatz des Vorjahres. Lag er über 25.000 €, bist du ab 1. Januar regelbesteuert."
+      ]
     },
     "elster": {
       "externalLinks": [
         {
-          "label": "ELSTER: Fragebogen FsE",
-          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsegewjur"
+          "label": "ELSTER: Fragebogen zur steuerlichen Erfassung für Einzelunternehmen (Gewerbe und Freiberufler)",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fseeun"
+        },
+        {
+          "label": "ELSTER: Fragebogen für Kapitalgesellschaften (UG/GmbH)",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsekapg"
+        },
+        {
+          "label": "Mein ELSTER (Anbieterprofil)",
+          "url": "/anbieter/mein-elster"
         }
       ],
       "extendedNotes": [
-        "Achtung: Wahl bindet 5 Jahre, du kannst nicht zwischen KU + Regelbesteuerung jährlich hin und her schalten.",
-        "Falls du dich gegen KU entscheidest, gilt automatisch Regelbesteuerung."
-      ]
+        "Bei Neugründung entscheidest du im Fragebogen zur steuerlichen Erfassung, ob du die Regelung nutzt. Kreuzt du sie an, gibst du keine Umsatzsteuer-Voranmeldungen ab.",
+        "Verzichtest du auf die Regelung (Regelbesteuerung), bindet dich das mindestens fünf Kalenderjahre (§ 19 Abs. 3 UStG). Zurück in die Kleinunternehmerregelung kommst du erst danach per Widerruf zum Jahresbeginn.",
+        "Den Verzicht kannst du bis Ende Februar des übernächsten Jahres erklären. Wer also im ersten Jahr merkt, dass er doch Vorsteuer ziehen will, hat noch Zeit."
+      ],
+      "description": "Im Fragebogen zur steuerlichen Erfassung wählst du die Kleinunternehmerregelung aus. Wirkung: keine Umsatzsteuer auf Rechnungen, keine Voranmeldungen, kein Vorsteuerabzug. Eine Umsatzsteuer-Jahreserklärung musst du nur abgeben, wenn das Finanzamt dich dazu auffordert."
     },
     "rechnung": {
       "checklist": [
-        "Rechnungen OHNE USt-Ausweis ausstellen",
-        "Hinweis: \"Gemäß §19 UStG wird keine Umsatzsteuer berechnet.\" (oder ähnlicher klarer Wortlaut)",
-        "Steuernummer angeben (USt-ID hat KU normalerweise nicht)",
-        "Im B2B: Kunden vorab informieren, dass keine Vorsteuer gezogen werden kann",
-        "Eingangsrechnungen mit USt: USt zwar bezahlen, aber NICHT als Vorsteuer geltend machen (Buchung als Aufwand brutto)"
+        "Vollständiger Name und Anschrift von dir und vom Kunden",
+        "Deine Steuernummer oder USt-IdNr.",
+        "Ausstellungsdatum",
+        "Menge und Art der Ware bzw. Art und Umfang der Leistung",
+        "Betrag in einer Summe, ohne Umsatzsteuer",
+        "Hinweis auf die Steuerbefreiung, z. B. \"Steuerbefreit als Kleinunternehmer nach § 19 UStG\"",
+        "Fortlaufende Rechnungsnummer: nach § 34a UStDV keine Pflichtangabe mehr, für deine Buchhaltung trotzdem sinnvoll"
       ],
-      "warning": "Wenn du versehentlich USt auf einer Rechnung ausweist, schuldest du diese USt dem Finanzamt, auch als Kleinunternehmer (§14c UStG).",
-      "description": "Pflicht-Hinweis auf JEDER Rechnung: \"Gemäß §19 UStG wird keine Umsatzsteuer berechnet.\" Sonst Aberkennung möglich."
+      "externalLinks": [
+        {
+          "label": "§ 34a UStDV (Rechnungen von Kleinunternehmern)",
+          "url": "https://www.gesetze-im-internet.de/ustdv_1980/__34a.html"
+        }
+      ],
+      "warning": "Weist du versehentlich Umsatzsteuer aus, schuldest du sie dem Finanzamt, auch als Kleinunternehmer (§ 14c UStG). Korrigier die Rechnung dann schnell.",
+      "extendedNotes": [
+        "E-Rechnung: Seit 2025 musst du E-Rechnungen empfangen können, ein E-Mail-Postfach reicht. Selbst darfst du deine Rechnungen als Kleinunternehmer weiter als PDF oder Papier schicken (§ 34a Satz 3 UStDV).",
+        "Eingangsrechnungen mit Umsatzsteuer buchst du brutto als Ausgabe. Die Umsatzsteuer darauf bekommst du nicht zurück.",
+        "Eine USt-IdNr. bekommst du auch als Kleinunternehmer auf Antrag beim BZSt. Brauchst du sie, etwa für Einkäufe oder Leistungen aus anderen EU-Ländern, können damit eigene Meldepflichten entstehen."
+      ],
+      "description": "Seit 2025 schreibt § 34a UStDV vor, was auf der Rechnung eines Kleinunternehmers stehen muss: Namen und Anschriften, Steuernummer oder USt-IdNr., Datum, Leistung, Betrag und der Hinweis, dass die Steuerbefreiung für Kleinunternehmer gilt."
     },
     "vorsteuer-falle": {
-      "description": "Bei großen Investitionen (Lager-Aufbau, Maschinen, Fahrzeug, Werbe-Push) lohnt der Verzicht auf KU oft. Beispiel: 50k € Werbe-Investment = 8k Vorsteuer verloren."
+      "extendedNotes": [
+        "Rechenbeispiel: Du kaufst im ersten Jahr Ware und Technik für 30.000 € netto ein. Als Kleinunternehmer zahlst du 5.700 € Umsatzsteuer mit und bekommst sie nicht zurück. Mit Regelbesteuerung holst du sie als Vorsteuer wieder.",
+        "Umgekehrt: Verkaufst du an Privatleute und hast kaum Ausgaben mit Umsatzsteuer, müsstest du mit Regelbesteuerung 19 % auf deine Preise aufschlagen oder von deiner Marge abgeben.",
+        "Rechne beide Varianten für die ersten zwei Jahre durch, bevor du dich festlegst. Der Verzicht bindet dich fünf Jahre."
+      ],
+      "description": "Bei großen Anschaffungen am Anfang (Ware, Technik, Fahrzeug, Werbung) verlierst du als Kleinunternehmer die Vorsteuer. Beispiel: 30.000 € netto Einkauf heißen 5.700 € Umsatzsteuer, die du nicht zurückbekommst."
     },
     "wechsel": {
       "checklist": [
-        "USt-ID beim BZSt beantragen",
-        "Rechnungs-Templates auf USt-Ausweis umstellen",
-        "USt-Voranmeldung beim FA monatlich oder quartalsweise (je nach Umsatz)",
-        "Kunden vorinformieren (\"ab nächstem Jahr +19 % auf Rechnungen\")",
-        "Buchhaltungs-Tool umstellen (Lexoffice, sevDesk, etc.)",
-        "StB konsultieren, Wechsel kann komplex sein"
+        "Umsatz laufend mitschreiben, damit du merkst, wann du 25.000 € (Gründungsjahr) bzw. 100.000 € (laufendes Jahr) überschreitest",
+        "Rechnungsvorlage auf Umsatzsteuer-Ausweis und alle Pflichtangaben nach § 14 UStG umstellen",
+        "Umsatzsteuer-Voranmeldungen über ELSTER: vierteljährlich, monatlich ab mehr als 9.000 € Umsatzsteuer im Vorjahr",
+        "Preise prüfen: Privatkunden zahlen künftig 19 % (bzw. 7 %) mehr, oder deine Marge sinkt",
+        "Laufende Verträge und Abos auf Brutto-/Netto-Preise prüfen",
+        "Buchhaltungs-Tool umstellen",
+        "Ab 2027 bzw. 2028 gilt je nach Vorjahresumsatz die Pflicht, E-Rechnungen an Firmen zu verschicken"
       ],
-      "description": "Bei Überschreiten 25k Vorjahr ODER 100k erwartet im laufenden Jahr: ab Folgejahr USt-pflichtig. Frühzeitig vorbereiten, Buchhaltung muss umgestellt werden."
+      "extendedNotes": [
+        "Bei Überschreiten der 100.000 € im laufenden Jahr (oder der 25.000 € im Gründungsjahr) gilt die Regelbesteuerung sofort ab diesem Umsatz, nicht erst im nächsten Jahr.",
+        "Lag der Vorjahresumsatz über 25.000 €, bist du ab 1. Januar regelbesteuert.",
+        "Für Waren und Wirtschaftsgüter, die du als Kleinunternehmer gekauft hast und weiter nutzt, kann eine Vorsteuerberichtigung nach § 15a UStG möglich sein. Das lohnt sich vor allem bei teurer Technik oder Fahrzeugen, frag deinen Steuerberater."
+      ],
+      "description": "Überschreitest du im Gründungsjahr 25.000 € oder im laufenden Jahr 100.000 €, bist du ab genau diesem Umsatz regelbesteuert. Lag der Vorjahresumsatz über 25.000 €, ab 1. Januar. Bereite Rechnungen, Preise und Buchhaltung vorher vor."
     }
   },
   "marke-anmelden": {
@@ -794,18 +1114,19 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "TMView ist das umfassendste EU-Tool, sucht parallel in DPMA, EUIPO und allen nationalen Registern. Unbedingt nutzen, nicht nur DPMA.",
-        "Suche nach phonetischen Ähnlichkeiten (z.B. \"Krea\" findet \"Kreya\", \"Crea\"), IDENTITÄTS-Recherche reicht nicht, ÄHNLICHKEITS-Recherche ist Pflicht für Risiko-Assessment."
+        "TMview durchsucht die Register vieler Ämter auf einmal, darunter DPMA und EUIPO. Nutz es zusätzlich zum DPMA-Register.",
+        "Such nach Ähnlichkeit, nicht nur nach dem exakten Wort. Kollisionen entstehen auch durch ähnlichen Klang oder ähnliche Schreibweise (\"Krea\", \"Kreya\", \"Crea\") in ähnlichen Waren- oder Dienstleistungsklassen.",
+        "Weder DPMA noch EUIPO prüfen bei der Anmeldung, ob es ältere ähnliche Marken gibt. Das musst du selbst tun. Inhaber älterer Marken können nach der Veröffentlichung Widerspruch einlegen.",
+        "Selbst recherchieren kostet nichts. Eine Ähnlichkeitsrecherche durch einen Markenanwalt oder Recherchedienst kostet extra, lohnt sich aber, wenn du viel Geld in den Namen stecken willst."
       ]
     },
     "scope": {
       "extendedNotes": [
-        "Faustregel: Wenn du nur DACH bedienst → DE-Marke + ggf. AT (110 €) / CH (550 CHF) separat. Wenn EU-weit → EU-Marke (deutlich günstiger pro Land). Wenn US/Asia geplant → Madrid-System (siehe eigener Step).",
-        "EU-Marke zählt als \"identische Marke\" in allen 27 EU-Ländern, bei Konflikt mit nur einer nationalen Marke (z.B. eine ältere FR-Marke) kann sie komplett scheitern (\"all-or-nothing\").",
-        "Best-Practice für DACH-Brands ohne EU-Ambitionen: DE-Marke (290 €) + AT (110 € via Patentamt.at) + CH (550 CHF via IGE.ch) = ~950 € total, drei separate Marken statt einer EU-Marke mit Konflikt-Risiko.",
-        "Bei späterem Ausbau: DE/EU-Marke kann jederzeit als Basis für Madrid-System dienen (5-Jahres-Abhängigkeit, siehe Madrid-Step).",
-        "Schweiz ist NICHT in EU-Marke enthalten, Pflicht-Anmeldung beim Eidgenössischen Institut für Geistiges Eigentum (IGE) separat.",
-        "UK ist seit Brexit NICHT mehr in EU-Marke, separate UK-Marke (UKIPO) ab £170 oder via Madrid."
+        "Deutsche Marke (DPMA): 290 € online für bis zu drei Klassen, jede weitere Klasse 100 € (Nr. 331 000 und 331 300 PatKostG). Gilt nur in Deutschland.",
+        "Unionsmarke (EUIPO): gilt in allen EU-Staaten. Grundgebühr laut EUIPO 850 € für eine Klasse, 50 € für die zweite, 150 € für jede weitere. Sie ist einheitlich: Eine ältere Marke in nur einem EU-Land kann die ganze Anmeldung zu Fall bringen.",
+        "Schweiz und Vereinigtes Königreich gehören nicht zur EU-Marke. Dort brauchst du eine eigene Anmeldung beim jeweiligen Amt (IGE bzw. UKIPO) oder eine Benennung über das Madrid-System.",
+        "Faustregel: Verkaufst du nur in Deutschland, reicht oft die deutsche Marke. Verkaufst du in mehreren EU-Ländern oder über Amazon in der EU, ist die Unionsmarke meist günstiger als mehrere nationale Marken.",
+        "Mit einer deutschen oder EU-Marke als Basis kannst du später über das Madrid-System Schutz in weiteren Ländern beantragen (siehe Schritt \"Internationalisierung\")."
       ]
     },
     "marken-typ": {
@@ -816,14 +1137,12 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "Faustregel: Wortmarke IMMER ZUERST. Schützt den Namen unabhängig vom Logo. Logos können sich ändern, Namen typischerweise nicht.",
-        "Wenn Budget für nur eine Marke: Wortmarke gewinnt 9/10 mal, sie schützt am breitesten (jede grafische Variation deines Namens).",
-        "Wort-Bild-Marke ist GEFÄHRLICH: Schutz nur für die EXAKTE Kombi. Bei späterem Logo-Redesign → Schutz weg. Lieber 2 separate Anmeldungen (Wort + Bild).",
-        "Bildmarke (nur Logo) wird gebraucht wenn Logo besonders einzigartig ist (z.B. Apple-Apfel, Nike-Swoosh) und Brand-Erkennung über das Visual läuft.",
-        "3D-Marken (Form, Verpackung) sind sehr schwer durchzubekommen, typisch nur ikonische Formen (Toblerone-Dreieck, Coca-Cola-Flasche). Scope: §3 MarkenG.",
-        "Hörmarken: musikalische Notation (kein Audio-File!) muss eingereicht werden. Selten genutzt außer bei Audio-Brands.",
-        "Position-/Bewegungs-/Multimedia-Marken: möglich seit 2019 (TM-Reform), in der Praxis kaum bei E-Commerce-Brands.",
-        "Strategischer Stack für seriöse Brands: 1) Wortmarke (Name), 2) Bildmarke (Logo solo), 3) optional Wort-Bild für hauptsächliche Verwendung."
+        "Faustregel: Zuerst die Wortmarke. Sie schützt den Namen unabhängig von Schrift und Logo.",
+        "Wort-Bild-Marke: Geschützt ist die Kombination, so wie eingetragen. Gegen ähnliche Namen in anderer Gestaltung hilft sie weniger als eine Wortmarke. Ist dein Name allein schwach (beschreibend), kommt er manchmal nur als Wort-Bild-Marke durch.",
+        "Bildmarke (nur Logo): sinnvoll, wenn Kunden dich über das Zeichen erkennen. Bei einem Logo-Redesign kann eine neue Anmeldung nötig werden.",
+        "Formmarken (Verpackung, Produktform) kommen nur durch, wenn die Form unterscheidungskräftig ist und nicht technisch bedingt.",
+        "Klangmarken, Positions-, Bewegungs- und Multimediamarken sind seit der Reform 2019 möglich, für die meisten Shops aber nicht nötig.",
+        "Wenn das Budget reicht: Wortmarke für den Namen und Bildmarke oder Wort-Bild-Marke für das Logo. Ist nur eine drin: Wortmarke."
       ]
     },
     "klassen": {
@@ -836,19 +1155,11 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       ],
       "externalLinks": [
         {
-          "label": "TMclass Klassen-Datenbank (harmonisiert)",
-          "url": "https://www.tmdn.org/tmclass/"
+          "label": "DPMA: Marken klassifizieren (einheitliche Klassifikationsdatenbank eKDB)",
+          "url": "https://www.dpma.de/recherchieren/klassifikationen/marken-klassifizieren"
         },
         {
-          "label": "DPMA Klassen-Hilfe + ELS-Liste",
-          "url": "https://www.dpma.de/marken/klassifikation/index.html"
-        },
-        {
-          "label": "EUIPO Goods & Services Builder",
-          "url": "https://euipo.europa.eu/ohimportal/de/eu-trade-mark-classes-of-goods-and-services"
-        },
-        {
-          "label": "WIPO Nice Classification 13-2026",
+          "label": "WIPO: Nizza-Klassifikation",
           "url": "https://www.wipo.int/classifications/nice/en/"
         }
       ],
@@ -877,219 +1188,193 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Klasse 43: Verpflegung, Beherbergung, Hotels/Restaurants",
         "Klasse 44: Schönheits-/Gesundheitspflege (Salon/Klinik), Tierpflege, Salon/Spa-Brands",
         "Klasse 45: Rechtsberatung, Sicherheitsdienste, Online-Dating, Persönliche Dienste",
-        "REGEL: Bei E-Commerce IMMER Klasse 35 dazu (Werbung + Online-Shop), wer das vergisst, hat keinen Schutz für die Online-Verkaufstätigkeit selbst.",
-        "REGEL: NICHT mehr Klassen als nötig, benutzungspflichtig nach 5 Jahren! Wenn du in einer Klasse 5 Jahre nicht aktiv bist, kann ein Wettbewerber Löschung beantragen (DPMA 100 € / EUIPO 630 € Antragsgebühr).",
-        "REGEL: Konkret formulieren! 'Bekleidung' = unspezifisch, oft Beanstandung. Besser: 'T-Shirts, Hoodies, Caps, Jogginghosen'.",
-        "Nutze IMMER harmonisierte Begriffe aus TMclass (HDB-Liste), beschleunigt Anmeldung, vermeidet Beanstandung."
+        "Bei E-Commerce Klasse 35 prüfen: Sie umfasst Einzel- und Online-Handelsdienstleistungen für bestimmte Waren. Den Schutz für die Waren selbst bekommst du aber nur über deren Klassen (z. B. 3, 25).",
+        "Nicht mehr Klassen als nötig: Nach fünf Jahren musst du die Marke für die eingetragenen Waren und Dienstleistungen ernsthaft benutzen, sonst kann jeder den Verfall beantragen. Beim DPMA kostet so ein Antrag nur 100 € (Nr. 333 400 PatKostG).",
+        "Konkret formulieren: \"T-Shirts, Kapuzenpullover, Mützen\" statt nur \"Bekleidung\" ist klarer und spätere Benutzung leichter nachzuweisen.",
+        "Das DPMA bittet darum, möglichst nur Begriffe aus der einheitlichen Klassifikationsdatenbank (eKDB) zu verwenden, das beschleunigt die Bearbeitung. Beim EUIPO heißt das Gegenstück TMclass."
       ],
-      "description": "Marken werden für 1-45 Klassen registriert (Nizza-Klassifikation, 13. Edition / NCL 13-2026, in Kraft seit 1.1.2026). DPMA: Grundgebühr deckt 3 Klassen ab. EUIPO: Grundgebühr 1 Klasse, +50 € für 2., +150 € pro weitere."
+      "description": "Marken werden für Waren und Dienstleistungen aus 45 Klassen eingetragen (Nizza-Klassifikation). Beim DPMA deckt die Anmeldegebühr von 290 € bis zu drei Klassen ab, jede weitere kostet 100 €. Beim EUIPO deckt die Grundgebühr eine Klasse ab."
     },
     "logo-prep": {
       "checklist": [
-        "Logo als Vektor (AI/SVG) vorhanden, sonst nachvektorisieren lassen (Fiverr ~30 €)",
-        "PNG-Export 1.000 × 1.000 px, 300 dpi, Hintergrund transparent oder weiß",
-        "Falls farbig: separate B/W-Version anlegen (für strategische Schutz-Wahl)",
-        "Datei-Größe < 2 MB (DPMA) bzw. < 4 MB (EUIPO)",
-        "KEIN zusätzlicher Text außerhalb des Markenelements in der Datei (kein 'Logo-Mockup-Layout')",
-        "Markenbeschreibung in 1-2 Sätzen vorbereiten (Pflichtfeld bei Wort-Bild-Marken)",
-        "Bei Farb-Anmeldung: PANTONE / RGB / HEX-Werte dokumentieren",
-        "Logo-Test: gut lesbar in S/W-Druck UND in 16x16 Favicon-Größe (Skalierbarkeits-Check)"
+        "Logo als Vektordatei (AI, SVG, EPS) und als hochauflösende Bilddatei",
+        "In der Datei nur das Zeichen, kein Mockup, kein Hintergrundbild, keine Zusatztexte",
+        "Farbe festlegen: Anmeldung in Farbe oder Schwarz-Weiß, je nachdem, wie du das Logo nutzt",
+        "Farbangaben (z. B. Pantone, RGB, HEX) notieren, falls in Farbe angemeldet",
+        "Dateiformate und Größen nach den Vorgaben des Amts im Anmeldeformular prüfen",
+        "Lesbarkeit in klein testen (Favicon, Etikett)"
       ],
       "externalLinks": [
+        {
+          "label": "DPMAdirektWeb (Online-Anmeldung)",
+          "url": "https://www.dpma.de/schuetzen/elektronische-anmeldung/dpmadirektweb"
+        },
         {
           "label": "Fiverr (Logo-Vektorisierung)",
           "url": "https://www.fiverr.com"
-        },
-        {
-          "label": "DPMA Format-Anforderungen",
-          "url": "https://www.dpma.de/marken/anmeldung/anmeldung_dpmadirektweb/index.html"
         }
       ],
       "extendedNotes": [
-        "S/W vs. Farbe, strategische Wahl: S/W-Anmeldung GALT bis ~2017 als 'schützt alle Farben'. Seit EuGH-Urteil 'Specsavers' (2013) und neuer Praxis: nur eingeschränkt. Heute Best-Practice: in der Hauptverwendungsfarbe anmelden.",
-        "Wenn Logo später leicht angepasst wird (Farb-Refresh, Schrift-Tweak): bestehende Marke gilt weiter solange Kerncharakter erhalten. Bei größerem Redesign → neu anmelden.",
-        "Häufige Ablehnungsgründe: Logo enthält generische Begriffe ('Premium', 'Bio', 'Eco' isoliert), Logo zu ähnlich zu bestehender Marke (TMView!), beschreibender Charakter.",
-        "Pro-Tipp: Vor Einreichung Logo durch DPMA-Praxis-Test: rein grafische Elemente werden eher akzeptiert als reine Schrift-Logos (die in Wortmarke gehören).",
-        "Wenn du Logo + Markennamen zusammen schützen willst: lieber 2 separate Anmeldungen (Wortmarke + Bildmarke) statt 1 Wort-Bild-Marke, mehr Flexibilität, kaum Mehrkosten bei DPMA (290 € + 290 €)."
+        "Angemeldet wird genau das Bild in der Datei. Änderst du das Logo später stark, kann eine neue Anmeldung nötig werden. Kleine Anpassungen, die den Gesamteindruck nicht ändern, sind meist unproblematisch.",
+        "Häufige Ablehnungsgründe: Das Zeichen beschreibt nur die Ware (\"Bio\", \"Premium\", \"Eco\" allein), es fehlt Unterscheidungskraft (§ 8 MarkenG, Art. 7 UMV).",
+        "Selbst machen oder abgeben: Hast du nur ein Pixel-Logo, vektorisiert ein Designer es oft für wenig Geld. Ein komplett neues Logo kostet deutlich mehr."
       ],
-      "description": "DPMA: PNG/JPG/PDF, max 2 MB, mind. 300 dpi. EUIPO: PNG/JPG, max 4 MB. Dateiformat-Standards einhalten, sonst formelle Beanstandung + 4-8 Wochen Verzögerung."
+      "description": "Für Bild- und Wort-Bild-Marken lädst du eine Bilddatei hoch. Formate und Dateigrößen stehen im Anmeldeformular des jeweiligen Amts. Ist die Datei unbrauchbar, fordert das Amt nach und die Anmeldung verzögert sich."
     },
     "anmeldung": {
       "checklist": [
-        "DPMA Schritt 1: 'Markenanmeldung' Formular wählen (W7005 / Online-Variante)",
-        "DPMA Schritt 2: Anmeldername + Adresse (Inhaber = Firma ODER natürliche Person, Wechsel später aufwendig)",
-        "DPMA Schritt 3: Markendarstellung, Wortmarke (Text-Eingabe) ODER Logo-Datei hochladen",
-        "DPMA Schritt 4: Markentyp wählen (Wort/Bild/Wort-Bild aus voriger Entscheidung)",
-        "DPMA Schritt 5: Nizza-Klassen + Waren/Dienstleistungs-Liste eintragen (max 3 Klassen für Grundgebühr)",
-        "DPMA Schritt 6: Erklärungen (Wahrheits-Checkboxen, Vertretung)",
-        "DPMA Schritt 7: Optional: Beschleunigte Prüfung ankreuzen (+200 €, Halbierung Bearbeitungszeit)",
-        "DPMA Schritt 8: Zahlungs-Optionen, SEPA-Lastschriftmandat ODER Überweisung (Lastschrift schneller)",
-        "DPMA Schritt 9: Empfangsbestätigung + Aktenzeichen sicher speichern (PDF + Ordner-Backup)",
-        "EUIPO Schritt 1: Account erstellen (separat von DPMA, gleicher Login funktioniert nicht)",
-        "EUIPO Schritt 2: 'File a trade mark' → Fast-Track wählen (Voraussetzung: harmonisierte Klassen-Begriffe + Online-Zahlung)",
-        "EUIPO Schritt 3: Standardform Klassen-Wahl ODER Eigene Beschreibung (Eigene = höhere Ablehnungsrate)",
-        "EUIPO Schritt 4: Pre-Grant Search Report ansehen (kostenfrei, Liste ähnlicher Marken)",
-        "EUIPO Schritt 5: Zahlung via Kreditkarte ODER Konto-Vorab-Aufladung"
+        "DPMA: DPMAdirektWeb öffnen, Markenanmeldung wählen",
+        "Anmelder eintragen: Firma oder Person, der die Marke gehören soll. Bei einer GmbH die GmbH, nicht du privat",
+        "Markenform wählen und Marke angeben (Text oder Bilddatei)",
+        "Waren und Dienstleistungen mit Klassen eintragen, möglichst mit Begriffen aus der eKDB",
+        "Optional: beschleunigte Prüfung beantragen (200 €)",
+        "Gebühr zahlen, per SEPA-Mandat oder Überweisung mit Aktenzeichen",
+        "Empfangsbestätigung mit Aktenzeichen speichern",
+        "EUIPO: Nutzerkonto anlegen und online anmelden, Fast Track geht mit Begriffen aus der Klassifikationsdatenbank und sofortiger Zahlung"
       ],
       "externalLinks": [
         {
-          "label": "DPMAdirektWeb (Online ohne Login)",
-          "url": "https://direkt.dpma.de"
+          "label": "DPMAdirektWeb (Online-Anmeldung)",
+          "url": "https://www.dpma.de/schuetzen/elektronische-anmeldung/dpmadirektweb"
         },
         {
-          "label": "DPMAdirektPro (Signaturkarte für Pros)",
-          "url": "https://www.dpma.de/service/e_dienstleistungen/dpmadirektpro/index.html"
+          "label": "DPMAdirektPro (Software mit Signaturkarte)",
+          "url": "https://www.dpma.de/schuetzen/elektronische-anmeldung/dpmadirektpro"
         },
         {
-          "label": "EUIPO User Area + Anmeldung",
-          "url": "https://euipo.europa.eu/ohimportal/de/user-area"
+          "label": "DPMA: Gebühren für Marken",
+          "url": "https://www.dpma.de/service/gebuehren/marken/index.html"
         },
         {
-          "label": "EUIPO Fee Calculator",
-          "url": "https://euipo.europa.eu/ohimportal/en/fees-payable-direct-to-euipo"
+          "label": "Patentkostengesetz, Gebührenverzeichnis (Marken ab Nr. 331 000)",
+          "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html"
         },
         {
-          "label": "WIPO Madrid (Antrag)",
-          "url": "https://www.wipo.int/madrid/en/"
+          "label": "EUIPO (Online-Anmeldung und Gebühren)",
+          "url": "https://euipo.europa.eu/eSearch"
         }
       ],
       "extendedNotes": [
-        "DPMA Bearbeitungszeit Standard: 5-8 Monate. Mit beschleunigter Prüfung (+200 €): 2-4 Monate. Beschleunigt lohnt nur bei Konflikt-Risiko, Investoren-Druck oder Launch-Termin.",
-        "EUIPO Fast-Track: 4 Monate wenn Standard-Klassen + harmonisierte Begriffe + Online-Zahlung. Sonst 6-8 Monate.",
-        "EUIPO 'Pre-grant Search Report' (kostenfrei): zeigt ähnliche Marken in EU. UNBEDINGT vor Submit ansehen, wenn Konflikt sichtbar, nicht einreichen sondern Strategie überdenken.",
-        "Madrid-Anmeldung läuft NUR über deine Heim-Marke (DPMA/EUIPO als Office of Origin), du musst zuerst DE/EU haben (oder zumindest in DE/EU angemeldet, Eintragung nicht zwingend).",
-        "Häufiger Anfänger-Fehler 1: Klassen-Beschreibung zu generisch ('Bekleidung'). Besser: konkret ('T-Shirts, Hoodies, Caps'). DPMA fordert sonst nach (Verzögerung 4-6 Wochen).",
-        "Häufiger Anfänger-Fehler 2: Marke ist beschreibend ('Bio-Vitamine' für Vitamine = Ablehnung wegen §8 MarkenG / Art. 7 EUTMR). Lösung: Phantasie-Wort + Slogan separat.",
-        "Häufiger Anfänger-Fehler 3: Anmelder ist falsch eingetragen (Privat statt GmbH bei B2B-Brand). Übertragung nachträglich = 100 € DPMA / 200 € EUIPO + Aufwand.",
-        "Pro-Tipp: vor Submit eine Test-Recherche bei TMView (https://www.tmdn.org/tmview) für DEIN Wunsch-Wort + ALLE Klassen, manchmal versteckter Konflikt in Klasse die du gar nicht prüfen wolltest.",
-        "Anwalts-Frage: Lohnt sich? Bei einfacher Wortmarke ohne Konflikt: nein, DIY reicht. Bei Bildmarke / Wort-Bild / mehrdeutigem Namen: 300-800 € Anwalts-Beratung sind günstige Versicherung."
+        "Bearbeitungsdauer DPMA: Wegen stark gestiegener Anmeldezahlen dauern die Verfahren nach Angaben des DPMA derzeit länger. Mit beschleunigter Prüfung (200 €) muss bei ausreichender Mitwirkung binnen sechs Monaten nach der Anmeldung entschieden sein.",
+        "Die beschleunigte Prüfung lohnt sich vor allem, wenn du bald auf eine eingetragene Marke angewiesen bist, etwa für Amazon Brand Registry oder eine internationale Anmeldung.",
+        "Anmelder sauber wählen: Wechselt der Inhaber später, musst du die Marke umschreiben lassen. Beim DPMA steht dafür keine Gebühr im Gebührenverzeichnis.",
+        "Häufigster inhaltlicher Fehler: ein beschreibender Name (\"Bio-Vitamine\" für Vitamine). Das Amt weist ihn zurück (§ 8 MarkenG, Art. 7 UMV). Ein Fantasiename kommt leichter durch.",
+        "Selbst machen oder Anwalt: Eine Wortmarke mit klarer Recherche schaffen viele selbst. Bei Logos, beschreibenden Namen oder geplantem Auslandsschutz holt man sich besser einen Markenanwalt. Viele bieten Festpreise für Recherche und Anmeldung an, lass dir mehrere Angebote geben."
       ],
-      "description": "DPMA: DPMAdirektWeb (online ohne Login für 1-Anmeldung möglich). EUIPO: User Area mit Login. WIPO Madrid: nur über DPMA/EUIPO als 'Office of Origin'. Bezahlung muss zuerst eingehen, Bearbeitung startet erst nach Geldeingang."
+      "description": "DPMA: online über DPMAdirektWeb, 290 € für bis zu drei Klassen, die Gebühr ist mit der Anmeldung fällig. EUIPO: über das Nutzerkonto auf der EUIPO-Website. Eine internationale Marke beantragst du über DPMA oder EUIPO als Ursprungsamt."
     },
     "beanstandung": {
       "checklist": [
-        "Bescheid lesen, betroffene Punkte identifizieren (Klassen / Name / Bild / Formell)",
-        "Bei beschreibendem Charakter: Argumentation 'Phantasie-Bezug' + Beweise (Marketing-Material, Verkehrsumfragen)",
-        "Bei unzulässigen Klassen: einschränken oder konkretisieren (z.B. 'Kosmetika' → 'Lippenstifte, Lidschatten, Mascara')",
-        "Bei formellen Mängeln (Adress-Tippfehler, Zahlung): einfach nachreichen",
-        "Stellungnahme schriftlich per DPMAdirekt / EUIPO-User-Area einreichen (nicht per Email!)",
-        "Frist: Standard 2 Monate ab Bescheid-Datum (DPMA), 2 Monate (EUIPO)",
-        "Bei komplexen Fällen (älterer Marken-Konflikt mit anderer Anmeldung): Anwalt für gewerblichen Rechtsschutz hinzuziehen",
-        "Backup-Plan: Marke umbenennen / Logo anpassen statt argumentieren, oft günstiger als Rechtsstreit"
+        "Bescheid lesen: geht es um Formales, um die Klassenbegriffe oder um die Marke selbst (beschreibend, nicht unterscheidungskräftig)?",
+        "Formale Mängel (Adresse, Zahlung, Bilddatei): nachreichen",
+        "Unklare Klassenbegriffe: konkretisieren oder einschränken (\"Kosmetika\" statt \"Waren\")",
+        "Beschreibende Marke: begründen, warum das Zeichen für deine Waren nicht beschreibend ist, oder Verzeichnis einschränken",
+        "Antwort schriftlich über DPMAdirekt bzw. EUIPO-Konto, innerhalb der Frist im Bescheid",
+        "Komplexer Fall: Markenanwalt fragen",
+        "Plan B: Name oder Logo anpassen und neu anmelden kann günstiger sein als ein langes Verfahren"
       ],
-      "warning": "Frist NIE verstreichen lassen. Auch wenn du die Marke aufgeben willst, antworte schriftlich mit 'wir nehmen zurück', sonst Verfall + neue Gebühr für Re-Filing.",
+      "warning": "Halte die Frist im Bescheid ein. Verpasst du sie beim DPMA, hilft nur noch ein Antrag auf Weiterbehandlung, der kostet 100 € (Nr. 333 050 PatKostG, § 91a MarkenG).",
       "extendedNotes": [
-        "Häufige Beanstandungs-Gründe: 1) Beschreibender Charakter (§8 MarkenG / Art. 7 EUTMR), 2) Fehlende Unterscheidungskraft, 3) Unzulässige Klassen-Begriffe, 4) Formelle Mängel.",
-        "Statistik: 30-40 % aller DPMA-Anmeldungen erhalten Beanstandung (meist formell, nicht inhaltlich), kein Drama, einfach lösbar.",
-        "Bei materiellen Beanstandungen (z.B. 'beschreibend'): 50/50 Erfolgschance ohne Anwalt. Mit Anwalt 70-80 %.",
-        "Frist-Verlängerung: ein-malig 1 Monat zusätzlich auf Antrag möglich (formloses Schreiben)."
+        "Typische Gründe: beschreibender Charakter oder fehlende Unterscheidungskraft (§ 8 MarkenG, Art. 7 UMV), unklare Begriffe im Waren- und Dienstleistungsverzeichnis, formale Mängel.",
+        "Fristverlängerung kannst du meist mit kurzer Begründung beantragen, bevor die Frist abläuft."
       ],
-      "description": "DPMA/EUIPO prüfen formell + materiell. Bei Mängeln (z.B. unzulässige Klassen, beschreibender Markenname, formelle Fehler): Beanstandung mit 1-2 Monaten Frist zur Stellungnahme. Wenn Frist verstreicht → Anmeldung gilt als zurückgenommen, Gebühr verfallen."
+      "description": "Das Amt prüft Formalien und ob dein Zeichen überhaupt als Marke taugt. Findet es Mängel, bekommst du einen Bescheid mit Frist zur Stellungnahme. Ältere ähnliche Marken prüft das Amt nicht, die kommen erst über einen Widerspruch ins Spiel."
     },
     "widerspruch": {
       "externalLinks": [
         {
-          "label": "DPMA Widerspruchs-Verfahren",
-          "url": "https://www.dpma.de/marken/widerspruch/index.html"
+          "label": "DPMA: Widerspruch und Löschung",
+          "url": "https://www.dpma.de/schuetzen/marken/widerspruch-und-loeschung"
         },
         {
-          "label": "EUIPO Opposition Procedure",
-          "url": "https://euipo.europa.eu/ohimportal/de/opposition-against-eu-trade-mark"
+          "label": "EUIPO eSearch (Verfahrensstand)",
+          "url": "https://euipo.europa.eu/eSearch"
         }
       ],
-      "warning": "Bei Widerspruch sofort Anwalt für gewerblichen Rechtsschutz konsultieren. Du hast typisch 2 Monate für Stellungnahme. Strategie hängt von Marken-Ähnlichkeit + Klassen-Überschneidung ab.",
+      "warning": "Kommt ein Widerspruch, nimm ihn ernst und hol dir rechtzeitig Rat, am besten bei einem Markenanwalt. Antwortfristen stehen im Schreiben des Amts.",
       "extendedNotes": [
-        "Widerspruchs-Strategien: 1) Stellungnahme + Argumentation (Marken sind doch verschieden), 2) Klassen-Einschränkung (Konflikt-Klassen rausnehmen), 3) Co-Existence-Vereinbarung (gegenseitige Nicht-Angriffs-Erklärung), 4) Aufgabe der Anmeldung + Re-Filing mit anderem Namen.",
-        "Co-Existence-Agreement: häufiger als gedacht. Beispiel: 'A nutzt Marke nur in D2C-Kosmetik, B nutzt Marke nur in B2B-Industrie', oft akzeptiert, niedrigste Kosten (~500-1.500 € Anwalt für Vertrag).",
-        "Statistik: nur ~10-15 % der Widersprüche führen zu vollständiger Marken-Aufgabe. Meist Einigung oder Klassen-Einschränkung.",
-        "Cooling-Off-Period (EUIPO): 2 Monate ohne Verfahrens-Druck zum Verhandeln, kann verlängert werden auf bis zu 24 Monate. DPMA: keine offizielle Cooling-Off, aber faktisch ähnlich.",
-        "Bei eigener Eintragung: Watch aktivieren (siehe nächster Step) um selbst rechtzeitig Widerspruch gegen jüngere kollidierende Marken einlegen zu können.",
-        "Frist-Versäumnis (3 Monate): final, danach kannst du zwar noch Löschung beantragen, aber das ist eigenes Verfahren mit höheren Kosten (300 € DPMA / 700 € EUIPO Antragsgebühr)."
+        "DPMA: Widerspruch innerhalb von drei Monaten nach Veröffentlichung der Eintragung, Gebühr 250 € plus 50 € für jedes weitere Widerspruchszeichen (§ 42 MarkenG, Nr. 331 600 und 331 610 PatKostG).",
+        "EUIPO: Bei der Unionsmarke wird die Anmeldung vor der Eintragung veröffentlicht, Widerspruch ebenfalls binnen drei Monaten.",
+        "Optionen bei Widerspruch gegen deine Marke: Stellungnahme (Marken nicht verwechselbar), Benutzungsnachweis verlangen, wenn die ältere Marke mindestens fünf Jahre eingetragen ist, Verzeichnis einschränken, Abgrenzungsvereinbarung mit dem Gegner, Rücknahme und neuer Name.",
+        "Willst du selbst gegen eine jüngere Marke vorgehen, brauchst du eine Überwachung (siehe letzter Schritt). Ist die Widerspruchsfrist verstrichen, bleibt beim DPMA ein Nichtigkeitsantrag wegen älterer Rechte, Gebühr 400 € (Nr. 333 300 PatKostG)."
       ],
-      "description": "Nach (vorläufiger) Eintragung wird Marke veröffentlicht, 3 Monate Widerspruchsfrist (DE und EU). Inhaber älterer ähnlicher Marken können widersprechen. Bei Widerspruch hast du strategische Optionen, nicht jeder Widerspruch ist ein Aus."
+      "description": "Beim DPMA wird die Marke zuerst eingetragen und dann veröffentlicht, ab dann haben Inhaber älterer Marken drei Monate Zeit für einen Widerspruch (§ 42 MarkenG). Beim EUIPO läuft die Frist nach Veröffentlichung der Anmeldung. Ein Widerspruch heißt nicht automatisch, dass du die Marke verlierst."
     },
     "international": {
       "externalLinks": [
         {
-          "label": "WIPO Madrid Fee Calculator (live)",
+          "label": "DPMA: Internationale Anmeldung (Madrid)",
+          "url": "https://www.dpma.de/schuetzen/marken/markenschutz-im-ausland/internationale-anmeldung"
+        },
+        {
+          "label": "WIPO: Gebührentabelle Madrid-System",
+          "url": "https://www.wipo.int/en/web/madrid-system/fees/sched"
+        },
+        {
+          "label": "WIPO Madrid Fee Calculator",
           "url": "https://madrid.wipo.int/feecalcapp"
         },
         {
-          "label": "WIPO Madrid Member States (130 Länder)",
-          "url": "https://www.wipo.int/madrid/en/members/"
+          "label": "WIPO: Mitglieder des Madrid-Systems",
+          "url": "https://www.wipo.int/en/web/madrid-system/members/index"
         },
         {
-          "label": "WIPO eMadrid Online-Antrag",
-          "url": "https://www3.wipo.int/madrid/portal/en/eMadrid"
-        },
-        {
-          "label": "DPMA Internationale Anmeldung",
-          "url": "https://www.dpma.de/marken/internationale_marke/index.html"
-        },
-        {
-          "label": "Madrid Monitor (eigene Marke tracken)",
-          "url": "https://www3.wipo.int/branddb/en/"
+          "label": "WIPO Global Brand Database",
+          "url": "https://branddb.wipo.int"
         }
       ],
-      "warning": "Vor jeder Madrid-Designation: lokale Recherche per WIPO Global Brand Database + ggf. lokaler Anwalt. Office Actions in USA/CN/JP sind häufig, plane Budget-Puffer.",
+      "warning": "Prüf vor jeder Benennung, ob es im Zielland ältere ähnliche Marken gibt (WIPO Global Brand Database). Die Ämter der Zielländer prüfen nach eigenem Recht und können Schutz verweigern. Dann brauchst du oft einen Anwalt vor Ort.",
       "extendedNotes": [
-        "Madrid-Mitglieder 2026: 130 Länder inkl. EU, USA, UK, China, Japan, Korea, Brasilien, Mexiko, Türkei, Indien, Australien, Neuseeland, Kanada, Russland (umstritten).",
-        "NICHT in Madrid: Saudi-Arabien, VAE, Hong Kong, Taiwan, Argentinien, Pakistan, Südafrika (teilweise), direkte nationale Anmeldung mit lokalem Anwalt nötig.",
-        "Bearbeitungszeit pro Land: 12-24 Monate. Viele Länder können widersprechen → Office Action → Anwalt vor Ort nötig (1.500-5.000 € pro Land bei Widerspruch).",
-        "5-Jahres-Regel ('Central Attack'): in den ersten 5 Jahren ist die Madrid-Marke abhängig von der Heim-Marke. Wenn DE/EU-Stamm gelöscht wird, fallen alle Madrid-Anmeldungen weg. Nach 5 Jahren unabhängig.",
-        "Beispiel-Kalkulation USA-Erweiterung: DE-Stamm + USA für 1 Klasse: 653 CHF + 460 CHF (USA Designation) + 180 € (DPMA) = ~1.140 € / 1.110 CHF.",
-        "Beispiel-Kalkulation Mehrere Länder: DE-Stamm + USA + UK + CN + JP für 1 Klasse: 653 + 460 + 277 + 249 + 196 + 180 = ~2.015 CHF + Anwalts-Risiko bei Office Actions.",
-        "Strategischer Tipp: Erstmal USA + UK als 2-Länder-Setup (häufigste Märkte für DACH-Brands). Weitere Länder bei nachweislichem Marktbedarf zubuchen ('Subsequent Designation', je 300 CHF + Designation Fee).",
-        "USA-Spezifikum: braucht 'Statement of Use' für endgültige Eintragung + 'Declaration of Use' nach 5+1 Jahren (sonst Verfall), anders als DE/EU. Plane US-Anwalt ein (~1.500-3.000 € total).",
-        "China-Spezifikum: 'First-to-File'-System → wenn Trademark-Squatter dir zuvorkommt, kannst du in China nicht mehr ohne weiteres anmelden. JETZT anmelden wenn China-Pläne bestehen.",
-        "WICHTIG bei Madrid-Antrag: Klassen + Waren-Beschreibung muss IDENTISCH zu Heim-Marke sein. Nicht erweitern! Erweiterung = neue separate Madrid-Anmeldung."
+        "Das Madrid-System hat laut WIPO 117 Mitglieder und deckt 133 Länder ab (Stand 12/2026). Ob dein Zielland dabei ist, prüfst du in der Mitgliederliste der WIPO. Schutz für China umfasst nicht Hongkong und Macau.",
+        "WIPO-Gebühren: Grundgebühr 653 CHF (Schwarz-Weiß) bzw. 903 CHF (Farbe). Ab der vierten Klasse kommen 100 CHF je Klasse dazu, außer du benennst nur Länder mit individueller Gebühr. Je benanntem Land kommt eine Ergänzungsgebühr von 100 CHF oder die individuelle Gebühr dieses Landes dazu. Den Gesamtbetrag rechnet der WIPO Fee Calculator.",
+        "Nationale Gebühr beim DPMA als Ursprungsamt: 180 € (Nr. 334 100 PatKostG). Weitere Länder später nachbenennen: 300 CHF Grundgebühr bei der WIPO, beim DPMA 120 € (Nr. 334 300).",
+        "Abhängigkeit: Fünf Jahre lang hängt die internationale Registrierung an deiner Basismarke. Fällt die Basismarke in dieser Zeit weg, fällt der internationale Schutz mit.",
+        "Das Waren- und Dienstleistungsverzeichnis darf nicht weiter sein als das deiner Basismarke.",
+        "USA: Dort musst du die Benutzung der Marke regelmäßig nachweisen. Plan für Rückfragen des US-Amts einen US-Anwalt ein.",
+        "China: Es gilt, wer zuerst anmeldet. Wer dort verkaufen oder produzieren lassen will, sollte früh anmelden."
       ],
-      "description": "Eine Anmeldung, Schutz in bis zu 130 Ländern. Voraussetzung: Heim-Marke (DPMA/EUIPO) als 'Stamm'. Anmeldung läuft über DPMA bzw. EUIPO als 'Office of Origin' (du gibst sie dort ein, leiten an WIPO weiter)."
+      "description": "Mit einer deutschen oder EU-Marke als Basis beantragst du über das Madrid-System Schutz in weiteren Ländern. Du reichst den Antrag über DPMA oder EUIPO als Ursprungsamt ein, die WIPO leitet ihn an die benannten Länder weiter."
     },
     "eintragung": {
       "checklist": [
-        "Urkunde sicher aufbewahren (Original physisch + digitaler Scan in Cloud-Backup)",
-        "Verlängerungs-Erinnerung 6 Monate vor Ablauf in Kalender setzen (10 Jahre nach Anmeldetag)",
-        "Markenüberwachung aktivieren, DPMA Watch (eigene Marken kostenlos via Online-Akte) ODER kommerzielle Tools für branchenweites Monitoring",
-        "Benutzungs-Aufzeichnungen führen, Rechnungen mit Marke, Werbung, Verpackung-Fotos (Beweis bei Löschungs-Antrag wegen Nichtbenutzung)",
-        "Bei Lizenzen: ins Register eintragen lassen (DPMA 100 € / EUIPO 200 €), sonst nicht gegenüber Dritten wirksam",
-        "Bei Übertragung der Marke (Verkauf): Übertragungs-Vertrag + DPMA/EUIPO-Eintragung (sonst nicht wirksam)",
-        "® Symbol darf JETZT genutzt werden (vor Eintragung nur ™, und das nur als Hinweis, nicht als Schutz)",
-        "Bei Internationalisierung-Plänen: Madrid-Antrag (siehe vorigen Step)",
-        "Versicherungs-Check: Marken-Rechtsschutz-Versicherung erwägen (Allianz, ARAG ab 200 €/Jahr), deckt Anwalts-Kosten bei Verteidigung"
+        "Registerauszug bzw. Urkunde speichern (digital und als Ausdruck)",
+        "Verlängerung in den Kalender: Die Gebühr wird beim DPMA sechs Monate vor Ablauf der Schutzdauer fällig",
+        "Überwachung einrichten: kostenlose Benachrichtigungen der Ämter oder ein kostenpflichtiger Überwachungsdienst",
+        "Benutzung dokumentieren: Rechnungen, Produktfotos mit Marke, Werbung, Screenshots mit Datum",
+        "Lizenzen an andere: beim DPMA auf Antrag eintragbar (50 €, Nr. 333 500 PatKostG)",
+        "Inhaberwechsel (Verkauf, Umzug der Marke in die GmbH): Umschreibung beantragen",
+        "Das ®-Zeichen erst ab Eintragung verwenden"
       ],
       "externalLinks": [
         {
-          "label": "DPMA Online-Akte (Watch + Verlängerung)",
+          "label": "DPMA: Prüfung, Eintragung und Verlängerung",
+          "url": "https://www.dpma.de/schuetzen/marken/pruefung-eintragung-und-verlaengerung"
+        },
+        {
+          "label": "DPMAregister (Recherche und Überwachung)",
           "url": "https://register.dpma.de/DPMAregister/Uebersicht"
         },
         {
-          "label": "EUIPO eAlert (kostenlose Watch)",
-          "url": "https://euipo.europa.eu/eAlert/"
-        },
-        {
-          "label": "Markify (kommerzielle Watch)",
-          "url": "https://markify.com"
-        },
-        {
-          "label": "Compumark (Premium-Watch)",
-          "url": "https://clarivate.com/compumark/"
-        },
-        {
-          "label": "TMview (manuelle Recherche)",
+          "label": "TMview",
           "url": "https://www.tmdn.org/tmview/"
+        },
+        {
+          "label": "TrademarkVault (Anbieterprofil, Markenüberwachung)",
+          "url": "/anbieter/trademarkvault"
+        },
+        {
+          "label": "Markify (Markenüberwachung)",
+          "url": "https://markify.com"
         }
       ],
       "extendedNotes": [
-        "Benutzungs-Pflicht (§26 MarkenG / Art. 18 EUTMR): Marke muss innerhalb von 5 Jahren ernsthaft genutzt werden (sonst Löschungs-Antrag möglich).",
-        "Was zählt als 'ernsthafte Benutzung': Verkauf von Produkten unter der Marke, Werbung mit Marke, Verpackung mit Marke. NICHT: nur Domain reservieren, nur Visitenkarten drucken.",
-        "® Symbol: nur nach EINTRAGUNG nutzen. Vor Eintragung: ™ (US-Style, in DE rechtlich bedeutungslos aber nicht abmahnfähig). Falsche ®-Nutzung = wettbewerbsrechtlich abmahnbar (~1.000 € Risiko).",
-        "Verlängerung: kann frühestens 12 Monate vor Ablauf, spätestens 6 Monate nach Ablauf (mit 50 % Strafzuschlag) eingereicht werden.",
-        "Watch-Setup ist Pflicht für Verteidigung: ohne aktives Monitoring werden ähnliche jüngere Marken nicht entdeckt → 3-Monats-Widerspruchs-Frist verstreicht ungenutzt → später nur teures Löschungsverfahren möglich.",
-        "Pro-Tipp: nach Eintragung deine Marke + alle Schreibvarianten (Plural, mit/ohne Bindestrich) bei Watch-Service registrieren, Squatter nutzen oft minimal abweichende Schreibweisen.",
-        "Strategie für aktive Brands: jährlicher Marken-Audit mit Anwalt (300-500 €), Status-Check aller Marken, Verlängerungs-Planung, Erweiterungs-Empfehlungen."
+        "Benutzungszwang (§ 26 MarkenG, Art. 18 UMV): Nach fünf Jahren musst du die Marke für die eingetragenen Waren und Dienstleistungen ernsthaft benutzen. Sonst kann jeder den Verfall beantragen, beim DPMA für 100 €.",
+        "Ernsthafte Benutzung heißt: Waren oder Leistungen unter der Marke anbieten und verkaufen. Eine reservierte Domain oder Visitenkarten reichen nicht.",
+        "Schutzdauer DPMA: zehn Jahre, bei Marken ab 14. Januar 2019 bis zum gleichen Kalendertag zehn Jahre nach der Anmeldung. Verlängerung 750 € für bis zu drei Klassen, je weitere Klasse 260 € (Nr. 332 100 und 332 300 PatKostG). Zahlst du erst nach Ablauf, geht das noch sechs Monate lang mit 50 € Verspätungszuschlag.",
+        "Das ®-Zeichen vor der Eintragung zu verwenden, ist irreführend und kann abgemahnt werden. Vorher kannst du \"™\" nutzen, das hat in Deutschland aber keine rechtliche Wirkung.",
+        "Überwachung: Ohne Überwachung merkst du jüngere ähnliche Marken oft erst, wenn die Widerspruchsfrist von drei Monaten vorbei ist. Danach bleibt nur der teurere Nichtigkeitsantrag. Kommerzielle Dienste kosten je nach Umfang einen monatlichen oder jährlichen Betrag, vergleich mehrere."
       ],
-      "description": "Marke wird im Register eingetragen, Urkunde kommt per Post oder PDF. Schutzdauer: 10 Jahre, danach Verlängerung. Aktive Pflichten: Benutzung dokumentieren, Watch einrichten, ggf. Lizenzen registrieren."
+      "description": "Die Marke steht im Register, die Schutzdauer beträgt zehn Jahre und lässt sich beliebig oft verlängern. Ab jetzt: Benutzung dokumentieren, ähnliche neue Marken überwachen und die Verlängerung im Kalender haben."
     }
   },
   "shopify-launch": {
@@ -11558,212 +11843,326 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "freiberufler-anmelden": {
     "katalog-check": {
       "checklist": [
-        "Katalogberufe: Arzt, Anwalt, StB, Architekt, Ingenieur, Journalist, Künstler, Designer, Übersetzer, Lehrer, Heilpraktiker",
-        "Katalogähnlich: Software-Entwickler (wenn schöpferisch & wissenschaftlich), Berater (wenn akademische Vorbildung), UX-Designer",
-        "GRENZE: Programmierung von Standard-Templates, reines Coaching ohne Wissenschaftsbezug, Online-Marketing, Verkaufsförderung → meist Gewerbe",
-        "Bei Unsicherheit: schriftliche Anfrage beim Finanzamt VOR Tätigkeitsaufnahme"
+        "Tätigkeitsberufe (§ 18 Abs. 1 Nr. 1 EStG): selbstständige wissenschaftliche, künstlerische, schriftstellerische, unterrichtende oder erzieherische Tätigkeit",
+        "Katalogberufe: u. a. Ärzte, Zahnärzte, Rechtsanwälte, Steuerberater, Wirtschaftsprüfer, Ingenieure, Architekten, beratende Volks- und Betriebswirte, Journalisten, Bildberichterstatter, Dolmetscher, Übersetzer, Heilpraktiker, Krankengymnasten",
+        "Ähnliche Berufe: Tätigkeit muss einem Katalogberuf in Ausbildung und Arbeit ähneln, z. B. Softwareentwicklung mit ingenieurmäßigem Vorgehen",
+        "Meist gewerblich: Handel, Vermittlung, Online-Marketing-Agentur, Coaching ohne unterrichtenden Charakter, Influencer-Werbedeals",
+        "Bei Unsicherheit: Tätigkeit im Fragebogen genau beschreiben und das Finanzamt fragen, bevor du loslegst"
       ],
       "externalLinks": [
         {
-          "label": "§ 18 EStG (Katalogberufe)",
+          "label": "§ 18 EStG (Gesetzestext)",
           "url": "https://www.gesetze-im-internet.de/estg/__18.html"
         },
         {
-          "label": "BFH-Urteile zu Freiberuflichkeit",
+          "label": "Bundesfinanzhof (Rechtsprechung)",
           "url": "https://www.bundesfinanzhof.de"
         }
       ],
-      "warning": "Wenn du Mitarbeiter beschäftigst, die nicht selbst freiberuflich-qualifiziert sind (Abfärbe-Theorie), wirst du komplett gewerblich. Vorsicht bei Agenturen-Modellen."
+      "warning": "Du darfst Mitarbeiter beschäftigen und bleibst freiberuflich, solange du auf Grund eigener Fachkenntnisse leitend und eigenverantwortlich tätig bist (§ 18 Abs. 1 Nr. 1 Satz 3 EStG). Gibst du die Arbeit nur noch weiter und verwaltest das Team, wird die Tätigkeit gewerblich. Bei Personengesellschaften reicht schon ein kleiner gewerblicher Anteil, damit alles gewerblich wird.",
+      "extendedNotes": [
+        "Was du davon hast: keine Gewerbeanmeldung, keine Gewerbesteuer, keine IHK-Mitgliedschaft. Was es kostet, falsch zu liegen: Stuft das Finanzamt dich später als Gewerbe ein, setzt es rückwirkend Gewerbesteuer fest, und die IHK fordert Beiträge.",
+        "Bei Gewerbetreibenden fällt Gewerbesteuer erst über einem Freibetrag von 24.500 € Gewerbeertrag an. Für viele Einzelunternehmer ist der Unterschied am Anfang deshalb kleiner, als er klingt."
+      ]
     },
     "elster": {
       "checklist": [
-        "ELSTER-Konto erstellen (Zertifikat dauert 2-4 Wochen per Post)",
-        "Fragebogen zur steuerlichen Erfassung, Variante 'Freie Berufe' wählen",
-        "Tätigkeit präzise beschreiben (z.B. 'Software-Entwicklung im Bereich Datenanalyse')",
-        "Voraussichtlicher Gewinn Jahr 1 + Jahr 2 (bestimmt Vorauszahlungen)",
-        "Voraussichtlicher Umsatz (entscheidet über Kleinunternehmer-Option)",
-        "Bankverbindung angeben (für Erstattungen / Lastschrift Vorauszahlungen)",
-        "Kleinunternehmer-Wahl (§ 19 UStG) entscheiden, siehe nächster Schritt"
+        "ELSTER-Benutzerkonto anlegen, der Aktivierungsbrief kommt per Post, also früh starten",
+        "Fragebogen zur steuerlichen Erfassung für Einzelunternehmen wählen, er gilt auch für Freiberufler",
+        "Tätigkeit genau beschreiben (z. B. \"Softwareentwicklung für Datenanalyse, Programmierung individueller Anwendungen\")",
+        "Geschätzter Gewinn für Gründungs- und Folgejahr (bestimmt die Einkommensteuer-Vorauszahlungen)",
+        "Geschätzter Umsatz (wichtig für die Kleinunternehmerregelung)",
+        "Bankverbindung",
+        "Kleinunternehmerregelung ja oder nein (nächster Schritt)",
+        "USt-IdNr. mit beantragen, wenn du Kunden in anderen EU-Ländern hast"
       ],
       "externalLinks": [
         {
-          "label": "ELSTER-Registrierung",
+          "label": "ELSTER-Benutzerkonto erstellen",
           "url": "https://www.elster.de/eportal/registrierung-auswahl"
         },
         {
-          "label": "Fragebogen FsE Freiberufler",
-          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsefre"
+          "label": "ELSTER: Fragebogen zur steuerlichen Erfassung für Einzelunternehmen (Gewerbe und Freiberufler)",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fseeun"
+        },
+        {
+          "label": "Mein ELSTER (Anbieterprofil)",
+          "url": "/anbieter/mein-elster"
         }
-      ]
+      ],
+      "warning": "Der Fragebogen ist binnen eines Monats nach Beginn der Tätigkeit fällig (§ 138 Abs. 4 AO)."
     },
     "kleinunternehmer": {
       "checklist": [
-        "PRO Kleinunternehmer: keine USt-Voranmeldungen, einfachere Rechnungen, B2C-Preisvorteil",
-        "CONTRA: kein Vorsteuer-Abzug auf Investitionen (Laptop, Software), B2B-Kunden bevorzugen oft Regelbesteuerung",
-        "Faustregel: hohe Anschaffungen Jahr 1 / B2B-Klientel → Regelbesteuerung. Reine Solo-Dienstleistung B2C → Kleinunternehmer."
+        "Dafür: keine Umsatzsteuer-Voranmeldungen, einfachere Rechnungen, für Privatkunden günstiger",
+        "Dagegen: keine Vorsteuer aus Laptop, Software, Kamera, Büro",
+        "Kunden vor allem Firmen: Für sie ist die Umsatzsteuer ein durchlaufender Posten, du verlierst ohne Regelbesteuerung nur die eigene Vorsteuer",
+        "Gründungsjahr: Grenze 25.000 € Umsatz, danach Vorjahr bis 25.000 € und laufendes Jahr bis 100.000 € (§ 19 UStG)"
       ],
       "externalLinks": [
         {
-          "label": "Kleinunternehmer-Playbook (Detail)",
-          "url": "/playbooks/kleinunternehmer"
+          "label": "Guide Kleinunternehmer-Regelung",
+          "url": "/playbook/kleinunternehmer"
         }
       ]
     },
     "ksk": {
       "checklist": [
-        "Prüfen: Bist du 'künstlerisch/publizistisch' tätig (Design, Text, Foto, Film, Musik, Illustration)?",
-        "Mindesteinkommen 3.900 €/Jahr aus selbst. künstler. Tätigkeit (Berufsanfänger 3 Jahre Ausnahme)",
-        "Antrag online stellen (Bearbeitung 3-6 Monate)",
-        "Während Bearbeitung: privat krankenversichern oder freiwillig GKV",
-        "Nach Bewilligung: KSK rechnet direkt mit deiner KV/RV ab"
+        "Prüfen: Arbeitest du selbstständig künstlerisch oder publizistisch (z. B. Design, Text, Journalismus, Fotografie, Illustration, Musik)?",
+        "Versicherungsfrei bist du, wenn dein Arbeitseinkommen daraus voraussichtlich 3.900 € im Jahr nicht übersteigt. In den ersten drei Jahren nach Beginn gilt diese Grenze nicht (§ 3 KSVG)",
+        "Meldung an die Künstlersozialkasse mit Fragebogen und Nachweisen (Rechnungen, Aufträge, Website)",
+        "Einkommen schätzen: Danach berechnet die KSK deine Beiträge, Änderungen meldest du"
       ],
       "externalLinks": [
         {
-          "label": "KSK-Antrag stellen",
-          "url": "https://www.kuenstlersozialkasse.de/kuenstler-und-publizisten/antrag-auf-feststellung-der-versicherungspflicht.html"
+          "label": "Künstlersozialkasse: Künstler und Publizisten",
+          "url": "https://www.kuenstlersozialkasse.de/kuenstler-und-publizisten"
         },
         {
-          "label": "KSK-Berufsliste",
-          "url": "https://www.kuenstlersozialkasse.de/kuenstler-und-publizisten/wer-ist-versichert.html"
+          "label": "§ 3 KSVG (Mindesteinkommen)",
+          "url": "https://www.gesetze-im-internet.de/ksvg/__3.html"
         }
       ],
-      "description": "Pflicht für selbständige Künstler & Publizisten (Designer, Texter, Fotografen, Musiker, Journalisten). KSK übernimmt 50 % der KV/RV-Beiträge, riesiger Vorteil."
+      "extendedNotes": [
+        "Über die KSK bist du in Kranken-, Pflege- und Rentenversicherung pflichtversichert und zahlst ähnlich wie ein Arbeitnehmer nur etwa die Hälfte der Beiträge. Den Rest tragen der Bund und die Künstlersozialabgabe der Auftraggeber.",
+        "Die KSK prüft die Tätigkeit genau. Reine Werbe- oder Marketingdienstleistungen ohne gestalterischen Anteil zählen oft nicht. Lege Arbeitsproben bei."
+      ],
+      "description": "Selbstständige Künstler und Publizisten (Designer, Texter, Journalisten, Fotografen, Musiker) sind über die Künstlersozialkasse pflichtversichert und zahlen ähnlich wie Angestellte nur etwa die Hälfte der Sozialbeiträge. Prüf das vor dem Start, sonst fehlt dir die Krankenversicherung zum günstigen Satz."
     },
     "haftpflicht": {
       "checklist": [
-        "Berufsspezifische Haftpflicht (nicht private!) wählen",
-        "Deckungssumme mind. 250.000 € (IT/Beratung), 1 Mio. € (Architektur), 5 Mio. € (Heilberufe)",
-        "Vermögensschäden mitversichern (wichtig bei Beratung & Software)",
-        "USA/Kanada-Klausel falls internationale Kunden"
+        "Berufshaftpflicht bzw. Vermögensschaden-Haftpflicht wählen, die private Haftpflicht deckt berufliche Schäden nicht",
+        "Für manche Berufe Pflicht (z. B. Rechtsanwälte, Steuerberater, Architekten): Mindestdeckung aus dem Berufsrecht übernehmen",
+        "Vermögensschäden mitversichern, wenn du berätst, programmierst oder Texte und Konzepte lieferst",
+        "Deckungssumme an deine Aufträge anpassen, Verträge der Kunden auf Haftungsklauseln prüfen",
+        "Ausland: Gelten Kunden in den USA oder Kanada als mitversichert?",
+        "Mehrere Angebote vergleichen: Preis, Selbstbeteiligung, Ausschlüsse"
       ],
       "externalLinks": [
         {
-          "label": "Vergleich Berufshaftpflicht",
-          "url": "https://www.exali.de"
+          "label": "Anbieter-Vergleich Haftpflicht",
+          "url": "/anbieter?cat=Haftpflichtversicherung"
         },
         {
-          "label": "Hiscox Freelancer-Versicherung",
-          "url": "https://www.hiscox.de"
+          "label": "Hiscox (Anbieterprofil)",
+          "url": "/anbieter/hiscox"
+        },
+        {
+          "label": "exali (Anbieterprofil)",
+          "url": "/anbieter/exali"
+        },
+        {
+          "label": "Andsafe (Anbieterprofil)",
+          "url": "/anbieter/andsafe"
+        },
+        {
+          "label": "mailo (Anbieterprofil)",
+          "url": "/anbieter/mailo"
         }
       ],
-      "description": "Für viele Berufe Pflicht (Anwälte, StB, Architekten, Heilberufe), für IT-Freelancer, Berater & Coaches dringend empfohlen. 200-800 €/Jahr."
+      "description": "Für Anwälte, Steuerberater, Architekten und Heilberufe schreibt das Berufsrecht eine Haftpflicht vor. Für IT-Freelancer, Berater und Kreative ist sie freiwillig, aber oft vom Kunden verlangt. Die Prämie hängt von Beruf, Umsatz und Deckungssumme ab, vergleich mehrere Angebote."
     },
     "rechnung": {
       "checklist": [
-        "Vollständiger Name + Adresse (Leistungserbringer & Empfänger)",
-        "Steuernummer ODER USt-ID",
-        "Eindeutige, fortlaufende Rechnungsnummer (kein Springen!)",
-        "Rechnungsdatum + Leistungsdatum (ggf. = Rechnungsdatum)",
-        "Menge & Art der Leistung präzise beschrieben",
-        "Netto-Betrag, USt-Satz (7/19 %), USt-Betrag, Brutto",
-        "Bei Kleinunternehmer: Hinweis '§ 19 UStG, keine Umsatzsteuer ausgewiesen'",
-        "Bei Reverse-Charge (B2B EU/Drittland): 'Steuerschuldnerschaft des Leistungsempfängers' + USt-ID Kunde"
+        "Vollständiger Name und Anschrift von dir und dem Kunden",
+        "Steuernummer oder USt-IdNr.",
+        "Fortlaufende Rechnungsnummer, die nur einmal vergeben wird",
+        "Rechnungsdatum und Leistungszeitraum",
+        "Art und Umfang der Leistung",
+        "Nettobetrag, Steuersatz, Umsatzsteuerbetrag, Bruttobetrag",
+        "Als Kleinunternehmer: keine Umsatzsteuer, Hinweis \"Steuerbefreit als Kleinunternehmer nach § 19 UStG\" (§ 34a UStDV)",
+        "Leistung an Firmen in anderen EU-Ländern: Hinweis \"Steuerschuldnerschaft des Leistungsempfängers\" und USt-IdNr. des Kunden",
+        "Kleinbetragsrechnungen bis 250 € brutto brauchen weniger Angaben"
       ],
       "externalLinks": [
         {
-          "label": "§ 14 UStG Pflichtangaben",
+          "label": "§ 14 UStG (Pflichtangaben)",
           "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html"
         },
         {
-          "label": "sevDesk",
-          "url": "https://sevdesk.de"
+          "label": "§ 34a UStDV (Rechnungen von Kleinunternehmern)",
+          "url": "https://www.gesetze-im-internet.de/ustdv_1980/__34a.html"
         },
         {
-          "label": "Lexoffice",
-          "url": "https://www.lexoffice.de"
+          "label": "sevDesk (Anbieterprofil)",
+          "url": "/anbieter/sevdesk"
+        },
+        {
+          "label": "Lexoffice (Anbieterprofil)",
+          "url": "/anbieter/lexoffice"
         }
       ],
-      "warning": "Ab 2025 E-Rechnungspflicht im B2B (Empfangs-Pflicht), du musst E-Rechnungen (XRechnung/ZUGFeRD) annehmen können. Versand-Pflicht gestaffelt 2027-2028.",
-      "description": "Fehlerhafte Rechnungen = Kunde bekommt keinen Vorsteuer-Abzug = Reklamation. Diese Pflichtangaben müssen drauf."
+      "warning": "E-Rechnung: Seit 2025 musst du E-Rechnungen von Firmen empfangen können. Selbst verschicken musst du sie an Firmen spätestens ab 2028, ab 2027, wenn dein Vorjahresumsatz über 800.000 € lag (§ 27 Abs. 38 UStG). Kleinunternehmer sind vom Versand ausgenommen.",
+      "description": "Fehlt eine Pflichtangabe, kann dein Kunde die Vorsteuer nicht ziehen und schickt die Rechnung zurück. Diese Angaben gehören drauf."
     },
     "buchhaltung": {
-      "extendedNotes": [
-        "EÜR ist deutlich einfacher als doppelte Buchführung, nur Cash-Flow zählt.",
-        "Pflicht: ELSTER-Übermittlung der Anlage EÜR mit Steuererklärung (jährlich).",
-        "Belege 10 Jahre aufbewahren (digital reicht, GoBD-konform).",
-        "USt-Voranmeldungen: monatlich (1. Jahr Pflicht) oder quartalsweise."
+      "externalLinks": [
+        {
+          "label": "Anbieter-Vergleich Buchhaltung",
+          "url": "/anbieter?cat=Buchhaltung"
+        },
+        {
+          "label": "Accountable (Anbieterprofil)",
+          "url": "/anbieter/accountable"
+        },
+        {
+          "label": "Lexoffice (Anbieterprofil)",
+          "url": "/anbieter/lexoffice"
+        },
+        {
+          "label": "sevDesk (Anbieterprofil)",
+          "url": "/anbieter/sevdesk"
+        }
       ],
-      "description": "Freiberufler nutzen Einnahmen-Überschuss-Rechnung (EÜR), keine Bilanz nötig. Tool wählen, Belege sammeln, jährlich an Finanzamt."
+      "extendedNotes": [
+        "Die Einnahmen-Überschuss-Rechnung zählt Einnahmen minus Ausgaben im Jahr der Zahlung. Größere Anschaffungen schreibst du trotzdem über die Nutzungsdauer ab.",
+        "Einmal im Jahr: Anlage EÜR mit der Einkommensteuererklärung über ELSTER.",
+        "Buchungsbelege wie Rechnungen bewahrst du 8 Jahre auf, Bücher und Aufzeichnungen 10 Jahre (§ 147 Abs. 3 AO). Digital reicht, wenn es ordentlich archiviert ist.",
+        "Umsatzsteuer-Voranmeldungen (ohne Kleinunternehmerregelung): vierteljährlich, monatlich ab mehr als 9.000 € Umsatzsteuer im Vorjahr. Für Gründungen bis einschließlich 2026 zählt die voraussichtliche Steuer des laufenden Jahres, ab 2027 sieht das Gesetz für Neugründer wieder monatliche Voranmeldungen vor (§ 18 Abs. 2 UStG).",
+        "Selbst machen oder abgeben: Mit einem Buchhaltungs-Tool schaffen viele Freiberufler die EÜR selbst. Ein Steuerberater rechnet nach der Steuerberatervergütungsverordnung ab, frag nach einem Festpreis."
+      ],
+      "description": "Freiberufler müssen keine Bilanz aufstellen. Es reicht die Einnahmen-Überschuss-Rechnung (EÜR) einmal im Jahr. Tool wählen, Belege laufend sammeln, Konto verbinden."
     }
   },
   "gbr-gruenden": {
     "haftung-warnung": {
-      "warning": "GbR = gesamtschuldnerische Haftung. Wenn dein Mitgesellschafter einen 200k-Vertrag platzen lässt, kann der Kunde dich allein voll in Anspruch nehmen.",
+      "warning": "Alle Gesellschafter haften für Schulden der GbR persönlich und mit ihrem ganzen Vermögen (§ 721 BGB). Macht dein Mitgesellschafter einen teuren Fehler, kann der Gläubiger das Geld vollständig von dir verlangen.",
       "extendedNotes": [
-        "Sinnvoll für: kleine Beratungs-/Service-Projekte mit niedrigem Risiko, Immobilien-Mit-Eigentümer-Gemeinschaften, Anlauf-Phase vor UG/GmbH.",
-        "NICHT sinnvoll für: Online-Shop mit Lager, Restaurant, Handwerk mit Bauschäden-Risiko, alles mit Mitarbeitern."
+        "Passt für: Projekte mit wenig Risiko, Freiberufler-Teams, die Anlaufphase vor der UG oder GmbH, gemeinsamen Besitz von Immobilien.",
+        "Passt eher nicht für: Online-Handel mit Lager und Produkthaftung, Gastronomie, Handwerk mit Bauschäden-Risiko, Teams mit Angestellten oder hohen Verbindlichkeiten.",
+        "Eine Betriebshaftpflicht deckt Schäden an Dritten ab, nicht aber Verträge, die platzen, oder Steuerschulden."
       ]
     },
     "vertrag": {
       "checklist": [
-        "Vollständige Namen + Adressen aller Gesellschafter",
-        "Zweck & Tätigkeitsbereich der GbR",
-        "Beiträge jedes Gesellschafters (Geld, Arbeit, Sachwerte)",
-        "Gewinn-/Verlustverteilung (Standard: nach Köpfen, meist nicht gewollt!)",
-        "Geschäftsführungs-Befugnis (Einzeln vs. gemeinsam)",
-        "Vertretungsmacht nach außen",
-        "Kündigungs- & Ausstiegsregelung (Abfindung, Sperrfrist)",
-        "Wettbewerbsverbot während & nach Mitgliedschaft",
-        "Tod eines Gesellschafters (Auflösung vs. Fortführung)",
-        "Streitbeilegung (Mediation/Schiedsgericht statt Klage)"
+        "Namen und Anschriften aller Gesellschafter",
+        "Zweck und Tätigkeit der GbR, Name der Gesellschaft",
+        "Beiträge jedes Gesellschafters: Geld, Arbeit, Sachen, Nutzungsrechte",
+        "Beteiligungsverhältnisse festlegen. Ohne Vereinbarung richten sich Stimmkraft sowie Gewinn und Verlust nach dem Wert der Beiträge, notfalls nach Köpfen (§ 709 Abs. 3 BGB)",
+        "Geschäftsführung und Vertretung: allein oder gemeinsam, ab welcher Summe beide unterschreiben",
+        "Entnahmen und Tätigkeitsvergütung",
+        "Kündigung, Ausscheiden, Abfindung",
+        "Wettbewerbsverbot",
+        "Tod oder Berufsunfähigkeit eines Gesellschafters",
+        "Streit: Mediation oder Schiedsgericht",
+        "Wer behält Marke, Domain, Kundendaten, wenn ihr euch trennt?"
       ],
       "externalLinks": [
         {
-          "label": "IHK-Mustervertrag GbR",
-          "url": "https://www.ihk.de/themenfelder/recht-und-steuern/gesellschaftsrecht"
+          "label": "§§ 705 ff. BGB (Gesellschaftsrecht der GbR)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__709.html"
         },
         {
-          "label": "Co-Founder Agreement Playbook",
-          "url": "/playbooks/co-founder-agreement"
+          "label": "Guide Co-Founder-Vereinbarung",
+          "url": "/playbook/co-founder-agreement"
+        },
+        {
+          "label": "Handelsregister / Gesellschaftsregister-Suche",
+          "url": "https://www.handelsregister.de/rp_web/welcome.xhtml"
+        },
+        {
+          "label": "Gründungsbegleitung beglaubigt.de (Anbieterprofil)",
+          "url": "/anbieter/beglaubigt-de"
         }
       ],
-      "warning": "MoPeG seit 2024: Eingetragene GbR (eGbR) im Gesellschaftsregister möglich, Pflicht wenn ihr Grundbuchänderungen oder GmbH-Anteile haltet."
+      "warning": "Seit 2024 kann sich eine GbR ins Gesellschaftsregister eintragen lassen (eGbR, § 707 BGB). Pflicht ist das praktisch, wenn die GbR ein Grundstück kaufen will (§ 47 Abs. 2 GBO) oder Gesellschafterin einer GmbH oder einer anderen eingetragenen Gesellschaft werden soll. Die eingetragene GbR muss den Zusatz \"eGbR\" führen (§ 707a Abs. 2 BGB) und sich im Transparenzregister melden.",
+      "extendedNotes": [
+        "Form: Der Vertrag braucht keinen Notar. Schriftlich festhalten solltet ihr ihn trotzdem, sonst gelten bei Streit die gesetzlichen Regeln.",
+        "Selbst machen oder abgeben: Vorlagen von IHK oder aus Fachbüchern reichen für einfache Projekte. Bei ungleicher Verteilung von Geld und Arbeit oder späterem Wechsel in eine GmbH lohnt sich ein Anwalt.",
+        "eGbR anmelden: Die Anmeldung muss notariell beglaubigt werden. Gerichtskosten 150 € für bis zu drei Gesellschafter, je weiterer 60 €, dazu ein Drittel Abrufgebühr (Nr. 1101, 1102 und 6000 HRegGebV). Die Beglaubigung kostet beim Notar extra."
+      ]
     },
     "gewerbe": {
       "checklist": [
-        "Termin beim Gewerbeamt (jeder Gesellschafter persönlich)",
-        "GbR-Name + alle Gesellschafternamen angeben",
-        "Tätigkeit beschreiben",
-        "Personalausweis + Gewerbe-Gebühr 20-60 €"
+        "Jeder gewerblich tätige Gesellschafter meldet an (viele Gewerbeämter wollen eine Anmeldung je Gesellschafter)",
+        "Name der GbR und Namen aller Gesellschafter angeben",
+        "Tätigkeit genau beschreiben",
+        "Ausweis, Gebühr je nach Gemeinde oft 20 bis 60 € je Anmeldung"
+      ],
+      "externalLinks": [
+        {
+          "label": "Gewerbe anmelden: Online-Antrag je Gemeinde (Verwaltungsportal des Bundes)",
+          "url": "https://verwaltung.bund.de/leistungsverzeichnis/de/leistung/99050012104000"
+        },
+        {
+          "label": "Online: Berlin",
+          "url": "https://service.berlin.de/dienstleistung/305235/"
+        },
+        {
+          "label": "Online: München",
+          "url": "https://stadt.muenchen.de/service/info/gewerbeanmeldung/1063423/"
+        }
+      ],
+      "extendedNotes": [
+        "Sind alle Gesellschafter freiberuflich tätig und betreibt die GbR nichts Gewerbliches, braucht ihr keine Gewerbeanmeldung. Schon ein kleiner gewerblicher Anteil kann aber die ganze GbR gewerblich machen.",
+        "Anmelden musst du gleichzeitig mit dem Beginn (§ 14 GewO), sonst droht ein Bußgeld bis 1.000 €."
       ]
     },
     "fa": {
       "checklist": [
-        "ELSTER: Fragebogen FsE Personengesellschaft",
-        "Gewinnverteilungs-Schlüssel angeben",
-        "USt-Voranmeldung quartalsweise (Default)",
-        "Jahres-Erklärung: Anlage FE (gesonderte Feststellung) + Anlage GbR"
+        "ELSTER: Fragebogen zur steuerlichen Erfassung \"Gründung einer Personengesellschaft\"",
+        "Alle Gesellschafter mit Beteiligungsquote angeben",
+        "Geschätzter Umsatz und Gewinn",
+        "Umsatzsteuer: Die GbR ist selbst Unternehmer, Kleinunternehmerregelung gilt für die GbR als Ganzes",
+        "Jährlich: Erklärung zur gesonderten und einheitlichen Feststellung (Vordruck ESt 1 B mit Anlagen), Umsatzsteuer- und ggf. Gewerbesteuererklärung der GbR"
       ],
       "externalLinks": [
         {
-          "label": "ELSTER FsE Personengesellschaft",
-          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsegewpgs"
+          "label": "ELSTER: Fragebogen zur steuerlichen Erfassung, Gründung einer Personengesellschaft",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsepersg"
+        },
+        {
+          "label": "ELSTER-Benutzerkonto erstellen",
+          "url": "https://www.elster.de/eportal/registrierung-auswahl"
         }
       ],
-      "description": "GbR braucht eigene Steuernummer für USt + 'gesonderte und einheitliche Gewinnfeststellung' (Anlage FE). Gewinn wird auf Gesellschafter aufgeteilt = jeder versteuert seinen Anteil persönlich."
+      "warning": "Der Fragebogen ist binnen eines Monats nach Beginn fällig (§ 138 Abs. 4 AO).",
+      "extendedNotes": [
+        "Gewerbesteuer zahlt bei einer gewerblichen GbR die GbR selbst, mit einem Freibetrag von 24.500 € Gewerbeertrag. Die Gesellschafter können die Gewerbesteuer teilweise auf ihre Einkommensteuer anrechnen.",
+        "Für die Feststellungserklärung nehmen viele GbRs einen Steuerberater, weil sie Gewinn und Sonderbetriebsausgaben auf die Gesellschafter verteilt. Die Zeitgebühr liegt bei 16,50 bis 41 € je angefangene Viertelstunde (§ 13 StBVV), für die Erklärungen gibt es eigene Gebühren nach der StBVV."
+      ],
+      "description": "Die GbR bekommt eine eigene Steuernummer für Umsatzsteuer und ggf. Gewerbesteuer. Den Gewinn stellt das Finanzamt einmal für alle fest und verteilt ihn auf die Gesellschafter, jeder versteuert seinen Anteil in der eigenen Einkommensteuererklärung."
     },
     "konto": {
       "checklist": [
-        "GbR-Vertrag (Bank will Kopie)",
-        "Personalausweise aller Gesellschafter",
-        "Gewerbeanmeldungen aller Gesellschafter",
-        "Vertretungsregelung (Einzel vs. gemeinsam)"
+        "Gesellschaftsvertrag (die Bank will ihn sehen)",
+        "Ausweise aller Gesellschafter",
+        "Gewerbeanmeldungen",
+        "Vertretungsregelung: wer allein über das Konto verfügen darf",
+        "eGbR: Auszug aus dem Gesellschaftsregister"
       ],
       "externalLinks": [
         {
           "label": "Anbieter-Vergleich Geschäftskonten",
-          "url": "/anbieter#banking-de"
+          "url": "/anbieter?cat=Banking%20DE"
+        },
+        {
+          "label": "Sparkasse (Anbieterprofil)",
+          "url": "/anbieter/sparkasse"
+        },
+        {
+          "label": "Volksbank / Raiffeisenbank (Anbieterprofil)",
+          "url": "/anbieter/volksbank"
+        },
+        {
+          "label": "Qonto (Anbieterprofil)",
+          "url": "/anbieter/qonto"
+        },
+        {
+          "label": "Finom (Anbieterprofil)",
+          "url": "/anbieter/finom"
         }
       ],
-      "description": "GbR-Konto auf Namen aller Gesellschafter (Oder-Konto). Nicht jede Bank macht das, Neobanken oft nur mit Aufpreis oder gar nicht."
+      "description": "Das Konto läuft auf den Namen der GbR, die Gesellschafter bekommen Vollmacht nach eurer Vertretungsregel. Nicht jede Online-Bank eröffnet Konten für eine GbR, frag vor dem Antrag."
     },
     "umwandlung": {
       "extendedNotes": [
-        "Methode 1 (klein): Neue UG/GmbH gründen, GbR-Vermögen einbringen, GbR auflösen.",
-        "Methode 2 (steuerneutral): Einbringung nach § 24 UmwStG zu Buchwerten, Steuerneutralität wenn alle Gesellschafter Anteile in gleichem Verhältnis erhalten.",
-        "Frühzeitig StB einbeziehen, sonst 30 % EkSt auf stille Reserven fällig."
+        "Weg 1: Neue GmbH oder UG gründen und das Geschäft der GbR einbringen. Steuerneutral zu Buchwerten geht das als Einbringung eines Betriebs gegen neue Anteile nach § 20 UmwStG, mit Antrag beim Finanzamt.",
+        "Weg 2: Formwechsel. Eine im Gesellschaftsregister eingetragene GbR kann seit 2024 per Formwechsel nach dem Umwandlungsgesetz direkt zur GmbH werden (§ 191 UmwG). Dafür braucht ihr zuerst die Eintragung als eGbR.",
+        "Beide Wege brauchen Notar und Registereintrag, oft auch ein Wertgutachten. Holt euch vorher einen Steuerberater dazu, damit keine stillen Reserven versteuert werden müssen.",
+        "Nach der Einbringung gilt eine Sperrfrist: Verkauft ihr die neuen Anteile innerhalb von sieben Jahren, wird der Einbringungsgewinn anteilig nachversteuert (§ 22 UmwStG)."
       ],
-      "description": "Wenn Geschäft wächst, riskanter wird oder Investoren kommen: GbR → UG/GmbH umwandeln. Kein 'Umwandeln' im Rechtssinn, sondern Einbringung."
+      "description": "Wächst das Geschäft, kommen Angestellte oder Investoren, ist eine GmbH oder UG meist der nächste Schritt. Entweder ihr bringt die GbR in eine neue GmbH ein (§ 20 UmwStG) oder ihr lasst die GbR als eGbR eintragen und wechselt dann die Rechtsform (§ 191 UmwG)."
     }
   },
   "restaurant-eroeffnen": {
@@ -12316,124 +12715,234 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   },
   "ag-gruenden": {
     "ist-sinnvoll": {
-      "warning": "AG = ~10x höhere laufende Kosten als GmbH (WP-Pflicht, Aufsichtsrat, HV-Pflichten). Nur lohnenswert wenn Strukturvorteil real genutzt wird.",
+      "warning": "Die AG ist deutlich aufwendiger als die GmbH: Aufsichtsrat mit mind. drei Mitgliedern (§ 95 AktG), Hauptversammlung, strengere Kapitalregeln und ein Gründungsprüfer. Plane das nur, wenn du die Vorteile wirklich nutzt.",
       "extendedNotes": [
-        "PRO AG: Aktien einfach übertragbar (kein Notar pro Trade), gut für ESOP/Mitarbeiterprogramme, Investor-freundlicher als GmbH-Anteile, IPO-fähig.",
-        "CONTRA AG: 50k Mindestkapital, Aufsichtsrat 3 Personen Pflicht, Hauptversammlung mit formalen Anforderungen, Pflicht-WP ab Größenklasse.",
-        "Alternative: Kleine AG (vereinfachte Form, max 100 Aktionäre), etwas weniger Bürokratie."
+        "Für die AG spricht: Aktien lassen sich ohne Notar übertragen, Mitarbeiterbeteiligungen und viele Aktionäre sind leichter zu verwalten, ein Börsengang ist möglich.",
+        "Gegen die AG spricht: 50.000 € Grundkapital (§ 7 AktG), drei Organe (Vorstand, Aufsichtsrat, Hauptversammlung), mehr Formalien bei Beschlüssen.",
+        "Abschlussprüfung ist nicht automatisch Pflicht. Kleine Kapitalgesellschaften sind davon befreit (§ 316 Abs. 1 HGB). Klein bist du, solange du zwei von drei Grenzen nicht überschreitest: 7,5 Mio. € Bilanzsumme, 15 Mio. € Umsatz, 50 Mitarbeiter (§ 267 Abs. 1 HGB).",
+        "\"Kleine AG\" ist kein eigener Rechtsformtyp, sondern meint nicht börsennotierte AGs mit wenigen, namentlich bekannten Aktionären. Sie dürfen zum Beispiel die Hauptversammlung per eingeschriebenem Brief einberufen (§ 121 Abs. 4 AktG).",
+        "Viele Start-ups bleiben bis zur ersten großen Finanzierungsrunde GmbH und wechseln erst später die Rechtsform."
       ]
     },
     "vorbereitung": {
       "checklist": [
-        "Satzung der AG (Sitz, Zweck, Grundkapital, Aktiengattung)",
-        "Aktien-Stückelung: Stückaktien (Standard) oder Nennbetragsaktien (mind. 1 €)",
-        "Aktiengattung: Stammaktien vs. Vorzugsaktien (Dividenden-Vorzug ohne Stimmrecht)",
-        "Festsetzungsbericht (besondere Vorteile, Sondervorteile)",
-        "Gründungsbericht (Hergang, Beteiligungen)",
-        "Bestellung erster Aufsichtsrat (3 Personen, in Satzung benannt)",
-        "Bestellung erster Vorstand (durch Aufsichtsrat)"
+        "Satzung: Firma, Sitz, Unternehmensgegenstand, Grundkapital, Stückaktien oder Nennbetragsaktien (mind. 1 €, § 8 AktG), Zahl der Vorstandsmitglieder",
+        "Aktien einer nicht börsennotierten AG lauten auf Namen (§ 10 Abs. 1 AktG)",
+        "Aktiengattungen: Stammaktien, ggf. Vorzugsaktien ohne Stimmrecht",
+        "Gründer: eine oder mehrere Personen (§ 2 AktG)",
+        "Ersten Aufsichtsrat (mind. drei Mitglieder) und Abschlussprüfer für das erste Geschäftsjahr bestellen, in notarieller Urkunde (§ 30 Abs. 1 AktG)",
+        "Erster Vorstand: bestellt der erste Aufsichtsrat (§ 30 Abs. 4 AktG)",
+        "Gründungsbericht der Gründer über den Hergang der Gründung (§ 32 AktG)",
+        "Gründungsprüfungsbericht von Vorstand und Aufsichtsrat (§ 33 Abs. 1 AktG)",
+        "Externe Gründungsprüfung, wenn ein Gründer zugleich im Vorstand oder Aufsichtsrat sitzt (häufig) oder bei Sacheinlage (§ 33 Abs. 2 AktG)"
+      ],
+      "extendedNotes": [
+        "Ob die Bestellung eines Abschlussprüfers bei einer kleinen AG nötig ist, die gar nicht prüfungspflichtig ist, klärst du mit dem Notar.",
+        "Selbst machen oder abgeben: Die Satzung entwirft der Notar oder ein Anwalt für Gesellschaftsrecht. Für eine AG mit Investoren und Mitarbeiterprogramm lohnt sich der Anwalt."
       ]
     },
     "kapital": {
       "checklist": [
-        "Mindest-Grundkapital 50.000 €",
-        "Bargründung: 12.500 € sofort eingezahlt",
-        "Sacheinlage: Gründungsprüfung durch externen Prüfer Pflicht (1.500-4.000 €)",
-        "Konto auf 'AG i.G.' eröffnen"
+        "Grundkapital mind. 50.000 € (§ 7 AktG)",
+        "Bareinlagen: mind. ein Viertel des geringsten Ausgabebetrags je Aktie, bei Ausgabe über pari zusätzlich das volle Aufgeld (§ 36a Abs. 1 AktG). Bei 50.000 € ohne Aufgeld also mind. 12.500 €",
+        "Sacheinlagen: vollständig leisten (§ 36a Abs. 2 AktG), externe Gründungsprüfung nötig",
+        "Konto auf \"[Firma] AG i.G.\" eröffnen, Einzahlungsbestätigung der Bank für die Anmeldung"
+      ],
+      "externalLinks": [
+        {
+          "label": "Anbieter-Vergleich Geschäftskonten",
+          "url": "/anbieter?cat=Banking%20DE"
+        }
       ]
     },
     "notar": {
-      "description": "Alle Gründer + Aufsichtsräte erscheinen beim Notar. Festsetzungs- + Gründungsbericht werden geprüft, Satzung beurkundet."
+      "externalLinks": [
+        {
+          "label": "Notarsuche der Bundesnotarkammer",
+          "url": "https://www.notar.de/notarsuche"
+        }
+      ],
+      "extendedNotes": [
+        "Die Gründer stellen die Satzung fest und übernehmen die Aktien, der Notar beurkundet (§ 23 AktG). In derselben Urkunde bestellen sie meist den ersten Aufsichtsrat.",
+        "Notarkosten richten sich nach dem GNotKG. Für die Satzung ist der Geschäftswert mindestens 30.000 € (§ 107 Abs. 1 GNotKG). Übernimmt der Notar zusätzlich die Gründungsprüfung, kostet allein das eine volle Gebühr aus der Summe der Einlagen, mindestens 1.000 € netto (Nr. 25206 KV GNotKG, § 123 GNotKG). Lass dir vorab eine Kostenberechnung geben."
+      ],
+      "description": "Die Gründer stellen beim Notar die Satzung fest, übernehmen die Aktien und bestellen den ersten Aufsichtsrat. Die Anmeldung zum Handelsregister unterschreiben später alle Gründer, alle Vorstands- und alle Aufsichtsratsmitglieder (§ 36 Abs. 1 AktG), notariell beglaubigt."
     },
     "gruendungspruefung": {
-      "description": "Gerichtlich bestellter Gründungsprüfer (oft WP) prüft Werthaltigkeit von Sacheinlagen + Sondervorteilen. Bei Bargründung ohne Sondervorteile entfällt das."
+      "extendedNotes": [
+        "Intern prüfen immer Vorstand und Aufsichtsrat den Hergang der Gründung (§ 33 Abs. 1 AktG).",
+        "Eine externe Prüfung ist zusätzlich nötig, wenn ein Mitglied von Vorstand oder Aufsichtsrat zu den Gründern gehört, für ein solches Mitglied Aktien übernommen wurden, ein Mitglied sich einen Sondervorteil ausbedungen hat oder Sacheinlagen vereinbart sind (§ 33 Abs. 2 AktG). Bei Start-ups ist der Gründer fast immer Vorstand, also ist die externe Prüfung der Normalfall.",
+        "In den ersten beiden Fällen kann der beurkundende Notar die Prüfung übernehmen (§ 33 Abs. 3 AktG), das ist oft schneller als ein vom Gericht bestellter Prüfer. Notargebühr: mindestens 1.000 € netto. Bei Sacheinlagen bestellt das Gericht einen Prüfer, meist einen Wirtschaftsprüfer."
+      ],
+      "description": "Vorstand und Aufsichtsrat prüfen die Gründung immer selbst. Sitzt ein Gründer im Vorstand oder Aufsichtsrat oder gibt es Sacheinlagen, ist zusätzlich ein externer Gründungsprüfer Pflicht (§ 33 Abs. 2 AktG). Auch bei reiner Bargründung entfällt die externe Prüfung deshalb meist nicht. In vielen Fällen darf der Notar sie übernehmen."
     },
     "hr-eintragung": {
-      "description": "Nach Notar reicht dieser ein. Amtsgericht prüft 2-6 Wochen. Ab HR-Eintrag ist die AG rechtlich existent."
+      "externalLinks": [
+        {
+          "label": "Handelsregister-Suche (kostenlos)",
+          "url": "https://www.handelsregister.de/rp_web/welcome.xhtml"
+        },
+        {
+          "label": "Registergebühren (HRegGebV, Gebührenverzeichnis)",
+          "url": "https://www.gesetze-im-internet.de/hreggebv/anlage.html"
+        }
+      ],
+      "extendedNotes": [
+        "Gerichtskosten: 450 € für die Eintragung einer AG (Nr. 2102 HRegGebV), 540 € mit Sacheinlage (Nr. 2103). Dazu ein Drittel davon für die Bereitstellung zum Abruf (Nr. 6000), zusammen 600 € bzw. 720 €.",
+        "Vor der Eintragung besteht die AG als solche nicht. Wer vorher in ihrem Namen handelt, haftet persönlich (§ 41 Abs. 1 AktG).",
+        "Nach der Eintragung: Transparenzregister, Fragebogen zur steuerlichen Erfassung für Kapitalgesellschaften, Gewerbeanmeldung."
+      ],
+      "description": "Der Notar reicht die Anmeldung mit Satzung, Gründungs- und Prüfungsberichten und Einzahlungsnachweis ein. Das Registergericht prüft und trägt ein, eine feste Frist gibt es nicht. Erst mit der Eintragung entsteht die AG. Gerichtskosten: 600 € (450 € Eintragung plus 150 € Abrufgebühr)."
     },
     "aktienregister": {
       "checklist": [
-        "Aktienregister-Software (z.B. CapTable Tools, Excel-Vorlage anfangs ok)",
-        "Konstituierende HV: Protokoll + Beschluss-Sammlung",
-        "Wirtschaftsprüfer wählen (Pflicht ab mittlerer Größenklasse)",
-        "Veröffentlichung Jahresabschluss im Bundesanzeiger"
+        "Aktienregister führen: Name, Vorname, Geburtsdatum, Anschrift, elektronische Adresse jedes Aktionärs, Stückzahl oder Aktiennummer (§ 67 Abs. 1 AktG)",
+        "Erste Aufsichtsratssitzung: Vorsitz wählen, Vorstand bestellen, Geschäftsordnung beschließen",
+        "Gesellschaft mit nur einem Aktionär: Mitteilung zum Handelsregister (§ 42 AktG)",
+        "Transparenzregister melden",
+        "Ordentliche Hauptversammlung nach dem ersten Geschäftsjahr: Jahresabschluss, Gewinnverwendung, Entlastung",
+        "Jahresabschluss im Unternehmensregister offenlegen",
+        "Abschlussprüfer nur, wenn die AG nicht mehr klein ist (§ 316, § 267 HGB)"
       ],
-      "description": "Bei Namensaktien Pflicht-Aktienregister führen. Konstituierende HV: erste Beschlüsse (Geschäftsjahr, WP-Wahl, Satzungsdetails)."
+      "externalLinks": [
+        {
+          "label": "Transparenzregister",
+          "url": "https://www.transparenzregister.de"
+        },
+        {
+          "label": "Unternehmensregister (Offenlegung)",
+          "url": "https://www.unternehmensregister.de"
+        }
+      ],
+      "extendedNotes": [
+        "Für das Aktienregister reicht am Anfang eine saubere Tabelle. Bei vielen Aktionären oder Mitarbeiterprogrammen nehmen Unternehmen eine Cap-Table-Software.",
+        "Gegenüber der Gesellschaft gilt als Aktionär nur, wer im Aktienregister eingetragen ist (§ 67 Abs. 2 AktG). Halte es bei jeder Übertragung aktuell."
+      ],
+      "description": "Weil die Aktien einer nicht börsennotierten AG auf Namen lauten, führst du ein Aktienregister. Der erste Aufsichtsrat bestellt den Vorstand, nach dem ersten Geschäftsjahr folgt die ordentliche Hauptversammlung."
     }
   },
   "verein-gug": {
     "ev-vs-gug": {
       "extendedNotes": [
-        "e.V. wählen wenn: Mitglieder-getragen, ehrenamtlich, klassische NGO-Struktur, kein wirtschaftlicher Geschäftsbetrieb im Vordergrund.",
-        "gUG wählen wenn: Social Business mit Umsätzen, Geschäftsführung professionell, schnelle Entscheidungen ohne MV nötig, langfristige Skalierung.",
-        "Steuer: BEIDE können gemeinnützig sein → KSt/GewSt-frei für ideelle Tätigkeit, ermäßigte 7 % USt im Zweckbetrieb."
+        "e.V., wenn: viele Mitglieder mitbestimmen sollen, ehrenamtliche Arbeit im Vordergrund steht, Mitgliedsbeiträge eine Einnahmequelle sind. Gründung ohne Stammkapital, Registergebühr 75 €.",
+        "gUG oder gGmbH, wenn: wenige Gesellschafter schnell entscheiden wollen, ein Social Business mit Umsätzen geplant ist, Fördergeber eine Kapitalgesellschaft bevorzugen. Gründung beim Notar wie eine UG oder GmbH.",
+        "Gemeinnützig können beide sein. Dann sind sie für den ideellen Bereich und Zweckbetriebe von Körperschaft- und Gewerbesteuer befreit, und Spender können Zuwendungen absetzen.",
+        "Name: Für gemeinnützige GmbHs erlaubt das Gesetz die Abkürzung \"gGmbH\" (§ 4 Satz 2 GmbHG). Gemeinnützige UGs führen in der Praxis meist \"gUG (haftungsbeschränkt)\", frag das Registergericht vorab."
       ]
     },
     "satzung": {
       "checklist": [
-        "Mustersatzung Anlage 1 zur AO 1:1 übernehmen (kreatives Umformulieren = Risiko)",
-        "Mind. 1 gemeinnütziger Zweck aus § 52 Abs. 2 AO (Bildung, Sport, Umwelt, Kultur, Wissenschaft, Religion, Soziales...)",
-        "Klausel 'Selbstlosigkeit' (§ 55 AO): keine Gewinnausschüttung",
-        "Klausel 'Vermögensbindung' (§ 61 AO): bei Auflösung Vermögen → andere gemeinnützige Org",
-        "Klausel 'zeitnahe Mittelverwendung' (§ 55): Mittel binnen 2 Jahren einsetzen"
+        "Satzung muss die Festlegungen der Mustersatzung aus Anlage 1 zur AO enthalten (§ 60 Abs. 1 Satz 2 AO). Am sichersten übernimmst du deren Formulierungen",
+        "Zweck aus dem Katalog des § 52 Abs. 2 AO (z. B. Bildung, Sport, Umwelt, Kultur, Wissenschaft, Jugend- und Altenhilfe) und wie er verwirklicht wird",
+        "Selbstlosigkeit: keine Gewinnausschüttung an Mitglieder, keine unverhältnismäßigen Vergütungen (§ 55 AO)",
+        "Vermögensbindung: Bei Auflösung geht das Vermögen an eine steuerbegünstigte Körperschaft oder die öffentliche Hand (§ 61 AO)",
+        "e.V. zusätzlich: Name, Sitz, Eintragungsabsicht, Ein- und Austritt, Beiträge, Vorstand, Mitgliederversammlung (§§ 57, 58 BGB)"
       ],
       "externalLinks": [
         {
-          "label": "Mustersatzung Anlage 1 AO",
+          "label": "Mustersatzung (Anlage 1 zur AO)",
           "url": "https://www.gesetze-im-internet.de/ao_1977/anlage_1.html"
         },
         {
-          "label": "§ 52 AO Gemeinnützige Zwecke",
+          "label": "§ 52 AO (gemeinnützige Zwecke)",
           "url": "https://www.gesetze-im-internet.de/ao_1977/__52.html"
+        },
+        {
+          "label": "§ 60a AO (Feststellung der Satzungsmäßigkeit)",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__60a.html"
         }
       ],
-      "warning": "Lass die Satzung VOR Eintragung vom Finanzamt prüfen ('vorläufige Bescheinigung'). Spart Korrekturen nach Eintragung."
+      "warning": "Schick den Satzungsentwurf vor der Gründungsversammlung bzw. dem Notartermin ans Finanzamt und lass ihn vorab prüfen. Nach der Gründung stellt das Finanzamt auf Antrag förmlich fest, dass die Satzung passt (§ 60a AO). Spätere Satzungsänderungen kosten beim e.V. eine neue Mitgliederversammlung und Registereintragung.",
+      "extendedNotes": [
+        "Zeitnahe Mittelverwendung: Mittel müssen spätestens in den zwei Jahren nach Zufluss für die Zwecke ausgegeben werden. Das gilt nicht für Körperschaften mit Einnahmen von nicht mehr als 100.000 € im Jahr (§ 55 Abs. 1 Nr. 5 AO). In die Satzung musst du diese Regel nicht schreiben.",
+        "Selbst machen oder abgeben: Viele Finanzämter, Landesportbünde und Ehrenamtsportale bieten Mustersatzungen. Ein Anwalt lohnt sich bei Zweckbetrieben, wirtschaftlichen Tätigkeiten oder Förderanträgen."
+      ]
     },
     "gruendungs-vers": {
       "checklist": [
-        "e.V.: ≥ 7 Mitglieder bei Gründung (kann später unter 7 fallen, aber min. 3)",
-        "e.V.: Gründungsprotokoll mit Satzungsbeschluss + Vorstandswahl",
-        "gUG: Notartermin + Stammkapital ab 1 € (realistisch 500-5.000 €)",
-        "Vorstand / Geschäftsführer benennen (Identifikationsnachweis)"
+        "e.V.: mind. sieben Gründungsmitglieder, die die Satzung unterschreiben (§ 59 Abs. 3 BGB)",
+        "e.V.: Gründungsprotokoll mit Beschluss über die Satzung und Wahl des Vorstands",
+        "e.V.: Später darf die Mitgliederzahl sinken, unter drei Mitgliedern entzieht das Amtsgericht die Rechtsfähigkeit (§ 73 BGB)",
+        "gUG/gGmbH: Notartermin wie bei UG oder GmbH, Stammkapital bei der gUG ab 1 €, bei der gGmbH mind. 25.000 €",
+        "Vorstand bzw. Geschäftsführer mit Ausweis"
+      ],
+      "externalLinks": [
+        {
+          "label": "Notarsuche der Bundesnotarkammer",
+          "url": "https://www.notar.de/notarsuche"
+        },
+        {
+          "label": "Guide UG gründen",
+          "url": "/playbook/ug-gruendung"
+        }
       ]
     },
     "register": {
       "checklist": [
-        "Notariell beglaubigte Anmeldung (e.V.: nur Vorstandsunterschriften beglaubigt, Satzung nicht)",
-        "Bei e.V.: Original-Satzung + Gründungsprotokoll",
-        "Bei gUG: vollständige Notar-Anmeldung"
-      ],
-      "description": "e.V. → Vereinsregister beim Amtsgericht (~50 € Gebühr). gUG → Handelsregister (~150 €). Dauert 2-6 Wochen."
-    },
-    "fa-gemeinnuetzigkeit": {
-      "checklist": [
-        "FsE für gemeinnützige Körperschaften",
-        "Satzung beifügen",
-        "Tätigkeitsbeschreibung der ersten 12 Monate",
-        "Bescheid abwarten (4-12 Wochen)",
-        "Alle 3 Jahre Freistellungsbescheid via Steuererklärung erneuern (KSt-1 + Anlage Gem)"
+        "e.V.: Anmeldung durch den Vorstand, Unterschriften notariell beglaubigt (§ 77 BGB)",
+        "e.V.: Abschriften der Satzung und des Protokolls über die Vorstandswahl beifügen (§ 59 Abs. 2 BGB)",
+        "gUG/gGmbH: Anmeldung über den Notar, wie bei jeder UG oder GmbH",
+        "Nach der Eintragung: Transparenzregister (der e.V. wird automatisch eingetragen, die gUG/gGmbH muss selbst melden)"
       ],
       "externalLinks": [
         {
-          "label": "ELSTER FsE Vereine",
-          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsekoerp"
+          "label": "Registergebühren (HRegGebV, Gebührenverzeichnis)",
+          "url": "https://www.gesetze-im-internet.de/hreggebv/anlage.html"
+        },
+        {
+          "label": "Transparenzregister",
+          "url": "https://www.transparenzregister.de"
         }
       ],
-      "description": "ELSTER: Fragebogen zur steuerlichen Erfassung + Antrag auf Gemeinnützigkeit. FA stellt 'Bescheid über die Erfüllung der satzungsmäßigen Voraussetzungen' aus."
+      "extendedNotes": [
+        "Gerichtskosten e.V.: 75 € für die Ersteintragung ins Vereinsregister (Nr. 13100 KV GNotKG). Dazu kommt die Beglaubigung beim Notar.",
+        "Gerichtskosten gUG/gGmbH: 225 € Eintragung plus 75 € Abrufgebühr (Nr. 2100 und 6000 HRegGebV).",
+        "Transparenzregister: Für eingetragene Vereine erstellt die Registerstelle den Eintrag aus dem Vereinsregister selbst (§ 20a GwG). Steuerbegünstigte Organisationen können sich von der Jahresgebühr von 19,80 € befreien lassen (§ 4 TrGebV)."
+      ],
+      "description": "Der e.V. wird beim Amtsgericht ins Vereinsregister eingetragen (75 € Gerichtsgebühr plus Notarbeglaubigung), die gUG oder gGmbH ins Handelsregister (300 € Gerichtskosten). Erst mit der Eintragung ist der Verein rechtsfähig."
+    },
+    "fa-gemeinnuetzigkeit": {
+      "checklist": [
+        "Fragebogen zur steuerlichen Erfassung für Vereine und andere Körperschaften über ELSTER",
+        "Satzung beifügen",
+        "Feststellung der satzungsmäßigen Voraussetzungen nach § 60a AO beantragen",
+        "Kurze Beschreibung, was ihr in den ersten Monaten konkret tut",
+        "Später: Steuererklärung (KSt 1 mit Anlage Gem) in den Abständen, die das Finanzamt vorgibt, danach kommt der Freistellungsbescheid"
+      ],
+      "externalLinks": [
+        {
+          "label": "ELSTER: Fragebogen zur steuerlichen Erfassung, Gründung eines Vereins oder einer anderen Körperschaft",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fseverein"
+        },
+        {
+          "label": "§ 60a AO",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__60a.html"
+        }
+      ],
+      "extendedNotes": [
+        "Der Bescheid nach § 60a AO bestätigt nur, dass die Satzung passt. Ob ihr tatsächlich gemeinnützig arbeitet, prüft das Finanzamt später anhand der Steuererklärung.",
+        "Zuwendungsbestätigungen darfst du ausstellen, solange die Feststellung nach § 60a AO nicht länger als drei Kalenderjahre zurückliegt und noch kein Freistellungsbescheid ergangen ist, danach solange der Freistellungsbescheid nicht älter als fünf Jahre ist (§ 63 Abs. 5 AO)."
+      ],
+      "description": "Über ELSTER den Fragebogen zur steuerlichen Erfassung abgeben und die Feststellung der Satzungsmäßigkeit nach § 60a AO beantragen. Mit diesem Bescheid darfst du Spenden bestätigen. Ob die tatsächliche Arbeit gemeinnützig ist, prüft das Finanzamt später."
     },
     "spendenquittungen": {
       "externalLinks": [
         {
-          "label": "Amtliches Muster Zuwendungsbestätigung",
-          "url": "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Steuern/Steuerarten/Einkommensteuer/2017-09-13-Verwendung-der-amtlichen-Muster-fuer-Zuwendungsbestaetigungen.html"
+          "label": "BMF: Bürgerschaftliches Engagement (Muster für Zuwendungsbestätigungen)",
+          "url": "https://www.bundesfinanzministerium.de/Web/DE/Themen/Steuern/Steuerliche_Themengebiete/Buergerschaftliches-Engagement/buergerschaftliches_engagement.html"
+        },
+        {
+          "label": "Formular-Management-System der Bundesfinanzverwaltung",
+          "url": "https://www.formulare-bfinv.de"
         }
       ],
       "extendedNotes": [
-        "Bis 300 € pro Spende: vereinfachter Nachweis (Kontoauszug + Beleg) reicht, keine formelle Quittung nötig.",
-        "Über 300 €: Pflicht zur formellen Zuwendungsbestätigung nach amtlichem Muster.",
-        "10 Jahre Aufbewahrung der Doppel-Quittungen!"
+        "Bis 300 € je Spende reicht dem Spender als Nachweis der Kontoauszug zusammen mit einem Beleg von euch, auf dem steuerbegünstigter Zweck und Freistellung stehen (§ 50 Abs. 4 EStDV).",
+        "Darüber stellst du eine Zuwendungsbestätigung nach amtlichem Muster aus.",
+        "Ein Doppel jeder Bestätigung bewahrst du auf und zeichnest Eingang und Verwendung der Spende auf (§ 50 Abs. 7 EStDV).",
+        "Falsche Bestätigungen sind teuer: Wer vorsätzlich oder grob fahrlässig eine unrichtige Bestätigung ausstellt, haftet für die entgangene Steuer."
       ],
-      "description": "Sobald Freistellungsbescheid da: berechtigt, Zuwendungsbestätigungen auszustellen. Pflicht: amtliches Muster verwenden, fortlaufende Nummerierung."
+      "description": "Mit dem Bescheid nach § 60a AO oder dem Freistellungsbescheid darfst du Zuwendungsbestätigungen ausstellen. Verwende die amtlichen Muster und nummerier die Bestätigungen fortlaufend."
     }
   },
   "unternehmenskauf": {
