@@ -1110,7 +1110,7 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet strukturierte Orientierung und ersetzt keine Rechts- oder Steuerberatung, Store-Richtlinien, Gebühren und Review-Praxis von Apple und Google können sich jederzeit ändern."
   },
   "amex-us-beantragen": {
-    "seoTitle": "Amex US aus Deutschland beantragen (Global Transfer & Business)",
+    "seoTitle": "Amex US aus Deutschland beantragen: Global Transfer",
     "seoDescription": "US-Amex aus Deutschland: Global Transfer, Cloud Residence, Utility-Bill, Tello eSIM und US-Bankkonto (Wise-Risiko vs. Chase/Bank of America). Stand 11/2026.",
     "lead": "Wir zeigen dir Schritt für Schritt, was du für eine private US-Amex per Global Transfer und für den Weg zur US-Business-Amex wirklich brauchst: echte US-Adresse, Utility-Rechnung, Tello eSIM für den Amex-Anruf und ein passendes US-Bankkonto.",
     "urgency": "Bei US-Karten scheitern die meisten an der Reihenfolge oder an falschen Abkürzungen: Briefkasten-Adresse statt echter Wohnadresse, VoIP statt echter eSIM oder ein Fintech-Konto, das bei einer Bankprüfung abgelehnt wird. Hier siehst du vor dem Antrag, welcher Weg sicher steht und wo echte Risiken liegen.",

@@ -9,6 +9,7 @@
 //
 // WAS IN DEN HASH EINGEHT.
 //  - /tools/:slug      Eintrag aus features.ts (LANDING_TOOLS) + Text aus landingCopy.tools.ts
+//                      + eigene FAQ aus toolFaq.ts, wenn die Seite eine hat
 //  - /guides/:slug     Eintrag aus guides.ts (aus playbooks.ts abgeleitet) + Text aus landingCopy.guides.ts
 //  - /vorlagen/:slug   Metadaten aus src/data/vorlagen/<kategorie>.ts + Datei inhalte/<slug>.ts
 //  - /lexikon/:slug    Katalog-Eintrag aus src/data/lexikon/katalog.ts + Datei inhalte/<slug>.ts
@@ -30,6 +31,7 @@ import { fileURLToPath } from "url";
 import { LANDING_TOOLS } from "../src/data/features";
 import { GUIDE_LANDINGS } from "../src/data/guides";
 import { GUIDE_COPY, TOOL_COPY } from "../src/data/landingCopy";
+import { TOOL_FAQ } from "../src/data/toolFaq";
 import { VORLAGEN, VORLAGEN_KATEGORIEN } from "../src/data/vorlagen";
 import { ZIELGRUPPEN } from "../src/data/zielgruppen";
 import { LEXIKON } from "../src/data/lexikon/katalog";
@@ -187,8 +189,13 @@ function standEinerRoute(path: string): RoutenStand | null {
     const tool = LANDING_TOOLS.find((t) => t.slug === m![1]);
     if (!tool) return null;
     return {
-      hash: sha(["tool", json(tool), json(TOOL_COPY[tool.slug] ?? null)]),
-      quellen: [toolZeile(tool.slug), ...(TOOL_COPY[tool.slug] ? [copyBlock("src/data/landingCopy.tools.ts", tool.slug)] : [])],
+      // Eigene FAQ der Seite (toolFaq.ts) nur mitzaehlen, wenn es eine gibt: so behalten alle anderen Tools ihren Hash.
+      hash: sha(["tool", json(tool), json(TOOL_COPY[tool.slug] ?? null), ...(TOOL_FAQ[tool.slug] ? [json(TOOL_FAQ[tool.slug])] : [])]),
+      quellen: [
+        toolZeile(tool.slug),
+        ...(TOOL_COPY[tool.slug] ? [copyBlock("src/data/landingCopy.tools.ts", tool.slug)] : []),
+        ...(TOOL_FAQ[tool.slug] ? [copyBlock("src/data/toolFaq.ts", tool.slug)] : []),
+      ],
     };
   }
 

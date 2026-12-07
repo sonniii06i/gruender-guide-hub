@@ -91,7 +91,7 @@ const QuizIndex = () => {
       }
       seo={
         <Seo
-          title={`${QUIZZES.length} Interaktive Gründer-Quizze & Umfragen (mit Rabatt) | GründerX`}
+          title={`${QUIZZES.length} Gründer-Quizze & Umfragen (mit Rabatt) | GründerX`}
           description="Gründertyp, Rechtsform, Steuer-Quiz, US-Amex-Check, U18-Check, Website- & App-Quiz, Shop-Check, Förderung und 3 Gründer-Umfragen mit Aktions-Rabatt."
           path="/quiz"
           jsonLd={jsonLd}

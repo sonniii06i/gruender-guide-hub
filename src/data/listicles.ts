@@ -11,6 +11,8 @@ export interface ListiclePunkt {
   detail: string;
   praxisTipp: string;
   risikoHinweis?: string;
+  /** Weiterführende eigene Seite zum Punkt (Themen-Cluster): ein Satz, ein Link, nur öffentliche Ziele. */
+  verweis?: { text: string; to: string; label: string };
 }
 
 export interface ListicleTabelle {
@@ -57,7 +59,7 @@ export const LISTICLES: Listicle[] = [
     lesezeit: "3 Min.",
     stand: "November 2026",
     standIso: "2026-11-25",
-    seoTitle: "US-Amex privat aus Deutschland: 7 Vorteile & echte Voraussetzungen",
+    seoTitle: "US-Amex privat aus Deutschland: 7 Vorteile & Voraussetzungen",
     seoDescription: "Private US-Amex aus Deutschland per Global Transfer: 4x Punkte in Restaurants, 2x/Jahr DE-zu-US-Transfer, 1:1 zu Hilton & Avios und was du an Adresse, eSIM & Bankkonto brauchst.",
     eyebrow: "US-Setup · Stand November 2026",
     titel: "Private US-Amex aus Deutschland: 7 Gründe, warum sie sich lohnt",
@@ -164,7 +166,7 @@ export const LISTICLES: Listicle[] = [
     lesezeit: "3 Min.",
     stand: "November 2026",
     standIso: "2026-11-25",
-    seoTitle: "5 Reihenfolge-Fehler beim Gründen (und wie du sie vermeidest)",
+    seoTitle: "5 Reihenfolge-Fehler beim Gründen und wie du sie vermeidest",
     seoDescription: "Erst Gewerbe, dann Fragebogen, LUCID vor dem ersten Paket: 5 häufige Reihenfolge-Fehler beim Start in Deutschland mit Fristen und Paragrafen.",
     eyebrow: "Gründung · Stand November 2026",
     titel: "5 Reihenfolge-Fehler beim Gründen, die dich Wochen kosten",
@@ -296,7 +298,7 @@ export const LISTICLES: Listicle[] = [
     lesezeit: "3 Min.",
     stand: "November 2026",
     standIso: "2026-11-25",
-    seoTitle: "Nebengewerbe anmelden: 7 Pflichten in der richtigen Reihenfolge",
+    seoTitle: "Nebengewerbe anmelden: 7 Pflichten der Reihe nach",
     seoDescription: "Neben dem Hauptjob gründen: Arbeitgeber informieren, Gewerbeamt, ELSTER, 24.500 € Freibetrag verstehen, Krankenkasse und erste Rechnung.",
     eyebrow: "Nebengewerbe · Stand November 2026",
     titel: "Nebengewerbe neben dem Hauptjob: 7 Pflichten von zuerst bis kann warten",
@@ -316,6 +318,11 @@ export const LISTICLES: Listicle[] = [
         kurz: "Nicht jede Tätigkeit braucht einen Gewerbeschein.",
         detail: "Handel, E-Commerce und klassische Agentur-Vermittlung sind Gewerbe. Reine Beratung in Katalogberufen, Design oder Text können freiberuflich sein. Das spart den Gang zum Gewerbeamt und die Gewerbesteuer.",
         praxisTipp: "Im Zweifel prüfst du die Abgrenzung vorab mit unserem Gewerbe-Check.",
+        verweis: {
+          text: "Wie die Anmeldung beim Gewerbeamt abläuft und was sie kostet:",
+          to: "/ratgeber/kleingewerbe-anmelden",
+          label: "Kleingewerbe anmelden",
+        },
       },
       {
         nummer: 3,
@@ -351,6 +358,11 @@ export const LISTICLES: Listicle[] = [
         kurz: "Jede Rechnung und jeden Einkaufsbeleg monatlich in einen Ordner legen.",
         detail: "Für die Anlage EÜR am Jahresende brauchst du keine doppelte Buchführung, aber lückenlose Belege für Einnahmen und Ausgaben.",
         praxisTipp: "Monatlich 15 Minuten am Monatsende reichen, wenn du von Beginn an Ordnung hältst.",
+        verweis: {
+          text: "Gibst du das Nebengewerbe später wieder auf, meldest du es mit dem Formular GewA 3 ab:",
+          to: "/gewerbe-abmelden",
+          label: "Gewerbe abmelden",
+        },
       },
     ],
     naechsterSchritt: {

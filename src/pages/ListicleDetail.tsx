@@ -161,6 +161,15 @@ const ListicleDetail = () => {
                       <span>{p.risikoHinweis}</span>
                     </div>
                   )}
+
+                  {p.verweis && (
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                      {p.verweis.text}{" "}
+                      <Link to={p.verweis.to} className="font-medium text-primary underline underline-offset-2">
+                        {p.verweis.label}
+                      </Link>
+                    </p>
+                  )}
                 </div>
               </div>
             </li>

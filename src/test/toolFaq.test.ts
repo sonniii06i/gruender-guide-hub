@@ -40,3 +40,28 @@ describe("TOOL_FAQ lucid-wizard", () => {
     for (const f of TOOL_FAQ["lucid-wizard"]) expect(f.a.split(/\s+/).length).toBeLessThanOrEqual(60);
   });
 });
+
+describe("TOOL_FAQ weee-check", () => {
+  const fragen = TOOL_FAQ["weee-check"];
+
+  it("beantwortet die drei Suchfragen (beantragen, finden, EU-Ausland) mit Quelle im Text", () => {
+    expect(fragen.map((f) => f.q)).toEqual([
+      "Wie beantrage ich eine WEEE-Nummer?",
+      "Wo finde ich die WEEE-Nummer eines Herstellers?",
+      "Gilt eine WEEE-Nummer aus einem anderen EU-Land auch in Deutschland?",
+    ]);
+    expect(fragen[0].a).toContain("§ 6 ElektroG");
+    expect(fragen[0].a).toContain("2 bis 4 Wochen");
+    expect(fragen[0].a).toMatch(/Stand: \d{2}\.\d{2}\.\d{4}/);
+    expect(fragen[1].a).toContain("§ 6 Abs. 3 ElektroG");
+    expect(fragen[2].a).toContain("§ 8 Abs. 1 ElektroG");
+    expect(fragen[2].a).toContain("§ 8 Abs. 5 ElektroG");
+  });
+
+  it("verspricht keine Registrierung durch das Tool und bleibt bei höchstens 60 Wörtern je Antwort", () => {
+    for (const f of fragen) {
+      expect(f.a.split(/\s+/).length).toBeLessThanOrEqual(60);
+      expect(f.a).not.toMatch(/wir registrieren|übernehmen wir|garantiert/i);
+    }
+  });
+});
