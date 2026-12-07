@@ -3089,344 +3089,484 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   },
   "creator-setup": {
     "freiberufler-vs-gewerbe": {
+      "checklist": [
+        "Einnahmequellen auflisten: Kooperationen, Affiliate-Provisionen, Plattform-Auszahlungen (Creator Rewards, AdSense), Gratis-Produkte, eigene Produkte",
+        "Für jede Quelle fragen: Bezahlt mich jemand dafür, sein Produkt zu bewerben? Dann ist das gewerblich",
+        "Rein redaktionelle oder künstlerische Arbeit ohne Werbung (Reportage, Musik, Fotografie als Werk) getrennt aufschreiben, nur dort ist freiberuflich denkbar",
+        "Beides vorhanden: als Einzelunternehmer getrennte Aufzeichnungen je Tätigkeit führen",
+        "Im Zweifel Gewerbe anmelden; das Gewerbeamt fragt nicht nach, ob du auch freiberuflich sein könntest"
+      ],
       "extendedNotes": [
-        "Freiberufler: keine GewSt, keine Pflicht zur EÜR/Bilanz, keine IHK-Mitgliedschaft.",
-        "Gewerbe: GewSt ab 24.500 € Gewinn, EÜR / Buchhaltung Pflicht, IHK-Mitgliedschaft.",
-        "Bei \"journalistischer Tätigkeit\" (z.B. eigener Blog mit redaktionellen Artikeln) kannst du argumentieren, aber Affiliate-Links / Brand-Deals = Gewerbe.",
-        "Reine Sponsored Posts → Gewerbe. Redaktionelle Inhalte ohne Werbung → Freiberuf möglich."
+        "So sieht es die Finanzverwaltung: Wer regelmäßig als Influencer tätig ist und dafür Geld, Werbegeschenke oder Dienstleistungen bekommt, erzielt laut Finanzamt Hessen in der Regel Einkünfte aus Gewerbebetrieb (Leitfaden Influencer, Stand Juni 2026).",
+        "Gewerbe heißt: Gewerbeanmeldung, IHK-Zugehörigkeit und Gewerbesteuer. Gewerbesteuer zahlst du als Einzelunternehmer erst, wenn der Gewerbeertrag über dem Freibetrag von 24.500 € liegt (§ 11 Abs. 1 Nr. 1 GewStG). Bis 5.200 € Gewinn bist du als nicht im Handelsregister eingetragener Gewerbetreibender vom IHK-Beitrag freigestellt (§ 3 Abs. 3 IHKG).",
+        "Freiberufler sparen Gewerbeanmeldung, IHK und Gewerbesteuer. Die Gewinnermittlung per Einnahmenüberschussrechnung (EÜR) und die Steuererklärungen bleiben gleich.",
+        "Die oft zitierte „Abfärbung“ (eine gewerbliche Tätigkeit macht alles gewerblich) steht in § 15 Abs. 3 Nr. 1 EStG und betrifft Personengesellschaften. Als Einzelunternehmer kannst du eine freiberufliche und eine gewerbliche Tätigkeit nebeneinander führen, wenn du sie sauber trennst.",
+        "Sozialversicherung ist eine andere Frage als die Steuer: Die Künstlersozialkasse führt „Influencer (Werbefotos, Werbevideos, Werbetexte o. ä.)“ ausdrücklich als künstlerisch-publizistische Tätigkeit, auch wenn du steuerlich ein Gewerbe hast (siehe Schritt KSK)."
+      ],
+      "externalLinks": [
+        {
+          "label": "Finanzamt Hessen: Leitfaden Besteuerung von Influencern (Juni 2026, PDF)",
+          "url": "https://finanzamt.hessen.de/sites/finanzamt.hessen.de/files/2026-07/leitfaden_zur_besteuerung_von_influencerinnen_und_influencern.pdf"
+        },
+        {
+          "label": "Ratgeber: Influencer-Steuern 2026",
+          "url": "/ratgeber/influencer-steuern-2026"
+        },
+        {
+          "label": "Tool: Gewerbe-Check",
+          "url": "/tools/gewerbe-check"
+        }
       ]
     },
     "anmeldung": {
       "checklist": [
-        "Bei Gewerbe: Personalausweis + 20-60 € Gebühr beim Gewerbeamt",
-        "ELSTER-Konto erstellen (Zertifikat 2-4 Wochen)",
-        "Fragebogen FsE komplett ausfüllen",
-        "Ist-Versteuerung wählen (USt erst bei Geldeingang)",
-        "Ggf. Kleinunternehmer-Regel ankreuzen (siehe nächster Schritt)"
+        "Gewerbe beim Gewerbeamt deiner Gemeinde anmelden, sobald die Tätigkeit beginnt (§ 14 GewO), meist online möglich; Gebühr je nach Gemeinde",
+        "Tätigkeit breit beschreiben, z. B. „Erstellung und Verbreitung von Werbeinhalten in sozialen Medien, Affiliate-Marketing, Handel mit … “, damit spätere eigene Produkte abgedeckt sind",
+        "ELSTER-Konto anlegen; der Aktivierungsbrief kommt per Post, plane dafür Vorlauf ein",
+        "Fragebogen zur steuerlichen Erfassung für Einzelunternehmen in ELSTER innerhalb eines Monats nach Beginn abgeben (§ 138 AO)",
+        "Im Fragebogen Umsatz für dieses und nächstes Jahr realistisch schätzen, er entscheidet über Kleinunternehmer und Voranmeldungs-Rhythmus",
+        "Ist-Versteuerung (Umsatzsteuer erst bei Zahlungseingang) beantragen; möglich bis 800.000 € Vorjahresumsatz (§ 20 UStG)",
+        "USt-IdNr gleich im Fragebogen mitbeantragen, wenn du Auszahlungen von Plattformen aus dem EU-Ausland erwartest (TikTok, Google, Meta sitzen für Europa in Irland)"
       ],
+      "warning": "Wer das Gewerbe nicht anmeldet, riskiert ein Bußgeld bis 1.000 € (§ 146 Abs. 2 Nr. 2 und Abs. 3 GewO). Teurer wird meist die Steuer: Laut Finanzamt Hessen holen sich die Behörden Informationen per Internetrecherche und Auskunftsersuchen bei Geschäftspartnern.",
       "externalLinks": [
         {
-          "label": "Gewerbeamt-Suche",
-          "url": "https://www.bmwk.de/Redaktion/DE/Artikel/Existenzgruendung/gewerbeanmeldung.html"
+          "label": "ELSTER: Fragebogen zur steuerlichen Erfassung für Einzelunternehmen",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fseeun"
         },
         {
-          "label": "ELSTER FsE (natürliche Person)",
-          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsegewnatp"
+          "label": "BMWE: Gewerbeanmeldung",
+          "url": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Existenzgruendung/gewerbeanmeldung.html"
+        },
+        {
+          "label": "Tool: Gewerbeanmeldung-Wizard",
+          "url": "/tools/gewerbeanmeldung-wizard"
+        },
+        {
+          "label": "Tool: Fragebogen-Wizard",
+          "url": "/tools/fse-wizard"
         }
       ]
     },
     "kleinunternehmer": {
+      "checklist": [
+        "Umsatz der letzten 12 Monate und Prognose fürs laufende Jahr zusammenrechnen",
+        "Im Gründungsjahr gilt die 25.000-€-Grenze, danach: Vorjahr höchstens 25.000 € und laufendes Jahr höchstens 100.000 € (§ 19 Abs. 1 UStG)",
+        "Wer bezahlt dich? Unternehmen (Marken, Agenturen) können deine Umsatzsteuer als Vorsteuer abziehen, für sie ist dein Bruttopreis dann kein Nachteil",
+        "Geplante Anschaffungen (Kamera, Licht, Rechner) gegenrechnen: als Kleinunternehmer bekommst du keine Vorsteuer zurück",
+        "Bezahlte Werbung bei Meta, TikTok oder Google eingeplant? Dann die Reverse-Charge-Pflicht unten lesen",
+        "Entscheidung im Fragebogen eintragen; ein Verzicht auf die Kleinunternehmerregel bindet dich mindestens 5 Kalenderjahre (§ 19 Abs. 3 UStG)"
+      ],
+      "extendedNotes": [
+        "Rechnungen an Marken: Bei Regelbesteuerung schreibst du 19 % Umsatzsteuer auf die Rechnung, die Marke zieht sie als Vorsteuer ab. Du hast dafür Vorsteuer aus Technik, Software und Reisen. Für Creator, die vor allem an Unternehmen verkaufen, ist die Regelbesteuerung deshalb oft kein Nachteil.",
+        "Auszahlungen von Plattformen mit Sitz im EU-Ausland: Leistest du als Unternehmer an ein Unternehmen im Ausland, liegt der Leistungsort beim Empfänger (§ 3a Abs. 2 UStG). In Deutschland fällt dann keine Umsatzsteuer an. Als Regelbesteuerter meldest du solche Umsätze vierteljährlich in der Zusammenfassenden Meldung ans BZSt (§ 18a UStG), als Kleinunternehmer entfällt diese Meldung (§ 18a Abs. 4 UStG).",
+        "Falle für Kleinunternehmer: Kaufst du Leistungen bei Unternehmen aus dem EU-Ausland ein, etwa Werbeanzeigen bei Meta Platforms Ireland, schuldest du die deutsche Umsatzsteuer darauf selbst (Reverse Charge, § 13b Abs. 5 UStG gilt ausdrücklich auch für Kleinunternehmer). Vorsteuer bekommst du dafür nicht zurück.",
+        "Überschreitest du im laufenden Jahr 100.000 €, bist du ab diesem Umsatz kein Kleinunternehmer mehr. Den Umsatz laufend im Blick behalten, z. B. mit dem Kleinunternehmer-Wächter."
+      ],
       "externalLinks": [
+        {
+          "label": "§ 19 UStG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html"
+        },
+        {
+          "label": "Ratgeber: Kleinunternehmer 2026",
+          "url": "/ratgeber/kleinunternehmer-2026"
+        },
+        {
+          "label": "Tool: Kleinunternehmer-Wächter",
+          "url": "/tools/kleinunternehmer-waechter"
+        },
         {
           "label": "→ Kleinunternehmer-Playbook",
           "url": "/playbook/kleinunternehmer"
         }
-      ],
-      "extendedNotes": [
-        "Wenn deine Hauptkunden Brands (B2B) sind: KU oft NACHTEILIG, sie wollen Vorsteuer ziehen, dein Preis wirkt teurer.",
-        "Wenn du hauptsächlich von Affiliate / AdSense / TikTok-Creator-Fund lebst: KU okay, weil Plattformen B2B Reverse-Charge eh anders behandeln."
       ]
     },
     "konto": {
+      "description": "Ein eigenes Konto für Plattform-Auszahlungen, Kooperationshonorare und Ausgaben trennt privat und geschäftlich. Für Einzelunternehmer ist es nicht vorgeschrieben, macht aber Buchhaltung, Steuerrücklage und eine spätere Prüfung deutlich einfacher.",
+      "checklist": [
+        "Konto auf deinen Namen als Einzelunternehmer eröffnen (IBAN muss bei TikTok, Google AdSense und Amazon PartnerNet auf denselben Namen laufen wie das Konto dort)",
+        "Prüfen, ob die Bank Auszahlungen in Fremdwährung annimmt oder automatisch umrechnet (manche Programme zahlen in US-Dollar)",
+        "Schnittstelle zum Buchhaltungs-Tool prüfen (Lexware Office, sevDesk)",
+        "Zweites Unterkonto oder Tagesgeld als Steuer-Rücklage anlegen"
+      ],
       "externalLinks": [
         {
-          "label": "→ Anbieter-Vergleich Konten",
-          "url": "/anbieter#banking-de"
+          "label": "Anbieter: Holvi",
+          "url": "/anbieter/holvi"
+        },
+        {
+          "label": "Anbieter: Finom",
+          "url": "/anbieter/finom"
+        },
+        {
+          "label": "Anbieter: Qonto",
+          "url": "/anbieter/qonto"
+        },
+        {
+          "label": "Anbieter: Kontist",
+          "url": "/anbieter/kontist"
+        },
+        {
+          "label": "Ratgeber: Geschäftskonto-Vergleich",
+          "url": "/ratgeber/bestes-geschaeftskonto-gruender-vergleich-2026"
         }
-      ],
-      "description": "Auch als Einzelunternehmer wichtig, saubere Trennung privat/business. Holvi / Finom / Qonto / Kontist (außer für GmbH)."
+      ]
     },
     "plattform-monetization": {
+      "description": "Jede Plattform hat eigene Programme, Schwellen und Auszahlungswege. Die Schwellen ändern sich häufig, deshalb steht unten, wo du sie in der App selbst prüfst. Plane Plattform-Auszahlungen als Zubrot ein, nicht als feste Größe.",
       "checklist": [
-        "TikTok Creator Rewards Program: 10.000+ Follower, 18+, 100k Views in 30 Tagen → in TikTok-App: 'Settings > Creator Tools > Creator Rewards'",
-        "TikTok-Voraussetzung: Videos ≥ 1 Minute, Original-Content (kein Re-Upload)",
-        "TikTok-Auszahlung: typisch 0,02-0,05 € pro 1.000 Views (variiert stark nach Region/Nische)",
-        "YouTube Partner Program: 1.000 Subscribers + 4.000 Watch-Hours (lange Videos) ODER 1.000 Subs + 10M Shorts-Views (90 Tage)",
-        "YouTube AdSense-Konto verbinden, Steuer-Info (W-8BEN für non-US) + Bankverbindung",
-        "YouTube-Auszahlung: typisch 1-5 € per 1.000 Views (RPM nach Nische, Finance hoch, Gaming niedrig)",
-        "Meta Performance Bonus (Insta + FB): einladungsbasiert, basierend auf Reels-Performance",
-        "Meta-In-Stream-Ads: 600.000+ Minuten Watch-Time in 60 Tagen (für Video-Ads-Monetisierung)",
-        "Twitch Affiliate: 50 Follower + 500 Total Minutes Streamed + 8 Stream Days → später Twitch Partner",
-        "X (Twitter) Revenue Sharing: 500+ Follower + 5M Impressions in 90 Tagen + Premium-Abo + verifiziert",
-        "Plattform-übergreifend: Steuerformular W-8BEN ausfüllen (für US-Plattformen), verhindert 30 % Steuerabzug, du zahlst nur DE-Steuer",
-        "Auszahlungs-Setup: PayPal / Wise / SEPA-Konto je Plattform",
-        "Quartalsweise Auszahlungs-Übersicht in Buchhaltung übertragen (Lexoffice/sevDesk)"
+        "TikTok Creator Rewards Program: privates Konto (kein Business-Konto), mind. 18 Jahre, mind. 10.000 Follower und 100.000 Videoaufrufe in den letzten 30 Tagen; vergütet werden Original-Videos über 1 Minute. Deutschland ist freigeschaltet (TikTok Creator Academy, Stand 12/2026)",
+        "YouTube-Partnerprogramm (Werbeumsatz): 1.000 Abonnenten und 4.000 Stunden öffentliche Wiedergabezeit in 12 Monaten ODER 1.000 Abonnenten und 10 Mio. gültige Shorts-Aufrufe in 90 Tagen; dazu AdSense-Konto, Zwei-Faktor-Anmeldung und keine aktive Verwarnung",
+        "YouTube: in AdSense für YouTube die US-Steuerangaben ausfüllen. Ohne Angaben kann Google bis zu 24 % deiner weltweiten YouTube-Einnahmen einbehalten, mit Angaben betrifft der Abzug nur Einnahmen von US-Zuschauern",
+        "Instagram und Facebook: welche Programme (Abos, Geschenke, Boni) für dein Konto verfügbar sind, zeigt das Professional Dashboard bzw. der Bereich Monetarisierung; das ist je Konto unterschiedlich",
+        "Twitch, Snapchat und X: Voraussetzungen im jeweiligen Creator-Bereich der App nachsehen und mit Datum notieren",
+        "Für jede Plattform festhalten: Auszahlungsweg, Mindestbetrag, Abrechnungsbeleg (Gutschrift) und Sitz des Zahlenden (für die Umsatzsteuer)",
+        "Gutschriften und Abrechnungen monatlich herunterladen und in die Buchhaltung übernehmen"
       ],
       "externalLinks": [
         {
-          "label": "TikTok Creator Rewards Program",
-          "url": "https://www.tiktok.com/creators/creator-portal/en-us/getting-paid-to-create/creator-fund/"
+          "label": "TikTok Creator Academy: Creator Rewards Program, Voraussetzungen",
+          "url": "https://www.tiktok.com/creator-academy/article/eligibility"
         },
         {
-          "label": "YouTube Partner Program",
-          "url": "https://support.google.com/youtube/answer/72851"
+          "label": "YouTube-Hilfe: Partnerprogramm",
+          "url": "https://support.google.com/youtube/answer/72851?hl=de"
         },
         {
-          "label": "Meta Creators (Insta/FB)",
-          "url": "https://creators.facebook.com"
+          "label": "YouTube-Hilfe: US-Steuerangaben",
+          "url": "https://support.google.com/youtube/answer/10391362?hl=de"
         },
         {
-          "label": "Twitch Affiliate/Partner",
+          "label": "Twitch: Partner und Affiliate",
           "url": "https://www.twitch.tv/p/de-de/partners/"
         },
         {
-          "label": "Snapchat Spotlight (Creator Rewards)",
-          "url": "https://creators.snap.com"
-        },
-        {
-          "label": "X Creator Revenue Sharing",
-          "url": "https://help.x.com/en/using-x/creator-revenue-sharing"
+          "label": "Snapchat Creators",
+          "url": "https://creators.snapchat.com/"
         }
       ],
       "extendedNotes": [
-        "TikTok Creativity Program (Vorgänger 'Creator Fund') wurde Ende 2024 in vielen Märkten zu 'Creator Rewards Program' (CRP). Update folgend, aktuelle Voraussetzungen direkt in der App prüfen.",
-        "TikTok-Realität DACH: 100k Follower bringen typisch 100-500 €/Mon allein durch CRP, kein Hauptverdienst, sondern Bonus zu Brand-Deals.",
-        "YouTube ist beste Plattform für PASSIVE Einnahmen (Long-Form-Videos verdienen auch nach 1 Jahr noch).",
-        "Meta-Reels-Bonus oft 200-2.000 €/Mon für aktive Reels-Creators (15-50k Follower), einladungsbasiert, antrag in Insta-App.",
-        "W-8BEN-Trick: typisch via Plattform-eigenes Steuerformular einzureichen. Nutze deine USt-ID + Steuernummer, deutsche Adresse. DBA-Anrechnung kommt automatisch.",
-        "Plattform-Diversifikation ist Pflicht: einzige Einkommensquelle = einzige Plattform-Sperrung killt komplettes Geschäft. Mind. 3 Plattformen aktiv halten."
-      ],
-      "description": "Jede Plattform hat eigenes Creator-Programm: TikTok Creativity Program (rev-share auf 1min+ Videos), YouTube Partner Program (AdSense + Shorts Bonus), Meta Performance Bonus + In-Stream-Ads + Reels Bonus. Voraussetzungen + Auszahlung sind unterschiedlich."
+        "Steuerlich sind Plattform-Auszahlungen (Creator Funds, Abos, Werbeumsatz, Twitch-Subs) Betriebseinnahmen (Finanzamt Hessen, Leitfaden Juni 2026).",
+        "Wer zahlt: Für Europa rechnen TikTok, Google und Meta über Gesellschaften in Irland ab. Für die Umsatzsteuer zählt, wer dein Vertragspartner ist; das steht auf der Gutschrift (siehe Schritt Kleinunternehmer).",
+        "Klumpenrisiko: Hängt dein Einkommen an einer Plattform, kann eine Kontosperre alles stoppen. Eine eigene E-Mail-Liste und eine zweite Plattform machen dich unabhängiger.",
+        "US-Steuer: Welches W-8-Formular für dich passt, fragt das Steuer-Tool in AdSense ab. Im Zweifel klärt das ein Steuerberater, Google leistet ausdrücklich keine Steuerberatung."
+      ]
     },
     "tiktok-shop": {
       "checklist": [
-        "Voraussetzungen Affiliate: 1.000+ Follower, 18+, deutsches/EU-Bankkonto, Tätigkeitsanmeldung (Gewerbe)",
-        "Affiliate-Setup: in TikTok-App → 'Profil → TikTok Shop' → 'Werde Affiliate' → Identitätsverifikation",
-        "Affiliate-Modus: 'Open Plan' (alle Produkte verfügbar) ODER 'Targeted Plan' (nur eingeladene Brands)",
-        "Affiliate-Auszahlung: 14 Tage nach Lieferung, monatlich auf Bankkonto",
-        "Brand-Seller-Voraussetzung: HR-Eintrag (UG/GmbH) ODER e.K., KEIN Privat-Account akzeptiert",
-        "Brand-Seller-Setup: TikTok Shop Seller Center → Konto mit USt-ID + HR-Auszug + Bank registrieren",
-        "Brand-Seller: Produkte hochladen mit EAN, Bildern, Beschreibung, ähnlich Amazon/Kaufland",
-        "Brand-Seller-Versand: Tracking-Pflicht binnen 2 Werktagen, eigene Logistik ODER 'TikTok Shop Fulfillment'",
-        "Live-Shopping einrichten: Live-Streams mit Produkt-Tags → direkter Kauf-Button im Stream",
-        "Werbekennzeichnung: TikTok-eigene 'Paid Partnership'-Toggle nutzen + 'Werbung' im Caption"
+        "Affiliate: Mindestalter 18; die aktuelle Follower-Schwelle und den Bewerbungsweg zeigt dir die App unter Profil › TikTok Shop bzw. im Creator Center",
+        "Affiliate: Gewerbe und Steuernummer vorher klären, die Provisionen sind Betriebseinnahmen",
+        "Offene Kooperationen (jeder Creator darf das Produkt bewerben) und gezielte Kooperationen (Verkäufer lädt dich ein, oft mit höherer Provision) unterscheiden",
+        "Gratis-Samples, die du nach der Werbung behältst, mit dem üblichen Endpreis als Einnahme aufschreiben",
+        "Verkäufer: ohne Handelsregister als „gewerbliche:r Verkäufer:in“ mit Steuernummer; e.K. und GbR brauchen zusätzlich die USt-IdNr, UG/GmbH die Handelsregisternummer",
+        "Verkäufer: Produktpflichten (LUCID, bei Elektro WEEE, GPSR) vor dem ersten Angebot erledigen, Ablauf im Guide „TikTok Shop starten“",
+        "Werbung kennzeichnen: Schalter für Werbeinhalte in TikTok aktivieren und „Werbung“ in die Beschreibung"
       ],
       "externalLinks": [
         {
           "label": "TikTok Shop Seller Center DE",
-          "url": "https://seller.tiktokshop.com"
+          "url": "https://seller-de.tiktok.com"
+        },
+        {
+          "label": "TikTok Seller University: Finanzen und Provision",
+          "url": "https://seller-de.tiktok.com/university/essay?knowledge_id=1531082143074070&lang=de-DE"
         },
         {
           "label": "TikTok Shop Affiliate Center",
           "url": "https://affiliate.tiktok.com"
         },
         {
-          "label": "TikTok Shop Academy",
-          "url": "https://academy.tiktokshop.com"
+          "label": "Anbieter: TikTok Shop Deutschland",
+          "url": "/anbieter/tiktok-shop-de"
+        },
+        {
+          "label": "Ratgeber: TikTok-Shop-Affiliate und Steuern",
+          "url": "/ratgeber/tiktok-shop-affiliate-steuern"
         }
       ],
       "extendedNotes": [
         "TikTok Shop ist in Deutschland seit März 2025 live. Laut TikTok (24.03.2026) über 25.000 Verkäufer:innen; im Schnitt kommen 60 % ihres Umsatzes über shoppable Videos und Live-Shopping.",
-        "Mindestalter für TikTok Shop: 18 Jahre.",
-        "Affiliate-Provisionen legt die jeweilige Brand fest, die Sätze siehst du im Affiliate Center beim Produkt.",
+        "Provision für Verkäufer laut Seller University: „Innerhalb der EU beträgt die Kommission 9 % auf abgeschlossene Bestellungen“, die Mehrwertsteuer ist darin enthalten. Für bestimmte Elektronik gilt effektiv 7 %, neue Verkäufer können bis zu 60 Kalendertage 4 % bekommen, wenn sie die Mission im Seller Center (5 Produkte hochladen) abschließen.",
         "Steuerlich: Affiliate-Provisionen sind Betriebseinnahmen; Samples, die du nach der Werbung behältst, zählen mit dem üblichen Endpreis abzüglich üblicher Rabatte (Finanzamt Hessen, Leitfaden Juni 2026).",
-        "Wer selbst verkaufen will: ohne Handelsregister Registrierung als gewerbliche:r Verkäufer:in mit Steuernummer; e.K. und GbR brauchen zusätzlich eine USt-IdNr (TikTok Seller University). Ablauf im Guide „TikTok Shop starten“."
+        "Wer selbst verkaufen will: Ablauf mit Registrierung, Produktpflichten und Plattform-Meldung im Guide „TikTok Shop starten“."
       ],
-      "description": "TikTok Shop gibt es in Deutschland seit März 2025. Zwei Rollen: Creator-Affiliate (Provision auf verkaufte Produkte aus deinen Videos oder LIVEs) oder Verkäufer:in (eigene Produkte). Die Provision legt die Brand je Produkt fest."
+      "description": "TikTok Shop gibt es in Deutschland seit März 2025. Zwei Rollen: Creator-Affiliate (Provision auf verkaufte Produkte aus deinen Videos oder LIVEs) oder Verkäufer (eigene Produkte). Die Affiliate-Provision legt der Verkäufer je Produkt fest; als Verkäufer zahlst du TikTok 9 % Provision auf abgeschlossene Bestellungen (Elektronik effektiv 7 %, neue Shops bis zu 60 Tage 4 %)."
     },
     "affiliate-programs": {
+      "description": "Affiliate heißt: Du verlinkst Produkte und bekommst eine Provision, wenn jemand über deinen Link kauft. Starte mit einem Partnerprogramm, das zu deiner Nische passt, statt dich überall anzumelden. Wichtig sind Provisionssatz, Tracking-Regeln und ob das Programm Social-Media-Konten als Werbefläche akzeptiert.",
       "checklist": [
-        "Amazon PartnerNet: Account + Webseite/Social-Account + 3 qualifizierte Verkäufe in 180 Tagen → Approval",
-        "Amazon-Provisionen 2026: 1-12 % je Kategorie (Beauty 7%, Mode 10%, Elektronik 1-3%, Books 5%)",
-        "Amazon-Cookie: 24h Standard-Cookie (jeder Klick zählt 24h für ALLE Käufe in der Session)",
-        "Awin: Anmeldung mit 5 € Deposit (rückzahlbar), 1.700+ Programme, fast jede DACH-Brand",
-        "TradeTracker: ähnlich Awin, andere Brand-Auswahl, kein Deposit",
-        "impact.com: Premium-Brands (Sephora, Adidas, Apple-Affiliate-via-Partner)",
-        "Belboon: DACH-Fokus, gute Beauty/Health/Finance-Brands",
-        "Daisycon: NL-/DACH-Crossover, einige Exklusiv-Brands",
-        "Stylink: Mode/Lifestyle, deutsch, einfaches Interface, populär für Insta-Creators",
-        "Tracking-Setup: Bitly oder eigene Subdomain (link.deinedomain.de) für Click-Tracking + Privacy",
-        "Disclosure: '*' im Caption + 'Affiliate-Link' / 'Werbung' bei JEDEM Affiliate-Post",
-        "Tax-Tracking: Provisionen monatlich aus jeder Plattform downloaden + in Lexoffice/sevDesk übertragen"
+        "Amazon PartnerNet: Anmeldung mit Website, App oder Social-Media-Konto; Amazon prüft die Bewerbung erst nach mindestens drei qualifizierten Verkäufen innerhalb der ersten 180 Tage (eigene Käufe zählen nicht)",
+        "Amazon-Vergütung Deutschland (Standardsätze, Stand 12/2026): Mode und Schuhe 6 %, Bücher, Wohnen, Küche, Werkzeug 5 %, Beauty und Sport 4 %, Mobile Elektronik und Fire TV 2,5 %, Videospiele und Konsolen 1 %, alle anderen Kategorien 3 %",
+        "Awin: Netzwerk mit vielen deutschen Händlern; bei der Anmeldung ist ein Sign-up-Deposit von 5 € fällig, das dir gutgeschrieben und mit der ersten Provision zurückgezahlt wird; danach bewirbst du dich bei jedem Händler einzeln",
+        "Weitere Netzwerke mit deutschen Händlern: ADCELL, Tradedoubler, TradeTracker, belboon, impact.com; jedes Programm hat eigene Regeln, ob Social Media und Gutscheincodes erlaubt sind",
+        "Direktprogramme von Marken prüfen (oft im Footer „Partnerprogramm“ oder „Affiliate“), dort sind Konditionen verhandelbar",
+        "Für Mode und Lifestyle auf Instagram: stylink bündelt Links zu vielen Shops",
+        "Kennzeichnung: jeder Beitrag mit Affiliate-Link als Werbung kennzeichnen, im Link-in-Bio-Tool einen Hinweis „Affiliate-Links“ setzen",
+        "Provisionsabrechnungen monatlich herunterladen und buchen; Provisionen aus Irland, Luxemburg oder den Niederlanden umsatzsteuerlich richtig einordnen (Schritt Kleinunternehmer)"
       ],
       "externalLinks": [
         {
-          "label": "Amazon PartnerNet (Affiliate)",
-          "url": "https://partnernet.amazon.de"
+          "label": "Amazon PartnerNet: Vergütungssätze",
+          "url": "https://partnernet.amazon.de/help/node/topic/GRXPHT8U84RAYDXZ"
         },
         {
-          "label": "Awin Affiliate Network",
-          "url": "https://www.awin.com"
+          "label": "Amazon PartnerNet: Überprüfung der Bewerbung",
+          "url": "https://partnernet.amazon.de/help/node/topic/G8TW5AE9XL2VX9VM"
+        },
+        {
+          "label": "Awin: Publisher werden",
+          "url": "https://www.awin.com/de/affiliate-marketing/publisher-werden"
+        },
+        {
+          "label": "Anbieter: Awin",
+          "url": "/anbieter/awin"
+        },
+        {
+          "label": "Anbieter: ADCELL",
+          "url": "/anbieter/adcell"
+        },
+        {
+          "label": "Anbieter: Tradedoubler",
+          "url": "/anbieter/tradedoubler"
+        },
+        {
+          "label": "Anbieter: impact.com",
+          "url": "/anbieter/impact"
         },
         {
           "label": "TradeTracker",
           "url": "https://tradetracker.com"
         },
         {
-          "label": "impact.com",
-          "url": "https://impact.com"
-        },
-        {
-          "label": "Belboon",
+          "label": "belboon",
           "url": "https://www.belboon.com"
         },
         {
-          "label": "Daisycon",
-          "url": "https://www.daisycon.com"
-        },
-        {
-          "label": "Stylink (für Mode/Lifestyle)",
+          "label": "stylink (Mode/Lifestyle)",
           "url": "https://stylink.com"
-        },
-        {
-          "label": "Reachbird (DACH-Influencer-Netzwerk)",
-          "url": "https://reachbird.io"
         }
       ],
       "extendedNotes": [
-        "Amazon PartnerNet ist Standard für Tech-/Home-/Book-Creators. Trotz niedriger Provision: 24h-Cookie + alle Käufe = oft profitabelste Single-Source.",
-        "Awin/TradeTracker-Strategie: 'Set-and-Forget', 50 Brands in einem Setup, dann nur Top-10 aktiv pflegen.",
-        "Stylink-Tipp für Insta-Mode-Creators: einfachstes Setup, automatische Story-Stickers, ~1-15 % Provision auf Mode-Käufe.",
-        "Reachbird/HelloBody/Beauty-Brands haben oft direkte Affiliate-Programme (HelloBody, MyProtein, About You) mit 10-30 % Provision, direkter Kontakt ohne Netzwerk.",
-        "Pro-Tipp: Brands mit den meisten Verkäufen über deine Links identifizieren → direkt ansprechen und eine höhere Rate verhandeln.",
+        "Amazon ändert die Vergütungssätze von Zeit zu Zeit; maßgeblich ist die Tabelle „Standardvergütungen“ im PartnerNet am Tag des Kaufs.",
+        "Seit 14.04.2026 verlangt Amazon zusätzlich, dass Produkte innerhalb von 180 Tagen nach dem Kauf versandt und bezahlt sind, damit eine Vergütung anfällt (Richtlinien-Update im PartnerNet).",
+        "Wenn ein Händler über deine Links viel verkauft, frag direkt nach einer höheren Provision oder einem eigenen Gutscheincode. Mit Verkaufszahlen in der Hand verhandelt es sich leichter.",
         "Steuerlich: Affiliate-Provisionen sind Betriebseinnahmen (Finanzamt Hessen, Leitfaden Juni 2026), ab dem ersten Euro aufzeichnen."
-      ],
-      "description": "Affiliate-Provisionen sind oft 50-80 % vom Einkommen großer Creators. Mehr Plattformen = mehr Brands = mehr Optionen. Standard-Setup: Amazon PartnerNet + Awin + TradeTracker + impact.com."
+      ]
     },
     "influencer-platforms": {
+      "description": "Influencer-Plattformen und -Agenturen bringen Marken und Creator zusammen. Für dich als Creator gibt es zwei Arten: offene Plattformen, auf denen du dich registrierst und dich auf Kampagnen bewirbst, und Agenturen, die für Marken passende Creator aus ihrer Kartei auswählen. Viele bekannte Namen sind reine Software für Marken, dort kannst du dich nicht als Creator bewerben.",
       "checklist": [
-        "Reachbird: Profil mit Plattform-Stats (Insta/TikTok/YT), Insights-Screenshots, Mediakit",
-        "eqolot: ähnlich Reachbird, deutscher Fokus, Brand-Deals + Produkt-Sampling",
-        "Storyclash: stark in Influencer-Marketing-Analytics, gut für Mode/Beauty",
-        "Brandnew: NL/DACH, hochwertige Mode/Lifestyle-Brands",
-        "Hivency: EU-weit, Beauty/Skincare/Wellness Schwerpunkt",
-        "TRIBE: Mikro-Influencer-fokussiert (5k-50k Follower), Self-Service-Plattform",
-        "Klear: Macro-/Premium-Brands, ab 50k Follower interessant",
-        "Profil-Optimierung: hochwertige Cover-Bilder, klare Nische, Mediakit verlinken (siehe Mediakit-Step)",
-        "Insights-Update: monatliche Stats-Updates verbessern Match-Rate",
-        "Erstes Profil binnen 2-4 Wochen aktiv: erste Kampagnen-Anfragen kommen"
+        "Offene Plattformen mit Creator-Registrierung prüfen, z. B. Insense und Trend (UGC und bezahlte Creator-Videos), Aspire und TRIBE (Kampagnen von Marken)",
+        "Agenturen mit Creator-Kartei: Reachbird (Influencer-Marketing-Agentur, Registrierung für Influencer auf der Website), weitere Agenturen in deiner Nische über deren Website",
+        "Nicht verwechseln: Storyclash, Modash und Meltwater (früher Klear) sind Analyse- und Suchsoftware für Marken, keine Bewerbungsplattform",
+        "TikTok One (früher Creator Marketplace) und die Plattform-Tools von Instagram nutzen: dort finden Marken Creator direkt",
+        "Vor der Anmeldung lesen: Wer zahlt dich aus, wann, und welchen Anteil behält die Plattform? Welche Nutzungsrechte gibst du mit den Nutzungsbedingungen ab?",
+        "Profil vollständig ausfüllen: Nische, Plattformen, aktuelle Statistik-Screenshots, Mediakit als PDF",
+        "Statistiken monatlich aktualisieren"
       ],
       "externalLinks": [
         {
-          "label": "Reachbird (DACH-führend)",
-          "url": "https://reachbird.io"
+          "label": "Anbieter: Insense",
+          "url": "/anbieter/insense"
         },
         {
-          "label": "eqolot",
-          "url": "https://eqolot.com"
+          "label": "Anbieter: Trend",
+          "url": "/anbieter/trend-io"
         },
         {
-          "label": "Storyclash",
-          "url": "https://www.storyclash.com"
+          "label": "Anbieter: Aspire",
+          "url": "/anbieter/aspire"
         },
         {
-          "label": "Brandnew (Mode/Lifestyle)",
-          "url": "https://brandnew.io"
-        },
-        {
-          "label": "Hivency (EU)",
-          "url": "https://www.hivency.com"
-        },
-        {
-          "label": "TRIBE (Mikro-Influencer)",
+          "label": "TRIBE",
           "url": "https://www.tribegroup.co"
         },
         {
-          "label": "Klear (Mikro/Macro)",
-          "url": "https://klear.com"
+          "label": "Reachbird",
+          "url": "https://www.reachbird.io/de"
+        },
+        {
+          "label": "TikTok One (Creator Marketplace)",
+          "url": "https://ads.tiktok.com/creative/creatormarketplace"
+        },
+        {
+          "label": "Anbieter: Modash (Software für Marken)",
+          "url": "/anbieter/modash"
         }
       ],
       "extendedNotes": [
-        "Reachbird ist DACH-Marktführer, fast jede DACH-Brand hat dort Account. Pflicht-Plattform für DE-Creators.",
-        "Plattform-Provision-Modell: 'Brand zahlt X €, Creator bekommt Y €', Differenz ist Plattform-Cut. Bei Reachbird typisch 10-15 %.",
-        "Direct-Outreach + Plattform: nicht entweder/oder. Plattform für Volume + Cold-Discovery, Direct für Premium-Deals + Long-Term-Partnerships.",
-        "Marken-Diversifikation: nie mehr als 30 % Income aus einer Brand, Single-Brand-Risiko.",
-        "Plattform-Fee-Tipp: bei Reachbird/eqolot kann nach 2-3 erfolgreichen Deals oft direkter Brand-Kontakt etabliert werden → nächste Deals direkt ohne Plattform-Fee."
-      ],
-      "description": "Plattformen wie Reachbird (DACH), eqolot, Influencer.com, Storyclash bringen Creator + Brand zusammen. Statt Cold-Outreach an Brands: Profil pflegen, Kampagnen-Einladungen erhalten, automatische Vertragsabwicklung."
+        "Stand 12/2026 geprüft: brandnew.io ist nicht mehr erreichbar (Domain steht zum Verkauf), Klear leitet auf Meltwater weiter, eqolot beschreibt sich als Netzwerk und Berater für Marken.",
+        "Plattform plus eigene Anfragen: Plattformen bringen erste Kontakte. Wenn eine Marke mehrfach mit dir arbeitet, frag nach einem direkten Rahmenvertrag; prüf vorher, ob die Nutzungsbedingungen der Plattform das ausschließen.",
+        "Nicht mehr als einen großen Teil deines Einkommens an eine Marke hängen. Läuft der Vertrag aus, fehlt sonst sofort ein Block."
+      ]
     },
     "mediakit-pricing": {
+      "description": "Das Mediakit ist dein Angebot an Marken auf wenigen Seiten: wer du bist, wen du erreichst, was du lieferst und was es kostet. Feste Preise pro Follower-Zahl gibt es nicht. Leite deinen Preis aus deiner echten Reichweite ab und rechne Zusatzrechte getrennt ab.",
       "checklist": [
-        "Mediakit Seite 1: Foto + Name + Bio + Plattformen + Tagline ('Beauty-Creator für Naturkosmetik')",
-        "Mediakit Seite 2: Stats, Follower, ER, Reach, Demografie (Alter/Geschlecht/Region)",
-        "Mediakit Seite 3: Best-Performing-Posts mit Screenshots + KPIs",
-        "Mediakit Seite 4: Brand-Liste (mit denen du gearbeitet hast) + Testimonials",
-        "Mediakit Seite 5: Leistungs-Pakete + Pricing (siehe Tabelle in extendedNotes)",
-        "Mediakit Seite 6: Kontakt + Process-Erklärung (Briefing → Content-Produktion → Approval → Publishing)",
-        "Format: PDF, 1080 × 1920 px Mobile-First (oft auf Phone gelesen)",
-        "Pricing-Strategie: 1-3 Pakete (Story / Reel / Reel + Story-Bundle) statt Einzelposten",
-        "Add-Ons separat: Whitelisting (+10-30 %), Exklusivität (+50-100 %), Usage-Rights-Verlängerung (+25-50 %)"
+        "Seite 1: Foto, Name, Nische in einem Satz, Plattformen mit Profil-Links",
+        "Seite 2: Zahlen aus den Plattform-Statistiken: Follower, Ø Aufrufe der letzten 10 Beiträge, Interaktionsrate, Alter, Geschlecht, Länder und Städte der Zielgruppe (Screenshots mit Datum)",
+        "Seite 3: drei bis fünf Beispiele mit Ergebnis (Aufrufe, Klicks, Codes eingelöst), nur mit Erlaubnis der Marke",
+        "Seite 4: Pakete, z. B. 1 Reel, 1 Reel plus 3 Stories, TikTok plus Instagram, jeweils mit Lieferumfang und Zahl der Korrekturschleifen",
+        "Seite 5: Zusatzrechte mit eigenem Preis: Nutzung als Werbeanzeige (Whitelisting/Spark Ads), Nutzung über 6 Monate hinaus, Exklusivität für eine Produktkategorie, Rohmaterial",
+        "Seite 6: Ablauf (Briefing, Entwurf, Freigabe, Veröffentlichung, Reporting) und Kontakt",
+        "Preis-Rechnung: Ø Aufrufe pro Beitrag ÷ 1.000 × deinen Tausenderpreis, plus Produktionsaufwand in Stunden × Stundensatz",
+        "Format: PDF, auf dem Handy lesbar, Größe unter 10 MB"
       ],
       "externalLinks": [
         {
-          "label": "Canva Mediakit-Templates",
-          "url": "https://www.canva.com/de_de/templates/?query=media-kit"
+          "label": "Anbieter: Canva Pro (Vorlagen)",
+          "url": "/anbieter/canva-pro"
         },
         {
-          "label": "HypeAuditor (Stats)",
-          "url": "https://hypeauditor.com"
+          "label": "Tool: Stundensatz-Rechner",
+          "url": "/tools/stundensatz-rechner"
         },
         {
-          "label": "Modash (Audience-Insights)",
-          "url": "https://www.modash.io"
+          "label": "Anbieter: Modash (Reichweitendaten)",
+          "url": "/anbieter/modash"
         }
       ],
       "extendedNotes": [
-        "Pricing-Range DACH 2026 (realistisch, je nach Nische):",
-        "Nano (1-10k Follower): 1 Story 50-200 € · 1 Reel 100-500 € · Bundle ab 200 €",
-        "Mikro (10-50k): 1 Story 100-500 € · 1 Reel 300-1.500 € · Bundle ab 500 €",
-        "Mid-Tier (50-200k): 1 Story 300-1.000 € · 1 Reel 1.000-5.000 € · Bundle ab 1.500 €",
-        "Macro (200k-1M): 1 Story 800-3.000 € · 1 Reel 3.000-15.000 € · Bundle ab 5.000 €",
-        "Mega (1M+): individuell verhandelt, oft 10.000-100.000 € pro Kampagne",
-        "Faustregel: ~1 € pro 100 Follower für ein Reel als Untergrenze (Nische-abhängig).",
-        "Premium-Nischen mit höheren Rates: Finance/B2B/Tech (+50-100 %), Luxury/Fashion (+30-50 %), Health/Medical (+30 %).",
-        "Niedrige Rates: Lifestyle/Travel (oft Übersättigung), Gaming (außer hochkarätig).",
-        "Whitelisting-Klausel: separate Pricing! Brand bewirbt deinen organischen Post als Ad → +10-30 % auf Basis-Pricing.",
-        "Usage-Rights: Standard 6 Monate. +50 % für 'unbefristet'. +30 % für 'andere Kanäle (TV/OOH/Print)'.",
-        "Tipp: nicht zu billig anfangen, Pricing nach oben verhandeln ist viel schwerer als nach unten. Lieber 30 % weniger Deals zu Premium-Rate als 100 % zu Dumping-Rate."
-      ],
-      "description": "Mediakit ist das Visiten-Karten-PDF für Brand-Outreach: Bio + Stats + Beispiel-Content + Pricing. Pricing nach Follower-Range standardisieren. Realistische DACH-Pricing-Tabelle 2026 unten."
+        "Warum keine Preistabelle nach Follower-Zahl: Zwei Konten mit gleicher Follower-Zahl erreichen oft sehr unterschiedlich viele Menschen. Marken fragen deshalb nach Aufrufen, Zielgruppe und Ergebnissen.",
+        "Deinen Tausenderpreis findest du über die Anfragen: Frag bei jeder Anfrage nach dem Budget. Nach einigen Anfragen siehst du, in welchem Bereich Marken für deine Nische zahlen.",
+        "Zusatzrechte sind der häufigste Grund für zu billige Deals. Darf die Marke dein Video als Anzeige schalten, erreicht sie damit weit mehr Menschen als über deinen Kanal. Das gehört extra bezahlt, mit festem Zeitraum.",
+        "Statistiken immer mit Datum zeigen. Veraltete Zahlen fallen spätestens beim Reporting auf."
+      ]
     },
     "vertraege": {
+      "description": "Ein Kooperationsvertrag legt fest, was du lieferst, was die Marke mit deinem Inhalt machen darf und wann du Geld bekommst. Ohne ausdrückliche Regelung zu den Nutzungsrechten gibt es nach Kampagnenende oft Streit.",
       "checklist": [
-        "Leistungs-Specs (Anzahl Posts, Stories, Reels, Videos, pro Plattform)",
-        "Nutzungsrechte ZEITLICH begrenzen (z.B. \"6 Monate Nutzung\")",
-        "Nutzungsrechte RÄUMLICH begrenzen (DACH only? Weltweit? +50 % Aufschlag)",
-        "Whitelisting-Klausel (= Brand kann deinen Content als Ad bewerben, extra Gebühr 10-30 %)",
-        "Exklusivitäts-Klausel (Konkurrenz-Verbot, wie lange? Ganze Kategorie oder einzelne Brand?)",
-        "Zahlungsziel max. 30 Tage netto (sonst Verzugszinsen)",
-        "Ausfall-Klausel (was wenn Krankheit / höhere Gewalt?)",
-        "Anti-Boycott-Klausel (Brand darf dich nicht für Zukunft sperren wegen Kritik)"
+        "Leistung: Anzahl und Art der Beiträge je Plattform, Länge, Veröffentlichungstermine, Pflichtinhalte (Code, Link, Hashtag)",
+        "Freigabe: Anzahl der Korrekturschleifen, Frist für Feedback der Marke, was passiert, wenn die Marke nicht antwortet",
+        "Nutzungsrechte: wo (eigene Kanäle der Marke, Anzeigen, Website, Print), wie lange (z. B. 6 Monate), in welchen Ländern",
+        "Anzeigen-Nutzung (Whitelisting/Spark Ads) gesondert und mit eigenem Preis",
+        "Exklusivität: welche Konkurrenzprodukte, wie lange, gegen welchen Aufpreis",
+        "Vergütung: Betrag netto zzgl. USt (oder Hinweis auf Kleinunternehmerregel), Zahlungsziel, Teilzahlung vorab bei großen Projekten",
+        "Ausfall: Krankheit, Plattformstörung, Kontosperre; Verschiebung statt Vertragsstrafe",
+        "Kündigung: was bei Abbruch durch die Marke bezahlt wird",
+        "Kennzeichnung: wer für die korrekte Werbekennzeichnung sorgt (am Ende haftest du für deinen Beitrag)",
+        "Bei Sachleistungen: schriftlich festhalten, ob du das Produkt behalten darfst und ob die Marke die Steuer pauschal übernimmt (§ 37b EStG)"
       ],
-      "description": "Leistungen, Nutzungsrechte (Whitelist!), Exklusivität, Vergütung, Ausfall-Klausel."
-    },
-    "werbekennzeichnung": {
-      "checklist": [
-        "JEDER Brand-Deal: \"Werbung\" / \"Anzeige\" / \"bezahlte Partnerschaft\"",
-        "Position: am Anfang der Caption oder als Story-Sticker",
-        "Nicht in den Kommentaren / nicht versteckt nach \"Mehr lesen\"",
-        "Auch bei Affiliate-Links: Hinweis pflicht (\"Affiliate-Link\" oder \"Werbung\")",
-        "Auch bei PR-Samples: ja, \"Werbung\", Gratisprodukt = Gegenleistung",
-        "Bei Live-Streams: regelmäßig (alle 5-10 Min) auch verbal erwähnen",
-        "Mehr-Sprachen: jede Sprache muss Hinweis haben (EN-Caption + DE-Hashtag reicht NICHT)"
-      ],
-      "warning": "BGH-Urteil 2021 (I ZR 90/20): \"Eigenwerbung\" für deinen eigenen Account braucht KEIN \"Werbung\", aber sobald Brand involviert: PFLICHT.",
-      "description": "\"Werbung\" / \"Anzeige\" bei JEDER Form von Gegenleistung, egal ob Geld, Gratisprodukt oder Affiliate-Provision. Bei Verstoß: Abmahnungen durch Wettbewerbszentrale (1.000-3.000 € Erstkosten)."
-    },
-    "ksk": {
       "externalLinks": [
         {
-          "label": "KSK Antragsformulare",
-          "url": "https://www.kuenstlersozialkasse.de/kuenstler-und-publizisten/antrag-und-mitgliedschaft.html"
+          "label": "Ratgeber: UGC-Creator, Gewerbe und Rechnung",
+          "url": "/ratgeber/ugc-creator-gewerbe-rechnung"
+        },
+        {
+          "label": "Anbieter: IT-Recht Kanzlei",
+          "url": "/anbieter/it-recht-kanzlei"
+        },
+        {
+          "label": "Anbieter: Händlerbund",
+          "url": "/anbieter/haendlerbund"
         }
       ],
       "extendedNotes": [
-        "Anspruch: Künstlerische / publizistische Tätigkeit (Foto, Schreiben, Musik, Design, ggf. Content-Creation)",
-        "Mind. 3.900 €/Jahr Gewinn, sonst kein Anspruch (außer Ausnahmen für Berufsanfänger)",
-        "KSK-Beitrag: ~5 % auf Gewinn (statt ~14 % freiwillige KV)",
-        "Antragsbearbeitung: 3-9 Monate (geduldig sein), rückwirkende Anrechnung möglich"
+        "Selbst machen oder abgeben: Eine eigene Vorlage auf Basis der Checkliste reicht für kleine Deals. Für Rahmenverträge, Exklusivität oder Anzeigen-Nutzung über viele Monate lohnt sich eine anwaltliche Prüfung; frag vorher nach einem Pauschalpreis.",
+        "Agentur-Gutschriften: Manche Agenturen rechnen per Gutschrift ab, die sie für dich erstellen. Das ist zulässig; die Umsätze gehören trotzdem in deine Voranmeldung (Finanzamt Hessen, Leitfaden Juni 2026). Prüf, ob Umsatzsteuer richtig ausgewiesen ist."
+      ]
+    },
+    "werbekennzeichnung": {
+      "description": "Kennzeichnen musst du jeden Beitrag, für den du eine Gegenleistung bekommst oder dir versprechen lässt: Geld, Provision, Gratisprodukt, Reise, Hotelnacht. Das Gesetz vermutet eine Gegenleistung, wenn du über ein fremdes Unternehmen sprichst; widerlegen musst du sie selbst (§ 5a Abs. 4 UWG).",
+      "checklist": [
+        "Bezahlte Kooperation, Provision, Gratisprodukt oder Reise: immer „Werbung“ oder „Anzeige“, gut sichtbar am Anfang der Beschreibung bzw. im Bild",
+        "Plattform-Label zusätzlich nutzen: Instagram „Bezahlte Partnerschaft“, TikTok-Schalter für Werbeinhalte, YouTube-Häkchen „enthält bezahlte Werbung“",
+        "Stories: Kennzeichnung auf jeder einzelnen Story mit Werbebezug, nicht nur auf der ersten",
+        "Affiliate-Links: Beitrag als Werbung kennzeichnen und im Text sagen, dass du am Kauf verdienst",
+        "Eigene Produkte und eigener Shop: auch das ist Werbung; erkennbar machen, dass es dein Produkt ist",
+        "Live-Streams: Kennzeichnung im Titel und während des Streams wiederholen",
+        "Gekaufte Produkte ohne jede Absprache: keine Kennzeichnung nötig; Kaufbeleg aufheben, falls jemand nachfragt",
+        "Gewinnspiele: Teilnahmebedingungen und Veranstalter nennen (§ 6 Abs. 1 Nr. 4 DDG)"
       ],
-      "description": "Künstlersozialkasse: Pflicht-KV/RV/PV mit Arbeitnehmer-Anteil. Du zahlst HALB so viel wie als Selbstständiger, wenn du Anspruch hast."
+      "warning": "Fehlt die Kennzeichnung, ist das unlauter (§ 5a Abs. 4 UWG). Mitbewerber und Verbände wie die Wettbewerbszentrale können abmahnen und eine Unterlassungserklärung mit Vertragsstrafe verlangen. Unterschreib keine vorformulierte Erklärung ungeprüft.",
+      "externalLinks": [
+        {
+          "label": "§ 5a UWG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/uwg_2004/__5a.html"
+        },
+        {
+          "label": "§ 6 DDG: kommerzielle Kommunikation",
+          "url": "https://www.gesetze-im-internet.de/ddg/__6.html"
+        },
+        {
+          "label": "Pinterest: Richtlinien für kommerzielle Inhalte",
+          "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
+        }
+      ],
+      "extendedNotes": [
+        "Der Wortlaut von § 5a Abs. 4 UWG: Ein kommerzieller Zweck liegt bei einer Handlung zugunsten eines fremden Unternehmens nicht vor, wenn der Handelnde kein Entgelt oder keine ähnliche Gegenleistung erhält oder sich versprechen lässt. Der Erhalt einer Gegenleistung wird vermutet.",
+        "Englisch („Ad“, „Sponsored“) reicht nicht immer für ein deutsches Publikum. „Werbung“ oder „Anzeige“ ist eindeutig.",
+        "Bitte die Marke im Vertrag um eine schriftliche Kennzeichnungsvorgabe; die Verantwortung für deinen Beitrag bleibt trotzdem bei dir."
+      ]
+    },
+    "ksk": {
+      "description": "Über die Künstlersozialkasse (KSK) sind selbständige Künstler und Publizisten in der gesetzlichen Renten-, Kranken- und Pflegeversicherung versichert und zahlen etwa die Hälfte der Beiträge (§ 1 KSVG). Die KSK führt „Influencer (Werbefotos, Werbevideos, Werbetexte o. ä.)“ in ihrer Informationsschrift Nr. 6 (Stand 09.2026) ausdrücklich als künstlerisch-publizistische Tätigkeit. Ob es bei dir passt, entscheidet die KSK nach deinem Fragebogen.",
+      "checklist": [
+        "Voraussetzungen prüfen: selbständig und erwerbsmäßig, nicht nur vorübergehend, höchstens ein Arbeitnehmer (§ 1 KSVG)",
+        "Mindesteinkommen: voraussichtliches Jahresarbeitseinkommen über 3.900 € (§ 3 Abs. 1 KSVG)",
+        "Berufsanfänger: In den ersten drei Jahren nach erstmaliger Aufnahme der Tätigkeit gilt die 3.900-€-Grenze nicht (§ 3 Abs. 2 KSVG)",
+        "Später: Die Versicherung bleibt bestehen, wenn du die Grenze höchstens zweimal in sechs Kalenderjahren unterschreitest (§ 3 Abs. 3 KSVG)",
+        "Anmeldeunterlagen auf der KSK-Website herunterladen, ausfüllen und mit Belegen (Verträge, Rechnungen, Veröffentlichungen) einreichen",
+        "Einkommen realistisch schätzen; danach berechnet die KSK die Beiträge"
+      ],
+      "externalLinks": [
+        {
+          "label": "KSK: Voraussetzungen",
+          "url": "https://www.kuenstlersozialkasse.de/kuenstler-und-publizisten/voraussetzungen"
+        },
+        {
+          "label": "KSK: Anmeldung",
+          "url": "https://www.kuenstlersozialkasse.de/kuenstler-und-publizisten/anmeldung"
+        },
+        {
+          "label": "KSK: Beitrag",
+          "url": "https://www.kuenstlersozialkasse.de/kuenstler-und-publizisten/beitrag"
+        },
+        {
+          "label": "KSK: Informationsschrift Nr. 6 (PDF)",
+          "url": "https://www.kuenstlersozialkasse.de/fileadmin/Dokumente/Mediencenter_Unternehmer_Verwerter/Informationsschriften/Info_06_-_Kuenstlerische_publizistische_Taetigkeiten_und_Abgabesaetze.pdf"
+        },
+        {
+          "label": "§ 3 KSVG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/ksvg/__3.html"
+        }
+      ],
+      "extendedNotes": [
+        "Beitragsbeispiel der KSK für 2026 bei 10.000 € Jahresarbeitseinkommen: Rentenversicherung 9,3 % = 77,50 €/Monat, Krankenversicherung 7,3 % = 60,83 €/Monat plus halber Zusatzbeitrag, Pflegeversicherung 1,8 % (Kinderlose 2,4 %) = 15 € bzw. 20 €/Monat.",
+        "Die andere Hälfte tragen die Künstlersozialabgabe der Auftraggeber und ein Bundeszuschuss. Unternehmen, die selbständige Künstler und Publizisten beauftragen, zahlen 2027 eine Künstlersozialabgabe von 5,0 % auf die Honorare (KSK-Meldung vom 08.07.2026).",
+        "Steuer und KSK sind getrennt: Auch wenn das Finanzamt deine Tätigkeit als Gewerbe einstuft, kann die KSK dich versichern.",
+        "Wer privat krankenversichert ist, kann sich unter Bedingungen befreien lassen; die Details stehen in den KSK-Informationsschriften."
+      ]
     },
     "steuer-ruecklage": {
+      "description": "Steuern zahlst du im Nachhinein, oft für ein ganzes Jahr auf einmal, danach kommen Vorauszahlungen. Lege deshalb von jedem Zahlungseingang sofort einen festen Anteil zurück.",
       "checklist": [
-        "Separates Steuer-Sparkonto bei Hausbank oder Tagesgeld (z.B. ING-DiBa, Trade Republic)",
-        "Bei jeder Brand-Deal-Zahlung: 30 % sofort auf das Steuerkonto",
-        "Quartalsmäßig: Soll-Ist-Abgleich mit StB",
-        "Belege digital sammeln (Lexoffice / sevDesk / Drive-Ordner)",
-        "Bei Wachstum > 50k €/Jahr: monatliche Buchhaltung + StB"
+        "Eigenes Rücklagen-Konto (Unterkonto oder Tagesgeld) einrichten",
+        "Bei Regelbesteuerung: die vereinnahmte Umsatzsteuer komplett zurücklegen, sie gehört dem Finanzamt",
+        "Für Einkommen- und ggf. Gewerbesteuer einen Prozentsatz vom Gewinn zurücklegen; den Satz mit dem Steuerberater oder per Schätzung festlegen und nach dem ersten Bescheid anpassen",
+        "Gratis-Produkte mit Wert erhöhen deinen Gewinn, ohne dass Geld fließt; auch dafür zurücklegen",
+        "Vorauszahlungstermine (10.03., 10.06., 10.09., 10.12. für die Einkommensteuer) im Kalender eintragen",
+        "Belege laufend sammeln (Buchhaltungs-Tool oder Ordner), nicht erst zur Steuererklärung"
       ],
-      "description": "Pauschal 30 % jedes Einkommens auf separates Konto, deckt ESt + GewSt + ggf. USt."
+      "externalLinks": [
+        {
+          "label": "Tool: Quartals-Schätzung",
+          "url": "/tools/quartal-schaetzung"
+        },
+        {
+          "label": "Tool: Steuerkalender",
+          "url": "/tools/steuerkalender"
+        },
+        {
+          "label": "Anbieter: Lexware Office",
+          "url": "/anbieter/lexoffice"
+        },
+        {
+          "label": "Anbieter: sevDesk",
+          "url": "/anbieter/sevdesk"
+        }
+      ]
     }
   },
   "us-llc": {
@@ -4898,127 +5038,183 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "tiktok-shop-launch": {
     "voraussetzungen": {
       "checklist": [
-        "Gewerbe angemeldet, ohne Handelsregister als „gewerbliche:r Verkäufer:in“ (Steuernummer, Geschäftsadresse, Ausweis), als e.K. oder GbR zusätzlich USt-IdNr, als UG/GmbH Handelsregisternummer",
-        "Steuernummer aktiv (bei e.K./GbR plus USt-IdNr)",
-        "EU-Geschäftskonto (kein Privatkonto)",
-        "EU-Lager-Adresse (Versand aus EU bevorzugt)",
-        "Eingetragene Marke (DPMA/EUIPO) für Brand Registry, STARK empfohlen",
-        "Mind. 5 Produkte für Initial-Listing (TikTok bevorzugt aktive Sortimente)",
-        "TikTok-Account mit > 1.000 Followern hilft bei Genehmigung (nicht Pflicht)"
+        "Gewerbe angemeldet. Ohne Handelsregister registrierst du dich als „gewerbliche:r Verkäufer:in“ (Steuernummer, Geschäftsadresse, Ausweis), als e.K. oder GbR zusätzlich mit USt-IdNr, als UG/GmbH mit Handelsregisternummer",
+        "Geschäftskonto mit IBAN auf den Namen des Unternehmens",
+        "Lager- und Rücksendeadresse in der EU",
+        "Produktpflichten erledigt: LUCID und Systembeteiligung, bei Elektro WEEE, bei Batterien stiftung ear, bei Kosmetik CPNP, GPSR-Angaben (Hersteller, verantwortliche Person in der EU)",
+        "EAN/GTIN für jedes Produkt (bei Eigenmarke über GS1 Germany)",
+        "Mindestens 5 Produkte bereit: Neue Verkäufer bekommen nach dem Onboarding eine Mission, wer 5 Produkte hochlädt, zahlt bis zu 60 Tage 4 % statt 9 % Provision",
+        "Eingetragene Marke (DPMA/EUIPO) ist keine Pflicht, hilft aber bei Beschwerden gegen Nachahmer"
       ],
-      "warning": "TikTok Shop ist in Deutschland seit März 2025 verfügbar; Mindestalter 18."
+      "warning": "TikTok Shop ist in Deutschland seit März 2025 verfügbar; Mindestalter 18. Ein Handelsregistereintrag ist für den Start nicht nötig.",
+      "externalLinks": [
+        {
+          "label": "TikTok Seller University: Registrierung als Einzelunternehmer",
+          "url": "https://seller-de.tiktok.com/university/essay?knowledge_id=6339509542340373&lang=de-DE"
+        },
+        {
+          "label": "→ Guide: TikTok Shop starten (Gewerbe, Steuer, Produktpflichten)",
+          "url": "/playbook/tiktok-shop-starten"
+        },
+        {
+          "label": "Ratgeber: Marke anmelden beim DPMA",
+          "url": "/ratgeber/marke-anmelden-dpma"
+        }
+      ]
     },
     "anmeldung": {
       "checklist": [
-        "Account erstellen mit Business-Email + Telefon",
-        "Bei e.K./UG/GmbH: Handelsregisternummer mit aktivem Status; ohne Handelsregister als gewerbliche:r Verkäufer:in keine Registerangaben",
-        "Steuernummer eingeben (e.K. und GbR zusätzlich USt-IdNr)",
-        "Reisepass, Personalausweis oder unbefristeter Aufenthaltstitel (Führerschein wird nicht akzeptiert)",
-        "Bankkonto-IBAN für Auszahlungen",
-        "Geschäftsadresse + EU-Lager-Adresse separat",
-        "Produktkategorien wählen (mit Marke verifizieren bei sensiblen Kategorien)",
-        "Verkäufer-Verifikation per Video-Call (manchmal optional, ab Q2 2024 häufiger Pflicht)",
-        "Verifizierung-Bearbeitung: 5-15 Tage typisch"
+        "Registrierung im Seller Center Deutschland (seller-de.tiktok.com) mit geschäftlicher E-Mail-Adresse und Telefonnummer",
+        "Registrierungsweg wählen: gewerbliche:r Verkäufer:in, e.K./GbR oder Kapitalgesellschaft",
+        "Steuernummer eintragen (e.K. und GbR zusätzlich USt-IdNr; UG/GmbH Handelsregisternummer)",
+        "Ausweis: Reisepass, Personalausweis oder unbefristeter Aufenthaltstitel (kein Führerschein)",
+        "Adressnachweis, z. B. aktuelle Strom-, Telefon- oder Internetrechnung",
+        "IBAN für Auszahlungen, Geschäfts- und Rücksendeadresse",
+        "Name und Anschrift exakt wie im Gewerbeschein bzw. Handelsregister schreiben",
+        "Für Kosmetik, Nahrungsergänzung und andere sensible Kategorien die zusätzlichen Nachweise vorab bereitlegen; was verlangt wird, zeigt das Seller Center bei der Kategoriewahl"
       ],
       "externalLinks": [
         {
           "label": "TikTok Shop Seller Center DE",
-          "url": "https://seller.tiktokshop.com"
+          "url": "https://seller-de.tiktok.com"
         },
         {
-          "label": "TikTok Shop Academy",
-          "url": "https://academy.tiktokshop.com"
+          "label": "TikTok Seller University: Finanzen und Provision",
+          "url": "https://seller-de.tiktok.com/university/essay?knowledge_id=1531082143074070&lang=de-DE"
+        },
+        {
+          "label": "Anbieter: TikTok Shop Deutschland",
+          "url": "/anbieter/tiktok-shop-de"
         }
       ],
       "extendedNotes": [
-        "Häufiger Ablehnungsgrund: unvollständige HR-Auszüge oder Adresse weicht zwischen HR und Seller-Account ab. Konsistenz prüfen.",
-        "Beauty/Health/Supplements: zusätzliche Genehmigung Pflicht, Produkt-Sicherheits-Dokumentation + Test-Berichte einreichen."
+        "Häufiger Ablehnungsgrund: Angaben passen nicht zusammen (Name auf Gewerbeschein, Bankkonto und Ausweis unterschiedlich geschrieben, alte Adresse). Vor dem Absenden abgleichen.",
+        "Kosten laut Seller University: 9 % Provision auf abgeschlossene Bestellungen innerhalb der EU, Mehrwertsteuer inklusive; keine Grundgebühr."
       ]
     },
     "produkt-upload": {
       "checklist": [
-        "EAN/GTIN für jedes Produkt (GS1 Germany)",
-        "Hauptbild: 1080×1080 px, weißer Hintergrund, Produkt füllt 80 %",
-        "4-8 weitere Bilder: Lifestyle, Detail, Verpackung, Größenvergleich",
-        "Produktvideo 15-30s (KEY-Conversion-Treiber!): Demo + Anwendung + Vorteile",
-        "Titel: 50-150 Zeichen, mit Marken-Name + Kern-Benefit",
-        "Beschreibung: 200-500 Wörter, Pain-Points + Lösungen",
-        "Kategorie-Zuordnung in TikTok-Taxonomie (3-stufig)",
-        "Variantengruppen für Größe/Farbe",
-        "Versand: TikTok Standard (DHL/Hermes) oder TikTok Shop Fulfillment (TSF)",
-        "Lieferzeit 2-4 Werktage Pflicht-Standard",
-        "Preise + UVP für Discount-Anzeige"
+        "EAN/GTIN je Variante",
+        "Hauptbild: Produkt freigestellt, gut erkennbar; Bildvorgaben zeigt das Seller Center beim Upload",
+        "Weitere Bilder: Anwendung, Details, Verpackung, Größenvergleich",
+        "Kurzes Produktvideo: zeigt das Produkt in Benutzung",
+        "Titel: Marke, Produkt, wichtigste Eigenschaft; keine Werbesprüche in Großbuchstaben",
+        "Beschreibung: was es ist, für wen, Maße, Material, Lieferumfang, Pflege- und Sicherheitshinweise",
+        "GPSR-Angaben: Hersteller, verantwortliche Person in der EU, Warnhinweise",
+        "Varianten (Größe, Farbe) als Variantengruppe anlegen",
+        "Versandvorlage: Bearbeitungszeit und Versanddienst so wählen, dass du sie sicher einhältst; TikTok misst gültige Sendungsverfolgung und pünktliche Lieferung",
+        "Preis inklusive Mehrwertsteuer; bei Rabatten als Vergleichspreis den niedrigsten Preis der letzten 30 Tage nennen (§ 11 Abs. 1 PAngV)"
+      ],
+      "externalLinks": [
+        {
+          "label": "GS1 Germany: GTIN/EAN",
+          "url": "https://www.gs1-germany.de"
+        },
+        {
+          "label": "→ GPSR-Compliance Playbook",
+          "url": "/playbook/gpsr-compliance"
+        }
+      ],
+      "extendedNotes": [
+        "Kontogesundheit: Die Seller University führt Kennzahlen wie gültige Tracking-Quote und Rate der pünktlichen Lieferungen. Wer Fristen reißt, riskiert Einschränkungen; lieber eine Bearbeitungszeit mehr angeben.",
+        "Selbst fotografieren oder abgeben: Mit Smartphone, Tageslicht und weißem Hintergrund kommst du für den Start aus. Fotografen und UGC-Plattformen lohnen sich, wenn ein Produkt läuft."
       ]
     },
     "shop-tab": {
       "checklist": [
-        "TikTok-Account mit Brand-Username (nicht Privat-Username)",
-        "Profil-Bild = Brand-Logo (1:1, mind. 200×200 px)",
-        "Bio: 80 Zeichen, Brand-Mission + USP + Link zur Webseite",
-        "Profil-Link: Linktree / Beacons / Webseite",
-        "Highlight-Reels mit Top-Produkten + Kunden-Reviews",
-        "Shop-Tab im Profil sichtbar nach Genehmigung, Produkte nach Kategorie sortiert",
-        "Verifikations-Antrag (blue Checkmark), empfohlen ab 10k Followern"
+        "TikTok-Konto der Marke mit dem Seller Center verknüpfen (offizielles Konto)",
+        "Profilbild: Logo, auch klein gut lesbar",
+        "Bio: was du verkaufst und für wen, in einem Satz",
+        "Profil-Link auf deinen Shop oder eine Link-Seite (Linktree, Beacons)",
+        "Angepinnte Videos: die drei Produkte, die du am meisten verkaufen willst",
+        "Produkte im Shop-Tab nach Kategorien ordnen, sobald er sichtbar ist"
       ],
-      "description": "TikTok-Profil bekommt automatisch 'Shop'-Tab nach Genehmigung. Profil + Shop-Tab müssen Brand-konsistent sein."
+      "description": "Nach der Freischaltung zeigt dein Profil einen Shop-Tab mit deinen Produkten. Profil, Videos und Shop sollen auf einen Blick zeigen, was du verkaufst.",
+      "externalLinks": [
+        {
+          "label": "Anbieter: Linktree",
+          "url": "/anbieter/linktree"
+        },
+        {
+          "label": "Anbieter: Beacons",
+          "url": "/anbieter/beacons"
+        }
+      ]
     },
     "live-shopping": {
+      "description": "Im LIVE pinnst du Produkte, Zuschauer kaufen direkt im Stream. Ob dein Konto LIVE gehen darf, zeigt die App; das Mindestalter für LIVE-Funktionen und TikTok Shop ist 18. Plane feste Termine, damit Zuschauer wiederkommen, und übe mit kurzen Streams, bevor du lange Verkaufs-LIVEs machst.",
       "checklist": [
-        "Equipment: Smartphone (Stativ) + LED-Ringlight + externes Mikrofon",
-        "Beleuchtung: weiches Licht von vorn, kein Rückenlicht",
-        "Hintergrund: Brand-konsistent (Logo / Produkt-Display), kein zerwühltes Zimmer",
-        "Live-Plan: Intro (2 min) → Produkt-Demo (10-15 min) → Q&A (5-10 min) → Promo-CTA (5 min)",
-        "Live-Frequenz: 2-3x/Woche, immer gleiche Zeit (Routine für Follower)",
-        "Beste Zeiten DE: 19:00-22:00 wochentags, 14:00-22:00 Wochenende",
-        "Produkt-Tags im Live: nach links wischen → Karussell mit Produkten zum direkten Kauf",
-        "Promo-Codes für Live-Zuschauer (10-23 % Rabatt) für Conversion-Boost",
-        "Replay aktivieren, Video bleibt 30 Tage als VOD verfügbar",
-        "Analytics: Concurrent-Viewers, Add-to-Cart, Sales während Live"
+        "Technik: Smartphone auf Stativ, Licht von vorn, externes Mikrofon; stabile Internetverbindung (am besten LAN oder starkes WLAN)",
+        "Hintergrund aufgeräumt, Produkte griffbereit, Preisschilder oder Karten für Aktionen",
+        "Ablauf schreiben: Begrüßung, Produkt zeigen und benutzen, Fragen beantworten, Angebot nennen, wiederholen",
+        "Produkte vor dem LIVE in die Produktliste legen und während des Streams anpinnen",
+        "Aktionen und Rabattcodes vorher im Seller Center anlegen",
+        "Feste Termine (z. B. zweimal pro Woche zur selben Uhrzeit) und in Videos ankündigen",
+        "Nach jedem LIVE: Zuschauer, Produktklicks und Bestellungen im Seller Center notieren",
+        "Werbekennzeichnung: Wer für fremde Marken streamt, kennzeichnet den Stream als Werbung"
       ],
       "externalLinks": [
         {
-          "label": "TikTok Live Studio (PC-App)",
+          "label": "TikTok LIVE Studio (PC-App)",
           "url": "https://www.tiktok.com/live/studio"
+        },
+        {
+          "label": "OBS Studio (kostenlos)",
+          "url": "https://obsproject.com"
         }
       ],
       "extendedNotes": [
-        "Realistische Erwartung: erste 5-10 Lives mit < 50 Concurrent-Viewers. Algorithmus pusht ab 100+ regelmäßigen Viewers.",
-        "Sweet-Spot Conversion bei 100-500 Concurrent-Viewers: typisch 1-3 % Sales-Conversion (höher als Insta/Shopify)."
-      ],
-      "description": "Live-Streams mit Produkt-Tags = höchste Conversion-Rate (5-10x über statisches Video). Plane 2-3x/Woche 1-2h Lives."
+        "Erwartung: Die ersten Streams haben meist wenige Zuschauer. Wichtiger als die Zahl ist, ob du Fragen sauber beantwortest und Bestellungen sicher abwickelst.",
+        "Mit Creatorn streamen: Creator können deine Produkte in ihren eigenen LIVEs gegen Provision verkaufen. Das ist oft der schnellere Weg zu Zuschauern als ein eigener Kanal ohne Reichweite."
+      ]
     },
     "affiliate-network": {
+      "description": "Im Affiliate-Programm bewerben Creator deine Produkte gegen eine Provision, die du je Produkt festlegst. Offene Kooperation: Jeder passende Creator darf das Produkt bewerben. Gezielte Kooperation: Du lädst ausgewählte Creator ein, oft mit höherer Provision und Gratis-Sample.",
       "checklist": [
-        "Affiliate-Programm im Seller Center aktivieren",
-        "Provisions-Höhe pro Produkt setzen (typisch 10-25 % bei D2C-Brands)",
-        "Plan wählen: 'Open Plan' (alle Creators können bewerben) ODER 'Targeted Plan' (du wählst Creators aus)",
-        "Sample-Programm einrichten: Creators bestellen Gratis-Sample → bewerben es",
-        "Creator-Discovery via TikTok Creator Marketplace (eingebaut in Seller Center)",
-        "Top-Creators direkt anschreiben (Briefing + Produkt-Sample + höhere Custom-Provision)",
-        "Affiliate-Performance-Tracking im Seller Center"
+        "Provision je Produkt aus deiner Marge ableiten: Bruttopreis minus 9 % TikTok-Provision minus Creator-Provision minus Ware, Versand, Verpackung muss noch Gewinn lassen",
+        "Offene Kooperation mit einem soliden Grundsatz anlegen",
+        "Gezielte Kooperationen für 10 bis 20 passende Creator: Nische, Zielgruppe, frühere Produktvideos prüfen",
+        "Sample-Regeln festlegen: wer ein Gratis-Sample bekommt und was du dafür erwartest (z. B. ein Video innerhalb von 14 Tagen)",
+        "Samples steuerlich klären: Du kannst die Steuer des Creators pauschal mit 30 % übernehmen (§ 37b EStG) und musst ihn dann darüber informieren",
+        "Creator in TikTok One (früher Creator Marketplace) und im Affiliate-Bereich des Seller Centers suchen",
+        "Ergebnisse je Creator wöchentlich ansehen: Videos, Aufrufe, Bestellungen, Retouren"
       ],
       "externalLinks": [
         {
-          "label": "TikTok Affiliate Center",
+          "label": "TikTok Shop Affiliate Center",
           "url": "https://affiliate.tiktok.com"
+        },
+        {
+          "label": "TikTok One (Creator Marketplace)",
+          "url": "https://ads.tiktok.com/creative/creatormarketplace"
+        },
+        {
+          "label": "Ratgeber: PR-Pakete versteuern",
+          "url": "/ratgeber/pr-pakete-versteuern"
+        },
+        {
+          "label": "Anbieter: Insense (UGC und Creator-Videos)",
+          "url": "/anbieter/insense"
+        },
+        {
+          "label": "Anbieter: Trend (UGC)",
+          "url": "/anbieter/trend-io"
         }
       ],
       "extendedNotes": [
-        "Affiliate-Network ist DER Conversion-Treiber für neue Brands, eigene Reichweite erst aufbauen dauert. Mit 10-20 aktiven Creators kommt schnell Traffic.",
-        "Provisions-Sweet-Spot: 15-23 % macht Creators motiviert ohne deine Marge zu killen."
-      ],
-      "description": "TikTok Shop Affiliate-Network, Creators bewerben deine Produkte gegen Provision. Self-Service 'Open Plan' (alle Creator) oder 'Targeted Plan' (eingeladen)."
+        "Rechenbeispiel: Produkt 30 € brutto. TikTok-Provision 9 % = 2,70 €, Creator-Provision 15 % = 4,50 €. Bleiben 22,80 € für Ware, Versand, Verpackung, Retouren und deinen Gewinn (Mehrwertsteuer noch nicht abgezogen).",
+        "Creator, die über TikTok Shop vermitteln, sind für ihre Kennzeichnung selbst verantwortlich. Gib im Briefing trotzdem vor, dass sie das Video als Werbung kennzeichnen."
+      ]
     },
     "ads-skalierung": {
+      "description": "Werbung lohnt sich, wenn Produkte organisch oder über Creator schon verkaufen. Mit Spark Ads bewirbst du ein bestehendes Video, auch das eines Creators, wenn er dir die Freigabe gibt. Das nutzt Inhalte, die bereits funktioniert haben.",
       "checklist": [
-        "TikTok Ads Manager Account erstellen + Pixel auf Webseite installieren",
-        "Conversion-Events tracken (View Content, Add to Cart, Purchase)",
-        "Spark Ads: bestehende organisch viraler Posts boosten (Whitelist von Creators)",
-        "Erste Kampagne: Conversions-Optimization, Lookalike-Audience auf bestehende Käufer",
-        "Tagesbudget: 30-100 € im ersten Test-Monat",
-        "Creative-Diversität: 5-10 verschiedene Videos pro Kampagne (Algorithmus testet)",
-        "ROAS-Ziel: 1,5-3x im ersten Monat (Brand-Building) → 3-5x ab Monat 2-3",
-        "Lookalike-Audiences ab 100 Käufern → Skalierung"
+        "TikTok-Ads-Manager-Konto anlegen und mit dem Business Center verbinden",
+        "Für Shop-Verkäufe die Kampagnenarten für TikTok Shop wählen; für deinen eigenen Online-Shop Pixel bzw. Events API einrichten",
+        "Erst Videos bewerben, die organisch gut liefen (Spark Ads, Freigabe-Code vom Creator)",
+        "Testbudget festlegen, das du ganz verlieren kannst; mehrere Videos gegeneinander laufen lassen",
+        "Kennzahl festlegen: Kosten je Bestellung muss unter deinem Deckungsbeitrag je Bestellung liegen",
+        "Rechnungen von TikTok für Werbung buchen: Leistung aus dem EU-Ausland, Umsatzsteuer per Reverse Charge (§ 13b UStG), auch als Kleinunternehmer"
       ],
       "externalLinks": [
         {
@@ -5028,61 +5224,60 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "TikTok Business Center",
           "url": "https://business.tiktok.com"
+        },
+        {
+          "label": "Anbieter: Stape (Server-Side-Tracking)",
+          "url": "/anbieter/stape-sgtm"
         }
       ],
-      "description": "Sobald organisch + Affiliate Bewegung haben: TikTok Ads Manager für Skalierung. Spark Ads (Boost organisch viraler Content) ist kosten-effizientester Start."
+      "extendedNotes": [
+        "Spark-Ads-Rechte sind ein Nutzungsrecht am Video des Creators. Zeitraum und Vergütung schriftlich festhalten.",
+        "Mindestbudgets je Kampagne und Anzeigengruppe zeigt der Ads Manager beim Anlegen an."
+      ]
     },
     "tooling-compliance-cs": {
+      "description": "Was du für den laufenden Betrieb brauchst: Streaming-Software, Produktpflichten, Kundenservice, Retouren und eine feste Auswertungsroutine. Für den Start reicht wenig, die meisten Werkzeuge kommen erst mit Volumen dazu.",
       "checklist": [
-        "**Live-Shopping-Setup-Stack**: OBS Studio (kostenlos, Profi-Setup), Streamlabs (User-friendly mit Multi-Stream), Restream (Multi-Plattform: TikTok + Instagram + YouTube parallel)",
-        "**Multi-Streaming-Strategie**: Live-Stream parallel auf TikTok + Instagram Live + YouTube Live = 3x Reach. Restream-Setup einmal, dann reine Operational",
-        "**Equipment-Upgrade**: Phone + Ringlight reicht für Start. Skalierungs-Stack: Sony A7C + 24mm + Studio-Beleuchtung (Aputure 120D) + RØDE-Mikrofon (3-5k € Setup, sieht 10x professioneller aus)",
-        "**Compliance Pflicht** (auch TikTok Shop, oft vergessen): LUCID Verpackungsregister, GPSR Responsible Person ab 13.12.2024, WEEE für Elektronik, BattDG für Batterien, CPNP für Kosmetik. Identische Anforderungen wie Amazon",
-        "**EU Responsible Person für non-EU-Seller**: Service-Provider (eurp.eu, ars-eu.com) ab 30-80 €/Mon, Pflicht ab GPSR",
-        "**Creator-Marketplace-Tools jenseits TikTok**: Insense (UGC + Paid Posts, 200-1k €/Mon), Aspire (Influencer-Discovery), Tribe (UGC-Network), Modash (TikTok-Influencer-Search-Engine)",
-        "**Customer-Service-Stack**: TikTok Seller Center hat eingebaute Messages, aber bei > 50 Tickets/Tag → eDesk (Multi-Channel inkl. TikTok), Gorgias (E-Commerce-Standard). SLA < 24h Pflicht",
-        "**TikTok Shop Analytics-Routine**: Seller Center Dashboards wöchentlich prüfen (Live-Performance, Affiliate-Performance, Search-Traffic, Sales-by-Source)",
-        "**Returns-Workflow**: 14-Tage-Widerrufsrecht für DACH-Käufer. Returns-Adresse muss in EU sein (sonst Pflicht-Setup von EU-Adresse)",
-        "**Ads-Tracking-Pixel + TikTok Events API**: Server-Side-Tracking via Stape für iOS-14.5-Schutz (gleiches Setup wie Meta CAPI)",
-        "**Brand-Sicherheit**: TikTok Brand-Registry-Setup (ähnlich Amazon), schützt vor Hijacking durch Affiliates die deine Marken-Bilder nutzen",
-        "**Top-Creator-Strategie**: Top 5-10 Creators in deiner Niche manuell anschreiben (höhere Custom-Provision 25-30 % + Free-Sample + persönliche Beziehung), bringt 70 % der Affiliate-Sales"
+        "Streaming: TikTok LIVE Studio oder OBS Studio (kostenlos); Streamlabs und Restream für mehrere Plattformen gleichzeitig",
+        "Produktpflichten vor dem ersten Verkauf: LUCID und Systembeteiligung, WEEE bei Elektro, stiftung ear bei Batterien, CPNP bei Kosmetik, GPSR-Angaben im Angebot (GPSR gilt seit 13.12.2024)",
+        "Sitzt du außerhalb der EU: verantwortliche Person in der EU benennen (GPSR)",
+        "Kundenservice: Nachrichten im Seller Center täglich beantworten; bei mehreren Kanälen ein Helpdesk wie eDesk, Replyco oder Gorgias",
+        "Retouren: 14 Tage Widerrufsrecht für Verbraucher, Rücksendeadresse in der EU, Ablauf für Prüfung und Wiedereinlagerung",
+        "Wöchentlich im Seller Center: Umsatz nach Quelle (Videos, LIVE, Affiliate), Retourenquote, pünktliche Lieferungen, Bewertungen",
+        "Rechnungen und Abrechnungen monatlich ablegen (Buchhaltung)"
       ],
       "externalLinks": [
         {
-          "label": "Streamlabs (Multi-Streaming)",
-          "url": "https://streamlabs.com"
-        },
-        {
-          "label": "OBS Studio (Live-Streaming, free)",
+          "label": "OBS Studio",
           "url": "https://obsproject.com"
         },
         {
-          "label": "Restream (Multi-Plattform-Streaming)",
+          "label": "Streamlabs",
+          "url": "https://streamlabs.com"
+        },
+        {
+          "label": "Restream",
           "url": "https://restream.io"
         },
         {
-          "label": "Insense (Creator-Marketplace)",
-          "url": "https://insense.pro"
+          "label": "Anbieter: eDesk",
+          "url": "/anbieter/edesk"
         },
         {
-          "label": "Aspire (Influencer-Discovery)",
-          "url": "https://www.aspire.io"
+          "label": "Anbieter: Replyco",
+          "url": "/anbieter/replyco"
         },
         {
-          "label": "Tribe (Creator-Network)",
-          "url": "https://www.tribegroup.co"
+          "label": "Anbieter: Gorgias",
+          "url": "/anbieter/gorgias"
         },
         {
-          "label": "Modash (TikTok-Influencer-Search)",
-          "url": "https://www.modash.io"
+          "label": "Anbieter: Modash (Creator-Suche)",
+          "url": "/anbieter/modash"
         },
         {
-          "label": "TikTok Creator Marketplace (eingebaut)",
-          "url": "https://creatormarketplace.tiktok.com"
-        },
-        {
-          "label": "TikTok Shop Analytics (Seller Center)",
-          "url": "https://seller.tiktokshop.com"
+          "label": "Anbieter: Aspire",
+          "url": "/anbieter/aspire"
         },
         {
           "label": "→ GPSR-Compliance Playbook",
@@ -5093,30 +5288,16 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://lucid.verpackungsregister.org"
         },
         {
-          "label": "Stiftung-EAR (WEEE)",
+          "label": "stiftung ear (WEEE, Batterien)",
           "url": "https://www.stiftung-ear.de"
-        },
-        {
-          "label": "EU Responsible Person (für non-EU)",
-          "url": "https://eurp.eu"
-        },
-        {
-          "label": "eDesk (Multi-Channel-Helpdesk)",
-          "url": "https://www.edesk.com"
-        },
-        {
-          "label": "Gorgias (E-Commerce-Helpdesk)",
-          "url": "https://www.gorgias.com"
         }
       ],
-      "warning": "TikTok Shop hat ALLE EU-Compliance-Pflichten wie Amazon, LUCID + GPSR + WEEE sind nicht optional. Setup vor erstem Verkauf, sonst Listing-Sperre + Bußgeld.",
+      "warning": "Für Produkte im TikTok Shop gelten dieselben Pflichten wie in jedem Online-Shop: LUCID, GPSR und bei Elektro WEEE sind keine Option. Erledige sie vor dem ersten Listing, sonst darfst du betroffene Produkte nicht anbieten.",
       "extendedNotes": [
-        "**Multi-Streaming-ROI**: 3x Reach ohne 3x Aufwand = direkter Hebel. Restream-Cost 20-40 $/Mon vs. zusätzliche Insta+YouTube-Reach.",
-        "**Compliance TikTok Shop**: Für Produkte gelten dieselben Pflichten wie in jedem Online-Shop (LUCID, bei Elektro WEEE, GPSR). Setup VOR dem ersten Listing, Ablauf im Guide „TikTok Shop starten“.",
-        "**Creator-Provisions-Math**: durchschnittliche Affiliate-Conversion 2-5 %. Creator mit 50k Followern × 2 % Engagement × 3 % Conversion × 50 € AOV = 1.500 € Sales, davon 20 % = 300 € Provision pro Aktion.",
-        "**Ads-vs-Organic-Mix**: TikTok bevorzugt Mix von 70 % organisch + 30 % ad-boosted (Spark Ads). Pure-Ad-Brands haben niedrigere organische Reach (Algorithmus-Penalty)."
-      ],
-      "description": "Power-Tooling für TikTok Shop-Skalierung: Multi-Streaming-Setup, Compliance-Anforderungen (GPSR, LUCID), Creator-Marketplace-Tools, Customer-Service-Stack, Analytics für TikTok Shop Center."
+        "Selbst machen oder abgeben: Kundenservice und Versand kannst du anfangs selbst erledigen. Ab spürbarem Volumen übernimmt ein Fulfillment-Dienstleister Lager, Versand und Retouren; Vergleich im 3PL-Tool unter /tools/vergleich-3pl.",
+        "Helpdesk-Preise laut Anbieterverzeichnis (Stand 12/2026): Replyco ab 9 €/Mon, eDesk ab 45 $ je Platz und Monat, Gorgias ab 10 $/Mon.",
+        "Tracking: Für Verkäufe im TikTok Shop misst TikTok selbst. Pixel und Events API brauchst du für Werbung, die auf deinen eigenen Online-Shop führt."
+      ]
     }
   },
   "email-marketing-stack": {
@@ -8669,11 +8850,11 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "brand-owner-d2c-setup": {
     "fit-check": {
       "checklist": [
-        "Kapital-Check: 20-100k € initial verfügbar (Inventar + Marketing + Compliance)?",
-        "Produkt-Vision: konkrete USP, nicht 'mich auch'?",
-        "Marken-Herangehensweise: 3-5 Jahre Aufbau-Geduld vs. Quick-Wins?",
-        "Marge-Realität: 60-80 % Brutto-Marge nötig für nachhaltige D2C-Ökonomie",
-        "Skalierungs-Vision: 1-10M Revenue-Ziel oder Lifestyle-Business?"
+        "Kapitalbedarf rechnen statt schätzen: erste Bestellmenge × Stückkosten + Muster + Prüfungen + Verpackung + Shop + Werbebudget für mehrere Monate",
+        "Deckungsbeitrag je Stück: Verkaufspreis netto minus Ware, Versand, Verpackung, Zahlungsgebühren, Retouren, Plattformgebühr; bleibt genug für Werbung und Gewinn?",
+        "Alleinstellung: Warum kauft jemand dein Produkt statt eines vorhandenen?",
+        "Geduld: Eigene Marken brauchen meist Monate bis zur ersten Wiederbestellung beim Lieferanten; kannst du so lange vorfinanzieren?",
+        "Alternative prüfen: Handel mit fremden Marken (Reseller) bindet weniger Kapital in Entwicklung, baut aber keine eigene Marke auf"
       ],
       "externalLinks": [
         {
@@ -8683,15 +8864,24 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ Agency-Setup als Alternative",
           "url": "/playbook/agency-services-setup"
+        },
+        {
+          "label": "Tool: Shop-Profit-Rechner",
+          "url": "/tools/shop-profit-rechner"
+        },
+        {
+          "label": "Tool: Runway-Rechner",
+          "url": "/tools/runway-rechner"
         }
       ]
     },
     "rechtsform-holding": {
       "checklist": [
-        "GmbH (25k Stammkapital) wenn Investor-Compatibility geplant",
-        "UG (ab 1 €, realistisch 2-5k €) für Bootstrap-Brands",
-        "Einzelunternehmen NUR im Test-Modus (keine Haftungs-Trennung!)",
-        "Holding-Setup VOR Brand-Skalierung (rückwirkend = Wegzugs-/Veräußerungs-Steuer-Falle)"
+        "Einzelunternehmen: schnell und günstig, aber du haftest mit dem Privatvermögen, etwa für Produktschäden",
+        "UG (haftungsbeschränkt): Stammkapital ab 1 €, realistisch mehr, damit sie nicht sofort überschuldet ist; Rücklagenpflicht",
+        "GmbH: 25.000 € Stammkapital, vor der Anmeldung mindestens 12.500 € eingezahlt (§ 7 Abs. 2 GmbHG), Notar und Handelsregister",
+        "Holding: lohnt sich, wenn Gewinne in der Firma bleiben und reinvestiert werden oder ein Verkauf geplant ist; vorher mit Steuerberater rechnen",
+        "Produkthaftpflicht-Versicherung unabhängig von der Rechtsform abschließen"
       ],
       "externalLinks": [
         {
@@ -8705,16 +8895,32 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ Holding-Strukturen Playbook",
           "url": "/playbook/holding"
+        },
+        {
+          "label": "Tool: Rechtsform-Wizard",
+          "url": "/tools/rechtsform-wizard"
+        },
+        {
+          "label": "Tool: Holding-Designer",
+          "url": "/tools/holding-designer"
         }
+      ],
+      "extendedNotes": [
+        "Warum Holding: Verkauft eine GmbH Anteile an einer anderen Kapitalgesellschaft, bleibt der Gewinn steuerfrei (§ 8b Abs. 2 KStG); 5 % davon gelten als nicht abziehbare Betriebsausgaben (§ 8b Abs. 3 KStG). Effektiv sind damit rund 95 % des Veräußerungsgewinns steuerfrei.",
+        "Holding später: Bringst du deine Anteile erst später in eine Holding ein (Buchwert-Einbringung), wird der Einbringungsgewinn rückwirkend besteuert, wenn die erhaltenen Anteile innerhalb von sieben Jahren verkauft werden (§ 22 Abs. 1 UmwStG). Wer einen Verkauf in den nächsten Jahren für möglich hält, plant die Holding deshalb früh.",
+        "Einzelunternehmen zum Testen: möglich, aber prüf Produkthaftung und Versicherung, bevor das erste Produkt an Kunden geht."
       ]
     },
     "ip-schutz": {
       "checklist": [
-        "Marken-Recherche zuerst (DPMA + EUIPO + Google) vor jedem Branding-Investment",
-        "DE-Marke ODER EU-Marke (UM), UM lohnt ab DACH-Markt-Reichweite",
-        "Design-Anmeldung für Verpackung + Produkt-Form bei differenzierter Optik",
-        "Marken-Überwachung aktivieren (DPMA-Service oder Anwalt) für Plagiats-Schutz",
-        "Patent/Gebrauchsmuster nur wenn echte technische Innovation"
+        "Recherche vor dem Branding: DPMAregister, EUIPO eSearch/TMview und Marktplätze nach gleichen oder ähnlichen Namen durchsuchen",
+        "Klassen festlegen (Nizza-Klassifikation): wofür nutzt du die Marke wirklich?",
+        "Deutsche Marke beim DPMA: 290 € elektronisch für bis zu 3 Klassen, jede weitere Klasse 100 €",
+        "EU-Marke beim EUIPO, wenn du in mehreren EU-Ländern verkaufst",
+        "Design anmelden, wenn Produktform oder Verpackung besonders ist: DPMA 60 € elektronisch bzw. 70 € auf Papier je Einzeldesign",
+        "Amazon Markenregistrierung (Brand Registry) ist kostenlos und akzeptiert eingetragene und in einigen Fällen angemeldete Marken; Anforderungen je Land prüfen",
+        "Marke überwachen: eigene Recherche alle paar Monate oder Überwachungsdienst",
+        "Patent oder Gebrauchsmuster nur bei echter technischer Neuerung"
       ],
       "externalLinks": [
         {
@@ -8724,35 +8930,91 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ Patente/Design-Schutz Playbook",
           "url": "/playbook/patente-schutzrechte"
+        },
+        {
+          "label": "DPMA: Gebühren für Marken",
+          "url": "https://www.dpma.de/service/gebuehren/marken/index.html"
+        },
+        {
+          "label": "DPMA: Gebühren für Designs",
+          "url": "https://www.dpma.de/service/gebuehren/designs/index.html"
+        },
+        {
+          "label": "Amazon Markenregistrierung",
+          "url": "https://sell.amazon.de/brand-registry/"
+        },
+        {
+          "label": "Tool: Brand-Check",
+          "url": "/tools/brand-check"
+        },
+        {
+          "label": "Tool: Marken-Monitor",
+          "url": "/tools/marken-monitor"
+        },
+        {
+          "label": "Ratgeber: Marke anmelden beim DPMA",
+          "url": "/ratgeber/marke-anmelden-dpma"
         }
+      ],
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Die DPMA-Anmeldung kannst du online selbst einreichen. Eine anwaltliche Recherche und Anmeldung lohnt sich bei Namen mit Konfliktrisiko oder bei mehreren Ländern. Über Amazons IP Accelerator vermittelt Amazon geprüfte Kanzleien für die Markenanmeldung.",
+        "Ein Markenkonflikt nach dem Launch kostet Verpackung, Listings und Bewertungen. Die Recherche vor dem Logo-Design ist der günstigste Schritt."
       ]
     },
     "produkt-compliance": {
       "checklist": [
-        "GPSR-Pflicht-Doku (Hersteller-Adresse + Verantwortliche Person + Risikoanalyse)",
-        "Kosmetik: CPNP-Notifizierung + Sicherheitsbericht (CPSR) Pflicht",
-        "Lebensmittel/Supplements: LFGB + ggf. Health-Claims-Compliance",
-        "Elektronik: CE-Kennzeichnung + EMV/Niederspannung + WEEE-Registrierung",
-        "Spielzeug: EN 71 + REACH",
-        "Verpackungs-Lizenz (LUCID-Registrierung) PFLICHT für jede Brand"
+        "GPSR (Allgemeine Produktsicherheitsverordnung, gilt seit 13.12.2024): Risikoanalyse, technische Unterlagen, Hersteller- bzw. verantwortliche Person in der EU auf Produkt oder Verpackung, Warnhinweise in Landessprache",
+        "Kosmetik: verantwortliche Person, Sicherheitsbewertung (Sicherheitsbericht), CPNP-Notifizierung vor dem Inverkehrbringen",
+        "Lebensmittel: Registrierung bei der Lebensmittelüberwachung; Nahrungsergänzungsmittel spätestens beim ersten Inverkehrbringen beim BVL anzeigen, mit Etikettmuster (§ 5 Abs. 1 NemV); nur zugelassene gesundheitsbezogene Angaben",
+        "Elektrogeräte: CE (EMV, Niederspannung, RoHS), Registrierung bei der stiftung ear vor dem Angebot",
+        "Batterien (auch eingebaut): Registrierung bei der stiftung ear",
+        "Spielzeug: Spielzeugrichtlinie, EN 71, CE",
+        "Verpackung: LUCID-Registrierung und Systembeteiligung vor der ersten Lieferung an Privatkunden",
+        "Textilien: Faserkennzeichnung"
       ],
       "externalLinks": [
         {
           "label": "→ GPSR-Compliance Playbook",
           "url": "/playbook/gpsr-compliance"
+        },
+        {
+          "label": "LUCID Verpackungsregister",
+          "url": "https://lucid.verpackungsregister.org"
+        },
+        {
+          "label": "stiftung ear (WEEE, Batterien)",
+          "url": "https://www.stiftung-ear.de"
+        },
+        {
+          "label": "Tool: LUCID-Wizard",
+          "url": "/tools/lucid-wizard"
+        },
+        {
+          "label": "Tool: CE/RoHS-Check",
+          "url": "/tools/ce-rohs"
+        },
+        {
+          "label": "Tool: WEEE-Check",
+          "url": "/tools/weee-check"
+        },
+        {
+          "label": "Tool: Labor-Vergleich",
+          "url": "/tools/labor-vergleich"
         }
       ],
-      "warning": "Compliance-Verstoß = Verkaufs-Stopp + bis zu 50.000 € Bußgeld. Vor erstem Verkauf abhaken.",
-      "description": "GPSR ab 2024 Pflicht für ALLE Konsumprodukte EU-weit. Kosmetik = CPNP-Notification + Sicherheitsbericht. Lebensmittel = LFGB. Elektronik = CE/RoHS/WEEE."
+      "warning": "Ohne Registrierung bei LUCID bzw. der stiftung ear dürfen betroffene Produkte nicht angeboten werden; Marktplätze sperren solche Angebote. Erledige die Pflichten vor dem ersten Verkauf.",
+      "description": "Welche Pflichten gelten, hängt von der Produktart ab. Für alle Verbraucherprodukte gilt seit 13.12.2024 die GPSR, für Verpackungen das Verpackungsgesetz. Kosmetik, Lebensmittel, Elektro, Batterien und Spielzeug haben zusätzliche Regeln. Prüflabore und Dienstleister übernehmen Tests und Unterlagen; Preise gibt es nach Angebot."
     },
     "shop-stack": {
       "checklist": [
-        "Shopify Standard für 80 % der Brands (Speed-to-Market)",
-        "WooCommerce wenn massive Customizations + 100k+ Orders/Jahr",
-        "DSGVO-Setup: Cookie-Banner + Datenschutz + AVV mit allen Tools",
-        "Payment-Stack: Shopify Payments / Stripe + PayPal + Klarna + SEPA",
-        "Versand-Stack: DHL/DPD/Hermes-Integration via Sendcloud/Shipcloud",
-        "Mehrsprachigkeit ab Tag 1 wenn EU-Markt geplant"
+        "Shopify: schneller Start, Apps für fast alles; Basic laut Anbieter ab 27 €/Mon bei Jahreszahlung (36 € monatlich), dazu App-Kosten und Zahlungsgebühren",
+        "Shopware: deutscher Anbieter, starke B2B-Funktionen",
+        "WooCommerce: Plugin kostenlos, Hosting, Wartung und Erweiterungen kommen dazu",
+        "Rechtstexte (AGB, Widerruf, Datenschutz, Impressum) über einen Abmahnschutz-Dienst mit Update-Service",
+        "Cookie-Einwilligung mit Consent-Tool, AVV mit allen Dienstleistern",
+        "Zahlarten: Kreditkarte, PayPal, Klarna bzw. Rechnung, Apple/Google Pay",
+        "Versand: Sendcloud, shipcloud oder Packlink PRO für Labels mehrerer Paketdienste",
+        "Mehrsprachigkeit und Umsatzsteuer der Zielländer (OSS), wenn du in andere EU-Länder verkaufst"
       ],
       "externalLinks": [
         {
@@ -8762,23 +9024,47 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ DSGVO-Shop Playbook",
           "url": "/playbook/dsgvo-shop"
+        },
+        {
+          "label": "Anbieter: Shopify",
+          "url": "/anbieter/shopify"
+        },
+        {
+          "label": "Anbieter: Shopware",
+          "url": "/anbieter/shopware"
+        },
+        {
+          "label": "Anbieter: WooCommerce",
+          "url": "/anbieter/woocommerce"
+        },
+        {
+          "label": "Anbieter: IT-Recht Kanzlei",
+          "url": "/anbieter/it-recht-kanzlei"
+        },
+        {
+          "label": "Anbieter: Händlerbund",
+          "url": "/anbieter/haendlerbund"
+        },
+        {
+          "label": "Anbieter: Sendcloud",
+          "url": "/anbieter/sendcloud"
+        },
+        {
+          "label": "Tool: Shop-Vergleich",
+          "url": "/tools/vergleich-shop"
         }
       ],
-      "description": "Shopify = schneller Launch + alles inkludiert. WooCommerce = günstiger lange Sicht + volle Kontrolle, mehr Setup-Aufwand."
+      "description": "Shopify bringt dich am schnellsten online, du zahlst monatlich plus Apps. WooCommerce und Shopware geben mehr Kontrolle, brauchen aber Hosting und Pflege. Rechtstexte, Cookie-Einwilligung und Zahlarten sind bei allen dein Job."
     },
     "amazon-marketplace-channel": {
       "checklist": [
-        "Channel-Strategie: Amazon als 30-50 % Revenue-Anteil parallel zum eigenen Shop (Risiko-Diversifikation)",
-        "FBA für Bestseller (Amazon-Logistik + Prime), FBM für niedrig-rotierende SKUs",
-        "PL-Research-Stack: Helium10 (Black Box, Cerebro, Magnet, X-Ray) ODER Jungle Scout (Product Database, Keyword-Scout, Supplier-Database)",
-        "Keepa als Pflicht-Add-On: Preis- + BSR-Verlauf bei jedem ASIN, kostenlose Chrome-Extension reicht für Spot-Checks (Pro 19 €/Mon für API + Tracking)",
-        "DataDive als Premium-Alternative für Reverse-ASIN-Forschung + Niche-Hunting",
-        "PL-Recherche-Kriterien: Demand > 3.000 Suchen/Mon, Reviews < 500 bei Top-Konkurrenten, Marge > 30 %, BSR Top 10.000 in Hauptkategorie",
-        "Brand-Registry zwingend VOR Amazon-Launch: braucht eingetragene Marke (DPMA/EUIPO), schützt vor Listing-Hijacking + IP-Verletzung",
-        "A+ Content + Brand-Store ab Brand-Registry verfügbar (Conversion +10-23 %)",
-        "Brand Analytics (Seller Central, kostenlos für Brand-Registered): Search-Query-Performance + Demographics + Repeat-Buy-Behavior",
-        "PPC-Budget: 15-25 % vom Revenue im ersten Jahr (Aggressive-Launch-Phase), später 8-15 % stabil",
-        "Sellerboard / Helium10 Profits für echte Marge-Tracking inkl. FBA-Fees + Returns + PPC"
+        "Verkäuferkonto Professionell: 39 € pro Monat zzgl. USt plus Verkaufsgebühren (Einzelanbieter: 0,99 € je verkauftem Artikel)",
+        "Amazon Markenregistrierung: kostenlos, braucht eine eingetragene oder in einigen Fällen angemeldete Marke; schaltet A+-Inhalte, Markenshop und Markenanalysen frei",
+        "FBA (Versand durch Amazon) oder Eigenversand je Produkt entscheiden: Gebühren je Einheit gegen eigenen Aufwand rechnen",
+        "Produktrecherche: Keepa für Preis- und Rangverlauf, dazu ein Recherche-Tool wie Helium 10 oder Jungle Scout",
+        "Kriterien selbst festlegen: Nachfrage, Zahl und Qualität der Konkurrenzangebote, Marge nach allen Gebühren",
+        "Werbung (Sponsored Products) mit festem Testbudget starten, Kosten je Verkauf gegen Deckungsbeitrag prüfen",
+        "Gewinn je Produkt laufend messen (z. B. Sellerboard), nicht nur Umsatz"
       ],
       "externalLinks": [
         {
@@ -8790,7 +9076,27 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "/playbook/pan-eu-fba"
         },
         {
-          "label": "Helium10 (PL-Research-Standard)",
+          "label": "Amazon: Preisgestaltung Verkäuferkonto",
+          "url": "https://sell.amazon.de/preisgestaltung"
+        },
+        {
+          "label": "Amazon Markenregistrierung",
+          "url": "https://sell.amazon.de/brand-registry/"
+        },
+        {
+          "label": "Anbieter: Amazon Seller Central",
+          "url": "/anbieter/amazon-seller-central"
+        },
+        {
+          "label": "Anbieter: Amazon FBA",
+          "url": "/anbieter/amazon-fba"
+        },
+        {
+          "label": "Keepa",
+          "url": "https://keepa.com"
+        },
+        {
+          "label": "Helium 10",
           "url": "https://www.helium10.com"
         },
         {
@@ -8798,32 +9104,24 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.junglescout.com"
         },
         {
-          "label": "Keepa (Preis/BSR-History, Cross-Funktion OA + PL)",
-          "url": "https://keepa.com"
-        },
-        {
-          "label": "DataDive (Reverse-ASIN + Research)",
+          "label": "DataDive",
           "url": "https://datadive.tools"
         },
         {
-          "label": "AMZScout",
-          "url": "https://amzscout.net"
-        },
-        {
-          "label": "Brand Analytics (Seller Central, kostenlos für Brand-Registered)",
-          "url": "https://sellercentral.amazon.de"
+          "label": "Ratgeber: Amazon FBA starten",
+          "url": "/ratgeber/amazon-fba-starten-deutschland"
         }
       ],
-      "warning": "Amazon-PL ohne Brand-Registry = Hijacking-Risiko binnen Wochen. Marken-Anmeldung VOR Amazon-Listing, sonst kein Brand-Registry-Zugang.",
-      "description": "Brand-Owner profitiert von Amazon als Volumen-Channel zusätzlich zum eigenen Shop. PL (Private Label) auf Amazon = höchste Margen aber harte Konkurrenz. Research-Tools entscheiden über Erfolgs-Quote, Brand-Registry schützt vor Hijacking."
+      "warning": "Ohne Markenregistrierung kannst du dich gegen fremde Angebote auf deinen Produktseiten kaum wehren. Melde die Marke vor dem Amazon-Start an; Amazon akzeptiert laut eigener Seite auch angemeldete Marken in einigen Fällen.",
+      "description": "Amazon kann neben dem eigenen Shop viel Volumen bringen, kostet aber Gebühren und bindet dich an Amazons Regeln. Mit eingetragener oder angemeldeter Marke bekommst du die Markenregistrierung, die dir mehr Kontrolle über deine Produktseiten gibt."
     },
     "buchhaltung-steuer": {
       "checklist": [
-        "ELSTER-FsE einreichen (Steuernummer + USt-ID)",
-        "Lexoffice oder sevDesk für laufende Buchhaltung",
-        "Steuerberater ab Tag 1 (Brand-Owner ist KEIN DIY-Bereich wegen Inventar/USt-Komplexität)",
-        "Inventar-Tracking via Shopify oder Warenwirtschaft (z.B. Xentral, plentymarkets)",
-        "OSS-Anmeldung wenn EU-grenzüberschreitend (>10k €/Jahr)"
+        "Fragebogen zur steuerlichen Erfassung abgeben (Einzelunternehmen oder Kapitalgesellschaft), USt-IdNr mitbeantragen",
+        "Buchhaltungs-Tool oder Steuerberater mit E-Commerce-Erfahrung festlegen",
+        "Wareneinkauf, Lagerbestand und Inventur: Kapitalgesellschaften bilanzieren und machen zum Jahresende eine Inventur",
+        "Marktplatz- und Zahlungsanbieter-Abrechnungen monatlich abstimmen (Amazon, PayPal, Shopify Payments, Klarna)",
+        "OSS anmelden, bevor deine Verkäufe an Privatkunden in andere EU-Länder 10.000 € im Jahr übersteigen (§ 3c Abs. 4 UStG)"
       ],
       "externalLinks": [
         {
@@ -8833,17 +9131,38 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ ELSTER FsE Playbook",
           "url": "/playbook/elster-fse-fillout"
+        },
+        {
+          "label": "Anbieter: Lexware Office",
+          "url": "/anbieter/lexoffice"
+        },
+        {
+          "label": "Anbieter: sevDesk",
+          "url": "/anbieter/sevdesk"
+        },
+        {
+          "label": "Anbieter: Taxdoo",
+          "url": "/anbieter/taxdoo"
+        },
+        {
+          "label": "Tool: Amazon-Buchungen",
+          "url": "/tools/amazon-buchungen"
+        },
+        {
+          "label": "Tool: Steuerberater-Kosten-Nutzen",
+          "url": "/tools/stb-cost-benefit"
         }
       ],
-      "description": "Brand-Owner Buchhaltung = Inventar-bewertet (FIFO), Vorsteuer-Abzug + USt-VA + ESt + KSt + GewSt. Lexoffice/sevDesk + Steuerberater Standard."
+      "description": "Mit Warenbestand, mehreren Verkaufskanälen und ggf. EU-Verkäufen wird die Buchhaltung schnell aufwendig. Plane einen Steuerberater mit E-Commerce-Erfahrung ein und stimme Marktplatz-Abrechnungen monatlich ab."
     },
     "marketing-stack": {
       "checklist": [
-        "Meta-Ads als primärer Acquisition-Channel für DACH-D2C (TikTok für Gen-Z-Brands)",
-        "Klaviyo oder Brevo für Email-Automation (30-40 % Revenue-Anteil bei reifen Brands)",
-        "SEO-Foundation: technisches Setup + Content-Hub + Backlinks ab Monat 3",
-        "Influencer-Partnerships ab Monat 6 (UGC + Promoted Posts)",
-        "Server-Side-Tracking via Stape (iOS-14.5 ATT-Schutz)"
+        "Bezahlte Werbung: Meta (Facebook/Instagram), TikTok oder Google je nach Zielgruppe; mit kleinem Testbudget starten und Kosten je Bestellung gegen Deckungsbeitrag messen",
+        "E-Mail: Klaviyo, Brevo oder andere mit Shop-Anbindung; Willkommens-Mails, Warenkorb-Erinnerung, Nachkauf-Mails",
+        "Suchmaschine: technisches SEO, Kategorie- und Ratgeberseiten",
+        "Creator und UGC: Produkte an passende Creator, Nutzungsrechte für Werbung vertraglich regeln, Kennzeichnung einfordern",
+        "Messung: Consent-konformes Tracking, ggf. serverseitig (z. B. Stape)",
+        "Werbung im EU-Ausland gebucht (Meta, Google, TikTok sitzen in Irland): Reverse Charge (§ 13b UStG)"
       ],
       "externalLinks": [
         {
@@ -8857,16 +9176,34 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ SEO-Ecommerce Playbook",
           "url": "/playbook/seo-ecommerce"
+        },
+        {
+          "label": "Anbieter: Klaviyo",
+          "url": "/anbieter/klaviyo"
+        },
+        {
+          "label": "Anbieter: Brevo",
+          "url": "/anbieter/brevo"
+        },
+        {
+          "label": "Anbieter: Stape",
+          "url": "/anbieter/stape-sgtm"
+        },
+        {
+          "label": "Tool: Vergleich Tracking",
+          "url": "/tools/vergleich-tracking"
         }
       ],
-      "description": "Brand-Owner braucht 3-Säulen-Marketing: Paid (Meta/TikTok für Top-of-Funnel), Email (LTV-Treiber), SEO (langfristig günstiger Traffic)."
+      "description": "Drei Säulen: bezahlte Werbung für neue Kunden, E-Mail für Wiederkäufe und Suchmaschine für langfristig günstigen Besuch. Starte mit einem Werbekanal und messe die Kosten je Bestellung, bevor du skalierst."
     },
     "logistik": {
       "checklist": [
-        "Phase-1 Self-Ship < 100 Orders/Mon (Sendcloud + DHL)",
-        "Phase-2 3PL bei 100-1.000 Orders/Mon (Hive, ByteRover, Sevensenders)",
-        "Phase-3 Multi-Warehouse oder Pan-EU-FBA bei Cross-EU-Sales",
-        "Returns-Handling separater Workflow (Shopify Returns oder Loop)"
+        "Anfang: selbst versenden mit Versand-Tool (Sendcloud, shipcloud, Packlink PRO) und Geschäftskundenvertrag bei einem Paketdienst",
+        "Wechsel zum Fulfillment-Dienstleister (3PL), wenn Packen deine Zeit frisst oder Fehler zunehmen",
+        "3PL-Angebote vergleichen: Einlagerung, Lager je Palette/Fach, Pick & Pack je Auftrag, Verpackung, Versand, Retouren, Mindestmengen",
+        "Schnittstellen: Shop und Marktplätze müssen angebunden sein",
+        "Amazon: FBA oder Multi-Channel-Fulfillment für andere Kanäle prüfen",
+        "Retouren: eigener Ablauf mit Prüfung, Wiedereinlagerung oder Abverkauf"
       ],
       "externalLinks": [
         {
@@ -8876,26 +9213,55 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ Pan-EU-FBA Playbook",
           "url": "/playbook/pan-eu-fba"
+        },
+        {
+          "label": "Tool: 3PL-Vergleich",
+          "url": "/tools/vergleich-3pl"
+        },
+        {
+          "label": "Anbieter: Hive",
+          "url": "/anbieter/hive-fulfillment"
+        },
+        {
+          "label": "Anbieter: byrd",
+          "url": "/anbieter/byrd"
+        },
+        {
+          "label": "Anbieter: Zenfulfillment",
+          "url": "/anbieter/zenfulfillment"
+        },
+        {
+          "label": "Anbieter: everstox",
+          "url": "/anbieter/everstox"
+        },
+        {
+          "label": "Anbieter: Amazon MCF",
+          "url": "/anbieter/amazon-mcf"
+        },
+        {
+          "label": "Anbieter: Sendcloud",
+          "url": "/anbieter/sendcloud"
         }
       ],
-      "description": "Phase-1 Self-Ship aus Garage/Büro. Phase-2 ab 100-500 Orders/Mon → 3PL. Phase-3 ab Multi-EU-Markt → Multi-Warehouse oder Pan-EU-FBA."
+      "description": "Erst selbst versenden, dann an einen Fulfillment-Dienstleister abgeben, wenn das Volumen deine Zeit auffrisst. 3PL-Preise setzen sich aus Einlagerung, Lager, Pick & Pack, Material und Versand zusammen; lass dir Angebote mit deinen echten Mengen rechnen.",
+      "extendedNotes": [
+        "Zenfulfillment veröffentlicht für bis zu 3.000 Sendungen im Monat eine Preisliste, andere Anbieter rechnen nur auf Anfrage (GründerX-Anbieterverzeichnis, Stand 12/2026).",
+        "Vergleiche Angebote immer mit derselben Beispielrechnung: Sendungen pro Monat, Artikel pro Sendung, Lagerplätze, Retourenquote."
+      ]
     },
     "skalierung": {
       "checklist": [
-        "OSS-Anmeldung bei 10k €/Jahr EU-grenzüberschreitend",
-        "US-LLC für US-Markt (Wyoming/Delaware) ab US-Sales-Volumen",
-        "Hiring-Sequenz: Performance-Marketing-Lead → Customer-Support → Operations",
-        "Insurance: D&O + Produkthaftpflicht + Cyber + Inhalt",
-        "Cashflow-Forecasting Pflicht ab 6-stelligem Monatsumsatz (Inventar-Cash-Trap vermeiden)"
+        "EU: OSS-Anmeldung für Fernverkäufe über 10.000 € im Jahr; bei Lager im EU-Ausland (z. B. Pan-EU-FBA) zusätzlich Registrierung im Lagerland",
+        "Weitere Marktplätze: Kaufland, OTTO, Zalando, bol",
+        "Erste Einstellungen: meist Kundenservice und Operations vor Marketing-Spezialisten; Werkstudenten und Freelancer als Zwischenschritt",
+        "Versicherungen: Produkthaftpflicht, ggf. Rückrufkosten, Cyber; D&O für GmbH-Geschäftsführer prüfen",
+        "Liquiditätsplanung, sobald Wareneinkauf und Werbung vorfinanziert werden müssen",
+        "USA erst nach eigener Prüfung von Produktpflichten, Zoll und Steuern dort"
       ],
       "externalLinks": [
         {
           "label": "→ OSS-Anmeldung Playbook",
           "url": "/playbook/oss-anmeldung"
-        },
-        {
-          "label": "→ US-LLC Playbook",
-          "url": "/playbook/us-llc"
         },
         {
           "label": "→ Hiring erste 10 Playbook",
@@ -8908,141 +9274,172 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ Cashflow-Forecasting Playbook",
           "url": "/playbook/cashflow-forecasting"
+        },
+        {
+          "label": "→ US-LLC Playbook",
+          "url": "/playbook/us-llc"
+        },
+        {
+          "label": "Anbieter: Kaufland Marketplace",
+          "url": "/anbieter/kaufland-marketplace"
+        },
+        {
+          "label": "Anbieter: OTTO Market",
+          "url": "/anbieter/otto-market"
+        },
+        {
+          "label": "Anbieter: Zalando Partner",
+          "url": "/anbieter/zalando-partner"
+        },
+        {
+          "label": "Anbieter: bol",
+          "url": "/anbieter/bol-com"
+        },
+        {
+          "label": "Ratgeber: OSS-Anmeldung",
+          "url": "/ratgeber/oss-anmeldung"
         }
       ],
-      "description": "Ab 100k €/Mon Revenue: International (EU-OSS, dann US-LLC für US-Markt), erste Hires, Insurance-Stack."
+      "description": "Wachstum über neue Länder und Marktplätze bringt neue Steuer- und Produktpflichten mit. Plane Liquidität, Versicherungen und die ersten Einstellungen, bevor das Volumen sie erzwingt."
     },
     "customer-data-stack": {
       "checklist": [
-        "**Klaviyo als zentrales CDP** (Customer Data Platform): Email + SMS + Profile-Tracking + Predictive-Analytics + Segmentation. Setup vor 5.000 Customers, sonst Daten-Schatz verloren",
-        "**HubSpot CRM Free** für B2B-Wholesale-Kunden / Partner-Relationships: Pipeline-Management + Deal-Tracking parallel zu Klaviyo (B2C)",
-        "**Customer-Service-Stack**: Gorgias (E-Commerce-Standard, Shopify-Integration tief, 50-300 €/Mon), Zendesk (Enterprise), Tidio (Live-Chat + AI-Bot, 30-200 €/Mon), Re:amaze (Multi-Channel)",
-        "**SLA-Setup**: < 24h erste Antwort, < 48h Lösung. Auto-Email-Bestätigung sofort. Refund-Threshold (z.B. < 5 € auto-refunded, > 50 € manuelle Prüfung)",
-        "**Loyalty-Programm**: Smile.io (Standard, 30-200 €/Mon, Points + Tier-System), LoyaltyLion (Mid-Market), Yotpo Loyalty (kombiniert mit Reviews). LTV-Boost 30-50 % bei Repeat-Customers",
-        "**Subscriptions-Stack** (für Verbrauchsgüter): Recharge (Industry-Standard, 99-300 $/Mon), Bold Subscriptions, Loop Subscriptions. Subscribe & Save 10-15 % Discount → 30-50 % Repeat-Rate-Boost",
-        "**Referral-Programm**: ReferralCandy (50-200 €/Mon), Friendbuy (Enterprise), Smile.io integriert. Typisch 5-15 % zusätzlicher Revenue ohne CAC-Risiko",
-        "**Reviews-Stack**: Yotpo (Premium-All-in-One), Stamped (Mid-Market), Loox (UGC-Bilder), Judge.me (günstig). UGC-Content für Ads + Site",
-        "**Personalisierte Site-Search**: Klevu (E-Commerce-spezialisiert, 50-500 €/Mon), Algolia (Premium), Searchanise (Shopify günstig). Site-Search-User konvertieren 5-10x höher",
-        "**Quiz-Funnel für Personalisierung**: Octane AI (50-300 $/Mon), Tolstoy (Video-Quiz). +15-25 % AOV durch Personalisierung",
-        "**Customer-Segmentation (RFM)**: Klaviyo Built-In Lifecycle-Stages, VIP / Frequent / At-Risk / Lapsed. Unterschiedliche Email/SMS-Flows pro Segment",
-        "**Predictive-Analytics**: Klaviyo CLV-Predictions + Next-Order-Predictions. Pflicht für Skalierung-Phase, schaltet automatisch passende Flows ab/an"
+        "E-Mail und Kundendaten: Klaviyo oder Brevo mit Shop-Anbindung; Kundengruppen nach Kaufverhalten (Erstkäufer, Wiederkäufer, lange nicht gekauft)",
+        "Kundenservice: Gorgias, Zendesk, Freshdesk oder Tidio; Antwortvorlagen für häufige Fragen",
+        "Bewertungen: Judge.me, Loox, Yotpo, Trustpilot oder Trusted Shops; Bewertungsanfragen ohne Anreiz für positive Bewertungen",
+        "Treueprogramm: Smile.io oder LoyaltyLion, wenn Kunden regelmäßig nachkaufen",
+        "Abos für Verbrauchsprodukte: Recharge, Bold oder Loop; Kündigung muss online genauso einfach sein (Kündigungsbutton nach § 312k BGB)",
+        "Empfehlungsprogramm: ReferralCandy oder Smile.io",
+        "Shop-Suche: Shopify-Standard reicht anfangs; Klevu, Algolia oder Searchanise bei großem Sortiment",
+        "B2B-Kunden und Händler in einem CRM (z. B. HubSpot Free)"
       ],
       "externalLinks": [
         {
-          "label": "Klaviyo (CDP + Email + SMS)",
-          "url": "https://www.klaviyo.com"
+          "label": "Anbieter: Klaviyo",
+          "url": "/anbieter/klaviyo"
         },
         {
-          "label": "HubSpot CRM (B2B-Wholesale-Pflege)",
-          "url": "https://www.hubspot.com"
+          "label": "Anbieter: Brevo",
+          "url": "/anbieter/brevo"
         },
         {
-          "label": "Customer.io (Email-Automation + CDP)",
-          "url": "https://customer.io"
+          "label": "Anbieter: Gorgias",
+          "url": "/anbieter/gorgias"
         },
         {
-          "label": "Gorgias (E-Commerce-Helpdesk)",
-          "url": "https://www.gorgias.com"
+          "label": "Anbieter: Zendesk",
+          "url": "/anbieter/zendesk"
         },
         {
-          "label": "Zendesk (Enterprise)",
-          "url": "https://www.zendesk.com"
+          "label": "Anbieter: Tidio",
+          "url": "/anbieter/tidio"
         },
         {
-          "label": "Tidio (Live-Chat + AI-Bot)",
-          "url": "https://www.tidio.com"
+          "label": "Anbieter: Judge.me",
+          "url": "/anbieter/judge-me"
         },
         {
-          "label": "Re:amaze (Multi-Channel-Helpdesk)",
-          "url": "https://www.reamaze.com"
+          "label": "Anbieter: Loox",
+          "url": "/anbieter/loox"
         },
         {
-          "label": "Smile.io (Loyalty-Standard)",
-          "url": "https://smile.io"
+          "label": "Anbieter: Yotpo",
+          "url": "/anbieter/yotpo"
         },
         {
-          "label": "LoyaltyLion (Mid-Market)",
-          "url": "https://loyaltylion.com"
+          "label": "Anbieter: Trusted Shops",
+          "url": "/anbieter/trusted-shops"
         },
         {
-          "label": "Yotpo Loyalty + Reviews",
-          "url": "https://www.yotpo.com"
+          "label": "Anbieter: Smile.io",
+          "url": "/anbieter/smile-io"
         },
         {
-          "label": "Recharge (Subscriptions-Standard)",
-          "url": "https://rechargepayments.com"
+          "label": "Anbieter: LoyaltyLion",
+          "url": "/anbieter/loyaltylion"
         },
         {
-          "label": "Bold Subscriptions",
-          "url": "https://www.boldcommerce.com"
+          "label": "Anbieter: Recharge",
+          "url": "/anbieter/recharge"
         },
         {
-          "label": "Loop Subscriptions",
-          "url": "https://loopwork.co"
+          "label": "Anbieter: Bold Subscriptions",
+          "url": "/anbieter/bold-subscriptions"
         },
         {
-          "label": "ReferralCandy (Referral-Programm)",
-          "url": "https://www.referralcandy.com"
+          "label": "Anbieter: Loop Subscriptions",
+          "url": "/anbieter/loop-subscriptions"
         },
         {
-          "label": "Yotpo Reviews + UGC",
-          "url": "https://www.yotpo.com"
+          "label": "Anbieter: ReferralCandy",
+          "url": "/anbieter/referralcandy"
         },
         {
-          "label": "Klevu (Personalisierte Site-Search)",
-          "url": "https://www.klevu.com"
+          "label": "Anbieter: Klevu",
+          "url": "/anbieter/klevu"
         },
         {
-          "label": "Octane AI (Quiz + Personalization)",
-          "url": "https://www.octaneai.com"
+          "label": "Anbieter: Algolia",
+          "url": "/anbieter/algolia"
+        },
+        {
+          "label": "Anbieter: Searchanise",
+          "url": "/anbieter/searchanise"
+        },
+        {
+          "label": "Anbieter: HubSpot CRM",
+          "url": "/anbieter/hubspot-crm"
         }
       ],
       "extendedNotes": [
-        "**Customer-Stack-ROI**: D2C-Brand mit 500k €/Jahr Revenue + Stack-Setup → typisch +30-50 % LTV via Retention. Bei 200 € durchschnittlichem LTV: +60-100 € pro Customer × 5.000 Customers = 300-500k zusätzlich/Jahr.",
-        "**Gorgias-Hebel**: gut konfigurierte Auto-Responses + Macros lösen 30-50 % der Tickets ohne Mitarbeiter-Eingriff. Erst CS-Hire ab 50+ Tickets/Tag.",
-        "**Subscriptions-Sweet-Spot**: Verbrauchsgüter mit 30-90-Tage-Verbrauch (Supplements, Hygiene, Kaffee, Pet-Food). Lifestyle-Produkte funktionieren weniger gut.",
-        "**Loyalty-Programm-Realität**: 80 % der Sales kommen typisch von 20 % der Customers. Loyalty-Stack maximiert genau diese 20 % via Tier-System + exklusive Drops + Birthday-Discount.",
-        "**Klevu / Algolia Site-Search-ROI**: 10-30 % der Visitors nutzen interne Suche, sie konvertieren 5-10x höher. Schlechte Standard-Shopify-Suche = direkter Conversion-Killer."
+        "Preise laut GründerX-Anbieterverzeichnis (Stand 12/2026): Klaviyo kostenlos bis 250 aktive Profile, E-Mail ab 20 $/Mon; Gorgias ab 10 $/Mon (50 Tickets); Judge.me kostenlos, Awesome 15 $/Mon; HubSpot CRM kostenlos bis 2 Nutzer.",
+        "Reihenfolge: zuerst E-Mail-Flows und Kundenservice-Vorlagen, dann Bewertungen. Treue-, Abo- und Empfehlungsprogramme erst, wenn genug Wiederkäufer da sind, um den Effekt zu messen.",
+        "Datenschutz: Jedes Tool mit Kundendaten braucht einen AVV; US-Anbieter auf Datenübermittlung prüfen."
       ],
-      "description": "D2C-Brand-Skalierung lebt von Customer-Retention. Customer-Data-Platform (CDP) + Service-Stack + Loyalty-Programm + Subscriptions sind Pflicht ab 100k €/Mon. LTV-Boost 30-50 % vs. ohne Retention-Stack."
+      "description": "Wiederkäufer sind für Marken mit eigenem Shop oft günstiger als neue Kunden. Die Werkzeuge dafür: E-Mail mit Kundengruppen, Kundenservice, Bewertungen und später Treue-, Abo- und Empfehlungsprogramme. Starte schlank und ergänze, wenn du den Bedarf in deinen Zahlen siehst."
     },
     "pitfalls": {
-      "warning": "70 % der D2C-Brands schaffen die ersten 24 Monate nicht. Top-Killer unten, vermeiden.",
+      "warning": "Die teuersten Fehler passieren vor dem Launch: Name nicht geprüft, Produktpflichten nicht erledigt, Bestellmenge zu groß.",
       "extendedNotes": [
-        "**Pitfall 1**: Brand starten OHNE Marken-Schutz → Plagiate auf Amazon binnen 6-12 Monaten, Re-Branding teuer",
-        "**Pitfall 2**: Verpackungs-Lizenz vergessen → 1-10k € Bußgeld bei Aufdeckung + Vertriebs-Stopp",
-        "**Pitfall 3**: Kosmetik-CPNP nicht gemacht → Verkaufs-Stop + Bußgeld, Inventar wertlos",
-        "**Pitfall 4**: Pricing zu niedrig → kein Marketing-Budget möglich, Death-Spiral",
-        "**Pitfall 5**: Inventar-Übersättigung im Launch → Cash-Flow-Trap, oft Founder-Existenz",
-        "**Pitfall 6**: Tracking-Setup vernachlässigt (iOS-14.5 ATT) → Performance-Ads ineffizient",
-        "**Pitfall 7**: Founder hält an Self-Ship zu lange fest → Operations-Bottleneck verhindert Skalierung",
-        "**Pitfall 8**: Holding NACH Skalierung gegründet → Wegzugs-/Veräußerungs-Steuer-Falle bei Exit"
+        "Fehler 1: Name und Logo ohne Markenrecherche; ein Konflikt nach dem Launch kostet Verpackung, Listings und Bewertungen.",
+        "Fehler 2: LUCID, WEEE oder Batterieregistrierung vergessen; betroffene Produkte dürfen nicht angeboten werden, Marktplätze sperren sie.",
+        "Fehler 3: Kosmetik ohne Sicherheitsbewertung und CPNP-Meldung verkauft.",
+        "Fehler 4: Preis ohne Platz für Werbung und Retouren kalkuliert.",
+        "Fehler 5: Erste Bestellung zu groß; Geld steckt im Lager statt in Werbung.",
+        "Fehler 6: Tracking ohne Einwilligung oder ganz ohne Messung; du weißt nicht, welcher Kanal verkauft.",
+        "Fehler 7: Zu lange selbst verpackt; Versandfehler und fehlende Zeit bremsen das Wachstum.",
+        "Fehler 8: Holding zu spät; bei späterer Einbringung gilt eine Sperrfrist von sieben Jahren (§ 22 Abs. 1 UmwStG)."
       ],
-      "description": "Häufigste Brand-Owner-Crashes 2024-26."
+      "description": "Häufige Fehler beim Aufbau einer eigenen Marke und wie du sie vermeidest."
     }
   },
   "reseller-marketplace-setup": {
     "fit-check": {
       "checklist": [
-        "Cash-Herangehensweise: schneller Inventar-Turn (4-12x/Jahr) statt Brand-Build?",
-        "Margen-Realität: Reseller-Margen 15-35 % brutto, vs. Brand 60-80 %",
-        "Konkurrenz-Toleranz: Race-to-Bottom auf Marketplaces akzeptieren?",
-        "Lieferanten-Netzwerk vorhanden oder bereit aufzubauen?",
-        "Long-term: Reseller-Pivot zu Private-Label / Brand-Owner möglich (typischer Weg)"
+        "Kapital: Wie viel Ware kannst du vorfinanzieren, bis Marktplätze auszahlen und Ware verkauft ist?",
+        "Marge je Artikel nach allen Kosten rechnen: Einkauf netto, Verkaufsgebühr, Versand bzw. FBA-Gebühr, Lager, Retouren, Werbung",
+        "Preiskampf: Bei Markenware mit gleicher EAN konkurrierst du mit allen anderen Anbietern auf derselben Produktseite; bist du bereit, Preise täglich zu prüfen?",
+        "Bezugsquellen: Hast du Zugang zu Großhändlern oder Restposten, oder baust du ihn erst auf?",
+        "Rechnungen: Kaufst du so, dass du ordentliche Rechnungen bekommst? Die brauchst du für Vorsteuer, Freischaltungen und Markenbeschwerden",
+        "Später möglich: Wechsel zu Eigenmarke (Brand-Owner-Guide)"
       ],
       "externalLinks": [
         {
           "label": "→ Brand-Owner-Setup als Alternative",
           "url": "/playbook/brand-owner-d2c-setup"
+        },
+        {
+          "label": "Tool: Marge-Tracker",
+          "url": "/tools/marge-tracker"
         }
       ]
     },
     "rechtsform": {
       "checklist": [
-        "Einzelunternehmen für Test-Phase < 50k Umsatz/Jahr",
-        "UG ab 50-100k Umsatz/Jahr (Haftung + Steuer-Vorteile)",
-        "GmbH ab 200k+ (Holding-Compatibility, Investor-Ready)",
-        "Reseller IST Gewerbe → IHK-Pflicht + GewSt ab 24.500 € Gewinn"
+        "Einzelunternehmen für den Start: Gewerbeanmeldung, Fragebogen, fertig",
+        "UG oder GmbH, wenn Haftungsrisiken steigen (Produkthaftung, Markenbeschwerden, Verträge mit Lieferanten) oder Gewinne in der Firma bleiben sollen; das rechnet der Steuerberater",
+        "Handel ist immer Gewerbe: IHK-Zugehörigkeit (bis 5.200 € Gewinn beitragsfrei ohne Handelsregister, § 3 Abs. 3 IHKG), Gewerbesteuer ab 24.500 € Gewerbeertrag (§ 11 GewStG)",
+        "USt-IdNr im Fragebogen mitbeantragen; Marktplätze und EU-Lieferanten fragen danach"
       ],
       "externalLinks": [
         {
@@ -9056,6 +9453,14 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ GmbH-Gründung Playbook",
           "url": "/playbook/gmbh-gruendung"
+        },
+        {
+          "label": "Tool: Rechtsform-Wizard",
+          "url": "/tools/rechtsform-wizard"
+        },
+        {
+          "label": "ELSTER: Fragebogen zur steuerlichen Erfassung für Einzelunternehmen",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fseeun"
         }
       ]
     },
@@ -9064,23 +9469,34 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ Kleinunternehmer Playbook (Detail)",
           "url": "/playbook/kleinunternehmer"
+        },
+        {
+          "label": "Tool: Kleinunternehmer-Wächter",
+          "url": "/tools/kleinunternehmer-waechter"
+        },
+        {
+          "label": "§ 19 UStG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html"
         }
       ],
-      "warning": "Kleinunternehmer-Status macht Reseller meist UN-profitabel: 19 % Vorsteuer auf Einkauf nicht abziehbar = 19 % zusätzliche Kosten.",
+      "warning": "Die Grenzen der Kleinunternehmerregel zählen Umsatz, nicht Gewinn. Im Handel sind 25.000 € Umsatz schnell erreicht; wer im laufenden Jahr 100.000 € überschreitet, ist ab diesem Umsatz sofort regelbesteuert (§ 19 Abs. 1 UStG).",
       "extendedNotes": [
-        "**Beispiel**: Wareneinkauf 100 € netto (119 € brutto). Mit Regelbesteuerung: du zahlst 100 € (Vorsteuer-Abzug). Mit KU: du zahlst 119 €. Bei 1.000 Einkäufen pro Jahr = 19.000 € Differenz!",
-        "**Wann KU für Reseller doch passt**: Pure Service-Reseller (z.B. Dropshipping mit niedrigem Wareneinsatz) oder reine Provision-Modelle.",
-        "**Pro-Tipp**: Im FsE bei Reseller IMMER Regelbesteuerung wählen, auch wenn Schwellen überschritten werden könnten."
+        "Die Rechnung: Ware kostet 100 € netto (119 € brutto), Verkaufspreis an Privatkunden 150 €. Regelbesteuert: 150 € enthalten 23,95 € Umsatzsteuer, du ziehst 19 € Vorsteuer ab, es bleiben 26,05 € Rohertrag. Kleinunternehmer: keine Umsatzsteuer, keine Vorsteuer, Rohertrag 150 € − 119 € = 31 €. Bei Verkäufen an Privatleute mit positiver Marge ist die Kleinunternehmerregel also nicht automatisch ein Nachteil.",
+        "Der eigentliche Haken im Handel: Umsatzgrenze (siehe Warnung), kein Vorsteuerabzug auf Technik, Verpackung, Software und Marktplatzgebühren, und B2B-Kunden (z. B. Amazon Business) können keine Vorsteuer ziehen.",
+        "Gebühren aus dem EU-Ausland: Amazon, eBay und Werbeanbieter rechnen teils aus Luxemburg oder Irland ab. Für solche Leistungen schuldest du die Umsatzsteuer auch als Kleinunternehmer selbst (Reverse Charge, § 13b Abs. 5 UStG), ohne Vorsteuerabzug.",
+        "Verkäufe in andere EU-Länder: Über 10.000 € im Jahr gilt die Umsatzsteuer des Ziellands (§ 3c UStG), auch Lager in anderen Ländern (Pan-EU-FBA) führen zu Registrierungen dort. Spätestens dann passt die Kleinunternehmerregel nicht mehr zum Geschäft.",
+        "Entscheidung: Wer schnell über 25.000 € Umsatz kommen will oder in die EU verkauft, wählt meist von Anfang an die Regelbesteuerung. Der Verzicht bindet mindestens 5 Kalenderjahre (§ 19 Abs. 3 UStG)."
       ]
     },
     "marketplaces": {
       "checklist": [
-        "Amazon Seller-Central: Pro-Account (39 €/Mon, ab 40 Verkäufen/Mon rentabel)",
-        "FBA vs. FBM: FBA für Bestseller, FBM für niedrig-rotierende SKUs",
-        "eBay Verkäufer-Account + ggf. Auctiva/SixBit für Bulk-Listing",
-        "Kaufland.de Marketplace (DACH-Wachstumskanal, weniger Konkurrenz als Amazon)",
-        "idealo + Google Shopping für Long-Tail",
-        "Multi-Channel-Tool: plentymarkets / Channable / Lengow für zentrale Bestand-Sync"
+        "Amazon: Tarif Professionell 39 € pro Monat zzgl. USt plus Verkaufsgebühren; Einzelanbieter 0,99 € je verkauftem Artikel zzgl. MwSt.",
+        "Amazon: FBA (Versand durch Amazon) oder Eigenversand je Artikel entscheiden",
+        "eBay: gewerblich verkaufen geht ohne Shop-Abo; Shop-Abos ab 39,95 €/Mon netto (Basis), Provision je Kategorie plus Gebühr je Bestellung",
+        "Kaufland Global Marketplace: Basic 39,95 €/Mon netto, Provision je Kategorie auf den Bruttopreis inkl. Versand",
+        "OTTO Market: 99,90 €/Mon netto plus sortimentsabhängige Provision, mit Aufnahmeprüfung",
+        "Preisvergleich (idealo, Google Shopping) nur mit eigenem Shop; Kosten pro Klick",
+        "Zentrale Bestandsführung über eine Warenwirtschaft (nächste Schritte), damit nichts doppelt verkauft wird"
       ],
       "externalLinks": [
         {
@@ -9094,18 +9510,38 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ TikTok-Shop-Launch Playbook",
           "url": "/playbook/tiktok-shop-launch"
+        },
+        {
+          "label": "Amazon: Preisgestaltung Verkäuferkonto",
+          "url": "https://sell.amazon.de/preisgestaltung"
+        },
+        {
+          "label": "Anbieter: Amazon Seller Central",
+          "url": "/anbieter/amazon-seller-central"
+        },
+        {
+          "label": "Anbieter: eBay gewerblich",
+          "url": "/anbieter/ebay-gewerblich"
+        },
+        {
+          "label": "Anbieter: Kaufland Marketplace",
+          "url": "/anbieter/kaufland-marketplace"
+        },
+        {
+          "label": "Anbieter: OTTO Market",
+          "url": "/anbieter/otto-market"
         }
       ],
-      "description": "Multi-Channel-Strategie spreitet Risiko + maximiert Reichweite. Amazon = Volumen + harte Konkurrenz. eBay = Flexibilität. Kaufland = wachsender DACH-Marketplace."
+      "description": "Mehrere Marktplätze verteilen das Risiko, falls ein Konto gesperrt wird. Amazon bringt das meiste Volumen bei hartem Preiskampf, eBay ist stark bei Technik, Ersatzteilen und Restposten, Kaufland und OTTO sind zusätzliche Kanäle mit Grundgebühr. eBay- und Kaufland-Preise laut GründerX-Anbieterverzeichnis (Stand 12/2026)."
     },
     "oss-eu": {
       "checklist": [
-        "Unter 10.000 € EU-Cross-Border-Umsatz/Jahr: keine OSS-Pflicht, USt bleibt im Heimatland (DE)",
-        "Ab 10.000 € EU-Cross-Border B2C: OSS-Anmeldung beim BZSt ODER lokale USt-Registrierung in jedem Lieferland",
-        "OSS-Anmeldung wirkt erst zum Quartal-Beginn nach Antrag, NICHT rückwirkend, also rechtzeitig vor Schwellen-Überschreitung planen",
-        "Pan-EU-FBA: zusätzlich lokale USt-Registrierung in den FBA-Ländern Pflicht (auch mit OSS, weil Lager im Land = lokale Lieferung)",
-        "Verzicht auf 10k-Schwelle (Verzichtserklärung an FA): bei geplantem Cross-Border-Start sinnvoll für sauberes Setup ab Tag 1",
-        "Quartalsweise OSS-Meldung beim BZSt (Fristen: 30.04. / 31.07. / 31.10. / 31.01.)"
+        "Bis 10.000 € Fernverkäufe an Privatkunden in andere EU-Länder (alle Länder zusammen, Vorjahr und laufendes Jahr): deutsche Umsatzsteuer (§ 3c Abs. 4 UStG)",
+        "Darüber: Umsatzsteuer des Ziellands, gemeldet über das OSS-Verfahren beim BZSt statt einzelner Registrierungen",
+        "OSS vor Beginn des Quartals anzeigen, ab dem du es nutzen willst (§ 18j Abs. 1 UStG)",
+        "Freiwillig ab dem ersten Euro: Verzicht auf die 10.000-€-Grenze, bindet mindestens zwei Kalenderjahre (§ 3c Abs. 4 UStG)",
+        "Lager im EU-Ausland (z. B. Pan-EU-FBA oder eigenes 3PL-Lager): Registrierung im Lagerland nötig, OSS deckt das nicht ab",
+        "OSS-Erklärung je Quartal bis zum Ende des Folgemonats (30.04., 31.07., 31.10., 31.01.)"
       ],
       "externalLinks": [
         {
@@ -9115,16 +9551,69 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ Pan-EU-FBA Playbook",
           "url": "/playbook/pan-eu-fba"
+        },
+        {
+          "label": "Ratgeber: OSS-Anmeldung",
+          "url": "/ratgeber/oss-anmeldung"
+        },
+        {
+          "label": "§ 3c UStG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__3c.html"
+        },
+        {
+          "label": "Anbieter: Taxdoo",
+          "url": "/anbieter/taxdoo"
+        },
+        {
+          "label": "Anbieter: hellotax",
+          "url": "/anbieter/hellotax"
+        },
+        {
+          "label": "Tool: Schwellen-Check",
+          "url": "/tools/schwellen-check"
         }
       ],
-      "description": "Ab 10.000 €/Jahr EU-Cross-Border-B2C-Umsatz: USt-Pflicht im Lieferland. OSS ist Vereinfachung (zentrale Meldung) gegenüber lokaler USt-Registrierung in jedem Lieferland."
+      "description": "Über 10.000 € Verkäufe an Privatkunden in andere EU-Länder gilt die Umsatzsteuer des Ziellands. Das OSS-Verfahren bündelt die Meldung beim BZSt. Lager im Ausland brauchen trotzdem eine eigene Registrierung dort."
     },
     "warenwirtschaft-wahl": {
       "checklist": [
-        "Bis 1.000 Orders/Mon: Billbee (ab 9 €/Mon)",
-        "1.000-10.000 Orders/Mon: plentymarkets oder Xentral",
-        "Eigenes Lager + komplexe Bundle-Logik: JTL-Wawi",
-        "Wenn unsicher: Billbee starten, Migration später möglich"
+        "Wenige Kanäle, wenige hundert Bestellungen im Monat: Billbee (ab 9 €/Mon netto, Preis nach Bestellungen)",
+        "Eigenes Lager, viele Artikel, Kostenkontrolle: JTL-Wawi (JTL Start 0 € bis 500 Artikel, Marktplatz-Anbindung kostenpflichtig)",
+        "Viele Kanäle und wachsende Prozesse: plentyONE (früher plentymarkets) ab 59 €/Mon netto oder Xentral ab 99 €/Mon",
+        "Probiere mit echten Bestellungen, bevor du dich festlegst; ein späterer Wechsel kostet Zeit für Datenübernahme"
+      ],
+      "externalLinks": [
+        {
+          "label": "Anbieter: Billbee",
+          "url": "/anbieter/billbee"
+        },
+        {
+          "label": "Anbieter: JTL-Wawi",
+          "url": "/anbieter/jtl-wawi"
+        },
+        {
+          "label": "Anbieter: plentyONE",
+          "url": "/anbieter/plentymarkets"
+        },
+        {
+          "label": "Anbieter: Xentral",
+          "url": "/anbieter/xentral"
+        },
+        {
+          "label": "Anbieter: Afterbuy",
+          "url": "/anbieter/afterbuy"
+        }
+      ],
+      "description": "Die Warenwirtschaft hält Bestand, Bestellungen, Rechnungen und Versand über alle Kanäle zusammen. Für den Start reicht meist ein schlankes Tool; die Preise oben stammen aus dem GründerX-Anbieterverzeichnis (Stand 12/2026)."
+    },
+    "billbee-phase1-account": {
+      "checklist": [
+        "billbee.io aufrufen und den kostenlosen Testzeitraum starten",
+        "Konto mit geschäftlicher E-Mail-Adresse anlegen",
+        "Zwei-Faktor-Anmeldung aktivieren",
+        "Firmendaten: Name wie im Gewerbeschein bzw. Handelsregister, Anschrift, Steuernummer, USt-IdNr",
+        "Logo hochladen (für Rechnungen und Lieferscheine)",
+        "Rechnungsvorlage prüfen: Pflichtangaben nach § 14 UStG, bei Kleinunternehmern der Hinweis auf § 19 UStG"
       ],
       "externalLinks": [
         {
@@ -9132,46 +9621,20 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.billbee.io"
         },
         {
-          "label": "plentymarkets",
-          "url": "https://www.plentymarkets.com"
-        },
-        {
-          "label": "Xentral ERP",
-          "url": "https://xentral.com"
-        },
-        {
-          "label": "JTL-Wawi",
-          "url": "https://www.jtl-software.de"
+          "label": "Billbee-Hilfe: Shop- und Marktplatzanbindungen",
+          "url": "https://hilfe.billbee.io/article/1296-shop-und-marktplatzanbindungen"
         }
       ],
-      "description": "Erst Tool entscheiden, dann setup. Billbee für 95 % der Reseller-Starts. Plenty/Xentral/JTL erst ab Mid-Market."
-    },
-    "billbee-phase1-account": {
-      "checklist": [
-        "billbee.io aufrufen + 30-Tage-Trial starten",
-        "Account mit Business-Email anlegen",
-        "2FA aktivieren (Pflicht)",
-        "Firmendaten: HR-Nummer + USt-ID + Geschäftsadresse",
-        "Logo hochladen (für Rechnungen + Lieferscheine)",
-        "Brand-Farben in Rechnungs-Template setzen"
-      ],
-      "externalLinks": [
-        {
-          "label": "Billbee Anmeldung",
-          "url": "https://www.billbee.io"
-        }
-      ],
-      "description": "Account anlegen, Firmendaten einpflegen, Logo hochladen. Foundation für alle weiteren Schritte."
+      "description": "Konto anlegen, Firmendaten und Logo einpflegen, Rechnungsvorlage prüfen. Diese Daten landen später auf jeder Rechnung."
     },
     "billbee-phase2-amazon": {
       "checklist": [
-        "In Billbee: Einstellungen → Verkaufskanäle → 'Amazon' hinzufügen",
-        "Im Seller Central: Apps & Services → 'Billbee' autorisieren",
-        "SP-API-Token in Billbee einfügen",
-        "Marketplace auswählen (DE Pflicht, ggf. FR/IT/ES/NL)",
-        "Seller-ID + MWS-Auth-Token verifizieren",
-        "Erst-Import starten (letzte 30 Tage Orders)",
-        "1 Test-Bestellung in Billbee sehen + mit Seller Central abgleichen"
+        "In Billbee den Verkaufskanal Amazon hinzufügen",
+        "Billbee in Seller Central über die Anmeldung bei Amazon autorisieren (Amazon-Schnittstelle SP-API)",
+        "Marktplätze auswählen (DE, ggf. FR, IT, ES, NL)",
+        "Import der letzten Bestellungen starten",
+        "Eine Testbestellung in Billbee mit Seller Central abgleichen",
+        "Bei FBA: prüfen, dass FBA-Bestellungen nicht versehentlich selbst versandt werden"
       ],
       "externalLinks": [
         {
@@ -9179,12 +9642,12 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://sellercentral.amazon.de"
         },
         {
-          "label": "Billbee-Amazon-Anleitung",
-          "url": "https://help.billbee.io/de/article/amazon-anbinden"
+          "label": "Billbee-Hilfe: Shop- und Marktplatzanbindungen",
+          "url": "https://hilfe.billbee.io/article/1296-shop-und-marktplatzanbindungen"
         }
       ],
-      "warning": "Häufige Falle: Marketplace-IDs falsch gesetzt → Bestellungen werden nicht gezogen. Im Test 1 Order durchspielen vor Voll-Aktivierung.",
-      "description": "Amazon Seller Central ist meist erste Marketplace-Connection. MWS/SP-API-Token sind der häufigste Stolperer."
+      "warning": "Häufige Falle: falsche Marktplätze ausgewählt oder FBA-Bestellungen landen in der Versandliste. Erst eine Bestellung komplett durchspielen.",
+      "description": "Amazon ist meist der erste Kanal. Die Verbindung läuft über eine Autorisierung in Seller Central (Amazons Schnittstelle SP-API); die alte MWS-Schnittstelle mit Auth-Token gibt es nicht mehr."
     },
     "billbee-phase3-weitere-marketplaces": {
       "checklist": [
@@ -9224,40 +9687,48 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       "externalLinks": [
         {
           "label": "DHL Geschäftskunden",
-          "url": "https://www.dhl.de/business"
+          "url": "https://geschaeftskunden.dhl.de"
         },
         {
-          "label": "Sendcloud",
-          "url": "https://www.sendcloud.de"
+          "label": "Anbieter: Sendcloud",
+          "url": "/anbieter/sendcloud"
+        },
+        {
+          "label": "Billbee-Hilfe: Versanddienstleister anbinden",
+          "url": "https://hilfe.billbee.io/category/240-versanddienstleister-anbinden"
         }
       ],
       "description": "DHL + Sendcloud verbinden. Versand-Profile + Auto-Label-Regeln definieren."
     },
     "billbee-phase6-buchhaltung": {
       "checklist": [
-        "Lexoffice ODER sevDesk Account anlegen",
-        "Aus Billbee: Einstellungen → Buchhaltung → Tool wählen + verbinden",
-        "Rechnungs-Template prüfen (Pflicht-Felder §14 UStG)",
-        "USt-Behandlung pro Produkt: 19 % Standard, 7 % Bücher/Lebensmittel",
-        "Wenn EU-Cross-Border: OSS aktivieren + Country-USt-Sätze",
-        "Reverse-Charge-Klausel für B2B-EU-Verkäufe",
-        "Test: 1 Bestellung → automatische Rechnung in Lexoffice prüfen"
+        "Buchhaltungs-Tool wählen (Lexware Office, sevDesk) oder DATEV-Export für den Steuerberater",
+        "In Billbee die Buchhaltungsanbindung einrichten",
+        "Rechnungsvorlage prüfen (Pflichtangaben § 14 UStG)",
+        "Steuersätze je Produkt: 19 % Standard, 7 % für ermäßigte Waren (z. B. Bücher, viele Lebensmittel)",
+        "Bei EU-Verkäufen über OSS: Steuersätze der Zielländer hinterlegen",
+        "B2B-Verkäufe in andere EU-Länder mit gültiger USt-IdNr des Käufers: steuerfreie innergemeinschaftliche Lieferung mit Hinweis auf der Rechnung",
+        "Test: eine Bestellung bis zur Rechnung im Buchhaltungs-Tool durchspielen"
       ],
       "externalLinks": [
         {
-          "label": "Lexoffice",
-          "url": "https://www.lexoffice.de"
+          "label": "Anbieter: Lexware Office",
+          "url": "/anbieter/lexoffice"
         },
         {
-          "label": "sevDesk",
-          "url": "https://sevdesk.de"
+          "label": "Anbieter: sevDesk",
+          "url": "/anbieter/sevdesk"
+        },
+        {
+          "label": "Tool: DATEV-Export",
+          "url": "/tools/datev-export"
         },
         {
           "label": "→ Buchhaltung-Setup Playbook",
           "url": "/playbook/buchhaltung-setup"
         }
       ],
-      "description": "Lexoffice oder sevDesk verbinden. Rechnungen + USt automatisch synchronisieren."
+      "description": "Billbee mit Buchhaltungs-Tool oder DATEV-Export verbinden, damit Rechnungen und Steuersätze automatisch übernommen werden."
     },
     "billbee-phase7-automatisierung": {
       "checklist": [
@@ -9299,141 +9770,181 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
     },
     "repricer-amazon": {
       "checklist": [
-        "Sellerlogic 50-150 €/Mon, regelbasiert, DACH-Standard",
-        "BQool 80-300 €/Mon, KI-basiert, Top-Tier für >500 SKUs",
-        "RepricerExpress ab 55 €/Mon, günstigster Einstieg",
-        "Min-/Max-Preis je SKU setzen (niemals unter 5 % Marge)",
-        "Buy-Box-Strategie wählen: aggressiv (Marktanteil) vs. profitabel (Marge)"
+        "Mindest- und Höchstpreis je Artikel aus deiner Kalkulation ableiten (alle Gebühren eingerechnet)",
+        "Strategie wählen: Buy Box (das Feld „In den Einkaufswagen“) gewinnen oder Marge halten",
+        "Anbieter vergleichen: SELLERLOGIC, BQool, RepricerExpress, Aura u. a.; Preismodell (nach Artikeln, nach Umsatz) mit deinem Sortiment rechnen",
+        "Testzeitraum mit einem Teil des Sortiments",
+        "Wöchentlich prüfen: Verkäufe nahe am Mindestpreis? Dann Einkauf oder Kalkulation überdenken"
       ],
       "externalLinks": [
         {
-          "label": "Sellerlogic (DACH-Standard)",
+          "label": "SELLERLOGIC",
           "url": "https://www.sellerlogic.com"
         },
         {
-          "label": "BQool (KI, global Top-Tier)",
+          "label": "BQool",
           "url": "https://www.bqool.com"
         },
         {
-          "label": "RepricerExpress (Einstieg)",
+          "label": "RepricerExpress",
           "url": "https://repricerexpress.com"
         }
       ],
-      "description": "Auf Amazon entscheidet die Buy-Box über 80 % der Verkäufe. Ohne Repricer verlierst du sie an Konkurrenten, die alle paar Minuten den Preis anpassen."
+      "description": "Bei Markenware teilen sich alle Anbieter eine Produktseite, verkauft wird meist über die Buy Box. Ein Repricer passt deinen Preis automatisch an, innerhalb der Grenzen, die du setzt. Ohne sauberen Mindestpreis verkaufst du schnell mit Verlust."
     },
     "versand-integration": {
       "checklist": [
-        "Sendcloud 25-100 €/Mon, Standard, alle Carrier auf einer Plattform",
-        "Shipcloud, DACH-Alternative, einfacheres Pricing",
-        "DHL-Portal direkt, kostenlos, aber nur ein Carrier",
-        "Versand-Label automatisch aus Billbee triggern (Webhook)",
-        "Retouren-Labels separat einrichten (Pflicht für 14-Tage-Widerruf)"
+        "Versand-Tool: Sendcloud (Free-Tarif, Lite ab 31 €/Mon plus 0,11 € je Label), shipcloud, Packlink PRO (ohne Grundgebühr) oder direkt das DHL-Geschäftskundenportal",
+        "Geschäftskundenvertrag mit Paketdiensten ab spürbarem Volumen verhandeln",
+        "Labels automatisch aus der Warenwirtschaft erzeugen",
+        "Sendungsnummern automatisch an Marktplätze zurückmelden",
+        "Retourenlabel bereitstellen oder Rücksendekosten in der Widerrufsbelehrung regeln"
       ],
       "externalLinks": [
         {
-          "label": "Sendcloud (Standard, 30+ Carrier)",
-          "url": "https://www.sendcloud.de"
+          "label": "Anbieter: Sendcloud",
+          "url": "/anbieter/sendcloud"
         },
         {
-          "label": "Shipcloud (Alternative)",
-          "url": "https://www.shipcloud.io"
+          "label": "Anbieter: shipcloud",
+          "url": "/anbieter/shipcloud"
         },
         {
-          "label": "DHL Geschäftskunden-Portal",
-          "url": "https://www.deutschepost.de/de/g/geschaeftskundenportal.html"
+          "label": "Anbieter: Packlink PRO",
+          "url": "/anbieter/packlink-pro"
+        },
+        {
+          "label": "Anbieter: DHL Geschäftskunden",
+          "url": "/anbieter/dhl-geschaeftskunden"
+        },
+        {
+          "label": "Tool: Versand-Vergleich DE",
+          "url": "/tools/vergleich-versand-de"
         }
       ],
-      "description": "Versand-Tool zentralisiert Carrier (DHL, Hermes, DPD, UPS) und automatisiert Label-Erstellung aus deiner Wawi."
+      "description": "Ein Versand-Tool bündelt mehrere Paketdienste, erzeugt Labels automatisch und meldet Sendungsnummern an die Marktplätze. Preise laut GründerX-Anbieterverzeichnis (Stand 12/2026)."
     },
     "prep-center-returns": {
       "checklist": [
-        "Self-Prep günstiger, aber Founder-Bottleneck, ab 500 Units/Mon outsourcen",
-        "Prep-Center 1-3 € pro Unit (FBA-Label, Bundling, Polybag, Amazon-Anlieferung)",
-        "ZenFulfillment + Prep-Center Germany, DACH-Top-Tier",
-        "Returns-Workflow definieren: Marketplace-Return → Inspection → Restocking / Refurbishment",
-        "Prep-Center übernehmen oft auch Retouren-Inspection (separat anfragen)"
+        "Selbst vorbereiten (FBA-Etiketten, Beutel, Sets) ist günstig, kostet aber Zeit; abgeben, wenn es dich vom Einkauf abhält",
+        "Prep-Center bzw. Fulfillment-Dienstleister nach Preisliste und Leistungen vergleichen: Wareneingang, Etikettieren, Verpacken, Anlieferung an Amazon, Retourenprüfung",
+        "Zenfulfillment veröffentlicht eine Preisliste bis 3.000 Sendungen im Monat (GründerX-Anbieterverzeichnis, Stand 12/2026)",
+        "Retouren-Ablauf: Marktplatz-Retoure → Prüfung → wieder einlagern, als B-Ware verkaufen oder Erstattung vom Marktplatz fordern",
+        "Beschädigte oder verlorene FBA-Ware: Erstattungen in Seller Central prüfen und nachfordern"
       ],
       "externalLinks": [
         {
-          "label": "ZenFulfillment (DACH-Top-Tier)",
-          "url": "https://www.zenfulfillment.com"
+          "label": "Anbieter: Zenfulfillment",
+          "url": "/anbieter/zenfulfillment"
         },
         {
-          "label": "Prep-Center Germany",
-          "url": "https://prep-center-germany.com"
+          "label": "Anbieter: Amazon FBA",
+          "url": "/anbieter/amazon-fba"
         },
         {
-          "label": "FBA-Prep-Service.com",
-          "url": "https://www.fba-prep-service.com"
+          "label": "Tool: 3PL-Vergleich",
+          "url": "/tools/vergleich-3pl"
+        },
+        {
+          "label": "Tool: Amazon-Erstattungen",
+          "url": "/tools/amazon-erstattungen"
         }
       ],
-      "description": "Prep-Center (3PL) übernimmt FBA-Vorbereitung, Wareneingang aus China, FBA-Label, Bundling, Anlieferung ans Amazon-Lager. Pflicht bei Import-Reseller-Modell oder Pan-EU-FBA."
+      "description": "Ein Prep-Center bereitet Ware für FBA vor (Etiketten, Verpackung, Sets) und liefert sie an Amazon. Ob sich das lohnt, hängt von Menge und deiner Zeit ab. Für Retouren brauchst du in jedem Fall einen festen Ablauf.",
+      "extendedNotes": [
+        "Stand 12/2026 nicht mehr erreichbar: prep-center-germany.com und fba-prep-service.com (Domain löst nicht auf). Anbieter vor Vertragsschluss immer über Impressum und Handelsregister prüfen."
+      ]
     },
     "source-diversifikation": {
       "checklist": [
-        "Großhandel DACH: Metro, Selgros, Globus C+C (für FMCG)",
-        "B2B-Großhandel: Faire (Lifestyle), Ankorstore (Premium), Boutsy (DACH)",
-        "Liquidation: Liquidation.com, BStock, Direct-Liquidation (Retoure-Paletten)",
-        "Importe China: Alibaba (1688 für Inland-Preise), Made-in-China.com",
-        "Importe Türkei: Trendyol-Wholesale, Direct-Sourcing in Istanbul",
-        "Brand-Distributoren: direkt bei Marken-Großhändlern (höhere Margen, Approval nötig)",
-        "Auctions: Aucto, GoIndustry-DoveBid für Industrie-Liquidation",
-        "Min 3 parallele Quellen aufbauen, Single-Source = Existenz-Risiko"
-      ],
-      "description": "Reseller-Skalierung hängt an Source-Pipeline. Single-Source-Risiko vermeiden. 3-5 parallele Sourcing-Kanäle = Resilienz."
-    },
-    "amazon-arbitrage-tooling": {
-      "checklist": [
-        "Keepa als Foundation: Preis-History + BSR-History + Verkäufer-History bei jedem ASIN. Pflicht für jeden Amazon-Reseller (Chrome-Extension free, Pro 19 €/Mon)",
-        "SellerAmp SAS: scannt ASIN → ROI / Marge / BSR-Trend / Eligibility-Check / Hazmat-Warnung in 1 Click. Sweet-Spot OA-Sourcing",
-        "BuyBotPro (BBP): erweiterte Decision-Faktoren (Returns-Risk, IP-Komplexität, Brand-Restrictions, Sales-Estimate). Höhere Genauigkeit als SAS bei höherem Preis",
-        "ProfitGo: DACH-Tool mit DE-Marketplace-Fokus, integriert Keepa + Buy-Box-Analyse + Marge-Rechner für DE-USt",
-        "Tactical Arbitrage für Bulk-Sourcing: scannt ganze Online-Shops (Walmart, Target, OBI, MyToys) gegen Amazon, findet Arbitrage-Möglichkeiten automatisch",
-        "Workflow OA: Source-Site → ASIN-Match via Keepa → SAS/BBP-Check → Kauf-Entscheidung in <30 sek pro Item",
-        "Sellerboard für Profit-Tracking (zeigt echte Marge inkl. Returns + FBA-Fees + PPC + Storage)",
-        "Eligibility-Check Pflicht vor Kauf: Brand-restricted? Hazmat? IP-Beschwerde-Historie? (BBP/SAS automatisieren das)"
+        "Großhandel mit Gewerbenachweis: Metro, Selgros (Cash & Carry)",
+        "B2B-Plattformen für Lifestyle und Geschenkartikel: Faire, Ankorstore",
+        "Markenhersteller und offizielle Distributoren direkt anfragen; Händlervertrag klären, ob Marktplatzverkauf erlaubt ist",
+        "Restposten und Retourenware: B-Stock und Restpostenhändler; Zustand und Gewährleistung beachten, Gebrauchtware nie als neu anbieten",
+        "Import aus Nicht-EU-Ländern (z. B. Alibaba): EORI-Nummer beim Zoll, Zoll und Einfuhrumsatzsteuer, Produktpflichten (CE, GPSR, Verantwortliche Person in der EU)",
+        "Markenware weiterverkaufen: zulässig, wenn die Ware vom Markeninhaber oder mit seiner Zustimmung im EWR in Verkehr gebracht wurde (§ 24 Abs. 1 MarkenG); Graumarkt-Importe aus Nicht-EU-Ländern sind davon nicht gedeckt",
+        "Zu jeder Bezugsquelle Rechnungen mit vollständigen Angaben aufbewahren",
+        "Mindestens drei Bezugsquellen aufbauen, damit ein ausfallender Lieferant nicht alles stoppt"
       ],
       "externalLinks": [
         {
-          "label": "Keepa (Preis/BSR-History, Pflicht)",
+          "label": "Zoll: EORI-Nummer",
+          "url": "https://www.zoll.de/DE/Fachthemen/Zoelle/EORI-Nummer/eori-nummer_node.html"
+        },
+        {
+          "label": "§ 24 MarkenG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/markeng/__24.html"
+        },
+        {
+          "label": "Faire",
+          "url": "https://www.faire.com"
+        },
+        {
+          "label": "Ankorstore",
+          "url": "https://www.ankorstore.com"
+        },
+        {
+          "label": "→ GPSR-Compliance Playbook",
+          "url": "/playbook/gpsr-compliance"
+        }
+      ],
+      "description": "Reseller hängen an ihren Bezugsquellen. Baue mehrere parallel auf und kauf nur mit sauberen Rechnungen. Markenware darfst du weiterverkaufen, wenn sie mit Zustimmung des Markeninhabers im EWR in Verkehr kam; bei Importen von außerhalb gilt das nicht."
+    },
+    "amazon-arbitrage-tooling": {
+      "checklist": [
+        "Keepa: Preis-, Rang- und Angebotsverlauf je Produkt; Browser-Erweiterung, Datenabo laut keepa.com 29 €/Mon (Stand 12/2026)",
+        "Kalkulations-Tool je Artikel: SellerAmp SAS, BuyBotPro oder ProfitGo (Browser-Erweiterung des Anbieters ProfitPath); zeigen Gebühren, Marge, Verkaufsrang, Hinweise auf Gefahrgut und Markenbeschränkungen",
+        "Online-Arbitrage im großen Stil: Tactical Arbitrage oder OAGenius gleichen Shops mit Amazon ab",
+        "Vor jedem Kauf: Darfst du die Marke bzw. Kategorie verkaufen? Freischaltung (Ungating) in Seller Central prüfen und ggf. beantragen; welche Nachweise verlangt werden, zeigt Seller Central",
+        "Gefahrgut und Batterien: Prüfung durch Amazon kann den FBA-Versand blockieren",
+        "Gewinn nach allen Kosten verfolgen (z. B. Sellerboard): FBA-Gebühren, Lagergebühren, Retouren, Werbung"
+      ],
+      "externalLinks": [
+        {
+          "label": "Keepa",
           "url": "https://keepa.com"
         },
         {
-          "label": "SellerAmp SAS (OA/RA-Decision-Tool)",
+          "label": "SellerAmp SAS",
           "url": "https://www.selleramp.com"
         },
         {
-          "label": "BuyBotPro (BBP), OA-Sourcing",
+          "label": "BuyBotPro",
           "url": "https://buybotpro.com"
         },
         {
-          "label": "ProfitGo (DACH-Arbitrage-Tool)",
-          "url": "https://profitgo.de"
+          "label": "ProfitGo (ProfitPath)",
+          "url": "https://profitpath.com/en/go"
         },
         {
           "label": "Tactical Arbitrage",
           "url": "https://tacticalarbitrage.com"
         },
         {
-          "label": "Sellerboard (Profit-Tracking)",
+          "label": "OAGenius",
+          "url": "https://oagenius.com"
+        },
+        {
+          "label": "Sellerboard",
           "url": "https://sellerboard.com"
         },
         {
-          "label": "OAGenius (Bulk-OA)",
-          "url": "https://oagenius.com"
+          "label": "Tool: Amazon-USt",
+          "url": "/tools/amazon-ust"
         }
       ],
-      "warning": "Ohne Keepa = Blindflug. Ohne Decision-Tool (SAS/BBP/ProfitGo) = 50-70 % schlechte Sourcing-Entscheidungen. Tool-Stack 60-90 €/Mon pflichtig für ernsthaftes Reseller-Business.",
-      "description": "Online-Arbitrage (OA) + Retail-Arbitrage (RA)-Reseller scannen ASINs aus Großhandel/Liquidation und müssen schnell entscheiden: profitabel? Risiko? Sales-Velocity? Pflicht-Stack: Keepa + ein Decision-Tool (SAS / BBP / ProfitGo)."
+      "warning": "Kauf nie ohne Kalkulation und Prüfung der Verkaufsberechtigung. Ohne Freischaltung für Marke oder Kategorie bleibt die Ware liegen; ohne Rechnung kannst du Markenbeschwerden nicht widerlegen.",
+      "description": "Bei Online- und Retail-Arbitrage kaufst du Ware in Shops oder Läden und verkaufst sie auf Amazon. Entscheidend ist eine schnelle, saubere Kalkulation je Artikel und die Prüfung, ob du die Marke überhaupt verkaufen darfst."
     },
     "cashflow-inventar": {
       "checklist": [
-        "Inventory-Turn: 4-12x/Jahr Ziel (höher = besser bei Reseller)",
-        "Days-Inventory-Outstanding (DIO): < 60 Tage gesund, > 120 Tage Warnsignal",
-        "ABC-Analyse: 80 % Cash in 20 % der SKUs (A-Items aggressiv stocken, C-Items abverkaufen)",
-        "Slow-Mover-Strategy: Auto-Reduktion nach 90 Tagen + Liquidation nach 180 Tagen",
-        "Trade-Credit: Lieferanten-Zahlungsziele 30-60 Tage verhandeln (Cash-Cycle-Hebel)",
-        "Working-Capital-Linie bei Hausbank ab 100k Inventar-Wert"
+        "Lagerumschlag: Wie oft im Jahr verkaufst du deinen Bestand? Je höher, desto weniger Kapital steckt fest",
+        "Lagerdauer je Artikel (Days Inventory Outstanding): Ware, die lange liegt, gezielt abverkaufen",
+        "ABC-Analyse: Artikel nach Umsatzanteil sortieren, A-Artikel nie ausverkaufen lassen, C-Artikel abbauen",
+        "Regel für Ladenhüter festlegen: Preis senken nach X Tagen, abverkaufen nach Y Tagen; Amazon-Langzeitlagergebühren beachten",
+        "Zahlungsziele bei Lieferanten verhandeln",
+        "Auszahlungsrhythmus der Marktplätze in der Liquiditätsplanung berücksichtigen",
+        "Finanzierung für Ware: Hausbank, Marktplatz-Finanzierung oder Umsatz-basierte Finanzierer vergleichen"
       ],
       "externalLinks": [
         {
@@ -9443,87 +9954,83 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ Buchhaltung-Setup Playbook",
           "url": "/playbook/buchhaltung-setup"
+        },
+        {
+          "label": "Tool: Runway-Rechner",
+          "url": "/tools/runway-rechner"
+        },
+        {
+          "label": "Anbieter: iwoca",
+          "url": "/anbieter/iwoca"
+        },
+        {
+          "label": "Anbieter: KfW-Gründerkredit",
+          "url": "/anbieter/kfw-gruenderkredit"
         }
       ],
-      "description": "Reseller leben vom Cash-Cycle. Inventory-Turn (4-12x/Jahr) + Days-Inventory-Outstanding (DIO) sind Pflicht-KPIs."
+      "description": "Reseller leben vom Kapitalumschlag: Geld geht in Ware, kommt mit Verzögerung über die Marktplätze zurück. Lagerumschlag und Lagerdauer je Artikel zeigen, wo Kapital festsitzt."
     },
     "customer-stack-multichannel": {
       "checklist": [
-        "**Multi-Marketplace-Helpdesk**: eDesk (Amazon + eBay + Kaufland + Shopify + Etsy, 60-300 €/Mon), Replyco (DACH-Fokus, 30-200 €/Mon), ChannelReply (US-fokussiert). Zentrale Inbox = Pflicht ab 30 Tickets/Tag",
-        "**Auto-Response-Templates**: 80 % der Reseller-Tickets sind 'Where is my Order?', 'Returns Process', 'Defekt'. Vorgefertigte Macro-Responses lösen 50-70 % der Tickets in < 1 Min",
-        "**SLA-Setup pro Marketplace**: Amazon < 24h (sonst Account-Health-Crash), eBay < 24h, Kaufland < 24h, eigener Shop < 48h",
-        "**Reviews-Automation Amazon**: FeedbackFive / FeedbackWhiz für 'Request a Review'-Button automatisiert. Pflicht für Buy-Box + BSR-Boost",
-        "**Reviews-Strategie Kaufland/eBay**: manuelle oder via eDesk automatisierte Bewertungsanfrage nach Lieferung",
-        "**AMZAlert für Amazon-Hijacking-Schutz**: monitort Listing-Hijacker (andere Verkäufer auf deinen ASINs) + Suspicious-Activity-Alerts",
-        "**Returns-Workflow-Tool**: Loop Returns (Premium, 90-500 €/Mon), AfterShip Returns (Mid-Market, 50-300 €/Mon), automatisiert Refund + Restocking + Customer-Communication",
-        "**Returns-Reduction-Strategie**: Insert-Cards mit Setup-Manual + 'Kontaktiere uns vor Bewertung'-Karte. Reduziert sowohl Returns als auch negative Reviews 30-50 %",
-        "**Suppliers-CRM (HubSpot Free)**: Lieferanten-Beziehungen tracken, Pricing-Historie, Order-Cycle, Quality-Issues, Verhandlungs-Notizen. Verhandlungs-Hebel bei nächster Order",
-        "**Account-Health-Monitoring**: tägliches Dashboard pro Marketplace (Amazon Performance + eBay Seller Standards + Kaufland Performance-Score). Bei < 95 % SOFORT Action",
-        "**Suspension-Recovery-Anwälte**: Riggio Legal (US-Top-Tier), Ecommerce Attorneys (DACH). Bei Account-Suspension 500-2k € Investment vs. 30-90 Tage Sales-Verlust"
+        "Zentrales Postfach für mehrere Marktplätze: eDesk (ab 45 $ je Platz und Monat bei Jahreszahlung), Replyco (ab 9 €/Mon) oder ChannelReply",
+        "Antwortvorlagen für die häufigsten Fragen: Wo ist mein Paket, Rücksendung, defekt",
+        "Antwortzeiten der Marktplätze einhalten; Amazon und Co. messen sie und zeigen sie in der Kontogesundheit",
+        "Bewertungen auf Amazon nur über die Funktion „Bewertung anfordern“ oder genehmigte Tools anfragen; Anreize für Bewertungen verbietet Amazon",
+        "Tools für automatische Bewertungsanfragen: FeedbackFive (eComEngine), FeedbackWhiz (heute Teil von Threecolts)",
+        "Retouren: eigener Ablauf mit Prüfung und Entscheidung (wieder einlagern, B-Ware, Erstattung fordern)",
+        "Lieferanten-Notizen in einem CRM (z. B. HubSpot Free): Preise, Lieferzeiten, Qualitätsprobleme",
+        "Kontogesundheit täglich prüfen (Amazon Kontozustand, eBay Verkäuferstandards, Kaufland-Kennzahlen) und Warnungen sofort bearbeiten"
       ],
       "externalLinks": [
         {
-          "label": "eDesk (Multi-Marketplace-Helpdesk)",
-          "url": "https://www.edesk.com"
+          "label": "Anbieter: eDesk",
+          "url": "/anbieter/edesk"
         },
         {
-          "label": "Replyco (Marketplace-Customer-Service)",
-          "url": "https://www.replyco.com"
+          "label": "Anbieter: Replyco",
+          "url": "/anbieter/replyco"
         },
         {
-          "label": "ChannelReply (Multi-Channel-Support)",
+          "label": "ChannelReply",
           "url": "https://www.channelreply.com"
         },
         {
-          "label": "FeedbackFive (Amazon-Reviews-Automation)",
-          "url": "https://www.feedbackfive.com"
+          "label": "FeedbackFive (eComEngine)",
+          "url": "https://www.ecomengine.com/feedbackfive"
         },
         {
-          "label": "FeedbackWhiz (Amazon-Reviews)",
-          "url": "https://www.feedbackwhiz.com"
+          "label": "Threecolts (FeedbackWhiz)",
+          "url": "https://www.threecolts.com"
         },
         {
-          "label": "AMZAlert (Hijacking-Schutz Amazon)",
-          "url": "https://amzalert.com"
+          "label": "Anbieter: Gorgias",
+          "url": "/anbieter/gorgias"
         },
         {
-          "label": "Loop Returns (Returns-Management)",
-          "url": "https://www.loopreturns.com"
-        },
-        {
-          "label": "AfterShip Returns",
-          "url": "https://www.aftership.com/returns"
-        },
-        {
-          "label": "Gorgias (E-Commerce-Helpdesk)",
-          "url": "https://www.gorgias.com"
-        },
-        {
-          "label": "HubSpot CRM Free (Supplier-Relationship)",
-          "url": "https://www.hubspot.com"
+          "label": "Anbieter: HubSpot CRM",
+          "url": "/anbieter/hubspot-crm"
         }
       ],
       "extendedNotes": [
-        "**Multi-Marketplace-Helpdesk-ROI**: zentrale Inbox spart 30-50 % CS-Zeit + verhindert verpasste SLAs auf einzelnen Marketplaces. Bei 100 Tickets/Tag × 5 Min/Ticket × 50 €/h = 41 €/Tag eingespart = 1.250 €/Mon.",
-        "**Reviews-Automation Amazon-ROI**: Standard-Customer-Review-Rate 1-2 %, mit FeedbackFive 5-10 %. Bei 1.000 Orders/Mon × +50 Reviews = direkte BSR-Verbesserung + Buy-Box-Boost.",
-        "**Loop Returns vs. Manual**: Self-Service-Returns-Portal reduziert Support-Tickets 40-60 % + erhöht Customer-Satisfaction trotz Return.",
-        "**Account-Suspension-Realität**: Reseller ohne Multi-Marketplace-Diversifikation = Existenz-Risiko bei Amazon-Suspension. Bei 80 %+ Revenue von 1 Marketplace = sofort Diversifikation starten."
+        "Kontosperre: Wer fast den ganzen Umsatz auf einem Marktplatz macht, steht bei einer Sperre ohne Einnahmen da. Ein zweiter Kanal und saubere Rechnungen sind die beste Vorsorge.",
+        "Bei Sperren und Markenbeschwerden: Rechnungen, Lieferantenkontakt und Kommunikation sauber ablegen. Bei größeren Fällen einen Anwalt mit Erfahrung im Marktplatzrecht hinzuziehen.",
+        "Preise laut GründerX-Anbieterverzeichnis (Stand 12/2026)."
       ],
-      "description": "Reseller skaliert mit Multi-Marketplace-Customer-Support-Tools (eDesk, Replyco), automatisierten Reviews-Anfragen, sauberem Returns-Workflow. Account-Health-Score pro Marketplace hängt direkt davon ab."
+      "description": "Mit mehreren Marktplätzen wird der Kundenservice schnell unübersichtlich. Ein zentrales Postfach, feste Antwortvorlagen, ein Retouren-Ablauf und tägliche Kontrolle der Kontogesundheit halten die Konten stabil."
     },
     "pitfalls": {
-      "warning": "Reseller-Margen sind dünn, ein Fehler kann ganze Jahres-Marge fressen.",
+      "warning": "Im Handel sind die Margen dünn; ein Fehler bei Steuer, Marke oder Bestand kann den Gewinn eines Jahres kosten.",
       "extendedNotes": [
-        "**Pitfall 1**: Kleinunternehmer-Status gewählt → 19 % Vorsteuer-Verlust = oft unprofitabel",
-        "**Pitfall 2**: Single-Marketplace-Risiko (nur Amazon) → Account-Suspend = Existenz weg",
-        "**Pitfall 3**: Über-Inventarisierung im Launch → Cash-Flow-Trap, Liquidations-Verluste 30-50 %",
-        "**Pitfall 4**: OSS vergessen / falsch → BZSt-Strafverfahren bei Aufdeckung",
-        "**Pitfall 5**: Verpackungs-Lizenz (LUCID) vergessen → Bußgeld + Marketplace-Block",
-        "**Pitfall 6**: Marken-Verletzung (Plagiate, falsche Marken-Listings) → Markenrechts-Klage + Account-Suspend",
-        "**Pitfall 7**: Konzentration auf 1-2 Lieferanten → Source-Disruption killt Pipeline",
-        "**Pitfall 8**: Buchhaltung-Vernachlässigung → Steuer-Nachforderung am Jahresende"
+        "Fehler 1: Kleinunternehmerregel gewählt und die 25.000-€-Umsatzgrenze unterschätzt; im laufenden Jahr endet sie sofort ab 100.000 €.",
+        "Fehler 2: Nur ein Marktplatz; eine Kontosperre stoppt den ganzen Umsatz.",
+        "Fehler 3: Zu viel Ware auf einmal gekauft; Kapital steckt fest, Abverkauf nur mit Verlust.",
+        "Fehler 4: EU-Verkäufe über 10.000 € ohne OSS oder Lager im Ausland ohne Registrierung dort; das Finanzamt fordert Steuer nach.",
+        "Fehler 5: Verpackungen nicht bei LUCID registriert; Marktplätze sperren Angebote.",
+        "Fehler 6: Markenware ohne Nachweis der Herkunft oder Graumarkt-Importe; Markenbeschwerden und Abmahnungen folgen.",
+        "Fehler 7: Ein einziger Lieferant; fällt er aus, fehlt die Ware.",
+        "Fehler 8: Buchhaltung erst zur Steuererklärung; Marktplatz-Abrechnungen nachträglich abzustimmen kostet Tage."
       ],
-      "description": "Häufigste Reseller-Crashes. Vermeidung erspart Cash-Crunches + Account-Bans."
+      "description": "Die häufigsten Fehler im Reseller-Geschäft und wie du sie vermeidest."
     }
   },
   "agency-services-setup": {
@@ -9818,150 +10325,288 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "creator-influencer-setup": {
     "fit-check": {
       "checklist": [
-        "Hobby-Schwelle: < 410 €/Jahr Einnahmen UND < 256 €/Jahr Gewinn = steuerbegünstigt",
-        "Über Hobby-Schwelle: Anmeldung Pflicht (Gewerbe oder Freiberuf)",
-        "Künstlerisch-publizistische Tätigkeit (§18 EStG): Journalismus, Schriftsteller, Künstler → Freiberuf möglich",
-        "Reine Werbe-Influence ohne künstlerische Komponente → Gewerbe (Abfärbetheorie!)",
-        "Mischtätigkeit (z.B. Fashion-Blog + Sponsoring): meist Gewerbe wegen Abfärbung"
+        "Frage 1: Willst du mit Content dauerhaft Geld verdienen (Kooperationen, Affiliate, Plattform-Auszahlungen, Produkte)? Dann bist du unternehmerisch tätig, unabhängig vom Betrag",
+        "Frage 2: Wirbst du für fremde Produkte gegen Geld, Provision oder Sachleistung? Dann ist es steuerlich in aller Regel ein Gewerbe",
+        "Frage 3: Gibt es rein künstlerische oder journalistische Arbeit ohne Werbung (Reportagen, Musik, Fotokunst)? Nur dafür ist Freiberuf denkbar",
+        "Mischtätigkeit als Einzelunternehmer: Gewerbe anmelden und die freiberufliche Tätigkeit in den Aufzeichnungen getrennt führen",
+        "Liebhaberei (Hobby) nur, wenn du auf Dauer gar keinen Gewinn anstrebst, etwa ein privater Kanal ohne jede Monetarisierung"
       ],
       "extendedNotes": [
-        "**Künstlersozialkasse (KSK)**: bei publizistischer/künstlerischer Tätigkeit (Schreiben, Foto, Video) = günstigere SV-Beiträge möglich (50 % Zuschuss).",
-        "**Abfärbetheorie-Falle**: 1 € Werbeeinnahme bei sonst freiberuflicher Tätigkeit → ALLES wird gewerblich. Lösung: separate GbR / 2 Tätigkeiten."
+        "Finanzamt Hessen (Leitfaden Influencer, Juni 2026): Wer regelmäßig als Influencer tätig ist und dafür Geld, Werbegeschenke oder andere Dienstleistungen erhält, erzielt nach Ansicht des Finanzamts Einkünfte aus Gewerbebetrieb, weil die Tätigkeit selbständig, wiederholt und mit Gewinnerzielungsabsicht ausgeübt wird.",
+        "Einkommensteuer fällt erst an, wenn dein gesamtes zu versteuerndes Einkommen (inklusive Lohn, Miete usw.) über dem Grundfreibetrag liegt. Das ändert nichts an der Pflicht, das Gewerbe anzumelden und den Fragebogen abzugeben.",
+        "Abfärbung: § 15 Abs. 3 Nr. 1 EStG macht die gesamte Tätigkeit einer Personengesellschaft gewerblich, wenn sie auch gewerblich tätig ist. Für Einzelunternehmer gilt das nicht; dort werden die Tätigkeiten getrennt beurteilt, wenn du sie getrennt aufzeichnest.",
+        "Künstlersozialkasse: Die KSK führt „Influencer (Werbefotos, Werbevideos, Werbetexte o. ä.)“ als künstlerisch-publizistische Tätigkeit (Informationsschrift Nr. 6, Stand 09.2026). Ob du versichert wirst, prüft die KSK; Voraussetzung ist ein Jahresarbeitseinkommen über 3.900 €, das in den ersten drei Jahren nicht gilt (§ 3 KSVG)."
+      ],
+      "externalLinks": [
+        {
+          "label": "Finanzamt Hessen: Leitfaden Besteuerung von Influencern (PDF)",
+          "url": "https://finanzamt.hessen.de/sites/finanzamt.hessen.de/files/2026-07/leitfaden_zur_besteuerung_von_influencerinnen_und_influencern.pdf"
+        },
+        {
+          "label": "Tool: Gewerbe-Check",
+          "url": "/tools/gewerbe-check"
+        },
+        {
+          "label": "Ratgeber: Einzelunternehmen gründen, Gewerbe oder Freiberufler",
+          "url": "/ratgeber/einzelunternehmen-gruenden-gewerbe-freiberufler"
+        },
+        {
+          "label": "KSK: Voraussetzungen",
+          "url": "https://www.kuenstlersozialkasse.de/kuenstler-und-publizisten/voraussetzungen"
+        }
       ]
     },
     "rechtsform-steuer": {
+      "checklist": [
+        "Gewerbe anmelden, sobald die erste bezahlte Kooperation, der erste Affiliate-Link oder die Monetarisierung startet (§ 14 GewO)",
+        "Fragebogen zur steuerlichen Erfassung für Einzelunternehmen innerhalb eines Monats über ELSTER abgeben (§ 138 AO)",
+        "Kleinunternehmer oder Regelbesteuerung entscheiden (nächste Schritte)",
+        "USt-IdNr mitbeantragen, wenn Plattformen aus dem EU-Ausland an dich zahlen",
+        "Einnahmen und Ausgaben ab dem ersten Euro aufzeichnen, Belege sammeln",
+        "Hast du schon länger Einnahmen ohne Anmeldung? Jetzt nachholen, Beginn wahrheitsgemäß angeben und mit einem Steuerberater klären, ob Erklärungen nachzureichen sind"
+      ],
+      "warning": "Abwarten ist kein sicherer Weg. Wer das Gewerbe nicht anmeldet, riskiert ein Bußgeld bis 1.000 € (§ 146 GewO). Steuern auf nicht erklärte Einnahmen werden mit Zinsen nachgefordert, in schweren Fällen drohen Strafverfahren (Finanzamt Hessen, Leitfaden Juni 2026).",
       "externalLinks": [
         {
-          "label": "→ Einzelunternehmen-Gründung Playbook (später)",
-          "url": "/playbook/einzelunternehmen-gruendung"
+          "label": "ELSTER: Fragebogen zur steuerlichen Erfassung für Einzelunternehmen",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fseeun"
         },
         {
-          "label": "→ ELSTER FsE Playbook (später)",
-          "url": "/playbook/elster-fse-fillout"
+          "label": "Tool: Fragebogen-Wizard",
+          "url": "/tools/fse-wizard"
+        },
+        {
+          "label": "Tool: Gewerbeanmeldung-Wizard",
+          "url": "/tools/gewerbeanmeldung-wizard"
+        },
+        {
+          "label": "Ratgeber: Influencer-Steuern 2026",
+          "url": "/ratgeber/influencer-steuern-2026"
         }
       ],
-      "warning": "Gewerbe zu früh anmelden = Quartals-USt-VA-Pflicht + ESt-Erklärung + IHK-Beiträge (50-300 €/Jahr) + Buchhaltungs-Aufwand, auch bei 0 € Umsatz. Erst anmelden wenn konstante Einnahmen >300 €/Mon stabil sind.",
       "extendedNotes": [
-        "**Phase 0, Test-Phase (0-12 Monate)**: Content posten + Reichweite aufbauen. KEINE Anmeldung. Keine Sponsoring-Verträge unterschreiben. Keine Affiliate-Links setzen die echte Provision generieren > 100 €/Jahr.",
-        "**Hobby-Schwelle §22 EStG**: bis 410 €/Jahr Einnahmen + 256 €/Jahr Gewinn = steuerbegünstigt + keine Anmeldung nötig (Nebeneinkünfte-Freigrenze).",
-        "**Erste reale Einnahmen (> 100 €/Mon konstant)**: jetzt Excel/Sheets-Tracking starten, alle Einnahmen + Ausgaben dokumentieren (Equipment, Software, Reise, Anteilig Internet/Strom). NICHT noch anmelden.",
-        "**Anmelde-Trigger**: 6+ Monate konstante Einnahmen > 300-500 €/Mon ODER 1. großer Sponsoring-Deal mit Vertrag ODER ersten YouTube-Auszahlung > 100 €. Dann ELSTER-FsE einreichen.",
-        "**Rechtsform-Wahl im FsE**: Einzelunternehmen Standard (kostet 0-50 € Gewerbeanmeldung). GmbH erst ab 100k € Gewinn/Jahr oder Haftungs-Risiko. NICHT voreilig GmbH gründen.",
-        "**Kleinunternehmer-Regel §19 UStG**: bis 25k €/Jahr ankreuzen, keine USt-VA-Pflicht. ABER: für Creator OFT besser Regelbesteuerung (Equipment-Vorsteuer-Abzug = Kamera/Software/Studio-Setup). Strategie individuell prüfen.",
-        "**Rückwirkende Anmeldung**: FA erlaubt rückwirkende Anmeldung bis 12 Monate. Falls du JETZT erst merkst dass schon seit Monaten Einnahmen flossen → Beleg-Sammlung + dann Anmeldung mit korrektem Tätigkeits-Beginn.",
-        "**Was NIE riskieren**: keine Werbe-Einnahmen ohne #Werbung-Kennzeichnung (Abmahn-Risiko 1-5k €). Sponsoring-Anfragen vor Anmeldung höflich ablehnen ODER ausschließlich PR-Sample-Basis (kein Geld)."
+        "Was eine frühe Anmeldung kostet: Gebühr beim Gewerbeamt (je nach Gemeinde). Als Kleinunternehmer gibst du keine Umsatzsteuer-Voranmeldungen ab. Der IHK-Beitrag entfällt für nicht eingetragene Gewerbetreibende bis 5.200 € Gewinn (§ 3 Abs. 3 IHKG). Gewerbesteuer fällt erst über 24.500 € Gewerbeertrag an (§ 11 GewStG).",
+        "Rechtsform: Für den Start reicht das Einzelunternehmen. Eine UG oder GmbH kostet Notar, Handelsregister und Bilanz; sie lohnt sich meist erst bei hohen Gewinnen oder Haftungsrisiken, etwa mit eigenem Produkt. Das ist eine Rechenfrage für den Steuerberater.",
+        "Ist-Versteuerung beantragen: Umsatzsteuer erst, wenn das Geld da ist (§ 20 UStG, bis 800.000 € Vorjahresumsatz)."
       ]
     },
     "werbekennzeichnung": {
       "checklist": [
-        "Standard-Workflow: jede Kooperation = #Werbung TOP der Caption (vor 'Mehr anzeigen')",
-        "Plattform-Tools nutzen (Bezahlte Partnerschaft / Branded Content Toggle)",
-        "PR-Samples ohne Verpflichtung: trotzdem #Werbung kennzeichnen (Vorsorge)",
-        "Affiliate-Links: #Werbung + Hinweis 'Affiliate-Link' (Provision)",
-        "Eigene Produkte: #Werbung nicht nötig wenn klar erkennbar (eigener Shop verlinkt)",
-        "Wettbewerbszentrale-Watch: kontrolliert aktiv DACH-Influencer"
+        "Jede Kooperation, jeder Affiliate-Link, jedes Gratisprodukt und jede Einladung: „Werbung“ oder „Anzeige“ am Anfang der Beschreibung bzw. gut lesbar im Bild",
+        "Zusätzlich die Plattform-Funktion nutzen: Instagram „Bezahlte Partnerschaft“, TikTok-Schalter für Werbeinhalte, YouTube-Hinweis auf bezahlte Werbung",
+        "Stories und Videos: Kennzeichnung im Bild selbst, nicht nur in der Beschreibung",
+        "Eigene Produkte: für Zuschauer erkennbar machen, dass es dein Produkt ist",
+        "Selbst gekaufte Produkte ohne Absprache: keine Kennzeichnung nötig, Kaufbeleg aufheben",
+        "Rabattcodes: Bedingungen klar nennen (§ 6 Abs. 1 Nr. 3 DDG)"
       ],
-      "warning": "Werbekennzeichnung-Verstoß = Abmahnung durch Wettbewerbszentrale (1-5k €) ODER Mit-Konkurrenten (5-20k €). Häufiger Fall.",
+      "warning": "Fehlt die Kennzeichnung, ist das eine unlautere geschäftliche Handlung (§ 5a Abs. 4 UWG). Mitbewerber und Verbände können abmahnen; die Kosten der Abmahnung und eine Vertragsstrafe bei Wiederholung können dich treffen.",
+      "externalLinks": [
+        {
+          "label": "§ 5a UWG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/uwg_2004/__5a.html"
+        },
+        {
+          "label": "§ 6 DDG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/ddg/__6.html"
+        }
+      ],
       "extendedNotes": [
-        "**Pflicht-Hashtags** (Top der Caption, NICHT versteckt): #Werbung, #Anzeige, #Ad, oder Plattform-Tools (Instagram 'Bezahlte Partnerschaft')",
-        "**Auch bei**: Affiliate-Links, Gratis-Produkte (PR-Sample), Reise-Einladungen, Event-Tickets, Code-Discounts",
-        "**Ausnahme**: rein redaktionelle Erwähnung ohne Gegenleistung (selten, meist liegt Gegenleistung vor)",
-        "**Plattform-Spezifika**: Instagram 'Bezahlte Partnerschaft' Tag NICHT Ersatz für #Werbung in Caption, beides nötig",
-        "**TikTok**: 'Branded Content' Toggle aktivieren + #Werbung in Caption",
-        "**YouTube**: 'Bezahlte Werbung' im Video-Manager + Werbung-Hinweis in ersten 5 Sekunden"
+        "§ 5a Abs. 4 UWG: Ein kommerzieller Zweck liegt bei einer Handlung zugunsten eines fremden Unternehmens nicht vor, wenn du keine Gegenleistung erhältst oder dir versprechen lässt. Der Erhalt einer Gegenleistung wird vermutet; im Streit musst du glaubhaft machen, dass du nichts bekommen hast.",
+        "Gegenleistung ist auch: Gratisprodukt, Reise, Hotelnacht, Event-Ticket, Provision über einen Code.",
+        "Englische Hinweise wie „Ad“ verstehen nicht alle Zuschauer. „Werbung“ oder „Anzeige“ ist eindeutig."
       ]
     },
     "kleinunternehmer-equipment": {
+      "description": "Als Kleinunternehmer stellst du keine Umsatzsteuer in Rechnung, bekommst aber auch keine Vorsteuer aus Einkäufen zurück. Bei teurer Technik und vor allem bei Kunden, die selbst Unternehmen sind, kann die Regelbesteuerung günstiger sein. Rechne beides durch, bevor du dich festlegst.",
+      "checklist": [
+        "Liste der geplanten Anschaffungen der nächsten zwei Jahre mit Bruttopreisen",
+        "Anteil deiner Umsätze mit Unternehmen (Marken, Agenturen) schätzen: Sie ziehen deine Umsatzsteuer als Vorsteuer ab",
+        "Werbung bei Meta, TikTok oder Google geplant? Dann schuldest du als Kleinunternehmer die Umsatzsteuer darauf trotzdem (Reverse Charge, § 13b Abs. 5 UStG), ohne Vorsteuerabzug",
+        "Entscheidung im Fragebogen eintragen",
+        "Bindung beachten: Der Verzicht auf die Kleinunternehmerregel bindet dich mindestens 5 Kalenderjahre (§ 19 Abs. 3 UStG)"
+      ],
       "externalLinks": [
         {
           "label": "→ Kleinunternehmer Playbook",
           "url": "/playbook/kleinunternehmer"
+        },
+        {
+          "label": "Tool: Kleinunternehmer-Wächter",
+          "url": "/tools/kleinunternehmer-waechter"
+        },
+        {
+          "label": "§ 19 UStG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html"
         }
       ],
       "extendedNotes": [
-        "**Beispiel**: Sony A7IV Kamera 2.500 € brutto. Mit Regelbesteuerung: 2.100 € netto-Kosten (+ Vorsteuer-Erstattung). Mit KU: 2.500 € Kosten. Differenz 400 € = 4-5 Monate KU-Vorteil weg.",
-        "**Wann KU dennoch sinnvoll**: pure B2C-Creator ohne Equipment-Investments (z.B. iPhone-Only-Content) UND geringe Einnahmen < 25k.",
-        "**Strategie**: erste 1-2 Jahre Regelbesteuerung (Equipment-Vorsteuer + Reisen + Software). Wechsel zu KU später NICHT möglich (5-Jahre-Bindung an Regelbesteuerung)."
-      ],
-      "description": "Kleinunternehmer = kein Vorsteuer-Abzug. Bei 5-15k € Equipment-Setup = 950-2.850 € verlorene Vorsteuer. Regelbesteuerung oft sinnvoller."
+        "Beispiel: Kamera für 2.500 € brutto. Mit Regelbesteuerung holst du 399,16 € Vorsteuer zurück, die Kamera kostet dich 2.100,84 €. Als Kleinunternehmer kostet sie 2.500 €.",
+        "Die Gegenrechnung: Zahlt dir eine Marke 1.000 € netto, stellst du bei Regelbesteuerung 1.190 € in Rechnung und führst 190 € ans Finanzamt ab. Die Marke holt sich die 190 € als Vorsteuer zurück, für sie ändert sich nichts.",
+        "Kleinunternehmer lohnt sich eher bei Einnahmen von Privatleuten (z. B. eigene digitale Produkte an Verbraucher) und wenig Anschaffungen.",
+        "Auszahlungen von Plattformen aus dem EU-Ausland sind umsatzsteuerlich anders zu behandeln als Rechnungen an deutsche Marken (Leistungsort beim Empfänger, § 3a Abs. 2 UStG). Das mit dem Steuerberater durchgehen."
+      ]
     },
     "sponsoring-vertraege": {
       "checklist": [
-        "Leistungsumfang klar (3 Posts + 2 Stories + 1 Reel, Kampagnen-Zeitraum, Hashtags)",
-        "Vergütung + Zahlungsziel (Net-14 statt Net-30/60 verhandeln)",
-        "Usage-Rights klar begrenzen (z.B. 6 Monate organisch, dann End-of-Use)",
-        "Buy-Out für Paid-Ads-Nutzung separat (Brand zahlt extra wenn Content in Ads verwendet)",
-        "Exklusivitäts-Klausel: keine Konkurrenz-Sponsorings für X Monate (gegen Aufpreis)",
-        "Approval-Prozess: max 2 Revision-Runden, dann Aufpreis pro Zusatz-Revision",
-        "Posting-Termine fix definiert (Brand kann nicht beliebig verschieben)",
-        "Cancellation-Klausel: Anzahlung-50% non-refundable bei Kündigung",
-        "IP-Bilder/Videos: bleiben beim Creator (Brand bekommt Lizenz, nicht Eigentum)"
+        "Leistung: Anzahl und Art der Beiträge (z. B. 1 Reel, 3 Stories), Plattformen, Zeitraum, Pflichtinhalte",
+        "Freigabe: höchstens zwei Korrekturschleifen, Frist für Feedback, weitere Änderungen gegen Aufpreis",
+        "Vergütung netto zzgl. USt bzw. Hinweis auf § 19 UStG, Zahlungsziel (z. B. 14 Tage), Anzahlung bei großen Projekten",
+        "Nutzungsrechte: Kanäle der Marke, Website, Werbeanzeigen, Print; Zeitraum und Länder festlegen",
+        "Anzeigen-Nutzung (Whitelisting, Spark Ads, Partnership Ads) getrennt und mit eigenem Preis",
+        "Exklusivität: welche Konkurrenten, wie lange, gegen welchen Aufpreis",
+        "Feste Veröffentlichungstermine, Verschiebung nur nach Absprache",
+        "Kündigung: was bei Abbruch durch die Marke gezahlt wird",
+        "Rechte am Rohmaterial: bleiben bei dir, die Marke erhält eine Lizenz",
+        "Sachleistungen: schriftlich festhalten, ob du das Produkt behältst und ob die Marke die Steuer pauschal nach § 37b EStG übernimmt"
       ],
-      "warning": "Häufiger Fehler: Brand verwendet Content nach Kampagnen-Ende WEITER. Ohne explizite Usage-Right-Begrenzung = unbegrenzte Nutzung möglich.",
-      "description": "Brand-Deals = Vertragspflicht. Templates für IP-Klauseln, Buy-Out, Exklusivität, Usage-Rights, Dispute-Resolution."
+      "warning": "Ohne klare Regel zu Nutzungsrechten streitest du nach Kampagnenende darüber, ob die Marke dein Video weiter in Anzeigen nutzen darf. Zeitraum und Nutzungsarten immer schriftlich festlegen.",
+      "description": "Ein Kooperationsvertrag regelt Leistung, Freigabe, Vergütung, Nutzungsrechte und Exklusivität. Für kleine Deals reicht eine eigene Vorlage nach dieser Liste; Rahmenverträge und lange Anzeigen-Nutzungen lässt du anwaltlich prüfen.",
+      "externalLinks": [
+        {
+          "label": "Ratgeber: UGC-Creator, Gewerbe und Rechnung",
+          "url": "/ratgeber/ugc-creator-gewerbe-rechnung"
+        },
+        {
+          "label": "Anbieter: IT-Recht Kanzlei",
+          "url": "/anbieter/it-recht-kanzlei"
+        },
+        {
+          "label": "Anbieter: eRecht24",
+          "url": "/anbieter/erecht24"
+        },
+        {
+          "label": "Tool: Rechnungs-Generator",
+          "url": "/tools/rechnungs-generator"
+        }
+      ],
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Vorlagen-Dienste und Anwälte für Medienrecht bieten Kooperationsverträge an. Frag vor der Beauftragung nach einem Pauschalpreis und ob Nachverhandlungen enthalten sind.",
+        "Gutschriften von Agenturen sind erlaubt, die Umsätze gehören trotzdem in deine Steuererklärungen (Finanzamt Hessen, Leitfaden Juni 2026)."
+      ]
     },
     "plattform-stack": {
       "checklist": [
-        "Primary-Plattform (Volumen-Treiber): TikTok für Gen-Z/Mass, Instagram für DACH-Mid-Age, YouTube für Long-Form",
-        "Secondary-Plattform (Diversification): mind. 1 weitere für Account-Ban-Schutz",
-        "Email-Liste (Owned-Audience!): Beehiiv / ConvertKit / Substack, Plattform-unabhängig",
-        "Cross-Posting: Repurpose.io, Metricool, Buffer für Multi-Plattform-Distribution",
-        "Analytics: native Plattform-Analytics + Metricool für Cross-Plattform-Übersicht",
-        "Owned-Channel ab Tag 1 (Newsletter, Discord, Telegram), Plattform-Risiko-Hedge"
+        "Hauptplattform wählen, auf der deine Zielgruppe schon ist und dein Format passt (kurze Videos, lange Videos, Text, Bilder)",
+        "Zweite Plattform für dieselben Inhalte in angepasster Form, damit eine Kontosperre nicht alles stoppt",
+        "Eigene E-Mail-Liste ab Tag 1 (Beehiiv, Kit, Substack, Brevo); die Adressen gehören dir",
+        "Planung und Mehrfach-Veröffentlichung: Metricool, Buffer, Later oder die Planer der Plattformen",
+        "Statistiken monatlich exportieren und sichern (für Mediakit und Steuer)",
+        "Zwei-Faktor-Anmeldung auf allen Konten, Zugangsdaten im Passwortmanager"
       ],
-      "description": "Multi-Plattform-Strategie spreitet Risiko (Algorithmus-Changes, Account-Bans). Sweet-Spot 2-3 Plattformen vertikal + 1-2 horizontal."
+      "description": "Eine Hauptplattform, eine zweite für die Absicherung und eine eigene E-Mail-Liste. Mehr Plattformen brauchen mehr Zeit; erweitere erst, wenn die Hauptplattform läuft.",
+      "externalLinks": [
+        {
+          "label": "Anbieter: Beehiiv",
+          "url": "/anbieter/beehiiv"
+        },
+        {
+          "label": "Anbieter: Kit (ConvertKit)",
+          "url": "/anbieter/convertkit"
+        },
+        {
+          "label": "Anbieter: Substack",
+          "url": "/anbieter/substack"
+        },
+        {
+          "label": "Anbieter: Brevo",
+          "url": "/anbieter/brevo"
+        },
+        {
+          "label": "Metricool",
+          "url": "https://metricool.com"
+        },
+        {
+          "label": "Buffer",
+          "url": "https://buffer.com"
+        },
+        {
+          "label": "Anbieter: 1Password Business",
+          "url": "/anbieter/1password-business"
+        }
+      ]
     },
     "affiliate-setup": {
       "checklist": [
-        "Awin: DACH-Network mit 1.000+ Brands (Conversion 1-15 %, Commission 3-30 %)",
-        "Amazon PartnerNet: niedrigste Commission (1-10 %) aber höchste Conversion",
-        "Direct-Affiliate mit Brands: oft 15-50 % Commission (höher als Networks)",
-        "Tracking: UTM-Parameter + Landingpages mit Affiliate-Disclaimer",
-        "Werbekennzeichnung: 'Affiliate-Link' + #Werbung Pflicht",
-        "Geo-Compliance: deutsche Brands für DACH-Audience (Steuer-Tracking + Trust)"
+        "Amazon PartnerNet: Bewerbung wird erst nach mindestens drei qualifizierten Verkäufen in den ersten 180 Tagen geprüft; Vergütung Deutschland je Kategorie 0 bis 6 % (Mode 6 %, Bücher 5 %, Beauty 4 %, Mobile Elektronik 2,5 %, Videospiele 1 %, übrige 3 %, Stand 12/2026)",
+        "Awin: viele deutsche Händler, Sign-up-Deposit 5 € (wird mit der ersten Provision zurückgezahlt)",
+        "Weitere Netzwerke: ADCELL, Tradedoubler, impact.com, TradeTracker",
+        "Direktprogramme von Marken anfragen, die du ohnehin empfiehlst",
+        "Links mit Kennung je Plattform anlegen (Tracking-ID, Sub-ID), damit du siehst, wo verkauft wird",
+        "Jeder Beitrag mit Affiliate-Link wird als Werbung gekennzeichnet"
       ],
       "externalLinks": [
         {
-          "label": "Awin (DACH-Network)",
-          "url": "https://www.awin.com"
+          "label": "Anbieter: Awin",
+          "url": "/anbieter/awin"
         },
         {
-          "label": "Tradedoubler",
-          "url": "https://www.tradedoubler.com"
+          "label": "Anbieter: ADCELL",
+          "url": "/anbieter/adcell"
         },
         {
-          "label": "Amazon PartnerNet",
-          "url": "https://partnernet.amazon.de"
+          "label": "Anbieter: Tradedoubler",
+          "url": "/anbieter/tradedoubler"
         },
         {
-          "label": "ShareASale (US)",
-          "url": "https://www.shareasale.com"
+          "label": "Anbieter: impact.com",
+          "url": "/anbieter/impact"
         },
         {
-          "label": "Impact (Premium)",
-          "url": "https://impact.com"
+          "label": "Amazon PartnerNet: Vergütungssätze",
+          "url": "https://partnernet.amazon.de/help/node/topic/GRXPHT8U84RAYDXZ"
+        },
+        {
+          "label": "Awin: Publisher werden",
+          "url": "https://www.awin.com/de/affiliate-marketing/publisher-werden"
         }
       ],
-      "description": "Affiliate = recurring Revenue ohne Brand-Vertrag. Top-Networks für DACH: Awin, Tradedoubler, Amazon-PartnerNet. Direct-Affiliate mit Brands oft höhere Commissions."
+      "description": "Affiliate-Provisionen fließen, solange Leute über deine Links kaufen. Für deutsche Händler sind Amazon PartnerNet und Netzwerke wie Awin, ADCELL oder Tradedoubler der übliche Start. Direktprogramme von Marken zahlen manchmal mehr, wenn du Verkäufe nachweisen kannst.",
+      "extendedNotes": [
+        "shareasale.com leitet inzwischen auf Awin weiter (Stand 12/2026); US-Programme von dort findest du über Awin.",
+        "Provisionen sind Betriebseinnahmen (Finanzamt Hessen, Leitfaden Juni 2026). Abrechnungen monatlich herunterladen."
+      ]
     },
     "steuer-pitfalls-creator": {
-      "warning": "FA betrachtet Geschenke + PR-Samples als geldwerte Leistung = steuerpflichtig. Häufige Nachzahlung bei Betriebsprüfungen.",
+      "warning": "Gratis-Produkte, die du nach der Werbung behalten darfst, und kostenlose Hotelnächte oder Reisen sind Betriebseinnahmen (Finanzamt Hessen, Leitfaden Juni 2026). Eine Wertgrenze, unter der das nicht gilt, nennt der Leitfaden nicht.",
       "extendedNotes": [
-        "**Geschenke / PR-Samples > 60 € Wert**: müssen als Einnahme verbucht werden (geldwerter Vorteil)",
-        "**PR-Reisen + Events**: kompletter Wert (Flug + Hotel + Verpflegung) = Einnahme bei Brand-Event-Einladung",
-        "**Equipment-Geschenke**: > 800 € → AfA-Pflicht (Abschreibung über Nutzungsdauer)",
-        "**Affiliate-Provisionen aus dem Ausland**: USt-Reverse-Charge (B2B EU) oder USt-Pflicht (DE)",
-        "**Plattform-Auszahlungen aus Ausland**: TikTok/YouTube USA-Quellensteuer (5-30 % je nach DBA-Status), DBA-Antrag stellen",
-        "**Non-Cash-Provisionen** (Free-Products als Affiliate-Reward): zum Marktwert als Einnahme buchen"
+        "PR-Samples: Ansatz mit dem üblichen Endpreis am Abgabeort, gemindert um übliche Preisnachlässe. Der Wertverlust während der betrieblichen Nutzung ist dann Betriebsausgabe; nutzt du das Produkt später privat, wird der Restwert als Entnahme erfasst (Finanzamt Hessen).",
+        "Übernimmt die Marke die Steuer pauschal nach § 37b EStG (30 % ihrer Aufwendungen), bleibt die Zuwendung bei dir außer Ansatz (§ 37b Abs. 3 Satz 1 EStG). Die Marke muss dich darüber informieren (§ 37b Abs. 3 Satz 3 EStG). Diese Mitteilung aufbewahren.",
+        "Musst du das Produkt zurückschicken, ist es keine Einnahme. Umsatzsteuerlich lösen Sachzuwendungen grundsätzlich ebenfalls Umsatzsteuer aus; bei Rücksendung oder sehr geringem Wert kann es Abweichungen geben (Finanzamt Hessen).",
+        "Gratis-Dienstleistungen gegen Werbung (Hotel, Reise, Event) zählen mit ihrem regulären Wert als Einnahme.",
+        "Technik über 800 € netto schreibst du über die Nutzungsdauer ab, statt sie sofort abzusetzen (Finanzamt Hessen nennt die Grenze als Beispiel).",
+        "YouTube: Ohne US-Steuerangaben in AdSense kann Google bis zu 24 % deiner weltweiten YouTube-Einnahmen einbehalten; mit Angaben betrifft ein Abzug nur Einnahmen von US-Zuschauern.",
+        "Liste führen: Datum, Marke, Produkt, Wert, behalten oder zurück, Pauschalsteuer ja/nein. Das spart Diskussionen bei einer Prüfung."
       ],
-      "description": "Creator-spezifische Steuer-Fallen: Geschenke = Einnahmen, PR-Reisen = Einnahmen, Equipment-Geschenke = AfA-Pflicht."
+      "description": "Die häufigsten Creator-Steuerfehler: Gratis-Produkte und Reisen nicht als Einnahme erfasst, Pauschalsteuer der Marke nicht dokumentiert, US-Steuerangaben bei YouTube vergessen.",
+      "externalLinks": [
+        {
+          "label": "Finanzamt Hessen: Leitfaden Besteuerung von Influencern (PDF)",
+          "url": "https://finanzamt.hessen.de/sites/finanzamt.hessen.de/files/2026-07/leitfaden_zur_besteuerung_von_influencerinnen_und_influencern.pdf"
+        },
+        {
+          "label": "Ratgeber: PR-Pakete versteuern",
+          "url": "/ratgeber/pr-pakete-versteuern"
+        },
+        {
+          "label": "Gratis: PR-Paket-Rechner",
+          "url": "/pr-paket-rechner"
+        },
+        {
+          "label": "§ 37b EStG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/estg/__37b.html"
+        },
+        {
+          "label": "YouTube-Hilfe: US-Steuerangaben",
+          "url": "https://support.google.com/youtube/answer/10391362?hl=de"
+        }
+      ]
     },
     "skalierung-creator": {
       "checklist": [
-        "Eigene Brand launchen (Top-Skalierung): Hautpflege, Apparel, Supplements je Audience",
-        "Online-Kurse / Membership (Knowledge-Business): höhere Margen als Sponsoring",
-        "Paid-Media-Buying mit eigenem UGC-Content: Skaliert über organisches Reach hinaus",
-        "Media-Company-Aufbau: mehrere Kanäle + Mitarbeiter-Creator (Vorbild: Joe Rogan, MrBeast)"
+        "Eigenes Produkt (Marke, Merch, Kosmetik): eigene Pflichten wie LUCID, GPSR, Marke; siehe Brand-Owner-Guide",
+        "Digitale Produkte, Kurse, Mitgliedschaften: bei Kursen mit Lernerfolgskontrolle das Fernunterrichtsschutzgesetz prüfen (Coach-Guide)",
+        "Bezahlte Werbung mit eigenem Material: erst, wenn ein Angebot organisch verkauft",
+        "Mitarbeiter oder Cutter: bei freien Mitarbeitern Scheinselbständigkeit prüfen"
       ],
       "externalLinks": [
         {
@@ -9975,148 +10620,127 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ Performance-Marketing-Stack",
           "url": "/playbook/performance-marketing-stack"
+        },
+        {
+          "label": "Tool: Scheinselbständigkeit prüfen",
+          "url": "/tools/scheinselbststaendigkeit"
         }
       ],
-      "description": "Creator-Skalierung jenseits Sponsorings: eigenes Produkt (Brand, Course, Membership) + Paid-Media-Buying mit eigenem Content."
+      "description": "Über Kooperationen hinaus wachsen Creator meist mit eigenen Produkten (Marke, Kurs, Mitgliedschaft) oder mit bezahlter Werbung für eigene Angebote. Jeder Weg bringt eigene Pflichten mit, die in den verlinkten Guides stehen."
     },
     "creator-business-stack": {
       "checklist": [
-        "**Brand-CRM für Sponsoring-Pipeline**: Notion (kostenlos, anpassbar), Airtable (DB-fähig), HubSpot CRM Free (klassisch), Influence.co (Creator-spezialisiert). Tracking: Brand-Name, Contact, Deal-Stage, Pricing, Past-Collabs, Next-Touchpoint",
-        "**Pipeline-Stages Creator**: Inbound-Inquiry → Discovery-Call → Pricing-Proposal → Contract-Signed → Content-in-Production → Posted → Invoice-Sent → Paid",
-        "**Content-Production-Stack**: CapCut Pro (Mobile-Editing Standard, 8 €/Mon), Adobe Premiere Pro (Profi, 24 €/Mon), DaVinci Resolve (Free, sehr mächtig), Descript (AI-Editing + Transcription für Podcasts/Videos)",
-        "**AI-Content-Tools**: Eleven Labs (Voice-Cloning), RunwayML (Video-AI), Midjourney (Image-AI), Suno (Music-AI). Sweet-Spot für Variations + Background-Music",
-        "**Stock-Music + Stock-Footage**: Epidemic Sound (15 $/Mon, beste Quality), Artlist (199 $/Jahr), Storyblocks (15-30 $/Mon). Pflicht für Copyright-safe Content",
-        "**Email-Liste als Owned-Audience (Pflicht!)**: Beehiiv (Newsletter + Built-in Monetization via Ads + Paid-Subs), Substack (Paid-Subs-fokussiert), ConvertKit/Kit (Creator-Email-Standard), Brevo (DACH-günstig)",
-        "**Newsletter-Monetization-Modelle**: Beehiiv Ad-Network (Auto-Ads in Newsletter, 5-15 $/CPM), Paid-Subscriptions (Substack/Beehiiv), Sponsorships in Newsletter (direkt verkauft 100-2.000 € pro Issue)",
-        "**Analytics-Stack**: Metricool (Multi-Plattform Standard, 18-89 €/Mon), Iconosquare (Insta + TikTok-Fokus), Later (Insta-Schwerpunkt), Buffer (Cross-Posting + Analytics)",
-        "**Cross-Posting-Workflow**: Repurpose.io (TikTok-zu-Insta-Reels-zu-YouTube-Shorts), Metricool (Schedule + Auto-Post), Buffer. Spart 5-10 Stunden/Woche",
-        "**Community-Platform-Wahl**: Discord (Free, Tech-/Gaming-Audience), Telegram (Free, Krypto-/News-Audience), Geneva (Modern Mobile-First), Circle (Premium 49-419 $/Mon), Skool (Community + Course Combo, 99 $/Mon), Mighty Networks (Course + Community + App, 41-119 $/Mon)",
-        "**Community-ROI-Hebel**: Owned-Community ist Plattform-Ban-Schutz + direkter Channel zu Top-Followers. 1.000 Discord-Member > 100k Insta-Follower (in Engagement + Monetization)",
-        "**Brand-Partnership-Discovery**: Aspire (Brand → Creator Marketplace), Modash (Creator-Search), Tribe (UGC + Whitelist). Pflicht ab 10k+ Followern für Inbound-Brand-Deals",
-        "**Tax-Documentation-Tracking**: separate Notion-Page oder Spreadsheet für PR-Samples + Brand-Geschenke + Reise-Einladungen (steuerpflichtig, siehe Steuer-Pitfalls-Step)",
-        "**Multi-Format-Content-Pipeline**: 1 Long-Form-Content (Podcast/YouTube) → 5-10 Short-Form-Variations (TikTok/Reels/Shorts) → 3-5 Carousel-Posts (Insta/LinkedIn) → 1 Newsletter-Issue. Pflicht-Workflow für Skalierung"
+        "Kooperations-Übersicht: Notion, Airtable oder HubSpot CRM (Free) mit Spalten Marke, Kontakt, Status, Preis, Termin, Rechnung, bezahlt",
+        "Ablauf je Kooperation: Anfrage → Angebot → Vertrag → Produktion → Freigabe → Veröffentlichung → Reporting → Rechnung → Zahlungseingang",
+        "Schnitt: CapCut (Free und Pro), DaVinci Resolve (Free), Adobe Premiere Pro, Descript (Schnitt über Transkript)",
+        "Musik und Footage nur mit Lizenz für kommerzielle Nutzung (z. B. Epidemic Sound, Artlist); bei Werbeinhalten prüfen, ob Musik aus der Plattform-Bibliothek für kommerzielle Nutzung freigegeben ist",
+        "E-Mail-Liste: Beehiiv, Kit, Substack oder Brevo",
+        "Planung und Statistik: Metricool, Buffer, Later",
+        "Community: Discord, Telegram, Circle, Skool oder Mighty Networks; für bezahlte Mitgliedschaften Zahlungsabwicklung und Umsatzsteuer klären",
+        "Steuer-Liste für PR-Samples, Reisen und Einladungen (siehe Steuer-Schritt)"
       ],
       "externalLinks": [
         {
-          "label": "Notion (Free Creator-CRM)",
-          "url": "https://www.notion.so"
+          "label": "Anbieter: Notion",
+          "url": "/anbieter/notion"
         },
         {
-          "label": "Airtable (CRM-Templates)",
-          "url": "https://airtable.com"
+          "label": "Anbieter: Airtable",
+          "url": "/anbieter/airtable"
         },
         {
-          "label": "HubSpot CRM Free (Brand-Pipeline)",
-          "url": "https://www.hubspot.com"
+          "label": "Anbieter: HubSpot CRM",
+          "url": "/anbieter/hubspot-crm"
         },
         {
-          "label": "Influence.co (Creator-Brand-Pipeline)",
-          "url": "https://influence.co"
+          "label": "Anbieter: CapCut Pro",
+          "url": "/anbieter/capcut-pro"
         },
         {
-          "label": "CapCut Pro (Mobile-Editing)",
-          "url": "https://www.capcut.com"
+          "label": "Anbieter: DaVinci Resolve",
+          "url": "/anbieter/davinci-resolve"
         },
         {
-          "label": "Adobe Premiere Pro (Profi-Editing)",
-          "url": "https://www.adobe.com/products/premiere.html"
+          "label": "Anbieter: Adobe Premiere Pro",
+          "url": "/anbieter/adobe-premiere"
         },
         {
-          "label": "DaVinci Resolve (Free-Editing)",
-          "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+          "label": "Anbieter: Descript",
+          "url": "/anbieter/descript"
         },
         {
-          "label": "Descript (AI-Editing + Transcription)",
-          "url": "https://www.descript.com"
+          "label": "Anbieter: Beehiiv",
+          "url": "/anbieter/beehiiv"
         },
         {
-          "label": "Frame.io (Collaboration)",
-          "url": "https://frame.io"
+          "label": "Anbieter: Kit (ConvertKit)",
+          "url": "/anbieter/convertkit"
         },
         {
-          "label": "Beehiiv (Newsletter + Monetization)",
-          "url": "https://www.beehiiv.com"
+          "label": "Anbieter: Substack",
+          "url": "/anbieter/substack"
         },
         {
-          "label": "Substack (Newsletter + Paid-Subs)",
-          "url": "https://substack.com"
-        },
-        {
-          "label": "ConvertKit / Kit (Creator-Email)",
-          "url": "https://convertkit.com"
-        },
-        {
-          "label": "Metricool (Multi-Plattform-Analytics)",
+          "label": "Metricool",
           "url": "https://metricool.com"
         },
         {
-          "label": "Iconosquare (Insta + TikTok Analytics)",
-          "url": "https://www.iconosquare.com"
-        },
-        {
-          "label": "Later (Insta-Planung + Analytics)",
-          "url": "https://later.com"
-        },
-        {
-          "label": "Buffer (Multi-Plattform-Scheduling)",
+          "label": "Buffer",
           "url": "https://buffer.com"
         },
         {
-          "label": "Discord (Free Community)",
-          "url": "https://discord.com"
+          "label": "Later",
+          "url": "https://later.com"
         },
         {
-          "label": "Telegram (Free Community)",
-          "url": "https://telegram.org"
+          "label": "Anbieter: Discord",
+          "url": "/anbieter/discord-community"
         },
         {
-          "label": "Geneva (Modern Community)",
-          "url": "https://www.geneva.com"
+          "label": "Anbieter: Circle",
+          "url": "/anbieter/circle"
         },
         {
-          "label": "Circle (Premium Community)",
-          "url": "https://circle.so"
+          "label": "Anbieter: Skool",
+          "url": "/anbieter/skool"
         },
         {
-          "label": "Skool (Community + Course-Combo)",
-          "url": "https://www.skool.com"
+          "label": "Anbieter: Mighty Networks",
+          "url": "/anbieter/mighty-networks"
         },
         {
-          "label": "Mighty Networks (Community + Course)",
-          "url": "https://www.mightynetworks.com"
+          "label": "Anbieter: Insense",
+          "url": "/anbieter/insense"
         },
         {
-          "label": "Aspire (Brand-Discovery für Creators)",
-          "url": "https://www.aspire.io"
+          "label": "Anbieter: Aspire",
+          "url": "/anbieter/aspire"
         },
         {
-          "label": "Modash (Influencer-Marketplace)",
-          "url": "https://www.modash.io"
+          "label": "Anbieter: Modash",
+          "url": "/anbieter/modash"
         }
       ],
       "extendedNotes": [
-        "**Email-Liste-ROI für Creator**: 10k Email-Subscribers monetisieren typisch 3-10 €/Subscriber/Jahr via Ads + Sponsorships + eigene Produkte = 30-100k €/Jahr pure Email-Revenue. Plattform-Algorithmus-unabhängig.",
-        "**Beehiiv-Newsletter-Sweet-Spot**: 10-50k Subscribers in Niche = 5-25k $/Mon möglich via Built-in-Ads + Paid-Tier + Sponsored-Issues. Vergleichbar mit 200-500k Insta-Followern Monetization.",
-        "**Community-Math**: 1.000 Discord-Members × 5 % zu paid-Tier (10 €/Mon) = 500 €/Mon Recurring. Plus direkte Sales-Channel für eigene Produkte.",
-        "**Content-Repurposing-ROI**: 1 Long-Form → 10 Short-Form-Pieces = 10x Reach ohne 10x Aufwand. CapCut Pro + Descript-AI-Editing automatisiert 70 % des Workflows.",
-        "**Brand-CRM-Realität**: Creator ohne CRM verlieren 30-50 % Sponsoring-Opportunities durch verpasste Follow-Ups + verlorene Brand-Contact-History. Notion-Template + 30 min Setup einmalig.",
-        "**Skool-Trend 2024-26**: Skool kombiniert Community + Course + Gamification. Sweet-Spot für Education-Creator mit Niche-Audience. 99 $/Mon flat + Stripe-Cut = transparente Pricing."
+        "Preise laut GründerX-Anbieterverzeichnis (Stand 12/2026): CapCut Pro 23,99 €/Mon bzw. 199,99 €/Jahr (Richtpreis laut Anbieter), DaVinci Resolve kostenlos, Studio 305 € einmalig, Adobe Premiere Pro 25,99 €/Mon im Jahresabo, Descript ab 16 $/Mon bei Jahreszahlung.",
+        "Fang klein an: Eine Tabelle für Kooperationen, ein Schnittprogramm und eine E-Mail-Liste reichen. Jedes weitere Tool kostet Zeit für Einrichtung und Pflege.",
+        "Bezahlte Community oder Kurs: Bei Verkäufen an Privatleute in anderen EU-Ländern gilt für digitale Leistungen die Umsatzsteuer des Kundenlands, sobald du über 10.000 € EU-weit kommst (§ 3c Abs. 4 UStG). Kläre vor dem Start, wer die Umsatzsteuer abrechnet: du selbst über OSS oder die Verkaufsplattform."
       ],
-      "description": "Creator-Skalierung jenseits einzelner Posts: Brand-CRM für Sponsoring-Pipeline, Content-Production-Stack (Editing, AI, Stock), Email-Liste als Owned-Audience (Plattform-unabhängig), Analytics-Tools, Community-Aufbau."
+      "description": "Die Werkzeuge rund ums Creator-Geschäft: Übersicht über Kooperationen, Schnitt, lizenzierte Musik, eigene E-Mail-Liste, Planung und Community. Starte mit wenigen Tools und ergänze, wenn ein Engpass auftritt."
     },
     "pitfalls": {
-      "warning": "Creator-Burn-Out + Plattform-Bans sind Top-Existenz-Risiken. Diversification-Strategy von Tag 1.",
+      "warning": "Die teuersten Fehler sind fast immer vermeidbar: fehlende Anmeldung, fehlende Kennzeichnung, nicht erfasste Sachleistungen und Verträge ohne Regel zu Nutzungsrechten.",
       "extendedNotes": [
-        "**Pitfall 1**: Single-Plattform-Konzentration → Account-Ban = Existenz weg (Bsp. Insta-Ban-Welle 2023)",
-        "**Pitfall 2**: Werbekennzeichnung vergessen → 1-5k € Abmahnung pro Post",
-        "**Pitfall 3**: Geschenke nicht versteuert → 4-Jahre-Nachzahlung bei Prüfung",
-        "**Pitfall 4**: KU-Status gewählt → Equipment-Vorsteuer 950-2.850 € verschenkt",
-        "**Pitfall 5**: Brand-Verträge ohne Buy-Out → Brand nutzt Content unbegrenzt in Paid-Ads",
-        "**Pitfall 6**: Keine Owned-Audience aufgebaut → Plattform-Algorithm-Change = 80 % Reach-Verlust",
-        "**Pitfall 7**: Creator-Burn-Out durch Daily-Posting-Pflicht → 6-12 Monate Pause oft Karriere-Ende",
-        "**Pitfall 8**: Holding NACH Skalierung gegründet → Steuer-Optimierung verspätet"
+        "Fehler 1: Einnahmen ohne Gewerbeanmeldung und Fragebogen. Nachholen, bevor das Finanzamt fragt.",
+        "Fehler 2: Kooperation, Gratisprodukt oder Affiliate-Link ohne Kennzeichnung (§ 5a Abs. 4 UWG).",
+        "Fehler 3: PR-Samples, Reisen und Hotelnächte nicht als Einnahme erfasst; Pauschalsteuer-Mitteilung der Marke nicht aufgehoben.",
+        "Fehler 4: Kleinunternehmer gewählt, dann teure Technik gekauft und Werbung im Ausland gebucht (Reverse Charge ohne Vorsteuerabzug).",
+        "Fehler 5: Vertrag ohne Zeitraum für Nutzungsrechte; die Marke nutzt dein Video unbegrenzt in Anzeigen.",
+        "Fehler 6: Alles auf einer Plattform, keine eigene E-Mail-Liste; eine Kontosperre stoppt das Einkommen.",
+        "Fehler 7: Keine Steuer-Rücklage; Nachzahlung und erste Vorauszahlungen kommen zusammen.",
+        "Fehler 8: KSK nicht geprüft, obwohl Influencer im KSK-Katalog stehen."
       ],
-      "description": "Häufigste Creator-Crashes 2024-26."
+      "description": "Die häufigsten Fehler im Creator-Setup und wie du sie vermeidest."
     }
   },
   "coach-experte-setup": {
@@ -11770,82 +12394,139 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "creator-tiktok-instagram": {
     "fit-niche": {
       "checklist": [
-        "1 Niche wählen: spezifisch + monetisierbar (z.B. 'Skincare für 40+' statt 'Beauty', 'Vegan Meal-Prep für Vielarbeitende' statt 'Kochen')",
-        "1 Format wählen: Talking-Head, Voiceover-B-Roll, Tutorial, Story-Format, KONSISTENT halten",
-        "Top 10 Konkurrenz-Accounts in deiner Niche identifizieren, was funktioniert?",
-        "Niche-Test: 30 Tage 1 Post/Tag → wenn keine Views > 1.000 nach 4 Wochen: Niche/Format anpassen",
-        "Monetarisierungs-Pfade pro Niche prüfen: Beauty/Health = Brand-Deals + Affiliate · Tech = Sponsored Posts · Finance = Eigene Kurse/Coaching · Lifestyle = UGC-Deals"
+        "Ein Thema für eine bestimmte Gruppe wählen, z. B. „Hautpflege ab 40“ statt „Beauty“, „Meal-Prep für Schichtarbeiter“ statt „Kochen“",
+        "Ein Format festlegen und mindestens einen Monat halten: Talking Head, Voiceover über Aufnahmen, Tutorial, Story, Vorher-nachher",
+        "10 Konten in deiner Nische ansehen: Welche Videos haben deutlich mehr Aufrufe als ihr Durchschnitt? Was haben sie gemeinsam?",
+        "Testphase: 30 Tage regelmäßig posten, danach die eigenen Zahlen vergleichen und das Format anpassen",
+        "Vorab prüfen, wie die Nische Geld bringt: Affiliate-Produkte, Marken mit Werbebudget, eigenes Produkt, Plattform-Programme"
       ]
     },
     "account-setup": {
       "checklist": [
-        "Username identisch auf TikTok + Instagram (Brand-Konsistenz)",
-        "Profil-Bild gleich auf beiden Plattformen",
-        "Bio: 1 Zeile WAS du machst + 1 CTA (z.B. 'Skincare für 40+ · Newsletter Link unten')",
-        "Link-in-Bio: Linktree/Stan.store/Beacons (Newsletter + Brand-Deals-Form)",
-        "Instagram-Business-Account umstellen (für Insights + Promoted Posts)",
-        "TikTok-Pro-Account aktivieren (kostenlos, Insights)",
-        "Höhlight-Reels (Instagram): Top-3-Topics als Story-Highlights",
-        "Verified-Tick: erst beantragen ab 10k+ konsistenter Posts"
+        "Gleicher Name auf TikTok und Instagram, gleiches Profilbild",
+        "Bio: was du machst und für wen, plus ein Ziel für den Link (z. B. Newsletter)",
+        "Link-Seite: Linktree, Beacons oder Stan Store; Affiliate-Links dort als solche kennzeichnen",
+        "Instagram auf ein professionelles Konto (Creator) umstellen für Statistiken",
+        "TikTok: Für das Creator Rewards Program brauchst du ein privates Konto, kein Business-Konto; wer später teilnehmen will, wechselt nicht ohne Grund",
+        "Zwei-Faktor-Anmeldung auf beiden Konten aktivieren, Wiederherstellungscodes sicher ablegen",
+        "Impressum: Wer geschäftsmäßig auftritt, braucht eine Anbieterkennzeichnung; einen Link auf das Impressum in die Bio oder Link-Seite setzen"
+      ],
+      "externalLinks": [
+        {
+          "label": "Anbieter: Linktree",
+          "url": "/anbieter/linktree"
+        },
+        {
+          "label": "Anbieter: Beacons",
+          "url": "/anbieter/beacons"
+        },
+        {
+          "label": "Anbieter: Stan Store",
+          "url": "/anbieter/stan-store"
+        },
+        {
+          "label": "TikTok Creator Academy: Creator Rewards, Voraussetzungen",
+          "url": "https://www.tiktok.com/creator-academy/article/eligibility"
+        }
       ]
     },
     "content-routine": {
       "checklist": [
-        "TikTok: 1 Post/Tag (besser 2x/Tag bei Skalierung)",
-        "Instagram Reels: 4-5/Woche (Algo bevorzugt Reels über Feed)",
-        "Stories: täglich 3-5 (für Engagement-Signal)",
-        "Cross-Post-Strategie: TikTok-Video ohne Watermark → Reels (gleicher Content, 24h Versatz)",
-        "Watermark-Remover: SnapTik / TikDown / SaveTok für sauberen Cross-Post",
-        "Editing-Workflow: CapCut Pro mit eingebrannten Captions (85 % schauen ohne Ton)",
-        "Hook in den ersten 1-3 Sekunden (Algo-Watch-Time-Faktor)",
-        "Posting-Zeiten: TikTok DE 18-22h optimal · Instagram 11-13h + 19-21h"
+        "Rhythmus wählen, den du drei Monate halten kannst, z. B. 4 bis 7 Videos pro Woche auf TikTok und 3 bis 5 Reels auf Instagram",
+        "Produktionstag pro Woche einplanen: mehrere Videos am Stück drehen, schneiden, vorplanen",
+        "Einstieg: In den ersten Sekunden zeigen oder sagen, worum es geht",
+        "Untertitel einbrennen, viele schauen ohne Ton",
+        "Für Instagram das Originalvideo aus dem Schnittprogramm hochladen, nicht den TikTok-Download mit Wasserzeichen",
+        "Nach 2 Wochen: Aufrufe, durchschnittliche Wiedergabedauer, Speicherungen und Shares je Video in eine Tabelle übertragen",
+        "Gute Uhrzeiten aus deinen eigenen Statistiken ablesen (TikTok und Instagram zeigen, wann deine Follower aktiv sind)"
       ],
       "externalLinks": [
         {
-          "label": "CapCut Pro (Mobile-Editing)",
-          "url": "https://www.capcut.com"
+          "label": "Anbieter: CapCut Pro",
+          "url": "/anbieter/capcut-pro"
         },
         {
-          "label": "Metricool (Scheduling + Analytics)",
+          "label": "Anbieter: DaVinci Resolve",
+          "url": "/anbieter/davinci-resolve"
+        },
+        {
+          "label": "Metricool (Planung und Statistik)",
           "url": "https://metricool.com"
         },
         {
-          "label": "Buffer (Cross-Posting)",
+          "label": "Buffer (Planung)",
           "url": "https://buffer.com"
         }
       ]
     },
     "algo-hacks": {
+      "description": "Was TikTok und Instagram verteilen, entscheiden sie nach dem Verhalten der Zuschauer. Feste Regeln veröffentlichen die Plattformen nicht. Verlass dich deshalb auf deine eigenen Zahlen statt auf Tricks.",
       "extendedNotes": [
-        "**Top-3-TikTok-Algo-Faktoren 2026**: 1) Watch-Time (Video bis Ende = 100 %), 2) Re-Watch-Rate, 3) Save-Rate. Comments + Shares sind sekundär.",
-        "**Watch-Time-Tipp**: Video unter 8 Sekunden = höhere Completion-Rate = höhere Reach. Sweet-Spot 6-12 Sekunden für Engagement-Bait.",
-        "**Save-Bait**: Listen, Tutorials, Information-dense Posts werden mehr gespeichert. 'Speicher dir das für später' im CTA.",
-        "**Instagram Reels-Algo**: ähnlich TikTok ABER zusätzlich profitiert von Cross-Posting in Stories + Original-Audio (eigene Sounds bevorzugt).",
-        "**Shadow-Ban-Mythos**: meistens kein Shadow-Ban, sondern Algo-Phase. 7-14 Tage konstantes Posting → Algo bewertet neu.",
-        "**Hashtag-Strategie 2026**: TikTok 3-5 spezifische Hashtags (10k-1M Reach), keine #fyp/#foryou-Spam. Instagram 3-8 Hashtags mit Mix aus großen + Niche.",
-        "**Engagement-Pods**: NICHT mehr, Plattformen erkennen + bestrafen. Echte Community statt Pod-Engagement."
+        "Wiedergabedauer: TikTok nennt die Wiedergabezeit als wichtigen Treiber und vergütet im Creator Rewards Program nur Original-Videos über 1 Minute. Prüf in deinen Statistiken, wo Zuschauer abspringen, und kürze dort.",
+        "Speichern und Teilen: Listen, Anleitungen und Beiträge mit Nachschlagewert werden eher gespeichert. Ob das bei dir wirkt, zeigt der Vergleich deiner Videos.",
+        "Original statt Kopie: TikTok schließt unoriginelle, minderwertige oder irreführende Inhalte vom Creator Rewards Program aus. Re-Uploads fremder Videos bringen nichts.",
+        "Weniger Reichweite: Meist liegt es an Format oder Thema. Vor dem Verdacht auf Sperre die Community-Richtlinien und Benachrichtigungen im Konto prüfen.",
+        "Hashtags: wenige, die das Thema beschreiben. Sie helfen bei der Einordnung, ersetzen aber keinen guten Einstieg.",
+        "Gekaufte Follower, Kommentar-Gruppen und Bots verstoßen gegen die Regeln der Plattformen und verfälschen deine Statistiken, die Marken später sehen wollen."
       ],
-      "description": "Algorithmus-Faktoren ändern sich. Stand 2026: Watch-Time + Save-Rate + Re-Watch sind Top-Signale."
+      "externalLinks": [
+        {
+          "label": "TikTok Creator Academy",
+          "url": "https://www.tiktok.com/creator-academy"
+        },
+        {
+          "label": "TikTok Community-Richtlinien",
+          "url": "https://www.tiktok.com/community-guidelines/de"
+        }
+      ]
     },
     "monetisierung": {
+      "description": "Die Wege nach Reichweite sortiert. Gewerbe und Steuernummer brauchst du ab dem ersten Euro, nicht erst ab einer Follower-Zahl.",
       "checklist": [
-        "**Pfad 1 (0-10k Follower)**: KEINE Monetarisierung. Audience aufbauen. Excel-Sheet für Einnahmen-Tracking starten falls trotzdem etwas reinkommt.",
-        "**Pfad 2 (5k-25k Follower)**: Affiliate-Links über Linktree/Stan.store. Amazon PartnerNet (1-10 % Commission) oder direkte Brand-Affiliate (15-50 %). Erste echte Einnahmen.",
-        "**Pfad 3 (10k-50k Follower)**: TikTok Creator Fund (USA aktiviert, EU teilweise, meist niedrig 0,02-0,04 € pro 1.000 Views). Instagram Reels-Bonus (ab und zu aktiv).",
-        "**Pfad 4 (10k-100k Follower)**: Brand-Deals. Sweet-Spot 100-500 € pro Sponsored-Post bei < 50k Followern, 500-3.000 € bei 50-100k. Sponsoring-Vertrag PFLICHT (Buy-Out + Usage-Rights).",
-        "**Pfad 5 (50k+ Follower)**: eigene Produkte (Coaching, Kurse, Brand). Höchste Marge. Linktree → eigener Shop/Beratungs-Buchung.",
-        "**TikTok Live-Gifts** (ab 1.000 Follower): Live-Stream-Geschenke konvertierbar in Cash (~50 % Plattform-Cut). Niedrige Marge aber niedrige Eintritts-Schwelle.",
-        "**Plattform-Tool für Brand-Discovery**: TikTok Creator Marketplace + Instagram Creator-Pages (eingebaut, kostenlos). Insense/Aspire/Modash für aktives Pitching."
+        "Vor dem ersten Euro: Gewerbe anmelden, Fragebogen abgeben, Kleinunternehmer-Frage klären (Guide Creator-Setup)",
+        "Affiliate: Amazon PartnerNet (Bewerbung wird nach 3 qualifizierten Verkäufen in 180 Tagen geprüft, Vergütung 0 bis 6 % je Kategorie) oder Netzwerke wie Awin; für Mode und Lifestyle stylink",
+        "TikTok Shop Affiliate: Produkte anderer Verkäufer verlinken und Provision verdienen; Mindestalter 18, die aktuelle Follower-Schwelle zeigt die App",
+        "TikTok Creator Rewards Program: ab 10.000 Followern und 100.000 Aufrufen in 30 Tagen, Mindestalter 18, privates Konto; vergütet werden Original-Videos über 1 Minute",
+        "TikTok LIVE-Geschenke: Zuschauer schicken virtuelle Geschenke, die du in Guthaben umwandelst; Voraussetzungen und Auszahlungsanteil zeigt die App",
+        "Instagram: welche Monetarisierung (Abos, Geschenke, Bonus) für dein Konto offen ist, steht im Professional Dashboard",
+        "Kooperationen mit Marken: Mediakit, Preis aus deinen Ø-Aufrufen, Vertrag mit Nutzungsrechten (Guide Creator-Setup)",
+        "Eigenes Produkt: digitales Produkt, Kurs, Marke; höchste Marge, aber eigene Pflichten",
+        "Alles kennzeichnen: Kooperation, Provision, Gratisprodukt (§ 5a Abs. 4 UWG)"
       ],
-      "description": "Pfade nach Reichweite gestaffelt. KEINE Brand-Deals bevor du authentische Reichweite hast."
+      "externalLinks": [
+        {
+          "label": "→ Guide: Creator-Setup (Gewerbe, Mediakit, Verträge)",
+          "url": "/playbook/creator-setup"
+        },
+        {
+          "label": "→ Guide: TikTok Shop starten",
+          "url": "/playbook/tiktok-shop-starten"
+        },
+        {
+          "label": "Amazon PartnerNet: Vergütungssätze",
+          "url": "https://partnernet.amazon.de/help/node/topic/GRXPHT8U84RAYDXZ"
+        },
+        {
+          "label": "Anbieter: Awin",
+          "url": "/anbieter/awin"
+        },
+        {
+          "label": "Ratgeber: PR-Pakete versteuern",
+          "url": "/ratgeber/pr-pakete-versteuern"
+        }
+      ],
+      "extendedNotes": [
+        "Gratis-Produkte, die du nach der Werbung behältst, sind Betriebseinnahmen, ebenso Hotelnächte gegen Werbung (Finanzamt Hessen, Leitfaden Juni 2026). Ausnahme: Die Marke versteuert pauschal nach § 37b EStG und teilt dir das mit.",
+        "UGC (Videos für die Kanäle der Marke statt für deinen eigenen) geht auch ohne große Reichweite. Plattformen wie Insense oder Trend vermitteln solche Aufträge."
+      ]
     },
     "skalierung-pivot": {
       "checklist": [
-        "Eigene Brand launchen (Top-Skalierung): typisches Pfad → Skincare/Apparel/Supplements je Audience",
-        "Online-Kurse / Membership: höhere Margen als Sponsoring, plus FernUSG-Falle beachten",
-        "Long-Form-Pivot: TikTok-Audience → YouTube für höhere CPMs + tiefere Bindung",
-        "Newsletter-Aufbau parallel ab Tag 1 (Owned-Audience, Plattform-Ban-Schutz)",
-        "Email-Liste mit 1.000 Subscribern monetarisiert 3-10 €/Sub/Jahr, oft mehr als 50k Insta-Follower"
+        "Eigene Marke: Produkt, Marke, Produktpflichten (Brand-Owner-Guide)",
+        "Kurse oder Mitgliedschaft: Fernunterrichtsschutzgesetz prüfen (Coach-Guide)",
+        "Längere Videos auf YouTube für Suchanfragen und Werbeumsatz (YouTube-Guide)",
+        "E-Mail-Liste von Anfang an aufbauen, damit eine Kontosperre nicht alles stoppt",
+        "Wiederkehrende Kooperationen: Rahmenverträge mit 2 bis 3 Marken statt Einzelposts"
       ],
       "externalLinks": [
         {
@@ -11863,55 +12544,77 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "→ Creator-Business-Stack (CRM + Tools)",
           "url": "/playbook/creator-influencer-setup"
+        },
+        {
+          "label": "Anbieter: Beehiiv",
+          "url": "/anbieter/beehiiv"
         }
       ],
-      "description": "Ab 50k Followern wird Reichweite langsam, Skalierungs-Hebel umstellen."
+      "description": "Wenn Reichweite da ist, wächst das Einkommen meist über eigene Produkte, wiederkehrende Kooperationen oder eine zweite Plattform. Welche Richtung passt, zeigen deine Zahlen: Wo kommen Anfragen her, was kaufen deine Zuschauer?"
     }
   },
   "creator-youtube-longform": {
     "niche-strategy": {
       "checklist": [
-        "1 Niche wählen mit hohem CPM: Finance (15-30 € CPM DACH), Tech-Reviews (10-20 €), Business (10-15 €), Beauty/Lifestyle (5-10 €)",
-        "Series-Format: Recurring-Format das Wiedererkennung schafft (z.B. 'Q&A-Donnerstag', 'Top-5-Liste-Montag', '10k-Challenge-Update')",
-        "Konkurrenz-Analyse: Top-10-Channels in deiner Niche → VidIQ/TubeBuddy für Stats (Views, Views/Sub-Ratio)",
-        "Search-Volume vs Suggested-Traffic: Title-Optimization für Search (z.B. 'Wie zahle ich meine Steuer auf Crypto-Gewinne') ODER für Suggested ('5 Crypto-Steuer-Fallen in 2026')",
-        "Series-Plan: 12-24 Episoden geplant ab Channel-Start (gibt Algo eine 'erwartbare' Frequenz)"
+        "Thema wählen, zu dem du viele Videos machen kannst und zu dem Leute suchen",
+        "Serie planen: wiederkehrendes Format mit erkennbarem Titel- und Thumbnail-Muster",
+        "Konkurrenz ansehen: Welche Videos haben im Vergleich zu den Abonnenten des Kanals viele Aufrufe? Das zeigt Themen mit Nachfrage",
+        "Suche oder Empfehlung: Titel für Suchanfragen („Steuererklärung als Creator Schritt für Schritt“) oder für Neugier in der Startseite („Was mich mein erstes Jahr als Creator gekostet hat“)",
+        "Themenliste mit 20 Videos anlegen, bevor du startest"
+      ],
+      "externalLinks": [
+        {
+          "label": "YouTube Creator-Akademie / Hilfe",
+          "url": "https://support.google.com/youtube/?hl=de"
+        }
       ]
     },
     "equipment-quality": {
       "checklist": [
-        "Audio: RØDE Wireless GO II + Lavalier Mic (300-500 €), wichtiger als Kamera!",
-        "Kamera: Sony A7C, Canon R8, oder iPhone 15 Pro mit Filmic Pro (1.000-3.000 €)",
-        "Lighting: 1 Key-Light + 1 Fill-Light. Aputure 120D oder Godox SL-60W (300-800 €)",
-        "Hintergrund: 2-3-Meter-Backdrop oder durchdachter Office-Setup",
-        "Editing-Setup: Adobe Premiere Pro / DaVinci Resolve (Free!) / Final Cut Pro",
-        "Thumbnails-Tool: Photoshop ODER Canva (DIY) oder Designer 50-200 €/Thumbnail",
-        "Bei Skalierung: Video-Editor outsourcen (50-500 €/Video, je Komplexität)"
+        "Ton zuerst: Ansteckmikrofon oder Funkmikrofon; schlechter Ton vertreibt Zuschauer schneller als ein mittelmäßiges Bild",
+        "Kamera: Ein aktuelles Smartphone reicht für den Anfang; Systemkamera, wenn du regelmäßig drehst",
+        "Licht: ein Hauptlicht von vorn-seitlich, ggf. Aufhelllicht; Fenster als Gratis-Licht",
+        "Hintergrund ruhig und passend zum Thema",
+        "Schnitt: DaVinci Resolve (kostenlos), Adobe Premiere Pro, Final Cut Pro, Descript",
+        "Thumbnails: Canva oder Photoshop",
+        "Abgeben: Cutter oder Thumbnail-Designer, wenn du regelmäßig veröffentlichst; Preis je Video vorher fest vereinbaren, Nutzungsrechte schriftlich"
       ],
       "externalLinks": [
         {
-          "label": "Sony A7C (Camera DSLR)",
-          "url": "https://www.sony.de"
+          "label": "Anbieter: DaVinci Resolve",
+          "url": "/anbieter/davinci-resolve"
         },
         {
-          "label": "RØDE Wireless GO II (Audio)",
-          "url": "https://rode.com"
+          "label": "Anbieter: Adobe Premiere Pro",
+          "url": "/anbieter/adobe-premiere"
         },
         {
-          "label": "Aputure 120D (Lighting)",
-          "url": "https://www.aputure.com"
+          "label": "Anbieter: Final Cut Pro",
+          "url": "/anbieter/final-cut-pro"
+        },
+        {
+          "label": "Anbieter: Descript",
+          "url": "/anbieter/descript"
+        },
+        {
+          "label": "Anbieter: Canva Pro",
+          "url": "/anbieter/canva-pro"
+        },
+        {
+          "label": "Tool: Scheinselbständigkeit prüfen (für feste Cutter)",
+          "url": "/tools/scheinselbststaendigkeit"
         }
       ]
     },
     "youtube-seo": {
       "checklist": [
-        "Title-Formula: Curiosity-Hook + Specific-Number + Pain-Point (z.B. '5 Steuer-Fallen die jeden Solo-Selbstständigen 2026 schmerzen')",
-        "Thumbnail-Formula: 1 Face mit Emotion + 1 Object + 2-3 Wörter Big-Text + Brand-Color",
-        "CTR-Ziel: > 6 % als Anfänger, > 10 % als Experten",
-        "A/B-Test-Tool: TubeBuddy A/B-Testing (Pro-Plan) für Thumbnail-Variations",
-        "Tags + Description: Top-3-Keywords vorne, dann 100-200 Wörter Beschreibung mit Long-Tail-Keywords",
-        "Chapters/Timestamps: Pflicht für > 8 Min-Videos (Watch-Time-Hebel + SEO)",
-        "End-Screens + Cards: Top-2-Empfehlungen für nächstes Video (Audience-Retention)"
+        "Titel: konkret, was der Zuschauer bekommt; Suchbegriff weit vorn",
+        "Thumbnail: eine klare Aussage, wenige große Wörter, auf dem Handy lesbar",
+        "Klickrate und Wiedergabedauer in YouTube Studio je Video vergleichen, nicht gegen fremde Richtwerte",
+        "A/B-Test in YouTube Studio: bis zu drei Titel und Thumbnails pro Video gegeneinander testen",
+        "Beschreibung: erste zwei Sätze fassen das Video zusammen, danach Kapitel und Links",
+        "Kapitel (Zeitstempel) bei längeren Videos",
+        "Endbildschirm und Infokarten auf das nächste passende Video"
       ],
       "externalLinks": [
         {
@@ -11919,171 +12622,237 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.tubebuddy.com"
         },
         {
-          "label": "VidIQ",
+          "label": "vidIQ",
           "url": "https://vidiq.com"
+        },
+        {
+          "label": "YouTube-Hilfe: A/B-Tests für Titel und Thumbnails",
+          "url": "https://support.google.com/youtube/answer/13861714?hl=de"
         }
       ]
     },
     "adsense-monetisierung": {
+      "description": "YouTube-Partnerprogramm mit Werbeumsatz: 1.000 Abonnenten und 4.000 Stunden öffentliche Wiedergabezeit in 12 Monaten oder 1.000 Abonnenten und 10 Mio. gültige Shorts-Aufrufe in 90 Tagen. Dazu ein verknüpftes AdSense-für-YouTube-Konto, Zwei-Faktor-Anmeldung und keine aktive Verwarnung.",
       "checklist": [
-        "Threshold-Tracking: Subs + Watch-Hours in YouTube Studio → Dashboard",
-        "AdSense-Antrag nach Erreichen + 24-Stunden-Review",
-        "Mid-Roll-Ads: ab 8-Min-Videos verfügbar, 2-3 Mid-Rolls pro 10 Min Video maximieren Revenue",
-        "Skip-Ads vs Non-Skip: längere Videos mit Non-Skippable bringen 2-3x mehr CPM",
-        "DACH-CPMs 2026: Finance 15-30 €, Tech 10-20 €, Business 10-15 €, Beauty 5-10 €, Gaming 2-5 €",
-        "Revenue-Modell: 1.000 Views × 5-15 € CPM × 70 % AdSense-Cut = 3,50-10,50 € pro 1.000 Views netto",
-        "Tracking-Tools: vidooly / TubeBuddy Revenue-Analytics"
+        "Fortschritt in YouTube Studio unter Verdienen verfolgen",
+        "Bewerbung abschicken, sobald die Schwellen erreicht sind",
+        "AdSense für YouTube verknüpfen und US-Steuerangaben ausfüllen: Ohne Angaben kann Google bis zu 24 % der weltweiten YouTube-Einnahmen einbehalten",
+        "Mid-Roll-Anzeigen sind ab 8 Minuten Videolänge möglich; YouTube platziert sie standardmäßig automatisch, du kannst sie anpassen",
+        "Kanal aktiv halten: Wer 6 Monate weder ein Video noch einen Beitrag veröffentlicht, kann die Monetarisierung verlieren",
+        "Gutschriften von Google monatlich herunterladen und buchen; der Vertragspartner für Europa sitzt in Irland (umsatzsteuerlich wichtig)"
       ],
-      "description": "YouTube Partner Program: 1.000 Subs + 4.000 Watch-Hours in 12 Monaten ODER 10M Shorts-Views in 90 Tagen."
+      "externalLinks": [
+        {
+          "label": "YouTube-Hilfe: Partnerprogramm",
+          "url": "https://support.google.com/youtube/answer/72851?hl=de"
+        },
+        {
+          "label": "YouTube-Hilfe: Mid-Roll-Anzeigen",
+          "url": "https://support.google.com/youtube/answer/6175006?hl=de"
+        },
+        {
+          "label": "YouTube-Hilfe: US-Steuerangaben",
+          "url": "https://support.google.com/youtube/answer/10391362?hl=de"
+        }
+      ],
+      "extendedNotes": [
+        "Wie viel ein Video einbringt, hängt stark von Thema, Zuschauerland und Jahreszeit ab. Deine eigenen Werte (RPM = Einnahmen je 1.000 Aufrufe) siehst du in YouTube Studio, sobald du im Programm bist.",
+        "Plattform-Einnahmen sind Betriebseinnahmen (Finanzamt Hessen, Leitfaden Juni 2026)."
+      ]
     },
     "sponsoring-youtube": {
+      "description": "Gesponserte Abschnitte in Videos sind für viele YouTuber die größte Einnahme. Den Preis leitest du aus deinen durchschnittlichen Aufrufen je Video ab, nicht aus der Abonnentenzahl.",
       "checklist": [
-        "Sponsoring-Schwelle: ab 5-10k Subs + konstante Views > 5k/Video lohnt sich aktives Pitchen",
-        "Deal-Strukturen: Pre-Roll (Intro 30-60 Sek) + Mid-Roll (in der Mitte 60-90 Sek), Mid-Roll 2-3x höhere CPM",
-        "Pricing-Formula: 20-40 € × 1.000 Average-Views = Deal-Price (also 10k Views = 200-400 € pro Mention)",
-        "Brand-Discovery: Aspire, Modash, Famous Birthdays, direkte Outreach an Brands in deiner Niche",
-        "Sponsoring-Email-Template: Stats + Audience-Demographics + Deliverables + Pricing + Past Brand-Examples",
-        "Sponsoring-Verträge: Buy-Out für Wiederverwendung in Paid-Ads, Exclusivity-Clause für Konkurrenten",
-        "Steuer: Sponsoring-Einnahmen sind STEUERPFLICHTIG. Sobald > 100 €/Mon → Rechtsform-Schritt erneut prüfen (siehe Creator-Influencer-Setup)"
+        "Durchschnittliche Aufrufe der letzten 10 Videos nach 30 Tagen ermitteln",
+        "Formen: Erwähnung am Anfang, eingebauter Abschnitt in der Mitte, ganzes Video zum Produkt",
+        "Preis: Ø Aufrufe ÷ 1.000 × dein Tausenderpreis; den Tausenderpreis über Anfragen und Budgets der Marken kalibrieren",
+        "Anfrage an Marken: Zahlen, Zielgruppe, Beispiele, Leistung, Preis",
+        "Vertrag: Nutzungsrechte, Anzeigen-Nutzung, Exklusivität, Freigabe (Guide Creator-Setup)",
+        "Kennzeichnen: In YouTube Studio angeben, dass das Video bezahlte Werbung enthält, und im Video selbst sagen",
+        "Rechnung mit Umsatzsteuer bzw. Kleinunternehmer-Hinweis stellen"
       ],
-      "description": "YouTube hat höchste Sponsoring-CPMs aller Plattformen. Standard: 20-40 € pro 1.000 Views Brand-Deal."
+      "externalLinks": [
+        {
+          "label": "→ Guide: Creator-Setup (Mediakit, Vertrag)",
+          "url": "/playbook/creator-setup"
+        },
+        {
+          "label": "Anbieter: Aspire",
+          "url": "/anbieter/aspire"
+        },
+        {
+          "label": "Anbieter: Modash",
+          "url": "/anbieter/modash"
+        },
+        {
+          "label": "Tool: Rechnungs-Generator",
+          "url": "/tools/rechnungs-generator"
+        }
+      ]
     },
     "shorts-strategy": {
+      "description": "Shorts bringen neue Zuschauer auf den Kanal. Ob daraus Abonnenten für lange Videos werden, zeigt YouTube Studio. Shorts zählen auch für das Partnerprogramm (10 Mio. Aufrufe in 90 Tagen als alternative Schwelle).",
       "extendedNotes": [
-        "**Shorts vs Long-Form**: Shorts CPM 0,03-0,10 € (extrem niedrig). Long-Form Video 5-15 € CPM. Faktor 100-150x.",
-        "**Shorts-Strategy**: Shorts als Top-of-Funnel um Subscriber zu gewinnen, Long-Form als Monetarisierungs-Layer.",
-        "**Cross-Post**: TikTok-Video ohne Watermark → YouTube Shorts (gleiches Asset, mehr Reach).",
-        "**Shorts-zu-Long-Form-Hook**: Shorts-Description: 'Vollständiges Video auf meinem Channel, Link in Bio'.",
-        "**Hybrid-Channel-Setup**: 3-5 Shorts/Woche + 1-2 Long-Form/Woche ist Sweet-Spot.",
-        "**Audience-Overlap**: 10-30 % der Shorts-Viewer wandern zu Long-Form, bei guter Hook-Strategy 50 %+."
-      ],
-      "description": "Shorts bringen wenig Revenue direkt (niedrige CPMs) aber FUNNEL zu Long-Form-Subs + langfristig Watch-Hours."
+        "Shorts aus langen Videos schneiden: die stärkste Stelle mit eigenem Einstieg, Verweis auf das ganze Video über die Funktion „verwandtes Video“.",
+        "TikTok-Videos als Shorts: das Original ohne TikTok-Wasserzeichen hochladen.",
+        "Vergleiche in YouTube Studio, wie viele Abonnenten über Shorts und wie viele über lange Videos kommen, und passe den Anteil an.",
+        "Rhythmus, den du halten kannst: lieber dauerhaft ein langes Video pro Woche plus einige Shorts als ein Monat Vollgas und dann Pause."
+      ]
     }
   },
   "creator-twitter-reddit": {
     "x-strategy": {
       "checklist": [
-        "Niche wählen: B2B/Tech/Finance/Building-in-Public funktionieren am besten auf X 2026",
-        "Bio-Optimierung: 1 Zeile WAS + Newsletter-Link + Pinned-Thread",
-        "Posting-Routine: 2-5 Tweets/Tag + 1-2 Threads/Woche (5-15 Tweets pro Thread)",
-        "Thread-Formula: Hook-Tweet + Numbered-List + Examples + Soft-CTA am Ende (Newsletter)",
-        "Engagement vs Posting: 70 % der Zeit aktiv replyen + Quote-Tweets > 30 % eigene Posts",
-        "X Premium (8 €/Mon): aktiviert Edit + Long-Form + Algo-Boost (3-5x Reach). Lohnt ab 1k Followern",
-        "Posting-Zeit DACH: 7-9 + 18-21 (Build-in-Public-Audience aktiv)"
+        "Thema festlegen, zu dem du regelmäßig eigene Beobachtungen hast (Branche, Projekt, Zahlen)",
+        "Profil: ein Satz, was du machst, Link auf Newsletter, angepinnter Beitrag mit deinem besten Inhalt",
+        "Rhythmus: täglich kurze Beiträge, ab und zu längere Threads oder Artikel",
+        "Antworten unter Beiträgen anderer in deiner Nische: dort sieht dich das Publikum, das du willst",
+        "X Premium nur abschließen, wenn du die Funktionen (lange Beiträge, Bearbeiten, Monetarisierung) wirklich nutzt; Preise zeigt X beim Abschluss",
+        "Statistiken monatlich ansehen: welche Beiträge bringen Profilbesuche und Newsletter-Anmeldungen?"
       ]
     },
     "reddit-strategy": {
       "checklist": [
-        "Niche-Subreddits identifizieren: 3-5 Subreddits mit 50k-500k Members in deiner Niche",
-        "Karma-Phase (1-3 Monate): 90 % wertvolle Comments/Antworten, 0 % Self-Promo. Min 1k Comment-Karma aufbauen",
-        "Subreddit-Regeln LESEN, jeder hat eigene (Self-Promo-Verbote, Link-Restrictions, Post-Flair-Pflichten)",
-        "AMA-Strategie (Ask Me Anything): nach Karma-Aufbau in passendem Subreddit AMA hosten, Top-Funnel zu Newsletter",
-        "Cross-Post-Strategie: NICHT, Cross-Posting wird oft als Spam markiert",
-        "Native Posts: Subreddit-spezifischer Content (z.B. Reddit-Format mit Long-Description, nicht Twitter-Style)",
-        "Werbung-Hinweis: Reddit hat strenge Werberichtlinien, keine Affiliate-Links in Posts ohne Mod-Erlaubnis"
+        "3 bis 5 passende Subreddits finden, auch deutschsprachige; Größe und Aktivität (Beiträge pro Tag) vergleichen",
+        "Regeln jedes Subreddits lesen (Seitenleiste und Wiki): viele verbieten Eigenwerbung ganz oder erlauben sie nur in bestimmten Threads",
+        "Erst wochenlang mit hilfreichen Antworten mitmachen, ohne Links auf eigene Angebote",
+        "Beiträge im Stil des Subreddits schreiben: ausführlich, mit Fakten, ohne Werbesprache",
+        "Wenn Eigenwerbung erlaubt ist: offenlegen, dass es dein Angebot ist",
+        "AMA (Ask Me Anything) nur nach Absprache mit den Moderatoren",
+        "Affiliate-Links nur, wo die Subreddit-Regeln sie erlauben; als Werbung kennzeichnen"
+      ],
+      "externalLinks": [
+        {
+          "label": "Reddit: Regeln (Content Policy)",
+          "url": "https://www.redditinc.com/policies/content-policy"
+        }
       ]
     },
     "newsletter-funnel": {
       "checklist": [
-        "Newsletter-Tool wählen: Beehiiv (Ad-Network), Substack (Paid-Subs), Kit (Creator-Commerce)",
-        "Lead-Magnet: 'Mein 10-Punkte-Framework für X' als Download, Konvertierungs-Hook",
-        "X-Bio + Pinned-Tweet: prominenter Newsletter-Link",
-        "Reddit: 'For more, here's my newsletter' nur subtle in passenden Comments (mod-Regeln beachten)",
-        "Send-Cadence: 1-2 Mails/Woche (Substack/Beehiiv-Standard für Creator-Newsletter)",
-        "Monetarisierung pro 1k Subs: 30-100 €/Mon via Beehiiv-Ad-Network ODER 5-10 % Paid-Sub-Rate × 5 €/Mon"
+        "Tool wählen: Beehiiv, Kit, Substack oder Brevo; auf Gratis-Tarif und Preis ab der nächsten Stufe achten",
+        "Double-Opt-in einrichten und Datenschutzerklärung verlinken",
+        "Auftragsverarbeitungsvertrag (AVV) mit dem Anbieter abschließen; bei Anbietern außerhalb der EU die Datenübermittlung prüfen",
+        "Impressum in jede Mail",
+        "Anmelde-Anreiz, der zu deinem Thema passt (Checkliste, Vorlage, Auswertung)",
+        "Link im X-Profil, im angepinnten Beitrag und, wo erlaubt, in Reddit-Profil und Beiträgen",
+        "Versandrhythmus festlegen, den du halten kannst (z. B. wöchentlich)",
+        "Geld verdienen: eigene Produkte, Sponsoren im Newsletter, Bezahl-Abos; jede Sponsoring-Mail als Werbung kennzeichnen"
       ],
       "externalLinks": [
         {
-          "label": "→ Klaviyo Setup-Playbook",
-          "url": "/playbook/klaviyo-setup"
+          "label": "Anbieter: Beehiiv",
+          "url": "/anbieter/beehiiv"
         },
         {
-          "label": "Beehiiv (Newsletter + Ads)",
-          "url": "https://www.beehiiv.com"
+          "label": "Anbieter: Kit (ConvertKit)",
+          "url": "/anbieter/convertkit"
         },
         {
-          "label": "Substack (Paid-Subs)",
-          "url": "https://substack.com"
+          "label": "Anbieter: Substack",
+          "url": "/anbieter/substack"
         },
         {
-          "label": "ConvertKit/Kit (Creator-Email)",
-          "url": "https://convertkit.com"
+          "label": "Anbieter: Brevo",
+          "url": "/anbieter/brevo"
+        },
+        {
+          "label": "→ E-Mail-Marketing-Stack Playbook",
+          "url": "/playbook/email-marketing-stack"
         }
       ]
     },
     "x-monetisierung": {
+      "description": "X bietet eine Beteiligung an Werbeeinnahmen und bezahlte Abos für Creator. Beides setzt ein X-Premium-Abo voraus und hat Schwellen bei Reichweite und Followern, die X immer wieder ändert. Die aktuellen Bedingungen stehen in der App unter Monetarisierung.",
       "extendedNotes": [
-        "**X Creator Subscriptions** (Subscribe-Button): ab 500+ aktive Follower aktivierbar. Exclusive Posts für Paid-Subscribers (3-10 €/Mon). 70 % Cut für Creator.",
-        "**X Creator Revenue-Sharing**: ab 500+ Premium-Subs in 3 Monaten + 5M Impressions in 3 Monaten. Pro Premium-User-Engagement-Anteil.",
-        "**Tip-Jar**: aktivierbar ohne Threshold. PayPal/Crypto-Tips von Followers.",
-        "**Verified-Tick + Premium-Boost**: 3-5x mehr Reach für Premium-Subscriber. Cost-Benefit klar positiv ab 1k+ Followers.",
-        "**X Ads für Creator**: Sponsored Posts via Brand-Deals (außerhalb X Native). Standard-Sponsoring-Pricing ähnlich anderen Plattformen."
-      ],
-      "description": "X hat 2024-2026 mehrere Monetarisierungs-Programme eingeführt. Reichweite-Schwellen relativ niedrig."
+        "Creator Revenue Sharing: Beteiligung an Werbeeinnahmen aus Antworten unter deinen Beiträgen; Voraussetzungen und Auszahlung (über Stripe) prüfst du im Monetarisierungs-Bereich der App.",
+        "Creator Subscriptions: Follower zahlen ein monatliches Abo für exklusive Beiträge.",
+        "Für die meisten Creator auf X kommt das Geld nicht von X selbst, sondern über Newsletter, eigene Produkte und Kooperationen.",
+        "Auszahlungen von X sind Betriebseinnahmen. Vertragspartner und Sitz stehen in den Bedingungen; wichtig für die Umsatzsteuer.",
+        "Stand 12/2026: Die X-Hilfe (help.x.com) war für automatische Prüfung gesperrt; Schwellenwerte deshalb bewusst nicht genannt."
+      ]
     },
     "build-in-public": {
+      "description": "Build in Public heißt: Du berichtest offen über dein Projekt, Zahlen, Fehler und Entscheidungen. Auf X ist das ein verbreitetes Format, das Vertrauen aufbaut, wenn die Zahlen stimmen.",
       "extendedNotes": [
-        "**Build-in-Public-Format**: monatliche Revenue-Reports, Failures, Lessons-Learned. Authentisch + spezifisch.",
-        "**Top-Examples 2026**: ZenStocks (MRR-Tweets), Pieter Levels (Nomad List), Indie Praxis-Tippers Community.",
-        "**Privacy vs Transparency Balance**: nicht ALLES öffentlich (z.B. genaue Mitarbeiter-Zahlen), aber MRR/Growth/Setbacks ja.",
-        "**Conversion zu Sales**: Build-in-Public-Audience konvertiert oft 2-3x höher zu eigenen Produkten als kalte Audience.",
-        "**Risiko**: Vergleichs-Pressure + Burnout durch öffentliche Erwartungen. Plane Pause-Phasen ein."
-      ],
-      "description": "X-Audience belohnt Transparenz. Updates über eigenes Business (MRR, Growth, Failures) ziehen Follower + Trust."
+        "Formate: monatlicher Bericht mit Umsatz und Kosten, ein Fehler und was du geändert hast, eine Entscheidung mit Begründung.",
+        "Nur echte, belegbare Zahlen veröffentlichen; Screenshots aus dem Dashboard wirken glaubwürdiger als runde Beträge.",
+        "Nicht alles teilen: Kundendaten, Verträge, Zahlen von Partnern bleiben privat.",
+        "Risiko: Öffentlicher Druck und Vergleiche. Plane Pausen ein, ohne dich dafür zu rechtfertigen."
+      ]
     }
   },
   "creator-pinterest": {
     "pinterest-fit": {
       "extendedNotes": [
-        "**Top-Niches auf Pinterest 2026**: Home-Decor, Beauty/Skincare, Mode/Outfits, Rezepte, DIY, Hochzeit/Events, Reise-Planung, Fitness, Garten, Kinderzimmer.",
-        "**Schwache Niches**: B2B-SaaS, Tech-Reviews, Politik, Gaming, Crypto. Skippen.",
-        "**Conversion-Math**: 1.000 Pin-Impressions ergeben typisch 50-100 Klicks (5-10 % CTR, sehr hoch vs Social-Media). Bei 5 % Sales-Conversion = 2,5-5 Sales pro 1.000 Impressions.",
-        "**Lifetime-Value pro Pin**: gut performende Pins bringen 6-12 Monate konstant Traffic, vs TikTok 24-72h. Long-Tail-Marketing-Channel.",
-        "**Pinterest = Search-Engine**: Behave wie SEO, nicht wie Social-Media. Keyword-Optimierung + Long-Form-Description."
+        "Pinterest funktioniert wie eine visuelle Suchmaschine: Leute suchen nach Ideen und Lösungen und speichern Pins für später. Das passt zu Themen mit Bildern und Anleitungen, z. B. Wohnen, Rezepte, Mode, DIY, Garten, Hochzeit, Reisen, Fitness.",
+        "Schwer haben es Themen ohne visuellen Bezug oder mit kurzer Halbwertszeit (Tagesnachrichten).",
+        "Geld verdienst du auf Pinterest vor allem über Klicks auf deine Website, deinen Shop oder Affiliate-Links. Kooperationen mit Marken werden außerhalb von Pinterest vereinbart; Pinterest stellt nur das Label „Bezahlte Partnerschaft“ bereit.",
+        "Teste die Nachfrage vorher: Pinterest-Suche und Pinterest Trends zeigen, welche Begriffe zu deinem Thema gesucht werden."
+      ],
+      "externalLinks": [
+        {
+          "label": "Pinterest Trends",
+          "url": "https://trends.pinterest.com"
+        }
       ]
     },
     "business-account-setup": {
       "checklist": [
-        "Personal-Account zu Business-Account konvertieren (kostenlos)",
-        "Profile-Optimierung: Profilbild (Brand-Logo), Bio (Niche + USP), Header-Image",
-        "Domain-Verifizierung: Meta-Tag oder DNS-TXT-Record → schaltet Analytics + Rich-Pins frei",
-        "Rich-Pins aktivieren: Product-Pins (Live-Preis + Availability) + Recipe-Pins + Article-Pins",
-        "Pinterest-Tag installieren (Webseite): Conversion-Tracking für Pinterest-Traffic",
-        "Boards-Strategie: 20-50 themed Boards (z.B. 'Skincare Routines Morning' / 'Skincare Reviews'), KONSISTENT in Topic + Cover-Bild"
+        "Unternehmenskonto anlegen oder privates Konto umstellen (kostenlos)",
+        "Profil: Name mit Suchbegriff, Profilbild, kurze Beschreibung",
+        "Website beanspruchen (Meta-Tag oder DNS-Eintrag), damit Pins deiner Seite zugeordnet werden und du Statistiken bekommst",
+        "Pinterest-Tag auf der Website installieren, wenn du Verkäufe oder Anmeldungen messen willst; im Cookie-Banner einbinden",
+        "Für Shops: Produktkatalog verbinden (z. B. über die Shopify-App von Pinterest)",
+        "Boards nach Themen anlegen, die Leute suchen (z. B. „Kleine Küche einrichten“), statt nach Formaten"
       ],
       "externalLinks": [
         {
           "label": "Pinterest Business",
           "url": "https://business.pinterest.com"
+        },
+        {
+          "label": "Pinterest-Hilfe: Produktspezifikationen",
+          "url": "https://help.pinterest.com/en/business/article/pinterest-product-specs"
         }
       ]
     },
     "pin-strategy": {
       "checklist": [
-        "Pin-Format-Mix: 60 % Standard-Pin (1000x1500 px, statisch), 30 % Idea-Pin (Multi-Page Stories), 10 % Video-Pin",
-        "Aspect-Ratio: 2:3 (1000x1500 px) ist Standard. KEINE Square-Pins (Algo-Penalty)",
-        "Design-Formula: Big-Text-Overlay + Beispiel-Bild + Branded-Color + URL-Watermark",
-        "Title-Formula: Keyword + Benefit (z.B. '5 Skincare-Routines für sensible Haut über 40')",
-        "Description: 200-500 Zeichen mit Keywords + Hashtags (5-10) + CTA",
-        "Posting-Frequenz: 5-15 Pins/Tag in den ersten 90 Tagen, danach 3-5/Tag stabil",
-        "Tailwind (Scheduling-Tool): 13-25 $/Mon für Auto-Schedule + Best-Time-Optimization"
+        "Seit 2023 gibt es ein einheitliches Pin-Format: Bild, Video oder mehrere Seiten; Links sind in allen Pins möglich (die früheren Idea Pins sind darin aufgegangen)",
+        "Format: Pinterest empfiehlt 2:3, also 1000 × 1500 Pixel; höhere Formate werden im Feed abgeschnitten",
+        "Titel bis 100 Zeichen, Beschreibung bis 800 Zeichen (Pinterest-Spezifikation für Standard-Pins)",
+        "Video: 4 Sekunden bis 15 Minuten, empfohlen 6 bis 15 Sekunden, Formate 1:1, 2:3, 4:5 oder 9:16",
+        "Gestaltung: Bild, das das Ergebnis zeigt, plus kurzer Text-Overlay mit dem Suchbegriff",
+        "Mehrere Pin-Varianten pro Inhalt (anderes Bild, anderer Titel) statt denselben Pin immer wieder",
+        "Regelmäßig pinnen, lieber gleichmäßig über die Woche als alles an einem Tag; Planung über die Planungsfunktion von Pinterest oder Tailwind"
       ],
       "externalLinks": [
         {
-          "label": "Canva (Pin-Design)",
-          "url": "https://www.canva.com"
+          "label": "Pinterest-Hilfe: Produktspezifikationen",
+          "url": "https://help.pinterest.com/en/business/article/pinterest-product-specs"
+        },
+        {
+          "label": "Pinterest Newsroom: ein Pin-Format für alles (11.05.2023)",
+          "url": "https://newsroom.pinterest.com/news/introducing-an-easier-way-to-create-and-inspire-on-pinterest/"
+        },
+        {
+          "label": "Anbieter: Canva Pro",
+          "url": "/anbieter/canva-pro"
+        },
+        {
+          "label": "Tailwind (Pinterest-Planer)",
+          "url": "https://www.tailwindapp.com"
         }
       ]
     },
     "pinterest-seo": {
       "checklist": [
-        "Keyword-Recherche: Pinterest-Suche-Autocomplete für jeden Suchbegriff testen",
-        "Top-Keywords pro Niche: kombinieren in Pin-Title, Description, Board-Names, Profil-Bio",
-        "Saisonale Pins: Pinterest Predicts (Stand 2026) zeigt Trends 6-12 Monate vorab, Pins früh erstellen",
-        "Board-Names: Keyword-haltig (z.B. 'Easy Vegan Dinner Recipes' statt 'My Recipes')",
-        "Pin-Description: erste 60 Zeichen sind Title-Tag-Äquivalent, Keyword vorne",
-        "Hashtags: 5-10 spezifische (kein #fyp), Mix aus Long-Tail + Generic",
-        "Pin-zu-Pin-Linking: ähnliche Pins als 'Verwandte Pins' im Board gruppieren"
+        "Suchbegriffe sammeln: Pinterest-Suchleiste (Vorschläge beim Tippen) und Pinterest Trends",
+        "Suchbegriff in Pin-Titel, Beschreibung, Board-Namen und Profil verwenden, natürlich formuliert",
+        "Saisonale Themen 2 bis 3 Monate vorher pinnen; Pinterest Trends zeigt, wann Suchanfragen steigen",
+        "Board-Namen beschreibend statt kreativ („Vegane Abendessen schnell“ statt „Lecker“)",
+        "Einige Link-Kürzer unterstützt Pinterest nicht; direkte Links verwenden"
       ],
       "externalLinks": [
         {
@@ -12091,23 +12860,41 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://trends.pinterest.com"
         },
         {
-          "label": "Pinterest Predicts (Saison-Trends)",
+          "label": "Pinterest Predicts (Trendbericht)",
           "url": "https://business.pinterest.com/pinterest-predicts/"
         }
       ],
-      "description": "Pinterest ist Search-Engine. SEO-Strategie ähnlich Google: Keyword-Research + On-Pin-Optimization."
+      "description": "Pinterest arbeitet wie eine Suchmaschine: Begriffe in Titel, Beschreibung und Board-Namen entscheiden mit, bei welchen Suchen dein Pin erscheint."
     },
     "pinterest-monetisierung": {
       "checklist": [
-        "**Pfad 1: Affiliate-Links direkt im Pin** (erlaubt seit 2023): Amazon PartnerNet, Awin, direct-Brands. Conversion 3-8 % typisch",
-        "**Pfad 2: Eigener Shop** (Top-Skalierung): Brand-Owner + Pinterest = Goldmine. Shopify-Native-Pinterest-Integration",
-        "**Pfad 3: Newsletter-Funnel**: Pin → Lead-Magnet-Landing → Newsletter. Bei 1.000 Pin-Klicks/Tag × 5 % Newsletter-Conversion = 50 Subs/Tag",
-        "**Pfad 4: Sponsored-Pins (selten)**: Brand-Deals für Pin-Erstellung. Standard-Pricing 200-1.000 € pro Sponsored-Pin bei mid-tier Pinterest-Creators",
-        "**Pfad 5: Pinterest-Ads (für Brand-Owner)**: 0,10-0,50 € CPC, eine der besten ROAS-Channels für E-Commerce/D2C ab 2026",
-        "Werbekennzeichnung: Affiliate-Links + Sponsored-Pins müssen mit '#Werbung' in Description gekennzeichnet sein",
-        "Tracking: Pinterest-Tag + UTM-Parameter pro Pin für Conversion-Attribution"
+        "Affiliate-Links sind erlaubt: Pinterest verlangt Transparenz über den kommerziellen Charakter und die Links, originelle Inhalte und einen sparsamen Einsatz; keine Fake-Konten zum Speichern",
+        "Bezahlte Kooperationen: Pinterest verlangt eine klare Offenlegung, z. B. „#ad“ oder das Label „Bezahlte Partnerschaft“ (nur in der Pinterest-App, unter erweiterten Einstellungen); das Label lässt sich nach dem Veröffentlichen nicht mehr hinzufügen",
+        "Für deutsches Publikum zusätzlich „Werbung“ oder „Anzeige“ in Titel oder Beschreibung (§ 5a Abs. 4 UWG)",
+        "Eigener Shop: Produktkatalog verbinden, Produkt-Pins erstellen",
+        "Newsletter: Pin → Seite mit Anmelde-Anreiz → E-Mail-Liste",
+        "Pinterest Ads für Shops: im Werbeanzeigenmanager mit kleinem Testbudget; Verkäufe über den Pinterest-Tag messen",
+        "Messen: Pinterest-Statistiken plus UTM-Parameter in den Links"
       ],
-      "description": "Pinterest hat 2024-2026 keine eingebaute Creator-Monetarisierung (kein Creator-Fund). Monetarisierung via External-Traffic."
+      "description": "Einnahmen entstehen auf Pinterest vor allem über Klicks auf deine Seite: Affiliate-Links, eigener Shop, Newsletter, Kooperationen mit Marken oder Werbeanzeigen für deine Produkte.",
+      "externalLinks": [
+        {
+          "label": "Pinterest: Richtlinien für kommerzielle Inhalte",
+          "url": "https://policy.pinterest.com/en/commercial-and-branded-content-guidelines"
+        },
+        {
+          "label": "Pinterest-Hilfe: Bezahlte Partnerschaften für Creator",
+          "url": "https://help.pinterest.com/en/business/article/paid-partnerships-for-creators"
+        },
+        {
+          "label": "Anbieter: Awin",
+          "url": "/anbieter/awin"
+        },
+        {
+          "label": "Amazon PartnerNet: Vergütungssätze",
+          "url": "https://partnernet.amazon.de/help/node/topic/GRXPHT8U84RAYDXZ"
+        }
+      ]
     }
   },
   "coach-1-on-1": {
@@ -14454,11 +15241,18 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Rolle festlegen: Verkäufer, Affiliate-Creator oder beides",
         "Alter prüfen: TikTok Shop erst ab 18",
         "Produktliste: Elektro? Batterien/Akkus? Kosmetik? Lebensmittel?",
-        "Zielmärkte: nur Deutschland oder auch Privatkunden im EU-Ausland?"
+        "Zielmärkte: nur Deutschland oder auch Privatkunden im EU-Ausland?",
+        "Marge grob rechnen: Verkaufspreis minus 9 % TikTok-Provision (bestimmte Elektronik effektiv 7 %), minus Creator-Provision, minus Versand und Verpackung"
       ],
       "externalLinks": [
-        { "label": "TikTok Newsroom: Ein Jahr TikTok Shop in Deutschland", "url": "https://newsroom.tiktok.com/tiktokshop-1-jahr?lang=de-DE" },
-        { "label": "Gratis: TikTok-Shop-Checkliste", "url": "https://gruenderx.de/tiktok-shop-checkliste" }
+        {
+          "label": "TikTok Newsroom: Ein Jahr TikTok Shop in Deutschland",
+          "url": "https://newsroom.tiktok.com/tiktokshop-1-jahr?lang=de-DE"
+        },
+        {
+          "label": "Gratis: TikTok-Shop-Checkliste",
+          "url": "https://gruenderx.de/tiktok-shop-checkliste"
+        }
       ]
     },
     "gewerbe": {
@@ -14467,19 +15261,39 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Tätigkeit z. B. „Online-Handel mit … sowie Erbringung von Werbe- und Affiliate-Leistungen über soziale Medien“",
         "Beginn-Datum realistisch angeben, ab da läuft die Monatsfrist für den Fragebogen"
       ],
-      "warning": "Eine zu enge Tätigkeitsbeschreibung (nur „Influencer“) deckt eigenen Warenverkauf nicht ab, dann ist eine Ummeldung nötig."
+      "warning": "Eine zu enge Tätigkeitsbeschreibung (nur „Influencer“) deckt eigenen Warenverkauf nicht ab, dann ist eine Ummeldung nötig.",
+      "externalLinks": [
+        {
+          "label": "Tool: Gewerbeanmeldung-Wizard",
+          "url": "/tools/gewerbeanmeldung-wizard"
+        },
+        {
+          "label": "Ratgeber: TikTok-Shop-Verkäufer werden",
+          "url": "/ratgeber/tiktok-shop-verkaeufer-werden"
+        }
+      ]
     },
     "fragebogen": {
       "checklist": [
         "ELSTER-Konto (Zertifikat kommt per Post, Vorlauf einplanen)",
         "Fragebogen zur steuerlichen Erfassung für Einzelunternehmen ausfüllen",
         "Umsatzschätzung für dieses und nächstes Jahr, sie entscheidet über Kleinunternehmer und Voranmeldungs-Rhythmus",
-        "Registrierungsweg wählen: ohne Handelsregister als gewerbliche:r Verkäufer:in (Steuernummer reicht), als e.K. oder GbR zusätzlich USt-IdNr beim BZSt beantragen"
+        "Registrierungsweg wählen: ohne Handelsregister als gewerbliche:r Verkäufer:in (Steuernummer reicht), als e.K. oder GbR zusätzlich USt-IdNr beim BZSt beantragen",
+        "Fragebogen innerhalb eines Monats nach Beginn abgeben (§ 138 AO)"
       ],
       "externalLinks": [
-        { "label": "ELSTER", "url": "https://www.elster.de" },
-        { "label": "BZSt: USt-IdNr beantragen", "url": "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/umsatzsteuer-identifikationsnummer_node.html" },
-        { "label": "TikTok Seller University: Registrierung als Einzelunternehmer", "url": "https://seller-de.tiktok.com/university/essay?knowledge_id=6339509542340373&lang=de-DE" }
+        {
+          "label": "ELSTER",
+          "url": "https://www.elster.de"
+        },
+        {
+          "label": "BZSt: USt-IdNr beantragen",
+          "url": "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/umsatzsteuer-identifikationsnummer_node.html"
+        },
+        {
+          "label": "TikTok Seller University: Registrierung als Einzelunternehmer",
+          "url": "https://seller-de.tiktok.com/university/essay?knowledge_id=6339509542340373&lang=de-DE"
+        }
       ],
       "warning": "TikTok versteht unter „Einzelunternehmer“ nur im Handelsregister eingetragene Kaufleute (e.K.), mit normalem Kleingewerbe wählst du „gewerbliche:r Verkäufer:in“."
     },
@@ -14488,16 +15302,28 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
       "checklist": [
         "Geplanten Jahresumsatz schätzen (inkl. viraler Spitzen)",
         "Vorsteuer aus Wareneinkauf gegenrechnen",
-        "Entscheidung im Fragebogen eintragen"
+        "Entscheidung im Fragebogen eintragen",
+        "Überschreitest du im laufenden Jahr 100.000 €, endet die Kleinunternehmerregel ab diesem Umsatz; virale Verkaufsspitzen im Blick behalten",
+        "Wer Werbung bei TikTok oder Meta (Sitz Irland) bucht, schuldet die Umsatzsteuer darauf auch als Kleinunternehmer selbst (Reverse Charge, § 13b Abs. 5 UStG), ohne Vorsteuerabzug"
       ],
       "externalLinks": [
-        { "label": "Ratgeber: Kleinunternehmer 2026", "url": "https://gruenderx.de/ratgeber/kleinunternehmer-2026" }
+        {
+          "label": "Ratgeber: Kleinunternehmer 2026",
+          "url": "https://gruenderx.de/ratgeber/kleinunternehmer-2026"
+        },
+        {
+          "label": "Tool: Kleinunternehmer-Wächter",
+          "url": "/tools/kleinunternehmer-waechter"
+        }
       ]
     },
     "konto": {
       "description": "Ein eigenes Konto für Auszahlungen, Wareneinkauf und Gebühren hält die Buchhaltung sauber und macht Prüfungen einfacher.",
       "externalLinks": [
-        { "label": "Geschäftskonto-Vergleich", "url": "https://gruenderx.de/ratgeber/bestes-geschaeftskonto-gruender-vergleich-2026" }
+        {
+          "label": "Geschäftskonto-Vergleich",
+          "url": "https://gruenderx.de/ratgeber/bestes-geschaeftskonto-gruender-vergleich-2026"
+        }
       ]
     },
     "produktpflichten": {
@@ -14511,11 +15337,45 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "GPSR: Hersteller bzw. verantwortliche Person in der EU, Kontaktdaten und Sicherheitsinformationen im Angebot"
       ],
       "externalLinks": [
-        { "label": "LUCID Verpackungsregister", "url": "https://lucid.verpackungsregister.org" },
-        { "label": "stiftung ear", "url": "https://www.stiftung-ear.de" },
-        { "label": "Ratgeber: LUCID anmelden", "url": "https://gruenderx.de/ratgeber/lucid-verpackungsregister-anmelden" }
+        {
+          "label": "LUCID Verpackungsregister",
+          "url": "https://lucid.verpackungsregister.org"
+        },
+        {
+          "label": "stiftung ear",
+          "url": "https://www.stiftung-ear.de"
+        },
+        {
+          "label": "Ratgeber: LUCID anmelden",
+          "url": "https://gruenderx.de/ratgeber/lucid-verpackungsregister-anmelden"
+        },
+        {
+          "label": "Tool: Vergleich duale Systeme (LUCID)",
+          "url": "/tools/vergleich-lucid"
+        },
+        {
+          "label": "Anbieter: Lizenzero",
+          "url": "/anbieter/lizenzero"
+        },
+        {
+          "label": "Anbieter: Der Grüne Punkt",
+          "url": "/anbieter/der-gruene-punkt"
+        },
+        {
+          "label": "Tool: WEEE-Check",
+          "url": "/tools/weee-check"
+        },
+        {
+          "label": "→ GPSR-Compliance Playbook",
+          "url": "/playbook/gpsr-compliance"
+        }
       ],
-      "warning": "Ohne Registrierung dürfen betroffene Produkte nicht angeboten werden, das gilt unabhängig von der Plattform."
+      "warning": "Ohne Registrierung dürfen betroffene Produkte nicht angeboten werden, das gilt unabhängig von der Plattform.",
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Die LUCID-Registrierung machst du selbst und kostenlos, die Systembeteiligung kaufst du bei einem dualen System. Für kleine Mengen gibt es Online-Shops der Systeme mit Rechner (z. B. Lizenzero ab 39 €/Jahr laut Anbieter, Stand 12/2026).",
+        "Bei Elektro und Batterien kannst du die Registrierung bei der stiftung ear selbst beantragen oder einen Bevollmächtigten bzw. Dienstleister beauftragen; die stiftung ear erhebt dafür Gebühren.",
+        "TikTok führt die GPSR (Allgemeine Produktsicherheitsverordnung) in der Seller University als eigene Produktrichtlinie. Hersteller, verantwortliche Person in der EU und Warnhinweise gehören ins Angebot."
+      ]
     },
     "seller-center": {
       "description": "Registrierung im TikTok Shop Seller Center mit den Unternehmensdaten aus Gewerbeanmeldung und Fragebogen. Name, Anschrift und Steuernummern müssen exakt übereinstimmen.",
@@ -14526,10 +15386,28 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Adressnachweis: z. B. Strom-, Gas-, Wasser-, Handy- oder Internetrechnung",
         "Geschäftskonto (IBAN auf deinen Namen)",
         "Rücksende- und Lageradresse",
-        "Impressumsangaben"
+        "Impressumsangaben",
+        "Rücksendeadresse in der EU, Widerrufsbelehrung und Versandbedingungen vorbereiten",
+        "Nach dem Onboarding prüfen, ob im Seller Center die Mission für neue Verkäufer erscheint (5 Produkte hochladen, dann bis zu 60 Tage 4 % statt 9 % Provision)"
       ],
       "externalLinks": [
-        { "label": "TikTok Shop Seller Center DE", "url": "https://seller-de.tiktok.com" }
+        {
+          "label": "TikTok Shop Seller Center DE",
+          "url": "https://seller-de.tiktok.com"
+        },
+        {
+          "label": "TikTok Seller University: Finanzen und Provision",
+          "url": "https://seller-de.tiktok.com/university/essay?knowledge_id=1531082143074070&lang=de-DE"
+        },
+        {
+          "label": "Anbieter: TikTok Shop Deutschland",
+          "url": "/anbieter/tiktok-shop-de"
+        }
+      ],
+      "extendedNotes": [
+        "Provision laut Seller University (Stand 12/2026): „Innerhalb der EU beträgt die Kommission 9 % auf abgeschlossene Bestellungen“, Mehrwertsteuer inklusive. Grundlage sind laut Formel der Nettoumsatz, die vom Kunden bezahlten Versandkosten und Plattform-Rabatte; die genaue Formel steht in der Seller University.",
+        "Reduzierungen: Für bestimmte Elektronik-Kategorien (auch Geräte aus Kosmetik und Körperpflege) kann effektiv 7 % gelten. Neue Verkäufer erhalten in den ersten 15 Kalendertagen nach dem Onboarding eine Mission und haben dann 15 weitere Tage, um 5 Produkte hochzuladen; danach gilt bis zu 60 Kalendertage 4 %. Als neuer Verkäufer qualifizierst du dich in den EU-Märkten nur einmal.",
+        "Häufiger Grund für Verzögerungen: Name und Anschrift weichen zwischen Gewerbeschein, Steuerbescheid, Ausweis und Bankkonto ab. Vor dem Hochladen abgleichen."
       ]
     },
     "affiliate": {
@@ -14538,18 +15416,55 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Provisionssatz je Produkt festlegen und mit der Marge abgleichen",
         "Samples an Creator dokumentieren",
         "Als Creator: jede Provision und jedes Sample aufzeichnen",
-        "Werbung im Video kennzeichnen"
+        "Werbung im Video kennzeichnen",
+        "Als Verkäufer: Für Samples an Creator kannst du die Einkommensteuer pauschal mit 30 % übernehmen (§ 37b EStG); dann muss der Creator das Sample nicht versteuern. Den Creator darüber schriftlich informieren (§ 37b Abs. 3 EStG)"
       ],
       "externalLinks": [
-        { "label": "Gratis: PR-Paket-Rechner", "url": "https://gruenderx.de/pr-paket-rechner" },
-        { "label": "Finanzamt Hessen: Leitfaden Influencer (Juni 2026)", "url": "https://finanzamt.hessen.de/sites/finanzamt.hessen.de/files/2026-07/leitfaden_zur_besteuerung_von_influencerinnen_und_influencern.pdf" }
+        {
+          "label": "Gratis: PR-Paket-Rechner",
+          "url": "https://gruenderx.de/pr-paket-rechner"
+        },
+        {
+          "label": "Finanzamt Hessen: Leitfaden Influencer (Juni 2026)",
+          "url": "https://finanzamt.hessen.de/sites/finanzamt.hessen.de/files/2026-07/leitfaden_zur_besteuerung_von_influencerinnen_und_influencern.pdf"
+        },
+        {
+          "label": "Ratgeber: PR-Pakete versteuern",
+          "url": "/ratgeber/pr-pakete-versteuern"
+        },
+        {
+          "label": "Ratgeber: TikTok-Shop-Affiliate und Steuern",
+          "url": "/ratgeber/tiktok-shop-affiliate-steuern"
+        },
+        {
+          "label": "§ 37b EStG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/estg/__37b.html"
+        }
+      ],
+      "extendedNotes": [
+        "Die Creator-Provision kommt zur TikTok-Provision hinzu. Rechne beides von deinem Bruttopreis ab, bevor du den Satz festlegst.",
+        "Die Pauschalsteuer nach § 37b EStG gilt einheitlich für alle Zuwendungen eines Wirtschaftsjahres an Geschäftspartner und ist ausgeschlossen, wenn die Aufwendungen je Empfänger und Jahr oder je Zuwendung 10.000 € übersteigen. Sie wird über die Lohnsteuer-Anmeldung abgeführt; das mit dem Steuerberater klären, bevor du es Creatorn zusagst."
       ]
     },
     "meldung-oss": {
       "description": "Nach dem Plattformen-Steuertransparenzgesetz meldet TikTok Verkäufer an das Bundeszentralamt für Steuern, ausgenommen ist nur, wer im Jahr weniger als 30 Verkäufe und zusammen weniger als 2.000 € erzielt. Verkaufst du an Privatkunden im EU-Ausland und überschreitest EU-weit 10.000 € im Jahr, gilt die Umsatzsteuer des Ziellands, dann nutzt du das OSS-Verfahren.",
       "externalLinks": [
-        { "label": "PStTG § 4", "url": "https://www.gesetze-im-internet.de/psttg/__4.html" },
-        { "label": "Ratgeber: OSS-Anmeldung", "url": "https://gruenderx.de/ratgeber/oss-anmeldung" }
+        {
+          "label": "PStTG § 4",
+          "url": "https://www.gesetze-im-internet.de/psttg/__4.html"
+        },
+        {
+          "label": "Ratgeber: OSS-Anmeldung",
+          "url": "https://gruenderx.de/ratgeber/oss-anmeldung"
+        },
+        {
+          "label": "§ 3c UStG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__3c.html"
+        }
+      ],
+      "extendedNotes": [
+        "OSS-Teilnahme zeigst du beim BZSt an, und zwar vor Beginn des Quartals, ab dem du das Verfahren nutzen willst (§ 18j Abs. 1 UStG). Die 10.000-€-Grenze zählt Fernverkäufe in alle anderen EU-Länder zusammen, im Vorjahr und im laufenden Jahr (§ 3c Abs. 4 UStG).",
+        "Die Plattform-Meldung nach PStTG ist keine Steuer. Sie sorgt aber dafür, dass das Finanzamt deine Umsätze kennt; deine Steuererklärung sollte dazu passen."
       ]
     },
     "buchhaltung": {
@@ -14558,7 +15473,27 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         "Abrechnungen monatlich herunterladen und ablegen",
         "Erlöse, Gebühren und Provisionen getrennt buchen",
         "Bei Regelbesteuerung: Voranmeldung fristgerecht",
-        "Jahresende: Anlage EÜR und Anlage G"
+        "Jahresende: Anlage EÜR und Anlage G",
+        "Gratis-Samples, die du als Verkäufer verschickst, als Werbeaufwand buchen",
+        "Bei Regelbesteuerung prüfen, wie TikTok die Provision abrechnet (Rechnung mit oder ohne Umsatzsteuer) und entsprechend buchen"
+      ],
+      "externalLinks": [
+        {
+          "label": "Anbieter: Lexware Office",
+          "url": "/anbieter/lexoffice"
+        },
+        {
+          "label": "Anbieter: sevDesk",
+          "url": "/anbieter/sevdesk"
+        },
+        {
+          "label": "Anbieter: Billbee (Bestellungen aus mehreren Kanälen)",
+          "url": "/anbieter/billbee"
+        },
+        {
+          "label": "Tool: Anlage EÜR",
+          "url": "/tools/anlage-euer"
+        }
       ]
     }
   },
