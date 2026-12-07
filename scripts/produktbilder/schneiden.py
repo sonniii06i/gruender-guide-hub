@@ -7,13 +7,13 @@ ZIEL = sys.argv[1]
 os.makedirs(ZIEL, exist_ok=True)
 RAHMEN = ['dashboard','fse-wizard','steuerkalender','guide-tiktok','gewerbeanmeldung','felix','lucid','schwellen','shop-profit','rechnung']
 MOBIL = {  # name: (y, hoehe) in css-px der 390er-Aufnahme, Schnitt jeweils an einer Karten- oder Zeilengrenze
-  'dashboard': (419, 455), 'felix': (85, 477), 'fse-wizard': (394, 523), 'guide-tiktok': (630, 555),
-  'lucid': (432, 514), 'steuerkalender': (1201, 465), 'rechnung': (4583, 452),
+  'dashboard': (49, 455), 'felix': (100, 477), 'fse-wizard': (447, 523), 'guide-tiktok': (348, 555),
+  'lucid': (476, 514), 'steuerkalender': (1427, 465), 'rechnung': (4612, 452),
 }
 AUS = {  # name: (x, y, breite, hoehe) in css-px der 1425er-Aufnahme; die Karten zeigen nur den oberen Teil
-  'steuerkalender': (651, 291, 752, 600), 'rechnung': (279, 531, 1124, 520),
-  'tiktok-check': (319, 680, 788, 600), 'pr-rechner': (319, 652, 788, 600), 'influencer-check': (319, 680, 788, 600),
-  'lucid': (383, 340, 916, 492), 'fse-wizard': (279, 326, 1124, 630), 'gewerbeanmeldung': (279, 458, 1124, 700),
+  'steuerkalender': (651, 345, 752, 600), 'rechnung': (279, 558, 1124, 520),
+  'tiktok-check': (319, 693, 788, 600), 'pr-rechner': (319, 665, 788, 600), 'influencer-check': (319, 693, 788, 600),
+  'lucid': (383, 367, 916, 492), 'fse-wizard': (279, 355, 1124, 630), 'gewerbeanmeldung': (279, 476, 1124, 700),
 }
 GALERIE = ['uebersicht', 'rechtsform', 'steuerkalender', 'anbieter', 'runway']
 import json

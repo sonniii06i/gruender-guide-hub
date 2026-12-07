@@ -1,4 +1,4 @@
-// Ansichten der App (aufgenommen 22.11.2026 lokal mit gestellter Sitzung und
+// Ansichten der App (aufgenommen 07.12.2026 lokal mit gestellter Sitzung und
 // Beispieldaten: Konto „Mara Beispiel“, Muster-Firma, erfundene Rechnungsposten;
 // es geht dabei nichts an den Server). Aufnahme und Zuschnitt:
 // scripts/produktbilder/ (Rahmen 2850×1550 → 1600/720 px, Handy 780 px breit,

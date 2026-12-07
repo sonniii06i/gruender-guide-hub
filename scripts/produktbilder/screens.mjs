@@ -152,6 +152,8 @@ for (const [art, breite, hoehe] of [['desktop', 1425, 775], ['mobil', 390, 844]]
         window.scrollTo(0, 0);
         document.querySelectorAll('[data-sonner-toaster]').forEach((x) => x.remove());
         if (isMobil) document.querySelectorAll('nav[aria-label="App-Navigation"]').forEach((x) => x.remove());
+        // Unten angeheftete Leisten (z. B. „Kurs starten“) lägen in der Ganzseiten-Aufnahme mitten im Inhalt.
+        if (isMobil) document.querySelectorAll('body *').forEach((x) => { if (getComputedStyle(x).position === 'fixed' && x.getBoundingClientRect().top > innerHeight / 2) x.style.display = 'none'; });
       }, art === 'mobil');
       await s.waitForTimeout(200);
       const h = await s.evaluate(() => document.documentElement.scrollHeight);
