@@ -8303,189 +8303,198 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "crowdfunding-token": {
     "modell-wahl": {
       "checklist": [
-        "Funding-Bedarf definieren (Round-Size)",
-        "Story-Stärke bewerten: Hat dein Produkt Crowd-Appeal?",
-        "Käufer-/Investoren-Profile: Privat-Investoren (Equity-CF) vs. Early-Adopters (Kickstarter) vs. Crypto-Native",
-        "Plattform-Fees vergleichen (5-12 % je Modell)",
-        "Compliance-Aufwand prüfen (Token = höchster Aufwand)"
+        "Kapitalbedarf und Zeitpunkt festlegen: Wie viel brauchst du, bis wann, wofür genau (Produktion, Team, Marketing)?",
+        "Was willst du abgeben? Equity-Crowdfunding kostet Anteile oder eine Gewinnbeteiligung, Reward-Crowdfunding kostet Ware, ein Token kostet Regulierungsaufwand",
+        "Wer soll zahlen? Anleger, die Rendite wollen (Equity), Kunden, die vorbestellen (Reward), oder Krypto-Käufer (Token)",
+        "Rechtsform prüfen: Ein öffentliches Token-Angebot nach MiCA darf nur eine juristische Person machen (Art. 4 Abs. 1 lit. a MiCA), also z. B. GmbH oder UG",
+        "Gebühren der Plattform vergleichen (Stand 12/2026): Companisto 15 % der eingesammelten Summe, Startnext 5–14 % plus Zahlungskosten, Kickstarter 5 % plus Zahlungsgebühren",
+        "Aufwand ehrlich schätzen: Jede Variante braucht vorher eine Community, die mitzieht. Ohne eigene Reichweite tragen Plattformen allein keine Kampagne"
       ],
       "externalLinks": [
         {
-          "label": "Companisto",
-          "url": "https://www.companisto.com"
+          "label": "BaFin: Crowdfunding verstehen (Risiken, Informationsblätter)",
+          "url": "https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/crowdfunding/crowdfunding_node.html"
         },
         {
-          "label": "Seedmatch",
-          "url": "https://www.seedmatch.de"
+          "label": "Companisto (Equity, Pool-Modell)",
+          "url": "/anbieter/companisto"
         },
         {
-          "label": "Kickstarter",
-          "url": "https://www.kickstarter.com"
+          "label": "Startnext (Reward, DACH)",
+          "url": "/anbieter/startnext"
         },
         {
-          "label": "Indiegogo",
-          "url": "https://www.indiegogo.com"
+          "label": "Kickstarter (Reward, international)",
+          "url": "/anbieter/kickstarter"
         },
         {
-          "label": "BaFin MiCAR-Info",
-          "url": "https://www.bafin.de"
+          "label": "BaFin: MiCAR-Überblick",
+          "url": "https://www.bafin.de/DE/Aufsicht/MiCAR/MiCAR_node.html"
         }
       ],
       "extendedNotes": [
-        "**Equity-Crowdfunding** (Companisto, Seedmatch): Investoren bekommen Anteile (typisch via Genussrechte oder partiarisches Darlehen). Sweet-Spot 250k-3M Round-Size. Zielgruppe: D2C-Brands, Tech-Startups mit Story.",
-        "**Reward-Crowdfunding** (Kickstarter, Indiegogo): Backer 'kaufen' Produkt vor Launch. KEIN Anteils-Transfer. Sweet-Spot Hardware/Innovation-Products. Pre-Order = validierte Marktforschung + Working-Capital.",
-        "**Token-Launch / Security Token Offering (STO)**: Crypto-Tokens als Anteils-Form. Seit MiCAR (1.1.2024) lizenz-Pflicht in EU. Komplex + teuer, aber globale Reichweite.",
-        "**Initial Coin Offering (ICO)** ohne MiCAR-Compliance: in EU rechtlich riskant ab 2024, meiden außer mit Vollzeit-Compliance-Setup.",
-        "**Best-Fit Decision**: Brand mit Story → Equity-CF · Hardware mit Pre-Order-Potential → Kickstarter · Crypto/Web3-Native → Token (mit Vollzeit-Compliance)."
+        "**Equity-Crowdfunding (Crowdinvesting):** Viele Anleger beteiligen sich mit kleinen Beträgen. In Deutschland läuft das entweder über Plattformen mit EU-Zulassung als Schwarmfinanzierungsdienstleister (ECSP-VO, bis 5 Mio € je Projektträger in 12 Monaten) oder über Vermögensanlagen wie Nachrangdarlehen nach dem Vermögensanlagengesetz (Befreiung bis 6 Mio € in 12 Monaten, § 2a VermAnlG). Details im Guide „Crowdfunding-Track: Equity“.",
+        "**Reward-Crowdfunding:** Unterstützer zahlen vorab und bekommen ein Produkt oder eine Gegenleistung. Keine Anteile, kein Finanzaufsichtsrecht, aber Verbraucherrecht und Umsatzsteuer gelten. Details im Guide „Crowdfunding-Track: Reward“.",
+        "**Token-Launch:** Für Token, die weder Stablecoin (E-Geld-Token, EMT) noch vermögenswertereferenzierter Token (ART) sind, verlangt MiCA ein Kryptowerte-Whitepaper, das spätestens 20 Arbeitstage vor Veröffentlichung an die BaFin geht. Eine Genehmigung gibt es nicht. Verkörpert der Token Gewinn- oder Anteilsrechte, ist er meist ein Finanzinstrument und fällt aus MiCA heraus ins Wertpapierrecht (Art. 2 Abs. 4 MiCA). Details im Guide „Crowdfunding-Track: Token-Launch“.",
+        "**Faustregel:** Hast du ein greifbares Produkt und Käufer, die darauf warten, ist Reward oft der kürzeste Weg. Hast du ein Unternehmen mit Wachstumsplan und eine Marke, hinter der Fans stehen, passt Equity. Ein Token lohnt nur, wenn er im Produkt eine echte Funktion hat, nicht als Finanzierungstrick."
       ]
     },
     "equity-cf-setup": {
       "checklist": [
-        "Plattform-Auswahl: Companisto (B2C-Brand-Fokus), Seedmatch (Tech-Startup-Fokus)",
-        "Plattform-Pitch: 30-min-Call mit Plattform-Team, Bewertungs-Range klären",
-        "Voraussetzung: GmbH/UG (kein Einzelunternehmen), saubere Buchhaltung, Cap-Table",
-        "Vermögensanlagen-Informationsblatt (VIB) für Investoren, Pflicht-Doku",
-        "Vermögensanlagen-Verkaufsprospekt ab > 8M € Volumen oder > 200k pro Investor",
-        "Marketing-Material: Pitch-Video, Bilder, Investoren-Pitch-Deck",
-        "Mindest-Funding-Schwelle (typisch 100-500k €): wenn nicht erreicht → Geld zurück",
-        "Maximum-Funding-Schwelle definieren (typisch 2-3M €)",
-        "Investor-Limits: max 1.000 € pro Privat-Investor (ab 1k € Selbstauskunft, > 10k € Reichen-Status)",
-        "Kampagnen-Dauer 30-90 Tage typisch",
-        "Post-Funding-Reporting: jährliche Investor-Updates Pflicht"
+        "Weg wählen: ECSP-Plattform (Wertpapiere oder Darlehen, Anlagebasisinformationsblatt, bis 5 Mio € in 12 Monaten) oder Vermögensanlage über eine Plattform mit § 34f-GewO-Erlaubnis (Vermögensanlagen-Informationsblatt, bis 6 Mio € in 12 Monaten nach § 2a VermAnlG)",
+        "Voraussetzung: Kapitalgesellschaft (GmbH/UG oder AG), saubere Buchhaltung, aktuelle Gesellschafterliste, Jahresabschlüsse",
+        "Erstgespräch mit 2–3 Plattformen führen: Bewertung, Instrument, Pooling, Gebühren, Zeitplan, Pflichten nach der Runde schriftlich geben lassen",
+        "Instrument verstehen: Wandeldarlehen, Nachrangdarlehen, Genussrechte oder echte Anteile über eine Poolgesellschaft. Jedes Instrument hat andere Folgen für spätere VC-Runden",
+        "Informationsblatt erstellen: das Anlagebasisinformationsblatt erstellt der Projektträger, also du (Art. 23 Abs. 2 ECSP-VO), höchstens sechs DIN-A4-Seiten",
+        "Anlegergrenzen kennen: Bei Vermögensanlagen nach § 2a VermAnlG darf ein Privatanleger 1.000 € investieren, mit Selbstauskunft bis 10.000 € bzw. bis zum Zweifachen seines Monatsnettos, höchstens 25.000 €",
+        "Kampagnenmaterial: Video, Pitch-Deck, Finanzplan, Team, Risiken. Alles, was du zeigst, muss zum Informationsblatt passen",
+        "Mindest- und Maximalsumme festlegen: Wird die Mindestsumme verfehlt, gehen die Zusagen in der Regel zurück",
+        "Zeit einplanen: Vorbereitung mit der Plattform mehrere Wochen, Kampagne meist 4–8 Wochen"
       ],
       "externalLinks": [
         {
-          "label": "Companisto Founder-Info",
-          "url": "https://www.companisto.com/founder"
+          "label": "Companisto: FAQ für Startups und Investoren",
+          "url": "https://www.companisto.com/de/faq"
         },
         {
-          "label": "Seedmatch Gründer-Info",
-          "url": "https://www.seedmatch.de/startup"
+          "label": "§ 2a VermAnlG (Befreiung für Schwarmfinanzierungen)",
+          "url": "https://www.gesetze-im-internet.de/vermanlg/__2a.html"
         },
         {
-          "label": "BaFin Crowdinvesting-Hinweise",
-          "url": "https://www.bafin.de"
+          "label": "ECSP-VO (EU) 2020/1503 im Volltext",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32020R1503"
+        },
+        {
+          "label": "BaFin: Betrieb einer Schwarmfinanzierungsplattform",
+          "url": "https://www.bafin.de/DE/unternehmen-maerkte/erlaubnis-registrierung/fintech/schwarmfinanzierung/schwarmfinanzierung_node.html"
         }
       ],
       "extendedNotes": [
-        "Companisto Pricing 2026: 10 % Funding-Fee + 4 % auf Folge-Runden (Carry). Ähnlich bei Seedmatch.",
-        "Equity-CF-Realität DACH: Top-Kampagnen sammeln 1-3M €. Average ist 300-700k €. Erfolgsquote ~70 % (von angenommenen Kampagnen).",
-        "VC-Compatibility: Equity-CF macht spätere VC-Runde schwerer (zu viele Kleininvestoren im Cap-Table). Strategie: Pooling-Vehicle (zweckgebundene GmbH bündelt Crowd-Investoren)."
+        "**Gebühren (Stand 12/2026):** Companisto nennt eine erfolgsabhängige Provision von 15 % der eingesammelten Investitionssumme, die das Startup zahlt, plus eine Carry-Fee von 15 % auf Gewinne der Anleger (companisto.com/de/faq). Andere Plattformen nennen ihre Konditionen meist erst im Gespräch. Lass dir alles schriftlich geben.",
+        "**Companisto arbeitet nicht unter ECSP:** Laut eigener FAQ operiert Companisto „bewusst nicht unter dem European Crowdfunding Service Provider (ECSP) Regime“. Privatanleger investieren ab 250 € über eine Poolgesellschaft, Anleger erhalten ein Vermögensanlagen-Informationsblatt (VIB).",
+        "**Seedmatch:** seedmatch.de leitet seit 2025 auf onecrowd.de weiter. Vor Gesprächen den aktuellen Status der Plattform prüfen (Handelsregister, Insolvenzbekanntmachungen).",
+        "**ECSP-Plattformen** stehen im Register der ESMA. Invesdor gibt zum Beispiel an, nach der EU-ECSP-Verordnung lizenziert zu sein.",
+        "**Selbst machen oder abgeben:** Die Kampagne macht die Plattform mit dir. Das Informationsblatt und die Verträge prüft besser ein Anwalt mit Kapitalmarktrecht, die Kosten dafür nennt dir die Kanzlei nach Umfang. Hol mindestens zwei Angebote ein."
       ]
     },
     "reward-cf-kickstarter": {
       "checklist": [
-        "Plattform-Wahl: Kickstarter (höchste Reach, USA-zentriert), Indiegogo (flexibler, weniger Reichweite), Startnext (DACH-spezifisch)",
-        "Pre-Launch-Phase 4-12 Wochen: Email-Liste aufbauen (Ziel 5.000-50.000 Subscribers via Pre-Launch-Page)",
-        "Pre-Launch-Tools: Backerkit Launch, ProjectsForce, KickoffLabs",
-        "Marketing-Pre-Launch: Meta + TikTok + Google Ads für Pre-Launch-Email-Sign-Ups (CPL 1-5 €)",
-        "Hauptkampagne 30-60 Tage: Funding-Goal + Reward-Tiers + Stretch-Goals",
-        "Reward-Tiers: 5-10 Stufen, Early-Bird-Discount für erste 24-48h",
-        "Pitch-Video 2-3 min (Conversion-Treiber, 80 % der Backer schauen)",
-        "Update-Cadence während Kampagne: 2-3 Updates/Woche, transparente Kommunikation",
-        "Post-Campaign Backerkit für Survey + Add-On-Verkäufe (oft +20-40 % Revenue)",
-        "Fulfillment-Plan: Lieferung 6-18 Monate nach Kampagne realistisch (kommunizieren!)"
+        "Plattform wählen: Startnext (deutschsprachig, DACH), Kickstarter (international, Alles-oder-nichts), Indiegogo (international)",
+        "Gebühren durchrechnen (Stand 12/2026): Startnext 5 % (Basis), 11 % (Pro) oder 14 % (Premium) Erfolgsprovision plus Transaktionskosten und MwSt; Kickstarter 5 % plus Zahlungsgebühren (laut Kickstarter-Hilfe für Deutschland 3 % + 0,30 € je Unterstützung)",
+        "Herstellkosten je Stück mit Verpackung, Versand und Zoll kalkulieren, bevor du einen Preis festlegst",
+        "Fundingziel = Summe, mit der du wirklich liefern kannst. Ein zu niedriges Ziel ohne Puffer ist der häufigste Grund für spätere Lieferprobleme",
+        "Vorlauf 6–12 Wochen: Landingpage mit E-Mail-Liste, Prototyp-Video, erste Unterstützer persönlich ansprechen",
+        "Belohnungsstufen klar beschreiben: Was, in welcher Variante, voraussichtlicher Liefermonat, Versandkosten je Land",
+        "Kampagne 30–45 Tage, in der ersten Woche regelmäßig Updates",
+        "Nach der Kampagne: Umfrage für Adressen und Varianten, Produktion, Versand, Updates bis zur Lieferung"
       ],
       "externalLinks": [
         {
-          "label": "Kickstarter (Hardware/Tech-Standard)",
-          "url": "https://www.kickstarter.com"
+          "label": "Startnext: Gebührenübersicht",
+          "url": "https://www.startnext.com/hilfe/gebuehren.html"
         },
         {
-          "label": "Indiegogo (flexibler)",
-          "url": "https://www.indiegogo.com"
+          "label": "Kickstarter: Gebühren Deutschland",
+          "url": "https://www.kickstarter.com/help/fees?country=DE"
         },
         {
-          "label": "Startnext (DACH-Plattform)",
-          "url": "https://www.startnext.com"
+          "label": "Startnext im Anbietervergleich",
+          "url": "/anbieter/startnext"
         },
         {
-          "label": "Backerkit (Pre-Launch + Post-Campaign)",
-          "url": "https://www.backerkit.com"
+          "label": "Kickstarter im Anbietervergleich",
+          "url": "/anbieter/kickstarter"
+        },
+        {
+          "label": "Indiegogo im Anbietervergleich",
+          "url": "/anbieter/indiegogo"
         }
       ],
       "extendedNotes": [
-        "Kickstarter-Realität: Top 1 % der Kampagnen sammelt > 100k. Average erfolgreiche Kampagne 50-150k. 60 % aller Kampagnen erreichen NICHT ihr Goal.",
-        "Marketing-Faustregel: 30-50 % vom Funding-Goal als Pre-Launch + Campaign-Marketing-Budget. Ohne Marketing-Push KEINE Skalierung.",
-        "Steuer-Behandlung: Pre-Order = Anzahlung auf Lieferung → USt-pflichtig bei Vereinnahmung (Soll-Versteuerung). Bei Kleinunternehmer-Status irrelevant."
+        "**Startnext-Transaktionskosten:** Startnext gibt die Kosten von Stripe und PayPal pauschal weiter, PayPal zum Beispiel mit 3,5 % + 45 Cent netto je Transaktion. Gebühren fallen nur bei Projekterfolg und Auszahlung an (startnext.com/hilfe/gebuehren.html, Stand 12/2026).",
+        "**Umsatzsteuer:** Bekommt der Unterstützer eine Gegenleistung, ist sein Geld eine Anzahlung. Die Umsatzsteuer entsteht bei Anzahlungen schon mit Vereinnahmung (§ 13 Abs. 1 Nr. 1 Buchst. a Satz 4 UStG). Plane die Steuer in deine Kalkulation ein, wenn du nicht Kleinunternehmer bist.",
+        "**Verbraucherrecht:** Unterstützer sind meist Verbraucher. Liefertermin, Eigenschaften und Rückgaberegeln sollten so beschrieben sein, wie du sie halten kannst. Vor dem Start AGB und Widerrufsbelehrung prüfen lassen, z. B. über die IT-Recht Kanzlei oder eRecht24."
       ]
     },
     "token-launch": {
       "checklist": [
-        "Token-Klassifikation: Asset-Referenced Token (ART), E-Money Token (EMT), Crypto-Asset (Utility), unterschiedliche MiCAR-Anforderungen",
-        "Utility-Token (Plattform-Zugang): einfachste Klasse, weniger Compliance",
-        "ART/EMT (Stablecoins, Tokenized Assets): Vollständige Banking-Lizenz nötig, sehr komplex",
-        "MiCAR White-Paper: 30-100 Seiten, Pflicht-Inhalt definiert (Risk-Disclosure, Tech, Use-of-Funds, etc.)",
-        "BaFin-Notification: White-Paper 20 Werktage vor Launch einreichen",
-        "Smart-Contract-Audit: ConsenSys, Trail of Bits, OpenZeppelin (50-150k €)",
-        "Legal-Opinion: Anwalts-Bestätigung dass Token rechtskonform ist",
-        "KYC/AML-Verfahren: Pflicht für Käufer-Onboarding (Sumsub, Onfido als Tools)",
-        "Custody-Lösung: Wallet-Provider mit BaFin-Lizenz (nur 5-10 in EU)",
-        "Marketing in EU: nur an verifizierte Investoren, transparente Risiko-Offenlegung",
-        "Post-Launch-Reporting: jährliche Compliance-Reports an BaFin"
+        "Token einordnen: E-Geld-Token (EMT), vermögenswertereferenzierter Token (ART) oder „anderer Kryptowert“ (z. B. Utility-Token). Für Gründer kommt fast immer nur die dritte Gruppe infrage",
+        "Prüfen, ob der Token ein Finanzinstrument ist (Anteils- oder Gewinnrechte). Dann gilt nicht MiCA, sondern Wertpapierrecht (Art. 2 Abs. 4 MiCA)",
+        "Anbieter muss eine juristische Person sein (Art. 4 Abs. 1 lit. a MiCA)",
+        "Ausnahmen prüfen: weniger als 150 Personen je Mitgliedstaat, höchstens 1 Mio € in 12 Monaten oder nur qualifizierte Anleger → kein Whitepaper nötig (Art. 4 Abs. 2 MiCA)",
+        "Kryptowerte-Whitepaper nach Art. 6 MiCA erstellen (ESMA-Excel-Vorlage nutzbar)",
+        "Whitepaper spätestens 20 Arbeitstage vor Veröffentlichung an whitepaper@bafin.de senden (Art. 8 MiCA). Die BaFin genehmigt es nicht",
+        "Marketing nur im Einklang mit dem Whitepaper und klar als Werbung erkennbar (Art. 7 MiCA)",
+        "Kleinanleger, die direkt bei dir kaufen, haben 14 Kalendertage Widerrufsrecht (Art. 13 MiCA)",
+        "Smart Contract von einer unabhängigen Firma prüfen lassen, Bericht veröffentlichen",
+        "Wallet- und Verwahrfragen klären: Verwahrung für Kunden ist eine erlaubnispflichtige Kryptowerte-Dienstleistung"
       ],
       "externalLinks": [
         {
-          "label": "MiCAR Volltext (EU 2023/1114)",
-          "url": "https://eur-lex.europa.eu"
+          "label": "MiCA (EU) 2023/1114 im Volltext",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R1114"
         },
         {
-          "label": "BaFin Krypto-Aufsicht",
-          "url": "https://www.bafin.de"
+          "label": "BaFin: MiCAR, Whitepaper-Übermittlung",
+          "url": "https://www.bafin.de/DE/Aufsicht/MiCAR/MiCAR_node.html"
         },
         {
-          "label": "ConsenSys Diligence (Smart-Contract-Audit)",
-          "url": "https://consensys.io/diligence"
-        },
-        {
-          "label": "Trail of Bits (Audit)",
-          "url": "https://www.trailofbits.com"
+          "label": "→ Detail-Guide Token-Launch",
+          "url": "/playbook/crowdfunding-token-launch"
         }
       ],
-      "warning": "MiCAR-Verstoß: Bußgelder bis 5 Mio € oder 5 % Jahresumsatz. Token wird in EU verbannt. NICHT ohne Vollzeit-Compliance-Setup launchen.",
+      "warning": "Sanktionen nach Art. 111 MiCA für Verstöße gegen die Whitepaper-Regeln (Art. 4–14): Die Mitgliedstaaten müssen Geldbußen von mindestens bis zu 5 Mio € oder 3 % des Jahresumsatzes gegen juristische Personen und mindestens bis zu 700.000 € gegen natürliche Personen ermöglichen. Plane die Compliance vor dem ersten Marketing-Post ein.",
       "extendedNotes": [
-        "Realistische MiCAR-Setup-Kosten: 200-500k € total für Compliance + Audit + Anwalt + Plattform-Setup. Sweet-Spot nur ab Funding > 5M €.",
-        "Alternative: Launch in nicht-EU-Jurisdiktion (Schweiz, Singapur, Cayman Islands) und Sales-Restriction in EU. Legal aber begrenzt Reichweite.",
-        "Sub-Modelle: Security Token Offering (STO, Anteile-Token) vs. Utility Token (Plattform-Zugriff), Compliance-Tiefe variiert deutlich."
+        "**Zeitplan:** MiCA gilt seit 30.12.2024, die Regeln für ART und EMT (Titel III und IV) schon seit 30.06.2024 (Art. 149 MiCA).",
+        "**Haftung:** Für unvollständige oder irreführende Angaben im Whitepaper haftet der Anbieter gegenüber den Käufern (Art. 15 MiCA).",
+        "**Kosten:** Eine amtliche Genehmigungsgebühr wie bei einer Lizenz gibt es für die Whitepaper-Übermittlung nicht. Die Kosten entstehen bei Anwalt, Smart-Contract-Prüfung und KYC-Dienstleistern. Hol für jede Leistung mehrere Angebote ein.",
+        "**Steuer:** Token-Verkäufe sind beim Unternehmen Betriebseinnahmen. Für die eigene Krypto-Steuer hilft der Rechner unter /tools/crypto-steuer."
       ],
-      "description": "Markets in Crypto-Assets Regulation (MiCAR) seit 1.1.2024 in EU verbindlich. Token-Launch ohne MiCAR-Lizenz = illegal in EU. Komplex aber globale Reichweite."
+      "description": "Seit 30.12.2024 gilt MiCA voll. Für „andere Kryptowerte“ (z. B. Utility-Token) brauchst du keine Lizenz, aber ein Whitepaper, das spätestens 20 Arbeitstage vor Veröffentlichung an die BaFin geht. Die BaFin prüft es nicht vorab. Anbieten darf nur eine juristische Person."
     },
     "compliance-fundraising": {
       "checklist": [
-        "VermAnlG-Schwelle: > 8M € Funding-Volumen ODER > 200k pro Investor → Vollprospekt-Pflicht (sehr teuer)",
-        "Schwarmfinanzierungs-Befreiung: bis 6M € EU-weit pro Jahr ohne Prospekt-Pflicht (ECSP-Lizenz vorausgesetzt)",
-        "WIB (Wertpapier-Informationsblatt) bzw. VIB (Vermögensanlagen-Informationsblatt): Pflicht-Doku < 8M €",
-        "Crowdinvesting-Plattform-Auswahl: Companisto/Seedmatch haben ECSP-Lizenz → Befreiung von Prospekt",
-        "Reward-Crowdfunding: KEINE Anlage-Regulierung, einfacher",
-        "Token-Launch unter MiCAR: separate Lizenz-Stack",
-        "Marketing-Compliance: keine versteckten Werbe-Behauptungen, Risiko-Offenlegung Pflicht",
-        "Investor-Limits einhalten (nicht-akkreditierte Investoren typisch max 1k-10k € pro Investor)"
+        "Wertpapiere (Aktien, Anleihen) öffentlich anbieten: bis 8 Mio € Wertpapier-Informationsblatt (WIB), darüber Prospektpflicht (BaFin)",
+        "Vermögensanlagen (z. B. Nachrangdarlehen) über eine Plattform: Befreiung bis 6 Mio € in 12 Monaten nach § 2a VermAnlG, Vermögensanlagen-Informationsblatt (VIB), das die BaFin vorab prüft",
+        "ECSP-Plattform: bis 5 Mio € je Projektträger in 12 Monaten, Anlagebasisinformationsblatt höchstens 6 Seiten, wird nicht behördlich genehmigt",
+        "Nicht kundige Anleger auf ECSP-Plattformen: Kenntnistest, Verlustsimulation, bei Anlagen über 1.000 € bzw. 5 % des Reinvermögens Risikowarnung, 4 Kalendertage Bedenkzeit (Art. 21, 22 ECSP-VO)",
+        "Reward-Crowdfunding: kein Kapitalmarktrecht, aber Verbraucherrecht, Impressum, AGB und Umsatzsteuer",
+        "Token: MiCA-Whitepaper oder, bei Finanzinstrumenten, Wertpapierrecht",
+        "Werbung: Risiken nicht kleinreden, keine Renditeversprechen, Hinweis auf das Informationsblatt",
+        "Geldwäsche: Plattformen identifizieren Anleger nach dem Geldwäschegesetz. Bei eigenen Token-Verkäufen brauchst du einen KYC-Prozess"
       ],
       "externalLinks": [
         {
-          "label": "VermAnlG Volltext",
-          "url": "https://www.gesetze-im-internet.de/vermanlg/"
+          "label": "BaFin: Crowdfunding (WIB bis 8 Mio €, VIB)",
+          "url": "https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/crowdfunding/crowdfunding_node.html"
         },
         {
-          "label": "BaFin Compliance-Hinweise",
-          "url": "https://www.bafin.de"
+          "label": "§ 2a VermAnlG",
+          "url": "https://www.gesetze-im-internet.de/vermanlg/__2a.html"
+        },
+        {
+          "label": "ECSP-VO (EU) 2020/1503",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32020R1503"
+        },
+        {
+          "label": "MiCA (EU) 2023/1114",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R1114"
         }
       ],
-      "description": "DE/EU haben strenge Anlage-Regulierungen. Bei jeder Form des Fundraising von Privat-Investoren > Schwellen: Lizenz oder Befreiung Pflicht."
+      "description": "Welche Regeln gelten, hängt am Instrument: Wertpapiere (WIB bis 8 Mio €), Vermögensanlagen über Plattformen (§ 2a VermAnlG bis 6 Mio €), ECSP-Plattformen (bis 5 Mio €), Reward ohne Kapitalmarktrecht, Token nach MiCA. Kläre das Instrument, bevor du Marketing machst."
     },
     "post-funding-mgmt": {
       "checklist": [
-        "Quartals-Updates an alle Investoren (Email + Plattform-Update)",
-        "Jahres-Geschäftsbericht Pflicht (für Equity-CF)",
-        "Community-Channel: Discord/Telegram für Direkt-Kommunikation",
-        "AMA-Sessions (Ask-Me-Anything): monatlich oder quartalsweise",
-        "Transparente Kommunikation bei Problemen, Community vergibt Verzögerungen, ABER nicht Schweigen",
-        "Reward-CF: regelmäßige Fulfillment-Updates (Production, Shipping, etc.)",
-        "Token-Launch: ongoing Tokenomics-Reporting + DEX-Liquiditäts-Management",
-        "Bei Folge-Runde: bestehende Investoren bevorzugt informieren (Pre-Emption-Right oft kontraktuell)"
+        "Reporting-Pflichten aus dem Beteiligungsvertrag in einen Kalender eintragen (Quartals- oder Jahresberichte, Termine)",
+        "Investoren-Update: Umsatz, Kosten, Meilensteine, Probleme, nächste Schritte. 1–2 Seiten reichen",
+        "Jahresabschluss fristgerecht offenlegen (GmbH/UG im Unternehmensregister)",
+        "Reward: Lieferstand regelmäßig posten, Verzögerungen sofort mit Grund und neuem Termin melden",
+        "Token: nach befristetem Angebot innerhalb von 20 Arbeitstagen das Ergebnis auf der Website veröffentlichen (Art. 10 MiCA); Whitepaper bei wesentlichen Änderungen aktualisieren (Art. 12 MiCA)",
+        "Folgerunde: Vorkaufs- und Zustimmungsrechte der Crowd im Vertrag nachlesen, bevor du mit VCs sprichst",
+        "Community-Kanal (Newsletter, Discord, Telegram) mit klaren Regeln: keine Kursprognosen, keine Renditeversprechen"
       ],
-      "warning": "Cardinal Sin: nach Funding 'abtauchen'. Führt zu Reputations-Schaden + öffentlichen Vorwürfen. Auch bei schlechten News transparent kommunizieren.",
-      "description": "Crowdfunding bringt 100-1.000+ Stakeholder. Investor-Reporting + Community-Management ist Pflicht-Disziplin sonst Reputationsschaden."
+      "warning": "Wer nach der Kampagne nichts mehr hören lässt, verliert Vertrauen und riskiert bei Equity Streit über Informationsrechte. Schlechte Nachrichten früh und mit Plan kommunizieren.",
+      "description": "Nach der Finanzierung hast du hunderte Geldgeber. Halte die vertraglichen Berichtspflichten ein, liefere bei Reward-Kampagnen pünktlich oder erkläre Verzögerungen, und veröffentliche bei Token-Angeboten das Ergebnis fristgerecht."
     }
   },
   "elster-fse-fillout": {
@@ -9529,290 +9538,348 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "agency-services-setup": {
     "fit-check": {
       "checklist": [
-        "Solo-Freelance: max Stunden-Verkauf, Cap bei 200-300k €/Jahr (1 Person × Hour-Rate)",
-        "Agency: Team-skalierbar, aber Operations-komplex (Hiring, PM, QC)",
-        "Productized-Service: standardisierte Pakete + Subscription, SaaS-ähnliche Skalierung",
-        "Lifestyle-Business vs. Skalieren-zu-Exit klar entscheiden",
-        "Service-Mix: 70 % Service + 30 % Productized als typischer Hybrid-Weg"
+        "Solo-Freelancer: du verkaufst deine Stunden, wenig Fixkosten, Einnahmen hängen an deiner Auslastung",
+        "Agentur: Team aus Angestellten oder Freelancern, mehr Umsatz möglich, dafür Projektsteuerung, Personalkosten und Haftung",
+        "Produktisierte Dienstleistung: festes Paket zum festen Preis (z. B. „SEO-Audit in 10 Tagen“), gut planbar, braucht klare Abgrenzung",
+        "Entscheide, ob du ein Unternehmen zum Verkaufen aufbaust oder ein profitables kleines Team behalten willst. Das ändert Rechtsform und Personalplanung",
+        "Stundensatz durchrechnen, bevor du Preise nennst"
       ],
       "externalLinks": [
         {
-          "label": "→ Brand-Owner-Setup als Alternative",
-          "url": "/playbook/brand-owner-d2c-setup"
+          "label": "→ Stundensatz-Rechner",
+          "url": "/tools/stundensatz-rechner"
         },
         {
-          "label": "→ B2B-SaaS-Spezifika (für SaaS-Pivot)",
+          "label": "→ Freiberufler anmelden",
+          "url": "/playbook/freiberufler-anmelden"
+        },
+        {
+          "label": "→ B2B-SaaS-Spezifika (wenn aus Service Software werden soll)",
           "url": "/playbook/b2b-saas-spezifika"
         }
       ]
     },
     "rechtsform": {
       "checklist": [
-        "Einzelunternehmen + Freiberufler-Status für Solo-Beratung/Coaching/Software (§18 EStG)",
-        "UG für Bootstrap-Agency mit Haftungs-Schutz (ab 1 € Stammkapital, realistisch 5-10k)",
-        "GmbH ab 200k+ Umsatz oder Enterprise-Kunden (Trust-Signal)",
-        "Mischtätigkeit beachten: Software-Entwicklung (Freiberuf) + Online-Marketing (Gewerbe) → Abfärbetheorie"
+        "Einzelunternehmen oder Freiberufler: schnell, günstig, volle persönliche Haftung",
+        "Freier Beruf nur bei Katalogberufen oder ähnlichen Tätigkeiten (§ 18 EStG), z. B. beratende Betriebswirte, Ingenieure. Reine Werbe- oder Marketingdienstleistung ist meist Gewerbe",
+        "Mischtätigkeit in einer Personengesellschaft (GbR): gewerbliche Einnahmen können die ganze Gesellschaft gewerblich machen (Abfärbung, § 15 Abs. 3 Nr. 1 EStG)",
+        "UG oder GmbH bei Haftungsrisiken (Kampagnenbudgets von Kunden, Software für Kunden, Personal)",
+        "Berufs- oder Vermögensschadenhaftpflicht abschließen, unabhängig von der Rechtsform",
+        "Künstlersozialabgabe: Wer regelmäßig Designer, Texter, Fotografen oder andere Kreative beauftragt, zahlt 4,9 % (2026) auf deren Honorare an die Künstlersozialkasse"
       ],
       "externalLinks": [
         {
-          "label": "→ Einzelunternehmen-Gründung Playbook",
+          "label": "→ Rechtsform-Wizard",
+          "url": "/tools/rechtsform-wizard"
+        },
+        {
+          "label": "→ Gewerbe-Check",
+          "url": "/tools/gewerbe-check"
+        },
+        {
+          "label": "→ Einzelunternehmen gründen",
           "url": "/playbook/einzelunternehmen-gruendung"
         },
         {
-          "label": "→ UG-Gründung Playbook",
+          "label": "→ UG gründen",
           "url": "/playbook/ug-gruendung"
         },
         {
-          "label": "→ GmbH-Gründung Playbook",
+          "label": "→ GmbH gründen",
           "url": "/playbook/gmbh-gruendung"
+        },
+        {
+          "label": "Künstlersozialabgabe-Verordnung 2026 (4,9 %)",
+          "url": "https://www.gesetze-im-internet.de/ksabg2026v/__1.html"
+        },
+        {
+          "label": "exali (Haftpflicht für Dienstleister) im Anbietervergleich",
+          "url": "/anbieter/exali"
+        },
+        {
+          "label": "Hiscox im Anbietervergleich",
+          "url": "/anbieter/hiscox"
         }
       ]
     },
     "service-vertraege": {
       "checklist": [
-        "Werkvertrag (§631 BGB): klar definierter Erfolg, z.B. Logo, Website, App",
-        "Dienstvertrag (§611 BGB): Zeit-/Beratungs-Leistung ohne fixiertes Ergebnis",
-        "AGB für Service-Business (mind. 6-10 Seiten): Leistungsumfang, Vergütung, Mitwirkungspflichten, Haftung, Kündigung",
-        "NDA-Template für Pre-Sales-Phase (gegenseitig)",
-        "Auftragsbestätigung mit klarem Scope, Pricing, Timeline, Out-of-Scope-Liste",
-        "Change-Request-Prozess vertraglich definieren (Zusatzkosten bei Scope-Erweiterung)",
-        "Nutzungsrechte/IP-Klauseln: Wer hält IP nach Projekt-Abschluss?",
-        "Zahlungsziele: 50/50, Milestones, oder Net-14/30 (Cashflow-Hebel)"
+        "Vertragstyp bewusst wählen: Dienstvertrag (§ 611 BGB) schuldet die Tätigkeit, Werkvertrag (§ 631 BGB) den Erfolg",
+        "Werkvertrag: Abnahme regeln (§ 640 BGB), sonst wird die Vergütung nicht fällig",
+        "Kunde kann einen Werkvertrag jederzeit kündigen; du behältst die Vergütung abzüglich ersparter Aufwendungen, vermutet werden 5 % für den nicht erbrachten Teil (§ 648 BGB). Eigene Regel im Vertrag festlegen",
+        "Leistungsbeschreibung mit Liste, was nicht enthalten ist",
+        "Änderungswünsche: Verfahren und Preis für Zusatzleistungen vorab festlegen",
+        "Nutzungsrechte: welche Rechte, ab wann (meist erst nach vollständiger Zahlung), Quelldateien ja oder nein",
+        "Mitwirkungspflichten des Kunden (Zugänge, Freigaben, Fristen)",
+        "Zahlungsplan: Anzahlung, Abschläge nach Meilensteinen, Zahlungsziel",
+        "Haftungsbegrenzung, soweit gesetzlich möglich",
+        "Auftragsverarbeitungsvertrag (AVV), wenn du personenbezogene Daten des Kunden verarbeitest (z. B. Newsletter, CRM, Werbekonten)",
+        "Geheimhaltung, ggf. separate NDA vor dem Angebot"
       ],
-      "warning": "Falscher Vertragstyp = Erfolg-/Honorar-Streit. Werkvertrag bei nicht-erreichtem Erfolg = kein Honorar."
+      "externalLinks": [
+        {
+          "label": "§ 631 BGB (Werkvertrag)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__631.html"
+        },
+        {
+          "label": "§ 648 BGB (Kündigung durch den Besteller)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__648.html"
+        },
+        {
+          "label": "IT-Recht Kanzlei im Anbietervergleich",
+          "url": "/anbieter/it-recht-kanzlei"
+        },
+        {
+          "label": "eRecht24 im Anbietervergleich",
+          "url": "/anbieter/erecht24"
+        }
+      ],
+      "warning": "Beim Werkvertrag trägst du das Erfolgsrisiko und brauchst eine Abnahme, damit die Vergütung fällig wird. Beschreib den Erfolg so konkret, dass beide Seiten wissen, wann er erreicht ist."
     },
     "pricing-modelle": {
       "checklist": [
-        "Hour-Rate-Berechnung: Ziel-Brutto-Jahres-Einkommen × 1,4 / 1.200 Billable-Hours = Hour-Rate",
-        "Project-Pricing: 50 % Margin-Buffer auf Estimate (Scope-Creep-Schutz)",
-        "Retainer-Pricing: 3 Pakete (Starter/Growth/Enterprise) mit klarem Wert-Differential",
-        "Annual-Discount für Retainer (10-23 % bei Jahres-Vertrag), Cashflow-Boost"
+        "Stundensatz aus Zielgewinn, Fixkosten, Steuern, Sozialversicherung und realistischen bezahlten Stunden",
+        "Festpreis nur mit klarer Leistungsbeschreibung und Puffer für Abstimmungen",
+        "Monatliche Pauschale (Retainer): festen Leistungsumfang und Regel für nicht genutzte Stunden festlegen",
+        "Erfolgsbeteiligung nur mit sauber messbarer Kennzahl und Zugang zu den Daten",
+        "Preise gegenüber Verbrauchern immer inklusive Umsatzsteuer angeben"
+      ],
+      "externalLinks": [
+        {
+          "label": "→ Stundensatz-Rechner",
+          "url": "/tools/stundensatz-rechner"
+        }
       ],
       "extendedNotes": [
-        "**Hour-Rate** (Stunden-Verkauf): einfach + transparent, aber Skalierungs-Cap. Sweet-Spot 80-200 €/h DACH, 150-400 € Senior, 500+ € Top-Specialist.",
-        "**Project-Fixed-Price**: Risiko liegt bei dir (Scope-Creep), aber Margen-Hebel wenn effizient. Sweet-Spot 5-100k pro Projekt.",
-        "**Retainer**: monatliche Pauschale für definierte Leistung. Beste Skalierungs-Form: Cashflow planbar, höherer Lifetime-Value. Sweet-Spot 1-15k €/Mon.",
-        "**Performance-Based**: % von Revenue/Result (z.B. 10 % vom generierten Ad-ROAS). High-Upside aber Cashflow-volatil + schwierig zu auditen.",
-        "**Hybrid-Modelle**: Setup-Fee + Retainer (häufigster Agency-Standard) oder Retainer + Performance-Bonus."
+        "**Stunden:** einfach, transparent, aber der Kunde zahlt für Aufwand statt Ergebnis.",
+        "**Festpreis:** du verdienst mehr, wenn du effizient bist, und verlierst bei unklarem Umfang.",
+        "**Retainer:** planbare Einnahmen, dafür musst du den Wert jeden Monat zeigen.",
+        "**Erfolgsbeteiligung:** nur, wenn du die Kennzahl selbst beeinflussen und prüfen kannst.",
+        "**Kombination:** Einrichtungspauschale plus monatliche Pauschale ist bei Agenturen verbreitet."
       ],
-      "description": "Pricing-Modell entscheidet über Skalierbarkeit. Hour-Rate = einfach aber Cap. Project = mittel. Retainer = recurring + planbar. Performance = high-upside aber Risiko."
+      "description": "Wähle das Preismodell nach Planbarkeit und Risiko: Stunden sind einfach, Festpreise belohnen Effizienz, Retainer bringen planbare Einnahmen. Rechne den Stundensatz immer zuerst."
     },
     "pm-stack": {
       "checklist": [
-        "PM-Tool: Notion (flexibel, Wiki + Docs), Linear (Tech-Stack), Asana (Standard-Agency), ClickUp (All-in-One)",
-        "Time-Tracking: Toggl Track, Harvest, Clockify (Free). Pflicht für Hour-Based + Project-Audit",
-        "Client-Portal: Notion / Plutio / Bonsai für Client-Visibility (Updates, Files, Invoices)",
-        "Communication: Slack mit Client-Channels (oder Teams je Kunde)",
-        "Sales-CRM: Pipedrive / HubSpot ab 5+ aktive Leads",
-        "Invoicing: sevDesk / Lexoffice / Bonsai für Recurring-Invoicing"
+        "Projektmanagement: Asana, ClickUp, Notion, Linear (Software-Teams), Trello",
+        "Zeiterfassung (Stand 12/2026): Toggl Track Starter 9 $/Nutzer/Monat, Clockify ab 5,49 $/Nutzer/Monat bei Jahreszahlung, Harvest",
+        "Agentur-Software mit Projekten, Zeiten und Rechnungen in einem: awork, MOCO, Productive",
+        "Kommunikation: Slack oder Microsoft Teams, Kundenkanäle getrennt",
+        "Dateien: gemeinsame Ablage mit klaren Rechten, keine Kundendaten in privaten Konten",
+        "AVV mit jedem Tool, das Kundendaten verarbeitet"
       ],
       "externalLinks": [
         {
-          "label": "Notion (PM + Wiki + Docs)",
-          "url": "https://www.notion.so"
+          "label": "Asana im Anbietervergleich",
+          "url": "/anbieter/asana"
         },
         {
-          "label": "Linear (Tech-Agencies)",
-          "url": "https://linear.app"
+          "label": "ClickUp im Anbietervergleich",
+          "url": "/anbieter/clickup"
         },
         {
-          "label": "Asana",
-          "url": "https://asana.com"
+          "label": "Notion im Anbietervergleich",
+          "url": "/anbieter/notion"
         },
         {
-          "label": "ClickUp",
-          "url": "https://clickup.com"
+          "label": "Linear im Anbietervergleich",
+          "url": "/anbieter/linear"
         },
         {
-          "label": "Toggl Track (Time-Tracking)",
-          "url": "https://toggl.com/track"
+          "label": "Toggl Track: Preise",
+          "url": "https://toggl.com/track/pricing/"
         },
         {
-          "label": "Harvest",
-          "url": "https://www.getharvest.com"
+          "label": "Clockify: Preise",
+          "url": "https://clockify.me/pricing"
         },
         {
-          "label": "Slack",
-          "url": "https://slack.com"
+          "label": "awork: Preise",
+          "url": "https://www.awork.com/de/preise"
+        },
+        {
+          "label": "Slack im Anbietervergleich",
+          "url": "/anbieter/slack"
         }
       ],
-      "description": "Service-Business = Projekte + Stunden + Communication. Tool-Stack entscheidet über Skalierbarkeit ab 5+ parallelen Projekten."
+      "description": "Ab mehreren parallelen Projekten brauchst du ein Projekttool, Zeiterfassung und getrennte Kundenkommunikation. Agentur-Software wie awork oder MOCO bündelt Projekte, Zeiten und Rechnungen."
     },
     "subunternehmer": {
       "checklist": [
-        "Werkvertrag schriftlich (klare Werkdefinition + Eigenverantwortlichkeit)",
-        "Subunternehmer-Pool aufbauen (3-5 pro Skill-Set)",
-        "Maximale Abhängigkeit: nie > 5/6 deiner Aufträge an 1 Subunternehmer",
-        "Eigenes Equipment + Office-Address des Subunternehmers verifizieren",
-        "Statusfeststellungs-Verfahren bei DRV bei Zweifelsfällen"
+        "Freelancer mit eigenem Auftritt, mehreren Auftraggebern, eigener Ausstattung und freier Zeiteinteilung beauftragen",
+        "Keine Eingliederung: keine festen Arbeitszeiten, keine Weisungen wie bei Angestellten, kein eigener Platz im Organigramm",
+        "Vertrag mit konkretem Auftrag (Ergebnis oder abgegrenzte Leistung) statt „Unterstützung im Team“",
+        "Im Zweifel Statusfeststellung bei der Clearingstelle der Deutschen Rentenversicherung Bund beantragen (§ 7a SGB IV, Antrag V0027). Seit 2022 auch als Prognose vor Beginn, wenn der Vertrag schriftlich vorliegt",
+        "Künstlersozialabgabe auf Honorare an Kreative (4,9 % in 2026) einplanen",
+        "Nutzungsrechte und Geheimhaltung im Freelancer-Vertrag an deine Kundenverträge anpassen"
       ],
-      "warning": "Scheinselbstständigkeit-Aufdeckung = Nachzahlung 4-Jahre-Sozialversicherungs-Beiträge + Strafverfahren. Existenzbedrohend.",
+      "externalLinks": [
+        {
+          "label": "→ Scheinselbstständigkeit prüfen",
+          "url": "/tools/scheinselbststaendigkeit"
+        },
+        {
+          "label": "→ Freelancer beauftragen",
+          "url": "/playbook/hiring-freelancer"
+        },
+        {
+          "label": "DRV: Clearingstelle und Statusfeststellung",
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Arbeitnehmer-und-Selbststaendige/03_Selbststaendige/clearingstelle-drv-bund.html"
+        },
+        {
+          "label": "§ 7a SGB IV (Feststellung des Erwerbsstatus)",
+          "url": "https://www.gesetze-im-internet.de/sgb_4/__7a.html"
+        }
+      ],
+      "warning": "Stellt die Rentenversicherung eine Beschäftigung fest, zahlst du Sozialversicherungsbeiträge nach. Ansprüche verjähren in vier Jahren, bei vorsätzlich vorenthaltenen Beiträgen in 30 Jahren (§ 25 SGB IV).",
       "extendedNotes": [
-        "**Scheinselbstständigkeit-Indikatoren**: > 5/6 Umsatz von 1 Auftraggeber, fester Arbeitsort beim Auftraggeber, Weisungsgebundenheit, eingegliedert in Auftraggeber-Organisation",
-        "**Werkvertrag richtig**: konkretes Werk (Logo, Website, Modul) statt Stunden-basiert, Selbstbestimmung der Arbeitszeit, eigenes Equipment, mehrere Auftraggeber",
-        "**Statusfeststellungs-Verfahren bei DRV**: vor Engagement schriftlich klären (kostenfrei), gibt rechtliche Sicherheit",
-        "**Best-Practice**: Freelancer haben mehrere Kunden + GbR/Einzelunternehmen-Status + eigene Office-Infrastruktur"
+        "**Statusfeststellung:** Antrag V0027 „Antrag auf Feststellung des Erwerbsstatus“ bei der DRV Bund, mit Beschreibung des Auftragsverhältnisses. Beide Seiten können ihn stellen. Läuft schon eine Betriebsprüfung zum selben Verhältnis, lehnt die Clearingstelle ab.",
+        "**Typische Warnzeichen:** ein einziger Auftraggeber über lange Zeit, feste Arbeitszeiten, Firmen-E-Mail-Adresse und -Rechner, Teilnahme an internen Teamterminen wie ein Angestellter, Bezahlung nach Stunden ohne eigenes Unternehmerrisiko.",
+        "**Selbst machen oder abgeben:** Den Vertrag kannst du mit einer Vorlage beginnen. Bei Freelancern, die lange und fast nur für dich arbeiten, lohnt eine Prüfung durch einen Anwalt für Arbeits- oder Sozialversicherungsrecht."
       ],
-      "description": "Skalierungs-Hebel = Freelancer einsetzen. ABER Scheinselbstständigkeit-Risiko (DRV) bei langfristiger 1-Klienten-Beziehung. Werkvertrag richtig strukturieren."
+      "description": "Freelancer sind der schnellste Weg zu mehr Kapazität, aber falsch eingesetzt werden sie zu Scheinangestellten. Gestalte Verträge und Zusammenarbeit wie mit einem eigenständigen Unternehmen und lass Zweifelsfälle von der DRV feststellen."
     },
     "acquisition": {
       "checklist": [
-        "Outbound: Apollo.io / Lemlist / Instantly für Cold-Email-Sequenzen",
-        "LinkedIn-Outreach (Sales Navigator + Personalisierung)",
-        "Referrals: explicit-asking-prozess + Referral-Bonus (5-15 % vom ersten Auftrag)",
-        "Inbound: Content-Marketing (Blog, YouTube, LinkedIn-Posts), langfristig günstigster Channel",
-        "Case-Studies + Social-Proof (Logos + Quotes + Numbers)",
-        "Niche-Positioning: 'Marketing für DACH-D2C-Brands' > 'Marketing-Agency'",
-        "Outbound-Volume: 50-100 personalisierte Mails/Tag = realistische Skalierung für 1-Person-Sales",
-        "Conversion-Funnel: Email → Discovery-Call → Proposal → Signed-Contract (typisch 2-5 % vom Cold-Lead)"
+        "Nische schärfen: Branche plus Problem („Shopify-Shops mit hohen Retourenquoten“) statt „Online-Marketing“",
+        "Empfehlungen aktiv erfragen, Empfehlungsprämie schriftlich regeln",
+        "Fallstudien mit Zahlen nur mit Freigabe des Kunden",
+        "LinkedIn: Profil auf die Nische ausrichten, regelmäßig Beiträge aus echten Projekten",
+        "Kaltakquise per E-Mail an Unternehmen: nach § 7 Abs. 2 Nr. 2 UWG ohne Einwilligung grundsätzlich unzulässig. Rechtliche Lage vor dem ersten Massenversand prüfen lassen",
+        "Kaltakquise per Telefon an Unternehmen nur bei mutmaßlicher Einwilligung (§ 7 Abs. 2 Nr. 1 UWG)",
+        "Inbound: Inhalte, die Fragen deiner Zielkunden beantworten (Blog, Newsletter, Vorträge)"
       ],
-      "description": "Service-Business-Acquisition braucht 3-Channel-Mix: Outbound (kontrolliert + skalierbar), Referrals (höchste Conversion), Inbound (langfristig günstiger)."
+      "externalLinks": [
+        {
+          "label": "§ 7 UWG (unzumutbare Belästigungen)",
+          "url": "https://www.gesetze-im-internet.de/uwg_2004/__7.html"
+        },
+        {
+          "label": "LinkedIn Sales Navigator im Anbietervergleich",
+          "url": "/anbieter/linkedin-sales-navigator"
+        }
+      ],
+      "warning": "Werbe-E-Mails ohne vorherige ausdrückliche Einwilligung sind auch im B2B grundsätzlich unzulässig (§ 7 Abs. 2 Nr. 2 UWG). Abmahnungen von Wettbewerbern oder Empfängern sind die Folge. US-Outbound-Taktiken lassen sich nicht 1:1 übernehmen.",
+      "description": "Neue Kunden kommen über Empfehlungen, sichtbare Fachbeiträge und gezielte Ansprache. Kalte Werbe-E-Mails sind in Deutschland auch an Firmen grundsätzlich unzulässig, Anrufe nur mit mutmaßlicher Einwilligung."
     },
     "skalierung-hiring": {
       "checklist": [
-        "Phase-1 Productize: 3-5 Standard-Pakete mit fixem Pricing + Scope",
-        "Phase-2 Hiring: erst Account-Manager (Customer-Success), dann Specialists",
-        "Hiring-Sequenz: Senior > Junior (Senior bringen sofort Output, Junior brauchen Mentoring)",
-        "Phase-3 Spin-Off: Productized-Service (z.B. 'PPC-Done-For-You' Subscription) oder SaaS",
-        "Org-Struktur ab 5+ Mitarbeitern: Pods (Account-Lead + Specialists) statt Funktion"
+        "Wiederkehrende Leistungen in feste Pakete mit Ablauf und Vorlagen gießen",
+        "Erste Einstellung dort, wo dich Arbeit am meisten bremst (oft Projektsteuerung oder Umsetzung)",
+        "Vor der ersten Einstellung: Lohnabrechnung, Betriebsnummer, Berufsgenossenschaft klären",
+        "Prozesse dokumentieren, bevor neue Leute kommen",
+        "Marke für Agenturname oder Produkt prüfen und anmelden"
       ],
       "externalLinks": [
         {
-          "label": "→ Hiring erste 10 Playbook",
+          "label": "→ Erste Mitarbeiter einstellen",
           "url": "/playbook/hiring-erste-10"
         },
         {
-          "label": "→ B2B-SaaS-Spezifika (SaaS-Pivot)",
-          "url": "/playbook/b2b-saas-spezifika"
+          "label": "→ Festanstellung",
+          "url": "/playbook/hiring-festanstellung"
+        },
+        {
+          "label": "→ Minijob und Werkstudent",
+          "url": "/playbook/hiring-minijob-werkstudent"
+        },
+        {
+          "label": "→ Marke anmelden",
+          "url": "/playbook/marke-anmelden"
         }
       ],
-      "description": "Agency-Skalierung in 3 Phasen: 1) Productize (standardisierte Pakete), 2) Hiring (Team aufbauen), 3) Sub-Brands oder Spin-Off in Productized-Service / SaaS."
+      "description": "Wachstum heißt erst standardisieren, dann einstellen. Wer Pakete und Abläufe vorher festlegt, kann Arbeit abgeben, ohne dass die Qualität leidet."
     },
     "crm-sales-stack": {
       "checklist": [
-        "**CRM-Wahl für Agency**: HubSpot CRM Free (Standard für Start, free bis ~1k Contacts), Pipedrive (Pipeline-fokussiert, 14-99 €/Mon), Close (Inside-Sales-fokussiert, 49-149 $/Mon), Folk/Attio (modern, für Tech-Agencies)",
-        "**Pipeline-Setup**: Stages Lead → MQL → SQL → Discovery → Demo → Proposal → Negotiation → Closed-Won/Lost. Probabilities pro Stage definieren für Forecasting",
-        "**Outbound-Stack**: Apollo.io (Data + Outbound, 49-119 $/Mon, 250M Leads-DB), Lemlist (Cold-Email + Personalisierung), Instantly (mit Inbox-Warmup gegen Spam), Smartlead (Premium-Skalierung), Clay (Data-Enrichment + Workflows)",
-        "**Cold-Email-Setup**: 3-5 Inbox-Domains (verschiedene Domains für Skalierung), Inbox-Warmup 2-4 Wochen vor Senden, Personalisierung mit Clay/Lemlist, max 50-100 Mails/Inbox/Tag",
-        "**LinkedIn Sales Navigator** (für B2B): Premium-Plan 100 €/Mon, Filter nach Industry/Role/Company-Size + InMails. Sweet-Spot für B2B-Mid-Market-Outbound",
-        "**Proposal-Tools**: PandaDoc (Standard, 19-49 $/Mon, E-Sign + Templates + Tracking), DocSend (Tracking-fokussiert), Proposify, Better Proposals. Closing-Rate +20-40 % mit professionellem Proposal vs. PDF",
-        "**Discovery-Call-Booking**: Calendly (Standard, 12-20 €/Mon), Cal.com (Open-Source, kostenlos), SavvyCal (Premium-UX). Reduce-Friction für Sales-Calls",
-        "**Invoice-Stack DACH**: sevDesk (DACH-Standard, 9-55 €/Mon, GoBD-konform), Lexoffice, Easybill, Bonsai (Freelance-fokussiert international)",
-        "**Recurring-Invoicing für Retainer**: Stripe Billing (Standard, 0,5 % zusätzlich), HoneyBook (Service-Business-spezifisch), Bonsai. Auto-Charge für Retainer-Clients = Cashflow-Stabilität",
-        "**Proposal-zu-Contract-Workflow**: Proposal in PandaDoc → E-Signature → automatisch Pipeline-Stage in CRM updates → automatisch erste Invoice via Stripe Billing",
-        "**Sales-Reporting**: monatliches Dashboard, Pipeline-Value, Conversion-Rate pro Stage, Average-Deal-Size, Sales-Cycle-Length, Win-Rate. Forecast 3-Monate basierend auf Pipeline × Probability",
-        "**Time-to-Cash-Hebel**: Net-14 statt Net-30 verhandeln, 50/50 Anzahlung-vs-Final, Auto-Charge für Retainer. Schneller Cashflow = Skalierungs-Hebel"
+        "CRM: HubSpot (kostenloser Einstieg), Pipedrive (ab 14 €/Nutzer/Monat bei Jahreszahlung, Stand 12/2026), Close, Attio, folk, CentralStationCRM (deutscher Anbieter)",
+        "Pipeline-Stufen einfach halten: Anfrage, Gespräch, Angebot, Verhandlung, gewonnen/verloren",
+        "Angebote und digitale Unterschrift: PandaDoc, DocuSign, Yousign, Skribble",
+        "Terminbuchung: Calendly (Standard 10 $/Nutzer/Monat, Stand 12/2026), Cal.com, Zeeg",
+        "Rechnungen: Lexware Office (S 7,90 €, M 12,90 € netto/Monat, Stand 12/2026, Aktionspreise in den ersten Monaten), sevDesk, easybill",
+        "E-Rechnung: Seit 2025 musst du E-Rechnungen von Firmenkunden empfangen können. Papier- oder PDF-Rechnungen an Unternehmen sind nur noch übergangsweise erlaubt: bis Ende 2026 für alle, bis Ende 2027 bei Vorjahresumsatz bis 800.000 € (§ 27 Abs. 38 UStG)",
+        "Wiederkehrende Abrechnung für Retainer: Stripe Billing oder Lastschrift über GoCardless",
+        "Outbound-Tools (Apollo, Lemlist, Instantly, Smartlead) nur im Rahmen von § 7 UWG und DSGVO einsetzen"
       ],
       "externalLinks": [
         {
-          "label": "HubSpot CRM (Free + Paid)",
-          "url": "https://www.hubspot.com"
+          "label": "HubSpot CRM im Anbietervergleich",
+          "url": "/anbieter/hubspot-crm"
         },
         {
-          "label": "Pipedrive (Sales-Pipeline)",
-          "url": "https://www.pipedrive.com"
+          "label": "Pipedrive im Anbietervergleich",
+          "url": "/anbieter/pipedrive"
         },
         {
-          "label": "Close (Inside-Sales-CRM)",
-          "url": "https://close.com"
+          "label": "Close im Anbietervergleich",
+          "url": "/anbieter/close-crm"
         },
         {
-          "label": "Salesforce (Enterprise)",
-          "url": "https://www.salesforce.com"
+          "label": "Attio im Anbietervergleich",
+          "url": "/anbieter/attio"
         },
         {
-          "label": "Folk (Modern-CRM)",
-          "url": "https://folk.app"
+          "label": "CentralStationCRM im Anbietervergleich",
+          "url": "/anbieter/centralstationcrm"
         },
         {
-          "label": "Attio (CRM für Tech-Agencies)",
-          "url": "https://attio.com"
+          "label": "PandaDoc im Anbietervergleich",
+          "url": "/anbieter/pandadoc"
         },
         {
-          "label": "Apollo.io (Outbound + Data)",
-          "url": "https://www.apollo.io"
+          "label": "Yousign im Anbietervergleich",
+          "url": "/anbieter/yousign"
         },
         {
-          "label": "Lemlist (Cold-Email)",
-          "url": "https://www.lemlist.com"
+          "label": "Calendly im Anbietervergleich",
+          "url": "/anbieter/calendly"
         },
         {
-          "label": "Instantly (Cold-Email + Inbox-Warmup)",
-          "url": "https://instantly.ai"
+          "label": "Lexware Office im Anbietervergleich",
+          "url": "/anbieter/lexoffice"
         },
         {
-          "label": "Smartlead (Cold-Email-Premium)",
-          "url": "https://www.smartlead.ai"
+          "label": "sevDesk im Anbietervergleich",
+          "url": "/anbieter/sevdesk"
         },
         {
-          "label": "Clay (Data-Enrichment + Outbound)",
-          "url": "https://www.clay.com"
+          "label": "easybill im Anbietervergleich",
+          "url": "/anbieter/easybill"
         },
         {
-          "label": "PandaDoc (Proposal + E-Sign)",
-          "url": "https://www.pandadoc.com"
+          "label": "Stripe im Anbietervergleich",
+          "url": "/anbieter/stripe"
         },
         {
-          "label": "DocSend (Tracking + Proposals)",
-          "url": "https://www.docsend.com"
+          "label": "GoCardless im Anbietervergleich",
+          "url": "/anbieter/gocardless"
         },
         {
-          "label": "Proposify",
-          "url": "https://www.proposify.com"
-        },
-        {
-          "label": "Better Proposals",
-          "url": "https://betterproposals.io"
-        },
-        {
-          "label": "Bonsai (Freelance-All-in-One)",
-          "url": "https://www.hellobonsai.com"
-        },
-        {
-          "label": "Stripe Billing (Recurring-Invoicing)",
-          "url": "https://stripe.com/billing"
-        },
-        {
-          "label": "HoneyBook (Service-Business-CRM)",
-          "url": "https://www.honeybook.com"
-        },
-        {
-          "label": "sevDesk (DACH Invoice + Buchhaltung)",
-          "url": "https://sevdesk.de"
-        },
-        {
-          "label": "Calendly (Booking)",
-          "url": "https://calendly.com"
-        },
-        {
-          "label": "Cal.com (Open-Source-Booking)",
-          "url": "https://cal.com"
+          "label": "→ Buchhaltungssoftware vergleichen",
+          "url": "/tools/vergleich-buchhaltung"
         }
       ],
-      "warning": "Agency ohne CRM + Sales-Process verlässt sich auf Referrals = unprognostizierbare Skalierung. Mit Pipeline-Setup + Outbound-Channel = 3-5x Revenue-Hebel ohne mehr Founder-Stunden.",
       "extendedNotes": [
-        "**CRM-ROI**: ohne CRM verliert Agency typisch 30-50 % Leads durch verpasste Follow-Ups. HubSpot Free + saubere Pipeline = +20 % Win-Rate = +20 % Revenue ohne mehr Sales-Aufwand.",
-        "**Cold-Email-Realität DACH 2026**: 0,5-2 % Reply-Rate von Cold-Email, 10-23 % zu Discovery-Call, 30-50 % zu Proposal, 30-50 % Close = 0,03-0,2 % Conversion vom Cold-Lead zu Customer. Volumen-Game.",
-        "**Apollo + Lemlist + Smartlead Stack**: Apollo für Data-Sourcing, Lemlist für Personalisierung, Smartlead für Skalierung (Multi-Inbox-Rotation). Sweet-Spot für Mid-Market-Outbound.",
-        "**Proposal-Closing-Rate**: 'PDF-per-Email'-Proposal hat 20-30 % Close-Rate. PandaDoc/Proposify mit Tracking + Templates + E-Sign hat 50-70 % Close-Rate. Direkter Hebel.",
-        "**Stripe Billing für Retainer**: Auto-Charge eliminiert 'Forgot-to-Pay'-Cashflow-Verzögerung. Spart 5-10 Tage Days-Sales-Outstanding pro Retainer.",
-        "**HoneyBook vs. Bonsai**: HoneyBook (US-Standard, Wedding/Creative-Heavy), Bonsai (Freelance-All-in-One inkl. Verträge + Invoicing + CRM). Für DACH-Agency oft Bonsai + sevDesk Kombination."
+        "**Klein anfangen:** Ein CRM mit fünf Stufen und eine Wiedervorlage für jedes offene Angebot reichen für die ersten Kunden.",
+        "**Datenschutz:** Kontaktdaten aus Datenbanken (Apollo, Lusha) sind personenbezogene Daten. Du brauchst eine Rechtsgrundlage und musst Betroffene informieren.",
+        "**Selbst machen oder abgeben:** Die Einrichtung eines CRMs schaffst du an einem Tag. Automationen zwischen CRM, Angebot und Rechnung kann ein Freelancer bauen; vereinbare, dass die Konten auf dich laufen."
       ],
-      "description": "Agency-Skalierung hängt an Sales-Predictability. CRM (HubSpot, Pipedrive, Close) tracked Pipeline, Outbound-Tools (Apollo, Lemlist, Instantly) skalieren Lead-Gen, Proposal-Tools (PandaDoc) schließen Deals, Invoice-Stack automatisiert Cashflow."
+      "description": "Ein einfaches CRM, digitale Angebote mit Unterschrift und ein Rechnungsprogramm mit E-Rechnung reichen für den Anfang. Outbound-Tools nur im Rahmen von UWG und DSGVO."
     },
     "pitfalls": {
-      "warning": "Agencies sterben meist an Cashflow + Founder-Burnout, nicht an Markt-Mangel.",
+      "warning": "Agenturen geraten meist über Liquidität, unklaren Leistungsumfang und Abhängigkeit von wenigen Kunden in Schwierigkeiten.",
       "extendedNotes": [
-        "**Pitfall 1**: Hour-basiertes Pricing zu lange behalten → Skalierungs-Cap bei Founder-Auslastung",
-        "**Pitfall 2**: Scope-Creep ohne Change-Request-Prozess → Margen verschwinden",
-        "**Pitfall 3**: 1-Klienten-Konzentration > 30 % Revenue → Existenz-Risiko bei Kündigung",
-        "**Pitfall 4**: Scheinselbstständigkeit bei Freelancern → DRV-Nachzahlung 4 Jahre",
-        "**Pitfall 5**: Hiring Junior statt Senior → Mentoring-Aufwand killt Founder-Bandwidth",
-        "**Pitfall 6**: Kein Time-Tracking → keine echte Profitabilitäts-Analyse pro Projekt",
-        "**Pitfall 7**: Net-30/60-Zahlungsziele bei großen Kunden → Cashflow-Druck (Factoring erwägen)",
-        "**Pitfall 8**: Founder bleibt im Day-to-Day-Delivery → keine Skalierung über 500k €/Jahr möglich"
+        "**Fehler 1:** Kein schriftlich definierter Leistungsumfang → endlose Änderungsrunden ohne Bezahlung.",
+        "**Fehler 2:** Werkvertrag ohne Abnahmeregel → Vergütung wird nicht fällig.",
+        "**Fehler 3:** Ein Kunde macht einen großen Teil des Umsatzes → Kündigung bedroht die Firma.",
+        "**Fehler 4:** Freelancer wie Angestellte eingesetzt → Nachzahlung von Sozialversicherungsbeiträgen (vier Jahre, bei Vorsatz 30 Jahre).",
+        "**Fehler 5:** Künstlersozialabgabe auf Honorare an Kreative vergessen.",
+        "**Fehler 6:** Kalte Werbe-E-Mails an Firmen → Abmahnung nach § 7 UWG.",
+        "**Fehler 7:** Keine Zeiterfassung → du weißt nicht, welche Projekte Geld verlieren.",
+        "**Fehler 8:** Lange Zahlungsziele bei großen Kunden ohne Anzahlung → Liquiditätsengpass."
       ],
-      "description": "Häufigste Agency-Crashes 2024-26."
+      "description": "Die häufigsten Agentur-Probleme: unklarer Leistungsumfang, fehlende Abnahme, Abhängigkeit von einem Kunden, Scheinselbstständigkeit, vergessene Künstlersozialabgabe und unzulässige Kaltakquise."
     }
   },
   "creator-influencer-setup": {
@@ -10122,299 +10189,383 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "coach-experte-setup": {
     "fit-check": {
       "checklist": [
-        "1:1-Coaching: Hour-Cap, max 20-40h/Woche × Hour-Rate. Sweet-Spot 100-500 €/h",
-        "Group-Coaching: 5-15 Klienten gleichzeitig, 5-20x Skalierung vs. 1:1",
-        "Online-Kurs (Self-Paced): asynchron, max Skalierung, aber höhere Marketing-Kosten",
-        "Hybrid (Course + Group-Coaching): 'Cohort-Based Course', höhere Preise, höhere Completion",
-        "Mastermind / Membership: recurring Revenue + Community + Premium-Pricing"
+        "1:1-Coaching: individuelle Beratung, Einnahmen hängen an deinen Stunden",
+        "Gruppenprogramm: mehrere Kunden gleichzeitig, mehr Einnahmen je Stunde, aber Curriculum und Aufzeichnungen machen schnell Fernunterricht daraus",
+        "Selbstlern-Kurs: Videos zum Abruf, skaliert ohne deine Zeit, fällt mit Fragemöglichkeit fast immer unter das FernUSG",
+        "Membership: laufender Beitrag für Community und Inhalte, Kündigungsbutton und Abo-Regeln beachten",
+        "Für jedes Modell die FernUSG-Frage stellen, bevor du Preise und Funnel baust (Schritt „FernUSG-Falle“)",
+        "Stundensatz realistisch rechnen: nur ein Teil deiner Arbeitszeit ist bezahlte Kundenzeit (Akquise, Verwaltung, Vorbereitung)"
+      ],
+      "externalLinks": [
+        {
+          "label": "→ Stundensatz-Rechner",
+          "url": "/tools/stundensatz-rechner"
+        },
+        {
+          "label": "→ Track 1:1-Coaching",
+          "url": "/playbook/coach-1-on-1"
+        },
+        {
+          "label": "→ Track Gruppenprogramm",
+          "url": "/playbook/coach-group-mastermind"
+        },
+        {
+          "label": "→ Track Online-Kurs",
+          "url": "/playbook/coach-online-course"
+        },
+        {
+          "label": "→ Track Membership",
+          "url": "/playbook/coach-membership"
+        }
       ]
     },
     "rechtsform-freiberuf": {
       "checklist": [
-        "Beratende Tätigkeit (1:1, Strategy-Coaching, Consulting) → Freiberuf möglich",
-        "Online-Kurse-Verkauf (massenhaft, standardisiert) → meist Gewerbe (Verkauf von 'Werken')",
-        "Mischtätigkeit (Coaching + Online-Kurse): meist Gewerbe wegen Abfärbung",
-        "Bei Zweifel: verbindliche Auskunft beim FA (100-200 €), gibt rechtliche Sicherheit",
-        "GmbH ab 100k+ Gewinn (Steuer-Optimierung) oder bei Haftungs-Risiko (z.B. Rechts-/Medizin-Coaching)"
+        "Unterrichtende Tätigkeit ist freiberuflich (§ 18 Abs. 1 Nr. 1 EStG). Live-Unterricht, Seminare und individuelles Coaching mit Lehrcharakter können darunter fallen",
+        "Verkauf standardisierter Produkte (fertige Videokurse, Vorlagen, Memberships ohne eigenen Unterricht) ordnet das Finanzamt oft als Gewerbe ein",
+        "Mischtätigkeit: Gewerbliche Einnahmen können freiberufliche Einnahmen einer Personengesellschaft infizieren (Abfärbung). Getrennte Buchführung oder getrennte Einheiten mit dem Steuerberater besprechen",
+        "Einordnung nicht raten: im Fragebogen zur steuerlichen Erfassung die Tätigkeit genau beschreiben, bei Zweifel verbindliche Auskunft beim Finanzamt beantragen (gebührenpflichtig, Gebühr nach Gegenstandswert)",
+        "Kleinunternehmerregelung: steuerfrei, wenn der Umsatz im Vorjahr 25.000 € nicht überschritten hat und im laufenden Jahr 100.000 € nicht überschreitet (§ 19 Abs. 1 UStG)",
+        "Kurse zum Abruf an Verbraucher in anderen EU-Ländern: Elektronische Dienstleistungen werden im Land des Kunden versteuert, sobald deine EU-Auslandsumsätze dieser Art 10.000 € im Jahr übersteigen (§ 3a Abs. 5 UStG), Abwicklung über OSS. Ein Reseller übernimmt das für dich",
+        "Gesundheits- und Psycho-Themen: Wer Krankheiten oder psychische Störungen feststellt, heilt oder lindert, braucht eine Heilpraktiker- oder Approbationserlaubnis (§ 1 HeilprG). Coaching ohne Erlaubnis bleibt bei Gesunden"
       ],
       "externalLinks": [
         {
-          "label": "→ Einzelunternehmen-Gründung Playbook",
-          "url": "/playbook/einzelunternehmen-gruendung"
+          "label": "§ 18 EStG (freiberufliche Tätigkeit)",
+          "url": "https://www.gesetze-im-internet.de/estg/__18.html"
         },
         {
-          "label": "→ ELSTER FsE Playbook",
+          "label": "§ 19 UStG (Kleinunternehmer)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html"
+        },
+        {
+          "label": "→ Gewerbe oder freier Beruf? Gewerbe-Check",
+          "url": "/tools/gewerbe-check"
+        },
+        {
+          "label": "→ Rechtsform-Wizard",
+          "url": "/tools/rechtsform-wizard"
+        },
+        {
+          "label": "→ Freiberufler anmelden",
+          "url": "/playbook/freiberufler-anmelden"
+        },
+        {
+          "label": "→ ELSTER-Fragebogen ausfüllen",
           "url": "/playbook/elster-fse-fillout"
         }
       ]
     },
     "fernusg-falle": {
       "checklist": [
-        "Vor Kurs-Launch: Anwalt-Check ob FernUSG greift",
-        "Bei FernUSG-Tatbestand: ZFU-Zulassung VOR Verkauf beantragen",
-        "B2B-Positionierung als Vermeidungs-Strategie (Unternehmer-Klausel)",
-        "Pure Live-Coachings ohne Curriculum sind FernUSG-frei",
-        "AGB-Klausel: Kunde bestätigt Unternehmer-Status (B2B-Schutz)"
+        "Leistungsbeschreibung aufschreiben: Welche Inhalte, in welcher Form (Video, Skript, Live-Call, 1:1), mit welchem Stundenanteil?",
+        "Asynchron vs. synchron zählen: Videos, Skripte und aufgezeichnete Calls sind asynchron. Überwiegen sie, liegt räumliche Trennung vor",
+        "Schwerpunkt prüfen: Vermittelst du standardisiertes Wissen (Module, Lektionen, Workbook) oder berätst du individuell zu der Lage des Kunden?",
+        "Fragerecht prüfen: Darf der Kunde laut Vertrag oder Programmbeschreibung Fragen zum Stoff stellen? Dann liegt Lernerfolgskontrolle vor",
+        "Kein Ausweg über B2B: Das FernUSG gilt auch gegenüber Unternehmern",
+        "Ergebnis unklar? Vor dem Verkauf die ZFU fragen oder die Zulassung beantragen. Die ZFU-FAQ beschreibt die Abgrenzung ausführlich",
+        "Bestehende Programme ohne Zulassung: mit einem Anwalt für Fernunterrichtsrecht klären, wie du laufende Verträge und neue Verkäufe behandelst"
       ],
       "externalLinks": [
         {
-          "label": "ZFU (Staatliche Zentralstelle für Fernunterricht)",
-          "url": "https://www.zfu.de"
+          "label": "ZFU: Zulassung und Gebührenrechner",
+          "url": "https://zfu.de/veranstaltende/zulassung"
         },
         {
-          "label": "FernUSG Volltext (Bundesamt für Justiz)",
+          "label": "ZFU: FAQ zur Zulassungspflicht",
+          "url": "https://zfu.de/veranstaltende/faq"
+        },
+        {
+          "label": "FernUSG im Volltext",
           "url": "https://www.gesetze-im-internet.de/fernusg/"
+        },
+        {
+          "label": "BGH III ZR 109/24 (FernUSG auch B2B)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2024/III_ZR_109-24.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "BGH III ZR 137/25 (Live-Online ist keine räumliche Trennung)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR_137-25.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "BGH III ZR 80/25 (Coaching: Einzelfall, Schwerpunkt)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR__80-25.pdf?__blob=publicationFile&v=1"
         }
       ],
-      "warning": "FernUSG-Verstoß = Vertrag mit Kunden NICHTIG → Rückzahlungs-Pflicht ALLER Einnahmen + Wettbewerbszentrale-Abmahnung. EXISTENZBEDROHEND. 2023-2024 viele Influencer-Coaches betroffen.",
+      "warning": "Ohne ZFU-Zulassung ist ein Fernunterrichtsvertrag nichtig (§ 7 FernUSG). Kunden können gezahltes Geld zurückfordern, auch Unternehmer. Seit 2025 haben Gerichte das in mehreren Coaching-Fällen so entschieden, der BGH hat die Linie mehrfach bestätigt.",
       "extendedNotes": [
-        "**FernUSG-Tatbestand**: 1) Lehrgang gegen Entgelt + 2) Wissens-/Fertigkeits-Vermittlung + 3) räumliche Trennung Lehrer-Schüler + 4) Lehrer überwacht Lernerfolg",
-        "**Klassische FernUSG-Fälle**: Online-Kurse mit Modulen + Lehrer-Feedback (Hausaufgaben, Q&A-Calls) + Zertifikat",
-        "**KEIN FernUSG**: pure Reine-Coaching-Sessions (1:1 ohne Curriculum), reine Bücher/eBooks, reine Aufzeichnungen ohne Feedback",
-        "**ZFU-Zulassung**: 6-12 Wochen Bearbeitung, 250-1.500 €/Kurs, jährliche Verlängerung",
-        "**Vermeidung-Strategie 1**: Kurs als 'Information' positionieren ohne Lehr-Charakter (schwer sauber aufgesetzt)",
-        "**Vermeidung-Strategie 2**: rein synchrone Live-Coachings ohne Aufzeichnung (kein Fernunterricht)",
-        "**Vermeidung-Strategie 3**: B2B-Verkauf (Unternehmer-Klausel, FernUSG gilt nur B2C)",
-        "**Pro-Tipp**: vor jedem Kurs-Launch ZFU-Antrag prüfen + Anwalt konsultieren, Kosten 500-2.000 € günstiger als Existenz-Risiko"
+        "**Was Fernunterricht ist (§ 1 Abs. 1 FernUSG):** entgeltliche Vermittlung von Kenntnissen und Fähigkeiten auf Vertragsbasis, bei der Lehrender und Lernender „ausschließlich oder überwiegend räumlich getrennt“ sind und der Lehrende den Lernerfolg überwacht. Fehlt die Zulassung, ist der Vertrag nichtig (§ 7 Abs. 1).",
+        "**Auch B2B:** Das Gesetz gilt nicht nur für Verbraucher, sondern auch für Unternehmer (BGH, Urteil vom 12.06.2025, III ZR 109/24). Eine Klausel „Kunde bestätigt Unternehmerstatus“ schützt also nicht.",
+        "**Lernerfolgskontrolle reicht schnell:** Der BGH legt das Merkmal weit aus. Es genügt, wenn der Teilnehmer nach dem Vertrag Fragen zum Stoff stellen darf, etwa in Online-Meetings, per Mail oder in einer Gruppe (III ZR 109/24).",
+        "**Live-Calls zählen nicht als Trennung, Aufzeichnungen schon:** Synchrone Online-Kommunikation in beide Richtungen, bei der man wie im Präsenzunterricht ohne Aufwand Kontakt zum Lehrenden aufnehmen kann, gilt nicht als räumlich getrennt (BGH, Urteil vom 05.02.2026, III ZR 137/25). Live-Termine, die aufgezeichnet und zum späteren Abruf bereitgestellt werden, behandelt der BGH dagegen als asynchronen Unterricht (III ZR 109/24). Entscheidend ist, ob asynchrone Anteile (Videos, Aufzeichnungen, Skripte) überwiegen.",
+        "**Coaching oder Kurs?** Ob ein Coaching- oder Mentoring-Angebot unter das FernUSG fällt, entscheidet der Einzelfall: Liegt der Schwerpunkt auf Wissensvermittlung oder auf individueller, persönlicher Beratung und Begleitung (BGH, Urteil vom 15.01.2026, III ZR 80/25)? Themenbasierte „Coaching Calls“ zu den Videomodulen zählen als Wissensvermittlung (BGH, Urteil vom 02.10.2025, III ZR 173/24).",
+        "**Verfassungsgemäß:** Der BGH sieht keinen Grund, Zulassungspflicht und Nichtigkeitsfolge dem Bundesverfassungsgericht vorzulegen (BGH, Urteil vom 05.02.2026, III ZR 74/25).",
+        "**Folgen bei fehlender Zulassung:** Vertrag nichtig, gezahltes Geld kann zurückgefordert werden. Einen Wertersatz für deine Leistung bekommst du nur, wenn du darlegen kannst, welche übliche Vergütung der Teilnehmer erspart hat, und höchstens bis zum vereinbarten Preis (III ZR 109/24). Dazu Bußgeld bis 10.000 € (§ 21 FernUSG).",
+        "**Gebühr (Gebührenrechner der ZFU, Tarifstelle 13.2 AVerwGebO NRW, Stand 12/2026):** Zulassung 150 % des Lehrgangspreises, mindestens 1.050 €; bei einem Lehrgangspreis unter 100 € 262,50 €, unter 250 € 525 €. Vorläufige Zulassung: das Zweifache des Lehrgangspreises. Registrierung eines Hobby-Lehrgangs: 100 €. Wesentliche Änderung: die Hälfte der Neuzulassung, mindestens 525 €.",
+        "**Dauer:** Entscheidet die ZFU nicht innerhalb von drei Monaten, gilt die Zulassung als erteilt (§ 12a Abs. 2 FernUSG). Die Frist läuft erst, wenn die Unterlagen vollständig und widerspruchsfrei sind.",
+        "**Was die ZFU prüft:** Eignung des Lehrgangs für das Lehrgangsziel, Informationsmaterial für Interessenten (§ 16 FernUSG) und Vertragsbedingungen (§ 12 Abs. 2).",
+        "**Hobby-Lehrgänge:** Kurse, die ausschließlich der Freizeitgestaltung oder Unterhaltung dienen, brauchen keine Zulassung, müssen aber angezeigt werden (§ 12 Abs. 1 Satz 3 und 4 FernUSG). Sobald Teilnehmer damit Geld verdienen sollen, ist es kein Hobby-Lehrgang mehr.",
+        "**Kündigung durch Teilnehmer:** Bei zugelassenem Fernunterricht kann der Teilnehmer erstmals zum Ende des ersten Halbjahres mit sechs Wochen Frist kündigen, danach jederzeit mit drei Monaten Frist (§ 5 Abs. 1 FernUSG). Das gehört in deine Preis- und Ratenplanung."
       ]
     },
     "kurs-plattform": {
       "checklist": [
-        "Elopage: DACH-Steuer-Compliance + Reseller-Modell (sie sind Verkäufer = du sparst USt-Setup)",
-        "Kajabi: All-in-One (Course + Email + Funnel + Community), Premium-Pricing, internationaler Standard",
-        "ablefy / Coachy: günstigere DACH-Alternativen mit Course-Fokus",
-        "Teachable: günstig + flexible, eigenes Branding",
-        "Reseller-Modell vs. Self-Sale: Elopage als Reseller = einfacher (kein USt-Setup), aber 5-10 % Plattform-Fee"
+        "ablefy (früher elopage, Stand 12/2026): Plan ab 27 €/Monat plus 2,7 % + 0,50 € je Zahlung; Reseller-Modell gegen Aufpreis (+2,5 % + 1,00 €), dann ist ablefy Vertragspartner deiner Käufer und übernimmt Rechnung, Steuer und Mahnwesen",
+        "Digistore24 (Stand 12/2026): keine Grundgebühr, ab 5 % + 1 € je Verkauf (5–7,9 % je nach Jahresumsatz auf den Preisanteil bis 400 €, darüber 4,9 %), arbeitet als Wiederverkäufer",
+        "CopeCart: deutsche Reseller-Plattform ohne Fixkosten, Gebühren je Verkauf auf der Anbieterseite prüfen",
+        "Kajabi (Stand 12/2026): Basic 179 $/Monat bzw. 143 $/Monat bei Jahreszahlung, keine Umsatzbeteiligung, zuzüglich Zahlungsgebühren. Du verkaufst selbst und kümmerst dich um Rechnungen und EU-Umsatzsteuer",
+        "Teachable, Thinkific, Podia: internationale Kursplattformen, Preise in US-Dollar, Rechnungen und deutsche Pflichtangaben selbst prüfen",
+        "Reseller oder Eigenverkauf? Beim Reseller verkauft die Plattform an deinen Kunden und rechnet mit dir per Gutschrift ab. Das spart dir Rechnungs- und OSS-Aufwand, kostet aber Prozent je Verkauf",
+        "Vor der Wahl testen: Checkout auf dem Handy, Ratenzahlung, Gutscheine, Affiliate-Programm, Export deiner Kundendaten bei Kündigung"
       ],
       "externalLinks": [
         {
-          "label": "Elopage (DACH-Standard)",
-          "url": "https://elopage.com"
+          "label": "ablefy: Preise",
+          "url": "https://ablefy.io/preise"
         },
         {
-          "label": "ablefy",
-          "url": "https://www.ablefy.io"
+          "label": "ablefy im Anbietervergleich",
+          "url": "/anbieter/ablefy-elopage"
         },
         {
-          "label": "Kajabi (All-in-One)",
-          "url": "https://kajabi.com"
+          "label": "Digistore24: Preise",
+          "url": "https://www.digistore24.com/de/preise"
         },
         {
-          "label": "Teachable",
-          "url": "https://teachable.com"
+          "label": "Digistore24 im Anbietervergleich",
+          "url": "/anbieter/digistore24"
         },
         {
-          "label": "Coachy (DACH-spezifisch)",
-          "url": "https://www.coachy.net"
+          "label": "CopeCart im Anbietervergleich",
+          "url": "/anbieter/copecart"
         },
         {
-          "label": "Thinkific",
-          "url": "https://www.thinkific.com"
+          "label": "Kajabi im Anbietervergleich",
+          "url": "/anbieter/kajabi"
+        },
+        {
+          "label": "Teachable im Anbietervergleich",
+          "url": "/anbieter/teachable"
+        },
+        {
+          "label": "Podia im Anbietervergleich",
+          "url": "/anbieter/podia"
         }
       ],
-      "description": "DACH-Standards: Elopage (Steuer-konform DE), ablefy (Mid-Market). Internationale: Kajabi (Premium All-in-One), Teachable (günstig), Thinkific."
+      "description": "Wähle zwischen Reseller-Plattformen (ablefy, Digistore24, CopeCart), die als Verkäufer auftreten und Rechnung und Steuer übernehmen, und Kurs-Software (Kajabi, Teachable, Podia), bei der du selbst verkaufst. Reseller kosten mehr Prozent je Verkauf, sparen aber Buchhaltung und OSS."
     },
     "agb-widerruf": {
       "checklist": [
-        "B2C-Online-Kurs: 14-Tage-Widerrufsrecht ab Kauf (außer Sofort-Zugang + Verzicht-Klausel)",
-        "Verzichts-Klausel auf Widerruf bei sofortigem Zugang (rechtlich korrekt formuliert!)",
-        "B2B-Klausel: Käufer bestätigt Unternehmer-Status → kein Widerruf",
-        "Datenschutz-Erklärung Pflicht (Verarbeitung von Kunden-Daten)",
-        "Impressum + Anbieter-Kennzeichnung",
-        "AGB für Recurring-Subscriptions (Membership) separat",
-        "IT-Recht-Kanzlei oder Trusted Shops für ständig aktualisierte Templates"
+        "Verbraucher haben 14 Tage Widerrufsrecht. Ohne korrekte Belehrung verlängert es sich auf bis zu zwölf Monate und 14 Tage (§ 356 Abs. 3 und 4 BGB)",
+        "Digitale Inhalte (z. B. Videokurs zum Abruf): Widerrufsrecht erlischt nur, wenn der Kunde ausdrücklich zustimmt, dass du vor Fristablauf beginnst, bestätigt, dass er dadurch sein Widerrufsrecht verliert, und du ihm eine Bestätigung nach § 312f BGB schickst (§ 356 Abs. 6 BGB)",
+        "Dienstleistungen (Live-Coaching): Das Widerrufsrecht erlischt erst mit vollständiger Erbringung, wenn der Kunde dem vorzeitigen Beginn zugestimmt hat (§ 356 Abs. 5 BGB). Bei einem Widerruf mittendrin schuldet er Wertersatz für das bereits Erbrachte",
+        "Neu im BGB: Bei Online-Verträgen brauchst du eine Widerrufsfunktion mit der Beschriftung „Vertrag widerrufen“ oder gleichbedeutend, während der Widerrufsfrist ständig verfügbar (§ 356a BGB)",
+        "Abos und Memberships: Kündigungsbutton nach § 312k BGB auf der Website",
+        "Gilt das FernUSG, gelten zusätzlich dessen Vertragsregeln (Informationspflichten, Kündigung nach § 5)",
+        "Impressum, Datenschutzerklärung, Auftragsverarbeitungsvertrag (AVV) mit Kursplattform, Mail-Tool und Zahlungsanbieter",
+        "Rechtstexte nicht kopieren: Abo-Dienste wie IT-Recht Kanzlei, eRecht24 oder Händlerbund liefern Vorlagen und Updates"
       ],
-      "warning": "Falsche Widerrufs-Belehrung = Widerrufsrecht verlängert sich auf 12 Monate + Plattform-Sperre durch Verbraucherschützer.",
-      "description": "B2C-Kurse haben 14-Tage-Widerrufsrecht. B2B-Klausel + Unternehmer-Bestätigung umgeht Widerrufsrecht. AGB für Online-Kurse spezifisch."
+      "externalLinks": [
+        {
+          "label": "§ 356 BGB (Erlöschen des Widerrufsrechts)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__356.html"
+        },
+        {
+          "label": "§ 356a BGB (Widerrufsfunktion)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__356a.html"
+        },
+        {
+          "label": "§ 312k BGB (Kündigungsbutton)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__312k.html"
+        },
+        {
+          "label": "IT-Recht Kanzlei im Anbietervergleich",
+          "url": "/anbieter/it-recht-kanzlei"
+        },
+        {
+          "label": "eRecht24 im Anbietervergleich",
+          "url": "/anbieter/erecht24"
+        },
+        {
+          "label": "Händlerbund im Anbietervergleich",
+          "url": "/anbieter/haendlerbund"
+        }
+      ],
+      "warning": "Fehlt die Zustimmung zum vorzeitigen Beginn oder die Bestätigung, bleibt das Widerrufsrecht bei digitalen Inhalten bestehen. Bei fehlerhafter Belehrung kann der Kunde bis zu zwölf Monate und 14 Tage widerrufen.",
+      "description": "Verbraucher können 14 Tage widerrufen. Bei Videokursen erlischt das Recht nur mit ausdrücklicher Zustimmung, Bestätigung des Kunden und Vertragsbestätigung. Neu ist die Pflicht zur Widerrufsfunktion „Vertrag widerrufen“ auf der Website."
     },
     "pricing-modelle": {
-      "extendedNotes": [
-        "**1:1-Coaching**: 100-1.000 €/h DACH (je nach Niche + Senior-Status). Sweet-Spot 250-500 €/h",
-        "**Group-Coaching (5-15 Pers.)**: 1.500-15.000 € pro Klient/Programm (3-12 Monate Laufzeit)",
-        "**Online-Kurs (Self-Paced)**: 47-997 € als Sweet-Spot. Über 1.000 € meist mit Coaching-Anteil (Cohort-Course)",
-        "**Cohort-Based Course**: 1.000-5.000 € (höhere Completion, Live-Komponente)",
-        "**Mastermind / High-Ticket**: 5.000-50.000 €/Jahr (CEO-Mastermind, Niche-Communities)",
-        "**Membership / Subscription**: 19-297 €/Mon (Niche), 47-97 € Sweet-Spot",
-        "**High-Ticket-Sales-Funnel**: für > 2.000 € Pakete meist Sales-Call nötig (Application-Funnel)"
+      "checklist": [
+        "Kosten zuerst: Plattformgebühr, Zahlungsgebühr, Umsatzsteuer, Werbung, Tools, deine Zeit",
+        "Preis an Ergebnis und Zielgruppe ausrichten, nicht an anderen Coaches",
+        "Ratenzahlung bei hohen Preisen: Gesamtpreis und Raten transparent angeben; bei Fernunterricht die Kündigungsregeln des § 5 FernUSG einrechnen",
+        "Garantien nur, wenn du sie einhalten kannst. Erfolgsversprechen („garantiert 10.000 € im Monat“) sind irreführend",
+        "Preisänderungen bei Abos nur nach den vertraglich vereinbarten Regeln"
       ],
-      "description": "Pricing-Strategie entscheidet über Skalierbarkeit + Profitabilität. Sweet-Spots je Modell-Typ kennen."
+      "extendedNotes": [
+        "**1:1:** Einzelsitzung oder Paket über mehrere Wochen. Pakete binden Kunden länger, enthalten aber oft Lernmaterial. Prüfe dann die FernUSG-Frage erneut.",
+        "**Gruppe:** Ein Festpreis je Teilnehmer für ein Programm mit Start und Ende.",
+        "**Kurs:** Einmalpreis für dauerhaften oder befristeten Zugang. Mit ZFU-Zulassung zahlst du 150 % des Lehrgangspreises als Gebühr (mind. 1.050 €), das gehört in die Kalkulation.",
+        "**Membership:** Monats- oder Jahresbeitrag. Jahrespreise senken die Kündigungen, Monatspreise den Einstieg.",
+        "**Preisangaben:** Gegenüber Verbrauchern immer Endpreise inklusive Umsatzsteuer angeben."
+      ],
+      "description": "Rechne zuerst alle Kosten je Verkauf und deine Zeit durch, dann setz den Preis. Bei zugelassenem Fernunterricht gehören ZFU-Gebühr und das Kündigungsrecht nach § 5 FernUSG in die Kalkulation."
     },
     "launch-funnel": {
       "checklist": [
-        "Funnel-1 Webinar-Funnel: Lead-Magnet → Webinar-Registrierung → Live/Evergreen-Webinar → Kauf-Pitch (Conversion 3-10 %)",
-        "Funnel-2 Email-Sequenz: Lead-Magnet → 5-7 Email-Sequenz → Sales-Page (Conversion 1-5 %)",
-        "Funnel-3 Live-Launch (PLF): 4 Pre-Launch-Videos → Cart-Open 5-7 Tage → Cart-Close (Conversion 5-15 %)",
-        "Funnel-4 High-Ticket-Application: Free-Call-Anwendung → Sales-Call → Close (Conversion 30-50 % von Calls)",
-        "Tools: Webinar (WebinarJam, Demio, EverWebinar), Email (ConvertKit, ActiveCampaign, Brevo), Funnels (ClickFunnels, Funnel-Cockpit, Systeme.io)",
-        "Ads-Budget pro Launch: 5-30k € (Meta Lead-Ads zu Webinar-Registrierung)",
-        "Email-Liste-Größe für 100k €-Launch: 5.000-15.000 Subscribers (1-3 % Conversion bei 50-200 € Average-Order)"
+        "Kostenloser Einstieg (Checkliste, Mini-Training, Webinar) gegen E-Mail-Adresse mit Double-Opt-in",
+        "E-Mail-Strecke, die Problem, Lösung und Angebot erklärt",
+        "Live-Webinar oder Info-Call mit klarem Angebot am Ende",
+        "Bei hohen Preisen: Bewerbungsformular und Beratungsgespräch statt Direktkauf",
+        "Webinar-Werbung: Was im kostenlosen Webinar passiert, ist nicht Teil des bezahlten Vertrags. Achte darauf, dass das bezahlte Programm sauber beschrieben ist",
+        "Werbekosten erst hochfahren, wenn du Kosten je Anmeldung und Verkaufsquote kennst",
+        "Werbeaussagen belegen können (Kundenzahlen, Ergebnisse). Testimonials nur echt und mit Einwilligung"
       ],
-      "description": "Knowledge-Business-Launches folgen Standard-Frameworks: Jeff-Walker-PLF (Product Launch Formula), Webinar-Funnel, Live-Bootcamp-Launch."
+      "externalLinks": [
+        {
+          "label": "KlickTipp im Anbietervergleich",
+          "url": "/anbieter/klicktipp"
+        },
+        {
+          "label": "Kit (ConvertKit) im Anbietervergleich",
+          "url": "/anbieter/convertkit"
+        },
+        {
+          "label": "Brevo im Anbietervergleich",
+          "url": "/anbieter/brevo"
+        },
+        {
+          "label": "ActiveCampaign im Anbietervergleich",
+          "url": "/anbieter/activecampaign"
+        },
+        {
+          "label": "→ E-Mail-Marketing-Stack",
+          "url": "/playbook/email-marketing-stack"
+        }
+      ],
+      "description": "Ein Launch braucht eine E-Mail-Liste, einen kostenlosen Einstieg und ein klar beschriebenes Angebot. Werbebudget erst erhöhen, wenn du deine Zahlen kennst, und jede Werbeaussage belegen können."
     },
     "customer-success-refund": {
       "checklist": [
-        "Refund-Policy klar: 14-Tage-Money-Back (B2C standard) oder 30-Tage-Action-Based (Bedingung: Module abgeschlossen)",
-        "Refund-Tracking: Refund-Quote < 5 % gesund, > 15 % Warnsignal (Pricing falsch oder Promise-Reality-Gap)",
-        "Customer-Success-Onboarding: Welcome-Email + Onboarding-Call (group) + Erstes-Modul-Trigger",
-        "Community-Komponente (Discord / Circle / Skool / Facebook-Gruppe): erhöht Completion + senkt Refund",
-        "Office-Hours / Q&A-Calls: 1-2x pro Woche, asynchroner Support via Plattform",
-        "Completion-Rate-Tracking: > 30 % gut für Self-Paced, > 60 % für Cohort-Course",
-        "Win-Back-Campaign: 6 Monate nach Refund mit Upgrade oder anderem Produkt"
+        "Onboarding: Willkommensmail, Zugang, erster Termin, erste Aufgabe in den ersten Tagen",
+        "Rückfragen-Kanal festlegen (Mail, Community, Sprechstunde) und Antwortzeit nennen",
+        "Freiwillige Geld-zurück-Garantie nur mit klaren Bedingungen schriftlich festhalten; gesetzliche Rechte (Widerruf, Kündigung nach FernUSG) bleiben davon unberührt",
+        "Erstattungen und Kündigungsgründe dokumentieren und monatlich auswerten",
+        "Rückforderungen nach FernUSG nicht ignorieren: Anwalt einschalten, Fristen beachten",
+        "Abschluss- oder Teilnahmebescheinigung nur ausstellen, wenn sie nicht mehr verspricht als das Programm leistet"
       ],
-      "description": "Coach-Business hat hohe Refund-Quoten (5-15 % B2C). Refund-Policy + Customer-Success aktiv managen sonst Cashflow-Volatilität."
+      "description": "Gute Betreuung senkt Abbrüche. Halte freiwillige Garantien schriftlich fest, trenne sie von gesetzlichen Rechten und werte Erstattungsgründe regelmäßig aus."
     },
     "skalierung-coach": {
       "checklist": [
-        "Group-Programs: 5-20x Skalierung vs. 1:1 (gleicher Zeit-Investment)",
-        "Affiliate-Programm: 30-50 % Commission (höhere Akzeptanz für High-Ticket)",
-        "Lizenz-/Train-the-Trainer-Programme: 5-50k € Lizenz-Fee + Royalty",
-        "Hiring: Customer-Success-Manager → Sales-Person → Operations",
-        "SaaS-/Software-Spin-Off: Standard-Tools für deine Niche (z.B. CRM für Coaches)"
+        "Gruppenprogramme: FernUSG-Frage neu prüfen, sobald Module, Aufzeichnungen oder Workbooks dazukommen",
+        "Affiliate-Programm über die Verkaufsplattform: Provision, Werberegeln und Kennzeichnungspflicht schriftlich festlegen",
+        "Lizenzmodelle (andere Coaches nutzen deine Methode): Lizenzvertrag mit Nutzungsrechten, Markenschutz prüfen",
+        "Mitarbeiter oder freie Coaches: Scheinselbstständigkeit prüfen, bevor du jemanden fest einplanst",
+        "Eigene Marke für Programm oder Methode anmelden, bevor du sie bekannt machst"
       ],
       "externalLinks": [
         {
-          "label": "→ B2B-SaaS-Spezifika (SaaS-Pivot)",
-          "url": "/playbook/b2b-saas-spezifika"
+          "label": "→ Scheinselbstständigkeit prüfen",
+          "url": "/tools/scheinselbststaendigkeit"
         },
         {
-          "label": "→ Hiring erste 10 Playbook",
+          "label": "→ Marke anmelden",
+          "url": "/playbook/marke-anmelden"
+        },
+        {
+          "label": "→ Freelancer beauftragen",
+          "url": "/playbook/hiring-freelancer"
+        },
+        {
+          "label": "→ Erste Mitarbeiter",
           "url": "/playbook/hiring-erste-10"
         }
       ],
-      "description": "Solo-Coach-Cap bei 200-500k €/Jahr. Skalierung über: Group-Programs, Affiliate-Network, Lizenz-Programme (Train-the-Trainer), Software/SaaS-Spin-Off."
+      "description": "Wachstum kommt über Gruppenprogramme, Partner und Lizenzen. Jeder Schritt verändert die Rechtslage: neue Formate erneut gegen das FernUSG prüfen, freie Mitarbeiter auf Scheinselbstständigkeit, Programmnamen auf Markenschutz."
     },
     "crm-community-webinar-stack": {
       "checklist": [
-        "**CRM-Wahl für Coach**: HubSpot CRM Free (Standard für < 100 Leads/Mon), Pipedrive (Pipeline-fokussiert, 14-99 €/Mon), Close (Sales-Call-fokussiert für High-Ticket), GoHighLevel (All-in-One CRM + Funnel + Webinar, 97-297 $/Mon, kontroverses Tool aber mächtig)",
-        "**High-Ticket-Sales-Pipeline**: Lead → Application-Submitted → Discovery-Call-Booked → Discovery-Call-Done → Proposal-Sent → Decision → Closed-Won/Lost",
-        "**Application-Funnel** (für High-Ticket > 2.000 €): Typeform / Tally Application-Form mit qualifying-Questions (Budget, Goals, Commitment) → nur qualifizierte Leads bekommen Call-Link",
-        "**Webinar-Stack-Vergleich**: WebinarJam (Standard, Live + Replay, 99-499 $/Mon), EverWebinar (Auto-Webinars jederzeit für Lead-Generation, 99-499 $/Mon), Demio (modern, 49-234 $/Mon), Zoom Webinar (kostenlos bis 100 Teilnehmer, weniger Features)",
-        "**Live-Webinar-vs-Auto-Webinar-Strategie**: Live für Launch-Phase (urgency + Conversion 5-10 %), Auto-Webinar für Evergreen-Lead-Generation (Conversion 2-5 %)",
-        "**Studio-Quality-Recording**: Riverside (24-48 $/Mon, separate Audio/Video-Tracks, 4K) für Webinar-Records + Podcast. Hebt Professionalitäts-Wahrnehmung",
-        "**Community-Platform-Wahl**: Skool (99 $/Mon, Course + Community + Gamification, Sweet-Spot für High-Ticket), Circle (49-419 $/Mon, Premium-UX), Mighty Networks (41-119 $/Mon, eigene App möglich), Discord (Free, Tech-Audience)",
-        "**Discord für Beginner-Coaches**: kostenlos, mächtig, aber weniger Course-Integration. Sweet-Spot < 500 Members + community-fokussiert",
-        "**Booking-Tools**: Calendly (Standard, 12-50 €/Mon), Cal.com (Open-Source, kostenlos + paid Plans), SavvyCal (Premium-UX, 12-20 $/Mon). Round-Robin + Buffer-Time + Pre-Call-Forms",
-        "**Loom für Async-Onboarding**: 5-10 min Welcome-Video pro neuem Klienten → spart 30-60 min Live-Call. Loom-Library mit Standard-Onboardings",
-        "**Email-Automation für Funnel**: ActiveCampaign (Premium-Automation, 39-259 $/Mon), Kajabi (eingebaut für Kurs-Käufer), ConvertKit/Kit (Standard für Creator-Coaches)",
-        "**ManyChat für DM-Funnel**: Insta/FB DMs → automatisierter Bot-Funnel zu Application → spart Manual-Outreach. Sweet-Spot bei Social-Media-getriebener Lead-Gen",
-        "**Onboarding-Workflow**: Welcome-Email + Loom-Welcome-Video + Calendar-Block für ersten Call + Kursplattform-Login + Community-Invite + 30-60-90-Tage-Plan-Doc",
-        "**Refund-Tracking + Churn-Prevention**: Refund-Reasons in CRM dokumentieren + monatliches Pattern-Review (Pricing falsch? Promise-Reality-Gap? Onboarding-Schwach?)",
-        "**Retainer + Multi-Pay-Plans**: Stripe Billing für Recurring + Multi-Pay (z.B. 3x 997 € statt 1x 2.997 € → bessere Affordability + höhere Conversion 20-30 %)"
+        "Terminbuchung: Calendly (Standard 10 $/Nutzer/Monat, Stand 12/2026), Cal.com, Zeeg, TidyCal",
+        "Videocalls: Zoom, Google Meet oder Microsoft Teams. Auftragsverarbeitungsvertrag abschließen",
+        "E-Mail-Marketing: KlickTipp, Kit, Brevo, ActiveCampaign, MailerLite",
+        "Community (Stand 12/2026): Skool Hobby 9 $/Monat + 10 % Transaktionsgebühr oder Pro 99 $/Monat + 2,9 %; Circle Professional 89 $/Monat + 2 %; Mighty Networks ab 95 $/Monat; Discord kostenlos",
+        "CRM für Beratungsgespräche: HubSpot (kostenloser Einstieg), Pipedrive (ab 14 €/Nutzer/Monat bei Jahreszahlung), Close",
+        "Formulare für Bewerbungen: Typeform, Tally",
+        "Aufnahmen: Riverside, Loom, Descript",
+        "Datenschutz: Für jedes Tool mit Kundendaten AVV abschließen, US-Anbieter auf Rechtsgrundlage für Datenübermittlung prüfen",
+        "Wenige Tools, die du wirklich nutzt, schlagen viele halb eingerichtete"
       ],
       "externalLinks": [
         {
-          "label": "HubSpot CRM (Free + Sales-Hub)",
-          "url": "https://www.hubspot.com"
+          "label": "Calendly im Anbietervergleich",
+          "url": "/anbieter/calendly"
         },
         {
-          "label": "Pipedrive (High-Ticket-Sales-Pipeline)",
-          "url": "https://www.pipedrive.com"
+          "label": "Cal.com im Anbietervergleich",
+          "url": "/anbieter/cal-com"
         },
         {
-          "label": "Close (Inside-Sales-CRM)",
-          "url": "https://close.com"
+          "label": "Zeeg im Anbietervergleich",
+          "url": "/anbieter/zeeg"
         },
         {
-          "label": "GoHighLevel (All-in-One Coach-Tool)",
-          "url": "https://www.gohighlevel.com"
+          "label": "Skool: Preise",
+          "url": "https://www.skool.com/pricing"
         },
         {
-          "label": "WebinarJam (Webinar-Standard)",
-          "url": "https://www.webinarjam.com"
+          "label": "Circle: Preise",
+          "url": "https://circle.so/pricing"
         },
         {
-          "label": "EverWebinar (Auto-Webinars)",
-          "url": "https://www.everwebinar.com"
+          "label": "Mighty Networks: Preise",
+          "url": "https://www.mightynetworks.com/pricing"
         },
         {
-          "label": "Demio (Modern-Webinar)",
-          "url": "https://demio.com"
+          "label": "HubSpot CRM im Anbietervergleich",
+          "url": "/anbieter/hubspot-crm"
         },
         {
-          "label": "Zoom Webinar",
-          "url": "https://zoom.us/webinar"
+          "label": "Pipedrive im Anbietervergleich",
+          "url": "/anbieter/pipedrive"
         },
         {
-          "label": "Riverside (Studio-Quality-Recording)",
-          "url": "https://riverside.fm"
+          "label": "Typeform im Anbietervergleich",
+          "url": "/anbieter/typeform"
         },
         {
-          "label": "Skool (Community + Course-Combo)",
-          "url": "https://www.skool.com"
+          "label": "Tally im Anbietervergleich",
+          "url": "/anbieter/tally-so"
         },
         {
-          "label": "Circle (Premium-Community)",
-          "url": "https://circle.so"
+          "label": "Riverside im Anbietervergleich",
+          "url": "/anbieter/riverside-fm"
         },
         {
-          "label": "Mighty Networks (Community + Course + App)",
-          "url": "https://www.mightynetworks.com"
-        },
-        {
-          "label": "Discord (Free Community)",
-          "url": "https://discord.com"
-        },
-        {
-          "label": "Calendly (Booking-Standard)",
-          "url": "https://calendly.com"
-        },
-        {
-          "label": "Cal.com (Open-Source-Booking)",
-          "url": "https://cal.com"
-        },
-        {
-          "label": "SavvyCal (Premium-Scheduling)",
-          "url": "https://savvycal.com"
-        },
-        {
-          "label": "Loom (Async-Video-Onboarding)",
-          "url": "https://www.loom.com"
-        },
-        {
-          "label": "ActiveCampaign (Email-Automation)",
-          "url": "https://www.activecampaign.com"
-        },
-        {
-          "label": "Kajabi (All-in-One Course + CRM)",
-          "url": "https://kajabi.com"
-        },
-        {
-          "label": "ManyChat (DM-Funnel + WhatsApp)",
-          "url": "https://manychat.com"
-        },
-        {
-          "label": "Typeform (Application-Forms)",
-          "url": "https://www.typeform.com"
-        },
-        {
-          "label": "Tally (Free-Forms)",
-          "url": "https://tally.so"
+          "label": "Loom im Anbietervergleich",
+          "url": "/anbieter/loom"
         }
       ],
-      "warning": "Coach ohne CRM + strukturiertem Funnel hat unprognostizierbare Skalierung. 80 % der Mid-Tier-Coaches stagnieren bei 5-15k €/Mon weil ohne CRM nicht skalierbar.",
+      "warning": "Aufzeichnungen deiner Live-Calls, die du Kunden zum Abruf gibst, zählen nach dem BGH als asynchroner Unterricht. Die Wahl deines Tool-Stacks kann also über die FernUSG-Pflicht mitentscheiden.",
       "extendedNotes": [
-        "**CRM-Realität Coach**: ohne CRM verliert High-Ticket-Coach 40-60 % Discovery-Calls durch verpasste Follow-Ups + verlorene Lead-Context. HubSpot Free + Pipedrive ist + 20 min Setup einmalig.",
-        "**Webinar-Funnel-Math**: 1.000 Webinar-Registrations × 30 % Show-Up × 5-10 % Conversion bei 2.000 € Paket = 30-60k € pro Live-Launch. EverWebinar-Auto-Funnels skalieren das auf monatlichen Wiederkehr.",
-        "**Application-Filter-ROI**: Pre-Call-Form filtert 60-80 % unqualifizierte Leads raus → Founder-Zeit fokussiert auf 20-40 % qualifizierte Calls → Close-Rate steigt von 10-23 % auf 30-50 %.",
-        "**Skool-Trend**: 99 $/Mon flat (kein Sub-pro-Member) + Gamification (Levels, Points, Leaderboard) = höhere Engagement-Retention. Sweet-Spot für Group-Programs mit 50-500 Members.",
-        "**Loom-Onboarding-Hebel**: 30 Loom-Videos für FAQ + Setup + How-To = 90 % der Onboarding-Calls werden überflüssig. Founder-Zeit-Hebel 5-10x.",
-        "**GoHighLevel-Kontroverse**: All-in-One (CRM + Funnel + Email + Webinar + Booking + Community) ist mächtig aber 'jack of all, master of none'. Lohnt bei Solo-Coach mit < 1k Leads, nicht bei Mid-Market-Stack."
+        "**Skool-Preise geändert:** Skool bietet inzwischen zwei Pläne. Bei kleinen Communities ist Hobby günstiger, ab einigen tausend Euro Monatsumsatz lohnt Pro wegen der niedrigeren Transaktionsgebühr. Rechne mit deinem erwarteten Umsatz.",
+        "**Selbst machen oder abgeben:** Einrichtung von Funnel und Automationen können Freelancer übernehmen. Vereinbare dann schriftlich, dass alle Konten auf dich laufen."
       ],
-      "description": "High-Ticket-Coaching (> 2.000 € Pakete) lebt von strukturiertem Sales-Process. CRM-Pipeline, Webinar-Tools für Lead-Magnets, Community-Platform für Group-Programs, Booking-Tools für 1:1, Onboarding-Workflows."
+      "description": "Du brauchst Terminbuchung, Videocalls, E-Mail-Marketing, einen Ort für die Community und ein einfaches CRM. Preise der Community-Plattformen haben sich 2026 geändert, rechne mit Grundgebühr plus Transaktionsgebühr."
     },
     "pitfalls": {
-      "warning": "Coach-Branche hat höchste Abmahn-Quote (FernUSG, Werbekennzeichnung, Heilversprechen). Compliance > Marketing-Speed.",
+      "warning": "Die teuersten Fehler im Coaching sind rechtlich: fehlende ZFU-Zulassung, fehlerhafte Widerrufsbelehrung und Werbung mit unbelegten Ergebnissen.",
       "extendedNotes": [
-        "**Pitfall 1**: FernUSG-Falle ignoriert → Verträge nichtig + Rückzahlungs-Pflicht ALLER Einnahmen",
-        "**Pitfall 2**: Heilversprechen bei Health-Coaching → HWG-Verstoß, Abmahnung 2-10k €",
-        "**Pitfall 3**: Widerrufs-Belehrung falsch → 12-Monate-Widerrufsrecht statt 14 Tage",
-        "**Pitfall 4**: Werbe-Übertreibungen ('100 % Erfolgs-Garantie') → UWG-Verstoß",
-        "**Pitfall 5**: Vorher-Nachher-Bilder ohne Disclaimer → Wettbewerbs-Abmahnung",
-        "**Pitfall 6**: Hour-basiertes 1:1 zu lange → Skalierungs-Cap, Founder-Burnout",
-        "**Pitfall 7**: Refund-Quote > 15 % ignoriert → Cashflow-Volatilität + Plattform-Sperre",
-        "**Pitfall 8**: Kein eigener Channel (nur Insta/TikTok) → Plattform-Ban = Existenz weg"
+        "**Fehler 1:** Kurs oder Mentoring mit Videos und Fragemöglichkeit ohne ZFU-Zulassung verkaufen. Folge: Verträge nichtig, Rückforderungen auch von Unternehmern (BGH III ZR 109/24).",
+        "**Fehler 2:** Live-Calls aufzeichnen und bereitstellen, ohne die FernUSG-Folgen zu kennen. Aufzeichnungen zählen als asynchron.",
+        "**Fehler 3:** Widerrufsrecht bei Videokursen nicht wirksam zum Erlöschen bringen (Zustimmung, Bestätigung, Vertragsbestätigung fehlen).",
+        "**Fehler 4:** Heilversprechen oder Therapie ohne Erlaubnis bei Gesundheits- und Psycho-Themen (§ 1 HeilprG).",
+        "**Fehler 5:** Einkommensversprechen und Vorher-Nachher-Ergebnisse ohne Beleg. Werbeaussagen müssen stimmen.",
+        "**Fehler 6:** Gewerbe vs. freier Beruf falsch eingeordnet. Beschreib die Tätigkeit dem Finanzamt genau.",
+        "**Fehler 7:** Nur auf einer Social-Media-Plattform aufbauen. Eigene E-Mail-Liste von Anfang an.",
+        "**Fehler 8:** Freie Coaches wie Angestellte einsetzen (feste Zeiten, Weisungen) → Scheinselbstständigkeit."
       ],
-      "description": "Häufigste Coach-Crashes 2024-26."
+      "description": "Die häufigsten Fehler betreffen FernUSG, Widerruf, Heilkunde und Werbung. Wer sie vor dem ersten Verkauf klärt, spart sich Rückforderungen und Abmahnungen."
     }
   },
   "freiberufler-anmelden": {
@@ -10631,209 +10782,420 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "restaurant-eroeffnen": {
     "konzept": {
       "checklist": [
-        "Konzept-Doku: Cuisine, Zielgruppe, Preisniveau, USP",
-        "Standortanalyse: Frequenzzählung 3 Tage à 4h zu Stoßzeiten",
-        "Konkurrenzanalyse: 5-10 Restaurants im Umkreis 1km",
-        "Pacht-Verhandlung: Mietverhältnis ≥ 10 Jahre, Konkurrenzschutz, Außenfläche?",
-        "Businessplan mit Break-Even-Berechnung",
-        "Finanzierung: Eigenkapital ≥ 20 %, Restbetrag KfW + Hausbank"
+        "Konzept in wenigen Sätzen: Küche, Zielgruppe, Preisniveau, Öffnungszeiten, Sitzplätze, Außer-Haus-Anteil",
+        "Standort an mehreren Tagen zu deinen geplanten Öffnungszeiten beobachten und Passanten zählen",
+        "Konkurrenz im Umkreis besuchen: Preise, Auslastung, Lücken",
+        "Vor dem Mietvertrag beim Bauamt klären, ob die Fläche als Gaststätte genehmigt ist oder eine Nutzungsänderung braucht",
+        "Mietvertrag: Laufzeit, Optionen, Konkurrenzschutz, Außenfläche, wer zahlt Umbau und Lüftung, Fettabscheider, Rückbaupflicht",
+        "Businessplan mit Wareneinsatz, Personal, Miete, Energie, Abschreibungen und Anlaufverlusten",
+        "Finanzierung: Eigenkapital, Hausbank, ERP-Gründerkredit der KfW, Bürgschaftsbank",
+        "Bei Übernahme eines bestehenden Lokals: Inventarliste, Wartungsnachweise, offene Auflagen der Behörden, Pachtbedingungen der Brauerei prüfen"
       ],
       "externalLinks": [
         {
-          "label": "DEHOGA Existenzgründung",
+          "label": "DEHOGA Bundesverband",
           "url": "https://www.dehoga-bundesverband.de"
         },
         {
-          "label": "KfW Gründerkredit",
-          "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Erweitern/"
+          "label": "IHK Berlin: Existenzgründung in der Gastronomie",
+          "url": "https://www.ihk.de/berlin/service-und-beratung/recht-und-steuern/mb-existenzgruendung-gastronomie-7115742"
+        },
+        {
+          "label": "KfW-Gründerkredit im Anbietervergleich",
+          "url": "/anbieter/kfw-gruenderkredit"
+        },
+        {
+          "label": "Bürgschaftsbanken im Anbietervergleich",
+          "url": "/anbieter/buergschaftsbanken"
+        },
+        {
+          "label": "→ Förderdatenbank",
+          "url": "/tools/foerderung-db"
         }
       ]
     },
     "rechtsform": {
+      "checklist": [
+        "Einzelunternehmen: schnell, günstig, du haftest mit dem Privatvermögen für Miete, Lieferanten und Personal",
+        "UG oder GmbH: Haftung auf das Gesellschaftsvermögen begrenzt. Vermieter und Banken verlangen trotzdem oft eine persönliche Bürgschaft",
+        "GbR mit Partner: beide haften voll, Gesellschaftsvertrag schriftlich",
+        "Bei Kapitalgesellschaften: Gaststättenerlaubnis bzw. Anzeige läuft auf die Gesellschaft, Zuverlässigkeit wird bei den Geschäftsführern geprüft"
+      ],
       "externalLinks": [
         {
-          "label": "GmbH gründen",
-          "url": "/playbooks/gmbh-gruendung"
+          "label": "→ Rechtsform-Wizard",
+          "url": "/tools/rechtsform-wizard"
         },
         {
-          "label": "UG gründen",
-          "url": "/playbooks/ug-gruendung"
+          "label": "→ GmbH gründen",
+          "url": "/playbook/gmbh-gruendung"
+        },
+        {
+          "label": "→ UG gründen",
+          "url": "/playbook/ug-gruendung"
         }
       ]
     },
     "konzession": {
       "checklist": [
-        "Antrag bei Ordnungsamt der Gemeinde",
-        "Polizeiliches Führungszeugnis (max. 3 Monate alt)",
-        "Auszug aus Gewerbezentralregister",
-        "Auskunft Schuldnerverzeichnis (Insolvenzgericht)",
-        "Steuerliche Unbedenklichkeitsbescheinigung",
-        "IHK-Bescheinigung 'Unterrichtung im Lebensmittelrecht & Hygiene' (4h Lehrgang)",
-        "Räumlichkeiten: Bauamt-Genehmigung Nutzung als Gaststätte",
-        "Lageplan + Grundriss + Personalräume + WC-Anlage"
+        "Bundesland klären: Das Gaststättengesetz des Bundes gilt nur noch dort, wo das Land kein eigenes Gesetz erlassen hat",
+        "Bund-GastG: Erlaubnis nötig, wenn du Alkohol ausschenkst. Ohne Erlaubnis zulässig sind alkoholfreie Getränke, unentgeltliche Kostproben und zubereitete Speisen (§ 2 GastG)",
+        "Eigene Landesgesetze (laut DIHK): Brandenburg, Bremen, Hessen, Niedersachsen, Saarland, Sachsen, Sachsen-Anhalt, Thüringen. Dort entfällt die IHK-Unterrichtung, Verfahren beim Ordnungsamt erfragen",
+        "Berlin: neues Berliner Gaststättengesetz ab 08.01.2027, dann Anzeigepflicht für jedes Gaststättengewerbe, Zuverlässigkeitsprüfung bei Alkoholausschank",
+        "Unterlagen (typisch): Führungszeugnis und Auszug aus dem Gewerbezentralregister zur Vorlage bei einer Behörde, Auskunft aus dem Schuldnerverzeichnis, steuerliche Unbedenklichkeitsbescheinigung, Mietvertrag, Grundriss, Baugenehmigung für die Nutzung",
+        "IHK-Unterrichtung über lebensmittelrechtliche Grundlagen, wo sie verlangt wird (§ 4 Abs. 1 Nr. 4 GastG; in Baden-Württemberg weiter Pflicht)",
+        "Gewerbeanmeldung zusätzlich, Sperrzeit und Außengastronomie (Sondernutzungserlaubnis) bei der Stadt",
+        "Antrag mehrere Wochen vor Eröffnung stellen, Bearbeitungszeit beim Ordnungsamt erfragen"
       ],
       "externalLinks": [
         {
-          "label": "Gaststättengesetz § 2",
+          "label": "§ 2 GastG (Erlaubnispflicht)",
           "url": "https://www.gesetze-im-internet.de/gastg/__2.html"
         },
         {
-          "label": "IHK Gaststätten-Unterrichtung",
-          "url": "https://www.ihk.de"
+          "label": "§ 4 GastG (Versagungsgründe, IHK-Unterrichtung)",
+          "url": "https://www.gesetze-im-internet.de/gastg/__4.html"
+        },
+        {
+          "label": "DIHK: Gaststättenrecht der Länder",
+          "url": "https://www.dihk.de/de/serviceportal/fuer-gewerbetreibende-unternehmer/gaststaettengewerbe-158436"
+        },
+        {
+          "label": "DIHK: Gaststättenunterrichtung",
+          "url": "https://www.dihk.de/de/serviceportal/fuer-gewerbetreibende-unternehmer/gaststaettenunterrichtung-158438"
         }
       ],
-      "warning": "Stehausschank / reine Speisegaststätte ohne Alkohol → keine Konzession nötig, aber trotzdem Gewerbeanmeldung + Hygiene-Schulung."
+      "warning": "Wer nach Bundesrecht ohne Erlaubnis Alkohol ausschenkt, begeht eine Ordnungswidrigkeit (Bußgeld bis 5.000 €, § 28 GastG). Die Gebühren für Erlaubnis oder Anzeige legt jede Kommune selbst fest, in Berlin nach neuem Recht z. B. 60–250 € für Einzelunternehmer und 75–350 € für GmbHs (IHK Berlin).",
+      "extendedNotes": [
+        "**Warum das Land zählt:** Seit der Föderalismusreform 2006 dürfen die Länder das Gaststättenrecht selbst regeln. Wo es ein Landesgesetz gibt, ersetzt es das Bundesgesetz. Ruf vor dem Mietvertrag beim Ordnungsamt an und frag, welches Verfahren gilt.",
+        "**Berlin ab 2027:** Laut IHK Berlin wurde das Gesetz zur Neuregelung des Gaststättenrechts am 08.07.2026 verkündet und gilt ab 08.01.2027. Die Anzeige erfolgt ausschließlich elektronisch."
+      ]
     },
     "hygiene": {
       "checklist": [
-        "Termin Gesundheitsamt für Erstbelehrung (online vielerorts möglich)",
-        "Bescheinigung NICHT älter als 3 Monate bei Tätigkeitsaufnahme",
-        "Jährliche Folgebelehrung durch Betrieb selbst dokumentieren",
-        "HACCP-Konzept erstellen (Kritische Kontrollpunkte), Pflicht ab Verkauf von Lebensmitteln",
-        "Reinigungs- & Temperaturpläne aushängen"
+        "Erstbelehrung beim Gesundheitsamt oder einem beauftragten Arzt für jede Person mit Lebensmittelkontakt, Bescheinigung bei Arbeitsbeginn nicht älter als drei Monate (§ 43 Abs. 1 IfSG)",
+        "Arbeitgeber belehrt danach selbst: nach Aufnahme der Tätigkeit und alle zwei Jahre, Teilnahme dokumentieren (§ 43 Abs. 4 IfSG)",
+        "Betrieb vor der Eröffnung bei der Lebensmittelüberwachung registrieren (Art. 6 Abs. 2 VO (EG) 852/2004)",
+        "Eigenkontrollen nach HACCP-Grundsätzen (Art. 5 VO (EG) 852/2004): Gefahren, kritische Punkte, Temperaturen, Maßnahmen, Dokumentation",
+        "Reinigungs- und Temperaturpläne, Wareneingangskontrolle, Schädlingsmonitoring",
+        "Allergene bei loser Ware schriftlich angeben, z. B. in der Speisekarte, per Aushang oder elektronisch (§ 4 LMIDV)",
+        "Trinkwasser, Fettabscheider und Lüftung mit den zuständigen Stellen klären"
       ],
       "externalLinks": [
         {
-          "label": "IfSG § 43",
+          "label": "§ 43 IfSG (Belehrung)",
           "url": "https://www.gesetze-im-internet.de/ifsg/__43.html"
+        },
+        {
+          "label": "§ 4 LMIDV (Allergenangabe bei loser Ware)",
+          "url": "https://www.gesetze-im-internet.de/lmidv/__4.html"
+        },
+        {
+          "label": "VO (EG) 852/2004 Lebensmittelhygiene",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:02004R0852-20210324"
         }
       ],
-      "description": "JEDER Mitarbeiter mit Lebensmittel-Kontakt braucht Erstbelehrung beim Gesundheitsamt, vor Tätigkeitsaufnahme. Wiederholung jährlich durch Arbeitgeber."
+      "description": "Jede Person mit Lebensmittelkontakt braucht vor dem ersten Arbeitstag eine Belehrung beim Gesundheitsamt. Danach belehrst du selbst alle zwei Jahre. Den Betrieb registrierst du vor der Eröffnung bei der Lebensmittelüberwachung."
     },
     "tse-kasse": {
       "checklist": [
-        "TSE-zertifizierte Kasse wählen (BSI-Liste)",
-        "Anmeldung beim Finanzamt: Mitteilung über Anschaffung (§ 146a AO)",
-        "Bonpflicht: jeder Geschäftsvorfall = Beleg (auch wenn Kunde nicht will)",
-        "DSFinV-K-Export einrichten (für Kassen-Nachschau)",
-        "TSE-Zertifikat alle 5 Jahre erneuern"
+        "Kasse mit zertifizierter technischer Sicherheitseinrichtung (TSE) wählen (§ 146a Abs. 1 AO)",
+        "Kasse innerhalb eines Monats nach Anschaffung dem Finanzamt melden, elektronisch über ELSTER (§ 146a Abs. 4 AO). Gleiches gilt für die Außerbetriebnahme",
+        "Belegausgabepflicht: zu jedem Vorgang einen Beleg erstellen und anbieten, elektronisch oder auf Papier (§ 146a Abs. 2 AO)",
+        "Bewirtungsbelege für Geschäftskunden ausdrucken können",
+        "Datenexport (DSFinV-K) testen, damit du ihn bei einer Prüfung liefern kannst",
+        "Zertifikat und Ablaufdatum der TSE im Blick behalten",
+        "Kassenanbieter vergleichen: z. B. orderbird, Lightspeed, SumUp, Gastrofix (Lightspeed), ready2order. Kosten für Hardware, Software, TSE und Zahlungsabwicklung getrennt abfragen"
       ],
       "externalLinks": [
         {
-          "label": "BSI TSE-Liste",
-          "url": "https://www.bsi.bund.de"
+          "label": "§ 146a AO (Kassen, TSE, Mitteilungspflicht)",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__146a.html"
         },
         {
-          "label": "Lightspeed Gastro",
-          "url": "https://www.lightspeedhq.de/pos/restaurant/"
+          "label": "§ 146b AO (Kassen-Nachschau)",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__146b.html"
         },
         {
-          "label": "Orderbird",
+          "label": "Lightspeed im Anbietervergleich",
+          "url": "/anbieter/lightspeed"
+        },
+        {
+          "label": "SumUp im Anbietervergleich",
+          "url": "/anbieter/sumup"
+        },
+        {
+          "label": "orderbird",
           "url": "https://www.orderbird.com"
         }
       ],
-      "warning": "Kassen-Nachschau ohne Vorankündigung möglich. Bei Verstößen Schätzung + Bußgeld bis 25.000 €.",
-      "description": "Seit 2020 Pflicht: zertifizierte technische Sicherheitseinrichtung (TSE). Alle Bons elektronisch signiert. Belegausgabe-Pflicht."
+      "warning": "Das Finanzamt darf ohne Ankündigung zur Kassen-Nachschau kommen (§ 146b AO). Wer eine Kasse ohne oder mit falsch geschützter TSE nutzt, riskiert ein Bußgeld bis 25.000 € (§ 379 Abs. 1 Nr. 4, 5 und Abs. 6 AO) und eine Schätzung der Umsätze.",
+      "description": "Elektronische Kassen brauchen eine zertifizierte TSE, müssen binnen eines Monats nach Anschaffung über ELSTER gemeldet werden und jeder Vorgang braucht einen Beleg. Das Finanzamt kann ohne Ankündigung prüfen."
     },
     "gema": {
+      "checklist": [
+        "Musik im Lokal (Radio, Streaming, Playlist, Live-Musik) vor dem ersten Einsatz bei der GEMA anmelden. Der Tarif hängt an Raumgröße und Art der Nutzung",
+        "Private Streaming-Abos (Spotify, Apple Music) sind für die öffentliche Wiedergabe nicht lizenziert. Nutze einen Dienst mit Gewerbelizenz oder melde bei der GEMA an",
+        "Rundfunkbeitrag für die Betriebsstätte: bis 8 Beschäftigte ein Drittelbeitrag, 6,12 € im Monat (Stand 12/2026); bei 9 bis 19 Beschäftigten 18,36 €",
+        "Künstlersozialabgabe auf Honorare an Musiker und andere Künstler: 4,9 % in 2026",
+        "Fernseher für Gäste (z. B. Fußball): Rechte für die öffentliche Vorführung beim Anbieter klären"
+      ],
       "externalLinks": [
         {
-          "label": "GEMA Anmeldung",
+          "label": "GEMA: Musiknutzer",
           "url": "https://www.gema.de/musiknutzer"
         },
         {
-          "label": "Künstlersozialkasse Abgabe",
-          "url": "https://www.kuenstlersozialkasse.de/unternehmen-und-verwerter.html"
+          "label": "Rundfunkbeitrag für Unternehmen",
+          "url": "https://www.rundfunkbeitrag.de/unternehmen_und_institutionen/informationen/index_ger.html"
+        },
+        {
+          "label": "Künstlersozialabgabe-Verordnung 2026",
+          "url": "https://www.gesetze-im-internet.de/ksabg2026v/__1.html"
+        },
+        {
+          "label": "Künstlersozialkasse: Abgabepflicht",
+          "url": "https://www.kuenstlersozialkasse.de/unternehmen-und-verwerter/wer-ist-abgabepflichtig"
         }
       ],
-      "description": "Hintergrundmusik, Radio, Live-Acts → GEMA-Pflicht. Bei Live-Künstlern zusätzlich KSA (4,2 % auf Honorare 2025)."
+      "description": "Musik im Lokal meldest du vor dem ersten Einsatz bei der GEMA an. Dazu kommen der Rundfunkbeitrag für die Betriebsstätte und bei Live-Künstlern die Künstlersozialabgabe von 4,9 % (2026)."
     },
     "personal": {
       "checklist": [
-        "Betriebsnummer bei Agentur für Arbeit",
-        "Sofortmeldung bei Minijob-Zentrale (vor Arbeitsbeginn!)",
-        "Berufsgenossenschaft Nahrungsmittel & Gastgewerbe (BGN)",
-        "Arbeitszeit-Aufzeichnung digital (BAG-Urteil 2022)",
-        "Allergen-Kennzeichnung in Speisekarte (LMIV 14 Allergene)",
-        "Nichtraucherschutz-Kennzeichnung"
+        "Betriebsnummer bei der Bundesagentur für Arbeit beantragen",
+        "Sofortmeldung spätestens bei Arbeitsaufnahme an die Rentenversicherung, Pflicht im Gaststättengewerbe (§ 28a Abs. 4 SGB IV), auch für Minijobber",
+        "Beschäftigte schriftlich darauf hinweisen, dass sie ihren Ausweis mitführen müssen, Hinweis aufbewahren (§ 2a SchwarzArbG)",
+        "Arbeitszeit (Beginn, Ende, Dauer) spätestens bis zum siebten Tag nach dem Arbeitstag aufzeichnen und zwei Jahre aufbewahren (§ 17 MiLoG)",
+        "Mindestlohn 13,90 € brutto je Stunde ab 01.01.2026, 14,60 € ab 01.01.2027 (MiLoV5)",
+        "Unfallversicherung bei der BGN innerhalb einer Woche nach Betriebsbeginn anmelden (§ 192 SGB VII)",
+        "Lohnabrechnung einrichten (Software oder Steuerbüro)",
+        "Preisverzeichnis für Speisen und Getränke gut lesbar auslegen bzw. aushängen (Preisangabenverordnung)",
+        "Umsatzsteuer: Speisen im Restaurant 7 %, Getränke 19 % (§ 12 Abs. 2 Nr. 15 UStG). Kasse entsprechend einstellen",
+        "Nichtraucherschutz nach dem Landesgesetz deines Bundeslands"
       ],
       "externalLinks": [
         {
-          "label": "BGN Berufsgenossenschaft",
+          "label": "BGN (Berufsgenossenschaft Nahrungsmittel und Gastgewerbe)",
           "url": "https://www.bgn.de"
         },
         {
-          "label": "LMIV Allergen-Liste",
-          "url": "https://www.bzfe.de"
+          "label": "§ 28a SGB IV (Sofortmeldung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_4/__28a.html"
+        },
+        {
+          "label": "§ 17 MiLoG (Arbeitszeitaufzeichnung)",
+          "url": "https://www.gesetze-im-internet.de/milog/__17.html"
+        },
+        {
+          "label": "MiLoV5 (Mindestlohn 2026/2027)",
+          "url": "https://www.gesetze-im-internet.de/milov5/__1.html"
+        },
+        {
+          "label": "§ 12 UStG (ermäßigter Steuersatz)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__12.html"
+        },
+        {
+          "label": "→ Erste Mitarbeiter",
+          "url": "/playbook/hiring-erste-10"
+        },
+        {
+          "label": "→ Minijob und Werkstudent",
+          "url": "/playbook/hiring-minijob-werkstudent"
         }
       ],
-      "description": "Mitarbeiter-Anmeldungen, Allergen-Verordnung (LMIV), Mindestlohn 13,90 € (2026), Arbeitszeit-Aufzeichnung."
+      "warning": "Die Gastronomie gehört zu den Branchen mit Sofortmeldepflicht und Ausweispflicht. Der Zoll prüft vor Ort; fehlende Arbeitszeitaufzeichnungen oder Sofortmeldungen sind Ordnungswidrigkeiten.",
+      "description": "Vor dem ersten Arbeitstag: Betriebsnummer, Sofortmeldung, Belehrung, Hinweis auf Ausweispflicht. Arbeitszeiten bis zum siebten Tag aufzeichnen, Mindestlohn 13,90 € (2026), Speisen mit 7 % und Getränke mit 19 % Umsatzsteuer abrechnen."
     }
   },
   "handwerk-gruenden": {
     "anlage-check": {
       "checklist": [
-        "Anlage A (Meisterpflicht): Maurer, Elektro, Sanitär/Heizung, Dachdecker, Friseur, Bäcker, Konditor, Kfz-Techniker, Tischler...",
-        "Anlage B1 (zulassungsfrei, eintragungspflichtig): Fotograf, Uhrmacher, Schuhmacher, Gebäudereiniger, Fliesenleger (seit 2020 wieder A!)",
-        "Anlage B2 (handwerksähnlich): Bestatter, Eisverkäufer, Maskenbildner, Schnellreiniger",
-        "Bei Anlage A ohne Meister: Ausnahmebewilligung (§ 8 HwO) oder Altgesellenregelung (§ 7b HwO) prüfen"
+        "Anlage A (zulassungspflichtig, 53 Handwerke): u. a. Maurer und Betonbauer, Dachdecker, Elektrotechniker, Installateur und Heizungsbauer, Tischler, Kfz-Techniker, Friseure, Bäcker, Fliesen-, Platten- und Mosaikleger, Estrichleger, Parkettleger, Raumausstatter",
+        "Anlage B Abschnitt 1 (zulassungsfrei): u. a. Uhrmacher, Gold- und Silberschmiede, Maßschneider, Schuhmacher, Gebäudereiniger, Fotografen, Keramiker",
+        "Anlage B Abschnitt 2 (handwerksähnlich): u. a. Bodenleger, Fuger, Kabelverleger im Hochbau (ohne Anschlussarbeiten), Kosmetiker, Bestatter",
+        "Wesentliche Tätigkeiten prüfen: Nur wer wesentliche Tätigkeiten eines Anlage-A-Handwerks ausübt, braucht die Meisterqualifikation. Einfache Tätigkeiten können zulassungsfrei sein",
+        "Im Zweifel bei der Handwerkskammer anfragen, bevor du Gewerbe anmeldest und Aufträge annimmst"
       ],
       "externalLinks": [
         {
-          "label": "Handwerksordnung Anlagen A/B",
-          "url": "https://www.gesetze-im-internet.de/hwo/"
+          "label": "HwO Anlage A (53 zulassungspflichtige Handwerke)",
+          "url": "https://www.gesetze-im-internet.de/hwo/anlage_a.html"
         },
         {
-          "label": "HWK-Suche (deine Handwerkskammer)",
-          "url": "https://www.zdh.de/ueber-uns/handwerksorganisationen/handwerkskammern/"
+          "label": "HwO Anlage B (zulassungsfrei und handwerksähnlich)",
+          "url": "https://www.gesetze-im-internet.de/hwo/anlage_b.html"
+        },
+        {
+          "label": "Handwerkskammer finden (ZDH)",
+          "url": "https://www.zdh.de/ueber-uns/organisationen-des-handwerks/handwerkskammern/"
         }
       ]
     },
     "meister-alternativen": {
       "checklist": [
-        "Altgesellenregelung § 7b HwO: 6 Jahre Berufserfahrung + 4 Jahre in leitender Position",
-        "Ausnahmebewilligung § 8 HwO: bei nachgewiesener Befähigung (Meister-äquivalente Kenntnisse)",
-        "EU-Anerkennung: ausländische Qualifikation aus EU-Land oft anerkannt",
-        "Angestellter Meister: 'Meister im Betrieb' deckt Pflicht ab, aber 50-80k €/Jahr Kosten",
-        "Reisegewerbe-Karte (§ 55 GewO) als Notlösung, eingeschränkt"
+        "Meister im eigenen Handwerk oder gleichwertige Qualifikation: Ingenieure, Absolventen technischer Hochschulen und staatlicher oder staatlich anerkannter Fachschulen für Technik oder Gestaltung mit passendem Schwerpunkt (§ 7 Abs. 2 HwO)",
+        "Altgesellenregelung (§ 7b HwO): Gesellenprüfung plus sechs Jahre Tätigkeit im Handwerk, davon vier Jahre in leitender Stellung. Gilt nicht für Schornsteinfeger, Augenoptiker, Hörakustiker, Orthopädietechniker, Orthopädieschuhmacher und Zahntechniker (Anlage A Nr. 12 und 33–37)",
+        "Ausnahmebewilligung (§ 8 HwO): wenn du die nötigen Kenntnisse nachweist und die Meisterprüfung eine unzumutbare Belastung wäre; kann befristet oder auf Teiltätigkeiten beschränkt werden",
+        "Ausübungsberechtigung für ein anderes Handwerk (§ 7a HwO), wenn du bereits in einem Handwerk eingetragen bist",
+        "Ausländische Abschlüsse aus EU/EWR/Schweiz: Anerkennung nach § 9 HwO und EU/EWR-Handwerk-Verordnung",
+        "Angestellter Betriebsleiter mit Meistertitel: Der Betrieb wird eingetragen, der Betriebsleiter muss tatsächlich im Betrieb tätig sein",
+        "Meister machen: Aufstiegs-BAföG fördert Lehrgangs- und Prüfungsgebühren bis 15.000 €, davon 50 % als Zuschuss; bei bestandener Prüfung werden 50 % des Darlehensrests erlassen (Stand 12/2026)"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 7b HwO (Altgesellenregelung)",
+          "url": "https://www.gesetze-im-internet.de/hwo/__7b.html"
+        },
+        {
+          "label": "§ 8 HwO (Ausnahmebewilligung)",
+          "url": "https://www.gesetze-im-internet.de/hwo/__8.html"
+        },
+        {
+          "label": "Aufstiegs-BAföG: Wie wird gefördert?",
+          "url": "https://www.aufstiegs-bafoeg.de/aufstiegsbafoeg/de/die-foerderung/wie-wird-gefoerdert/wie-wird-mit-dem-aufstiegs-bafoeg-gefoerdert.html"
+        },
+        {
+          "label": "→ Förderdatenbank (Meisterbonus der Länder)",
+          "url": "/tools/foerderung-db"
+        }
+      ],
+      "extendedNotes": [
+        "**Betriebsleiter teuer einkalkulieren:** Ein angestellter Meister kostet ein volles Gehalt plus Arbeitgeberanteile. Ein Betriebsleiter, der nur auf dem Papier existiert, gefährdet die Eintragung.",
+        "**Antrag:** Anträge nach §§ 7a, 7b und 8 HwO stellst du über die Handwerkskammer. Die HWK Berlin verlangt für die Eintragung mit Ausnahmebewilligung oder Ausübungsberechtigung 105 € (Stand 12/2026); Gebühren für den Antrag selbst kommen je nach Kammer hinzu."
       ]
     },
     "handwerksrolle": {
       "checklist": [
-        "Antrag bei zuständiger HWK (Gebiet)",
-        "Meisterbrief / Ausnahmegenehmigung / Gesellenbrief + Berufserfahrungs-Nachweis",
-        "Personalausweis",
-        "Polizeiliches Führungszeugnis (manche HWKs)",
-        "Bei Kapitalgesellschaft: HR-Auszug",
-        "Handwerkskarte erhältst du nach Eintragung"
-      ]
-    },
-    "gewerbe": {
-      "description": "Mit Handwerkskarte zum Gewerbeamt. Ohne HWK-Eintrag wird Gewerbeanmeldung abgelehnt."
-    },
-    "bg-bau": {
+        "Zuständige Handwerkskammer nach Betriebssitz suchen",
+        "Antrag auf Eintragung in die Handwerksrolle (Anlage A) bzw. ins Verzeichnis zulassungsfreier oder handwerksähnlicher Gewerbe (Anlage B)",
+        "Nachweise: Meisterbrief, gleichwertige Prüfung, Ausnahmebewilligung oder Ausübungsberechtigung; bei Betriebsleiter dessen Nachweise und Arbeitsvertrag",
+        "Ausweis, bei Gesellschaften Handelsregisterauszug und Gesellschaftsvertrag",
+        "Existenzgründererklärung abgeben: Kammerbeiträge sind für Gründer im ersten Jahr ganz, im zweiten und dritten Jahr teilweise erlassen, wenn der Gewinn 25.000 € nicht übersteigt (§ 113 Abs. 2 HwO)",
+        "Gebühr (Beispiele Stand 12/2026): HWK Berlin 80 € mit Meisterprüfung, 105 € mit Ausnahmebewilligung oder Ausübungsberechtigung, 180 € für juristische Personen; HWK Ulm 150 € inkl. Handwerkskarte",
+        "Nach Eintragung bekommst du die Handwerkskarte"
+      ],
       "externalLinks": [
         {
-          "label": "BG BAU (Bauhandwerk)",
+          "label": "§ 1 HwO (Eintragungspflicht)",
+          "url": "https://www.gesetze-im-internet.de/hwo/__1.html"
+        },
+        {
+          "label": "§ 113 HwO (Beiträge, Gründerbefreiung)",
+          "url": "https://www.gesetze-im-internet.de/hwo/__113.html"
+        },
+        {
+          "label": "Service Berlin: Eintragung in die Handwerksrolle",
+          "url": "https://service.berlin.de/dienstleistung/329439/"
+        }
+      ],
+      "warning": "Ein zulassungspflichtiges Handwerk ohne Eintragung selbstständig zu betreiben ist eine Ordnungswidrigkeit (bis 10.000 €, § 117 HwO). Bei Leistungen in erheblichem Umfang gilt es als Schwarzarbeit mit Bußgeld bis 50.000 € (§ 8 SchwarzArbG)."
+    },
+    "gewerbe": {
+      "checklist": [
+        "Gewerbeanmeldung bei der Gemeinde (§ 14 GewO), viele Städte bieten das online an",
+        "Handwerkskarte bzw. Eintragungsbestätigung bereithalten; das Gewerbeamt übermittelt die Daten der Anmeldung an die Handwerkskammer (§ 14 GewO)",
+        "Fragebogen zur steuerlichen Erfassung bei ELSTER ausfüllen",
+        "Kleinunternehmerregelung prüfen (25.000 € Vorjahr, 100.000 € laufendes Jahr, § 19 UStG)",
+        "Bauleistungen an Unternehmer: Bauabzugsteuer von 15 % (§ 48 EStG), Freistellungsbescheinigung beim Finanzamt beantragen (§ 48b EStG)",
+        "Bauleistungen an andere Bauunternehmer: Umkehr der Steuerschuld (§ 13b Abs. 2 Nr. 4 UStG) beachten"
+      ],
+      "externalLinks": [
+        {
+          "label": "→ ELSTER-Fragebogen ausfüllen",
+          "url": "/playbook/elster-fse-fillout"
+        },
+        {
+          "label": "→ Gewerbeanmeldung-Assistent",
+          "url": "/tools/gewerbeanmeldung-wizard"
+        },
+        {
+          "label": "§ 48 EStG (Bauabzugsteuer)",
+          "url": "https://www.gesetze-im-internet.de/estg/__48.html"
+        },
+        {
+          "label": "§ 48b EStG (Freistellungsbescheinigung)",
+          "url": "https://www.gesetze-im-internet.de/estg/__48b.html"
+        }
+      ],
+      "description": "Nach der Eintragung meldest du das Gewerbe bei der Gemeinde an und füllst den Fragebogen zur steuerlichen Erfassung aus. Für Bauleistungen an Unternehmen brauchst du eine Freistellungsbescheinigung, sonst behält der Kunde 15 % ein."
+    },
+    "bg-bau": {
+      "checklist": [
+        "Zuständige Berufsgenossenschaft nach Gewerk, z. B. BG BAU (Bau), BG ETEM (Elektro), BGHM (Holz und Metall). Bei Unklarheit fragt die Handwerkskammer oder die DGUV weiter",
+        "Anmeldung binnen einer Woche nach Beginn des Unternehmens (§ 192 Abs. 1 SGB VII). Die Gewerbeanmeldung gilt als Mitteilung, wenn sie binnen einer Woche erfolgt",
+        "Unternehmerversicherung für dich selbst: je nach Satzung der BG Pflicht oder freiwillig, bei deiner BG erfragen",
+        "Mitarbeiter: Betriebsnummer, Sofortmeldung im Baugewerbe (§ 28a Abs. 4 SGB IV), Ausweispflicht (§ 2a SchwarzArbG)",
+        "Bauhauptgewerbe: Beitragspflicht zur SOKA-BAU prüfen",
+        "Arbeitsschutz: Gefährdungsbeurteilung, Unterweisung, arbeitsmedizinische Vorsorge"
+      ],
+      "externalLinks": [
+        {
+          "label": "BG BAU",
           "url": "https://www.bgbau.de"
         },
         {
-          "label": "BG Holz und Metall",
+          "label": "BG ETEM",
+          "url": "https://www.bgetem.de"
+        },
+        {
+          "label": "BGHM",
           "url": "https://www.bghm.de"
         },
         {
-          "label": "BG ETEM (Elektro)",
-          "url": "https://www.bgetem.de"
+          "label": "§ 192 SGB VII (Anmeldefrist)",
+          "url": "https://www.gesetze-im-internet.de/sgb_7/__192.html"
+        },
+        {
+          "label": "SOKA-BAU",
+          "url": "https://www.soka-bau.de"
         }
       ],
-      "description": "Pflicht binnen 1 Woche ab Tätigkeitsaufnahme. Auch ohne Mitarbeiter, Unternehmer-Pflichtversicherung in vielen Gewerken."
+      "description": "Melde den Betrieb binnen einer Woche bei der zuständigen Berufsgenossenschaft. Ob du selbst pflichtversichert bist, regelt die Satzung deiner BG. Mit Mitarbeitern im Bau gelten Sofortmelde- und Ausweispflicht."
     },
     "versicherungen": {
       "checklist": [
-        "Betriebshaftpflicht mit Bearbeitungs-/Tätigkeitsschäden",
-        "Werkzeug-/Maschinenversicherung (Diebstahl/Bruch)",
-        "Bauleistungsversicherung bei größeren Projekten",
-        "Cyber-Versicherung wenn Kundendaten digital"
+        "Betriebshaftpflicht mit Einschluss von Bearbeitungs- und Tätigkeitsschäden sowie Mietsachschäden",
+        "Deckungssumme an deine Aufträge anpassen. Größere Auftraggeber schreiben Mindestsummen oft im Vertrag vor",
+        "Werkzeug- und Maschinenversicherung (Diebstahl aus dem Fahrzeug prüfen)",
+        "Inhaltsversicherung für Werkstatt und Lager",
+        "Bauleistungsversicherung bei größeren Projekten (oft schließt sie der Bauherr ab)",
+        "Gewährleistung einplanen: Mängelansprüche bei Bauwerken verjähren in fünf Jahren (§ 634a Abs. 1 Nr. 2 BGB)",
+        "Mindestens zwei Angebote einholen, Bedingungen vergleichen, nicht nur Preise"
       ],
-      "description": "Bauschäden bei Kunden = existenzbedrohend. Mind. 5 Mio. € Deckung Personen-/Sachschäden + 1 Mio. € Vermögensschäden."
+      "externalLinks": [
+        {
+          "label": "→ Versicherungs-Basis-Check",
+          "url": "/tools/versicherungs-basis-check"
+        },
+        {
+          "label": "Hiscox im Anbietervergleich",
+          "url": "/anbieter/hiscox"
+        },
+        {
+          "label": "§ 634a BGB (Verjährung Mängelansprüche)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__634a.html"
+        }
+      ],
+      "description": "Eine Betriebshaftpflicht mit Bearbeitungsschäden ist im Handwerk Pflichtprogramm. Mängelansprüche bei Bauwerken laufen fünf Jahre, das gehört in deine Rücklagen- und Versicherungsplanung."
     },
     "einkauf": {
       "extendedNotes": [
-        "Ab Tag 1 Kundennummer bei 3-5 Großhändlern beantragen, Konditionen werden mit Umsatz besser.",
-        "Skonto nutzen: 2 % bei 10 Tagen = 36 % effektiver Jahreszins, immer mitnehmen.",
-        "Innungs-Mitgliedschaft (zusätzlich zur HWK) bringt oft weitere Rabatte + Tarifverträge."
+        "**Großhandel:** Bei mehreren Großhändlern deines Gewerks Kundenkonten eröffnen (Gewerbenachweis bzw. Handwerkskarte bereithalten) und Preise vergleichen.",
+        "**Skonto:** 2 % Skonto bei Zahlung in 10 statt 30 Tagen entspricht hochgerechnet rund 36 % Jahreszins. Wenn die Liquidität reicht, Skonto ziehen.",
+        "**Abschläge vom Kunden:** Für erbrachte Teilleistungen kannst du Abschlagszahlungen verlangen (§ 632a BGB). Bei Bauverträgen kannst du eine Sicherheit für deine Vergütung verlangen (§ 650f BGB).",
+        "**Innung:** Freiwillige Mitgliedschaft, oft mit Rahmenverträgen, Tarifbindung und Beratung. Beitrag bei der örtlichen Innung erfragen."
       ],
-      "description": "HWK-Mitgliedschaft bringt Zugang zu Großhändlern (Würth, Stark, BAUKING) mit Handwerker-Konditionen 15-40 % unter UVP."
+      "externalLinks": [
+        {
+          "label": "§ 632a BGB (Abschlagszahlungen)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__632a.html"
+        },
+        {
+          "label": "§ 650f BGB (Bauhandwerkersicherung)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__650f.html"
+        }
+      ],
+      "description": "Eröffne Konten bei mehreren Großhändlern, nutze Skonto und sichere deine Liquidität über Abschlagszahlungen und die Bauhandwerkersicherung."
     }
   },
   "immobilien-gmbh": {
@@ -12113,653 +12475,1004 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "coach-1-on-1": {
     "fit-pricing": {
       "checklist": [
-        "Hour-Rate definieren: 100-250 € (Junior), 250-500 € (Senior), 500-1.500 € (Top-Tier-Specialist)",
-        "Wochen-Auslastung: max 20-25 Klienten-Sessions/Woche realistisch (Burnout-Risiko ab 30+)",
-        "Klienten-Profil: 1 spezifische Persona (z.B. 'CEOs in DACH-Tech-Scale-Ups') statt 'allgemeines Business-Coaching'",
-        "Session-Format: 60 Min Standard, 90 Min Deep-Dive, 30 Min Check-in. Konsistenz wichtig",
-        "Paket-Modell: Single-Sessions ODER 3/6/12-Monate-Pakete (höherer Commitment + bessere Resultate)"
+        "Zielkunde in einem Satz beschreiben (wer, welches Problem, welcher Anlass)",
+        "Bezahlte Stunden pro Woche realistisch planen, Vorbereitung und Nachbereitung einrechnen",
+        "Stundensatz aus Zielgewinn, Kosten, Steuern und bezahlten Stunden ableiten",
+        "Format festlegen: Einzelsitzung, Paket über mehrere Wochen, Sprechstunde per Mail",
+        "Pakete mit Videos, Workbooks oder Lektionen machen aus Coaching schnell Lernstoff. Dann FernUSG-Schritt beachten"
+      ],
+      "externalLinks": [
+        {
+          "label": "→ Stundensatz-Rechner",
+          "url": "/tools/stundensatz-rechner"
+        }
       ]
     },
     "booking-vertrag": {
       "checklist": [
-        "Calendly/Cal.com: 60-Min-Discovery + 60-Min-Session als 2 Slot-Types",
-        "Buffer-Time 15 Min zwischen Sessions (Note-Taking + Reset)",
-        "Pre-Session-Form: Klienten-Kontext + Topic + Wunsch-Outcome (in Calendly eingebaut)",
-        "Coaching-Vertrag: Leistungsumfang, Vergütung, Cancellation-Policy (24h notice), Vertraulichkeit, Haftungs-Ausschluss",
-        "Anwalt-Template: bei 1.500 €+ Paketen sauberer Vertrag Pflicht (PandaDoc-E-Sign)",
-        "Zahlungs-Flow: Vorab via Stripe-Link oder Rechnung (Pakete) / Direkt-Charge nach Session (Single-Sessions)"
+        "Buchungstool: Calendly (Standard 10 $/Nutzer/Monat, Stand 12/2026), Cal.com, Zeeg, Acuity, TidyCal",
+        "Puffer zwischen Terminen und Absagefrist im Tool einstellen",
+        "Vertrag mit: Leistungsbeschreibung (individuelle Beratung, keine Lehrgangsinhalte), Vergütung, Termine und Absagen, Vertraulichkeit, Haftung, Kündigung",
+        "Bei Verbrauchern: Widerrufsbelehrung und Zustimmung zum vorzeitigen Beginn (§ 356 Abs. 5 BGB), Widerrufsfunktion bei Online-Buchung (§ 356a BGB)",
+        "Digitale Unterschrift über PandaDoc, DocuSign, Yousign oder Skribble",
+        "Zahlung: Rechnung mit Vorkasse für Pakete oder Zahlung beim Buchen über Stripe",
+        "Auftragsverarbeitungsvertrag mit Buchungstool und Videotool abschließen"
       ],
       "externalLinks": [
         {
-          "label": "Calendly (Standard)",
-          "url": "https://calendly.com"
+          "label": "Calendly im Anbietervergleich",
+          "url": "/anbieter/calendly"
         },
         {
-          "label": "Cal.com (Open-Source)",
-          "url": "https://cal.com"
+          "label": "Cal.com im Anbietervergleich",
+          "url": "/anbieter/cal-com"
         },
         {
-          "label": "PandaDoc (E-Sign Verträge)",
-          "url": "https://www.pandadoc.com"
+          "label": "Zeeg im Anbietervergleich",
+          "url": "/anbieter/zeeg"
+        },
+        {
+          "label": "Acuity Scheduling im Anbietervergleich",
+          "url": "/anbieter/acuity-scheduling"
+        },
+        {
+          "label": "PandaDoc im Anbietervergleich",
+          "url": "/anbieter/pandadoc"
+        },
+        {
+          "label": "Yousign im Anbietervergleich",
+          "url": "/anbieter/yousign"
+        },
+        {
+          "label": "Skribble im Anbietervergleich",
+          "url": "/anbieter/skribble"
         }
       ]
     },
     "fernusg-safe": {
+      "checklist": [
+        "Leistungsbeschreibung aufschreiben: Welche Inhalte, in welcher Form (Video, Skript, Live-Call, 1:1), mit welchem Stundenanteil?",
+        "Asynchron vs. synchron zählen: Videos, Skripte und aufgezeichnete Calls sind asynchron. Überwiegen sie, liegt räumliche Trennung vor",
+        "Schwerpunkt prüfen: Vermittelst du standardisiertes Wissen (Module, Lektionen, Workbook) oder berätst du individuell zu der Lage des Kunden?",
+        "Fragerecht prüfen: Darf der Kunde laut Vertrag oder Programmbeschreibung Fragen zum Stoff stellen? Dann liegt Lernerfolgskontrolle vor",
+        "Kein Ausweg über B2B: Das FernUSG gilt auch gegenüber Unternehmern",
+        "Ergebnis unklar? Vor dem Verkauf die ZFU fragen oder die Zulassung beantragen. Die ZFU-FAQ beschreibt die Abgrenzung ausführlich",
+        "Bestehende Programme ohne Zulassung: mit einem Anwalt für Fernunterrichtsrecht klären, wie du laufende Verträge und neue Verkäufe behandelst"
+      ],
       "externalLinks": [
         {
-          "label": "→ Coach-Experte-Setup (FernUSG-Detail)",
+          "label": "ZFU: Zulassung und Gebührenrechner",
+          "url": "https://zfu.de/veranstaltende/zulassung"
+        },
+        {
+          "label": "ZFU: FAQ zur Zulassungspflicht",
+          "url": "https://zfu.de/veranstaltende/faq"
+        },
+        {
+          "label": "FernUSG im Volltext",
+          "url": "https://www.gesetze-im-internet.de/fernusg/"
+        },
+        {
+          "label": "BGH III ZR 109/24 (FernUSG auch B2B)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2024/III_ZR_109-24.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "BGH III ZR 137/25 (Live-Online ist keine räumliche Trennung)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR_137-25.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "BGH III ZR 80/25 (Coaching: Einzelfall, Schwerpunkt)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR__80-25.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "→ FernUSG im Detail (Coach-Setup)",
           "url": "/playbook/coach-experte-setup"
         }
       ],
       "extendedNotes": [
-        "**FernUSG-Tatbestand**: Lehrgang gegen Entgelt + standardisierte Wissens-Vermittlung + räumliche Trennung + Lehrer überwacht Lernerfolg.",
-        "**1:1-Coaching ist meistens KEIN FernUSG**: keine standardisierte Lehrgangs-Struktur, individuell + ergebnisoffen.",
-        "**ABER**: wenn du strukturiertes 1:1-Programm anbietest (z.B. '12-Wochen-Mentoring mit Modulen') → kann FernUSG greifen. Vor Launch Anwalt-Check.",
-        "**Safe-Side**: Coaching-Vertrag explicit als 'Beratung' framen, kein Curriculum-Versprechen, kein Hausaufgaben-Feedback-System.",
-        "**B2B-Klausel**: Coaching für Unternehmer/Selbstständige → kein FernUSG (gilt nur B2C)."
+        "**Gutes Zeichen:** Reines 1:1-Coaching live per Video ohne Aufzeichnungen, ohne Module und mit individueller Beratung zur Lage des Kunden. Synchrone Kommunikation in beide Richtungen gilt nach dem BGH nicht als räumliche Trennung (III ZR 137/25), und der Schwerpunkt liegt auf persönlicher Begleitung (III ZR 80/25).",
+        "**Warnzeichen:** Programmname wie „Ausbildung“ oder „Masterclass“, Videomodule, Workbooks, aufgezeichnete Calls zum Abruf, Abschlusszertifikat. Dann kann auch ein 1:1-Angebot Fernunterricht sein.",
+        "**Kein Ausweg über B2B:** Auch gegenüber Selbstständigen und Unternehmen gilt das FernUSG (III ZR 109/24).",
+        "**Im Zweifel:** ZFU fragen oder Zulassung beantragen. Gebühr laut ZFU-Gebührenrechner 150 % des Lehrgangspreises, mindestens 1.050 €."
       ]
     },
     "rechtsform-1on1": {
       "checklist": [
-        "Freiberufler-Status (§18 EStG): bei beratender 1:1-Tätigkeit möglich → spart GewSt + IHK-Beiträge",
-        "ABER: bei standardisierten Programmen/Kursen → Gewerbe (Verkauf von 'Werken')",
-        "Bei Unsicherheit: verbindliche Auskunft FA (100-200 € einmalig), gibt rechtliche Sicherheit",
-        "Kleinunternehmer-Regel (§19 UStG) prüfen: bis 25k €/Jahr → meist sinnvoll bei 1:1 (wenig Vorsteuer-Bedarf)",
-        "ELSTER-FsE: 'Coaching/Beratung' als Tätigkeit eintragen (Freiberuf-Indikator)",
-        "GmbH ab 100k+ Gewinn ODER bei Haftungs-Risiko (z.B. Rechts-/Medizin-Coaching)"
+        "Unterrichtende Tätigkeit ist freiberuflich (§ 18 Abs. 1 Nr. 1 EStG). Live-Unterricht, Seminare und individuelles Coaching mit Lehrcharakter können darunter fallen",
+        "Verkauf standardisierter Produkte (fertige Videokurse, Vorlagen, Memberships ohne eigenen Unterricht) ordnet das Finanzamt oft als Gewerbe ein",
+        "Mischtätigkeit: Gewerbliche Einnahmen können freiberufliche Einnahmen einer Personengesellschaft infizieren (Abfärbung). Getrennte Buchführung oder getrennte Einheiten mit dem Steuerberater besprechen",
+        "Einordnung nicht raten: im Fragebogen zur steuerlichen Erfassung die Tätigkeit genau beschreiben, bei Zweifel verbindliche Auskunft beim Finanzamt beantragen (gebührenpflichtig, Gebühr nach Gegenstandswert)",
+        "Kleinunternehmerregelung: steuerfrei, wenn der Umsatz im Vorjahr 25.000 € nicht überschritten hat und im laufenden Jahr 100.000 € nicht überschreitet (§ 19 Abs. 1 UStG)",
+        "Kurse zum Abruf an Verbraucher in anderen EU-Ländern: Elektronische Dienstleistungen werden im Land des Kunden versteuert, sobald deine EU-Auslandsumsätze dieser Art 10.000 € im Jahr übersteigen (§ 3a Abs. 5 UStG), Abwicklung über OSS. Ein Reseller übernimmt das für dich",
+        "Gesundheits- und Psycho-Themen: Wer Krankheiten oder psychische Störungen feststellt, heilt oder lindert, braucht eine Heilpraktiker- oder Approbationserlaubnis (§ 1 HeilprG). Coaching ohne Erlaubnis bleibt bei Gesunden"
       ],
       "externalLinks": [
         {
-          "label": "→ Einzelunternehmen-Gründung Playbook",
-          "url": "/playbook/einzelunternehmen-gruendung"
+          "label": "§ 18 EStG (freiberufliche Tätigkeit)",
+          "url": "https://www.gesetze-im-internet.de/estg/__18.html"
         },
         {
-          "label": "→ ELSTER FsE Playbook",
+          "label": "§ 19 UStG (Kleinunternehmer)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html"
+        },
+        {
+          "label": "→ Gewerbe oder freier Beruf? Gewerbe-Check",
+          "url": "/tools/gewerbe-check"
+        },
+        {
+          "label": "→ Rechtsform-Wizard",
+          "url": "/tools/rechtsform-wizard"
+        },
+        {
+          "label": "→ Freiberufler anmelden",
+          "url": "/playbook/freiberufler-anmelden"
+        },
+        {
+          "label": "→ ELSTER-Fragebogen ausfüllen",
           "url": "/playbook/elster-fse-fillout"
         }
       ],
-      "description": "1:1-Coaching = beratende Tätigkeit (§18 EStG), kann als Freiberufler ohne Gewerbeanmeldung laufen. Spart IHK-Beiträge + GewSt."
+      "description": "Ob dein 1:1-Coaching freiberuflich oder gewerblich ist, hängt an der Tätigkeit. Beschreib sie im Fragebogen zur steuerlichen Erfassung genau und prüf die Kleinunternehmerregelung (25.000 € Vorjahr, 100.000 € laufendes Jahr)."
     },
     "skalierung-1on1": {
       "externalLinks": [
         {
-          "label": "→ Coach-Group-Mastermind Track",
+          "label": "→ Track Gruppenprogramm",
           "url": "/playbook/coach-group-mastermind"
         },
         {
-          "label": "→ Coach-Online-Course Track",
+          "label": "→ Track Online-Kurs",
           "url": "/playbook/coach-online-course"
         },
         {
-          "label": "→ Coach-Membership Track",
+          "label": "→ Track Membership",
           "url": "/playbook/coach-membership"
         }
       ],
       "extendedNotes": [
-        "**Hour-Cap-Realität**: 25 Sessions/Woche × 50 Wochen/Jahr × 300 €/h = 375k €/Jahr Brutto. Sweet-Spot für Solo-Coach.",
-        "**Skalierungs-Frust**: ab 200k+ €/Jahr wird 1:1 ermüdend, gleiche Anzahl Klienten = gleiche Zeit, kein Hebel.",
-        "**Hebel-Optionen**: 1) Group-Coaching (5-10x Skalierung), 2) Online-Course (asynchron, FernUSG beachten), 3) Membership (recurring).",
-        "**Hybrid-Modell**: 1:1 für Premium-Klienten (Top-20%) + Group für Mid-Tier (Mass-Market). Bekanntes Modell von Tony Robbins-Style-Coaches."
+        "**Grenze von 1:1:** Mehr Einnahmen gehen nur über höhere Preise oder mehr Stunden.",
+        "**Gruppe:** Mehrere Kunden pro Termin. Live ohne Aufzeichnungen bleibt die FernUSG-Frage überschaubar.",
+        "**Kurs:** Skaliert ohne deine Zeit, braucht aber fast immer eine ZFU-Zulassung.",
+        "**Membership:** Laufende Einnahmen, dafür Content- und Community-Pflege jede Woche."
       ],
-      "description": "1:1-Cap bei 200-500k €/Jahr je Hour-Rate. Skalierungs-Pfade: Group-Coaching, Online-Course, Lizenzierung."
+      "description": "Wer über 1:1 hinaus wachsen will, geht in Gruppenprogramme, Kurse oder Memberships. Jedes Format verändert die FernUSG-Frage, prüf sie vor dem Umbau."
     }
   },
   "coach-group-mastermind": {
     "format-pricing": {
       "checklist": [
-        "Format: 12-Wochen-Programm Standard. Variations: 6-Wochen-Bootcamp, 6-Monate-Mastermind, 12-Monate-VIP",
-        "Cohort-Size: 8-15 Klienten (Sweet-Spot für Engagement + Mod-Aufwand)",
-        "Pricing-Ranges DACH 2026: Bootcamp 1.000-3.000 €, Standard-Programm 3.000-8.000 €, Premium-Mastermind 10.000-50.000 €/Jahr",
-        "Weekly-Cadence: 1-2 Group-Calls + Hausaufgaben + Community-Engagement",
-        "Pricing-Model: Single-Payment (höhere Marge) ODER 3-12-Pay-Plans (bessere Conversion bei High-Ticket)"
+        "Format festlegen: Laufzeit, Gruppengröße, Anzahl Live-Termine, Einzeltermine, Community",
+        "Mastermind (Austausch unter Gleichgesinnten, Moderation) oder Gruppencoaching mit Lehrinhalten? Das ist auch die FernUSG-Frage",
+        "Preis aus Kosten, Zeitaufwand und Gruppengröße rechnen; Ausfallquote einplanen",
+        "Ratenzahlung: Gesamtpreis angeben. Bei zugelassenem Fernunterricht kann der Teilnehmer nach § 5 FernUSG kündigen, erstmals zum Ende des ersten Halbjahres",
+        "Bewerbungsprozess, damit die Gruppe zusammenpasst"
+      ],
+      "externalLinks": [
+        {
+          "label": "→ Stundensatz-Rechner",
+          "url": "/tools/stundensatz-rechner"
+        }
       ]
     },
     "fernusg-group": {
+      "checklist": [
+        "Leistungsbeschreibung aufschreiben: Welche Inhalte, in welcher Form (Video, Skript, Live-Call, 1:1), mit welchem Stundenanteil?",
+        "Asynchron vs. synchron zählen: Videos, Skripte und aufgezeichnete Calls sind asynchron. Überwiegen sie, liegt räumliche Trennung vor",
+        "Schwerpunkt prüfen: Vermittelst du standardisiertes Wissen (Module, Lektionen, Workbook) oder berätst du individuell zu der Lage des Kunden?",
+        "Fragerecht prüfen: Darf der Kunde laut Vertrag oder Programmbeschreibung Fragen zum Stoff stellen? Dann liegt Lernerfolgskontrolle vor",
+        "Kein Ausweg über B2B: Das FernUSG gilt auch gegenüber Unternehmern",
+        "Ergebnis unklar? Vor dem Verkauf die ZFU fragen oder die Zulassung beantragen. Die ZFU-FAQ beschreibt die Abgrenzung ausführlich",
+        "Bestehende Programme ohne Zulassung: mit einem Anwalt für Fernunterrichtsrecht klären, wie du laufende Verträge und neue Verkäufe behandelst"
+      ],
       "externalLinks": [
         {
-          "label": "ZFU (Staatliche Zentralstelle)",
-          "url": "https://www.zfu.de"
+          "label": "ZFU: Zulassung und Gebührenrechner",
+          "url": "https://zfu.de/veranstaltende/zulassung"
         },
         {
-          "label": "→ Coach-Experte-Setup (Detail-FernUSG)",
+          "label": "ZFU: FAQ zur Zulassungspflicht",
+          "url": "https://zfu.de/veranstaltende/faq"
+        },
+        {
+          "label": "FernUSG im Volltext",
+          "url": "https://www.gesetze-im-internet.de/fernusg/"
+        },
+        {
+          "label": "BGH III ZR 109/24 (FernUSG auch B2B)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2024/III_ZR_109-24.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "BGH III ZR 137/25 (Live-Online ist keine räumliche Trennung)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR_137-25.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "BGH III ZR 80/25 (Coaching: Einzelfall, Schwerpunkt)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR__80-25.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "→ FernUSG im Detail (Coach-Setup)",
           "url": "/playbook/coach-experte-setup"
         }
       ],
-      "warning": "Group-Coaching mit standardisiertem Curriculum + asynchronem Lehrer-Feedback (Hausaufgaben-Korrektur etc.) = sehr wahrscheinlich FernUSG-Pflicht. ZFU-Zulassung beantragen ODER Programm-Format anpassen (pure Live-Calls ohne Aufzeichnungen).",
+      "warning": "Gruppenprogramme mit Modulen, Workbooks und aufgezeichneten Calls sind der typische Fall, den der BGH 2025 und 2026 als Fernunterricht eingestuft hat. Ohne Zulassung sind die Verträge nichtig, auch mit Selbstständigen und Unternehmen.",
       "extendedNotes": [
-        "**FernUSG-Tatbestand**: standardisierter Lehrgang + räumliche Trennung + Lehrer überwacht Lernerfolg. Group-Coaching erfüllt das oft.",
-        "**Vermeidungs-Strategie 1**: rein synchrone Live-Calls ohne Aufzeichnung → kein Fernunterricht",
-        "**Vermeidungs-Strategie 2**: B2B-Positionierung (Unternehmer-Klausel) → FernUSG gilt nur B2C",
-        "**Vermeidungs-Strategie 3**: ZFU-Zulassung beantragen (250-1.500 €/Programm + 6-12 Wochen Bearbeitung) → sauber aufgesetzt",
-        "**Konsequenz bei Verstoß**: ALLE Verträge nichtig → Rückzahlungs-Pflicht aller Einnahmen + Wettbewerbszentrale-Abmahnung. 2023-2024 viele Influencer-Coaches betroffen"
+        "**Was Fernunterricht ist (§ 1 Abs. 1 FernUSG):** entgeltliche Vermittlung von Kenntnissen und Fähigkeiten auf Vertragsbasis, bei der Lehrender und Lernender „ausschließlich oder überwiegend räumlich getrennt“ sind und der Lehrende den Lernerfolg überwacht. Fehlt die Zulassung, ist der Vertrag nichtig (§ 7 Abs. 1).",
+        "**Auch B2B:** Das Gesetz gilt nicht nur für Verbraucher, sondern auch für Unternehmer (BGH, Urteil vom 12.06.2025, III ZR 109/24). Eine Klausel „Kunde bestätigt Unternehmerstatus“ schützt also nicht.",
+        "**Lernerfolgskontrolle reicht schnell:** Der BGH legt das Merkmal weit aus. Es genügt, wenn der Teilnehmer nach dem Vertrag Fragen zum Stoff stellen darf, etwa in Online-Meetings, per Mail oder in einer Gruppe (III ZR 109/24).",
+        "**Live-Calls zählen nicht als Trennung, Aufzeichnungen schon:** Synchrone Online-Kommunikation in beide Richtungen, bei der man wie im Präsenzunterricht ohne Aufwand Kontakt zum Lehrenden aufnehmen kann, gilt nicht als räumlich getrennt (BGH, Urteil vom 05.02.2026, III ZR 137/25). Live-Termine, die aufgezeichnet und zum späteren Abruf bereitgestellt werden, behandelt der BGH dagegen als asynchronen Unterricht (III ZR 109/24). Entscheidend ist, ob asynchrone Anteile (Videos, Aufzeichnungen, Skripte) überwiegen.",
+        "**Coaching oder Kurs?** Ob ein Coaching- oder Mentoring-Angebot unter das FernUSG fällt, entscheidet der Einzelfall: Liegt der Schwerpunkt auf Wissensvermittlung oder auf individueller, persönlicher Beratung und Begleitung (BGH, Urteil vom 15.01.2026, III ZR 80/25)? Themenbasierte „Coaching Calls“ zu den Videomodulen zählen als Wissensvermittlung (BGH, Urteil vom 02.10.2025, III ZR 173/24).",
+        "**Verfassungsgemäß:** Der BGH sieht keinen Grund, Zulassungspflicht und Nichtigkeitsfolge dem Bundesverfassungsgericht vorzulegen (BGH, Urteil vom 05.02.2026, III ZR 74/25).",
+        "**Folgen bei fehlender Zulassung:** Vertrag nichtig, gezahltes Geld kann zurückgefordert werden. Einen Wertersatz für deine Leistung bekommst du nur, wenn du darlegen kannst, welche übliche Vergütung der Teilnehmer erspart hat, und höchstens bis zum vereinbarten Preis (III ZR 109/24). Dazu Bußgeld bis 10.000 € (§ 21 FernUSG).",
+        "**Format ohne Zulassung, wenn es passt:** Live-Gruppentermine mit Austausch in beide Richtungen, keine Aufzeichnungen zum Abruf, keine Videomodule und Workbooks als Kern, Schwerpunkt auf der individuellen Lage der Teilnehmer. Ob dein Programm darunter fällt, bleibt Einzelfallfrage.",
+        "**Format mit Zulassung:** Willst du Videos, Aufzeichnungen und Workbooks, beantrag die Zulassung, bevor du verkaufst.",
+        "**Gebühr (Gebührenrechner der ZFU, Tarifstelle 13.2 AVerwGebO NRW, Stand 12/2026):** Zulassung 150 % des Lehrgangspreises, mindestens 1.050 €; bei einem Lehrgangspreis unter 100 € 262,50 €, unter 250 € 525 €. Vorläufige Zulassung: das Zweifache des Lehrgangspreises. Registrierung eines Hobby-Lehrgangs: 100 €. Wesentliche Änderung: die Hälfte der Neuzulassung, mindestens 525 €.",
+        "**Dauer:** Entscheidet die ZFU nicht innerhalb von drei Monaten, gilt die Zulassung als erteilt (§ 12a Abs. 2 FernUSG). Die Frist läuft erst, wenn die Unterlagen vollständig und widerspruchsfrei sind.",
+        "**Was die ZFU prüft:** Eignung des Lehrgangs für das Lehrgangsziel, Informationsmaterial für Interessenten (§ 16 FernUSG) und Vertragsbedingungen (§ 12 Abs. 2).",
+        "**Hobby-Lehrgänge:** Kurse, die ausschließlich der Freizeitgestaltung oder Unterhaltung dienen, brauchen keine Zulassung, müssen aber angezeigt werden (§ 12 Abs. 1 Satz 3 und 4 FernUSG). Sobald Teilnehmer damit Geld verdienen sollen, ist es kein Hobby-Lehrgang mehr.",
+        "**Kündigung durch Teilnehmer:** Bei zugelassenem Fernunterricht kann der Teilnehmer erstmals zum Ende des ersten Halbjahres mit sechs Wochen Frist kündigen, danach jederzeit mit drei Monaten Frist (§ 5 Abs. 1 FernUSG). Das gehört in deine Preis- und Ratenplanung."
       ]
     },
     "community-platform": {
       "checklist": [
-        "Skool: 99 $/Mon flat, beste für Coaching mit Gamification (Levels, Points)",
-        "Circle: 49-419 $/Mon, Premium-UX + Branding, Course + Community kombiniert",
-        "Mighty Networks: 41-119 $/Mon, eigene Mobile-App möglich (Business-Plan)",
-        "Discord: kostenlos, aber wenig Course-Integration, Sweet-Spot für Tech/Crypto-Audience",
-        "Setup: 1 Channel pro Topic + 1 Welcome-Channel + 1 Wins-Channel + 1 Help-Channel",
-        "Onboarding-Sequenz: Welcome-Video + Module 1 + Q&A-Channel-Intro"
+        "Skool (Stand 12/2026): Hobby 9 $/Monat + 10 % Transaktionsgebühr, Pro 99 $/Monat + 2,9 %",
+        "Circle (Stand 12/2026): Professional 89 $/Monat + 2 % Transaktionsgebühr, Business 199 $/Monat + 1 %",
+        "Mighty Networks (Stand 12/2026): Starter 95 $/Monat bei monatlicher Zahlung",
+        "Discord: kostenlos, Bezahlung und Zugangssteuerung über ein externes Tool",
+        "Kursplattformen mit Community-Bereich (ablefy, Kajabi) prüfen, wenn du sowieso dort verkaufst",
+        "Datenschutz: AVV mit der Plattform, Hinweis in der Datenschutzerklärung",
+        "Aufbau: Begrüßung, Regeln, Fragen, Erfolge. Wenige Kanäle reichen"
       ],
       "externalLinks": [
         {
-          "label": "Skool",
-          "url": "https://www.skool.com"
+          "label": "Skool: Preise",
+          "url": "https://www.skool.com/pricing"
         },
         {
-          "label": "Circle",
-          "url": "https://circle.so"
+          "label": "Circle: Preise",
+          "url": "https://circle.so/pricing"
         },
         {
-          "label": "Mighty Networks",
-          "url": "https://www.mightynetworks.com"
+          "label": "Mighty Networks: Preise",
+          "url": "https://www.mightynetworks.com/pricing"
         },
         {
-          "label": "Discord (Free)",
-          "url": "https://discord.com"
+          "label": "Skool im Anbietervergleich",
+          "url": "/anbieter/skool"
+        },
+        {
+          "label": "Circle im Anbietervergleich",
+          "url": "/anbieter/circle"
+        },
+        {
+          "label": "Mighty Networks im Anbietervergleich",
+          "url": "/anbieter/mighty-networks"
+        },
+        {
+          "label": "Discord im Anbietervergleich",
+          "url": "/anbieter/discord-community"
         }
       ]
     },
     "launch-sales": {
       "checklist": [
-        "Cohort-Cadence: 2-4 Launches/Jahr (Quartalsweise typisch)",
-        "Funnel 1, Webinar: Lead-Magnet → 60-Min-Webinar → Pitch am Ende → Cart-Open 7 Tage",
-        "Funnel 2, Discovery-Call: Application-Form → Sales-Call → Close (50 % Conversion bei qualifizierten Leads)",
-        "Pricing-Strategie: Early-Bird 10-23 % Discount in ersten 48h → reguläres Pricing → Last-Chance-Discount-Free-Bonus",
-        "Ads-Budget pro Launch: 5-30k € (Meta-Ads zu Webinar-Registration)",
-        "Email-Liste-Größe für 100k €-Launch: 3.000-10.000 Subscribers (3-10 % Conversion bei 3-8k € Pricing)"
+        "Warteliste vor dem Start aufbauen",
+        "Info-Webinar oder Beratungsgespräch mit klarer Leistungsbeschreibung",
+        "Bewerbungsformular (Typeform, Tally) vor teuren Programmen",
+        "Vertrag vor Zahlung: Leistungsumfang, Termine, Aufzeichnungen ja/nein, Kündigung, Widerruf",
+        "Fester Anmeldeschluss nur, wenn er wirklich gilt. Erfundene Knappheit ist irreführend",
+        "Zahlungen über Reseller-Plattform oder eigenen Checkout mit Rechnung"
       ],
       "externalLinks": [
         {
-          "label": "WebinarJam",
-          "url": "https://www.webinarjam.com"
+          "label": "Typeform im Anbietervergleich",
+          "url": "/anbieter/typeform"
         },
         {
-          "label": "EverWebinar",
-          "url": "https://www.everwebinar.com"
+          "label": "Tally im Anbietervergleich",
+          "url": "/anbieter/tally-so"
         },
         {
-          "label": "Demio",
-          "url": "https://demio.com"
+          "label": "KlickTipp im Anbietervergleich",
+          "url": "/anbieter/klicktipp"
         },
         {
-          "label": "→ Klaviyo-Setup Playbook",
-          "url": "/playbook/klaviyo-setup"
+          "label": "→ E-Mail-Marketing-Stack",
+          "url": "/playbook/email-marketing-stack"
         }
       ],
-      "description": "Group-Programme launchen typisch 2-4x/Jahr in Cohorts. Sales via Webinar-Funnel oder Discovery-Call-Funnel."
+      "description": "Gruppenprogramme füllst du über Warteliste, Info-Webinar und Gespräche. Beschreib im Vertrag genau, was live passiert und ob es Aufzeichnungen gibt. Diese Angabe entscheidet mit über die FernUSG-Frage."
     },
     "delivery-cadence": {
       "checklist": [
-        "Weekly Live-Group-Call (60-90 Min): Topic-Teaching + Hot-Seats + Q&A",
-        "Office-Hours zwischen Calls (asynchron Community-Posts beantworten)",
-        "Module-Releases: pro Woche 1 neues Module + Worksheet → strukturierter Progress",
-        "Accountability-Pods: 2-3-Klienten-Gruppen für Peer-Support außerhalb Group-Call",
-        "Halftime-Review (Woche 6 von 12): individuelles 30-Min-Check-in mit jedem Klienten",
-        "Final-Showcase: Klienten präsentieren Ergebnisse am Programm-Ende → Testimonials + Case-Studies",
-        "Win-Wall: Community-Channel für Klienten-Erfolge → motiviert + bindet"
+        "Fester Rhythmus für Live-Termine, im Vertrag beschrieben",
+        "Aufzeichnungen nur bewusst anbieten (FernUSG-Folgen siehe oben)",
+        "Einzeltermine für die individuelle Lage jedes Teilnehmers",
+        "Zwischenstand nach der Hälfte der Laufzeit mit jedem Teilnehmer",
+        "Erfolge der Teilnehmer nur mit Einwilligung öffentlich nutzen",
+        "Abschluss mit Feedback und Angebot für das nächste Programm"
       ],
-      "description": "Programm-Erfolg = Klienten-Erfolg = Wiederbuchungs-Rate + Testimonials. Strukturierte Delivery ist entscheidend."
+      "description": "Ein fester Rhythmus aus Live-Terminen, Einzelgesprächen und Community hält die Gruppe zusammen. Aufzeichnungen sind bequem, ändern aber die FernUSG-Einordnung."
     }
   },
   "coach-online-course": {
     "fernusg-pflicht": {
+      "checklist": [
+        "Leistungsbeschreibung aufschreiben: Welche Inhalte, in welcher Form (Video, Skript, Live-Call, 1:1), mit welchem Stundenanteil?",
+        "Asynchron vs. synchron zählen: Videos, Skripte und aufgezeichnete Calls sind asynchron. Überwiegen sie, liegt räumliche Trennung vor",
+        "Schwerpunkt prüfen: Vermittelst du standardisiertes Wissen (Module, Lektionen, Workbook) oder berätst du individuell zu der Lage des Kunden?",
+        "Fragerecht prüfen: Darf der Kunde laut Vertrag oder Programmbeschreibung Fragen zum Stoff stellen? Dann liegt Lernerfolgskontrolle vor",
+        "Kein Ausweg über B2B: Das FernUSG gilt auch gegenüber Unternehmern",
+        "Ergebnis unklar? Vor dem Verkauf die ZFU fragen oder die Zulassung beantragen. Die ZFU-FAQ beschreibt die Abgrenzung ausführlich",
+        "Bestehende Programme ohne Zulassung: mit einem Anwalt für Fernunterrichtsrecht klären, wie du laufende Verträge und neue Verkäufe behandelst",
+        "Antrag bei der ZFU (zfu.de) mit Lehrgangsmaterial, Vertragsbedingungen und Informationsmaterial vorbereiten",
+        "Erst nach Zulassung verkaufen; bis dahin nur Warteliste ohne Vertrag"
+      ],
       "externalLinks": [
         {
-          "label": "ZFU Staatliche Zentralstelle",
-          "url": "https://www.zfu.de"
+          "label": "ZFU: Zulassung und Gebührenrechner",
+          "url": "https://zfu.de/veranstaltende/zulassung"
         },
         {
-          "label": "FernUSG Volltext",
+          "label": "ZFU: FAQ zur Zulassungspflicht",
+          "url": "https://zfu.de/veranstaltende/faq"
+        },
+        {
+          "label": "FernUSG im Volltext",
           "url": "https://www.gesetze-im-internet.de/fernusg/"
+        },
+        {
+          "label": "BGH III ZR 109/24 (FernUSG auch B2B)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2024/III_ZR_109-24.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "BGH III ZR 137/25 (Live-Online ist keine räumliche Trennung)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR_137-25.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "BGH III ZR 80/25 (Coaching: Einzelfall, Schwerpunkt)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR__80-25.pdf?__blob=publicationFile&v=1"
         }
       ],
-      "warning": "Online-Kurs ohne ZFU-Zulassung verkaufen = Verträge NICHTIG + Rückzahlungs-Pflicht ALLER Einnahmen. 2023-2025 viele Mass-Suspensionen + Anwalts-Klagen. SETUP-FRAGE VOR ALLEM ANDEREN.",
+      "warning": "Ein Selbstlernkurs mit Videos und einer Fragemöglichkeit (Community, Mail, Q&A-Call) ist der klassische Fernunterricht. Ohne Zulassung sind die Verträge nichtig, auch gegenüber Unternehmern. Ein reiner Videokurs ohne jede Lernerfolgskontrolle ist kein Fernunterricht, verkauft sich aber oft schlechter.",
       "extendedNotes": [
-        "**FernUSG-Anwendung Online-Kurs**: Standardisiert + asynchron + räumliche Trennung + Lerner-Erfolgs-Überwachung = JA, fast immer.",
-        "**Vermeidungs-Strategie 1, B2B-Only**: Kurs nur an Unternehmer/Selbstständige verkaufen (Unternehmer-Klausel in AGB) → FernUSG gilt nur B2C",
-        "**Vermeidungs-Strategie 2, Pure Information (kein Lehrgang)**: Kurs als 'Information' framen ohne Lehr-Anspruch, rechtlich heikel, Anwalt-Check zwingend",
-        "**Pflicht-Pfad, ZFU-Zulassung**: Antrag bei zfu.de, 6-12 Wochen Bearbeitung, 250-1.500 € Gebühr. Sauber aufgesetzt.",
-        "**Kosten-Realität**: ZFU-Zulassung 1x pro Kurs. Bei mehreren Kursen pro Kurs separater Antrag."
+        "**Was Fernunterricht ist (§ 1 Abs. 1 FernUSG):** entgeltliche Vermittlung von Kenntnissen und Fähigkeiten auf Vertragsbasis, bei der Lehrender und Lernender „ausschließlich oder überwiegend räumlich getrennt“ sind und der Lehrende den Lernerfolg überwacht. Fehlt die Zulassung, ist der Vertrag nichtig (§ 7 Abs. 1).",
+        "**Auch B2B:** Das Gesetz gilt nicht nur für Verbraucher, sondern auch für Unternehmer (BGH, Urteil vom 12.06.2025, III ZR 109/24). Eine Klausel „Kunde bestätigt Unternehmerstatus“ schützt also nicht.",
+        "**Lernerfolgskontrolle reicht schnell:** Der BGH legt das Merkmal weit aus. Es genügt, wenn der Teilnehmer nach dem Vertrag Fragen zum Stoff stellen darf, etwa in Online-Meetings, per Mail oder in einer Gruppe (III ZR 109/24).",
+        "**Live-Calls zählen nicht als Trennung, Aufzeichnungen schon:** Synchrone Online-Kommunikation in beide Richtungen, bei der man wie im Präsenzunterricht ohne Aufwand Kontakt zum Lehrenden aufnehmen kann, gilt nicht als räumlich getrennt (BGH, Urteil vom 05.02.2026, III ZR 137/25). Live-Termine, die aufgezeichnet und zum späteren Abruf bereitgestellt werden, behandelt der BGH dagegen als asynchronen Unterricht (III ZR 109/24). Entscheidend ist, ob asynchrone Anteile (Videos, Aufzeichnungen, Skripte) überwiegen.",
+        "**Coaching oder Kurs?** Ob ein Coaching- oder Mentoring-Angebot unter das FernUSG fällt, entscheidet der Einzelfall: Liegt der Schwerpunkt auf Wissensvermittlung oder auf individueller, persönlicher Beratung und Begleitung (BGH, Urteil vom 15.01.2026, III ZR 80/25)? Themenbasierte „Coaching Calls“ zu den Videomodulen zählen als Wissensvermittlung (BGH, Urteil vom 02.10.2025, III ZR 173/24).",
+        "**Verfassungsgemäß:** Der BGH sieht keinen Grund, Zulassungspflicht und Nichtigkeitsfolge dem Bundesverfassungsgericht vorzulegen (BGH, Urteil vom 05.02.2026, III ZR 74/25).",
+        "**Folgen bei fehlender Zulassung:** Vertrag nichtig, gezahltes Geld kann zurückgefordert werden. Einen Wertersatz für deine Leistung bekommst du nur, wenn du darlegen kannst, welche übliche Vergütung der Teilnehmer erspart hat, und höchstens bis zum vereinbarten Preis (III ZR 109/24). Dazu Bußgeld bis 10.000 € (§ 21 FernUSG).",
+        "**Gebühr (Gebührenrechner der ZFU, Tarifstelle 13.2 AVerwGebO NRW, Stand 12/2026):** Zulassung 150 % des Lehrgangspreises, mindestens 1.050 €; bei einem Lehrgangspreis unter 100 € 262,50 €, unter 250 € 525 €. Vorläufige Zulassung: das Zweifache des Lehrgangspreises. Registrierung eines Hobby-Lehrgangs: 100 €. Wesentliche Änderung: die Hälfte der Neuzulassung, mindestens 525 €.",
+        "**Dauer:** Entscheidet die ZFU nicht innerhalb von drei Monaten, gilt die Zulassung als erteilt (§ 12a Abs. 2 FernUSG). Die Frist läuft erst, wenn die Unterlagen vollständig und widerspruchsfrei sind.",
+        "**Was die ZFU prüft:** Eignung des Lehrgangs für das Lehrgangsziel, Informationsmaterial für Interessenten (§ 16 FernUSG) und Vertragsbedingungen (§ 12 Abs. 2).",
+        "**Hobby-Lehrgänge:** Kurse, die ausschließlich der Freizeitgestaltung oder Unterhaltung dienen, brauchen keine Zulassung, müssen aber angezeigt werden (§ 12 Abs. 1 Satz 3 und 4 FernUSG). Sobald Teilnehmer damit Geld verdienen sollen, ist es kein Hobby-Lehrgang mehr.",
+        "**Kündigung durch Teilnehmer:** Bei zugelassenem Fernunterricht kann der Teilnehmer erstmals zum Ende des ersten Halbjahres mit sechs Wochen Frist kündigen, danach jederzeit mit drei Monaten Frist (§ 5 Abs. 1 FernUSG). Das gehört in deine Preis- und Ratenplanung."
       ]
     },
     "plattform-wahl": {
       "checklist": [
-        "**Elopage** (DACH-Sweet-Spot): Plattform ist Verkäufer (Reseller-Modell) → spart komplette USt-Setup, 5-10 % Plattform-Fee",
-        "**Kajabi** (Premium-International): Course + Email + Funnel + Community in einem, höhere Pricing 149-399 $/Mon",
-        "**Coachy** (DACH-Günstig): kompakte Lösung, 30-150 €/Mon",
-        "**Teachable + Thinkific**: günstig + flexibel, eigenes Branding, weniger DACH-Steuer-Features",
-        "**Reseller-Modell vs Self-Sale**: Elopage als Reseller = einfacher, aber 5-10 % Plattform-Fee. Kajabi = Self-Sale, du verantwortest USt selbst",
-        "Wahl-Empfehlung: Solo-Start in DACH → Elopage. Skalierung + International → Kajabi"
+        "ablefy (früher elopage, Stand 12/2026): Plan ab 27 €/Monat plus 2,7 % + 0,50 € je Zahlung; Reseller-Modell gegen Aufpreis (+2,5 % + 1,00 €), dann ist ablefy Vertragspartner deiner Käufer und übernimmt Rechnung, Steuer und Mahnwesen",
+        "Digistore24 (Stand 12/2026): keine Grundgebühr, ab 5 % + 1 € je Verkauf (5–7,9 % je nach Jahresumsatz auf den Preisanteil bis 400 €, darüber 4,9 %), arbeitet als Wiederverkäufer",
+        "CopeCart: deutsche Reseller-Plattform ohne Fixkosten, Gebühren je Verkauf auf der Anbieterseite prüfen",
+        "Kajabi (Stand 12/2026): Basic 179 $/Monat bzw. 143 $/Monat bei Jahreszahlung, keine Umsatzbeteiligung, zuzüglich Zahlungsgebühren. Du verkaufst selbst und kümmerst dich um Rechnungen und EU-Umsatzsteuer",
+        "Teachable, Thinkific, Podia: internationale Kursplattformen, Preise in US-Dollar, Rechnungen und deutsche Pflichtangaben selbst prüfen",
+        "Reseller oder Eigenverkauf? Beim Reseller verkauft die Plattform an deinen Kunden und rechnet mit dir per Gutschrift ab. Das spart dir Rechnungs- und OSS-Aufwand, kostet aber Prozent je Verkauf",
+        "Vor der Wahl testen: Checkout auf dem Handy, Ratenzahlung, Gutscheine, Affiliate-Programm, Export deiner Kundendaten bei Kündigung"
       ],
       "externalLinks": [
         {
-          "label": "Elopage (DACH-Standard)",
-          "url": "https://elopage.com"
+          "label": "ablefy: Preise",
+          "url": "https://ablefy.io/preise"
         },
         {
-          "label": "Kajabi (All-in-One)",
-          "url": "https://kajabi.com"
+          "label": "ablefy im Anbietervergleich",
+          "url": "/anbieter/ablefy-elopage"
         },
         {
-          "label": "Coachy (DACH-Course-Fokus)",
-          "url": "https://www.coachy.net"
+          "label": "Digistore24: Preise",
+          "url": "https://www.digistore24.com/de/preise"
         },
         {
-          "label": "Teachable",
-          "url": "https://teachable.com"
+          "label": "Digistore24 im Anbietervergleich",
+          "url": "/anbieter/digistore24"
         },
         {
-          "label": "Thinkific",
-          "url": "https://www.thinkific.com"
+          "label": "CopeCart im Anbietervergleich",
+          "url": "/anbieter/copecart"
+        },
+        {
+          "label": "Kajabi im Anbietervergleich",
+          "url": "/anbieter/kajabi"
+        },
+        {
+          "label": "Teachable im Anbietervergleich",
+          "url": "/anbieter/teachable"
+        },
+        {
+          "label": "Podia im Anbietervergleich",
+          "url": "/anbieter/podia"
         }
       ]
     },
     "kurs-aufbau": {
       "checklist": [
-        "Module-Struktur: 6-12 Module, je 30-90 Min Video-Content + Workbook",
-        "Pro Module: 1 klares Outcome + 3-5 Lektionen (10-20 Min) + 1 Action-Item",
-        "Video-Format: Talking-Head + Screen-Share-Demos. Loom für Quick-Setup, Riverside für Premium",
-        "Workbooks: PDF mit Action-Items + Templates + Worksheets",
-        "Bonus-Material: Templates, Swipe-Files, Cheat-Sheets, perceived value boost",
-        "Q&A-Sektion (asynchron): Klienten posten Fragen, du beantwortest 1x/Woche im Group-Video",
-        "Completion-Tracking: Plattform-eingebaute Module-Completed-Indikatoren"
+        "Lernziel je Modul in einem Satz",
+        "Kurze Lektionen mit einer Aufgabe pro Lektion",
+        "Arbeitsmaterial (Vorlagen, Checklisten) als PDF",
+        "Fragen-Kanal festlegen. Achtung: Das Fragerecht macht den Kurs zum Fernunterricht, siehe Schritt 1",
+        "Technik: ordentliches Mikrofon ist wichtiger als Kamera; Bildschirmaufnahmen mit Loom oder Descript",
+        "Musik, Bilder und Schriften nur mit Lizenz",
+        "Barrierearm: Untertitel und Transkripte"
       ],
       "externalLinks": [
         {
-          "label": "Loom (Video-Aufnahme)",
-          "url": "https://www.loom.com"
+          "label": "Loom im Anbietervergleich",
+          "url": "/anbieter/loom"
         },
         {
-          "label": "Descript (AI-Editing)",
-          "url": "https://www.descript.com"
+          "label": "Descript im Anbietervergleich",
+          "url": "/anbieter/descript"
         },
         {
-          "label": "Riverside (Studio-Quality)",
-          "url": "https://riverside.fm"
+          "label": "Riverside im Anbietervergleich",
+          "url": "/anbieter/riverside-fm"
         }
       ]
     },
     "agb-widerruf": {
       "checklist": [
-        "AGB für Online-Kurs (spezifisch): Leistungsumfang, Vergütung, Lieferform (sofortiger Zugang), Cancellation",
-        "Widerrufs-Belehrung: 14-Tage-Widerrufsrecht für B2C (außer Verzicht-Klausel bei sofortigem Zugang)",
-        "Verzichts-Klausel: 'Kunde stimmt zu, dass Widerrufsrecht erlischt bei sofortigem Zugang', rechtlich KORREKT formuliert (sonst nichtig)",
-        "B2B-Klausel: 'Käufer bestätigt Unternehmer-Status' → kein Widerruf (B2B)",
-        "Datenschutz-Erklärung: GDPR-konform mit Plattform als Daten-Verarbeiter (AVV mit Elopage/Kajabi)",
-        "Impressum + Anbieter-Kennzeichnung"
+        "Verbraucher haben 14 Tage Widerrufsrecht. Ohne korrekte Belehrung verlängert es sich auf bis zu zwölf Monate und 14 Tage (§ 356 Abs. 3 und 4 BGB)",
+        "Digitale Inhalte (z. B. Videokurs zum Abruf): Widerrufsrecht erlischt nur, wenn der Kunde ausdrücklich zustimmt, dass du vor Fristablauf beginnst, bestätigt, dass er dadurch sein Widerrufsrecht verliert, und du ihm eine Bestätigung nach § 312f BGB schickst (§ 356 Abs. 6 BGB)",
+        "Dienstleistungen (Live-Coaching): Das Widerrufsrecht erlischt erst mit vollständiger Erbringung, wenn der Kunde dem vorzeitigen Beginn zugestimmt hat (§ 356 Abs. 5 BGB). Bei einem Widerruf mittendrin schuldet er Wertersatz für das bereits Erbrachte",
+        "Neu im BGB: Bei Online-Verträgen brauchst du eine Widerrufsfunktion mit der Beschriftung „Vertrag widerrufen“ oder gleichbedeutend, während der Widerrufsfrist ständig verfügbar (§ 356a BGB)",
+        "Abos und Memberships: Kündigungsbutton nach § 312k BGB auf der Website",
+        "Gilt das FernUSG, gelten zusätzlich dessen Vertragsregeln (Informationspflichten, Kündigung nach § 5)",
+        "Impressum, Datenschutzerklärung, Auftragsverarbeitungsvertrag (AVV) mit Kursplattform, Mail-Tool und Zahlungsanbieter",
+        "Rechtstexte nicht kopieren: Abo-Dienste wie IT-Recht Kanzlei, eRecht24 oder Händlerbund liefern Vorlagen und Updates"
       ],
       "externalLinks": [
         {
-          "label": "IT-Recht Kanzlei",
-          "url": "https://www.it-recht-kanzlei.de"
+          "label": "§ 356 BGB (Erlöschen des Widerrufsrechts)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__356.html"
         },
         {
-          "label": "eRecht24",
-          "url": "https://www.e-recht24.de"
+          "label": "§ 356a BGB (Widerrufsfunktion)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__356a.html"
+        },
+        {
+          "label": "§ 312k BGB (Kündigungsbutton)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__312k.html"
+        },
+        {
+          "label": "IT-Recht Kanzlei im Anbietervergleich",
+          "url": "/anbieter/it-recht-kanzlei"
+        },
+        {
+          "label": "eRecht24 im Anbietervergleich",
+          "url": "/anbieter/erecht24"
+        },
+        {
+          "label": "Händlerbund im Anbietervergleich",
+          "url": "/anbieter/haendlerbund"
         }
       ],
-      "description": "B2C-Kurse: 14-Tage-Widerruf außer Verzicht-Klausel (rechtlich richtig formuliert)."
+      "warning": "Ein Häkchen „Ich verzichte auf mein Widerrufsrecht“ reicht nicht. Du brauchst die ausdrückliche Zustimmung zum vorzeitigen Beginn, die Bestätigung des Kunden, dass er sein Widerrufsrecht verliert, und eine Vertragsbestätigung nach § 312f BGB.",
+      "description": "Bei Videokursen für Verbraucher erlischt das Widerrufsrecht nur mit Zustimmung, Kenntnisbestätigung und Vertragsbestätigung. Ist der Kurs Fernunterricht, gelten zusätzlich die Vertragsregeln des FernUSG."
     },
     "launch-funnel-course": {
       "checklist": [
-        "**Live-Launch (Jeff Walker PLF)**: 4 Pre-Launch-Videos + Cart-Open 5-7 Tage + Cart-Close. Conversion 5-15 %",
-        "**Webinar-Funnel**: Lead-Magnet → Webinar → Pitch. Conversion 3-10 %",
-        "**Evergreen-Funnel**: Auto-Webinar (EverWebinar) jederzeit + Email-Sequenz → kontinuierliche Sales",
-        "Pricing-Strategie Launch: Early-Bird 24-48h (20 % Discount) + reguläres Pricing + Last-Chance-Bonus",
-        "Refund-Quote-Erwartung: 5-15 % typisch bei B2C-Kursen → Cashflow-Buffer einplanen",
-        "Win-Back-Campaign 6 Monate nach Refund mit anderen Produkten"
+        "Live-Launch: kostenloser Inhalt über einige Tage, dann Verkaufsfenster",
+        "Webinar mit Angebot am Ende",
+        "Evergreen: aufgezeichnetes Webinar plus E-Mail-Strecke, laufend",
+        "Frühbucherpreise nur mit echtem Enddatum",
+        "Erstattungen und Widerrufe in der Liquiditätsplanung berücksichtigen",
+        "Affiliate-Partner über die Plattform, mit Kennzeichnung als Werbung"
       ],
       "externalLinks": [
         {
-          "label": "→ Klaviyo-Setup Playbook",
-          "url": "/playbook/klaviyo-setup"
+          "label": "→ E-Mail-Marketing-Stack",
+          "url": "/playbook/email-marketing-stack"
         },
         {
-          "label": "WebinarJam",
-          "url": "https://www.webinarjam.com"
+          "label": "KlickTipp im Anbietervergleich",
+          "url": "/anbieter/klicktipp"
         },
         {
-          "label": "EverWebinar",
-          "url": "https://www.everwebinar.com"
+          "label": "Kit (ConvertKit) im Anbietervergleich",
+          "url": "/anbieter/convertkit"
         }
       ],
-      "description": "3 Launch-Modelle. Sweet-Spot: 1-2 Live-Launches/Jahr + Evergreen-Funnel dazwischen."
+      "description": "Ein Kurs verkauft sich über Live-Launches, Webinare oder eine laufende E-Mail-Strecke. Rabattfristen nur mit echtem Ende, Erstattungen in die Liquidität einplanen."
     }
   },
   "coach-membership": {
     "membership-modell": {
       "checklist": [
-        "**Content-Heavy** (Beispiel: BetterEveryDay): Library von Kursen/Workshops + monatliche neue Releases. Hoher Content-Aufwand laufend",
-        "**Community-Heavy** (Beispiel: Founders): Hauptwert ist Peer-Network, Content ist sekundär. Niedrigerer Content-Aufwand",
-        "**Hybrid** (Beispiel: Skool-Communities): Course + Community + Weekly-Calls. Sweet-Spot für Coach-Communities",
-        "Pricing-Anchor: Content-Heavy 27-67 €/Mon, Community-Heavy 47-147 €/Mon, Hybrid 47-97 €/Mon",
-        "Annual-Discount: 15-23 % bei Jahres-Zahlung → reduziert Churn massiv (Jahres-Member vs Monats-Member Churn 3-5x niedriger)",
-        "VIP-Tier: Premium-Layer mit 1:1-Touch (Office-Hours mit Founder) bei 197-497 €/Mon"
+        "Inhalt-Modell: regelmäßig neue Inhalte, Bibliothek wächst",
+        "Community-Modell: Austausch und Live-Termine, wenig neue Inhalte",
+        "Mischmodell: Bibliothek, Community und regelmäßige Live-Calls",
+        "Monats- und Jahrespreis festlegen, Jahrespreis mit echtem Vorteil",
+        "Kündigungsfrist und Laufzeit klar und kundenfreundlich",
+        "Prüfen, ob die Bibliothek ein strukturierter Kurs ist (FernUSG, siehe Schritt 3)"
       ]
     },
     "platform-skool": {
       "checklist": [
-        "**Skool** (Default 2026): 99 $/Mon flat (kein per-Member-Fee), Gamification eingebaut, Course + Community + Calendar in einem",
-        "**Circle** (Premium): 49-419 $/Mon, beste UX + Branding-Kontrolle, Course + Community kombiniert",
-        "**Mighty Networks** (App-First): 41-119 $/Mon, eigene branded Mobile-App möglich",
-        "Setup: 1 Welcome-Channel + 5-10 Topic-Channels + Calendar (Group-Calls) + Module-Library",
-        "Onboarding-Flow: Welcome-Video + Profile-Setup-Prompt + erste Action (z.B. Intro-Post)",
-        "Gamification: Levels + Points + Leaderboard (Skool eingebaut, Circle via Tribute-App)"
+        "Skool (Stand 12/2026): Hobby 9 $/Monat + 10 % Transaktionsgebühr, Pro 99 $/Monat + 2,9 %",
+        "Circle (Stand 12/2026): Professional 89 $/Monat + 2 %, Business 199 $/Monat + 1 %",
+        "Mighty Networks (Stand 12/2026): ab 95 $/Monat",
+        "ablefy: Membership-Pakete im Plan „Create & Sell“, deutscher Anbieter mit Reseller-Option",
+        "Rechne mit deinem erwarteten Monatsumsatz: Bei 10 % Transaktionsgebühr ist Skool Hobby schnell teurer als Pro",
+        "Kündigungsbutton (§ 312k BGB) und Widerrufsfunktion (§ 356a BGB) müssen technisch umgesetzt sein. Prüfe, ob die Plattform das leistet"
       ],
       "externalLinks": [
         {
-          "label": "Skool",
-          "url": "https://www.skool.com"
+          "label": "Skool: Preise",
+          "url": "https://www.skool.com/pricing"
         },
         {
-          "label": "Circle",
-          "url": "https://circle.so"
+          "label": "Circle: Preise",
+          "url": "https://circle.so/pricing"
         },
         {
-          "label": "Mighty Networks",
-          "url": "https://www.mightynetworks.com"
-        }
-      ]
-    },
-    "fernusg-membership": {
-      "externalLinks": [
+          "label": "Mighty Networks: Preise",
+          "url": "https://www.mightynetworks.com/pricing"
+        },
         {
-          "label": "→ Coach-Online-Course (FernUSG-Detail)",
-          "url": "/playbook/coach-online-course"
+          "label": "ablefy: Preise",
+          "url": "https://ablefy.io/preise"
+        },
+        {
+          "label": "Skool im Anbietervergleich",
+          "url": "/anbieter/skool"
+        },
+        {
+          "label": "Circle im Anbietervergleich",
+          "url": "/anbieter/circle"
+        },
+        {
+          "label": "§ 312k BGB (Kündigungsbutton)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__312k.html"
         }
       ],
       "extendedNotes": [
-        "**Membership-Modell ohne Curriculum**: pure Community-Zugang + Live-Calls = meistens KEIN FernUSG",
-        "**Membership mit Curriculum**: wenn du strukturierten Kurs IM Membership anbietest → FernUSG-Risiko",
-        "**Safe-Modell**: Membership-Verkauf als 'Community + Live-Events' framen (kein Lehrgang)",
-        "**Risiko-Modell**: Module-Library + Hausaufgaben + Lehrer-Feedback → wahrscheinlich FernUSG → ZFU-Antrag",
-        "**B2B-Klausel** als Vermeidung: bei Business-Coaching-Membership Unternehmer-Bestätigung in AGB"
+        "**Rechenbeispiel:** 3.000 $ Monatsumsatz: Skool Hobby 9 $ + 300 $ = 309 $; Skool Pro 99 $ + 87 $ = 186 $. Zahlungsgebühren des Zahlungsanbieters kommen jeweils dazu, wenn sie nicht enthalten sind. Prüf die Preisseite vor der Entscheidung."
+      ]
+    },
+    "fernusg-membership": {
+      "checklist": [
+        "Leistungsbeschreibung aufschreiben: Welche Inhalte, in welcher Form (Video, Skript, Live-Call, 1:1), mit welchem Stundenanteil?",
+        "Asynchron vs. synchron zählen: Videos, Skripte und aufgezeichnete Calls sind asynchron. Überwiegen sie, liegt räumliche Trennung vor",
+        "Schwerpunkt prüfen: Vermittelst du standardisiertes Wissen (Module, Lektionen, Workbook) oder berätst du individuell zu der Lage des Kunden?",
+        "Fragerecht prüfen: Darf der Kunde laut Vertrag oder Programmbeschreibung Fragen zum Stoff stellen? Dann liegt Lernerfolgskontrolle vor",
+        "Kein Ausweg über B2B: Das FernUSG gilt auch gegenüber Unternehmern",
+        "Ergebnis unklar? Vor dem Verkauf die ZFU fragen oder die Zulassung beantragen. Die ZFU-FAQ beschreibt die Abgrenzung ausführlich",
+        "Bestehende Programme ohne Zulassung: mit einem Anwalt für Fernunterrichtsrecht klären, wie du laufende Verträge und neue Verkäufe behandelst"
+      ],
+      "externalLinks": [
+        {
+          "label": "ZFU: Zulassung und Gebührenrechner",
+          "url": "https://zfu.de/veranstaltende/zulassung"
+        },
+        {
+          "label": "ZFU: FAQ zur Zulassungspflicht",
+          "url": "https://zfu.de/veranstaltende/faq"
+        },
+        {
+          "label": "FernUSG im Volltext",
+          "url": "https://www.gesetze-im-internet.de/fernusg/"
+        },
+        {
+          "label": "BGH III ZR 109/24 (FernUSG auch B2B)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2024/III_ZR_109-24.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "BGH III ZR 137/25 (Live-Online ist keine räumliche Trennung)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR_137-25.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "BGH III ZR 80/25 (Coaching: Einzelfall, Schwerpunkt)",
+          "url": "https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/III_ZS/2025/III_ZR__80-25.pdf?__blob=publicationFile&v=1"
+        },
+        {
+          "label": "→ FernUSG im Detail (Coach-Setup)",
+          "url": "/playbook/coach-experte-setup"
+        }
+      ],
+      "extendedNotes": [
+        "**Eher kein Fernunterricht:** Community-Zugang mit Austausch und Live-Terminen ohne Aufzeichnungen zum Abruf und ohne strukturierten Lehrgang.",
+        "**Eher Fernunterricht:** Modulbibliothek mit Lektionen, aufgezeichnete Calls, Fragerecht zum Stoff. Auch ein Abo-Modell ändert daran nichts.",
+        "**Kein Ausweg über B2B:** Das FernUSG gilt auch gegenüber Unternehmern (BGH III ZR 109/24).",
+        "**Live-Calls:** Synchrone Kommunikation in beide Richtungen ist keine räumliche Trennung (BGH III ZR 137/25). Werden die Calls aufgezeichnet und bereitgestellt, zählen sie als asynchron (III ZR 109/24)."
       ]
     },
     "content-cadence": {
       "checklist": [
-        "**Weekly Group-Call** (Live): 60-90 Min, Topic-Teaching + Hot-Seats + Q&A. Pflicht-Routine",
-        "**Daily Community-Engagement** (asynchron): Founder posted täglich 1-2 Comments/Threads",
-        "**Monthly New Content**: 1 neuer Workshop/Modul/Resource pro Monat → konstanter Value",
-        "**Quarterly Member-Spotlight**: Member-Wins-Showcase → Social-Proof + Engagement-Boost",
-        "**Onboarding-Sequenz**: Tag 1, 7, 14, 30, automatisierte Touchpoints (Email + Community-Posts)",
-        "**Engagement-KPIs**: Active-Member-Rate (Login letzte 7 Tage) > 50 % = gesund"
+        "Fester Wochenplan: z. B. ein Live-Termin, ein neuer Beitrag, Antworten auf Fragen",
+        "Monatlich ein Schwerpunktthema",
+        "Neue Mitglieder in der ersten Woche persönlich begrüßen",
+        "Aktivität messen: Wer war in den letzten 7 Tagen aktiv? Inaktive gezielt ansprechen",
+        "Regeln für die Community veröffentlichen und durchsetzen",
+        "Inhalte von Mitgliedern nur mit Einwilligung weiterverwenden"
       ],
-      "description": "Konsistente Content-Cadence ist Retention-Hebel. Members kündigen wenn 'nichts passiert'."
+      "description": "Mitglieder bleiben, wenn regelmäßig etwas passiert. Ein fester Wochenplan, persönliche Begrüßung und klare Regeln halten die Community lebendig."
     },
     "churn-retention": {
       "checklist": [
-        "Monthly-Churn-Ziel: < 5 % gesund, < 3 % exzellent",
-        "Churn-Reasons-Tracking: Exit-Survey bei Cancellation (Drop-Down + Free-Text)",
-        "Top-Churn-Reasons: 1) Zu wenig Zeit, 2) Erwartungen erfüllt, 3) Pricing-Issues, 4) Lack-of-Engagement",
-        "Pause-Option als Save: statt Cancel anbieten 'Pause 30/60/90 Tage', 50 % der Pause-User kommen zurück",
-        "Win-Back-Campaign: 3 + 6 Monate nach Cancel mit Free-Month + Programm-Update",
-        "Annual-Pay-Conversion: monatliche Member mit 6+ Monaten Aktivität gezielt auf Jahres-Plan umwerben (Discount + Bonus)",
-        "Onboarding-Critical-Period: Tag 1-30 ist Make-or-Break, 70 % der Churn passiert in Monat 1-2"
+        "Kündigungsquote monatlich messen",
+        "Kündigungsgründe kurz abfragen, ohne die Kündigung zu erschweren. Der Kündigungsbutton muss direkt funktionieren (§ 312k BGB)",
+        "Pause statt Kündigung anbieten, freiwillig",
+        "Jahresplan aktiv anbieten, wenn Mitglieder länger dabei sind",
+        "Erste zwei Monate besonders begleiten: Onboarding, erste Erfolge",
+        "Rückgewinnung per Mail nur mit Einwilligung bzw. im Rahmen der Bestandskunden-Ausnahme"
       ],
-      "description": "Membership-Math: niedrige Churn = exponentielles Wachstum. Bei 5 % Monthly-Churn = 50 % Jahres-Churn = Wachstum-Bremse."
+      "description": "Kündigungen kosten eine Membership am meisten. Miss die Quote, frag nach Gründen und begleite neue Mitglieder in den ersten Wochen eng. Kündigen muss trotzdem einfach bleiben."
     }
   },
   "crowdfunding-equity": {
     "plattform-wahl-equity": {
       "checklist": [
-        "**Companisto** (B2C-Brand-Fokus): Beauty/Food/Lifestyle-Brands dominant. 8-12 % Funding-Fee + 4 % auf Folge-Runden",
-        "**Seedmatch** (Tech-Startup-Fokus): SaaS/Tech-Startups dominant. Ähnliche Pricing wie Companisto",
-        "**Beide haben ECSP-Lizenz**: EU-weit Prospekt-Befreiung bis 6M €/Jahr",
-        "**Erfolgs-Math Companisto/Seedmatch**: 70 % der angenommenen Kampagnen erreichen Funding-Goal. Average Round-Size 300-700k €",
-        "**Wahl-Faktor**: passt deine Brand zu Plattform-Audience? Companisto hat eher Lifestyle-Investoren, Seedmatch eher Tech-Insider"
+        "Zwei Wege unterscheiden: Plattform mit EU-Zulassung nach der Schwarmfinanzierungsverordnung (ECSP-VO) oder Plattform, die als Finanzanlagenvermittler nach § 34f GewO Vermögensanlagen vermittelt. Laut BaFin arbeiten die meisten deutschen Crowdfunding-Plattformen auf dem zweiten Weg",
+        "Companisto (Stand 12/2026): Privatanleger ab 250 € über eine Poolgesellschaft, Business Angels ab 10.000 € direkt; 15 % Provision auf die eingesammelte Summe, zahlt das Startup; zusätzlich 15 % Carry auf Gewinne der Anleger; ausdrücklich nicht unter ECSP",
+        "Seedmatch: seedmatch.de leitet auf onecrowd.de weiter. Aktuellen Status prüfen, bevor du Unterlagen schickst",
+        "ECSP-Plattformen findest du im Register der ESMA, z. B. Invesdor (gibt eine Lizenz nach der EU-ECSP-Verordnung an)",
+        "Im Erstgespräch fragen: Welches Instrument (Anteile im Pool, Wandeldarlehen, Nachrangdarlehen)? Wer macht Bewertung und Verträge? Was kostet es inklusive Marketingpaket? Welche Berichtspflichten folgen? Wie läuft eine spätere VC-Runde?",
+        "Referenzen anschauen: abgeschlossene Kampagnen ähnlicher Größe und Branche auf der Plattform, inklusive späterer Entwicklung der Unternehmen"
       ],
       "externalLinks": [
         {
-          "label": "Companisto",
-          "url": "https://www.companisto.com"
+          "label": "Companisto: FAQ (Gebühren, Pool, Instrumente)",
+          "url": "https://www.companisto.com/de/faq"
         },
         {
-          "label": "Seedmatch",
-          "url": "https://www.seedmatch.de"
+          "label": "Companisto im Anbietervergleich",
+          "url": "/anbieter/companisto"
         },
         {
-          "label": "ECSP-EU-Lizenz-Info",
-          "url": "https://www.bafin.de"
+          "label": "BaFin: Crowdfunding für Anleger erklärt",
+          "url": "https://www.bafin.de/DE/verbraucherinnen-verbraucher/themen-finanzprodukte/geldanlage/crowdfunding/crowdfunding_node.html"
+        },
+        {
+          "label": "BaFin: Schwarmfinanzierungsdienstleister (Zulassung, ESMA-Register)",
+          "url": "https://www.bafin.de/DE/unternehmen-maerkte/erlaubnis-registrierung/fintech/schwarmfinanzierung/schwarmfinanzierung_node.html"
         }
+      ],
+      "extendedNotes": [
+        "**Warum der Weg wichtig ist:** Auf ECSP-Plattformen gilt die 5-Mio-€-Grenze je Projektträger in 12 Monaten (Art. 1 Abs. 2 lit. c ECSP-VO). Bei Vermögensanlagen nach § 2a VermAnlG liegt die Grenze bei 6 Mio € in 12 Monaten, dafür gelten Einzelanlegergrenzen (1.000 €, mit Selbstauskunft bis 10.000 € oder bis zum Zweifachen des Monatsnettos, höchstens 25.000 €).",
+        "**Nachrangdarlehen:** Die BaFin warnt Anleger ausdrücklich vor dem Risiko qualifizierter Nachrangdarlehen mit vorinsolvenzlicher Durchsetzungssperre. Für dich heißt das: Diese Risiken müssen im Informationsblatt klar stehen, sonst haftest du.",
+        "**Selbst machen oder abgeben:** Plattformen liefern Vertragsvorlagen und Kampagnenseite. Einen eigenen Anwalt brauchst du trotzdem für die Prüfung von Bewertung, Pooling- und Zustimmungsrechten, weil die Plattform nicht deine Interessen vertritt."
       ]
     },
     "vib-wib-doku": {
       "checklist": [
-        "VIB (3-Seiten-Dokument) Pflicht für jede Anlage > 1.000 € pro Investor",
-        "Inhalte: Anbieter, Anlageform, Risiken, Renditen, Gebühren, strikte BaFin-Format-Vorgaben",
-        "VIB-Veröffentlichung 1 Tag vor Kampagnen-Start (BaFin-Anzeige)",
-        "Bei Anlage > 8M € Volumen ODER > 200k pro Investor: Vollprospekt-Pflicht (deutlich teurer + komplexer)",
-        "WIB bei Wertpapier-Format (Aktien, Genussscheine als Wertpapiere): leicht andere Anforderungen",
-        "Anwalt-Begleitung: Specialist für VermAnlG-Recht (z.B. Heuking, GSK Stockmann), 3-8k € einmalig"
+        "ECSP-Plattform: Anlagebasisinformationsblatt erstellst du als Projektträger, höchstens sechs DIN-A4-Seiten, eigenständiges Dokument, klar getrennt von Werbung (Art. 23 ECSP-VO). Die Behörde genehmigt es nicht, die Plattform prüft auf Klarheit und Vollständigkeit",
+        "Vermögensanlage über § 34f-Plattform: Vermögensanlagen-Informationsblatt (VIB). Die BaFin prüft das VIB nach gesetzlichen Vorgaben, aber nicht die inhaltliche Richtigkeit oder dein Geschäftsmodell",
+        "Wertpapiere außerhalb von ECSP: bis 8 Mio € Wertpapier-Informationsblatt (WIB), darüber Prospekt",
+        "Inhalte vorbereiten: Angaben zu dir, Projekt, Instrument, Risiken, Kosten, Verwendung des Geldes, Ausstiegsmöglichkeiten",
+        "Zahlen müssen zum Finanzplan, zur Kampagnenseite und zum Pitch-Video passen. Widersprüche sind das, was später Haftung auslöst",
+        "Änderungen während der Kampagne (neue Zahlen, Verzögerungen) sofort mit der Plattform abstimmen"
       ],
       "externalLinks": [
         {
-          "label": "BaFin VIB-Info",
-          "url": "https://www.bafin.de"
+          "label": "BaFin: hinterlegte VIB, WIB und Prospekte durchsuchen",
+          "url": "https://www.bafin.de/DE/die-bafin/publikationen-daten/datenbanken-uebersichten/prospektdatenbanken/prospektdatenbanken_node.html"
+        },
+        {
+          "label": "ECSP-VO Art. 23 (Anlagebasisinformationsblatt)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32020R1503"
+        },
+        {
+          "label": "§ 2a VermAnlG",
+          "url": "https://www.gesetze-im-internet.de/vermanlg/__2a.html"
         }
+      ],
+      "extendedNotes": [
+        "**Vorlagen anschauen:** In der BaFin-Prospektdatenbank findest du hinterlegte Informationsblätter anderer Emittenten. Das zeigt dir Aufbau und Tiefe, bevor du selbst schreibst.",
+        "**Haftung:** Für die Angaben im Anlagebasisinformationsblatt haftet nach Art. 23 Abs. 9 ECSP-VO der Projektträger bzw. seine Leitung, wenn sie irreführend oder unrichtig sind. Lass das Blatt von einem Anwalt mit Kapitalmarktrecht gegenlesen."
       ]
     },
     "kampagne-marketing": {
       "checklist": [
-        "**Pre-Launch-Phase (4-12 Wochen vor Kampagne)**: Email-Liste auf 5-50k Subs aufbauen",
-        "**Pre-Launch-Marketing**: Meta + TikTok für Pre-Launch-Email-Sign-Ups",
-        "**Influencer + PR**: 5-10 Brand-Story-Posts in passenden Channels (DTC-Press, Founder-Podcasts)",
-        "**Day-1-Push**: Email-Blast an Pre-Launch-Liste mit Kampagnen-Link → erste 24h sind kritisch (Hype + Social-Proof)",
-        "**Pricing-Tiers**: 3-5 Investment-Tiers (z.B. 250 €, 500 €, 1k €, 2.5k €, 5k+ €) mit gestaffelten Bonus-Goodies",
-        "**Mid-Campaign-Push**: Stretch-Goals + Milestone-Updates für Re-Engagement",
-        "**Final-Week-Urgency**: Last-Chance-Marketing-Push 7 Tage vor Cart-Close"
+        "Vor dem Start: Interessentenliste aufbauen (Newsletter, Kunden, Social Media), damit am ersten Tag sichtbar Geld fließt",
+        "Bestehende Kunden zuerst informieren. Wer dein Produkt kennt, investiert eher als Fremde",
+        "Werbung nur mit Inhalten, die zum Informationsblatt passen. Keine Renditeversprechen, Risiken nicht verstecken",
+        "Kampagnenseite: Problem, Produkt, Zahlen, Team, Verwendung des Geldes, Risiken",
+        "Updates während der Kampagne: Meilensteine, Presse, neue Kunden",
+        "Fragen von Anlegern öffentlich auf der Plattform beantworten",
+        "Letzte Woche: Erinnerung an Interessenten, die noch nicht investiert haben"
       ],
       "externalLinks": [
         {
-          "label": "→ Klaviyo Setup-Playbook",
+          "label": "→ Newsletter-Aufbau mit Klaviyo",
           "url": "/playbook/klaviyo-setup"
         },
         {
-          "label": "→ Meta Ads Setup-Playbook",
+          "label": "→ E-Mail-Marketing-Stack",
+          "url": "/playbook/email-marketing-stack"
+        },
+        {
+          "label": "→ Meta Ads Setup",
           "url": "/playbook/meta-ads-setup"
         }
       ]
     },
     "pooling-vehicle": {
+      "checklist": [
+        "Klären, ob die Plattform ein Pool-Modell mitbringt (Companisto: Privatanleger investieren über eine Poolgesellschaft)",
+        "Pooling-Vertrag lesen: Wer stimmt für die Crowd ab? Gibt es Mitverkaufsrechte (Tag-Along) und Mitverkaufspflichten (Drag-Along)?",
+        "Folgerunden: Verwässerungsschutz, Zustimmungsvorbehalte und Informationsrechte der Crowd mit einem VC-erfahrenen Anwalt prüfen",
+        "Bei Darlehensmodellen (Wandel- oder Nachrangdarlehen): Wandlungsbedingungen und Rückzahlungsfälle durchrechnen",
+        "Gesellschafterliste und Cap Table nach Abschluss aktualisieren"
+      ],
       "externalLinks": [
         {
-          "label": "→ Holding-Strukturen Playbook",
+          "label": "→ Holding-Strukturen",
           "url": "/playbook/holding"
+        },
+        {
+          "label": "Companisto: Warum werden Beteiligungen gepoolt?",
+          "url": "https://www.companisto.com/de/faq"
         }
       ],
-      "warning": "Equity-Crowdfunding ohne Pooling-Vehicle = VC-Killer. Mit 500+ Klein-Investoren im Cap-Table macht spätere Series-A unmöglich. Pooling-Vehicle (zweckgebundene GmbH) bündelt Crowd-Investoren in 1 Cap-Table-Entry.",
+      "warning": "Hunderte Einzelgesellschafter im Handelsregister machen jede Folgerunde und jeden Gesellschafterbeschluss schwer. Kläre vor der Kampagne, wie die Crowd gebündelt wird und wer für sie entscheidet.",
       "extendedNotes": [
-        "**Pooling-Vehicle**: separate GmbH (z.B. 'Crowd-Pool GmbH') hält Anteile + repräsentiert ALLE Crowd-Investoren als 1 Cap-Table-Entry",
-        "**Vorteile**: VC-friendly Cap-Table, einfachere Abstimmungen, einfachere Folge-Runden",
-        "**Setup-Aufwand**: 2-5k € Anwalt einmalig, kompletter Vertrag mit allen Crowd-Investoren",
-        "**Companisto/Seedmatch**: oft schon eingebaut als Standard-Setup. Im Engagement-Letter abklären",
-        "**Direkt-Investoren-Setup**: NICHT machen ohne Pooling, kostet später 10x mehr in Aufräumarbeit"
+        "**Was ein Pool macht:** Eine eigene Gesellschaft hält die Anteile der Crowd und tritt gegenüber deiner GmbH als ein Gesellschafter auf. Companisto begründet das Pooling damit, dass die Verträge auf Anschlussfinanzierungen durch VC optimiert sind.",
+        "**Kein Pool nötig:** Bei Nachrangdarlehen oder Wandeldarlehen werden Anleger keine Gesellschafter. Dafür ist die Rückzahlung oder Wandlung genau zu regeln.",
+        "**Kosten:** Bei Plattformen mit eingebautem Pool ist die Struktur meist Teil des Pakets. Eine eigene Poolgesellschaft verursacht Gründungs-, Notar- und laufende Buchhaltungskosten. Lass dir das vor der Entscheidung beziffern."
       ],
-      "description": "Bei direkter Investoren-Aufnahme: 100-1.000+ Investoren im Cap-Table → spätere VC-Runde schwierig."
+      "description": "Ohne Bündelung stehen bei Anteilsmodellen viele Kleinanleger direkt im Gesellschafterkreis. Ein Pool oder ein Darlehensmodell verhindert das. Kläre die Struktur mit der Plattform und einem VC-erfahrenen Anwalt, bevor die Kampagne startet."
     },
     "post-funding": {
       "checklist": [
-        "Quartals-Updates: Revenue + Spending + Milestones + Roadmap. 1-2-Seiten-PDF reicht",
-        "Jahres-Geschäftsbericht: testierte BWA + Bilanz (bei GmbH gesetzlich Pflicht)",
-        "Investor-Plattform: Carta, Ledgy oder Notion/Email als günstigste Variante",
-        "Folge-Runden: bestehende Crowd-Investoren bevorzugt informieren (Pre-Emption-Right oft vertraglich)",
-        "Bei schlechten News: TRANSPARENT kommunizieren, Investoren vergeben Verzögerungen, aber NICHT Schweigen",
-        "Steuer: Anteils-Auszahlungen (bei Profit) = Kapitalertragsteuer 25 % + SolZ + ggf. KiSt"
+        "Berichtspflichten aus Beteiligungs- oder Darlehensvertrag in den Kalender (Frequenz, Inhalt, Frist)",
+        "Investoren-Update: Umsatz, Liquidität, Meilensteine, Probleme, nächste Schritte",
+        "Jahresabschluss fristgerecht erstellen und offenlegen",
+        "Bei Darlehen: Zins- und Tilgungstermine, Wandlungsereignisse überwachen",
+        "Folgerunde: bestehende Rechte der Crowd (Zustimmung, Vorkauf, Verwässerung) vor dem ersten VC-Gespräch prüfen",
+        "Kapitalerträge an Anleger: Bei Ausschüttungen oder Zinsen behält die Gesellschaft Kapitalertragsteuer ein und meldet sie an (Steuerberater einbinden)"
       ],
-      "description": "Quartals-/Jahres-Reports an Investoren Pflicht. Bei Reporting-Versäumnis Reputationsschaden + rechtliche Risiken."
+      "description": "Nach der Kampagne hast du Berichtspflichten gegenüber vielen Geldgebern. Halte Fristen ein, berichte auch über Probleme und kläre die Rechte der Crowd, bevor du in die nächste Runde gehst."
     }
   },
   "crowdfunding-reward": {
     "plattform-reward": {
       "checklist": [
-        "**Kickstarter** (Global-Standard): höchste Reichweite + Community, All-or-Nothing-Model, 5 % Funding-Fee + 3 % Payment",
-        "**Indiegogo**: Flex-Funding (kein Goal-Zwang), InDemand-Phase nach Kampagne, 5 % + 3-5 % Payment",
-        "**Startnext** (DACH-Markt): DACH-Sprache + Community, 4 % + Payment, kleinerer Volumen-Range",
-        "**Erfolg-Math**: 60 % aller Kampagnen erreichen NICHT ihr Goal. Top 1 % > 100k. Average erfolgreiche 30-150k €",
-        "**Wahl-Faktor**: International + Hardware-Tech → Kickstarter. DACH-fokussiert + Lifestyle → Startnext. Flexible Funding → Indiegogo"
+        "Startnext (Stand 12/2026): Erfolgsprovision je Plan 5 % (Basis), 11 % (Pro), 14 % (Premium) für klassisches Crowdfunding, plus Transaktionskosten und MwSt; Staffelrabatte ab 25.000 € in Pro und Premium; Gebühren nur bei Erfolg",
+        "Kickstarter: Alles-oder-nichts. Laut Kickstarter-Hilfe für Deutschland 5 % Plattformgebühr plus 3 % + 0,30 € Zahlungsgebühr je Unterstützung; bei verfehltem Ziel keine Gebühren",
+        "Indiegogo: international, Konditionen direkt auf indiegogo.com prüfen",
+        "Zielgruppe entscheidet: deutschsprachige Käufer → Startnext; internationale Technik-Käufer → Kickstarter oder Indiegogo",
+        "Versand ins Ausland vorher kalkulieren (Zoll, Einfuhrumsatzsteuer, Versandkosten je Land)",
+        "Projektrichtlinien der Plattform lesen: Was ist verboten oder braucht Prototyp-Nachweise?"
       ],
       "externalLinks": [
         {
-          "label": "Kickstarter",
-          "url": "https://www.kickstarter.com"
+          "label": "Startnext: Gebühren",
+          "url": "https://www.startnext.com/hilfe/gebuehren.html"
         },
         {
-          "label": "Indiegogo",
-          "url": "https://www.indiegogo.com"
+          "label": "Kickstarter: Gebühren Deutschland",
+          "url": "https://www.kickstarter.com/help/fees?country=DE"
         },
         {
-          "label": "Startnext (DACH)",
-          "url": "https://www.startnext.com"
+          "label": "Startnext im Anbietervergleich",
+          "url": "/anbieter/startnext"
+        },
+        {
+          "label": "Kickstarter im Anbietervergleich",
+          "url": "/anbieter/kickstarter"
+        },
+        {
+          "label": "Indiegogo im Anbietervergleich",
+          "url": "/anbieter/indiegogo"
         }
+      ],
+      "extendedNotes": [
+        "**Rechenbeispiel Startnext Basis:** 20.000 € Funding → 1.000 € Provision (5 %) plus Transaktionskosten. PayPal-Zahlungen kosten laut Startnext 3,5 % + 0,45 € netto je Transaktion. Startnext empfiehlt Einzelbeträge zwischen 25 € und 75 €, weil der Fixanteil sonst stärker ins Gewicht fällt.",
+        "**Rechenbeispiel Kickstarter:** 20.000 € aus 400 Unterstützungen → 1.000 € Plattformgebühr plus 600 € + 120 € Zahlungsgebühren = 1.720 € (Sätze laut Kickstarter-Hilfe Deutschland, vor dem Start prüfen)."
       ]
     },
     "pre-launch-audience": {
       "checklist": [
-        "**Pre-Launch-Phase 4-12 Wochen**: Landing-Page mit Email-Sign-Up + Product-Renderings/Prototype-Video",
-        "**Pre-Launch-Tool**: Backerkit Launch oder Kickoff-Labs für Lead-Capture + Viral-Referral-System",
-        "**Pre-Launch-Marketing**: Meta + TikTok-Ads zur Email-Liste-Bildung (CPL 1-5 €)",
-        "**Influencer-Seeding**: 5-15 Product-Samples an passende Influencer für Reichweite + UGC",
-        "**PR-Outreach**: Tech-Press + Niche-Blogs für Pre-Launch-Stories (Endgadget, Praxis-Tipper News, Engadget, etc.)",
-        "**Day-1-Math**: 10.000 Pre-Launch-Subs × 5 % Day-1-Backer-Conversion × 75 € Average Pledge = 37.500 € am Launch-Day"
+        "Landingpage mit Produktbild, Nutzen in einem Satz, E-Mail-Feld und geplantem Starttermin",
+        "Double-Opt-in für die E-Mail-Liste (Nachweis der Einwilligung)",
+        "Prototyp zeigen: kurzes Video vom echten Gerät, keine reinen Renderings",
+        "Erste 50–100 Unterstützer persönlich ansprechen (Freunde, Kunden, Community)",
+        "Presse und Nischen-Blogs 2–4 Wochen vor Start mit Testmuster anschreiben",
+        "Werbeanzeigen erst testen, wenn die Landingpage konvertiert. Kosten je Anmeldung messen, bevor du das Budget erhöhst",
+        "Startdatum festlegen und Liste am Starttag zuerst informieren"
       ],
       "externalLinks": [
         {
-          "label": "Backerkit Launch (Pre-Launch-Tool)",
-          "url": "https://launch.backerkit.com"
+          "label": "→ Newsletter-Aufbau mit Klaviyo",
+          "url": "/playbook/klaviyo-setup"
         },
         {
-          "label": "→ Klaviyo Setup-Playbook",
-          "url": "/playbook/klaviyo-setup"
+          "label": "→ E-Mail-Marketing-Stack",
+          "url": "/playbook/email-marketing-stack"
+        },
+        {
+          "label": "Brevo im Anbietervergleich",
+          "url": "/anbieter/brevo"
+        },
+        {
+          "label": "MailerLite im Anbietervergleich",
+          "url": "/anbieter/mailerlite"
         }
       ]
     },
     "reward-tiers": {
       "checklist": [
-        "**Tier 1, Early-Bird** (erste 24-48h, limitierte Stückzahl): 25-30 % Discount vom Final-Retail-Preis",
-        "**Tier 2, Standard**: 15-23 % Discount, Hauptverkaufs-Tier",
-        "**Tier 3, Bundle**: 2-3 Produkte zusammen, bessere Per-Stück-Marge",
-        "**Tier 4, Premium**: Limited-Edition oder Founder-Edition, höchste Marge",
-        "**Tier 5, VIP/Group**: Wholesale-Pack für Reseller, B2B-Tier",
-        "**Stretch-Goals**: bei 200 % / 300 % / 500 % vom Goal → neue Features/Farben/Bundles unlocken (Re-Engagement-Hebel)",
-        "**Add-Ons**: zusätzliche Produkte/Customizations die Backer post-Pledge buchen können → erhöht Average-Pledge 30-50 %"
+        "Wenige, klar unterscheidbare Stufen: Unterstützer-Dankeschön, Hauptprodukt, Bundle, limitierte Sonderedition",
+        "Frühbucher-Stufe mit begrenzter Stückzahl und echtem Preisvorteil",
+        "Jede Stufe mit voraussichtlichem Liefermonat, Inhalt und Versandkosten je Region",
+        "Marge pro Stufe nach Plattformgebühr, Zahlungsgebühr, Herstellung, Verpackung, Versand und Umsatzsteuer prüfen",
+        "Stretch Goals (Zusatzziele) nur anbieten, wenn sie Lieferzeit und Kosten nicht gefährden",
+        "Add-ons (Zubehör) nur mit fester Kalkulation"
       ]
     },
     "post-campaign": {
       "checklist": [
-        "**Backerkit-Setup nach Kampagnen-Ende**: Survey an alle Backer (Adress, Variant-Choice, Add-Ons)",
-        "**Add-On-Sales**: nach Kampagne weitere Produkte verkaufen → +20-40 % Revenue typisch",
-        "**Fulfillment-Plan**: Self-Ship < 1.000 Units, 3PL > 1.000 Units. Pre-Production Inspection PFLICHT (siehe Amazon-FBA-Playbook)",
-        "**Realistic Timeline**: 6-18 Monate bis Lieferung. KOMMUNIZIEREN! Backer vergeben Verzögerungen wenn transparent",
-        "**Tracking-Updates**: monatliche Updates während Production. Schweigen = Negativ-Reviews + Refund-Requests",
-        "**Steuer**: Pre-Order = Anzahlung auf Lieferung → USt-pflichtig bei Vereinnahmung (Soll-Versteuerung)"
+        "Umfrage an alle Unterstützer: Lieferadresse, Variante, Größe, Add-ons. Startnext und Kickstarter bieten dafür eigene Funktionen, externe Pledge-Manager wie BackerKit kosten extra",
+        "Produktion beauftragen und Qualitätsprüfung vor Verschiffung einplanen",
+        "Versand: bis einige hundert Pakete selbst, darüber ein Fulfillment-Dienstleister",
+        "Monatliche Updates bis zur Lieferung, auch wenn es nichts Neues gibt",
+        "Verzögerung? Grund, neuer Termin, was du dagegen tust. Früh melden",
+        "Umsatzsteuer: Die Steuer auf Vorauszahlungen entsteht mit Vereinnahmung (§ 13 Abs. 1 Nr. 1 Buchst. a Satz 4 UStG), also im Voranmeldezeitraum der Auszahlung",
+        "Verpackungsgesetz: Vor dem ersten Versand an Endkunden bei LUCID registrieren und Verpackung lizenzieren"
       ],
       "externalLinks": [
         {
-          "label": "Backerkit (Post-Campaign-Standard)",
-          "url": "https://www.backerkit.com"
+          "label": "→ Fulfillment-Dienstleister vergleichen",
+          "url": "/tools/vergleich-3pl"
+        },
+        {
+          "label": "→ LUCID-Registrierung (Verpackungsgesetz)",
+          "url": "/tools/lucid-wizard"
+        },
+        {
+          "label": "§ 13 UStG (Entstehung der Steuer bei Anzahlungen)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__13.html"
         }
       ],
-      "description": "Post-Kampagne ist 70 % der Arbeit. Backerkit für Survey + Add-On-Sales + Fulfillment-Management."
+      "description": "Nach der Kampagne beginnt die eigentliche Arbeit: Adressen sammeln, produzieren, versenden, berichten. Plane Umsatzsteuer auf die Vorauszahlungen und die Verpackungsregistrierung vor dem ersten Paket ein."
     },
     "post-launch-shop": {
       "externalLinks": [
         {
-          "label": "→ Shopify-Launch Playbook",
+          "label": "→ Shopify-Launch",
           "url": "/playbook/shopify-launch"
         },
         {
-          "label": "→ Brand-Owner-D2C-Setup",
+          "label": "→ Brand-Owner D2C-Setup",
           "url": "/playbook/brand-owner-d2c-setup"
         }
       ],
       "extendedNotes": [
-        "**Kickstarter-Limit**: Kampagne läuft 30-60 Tage. Danach = kein Sales-Channel auf Kickstarter mehr (außer Indiegogo InDemand)",
-        "**Post-Launch-Strategie**: eigener Shopify-Shop + Amazon-Launch + Backerkit-Pre-Order-Section",
-        "**Audience-Transfer**: Backer-Email-Liste in Klaviyo importieren → Newsletter + Cross-Sell-Pipeline",
-        "**Real-Brand-Aufbau**: Kickstarter ist Marketing-Hebel, Brand-Aufbau passiert post-Launch (siehe Brand-Owner-Setup)"
+        "**Nach dem Ende:** Die Kampagne ist abgeschlossen, weitere Bestellungen brauchst du über einen eigenen Shop oder einen Vorbestellungs-Bereich.",
+        "**Unterstützer behalten:** Die Kontakte aus der Kampagne nur mit Einwilligung in deinen Newsletter übernehmen. Frag in der Umfrage nach der Einwilligung.",
+        "**Lieferung zuerst:** Neue Kunden erst bedienen, wenn die Unterstützer beliefert sind. Sonst kommen Beschwerden öffentlich auf die Kampagnenseite."
       ],
-      "description": "Kickstarter ist Launch-Marketing, nicht End-Channel. Post-Launch eigenen Shop launchen für ongoing Sales."
+      "description": "Die Kampagnenseite verkauft nach dem Ende nicht weiter. Bau einen eigenen Shop auf und übernimm Unterstützer nur mit Einwilligung in deinen Newsletter."
     }
   },
   "crowdfunding-token-launch": {
     "micar-applicability": {
+      "checklist": [
+        "Ist der Token ein Finanzinstrument (Gewinn-, Anteils-, Rückzahlungsrechte)? Dann gilt MiCA nicht (Art. 2 Abs. 4 lit. a), sondern Wertpapier- bzw. Prospektrecht",
+        "Bezieht sich der Wert auf eine Währung (E-Geld-Token) oder einen Korb von Werten (vermögenswertereferenzierter Token)? Dann brauchst du eine Zulassung, für EMT als Kredit- oder E-Geld-Institut",
+        "Alles andere ist ein „anderer Kryptowert“, z. B. ein Utility-Token mit Zugang zu deinem Dienst: Whitepaper, Übermittlung, Veröffentlichung, keine Lizenz",
+        "Anbieter muss eine juristische Person sein (Art. 4 Abs. 1 lit. a MiCA)",
+        "Ausnahmen vom Whitepaper (Art. 4 Abs. 2): Angebot an weniger als 150 Personen je Mitgliedstaat, höchstens 1 Mio € in 12 Monaten, oder nur an qualifizierte Anleger",
+        "Einordnung schriftlich begründen lassen. Mit dem Whitepaper musst du der BaFin ohnehin erläutern, warum der Token kein Finanzinstrument, EMT oder ART ist (Art. 8 Abs. 4 MiCA)"
+      ],
       "externalLinks": [
         {
-          "label": "MiCAR Volltext (EU 2023/1114)",
-          "url": "https://eur-lex.europa.eu"
+          "label": "MiCA (EU) 2023/1114 im Volltext",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R1114"
         },
         {
-          "label": "BaFin Krypto-Aufsicht",
-          "url": "https://www.bafin.de"
+          "label": "BaFin: MiCAR-Seite (Whitepaper an whitepaper@bafin.de)",
+          "url": "https://www.bafin.de/DE/Aufsicht/MiCAR/MiCAR_node.html"
+        },
+        {
+          "label": "BaFin-Merkblatt: Zulassung ART und EMT",
+          "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Merkblatt/mb_250103_zulassung_art_emt.html"
         }
       ],
-      "warning": "MiCAR-Verstoß: Bußgeld bis 5 Mio € oder 5 % Jahresumsatz + EU-weite Token-Sperre. KEIN Token-Launch ohne MiCAR-Setup ab 1.1.2024.",
+      "warning": "MiCA gilt seit 30.12.2024 (Titel III und IV für ART/EMT seit 30.06.2024). Bußgelder nach Art. 111: gegen juristische Personen mindestens bis zu 5 Mio € oder 3 % des Jahresumsatzes, gegen natürliche Personen mindestens bis zu 700.000 €.",
       "extendedNotes": [
-        "**Utility-Token** (einfachste Klasse): Token = Zugang zu Plattform/Service. Weniger Compliance, kein Banking-Lizenz",
-        "**Asset-Referenced Token (ART)**: Token mit Wert-Referenz zu Asset-Pool (z.B. Stablecoin mit Korb von Währungen). Banking-Lizenz Pflicht",
-        "**E-Money Token (EMT)**: Stablecoin gegen 1 Fiat-Währung (z.B. EUR-Stablecoin). Banking-Lizenz Pflicht",
-        "**Wahl-Empfehlung Founder-Tokens**: Utility-Token Standard. Stablecoins nicht realistisch für Solo-Founders (Banking-Lizenz-Anforderungen)"
+        "**Utility-Token:** Für Gründer meist die einzige realistische Klasse. Keine Lizenz, aber volle Informations- und Haftungspflichten.",
+        "**Stablecoins (EMT, ART):** Zulassungsverfahren bei der BaFin mit Eigenmittel- und Reserveanforderungen. Für ein Startup ohne Bankpartner praktisch nicht machbar.",
+        "**Anteils-Token:** Fällt in das Wertpapierrecht. Für kleinere Volumen kann eine Plattform mit ECSP-Zulassung oder ein Wertpapier-Informationsblatt (bis 8 Mio €) der Weg sein."
       ]
     },
     "white-paper-bafin": {
       "checklist": [
-        "Anwalt-Spezialist für MiCAR (Heuking, Linklaters, Gleiss Lutz): 30-80k € einmalig",
-        "White-Paper-Inhalte: Token-Ökonomik, Risk-Disclosure, Tech-Spec, Use-of-Funds, Team-Backgrounds, Legal-Opinion",
-        "Smart-Contract-Audit: ConsenSys Diligence, Trail of Bits, OpenZeppelin (30-150k €)",
-        "Legal-Opinion: Anwalts-Bestätigung dass Token MiCAR-konform ist",
-        "BaFin-Notification: 20 Werktage VOR Launch einreichen (kein Genehmigungs-Verfahren, nur Anzeige)",
-        "Veröffentlichung White-Paper auf eigener Website + Token-Sale-Plattform"
+        "Inhalt nach Art. 6 und Anhang I MiCA: Anbieter, Emittent, Projekt, Angebot, Rechte und Pflichten, Technik, Risiken, Umweltindikatoren",
+        "Pflicht-Warnhinweise und Erklärung der Leitung aufnehmen (Art. 6 MiCA)",
+        "ESMA-Excel-Vorlage für das Whitepaper nutzen; Formulare und Mustertexte regelt die Durchführungsverordnung (EU) 2024/2984 (laut BaFin)",
+        "Erläuterung beifügen, warum der Token kein Finanzinstrument, EMT oder ART ist (Art. 8 Abs. 4)",
+        "Spätestens 20 Arbeitstage vor Veröffentlichung an whitepaper@bafin.de senden (Art. 8 Abs. 5)",
+        "Liste der Mitgliedstaaten, in denen du anbieten willst, und Starttermin mitschicken (Art. 8 Abs. 6)",
+        "Whitepaper auf deiner Website veröffentlichen, solange die Token öffentlich gehalten werden (Art. 9)",
+        "Bei wesentlichen Änderungen das Whitepaper ändern und erneut übermitteln (Art. 12)"
       ],
       "externalLinks": [
         {
-          "label": "BaFin Krypto-Aufsicht",
-          "url": "https://www.bafin.de"
+          "label": "BaFin: MiCAR (Whitepaper, ESMA-Vorlage)",
+          "url": "https://www.bafin.de/DE/Aufsicht/MiCAR/MiCAR_node.html"
+        },
+        {
+          "label": "MiCA Art. 6 und Anhang I",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R1114"
         }
+      ],
+      "extendedNotes": [
+        "**Keine Genehmigung:** Die BaFin verlangt keine vorherige Genehmigung des Whitepapers (Art. 8 Abs. 3 MiCA). Sie kann aber nach der Übermittlung Änderungen verlangen oder das Angebot untersagen.",
+        "**Haftung:** Für unvollständige, unredliche oder irreführende Angaben haften Anbieter und Leitungsorgan gegenüber den Käufern (Art. 15 MiCA).",
+        "**Selbst machen oder abgeben:** Die Struktur gibt die ESMA-Vorlage vor. Die rechtliche Einordnung und die Haftungsfragen gehören zu einer Kanzlei mit Krypto- und Kapitalmarkterfahrung. Kosten nennen Kanzleien nach Umfang, hol mindestens zwei Angebote ein."
       ]
     },
     "kyc-aml-custody": {
       "checklist": [
-        "KYC/AML-Tool: Sumsub, Onfido, Veriff, 1-5 € pro verifiziertem User",
-        "AML-Schwellen: Onboarding ab 1.000 € Token-Kauf typisch. Enhanced-DD ab 15.000 €",
-        "Custody-Provider mit BaFin-Lizenz: nur 5-10 in EU verfügbar (z.B. Tangany, Bitpanda Custody, Finoa)",
-        "Custody-Fee 0,5-2 % auf gehaltetes Volumen",
-        "Sanctions-Screening: PEP + OFAC + EU-Sanktionslisten täglich abgleichen",
-        "Travel-Rule-Compliance: bei Transactions > 1.000 € User-Daten an Receive-VASP übermitteln"
+        "Wer verkauft? Verkaufst du direkt, brauchst du einen Identifizierungsprozess (KYC) und Sanktionslisten-Abgleich. Über eine Handelsplattform übernimmt sie diese Pflichten gegenüber ihren Kunden",
+        "Kein Verwahren für Kunden ohne Erlaubnis: Wallets, die du für Käufer führst, sind eine erlaubnispflichtige Kryptowerte-Dienstleistung",
+        "Eingesammelte Gelder bei befristeten Angeboten sicher verwahren (Art. 10 Abs. 3 MiCA)",
+        "Kleinanleger haben 14 Kalendertage Widerrufsrecht beim Kauf direkt vom Anbieter (Art. 13 MiCA). Rückzahlungsprozess einplanen",
+        "KYC-Dienstleister vergleichen (z. B. Sumsub, Veriff, IDnow). Preise gibt es meist nur auf Anfrage",
+        "Smart Contract vor dem Verkauf von einer unabhängigen Prüffirma testen lassen, Bericht veröffentlichen"
       ],
       "externalLinks": [
         {
-          "label": "Sumsub (KYC/AML)",
-          "url": "https://sumsub.com"
+          "label": "BaFin: Kryptowerte-Dienstleistungen",
+          "url": "https://www.bafin.de/DE/unternehmen-maerkte/erlaubnis-registrierung/geschaefte-krypto/kryptowerte-dienstleistungen/kryptowerte-dienstleistungen_node.html"
         },
         {
-          "label": "Onfido (KYC)",
-          "url": "https://onfido.com"
+          "label": "Sumsub (KYC)",
+          "url": "https://sumsub.com"
         }
       ]
     },
     "marketing-token": {
-      "extendedNotes": [
-        "**Werbung-Pflicht-Hinweise**: 'Krypto-Investment ist hochriskant. Totalverlust möglich.' Bei jeder Marketing-Mitteilung",
-        "**Targeting**: nur an EU-Erwachsene + verifizierte Investoren. Kein Mass-Marketing für Crypto-naive Audience",
-        "**Influencer-Marketing-Verbot**: ESMA-Guidelines verbieten Crypto-Influencer-Marketing in EU (Stand 2026)",
-        "**Marketing-Channels OK**: Crypto-fokussierte Outlets (CoinDesk, The Block), Branded-Content auf Crypto-YouTube",
-        "**Marketing-Channels VERBOTEN**: TikTok-Mass-Marketing für Crypto, Instagram-Stories für Token-Sale"
+      "checklist": [
+        "Jede Marketingmitteilung ist eindeutig als Werbung erkennbar (Art. 7 Abs. 1 MiCA)",
+        "Inhalte redlich, eindeutig, nicht irreführend und im Einklang mit dem Whitepaper",
+        "Hinweis, dass ein Whitepaper veröffentlicht wurde, plus Website, Telefonnummer und E-Mail-Adresse des Anbieters (Art. 7 Abs. 1 lit. d)",
+        "Kein Marketing, bevor das Whitepaper veröffentlicht ist (Art. 7 Abs. 2 MiCA)",
+        "Pflichterklärung in jede Werbung: „Diese Kryptowert-Marketingmitteilung wurde von keiner zuständigen Behörde eines Mitgliedstaats der Europäischen Union geprüft oder genehmigt. Der Anbieter des Kryptowerts trägt die alleinige Verantwortung für den Inhalt dieser Kryptowert-Marketingmitteilung.“ (Art. 7 Abs. 1 lit. e)",
+        "Influencer und Affiliates schriftlich auf diese Regeln verpflichten und Inhalte vorher freigeben",
+        "Keine Kursziele und keine Renditeversprechen, auch nicht in Community-Kanälen"
       ],
-      "description": "MiCAR + EU-AdRegulations beschränken Token-Marketing. Pflicht: nur an verifizierte Investoren, Risiko-Hinweise."
+      "externalLinks": [
+        {
+          "label": "MiCA Art. 7 (Marketingmitteilungen)",
+          "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023R1114"
+        }
+      ],
+      "extendedNotes": [
+        "**Übermittlung auf Verlangen:** Marketingmitteilungen musst du der BaFin und Behörden anderer Mitgliedstaaten auf Verlangen vorlegen (Art. 8 Abs. 2 MiCA). Archiviere alles, was du veröffentlichst.",
+        "**Werbekennzeichnung:** Zusätzlich gelten die allgemeinen Regeln zur Kennzeichnung von Werbung, z. B. bei Influencer-Posts."
+      ],
+      "description": "Token-Werbung muss als Werbung erkennbar sein, zum Whitepaper passen und darf erst nach dessen Veröffentlichung erscheinen. Kursversprechen sind tabu, auch über Influencer."
     },
     "non-eu-alternative": {
       "extendedNotes": [
-        "**Schweizer Stiftung**: traditionell Token-Issuer-Jurisdiktion (Ethereum Foundation Modell). Setup-Kosten 50-100k CHF, regulatorisch entspannter",
-        "**Singapur (MAS-Lizenz)**: alternative Asien-Jurisdiktion, etwas strenger als Schweiz",
-        "**Cayman Islands / BVI**: tax-light aber zunehmend politisch unter Druck",
-        "**EU-Sales-Restriction**: bei non-EU-Launch musst du EU-User aktiv ausschließen (Geoblocking, KYC-Country-Check)",
-        "**Realistic-Pfad für DACH-Founder**: Schweizer Stiftung + EU-Sales-Restriction + langfristige MiCAR-Compliance bei EU-Expansion"
+        "**Schweiz:** Die FINMA ordnet Token nach Funktion ein (Zahlungs-, Nutzungs- und Anlage-Token, Wegleitung vom 16.02.2018). Eine Stiftung oder AG in der Schweiz ändert nichts daran, dass Angebote an Käufer in der EU unter MiCA fallen.",
+        "**Angebot an EU-Bürger:** MiCA knüpft an öffentliche Angebote in der Union an. Wer aus dem Ausland gezielt EU-Käufer anspricht, kommt nicht automatisch heraus. Wer EU-Käufer ausschließen will, braucht wirksame Sperren (Länderprüfung im KYC, keine EU-Werbung).",
+        "**Steuer und Substanz:** Eine Auslandsgesellschaft ohne echte Geschäftsleitung vor Ort kann in Deutschland steuerpflichtig bleiben. Mit dem Steuerberater prüfen, bevor du gründest.",
+        "**Ehrliche Einschätzung:** Für Gründer mit Sitz in Deutschland ist ein sauberer MiCA-Weg mit GmbH und Whitepaper meist einfacher als eine Auslandsstruktur."
       ],
-      "description": "MiCAR-Vermeidung durch Launch in non-EU-Jurisdiktion. EU-Sales aber begrenzt."
+      "externalLinks": [
+        {
+          "label": "FINMA: Wegleitung zu ICOs",
+          "url": "https://www.finma.ch/de/news/2018/02/20180216-mm-ico-wegleitung/"
+        },
+        {
+          "label": "→ Substanz-Check für Auslandsgesellschaften",
+          "url": "/tools/substance-checker"
+        }
+      ],
+      "description": "Ein Launch über die Schweiz oder andere Länder hebt MiCA nicht auf, sobald du Käufer in der EU ansprichst. Für Gründer in Deutschland ist der MiCA-Weg mit GmbH und Whitepaper meist der einfachere."
     }
   },
   "hiring-festanstellung": {
