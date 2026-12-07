@@ -297,58 +297,58 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet ausschließlich Orientierung und ersetzt keine individuelle Steuer- oder Rechtsberatung, internationale Steuerregeln sind komplex und können sich ändern."
   },
   "mitarbeiter-beteiligung": {
-    "seoTitle": "Mitarbeiterbeteiligung 2026: VSOP, ESOP & Anteile",
-    "seoDescription": "Talente halten ohne Cash: Virtual Stock, ESOP oder echte Anteile mit Vesting & §19a EStG. Beteiligungsprogramm in 4-8 Wochen aufsetzen.",
-    "lead": "Dieser Guide vergleicht VSOP, ESOP und echte Anteile und führt dich durch die Umsetzung, für Startup-Gründer, die Talente langfristig binden wollen.",
-    "urgency": "Gute Leute bleiben, wenn sie am Erfolg beteiligt sind, ohne Beteiligungsmodell verlierst du Schlüsselpersonen an besser strukturierte Wettbewerber. Ein schlecht aufgesetztes Programm kann dagegen ungewollte Steuerlast beim Mitarbeiter (Dry-Income) oder juristische Streitfälle auslösen. Das Zukunftsfinanzierungsgesetz und §19a EStG bieten 2026 echte Vorteile, wenn du sie richtig nutzt. Setz dein Programm Schritt für Schritt mit GründerX auf.",
+    "seoTitle": "Mitarbeiterbeteiligung 2026: VSOP, ESOP & § 19a EStG",
+    "seoDescription": "VSOP, ESOP oder echte Anteile: Pool, Vesting, Leaver-Regeln und § 19a EStG verständlich erklärt. Beteiligungsprogramm in 4-8 Wochen aufsetzen.",
+    "lead": "Dieser Guide vergleicht VSOP, ESOP und echte Anteile und führt dich durch Pool, Vesting, Bewertung, Steuer und Dokumentation, für Startup-Gründer, die Schlüsselleute langfristig beteiligen wollen.",
+    "urgency": "Mündliche Prozent-Zusagen an frühe Mitarbeitende fallen spätestens in der Due Diligence der nächsten Finanzierungsrunde auf. Bei echten Anteilen entscheidet die Lohnabrechnung im Monat der Übertragung, ob der Steueraufschub nach § 19a EStG greift; nachholen lässt er sich nicht. Ein sauberes Programm vor den ersten Zusagen erspart euch beides. Mit GründerX gehst du jeden Schritt mit Checkliste durch.",
     "outcomes": [
-      "Eine fundierte Wahl zwischen VSOP, ESOP und echten Anteilen",
-      "Ein klarer Vesting-Schedule mit Cliff und Bad-Leaver-Regeln",
-      "Eine steuerlich optimierte Struktur (§19a EStG / ZuFinG)",
-      "Saubere juristische Dokumentation des Programms",
-      "Ein verständliches Modell, das du Kandidaten erklären kannst"
+      "Eine begründete Wahl zwischen VSOP, ESOP und echten Anteilen",
+      "Ein definierter Pool mit Vesting, Cliff und Leaver-Regeln",
+      "Steuerliche Einordnung: VSOP als Lohn, echte Anteile mit § 19a EStG",
+      "Planbedingungen, Zuteilungsschreiben und ein aktueller Cap Table",
+      "Ein Erklärblatt mit Rechenbeispiel für Kandidaten"
     ],
     "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Rechts- oder Steuerberatung, die Regeln zur Mitarbeiterbeteiligung sind komplex und können sich ändern."
   },
   "co-founder-agreement": {
-    "seoTitle": "Co-Founder-Agreement: Equity, Vesting & Konflikte",
-    "seoDescription": "Founder-Streit vermeiden: Equity-Split, 4-Jahres-Vesting, Cliff & Bad-Leaver sauber regeln. Co-Founder-Agreement in 2-4 Wochen aufsetzen.",
-    "lead": "Dieser Guide führt dich durch ein wasserdichtes Co-Founder-Agreement mit Equity, Vesting und Konfliktregeln, für Gründerteams, die vor dem Wachstum klare Verhältnisse schaffen wollen.",
-    "urgency": "Founder-Streit ist einer der häufigsten Startup-Killer, ohne klares Agreement kann ein aussteigender Mitgründer mit voller Equity gehen und deine Cap-Table für jeden Investor unbrauchbar machen. Solche Konflikte lassen sich im Nachhinein kaum noch fair lösen. Genau deshalb regelst du Vesting, Cliff und Exit-Klauseln, solange das Verhältnis noch gut ist. Setz euer Agreement Schritt für Schritt mit GründerX auf.",
+    "seoTitle": "Co-Founder-Agreement: Anteile, Vesting & Konflikte",
+    "seoDescription": "Anteilsverteilung, Founder-Vesting, Good/Bad Leaver, Drag-Along und Deadlock-Regeln in einer Gesellschaftervereinbarung festlegen, inklusive Notarpflicht bei der GmbH.",
+    "lead": "Dieser Guide führt euch durch eine Gesellschaftervereinbarung mit Anteilsverteilung, Vesting, Leaver-Regeln, Exit-Klauseln und Konfliktmechanismus, für Gründerteams, die klare Verhältnisse schaffen wollen, solange alle sich einig sind.",
+    "urgency": "Ohne Vesting kann ein früh aussteigender Mitgründer seine vollen Anteile behalten, und Investoren fragen in der ersten Runde genau danach. Bei der GmbH muss jede Pflicht, Anteile zurückzugeben, notariell beurkundet sein (§ 15 Abs. 4 GmbHG); eine Vereinbarung nur unter Anwälten reicht dafür nicht. Regelt das jetzt, nicht erst im Streit. Mit GründerX geht ihr die Punkte Schritt für Schritt durch.",
     "outcomes": [
-      "Ein fair begründeter Equity-Split zwischen den Gründern",
-      "Ein 4-Jahres-Vesting mit Cliff für alle Beteiligten",
-      "Saubere Good-Leaver- und Bad-Leaver-Klauseln",
-      "Drag-Along- und Tag-Along-Regelungen für den Exit-Fall",
-      "Ein definierter Mechanismus zur Konfliktlösung"
+      "Eine begründete Anteilsverteilung zwischen den Gründern",
+      "Founder-Vesting mit Cliff, umsetzbar in der GmbH",
+      "Good- und Bad-Leaver-Regeln mit Rückkaufpreis",
+      "Drag-Along, Tag-Along und Vorkaufsrecht für den Exit",
+      "Eine Deadlock-Regel und ein Eskalationspfad für Streit"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung, die konkrete Ausgestaltung sollte juristisch geprüft werden und hängt von eurer Rechtsform ab."
   },
   "foerderung-stipendium": {
-    "seoTitle": "Förderungen für Gründer: KfW, EXIST & INVEST 2026",
-    "seoDescription": "Bis zu 250k+ € Förder-Cash sichern: KfW-StartGeld, EXIST, INVEST & Länderstipendien, meist non-dilutiv. Anträge Schritt für Schritt stellen.",
-    "lead": "Dieser Guide zeigt dir, welche Förderprogramme zu dir passen und wie du sie beantragst, für Gründer, die Cash-Runway ohne Anteilsverlust aufbauen wollen.",
-    "urgency": "Viele Förderprogramme sind non-dilutiv, du bekommst Kapital, ohne Anteile abzugeben. Programme wie EXIST oder INVEST haben jedoch enge Fristen und Voraussetzungen, und nach der Gründung oder dem ersten Umsatz bist du oft schon raus. Wer zu spät beantragt, lässt fünf- bis sechsstellige Beträge liegen. Bau deinen Förder-Stack Schritt für Schritt mit GründerX auf.",
+    "seoTitle": "Förderung für Gründer 2026: KfW, EXIST, Zuschuss",
+    "seoDescription": "Gründungszuschuss, EXIST, Länderstipendien, KfW-StartGeld bis 200.000 €, INVEST, HTGF und EIC: welche Programme passen und welche Anträge vor dem Start gestellt sein müssen.",
+    "lead": "Dieser Guide zeigt dir, welche Förderprogramme zu deiner Gründung passen, in welcher Reihenfolge du sie beantragst und welche Fristen du nicht verpassen darfst, für Gründer, die Startkapital ohne oder mit wenig Anteilsabgabe aufbauen wollen.",
+    "urgency": "Mehrere Programme müssen beantragt sein, bevor du startest: Den Gründungszuschuss gibt es nur mit Antrag vor Aufnahme der Selbstständigkeit (§ 324 SGB III), KfW-Kredite nur mit Antrag vor Beginn des Vorhabens. EXIST fördert nur, solange noch nicht gegründet ist. Wer erst anmeldet und dann fragt, ist oft raus. Mit GründerX prüfst du vorher, was für dich in Frage kommt.",
     "outcomes": [
-      "Eine Übersicht der für dich relevanten Förderprogramme",
-      "Geklärte Förderfähigkeit und Timing je Programm",
-      "Gestellte Anträge für KfW, EXIST, INVEST und Co.",
-      "Mehr Cash-Runway ohne Verwässerung deiner Anteile",
-      "Klarheit über Reporting- und Verwendungs-Pflichten"
+      "Eine Übersicht der Programme, die zu dir passen",
+      "Fristen und Reihenfolge der Anträge geklärt",
+      "Anträge für Gründungszuschuss, KfW oder Stipendien vorbereitet",
+      "INVEST als Argument für Business Angels",
+      "Klarheit über Rückzahlung, Nachweise und Kombinierbarkeit"
     ],
     "disclaimer": "Dieser Guide dient der Orientierung, Förderbedingungen, Fristen und Programme ändern sich regelmäßig und sind im Einzelfall mit der jeweiligen Förderstelle zu klären."
   },
   "vc-pitch-deck": {
-    "seoTitle": "VC-Runde vorbereiten: Pitch-Deck & Term-Sheet 2026",
-    "seoDescription": "Series-A-ready werden: Pitch-Deck, Cap-Table, Datenraum & Term-Sheet-Basics. Von der Vorbereitung bis zum Closing Schritt für Schritt.",
-    "lead": "Dieser Guide bereitet dich auf eine VC-Runde vor, von Pitch-Deck über Cap-Table und Datenraum bis Term-Sheet, für Gründer, die institutionelles Kapital aufnehmen wollen.",
-    "urgency": "Investoren entscheiden in Minuten, ein schwaches Deck oder eine unsaubere Cap-Table killt dein Investment, bevor es ein Gespräch gibt. Schlecht verhandelte Term-Sheet-Klauseln kosten dich später Kontrolle und Anteile, die du nicht zurückbekommst. Wer unvorbereitet in Gespräche geht, verbrennt Investoren-Kontakte, die endlich sind. Mach deine Runde Schritt für Schritt mit GründerX startklar.",
+    "seoTitle": "VC-Runde vorbereiten: Pitch-Deck, Cap Table & Term Sheet",
+    "seoDescription": "Rundenplanung, Pitch-Deck, Cap Table, Datenraum, Investorenliste und Term-Sheet-Klauseln verstehen, inklusive Notarschritten einer GmbH-Runde.",
+    "lead": "Dieser Guide bereitet dich auf eine Finanzierungsrunde vor, von der Rundenplanung über Pitch-Deck, Cap Table und Datenraum bis zum Term Sheet und Closing, für Gründer, die Kapital von Angels oder VCs aufnehmen wollen.",
+    "urgency": "Klauseln wie Liquidationspräferenz, Verwässerungsschutz oder Pool-Aufstockung entscheiden mit, wie viel bei einem Exit für euch übrig bleibt. Und Closings verzögern sich oft an Kleinigkeiten: fehlende IP-Übertragungen, mündliche Anteilszusagen, ein Cap Table, der nicht zur Gesellschafterliste passt. Wer das vor der Runde aufräumt, verhandelt entspannter. Mit GründerX gehst du alles Schritt für Schritt durch.",
     "outcomes": [
-      "Ein überzeugendes Pitch-Deck mit den 12 Kern-Slides",
-      "Eine saubere Cap-Table in einem geeigneten Tool",
-      "Ein vorbereiteter, strukturierter Datenraum",
-      "Eine recherchierte, passende Investorenliste",
-      "Verständnis der wichtigsten Term-Sheet-Standards"
+      "Ein Pitch-Deck mit klarer Aussage je Folie",
+      "Ein Cap Table mit Verwässerungsrechnung für die Runde",
+      "Ein geordneter Datenraum für die Due Diligence",
+      "Eine priorisierte Investorenliste mit Ablaufplan",
+      "Verständnis der wichtigsten Term-Sheet-Klauseln und Notarschritte"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung, Term-Sheets und Beteiligungsverträge sollten vor Unterschrift juristisch geprüft werden."
   },
@@ -367,16 +367,16 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide dient der Orientierung, Tracking-Setups müssen DSGVO-konform mit Einwilligung umgesetzt werden, und Plattform-Vorgaben können sich ändern."
   },
   "hiring-erste-10": {
-    "seoTitle": "Erste 10 Mitarbeiter einstellen, Anleitung 2026",
-    "seoDescription": "Recruiting, Verträge & Onboarding sauber aufgesetzt aufsetzen: Stellenanzeige, ATS, Probezeit & Onboarding. Skalierbarer Hiring-Prozess für die ersten Hires.",
-    "lead": "Dieser Guide baut dir einen skalierbaren Hiring-Prozess von der Stellenanzeige bis zum Onboarding, für Gründer, die ihre ersten 10 Mitarbeiter sauber aufgesetzt einstellen.",
-    "urgency": "Deine ersten Hires prägen die Kultur und entscheiden über dein Wachstum, eine Fehlbesetzung kostet schnell ein Vielfaches eines Jahresgehalts an Zeit, Geld und Momentum. Fehlerhafte Arbeitsverträge oder falsch gehandhabte Probezeiten können zu teuren arbeitsrechtlichen Streitfällen führen. Ohne strukturierten Prozess wird jeder Hire zur Improvisation. Bau deinen Recruiting-Prozess Schritt für Schritt mit GründerX auf.",
+    "seoTitle": "Erste 10 Mitarbeiter einstellen: Anleitung 2026",
+    "seoDescription": "Rollenprofil, Recruiting-Kanäle, Bewerbermanagement, Arbeitsvertrag nach Nachweisgesetz, Probezeit und Onboarding: ein wiederholbarer Einstellungsprozess für die ersten Hires.",
+    "lead": "Dieser Guide baut dir einen wiederholbaren Einstellungsprozess von der Rollenbeschreibung bis zum 90-Tage-Onboarding, für Gründer, die ihre ersten 10 Mitarbeitenden einstellen.",
+    "urgency": "Ab dem ersten Mitarbeiter gelten Pflichten mit Fristen: Nachweis der Vertragsbedingungen ab dem ersten Arbeitstag (Bußgeld bis 2.000 €), Anmeldung bei der Berufsgenossenschaft binnen einer Woche, Anmeldung zur Sozialversicherung spätestens nach 6 Wochen. Dazu kommt die Probezeit, deren Entscheidung im 5. Monat fällt. Ein fester Ablauf macht jeden weiteren Hire einfacher. Mit GründerX hast du ihn als Checkliste.",
     "outcomes": [
-      "Wiederverwendbare Stellenanzeigen-Templates",
-      "Ein eingerichtetes ATS für deinen Bewerber-Funnel",
-      "Geprüfte Vertrags-Templates inklusive Probezeit-Regeln",
-      "Klarheit über die wichtigsten arbeitsrechtlichen Pflichten",
-      "Ein strukturiertes, wiederholbares Onboarding"
+      "Rollenprofile mit Ergebnis nach 90 Tagen und Gehaltsband",
+      "Ein passender Kanal-Mix und ein Bewerbermanagement",
+      "Eine Vertragsvorlage nach Nachweisgesetz",
+      "Klarheit über Probezeit und Kündigungsschutz",
+      "Ein wiederholbares Onboarding mit allen Meldungen"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechtsberatung, Arbeitsverträge und arbeitsrechtliche Vorgaben sollten im Einzelfall juristisch geprüft werden."
   },
@@ -437,30 +437,30 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet Orientierung; Ranking-Ergebnisse sind nicht vorhersagbar und Google-Algorithmen sowie Best Practices können sich jederzeit ändern."
   },
   "b2b-saas-spezifika": {
-    "seoTitle": "B2B-SaaS: Pricing, Customer-Success & Enterprise",
-    "seoDescription": "B2B-SaaS für DACH aufsetzen: Pricing-Tiers, MRR-Tracking, Customer-Success und Enterprise-Sales mit MEDDIC in 8-16 Wochen live bringen.",
-    "lead": "Dieser Guide zeigt dir die SaaS-Spezifika für den DACH-Markt: Pricing-Tiers, Subscriptions, MRR-Tracking, Customer-Success-Prozess und Enterprise-Sales mit MEDDIC. Für B2B-SaaS-Founder, die professionell skalieren wollen.",
-    "urgency": "Falsch gesetzte Pricing-Tiers und fehlender Customer-Success kosten dich planbar MRR durch Churn - und im Enterprise-Deal scheiterst du ohne sauberen Procurement-Prozess oft erst beim Einkauf. Wer das spät nachzieht, verbrennt Pipeline und Vertrauen bei großen Kunden. Bau den Stack jetzt richtig auf. Mit GründerX gehst du Pricing, Success und Sales Schritt für Schritt durch.",
+    "seoTitle": "B2B-SaaS: Pricing, Abrechnung, E-Rechnung & Sales",
+    "seoDescription": "B2B-SaaS in Deutschland: Preisstufen, Stripe oder Paddle, Reverse Charge und E-Rechnung ab 2027, MRR/NRR, Customer Success und Enterprise-Vertrieb mit MEDDIC und AVV.",
+    "lead": "Dieser Guide zeigt dir die SaaS-Themen für den deutschen Markt: Preismodell, Abo-Abrechnung, Umsatzsteuer und E-Rechnung, Kennzahlen, Customer Success und Enterprise-Vertrieb, für Gründer von B2B-Software.",
+    "urgency": "Ab 2027 sind Rechnungen an deutsche Geschäftskunden grundsätzlich als E-Rechnung auszustellen; PDF oder Papier bleibt nur für Unternehmen mit höchstens 800.000 € Vorjahresumsatz bis Ende 2027 erlaubt (§ 27 Abs. 38 UStG). Große Kunden fragen außerdem nach AVV, Sicherheitsnachweisen und Rahmenvertrag, bevor sie kaufen. Wer das vorbereitet hat, verliert keine Wochen im Einkauf. Mit GründerX gehst du alle Bausteine durch.",
     "outcomes": [
-      "Durchdachte Pricing-Tiers und Stripe-Subscriptions live im Einsatz",
-      "MRR-, Churn- und Retention-Tracking als Steuerungs-Cockpit",
-      "Strukturierter Customer-Success-Prozess gegen vermeidbaren Churn",
-      "Enterprise-Sales-Pipeline mit MEDDIC-Framework für größere Deals",
-      "Auf den DACH-Markt zugeschnittene Procurement- und Vertrags-Basics"
+      "Preisstufen und Abo-Abrechnung live",
+      "Rechnungen mit Reverse Charge und E-Rechnung im Griff",
+      "MRR, NRR, Churn und Kohorten als Steuerungsgrundlage",
+      "Ein Customer-Success-Prozess gegen vermeidbare Kündigungen",
+      "Ein Enterprise-Paket aus MEDDIC-Pipeline, AVV und Sicherheitsunterlagen"
     ],
     "disclaimer": "Dieser Guide bietet praktische Orientierung und ersetzt keine individuelle Rechts- oder Steuerberatung; Tools, Gebühren und Marktstandards können sich ändern."
   },
   "patente-schutzrechte": {
     "seoTitle": "Patent, Gebrauchsmuster & Design anmelden (DPMA)",
-    "seoDescription": "Gewerbliche Schutzrechte sichern: Patent, Gebrauchsmuster und Design beim DPMA, EPA oder WIPO anmelden. IP-Strategie vom Sofort-Schutz bis EP-Patent.",
-    "lead": "Dieser Guide führt dich durch Patent, Gebrauchsmuster und Design als gewerbliche Schutzrechte - von der Recherche über die Anmeldung bei DPMA, EPA oder WIPO bis zur kombinierten IP-Strategie. Für Gründer mit eigener Technik oder eigenem Produktdesign.",
-    "urgency": "Patentschutz gilt nur für Neues - sobald du deine Erfindung öffentlich zeigst oder verkaufst, ist sie oft nicht mehr schützbar. Wer zu spät anmeldet, verliert den Schutz an Wettbewerber, die schneller waren. Sichere deine Idee, bevor du sie zeigst, und nutze das Gebrauchsmuster als Sofort-Schutz. Mit GründerX gehst du Recherche und Anmeldung strukturiert durch.",
+    "seoDescription": "Patent, Gebrauchsmuster und Design: Recherche, DPMA-Gebühren 2026, Fristen, EPA/PCT, Förderung über WIPANO und Durchsetzung gegen Nachahmer.",
+    "lead": "Dieser Guide führt dich durch Patent, Gebrauchsmuster und eingetragenes Design, von der Recherche über die Anmeldung bei DPMA, EPA oder WIPO bis zur Durchsetzung, für Gründer mit eigener Technik oder eigenem Produktdesign.",
+    "urgency": "Was du vor der Anmeldung öffentlich zeigst, ist für ein Patent nicht mehr neu; eine allgemeine Schonfrist gibt es dort nicht, beim Gebrauchsmuster nur 6 Monate, beim Design 12 Monate. Die amtlichen Gebühren sind überschaubar (Gebrauchsmuster ab 30 €, Design ab 60 €), teuer wird es erst ohne Recherche. Mit GründerX gehst du Recherche, Anmeldung und Fristen Schritt für Schritt durch.",
     "outcomes": [
-      "Patent-Recherche, die teure Doppel- und Fehl-Anmeldungen vermeidet",
-      "Gebrauchsmuster als schneller Sofort-Schutz für deine Erfindung",
-      "Patent-Anmeldung bei DPMA, EPA oder WIPO sauber vorbereitet",
-      "Design-Anmeldung zum Schutz der Optik deines Produkts",
-      "Kombinierte IP-Strategie aus Schutzrechten und Marken (siehe marke-anmelden)"
+      "Eine Recherche, die Fehlanmeldungen vermeidet",
+      "Das passende Schutzrecht für Technik und Aussehen",
+      "Eine vorbereitete Anmeldung beim DPMA mit Fristenplan",
+      "Klarheit über EPA, Einheitspatent und PCT",
+      "Einen Plan gegen Nachahmer, inklusive Zoll"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine patentanwaltliche Beratung; Gebühren, Fristen und Schutzvoraussetzungen können sich ändern."
   },
@@ -913,44 +913,44 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung. Ein Token-Angebot ist reguliert und gehört in die Hände einer spezialisierten Kanzlei. Stand 12/2026."
   },
   "hiring-festanstellung": {
-    "seoTitle": "Ersten Mitarbeiter einstellen: Festanstellung-Guide",
-    "seoDescription": "Erste Festanstellung sauber aufsetzen: KSchG-konformer Arbeitsvertrag, Sozialvers-Meldung und Onboarding. In 2-4 Wochen sauber aufgesetzt.",
-    "lead": "Dieser Guide bringt dich durch deine erste Festanstellung: KSchG-konformer Arbeitsvertrag, Sozialversicherungs-Meldung und korrektes Onboarding. Für Gründer und Solo-Selbstständige, die ihren ersten Vollzeit-Mitarbeiter einstellen wollen.",
-    "urgency": "Der erste Hire ist der Schritt mit den höchsten rechtlichen Anforderungen: Ein fehlerhafter Arbeitsvertrag, eine verpasste Sozialversicherungs-Meldung oder ignoriertes KSchG können schnell vierstellige Nachzahlungen und Streit auslösen. Wer hier ohne sauberen Process startet, baut sich Risiken ein, die ein Jahr später teuer werden. Mit dem richtigen Setup wird aus deinem ersten Mitarbeiter ein echter Hebel statt eines Klotzes am Bein. Mit GründerX gehst du Vertrag, Meldung und Onboarding strukturiert durch.",
+    "seoTitle": "Ersten Mitarbeiter einstellen: Festanstellung 2026",
+    "seoDescription": "Erste Festanstellung: Arbeitsvertrag nach Nachweisgesetz, Betriebsnummer, Berufsgenossenschaft, Sozialversicherung, Probezeit, Kündigungsschutz und Trennung.",
+    "lead": "Dieser Guide bringt dich durch deine erste Festanstellung: Vertrag, Meldungen, Lohnkosten, Probezeit und, wenn nötig, eine saubere Trennung, für Gründer und Selbstständige, die ihren ersten festen Mitarbeiter einstellen.",
+    "urgency": "Beim ersten Mitarbeiter laufen mehrere Fristen gleichzeitig: Vertragsbedingungen ab dem ersten Arbeitstag nachweisen, Berufsgenossenschaft binnen einer Woche, Sozialversicherung spätestens nach 6 Wochen. Zum Bruttogehalt kommen 2026 rund 21 % Arbeitgeberanteil plus Umlagen. Wer das vorher weiß, kalkuliert richtig und vermeidet Nachzahlungen. Mit GründerX hast du alle Schritte als Checkliste.",
     "outcomes": [
-      "Erster Mitarbeiter sauber aufgesetzt eingestellt",
-      "KSchG-konformer Arbeitsvertrag aufgesetzt",
-      "Sozialversicherungs-Meldung korrekt durchgeführt",
-      "Sauberer Onboarding-Process etabliert",
-      "Klarer Blick auf AG-Anteil und laufende Lohnkosten"
+      "Ein Arbeitsvertrag, der das Nachweisgesetz erfüllt",
+      "Betriebsnummer, Berufsgenossenschaft und SV-Anmeldung erledigt",
+      "Realistische Lohnkosten inklusive Arbeitgeberanteil und Umlagen",
+      "Ein Probezeit-Plan mit klarem Entscheidungstermin",
+      "Klarheit über Kündigungsschutz, Aufhebungsvertrag und Zeugnis"
     ],
     "disclaimer": "Dieser Guide bietet praktische Orientierung, ersetzt keine Rechts- oder Steuerberatung; Arbeitsverträge sollten anwaltlich geprüft werden, und arbeits- sowie sozialversicherungsrechtliche Anforderungen können sich ändern."
   },
   "hiring-freelancer": {
-    "seoTitle": "Freelancer beauftragen: Werkvertrag sauber aufgesetzt",
-    "seoDescription": "Freelancer sauber aufgesetzt beauftragen: sauberer Werkvertrag, Scheinselbstständigkeit vermeiden, Statusfeststellung bei DRV-Risiko. In 1-2 Wochen.",
-    "lead": "Dieser Guide zeigt dir Schritt für Schritt, wie du als Gründer oder E-Commerce-Händler Freelancer über Werk- oder Dienstverträge beauftragst - und wie du die teure Scheinselbstständigkeits-Falle umgehst.",
-    "urgency": "Wenn ein Freelancer faktisch wie ein Angestellter arbeitet, kann die Deutsche Rentenversicherung rückwirkend Sozialabgaben für bis zu vier Jahre nachfordern - plus Säumniszuschläge und im Ernstfall strafrechtliche Folgen. Gerade bei langfristigen 1-Klient-Beziehungen wird es schnell teuer, wenn der Vertrag und die gelebte Praxis nicht sauber sind. Bau deinen Freelancer-Pool von Anfang an richtig auf, statt später teuer nachzubessern. Mit GründerX gehst du jeden Schritt strukturiert durch und erkennst Risiko-Fälle, bevor sie zum Problem werden.",
+    "seoTitle": "Freelancer beauftragen: Vertrag & Scheinselbstständigkeit",
+    "seoDescription": "Freelancer richtig beauftragen: Werk- oder Dienstvertrag mit Nutzungsrechten, Scheinselbstständigkeit prüfen, Statusfeststellung, Reverse Charge und Künstlersozialabgabe.",
+    "lead": "Dieser Guide zeigt dir Schritt für Schritt, wie du Freelancer beauftragst, ohne in die Scheinselbstständigkeit zu rutschen, und welche Abgaben und Rechnungsregeln dazugehören, für Gründer und Händler, die mit Selbstständigen arbeiten.",
+    "urgency": "Arbeitet ein Freelancer faktisch wie ein Angestellter, fordert die Rentenversicherung Beiträge für bis zu 4 Jahre nach, plus 1 % Säumniszuschlag pro Monat, und den Arbeitnehmeranteil trägst du dann meist selbst. Dazu kommt die oft übersehene Künstlersozialabgabe auf Honorare für Design, Text oder Fotos. Eine Statusfeststellung kostet keine Gebühr. Mit GründerX prüfst du jeden Auftrag strukturiert.",
     "outcomes": [
-      "Live Freelancer-Pool mit 3-5 Subunternehmern und sauberen Verträgen",
-      "Saubere Werk- bzw. Dienstverträge als Vorlage",
-      "Klarheit über die Merkmale der Scheinselbstständigkeit",
-      "Statusfeststellungs-Verfahren bei DRV-Risiko-Fällen eingeleitet",
-      "Keine böse Überraschung bei einer DRV-Betriebsprüfung"
+      "Eine Vertragsvorlage mit Nutzungsrechten und Abnahme",
+      "Ein Risiko-Check gegen Scheinselbstständigkeit je Auftrag",
+      "Statusfeststellung in Grenzfällen beantragt",
+      "Rechnungsprüfung inklusive Reverse Charge und E-Rechnung",
+      "Künstlersozialabgabe geklärt und ein belastbarer Freelancer-Pool"
     ],
     "disclaimer": "Dieser Guide bietet Orientierung und ersetzt keine Rechts- oder Steuerberatung; sozialversicherungsrechtliche Bewertungen sind Einzelfallentscheidungen und Anforderungen können sich ändern."
   },
   "hiring-minijob-werkstudent": {
-    "seoTitle": "Minijob & Werkstudent einstellen: die Anleitung",
-    "seoDescription": "Minijobber (603 EUR) und Werkstudenten richtig einstellen: Verträge, Minijob-Zentrale, Werkstudent-Status. Geringe Lohnnebenkosten in 1-2 Wochen.",
-    "lead": "Dieser Guide führt dich durch die erste Einstellung von Minijobbern und Werkstudenten - mit korrekten Verträgen, Anmeldung und Status-Bestätigung. Ideal für die Test-Phase oder den Start deiner Skalierung.",
-    "urgency": "Minijob und Werkstudent sind die günstigsten Wege, dir erste Unterstützung zu holen - aber Fehler bei der Anmeldung oder der 20-Stunden-Grenze beim Werkstudenten kosten dich nachträglich volle Sozialabgaben. Wird die Geringfügigkeitsgrenze überschritten oder die Minijob-Zentrale-Anmeldung versäumt, drohen Nachzahlungen und Ärger mit der Krankenkasse. Mach es einmal sauber, statt später rückzurechnen. Mit GründerX hast du die korrekten Verträge, Fristen und Grenzen direkt an der Hand.",
+    "seoTitle": "Minijob & Werkstudent einstellen: Regeln 2026/2027",
+    "seoDescription": "Minijob bis 603 € (ab 2027: 633 €), Abgaben bis 31,17 %, Werkstudenten mit 20-Stunden- und 26-Wochen-Regel, Midijob bis 2.000 €. Richtig anmelden und kalkulieren.",
+    "lead": "Dieser Guide führt dich durch die Einstellung von Minijobbern und Werkstudenten, mit Grenzen, Abgaben, Anmeldung und Nachweisen, ideal für die ersten Aushilfen oder den Start mit Studierenden.",
+    "urgency": "Die Minijob-Grenze steigt zum 1. Januar 2027 von 603 € auf 633 €, die Abgaben liegen 2026 bei bis zu 31,17 % plus Unfallversicherung. Bei Werkstudenten kippt der Status, wenn mehr als 20 Stunden in der Vorlesungszeit oder mehr als 26 Wochen im Jahr zusammenkommen; dann wird nachträglich voll verbeitragt. Mit GründerX hast du die Grenzen und Nachweise auf einen Blick.",
     "outcomes": [
-      "Erste Minijobber oder Werkstudenten mit korrekten Verträgen eingestellt",
-      "Anmeldung bei der Minijob-Zentrale sauber durchgeführt",
-      "Werkstudent-Status korrekt geprüft und bestätigt",
-      "Reduzierte Lohnnebenkosten richtig kalkuliert",
-      "Saubere Basis für den Schritt zur sozialversicherungspflichtigen Stelle"
+      "Minijobber oder Werkstudenten mit passendem Vertrag eingestellt",
+      "Anmeldung über die Lohnabrechnung erledigt",
+      "Werkstudentenstatus mit Immatrikulationsbescheinigung belegt",
+      "Abgaben für Minijob, Werkstudent und Midijob richtig kalkuliert",
+      "Eine klare Entscheidung, welche Beschäftigungsform passt"
     ],
     "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Lohn-, Steuer- oder Rechtsberatung; Geringfügigkeitsgrenzen und Anforderungen können sich ändern."
   },

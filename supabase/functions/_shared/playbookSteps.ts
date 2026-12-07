@@ -357,7 +357,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "ESOP/VSOP-Pool definieren",
       "Vesting-Schedule + Cliff",
       "Anteils-Bewertung (Strike Price / Hurdle)",
-      "Steuerliche Optimierung §19a EStG (Zukunftsfinanzierungsgesetz)",
+      "Steuer: § 19a EStG für echte Anteile, VSOP als Arbeitslohn",
       "Dokumentation + Templates",
       "Exit-Handling + Auszahlung"
     ]
@@ -375,23 +375,24 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     ]
   },
   "foerderung-stipendium": {
-    "titel": "Förderungs-Stack: KfW + EXIST + INVEST + Bundesländer",
+    "titel": "Förderung für Gründer: Gründungszuschuss, EXIST, Länderstipendien, KfW, INVEST, HTGF, EIC",
     "schritte": [
-      "Förder-Landschaft DE 2026, Übersicht",
-      "EXIST-Gründerstipendium (Pre-Seed-Killer)",
-      "KfW-StartGeld (Gründer-Kredit bis 200.000 €)",
+      "Förderlandschaft 2026: Übersicht",
+      "EXIST-Gründungsstipendium (aus Hochschule und Forschung)",
+      "KfW-StartGeld (ERP-Gründerkredit bis 200.000 €)",
       "INVEST (BAFA): Erwerbszuschuss 15 % + Exitzuschuss 25 % auf den Veräußerungsgewinn",
-      "Regional: Bundesländer-Stipendien (Berlin / NRW / BY / HH / BW)",
-      "HTGF + EIC Accelerator (Premium-Funding)",
-      "Antrags-Strategie + häufige Fehler"
+      "Länderprogramme: Berlin, NRW, Hamburg, Bayern, Baden-Württemberg",
+      "HTGF und EIC Accelerator (Beteiligung und EU-Förderung)",
+      "Antrags-Strategie + häufige Fehler",
+      "Gründungszuschuss der Arbeitsagentur (aus ALG I)"
     ]
   },
   "vc-pitch-deck": {
     "titel": "VC-Runde vorbereiten: Pitch-Deck + Term-Sheet + Cap-Table + Datenraum",
     "schritte": [
       "Runden-Strategie: Pre-Seed / Seed / Series A?",
-      "Pitch-Deck (12 Standard-Slides)",
-      "Cap-Table sauber führen (Carta / Ledgy)",
+      "Pitch-Deck (10-15 Folien)",
+      "Cap Table sauber führen",
       "Datenraum vorbereiten",
       "Investoren-Liste + Outreach-Plan",
       "Term-Sheet: was zu verhandeln, was zu akzeptieren",
@@ -428,10 +429,10 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Hiring der ersten 10 Mitarbeiter, Recruiting + Verträge + Onboarding",
     "schritte": [
       "Rolle definieren + Job-Spec schreiben",
-      "Recruiting-Channels: wo finden ich Bewerber",
-      "ATS einrichten (Personio / Recruitee / Workable)",
+      "Recruiting-Kanäle: wo du Bewerber findest",
+      "Bewerbermanagement (ATS) einrichten",
       "Interview-Prozess + strukturierte Bewertung",
-      "Arbeitsvertrag sauber aufgesetzt aufsetzen",
+      "Arbeitsvertrag aufsetzen",
       "Probezeit + Kündigungsschutz-Recht",
       "Strukturiertes Onboarding (90 Tage Plan)"
     ]
@@ -489,7 +490,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Pricing-Strategie + Tier-Design",
       "Stripe Grundgerüst: Account + Products + Subscriptions + Webhooks",
-      "Stripe Rechnungserstellung: Tax + Invoicing + Dunning",
+      "Rechnungen: Umsatzsteuer, E-Rechnung und Mahnlauf",
       "MRR-Metrics + SaaS-KPIs",
       "Customer-Success-Process aufsetzen",
       "Enterprise-Sales: MEDDIC + Procurement + Verträge",
@@ -501,10 +502,10 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Patente + Gebrauchsmuster + Designs (gewerbliche Schutzrechte)",
     "schritte": [
       "Welches Schutzrecht für was?",
-      "Patent-Recherche (Stand der Technik)",
+      "Recherche zum Stand der Technik",
       "Patent-Anmeldung: DE / EP / WIPO",
       "Gebrauchsmuster: Schnell-Schutz für Tech",
-      "Design (Geschmacksmuster) anmelden",
+      "Design anmelden (früher Geschmacksmuster)",
       "Patent-Anwalt vs. DIY",
       "Verteidigung + Durchsetzung gegen Plagiate"
     ]
@@ -912,7 +913,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Hiring-Track: Festanstellung (Vollzeit-Mitarbeiter)",
     "schritte": [
       "Recruiting + Stellenausschreibung",
-      "Arbeitsvertrag (KSchG-konform)",
+      "Arbeitsvertrag (Nachweisgesetz, Befristung, Probezeit)",
       "Sozialversicherungs-Anmeldung",
       "Probezeit + KSchG-Schutz",
       "Onboarding-Process (30/60/90)",
@@ -922,16 +923,16 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
   "hiring-freelancer": {
     "titel": "Hiring-Track: Freelancer (Werkvertrag / Dienstvertrag)",
     "schritte": [
-      "Werkvertrag (§631 BGB), sauber aufgesetzt",
+      "Werkvertrag (§ 631 BGB) oder Dienstvertrag aufsetzen",
       "Scheinselbstständigkeit-Falle vermeiden",
-      "Rechnungsstellung + USt-Behandlung",
+      "Rechnung, Umsatzsteuer und Künstlersozialabgabe",
       "Pool-Aufbau: 3-5 pro Skill-Set"
     ]
   },
   "hiring-minijob-werkstudent": {
     "titel": "Hiring-Track: Minijob + Werkstudent (Flexible Beschäftigung)",
     "schritte": [
-      "Minijob: 603€/Mon (Stand 2026)",
+      "Minijob: 603 €/Mon (2026), ab 2027 633 €",
       "Werkstudent-Status (max 20h/Woche)",
       "Midijob-Zone (603,01-2.000 €/Mon)",
       "Wann Minijob/Werkstudent vs Festanstellung?"

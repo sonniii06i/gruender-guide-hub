@@ -6709,38 +6709,44 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "mitarbeiter-beteiligung": {
     "vehikel-wahl": {
       "checklist": [
-        "Aktuelle Team-Größe + erwartete Skalierung 12-24 Monate",
-        "Liquidity-Event geplant? (Exit, IPO, Sekundär-Verkauf)",
-        "Mitarbeiter-Profil: Senior-Hire der echte Anteile will vs. Mid-Level der mit Bonus-Anreiz zufrieden ist",
-        "Komplexitäts-Toleranz: VSOP = einfach, ESOP = mittel, echte Anteile = komplex",
-        "Cap-Table-Auswirkung: ESOP/echte Anteile verwässern bestehende Gesellschafter"
+        "Rechtsform prüfen: GmbH- und UG-Anteile lassen sich nur mit notariellem Vertrag übertragen (§ 15 Abs. 3 GmbHG). Jede Übertragung an Mitarbeitende heißt also Notartermin.",
+        "Wie viele Personen sollen in den nächsten 2 Jahren beteiligt werden? Bei vielen kleinen Beteiligungen wird jede Notarrunde teuer, das spricht für ein virtuelles Programm (VSOP) oder eine Pool-Gesellschaft.",
+        "Was erwarten eure Kandidaten? Senior-Hires fragen eher nach echten Anteilen; viele Mitarbeitende sind mit einem VSOP zufrieden, wenn sie es verstehen.",
+        "Gibt es schon Investoren mit Zustimmungsrechten? Dann vorher klären, welches Modell sie mittragen.",
+        "Steuerfolgen grob kennen: VSOP-Zahlungen sind Arbeitslohn im Jahr der Auszahlung. Echte Anteile sind ein geldwerter Vorteil bei Übertragung, die Steuer kann nach § 19a EStG aufgeschoben werden (Schritt 5).",
+        "Entscheidung als Gesellschafterbeschluss festhalten, bevor ihr Kandidaten Prozente nennt."
       ],
       "externalLinks": [
         {
-          "label": "BMWK Mitarbeiterbeteiligung",
-          "url": "https://www.bmwk.de"
+          "label": "§ 19a EStG (Vermögensbeteiligungen, Steueraufschub)",
+          "url": "https://www.gesetze-im-internet.de/estg/__19a.html"
         },
         {
-          "label": "Zukunftsfinanzierungsgesetz §19a EStG",
-          "url": "https://www.gesetze-im-internet.de/estg/__19a.html"
+          "label": "§ 15 GmbHG (Übertragung von Geschäftsanteilen)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html"
+        },
+        {
+          "label": "Startup-Verband (Positionen und Material zu Mitarbeiterbeteiligung)",
+          "url": "https://startupverband.de"
         }
       ],
       "extendedNotes": [
-        "VSOP (Virtual Stock Options): Mitarbeiter bekommt KEIN Anteil, sondern Bonus-Versprechen bei Exit. Vorteil: einfach, keine Notar-Kosten, kein Cap-Table-Eintrag. Nachteil: Mitarbeiter ist nicht emotional 'Mitgesellschafter'.",
-        "ESOP (Employee Stock Option Plan): Optionen auf echte GmbH-Anteile, Ausübung typisch bei Exit oder Vesting-Erfüllung. Mehr Aufwand (Anwalt + Notar), aber 'echtes Eigentum' = höhere Bindung.",
-        "Echte Anteile (Hurdle Shares / Sweat Equity): direkt GmbH-Anteile übertragen. Sofort Mitgesellschafter mit Stimmrecht. Hohes Commitment-Signal, aber komplexe Strukturen bei mehreren Mitarbeitern.",
-        "Zukunftsfinanzierungsgesetz seit 2024 (§19a EStG): nachgelagerte Besteuerung für ESOP, Steuer erst bei Verkauf statt bei Übertragung. GAME-CHANGER für DE-Startups.",
-        "Sweet-Spot 2026: VSOP für ersten 5-10 Mitarbeiter (einfach), ESOP ab 10+ Mitarbeitern (skalierbar) mit Zukunftsfinanzierungsgesetz-Vorteil."
+        "VSOP (Virtual Stock Option Plan): Die Gesellschaft verspricht eine Zahlung, deren Höhe sich am Wert virtueller Anteile bemisst, meist nur bei einem Exit. Kein Stimmrecht, kein Eintrag in die Gesellschafterliste, kein Notar. Für Mitarbeitende ist die Zahlung Arbeitslohn.",
+        "ESOP im engeren Sinn: Optionen auf echte Geschäftsanteile. Bei einer GmbH braucht die spätere Übertragung oder Kapitalerhöhung einen Notar, danach wird die Gesellschafterliste geändert. Mehr Aufwand, dafür echte Beteiligung mit Gesellschafterrechten.",
+        "Direkte Anteile, oft gebündelt: Damit nicht jede Mitarbeiterin in der Gesellschafterversammlung sitzt, halten viele Startups die Mitarbeiteranteile in einer Pool-Gesellschaft oder über einen Treuhänder.",
+        "§ 19a EStG gilt nur für echte Vermögensbeteiligungen, nicht für VSOP. Er schiebt die Lohnsteuer auf den Vorteil nach hinten, zum Beispiel bis zum Verkauf der Anteile.",
+        "Einschätzung: Für die ersten Mitarbeitenden ist ein VSOP meist schneller und günstiger umgesetzt. Echte Anteile lohnen sich eher, wenn wenige Schlüsselpersonen langfristig an Bord bleiben sollen."
       ]
     },
     "esop-pool": {
       "checklist": [
-        "Pool-Größe festlegen: typisch 10-15 % bei Pre-Seed, 15-23 % bei Seed-A",
-        "Pool-Implementierung VOR ersten Vergaben + VOR VC-Pre-Money-Runde (sonst verwässern Founders zusätzlich)",
-        "Anteilsklasse für ESOP definieren (typisch eigene Klasse mit gleichen wirtschaftlichen Rechten ohne Stimmrecht)",
-        "Vesting-Standard im Pool: 4 Jahre, 1 Jahr Cliff, monatliches Vesting nach Cliff",
-        "Beschluss in Gesellschafterversammlung + Notar-Doku",
-        "Pool-Verwaltung: Tool wie Carta / Ledgy / Capdesk (ab 0-500 €/Mon)"
+        "Poolgröße festlegen (Richtwert in frühen Runden 10-15 %) und immer auf das voll verwässerte Kapital beziehen (fully diluted: ausgegebene Anteile + zugesagte Optionen/virtuelle Anteile + unverteilter Pool)",
+        "Verteilung planen: Wie viel geht an die nächsten 12-24 Monate an Hires, wie viel bleibt Reserve?",
+        "Vor der nächsten Finanzierungsrunde klären, ob der Pool vor der Runde (pre-money) oder danach (post-money) aufgestockt wird. Pre-money verwässert nur die bisherigen Gesellschafter.",
+        "Bei echten Anteilen: Satzung um genehmigtes Kapital ergänzen (§ 55a GmbHG, höchstens die Hälfte des Stammkapitals, für bis zu 5 Jahre) oder eine Pool-Gesellschaft gründen. Satzungsänderungen müssen notariell beurkundet werden (§ 53 Abs. 3 GmbHG).",
+        "Bei VSOP: Pool und Regeln in den Planbedingungen festlegen und per Gesellschafterbeschluss freigeben",
+        "Zuständigkeit regeln: Wer darf Zuteilungen bis zu welcher Größe zusagen?",
+        "Pool im Cap Table als eigene Zeile führen (Tabelle oder Software wie Ledgy oder Carta)"
       ],
       "fields": [
         {
@@ -6752,515 +6758,569 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "name": "vehikel",
           "label": "VSOP / ESOP / Mix"
         }
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 55a GmbHG (genehmigtes Kapital)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__55a.html"
+        },
+        {
+          "label": "§ 53 GmbHG (Satzungsänderung)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__53.html"
+        }
+      ],
+      "extendedNotes": [
+        "Häufiger Fehler: Gründer sagen einzelnen Personen mündlich Prozente zu, bevor es einen Pool gibt. Spätestens in der Due Diligence einer Finanzierungsrunde kommen diese Zusagen auf den Tisch und müssen nachträglich sauber gemacht werden.",
+        "Nennt in Zusagen lieber eine Anzahl virtueller Anteile plus den aktuellen Gesamtbestand statt eines Prozentwerts. Prozente ändern sich mit jeder Runde, die Anzahl nicht."
       ]
     },
     "vesting": {
       "checklist": [
-        "Standard-Schedule: 4 Jahre Vesting + 1 Jahr Cliff (US/EU-Standard)",
-        "Cliff: Mitarbeiter verlässt Firma vor Cliff = 0 Anteile",
-        "Nach Cliff (1 Jahr): 25 % sofort vested, dann 1/48 monatlich für 3 weitere Jahre",
-        "Acceleration-Klausel: Bei Exit (Single-Trigger) ODER Exit + Kündigung (Double-Trigger) sofort 100 % vested",
-        "Bad-Leaver-Klausel: Bei Kündigung wegen wichtigem Grund (Diebstahl, Vertragsbruch) → vested Anteile gehen zurück an Pool",
-        "Good-Leaver-Klausel: Bei freiwilligem Ausstieg → vested Anteile bleiben (typisch)",
-        "Vesting-Tracking automatisiert via Carta/Ledgy/Capdesk"
-      ]
-    },
-    "bewertung": {
-      "checklist": [
-        "Pre-Money-Bewertung der GmbH (z.B. 5 Mio €)",
-        "Strike Price = Anteils-Preis zum Bewertungs-Datum (z.B. 1 Mio Stamm-Anteile = 5 €/Anteil)",
-        "Hurdle bei VSOP = Wert pro Anteil zum Zeitpunkt der Vergabe",
-        "Bei Ausübung (ESOP): Mitarbeiter zahlt Strike Price + bekommt aktuellen Wert. Differenz = sein Gewinn.",
-        "Bei VSOP-Auszahlung: Aktueller Anteils-Wert minus Hurdle = Bonus an Mitarbeiter",
-        "Bewertungs-Update bei jeder Vergabe-Welle (Mitarbeiter aus späteren Wellen kriegen höheren Strike Price)",
-        "Pro-Tipp: 409A-/Anteils-Wert-Gutachten alle 12 Monate durch unabhängigen Bewerter"
-      ],
-      "description": "Bei ESOP: Strike Price = Preis pro Anteil bei Ausübung. Bei VSOP: Hurdle = Mindest-Exit-Erlös bevor Bonus gezahlt wird."
-    },
-    "steuer-zukunft": {
-      "checklist": [
-        "Voraussetzung Zukunftsfinanzierungsgesetz: Startup (< 20 Jahre alt + erweiterte KMU-Schwellen: < 1.000 MA, < 100 Mio € Umsatz / 86 Mio € Bilanzsumme)",
-        "Mitarbeiter mit ≤ 25 % Beteiligung erlaubt",
-        "Steuer-Stundung: ESt entsteht bei Vergabe → wird gestundet bis Verkauf der Anteile (max. 15 Jahre)",
-        "Bei Verkauf: ESt-Pflicht auf damaligen Vorteil (Mitarbeiter-Anteils-Wert minus Eigen-Beitrag)",
-        "Bei Wegzug aus DE oder Arbeitsverhältnis-Ende: §19a-Vorteil endet (Steuer wird sofort fällig)",
-        "Antrag im Steuerformular durch Mitarbeiter (nicht durch Unternehmen)",
-        "Bei VSOP: §19a NICHT anwendbar (kein Anteils-Übertrag), Steuer entsteht erst bei Auszahlung"
+        "Marktüblich: 4 Jahre Vesting, davon 1 Jahr Cliff",
+        "Vesting-Start festlegen: Arbeitsbeginn oder Zuteilungsdatum",
+        "Vor dem Cliff ausgeschieden: 0 % verdient",
+        "Nach dem Cliff: 25 % auf einmal, danach 1/48 pro Monat (oder quartalsweise)",
+        "Good Leaver (z. B. betriebsbedingte Kündigung, Krankheit, Tod): verdiente Anteile bleiben",
+        "Bad Leaver (z. B. fristlose Kündigung aus wichtigem Grund, Wettbewerbsverstoß): verdiente Anteile verfallen ganz oder teilweise",
+        "Eigenkündigung ausdrücklich regeln, statt sie stillschweigend als Bad Leaver zu behandeln",
+        "Acceleration festlegen: Single Trigger (Exit allein) oder Double Trigger (Exit und danach Kündigung)",
+        "Was beim Exit mit noch nicht verdienten Anteilen passiert, schriftlich regeln"
       ],
       "externalLinks": [
         {
-          "label": "§19a EStG",
-          "url": "https://www.gesetze-im-internet.de/estg/__19a.html"
+          "label": "§ 307 BGB (Inhaltskontrolle vorformulierter Klauseln)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__307.html"
+        },
+        {
+          "label": "§ 34 GmbHG (Einziehung von Geschäftsanteilen)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__34.html"
         }
       ],
       "extendedNotes": [
-        "Vor 2024: ESOP-Übertragung war 'dry income' → Mitarbeiter musste sofort 42-45 % ESt zahlen ohne Cash zu haben → Programm meist unattraktiv.",
-        "Seit Zukunftsfinanzierungsgesetz: ESOP wird als attraktives Instrument richtig nutzbar. DE-Startups konkurrenzfähiger zu US/UK."
-      ],
-      "description": "Seit 2024 nachgelagerte Besteuerung möglich: Steuer entsteht erst bei Verkauf statt bei Übertragung. Verhindert 'dry income'-Problem (Steuer ohne Cash)."
+        "VSOP-Bedingungen sind vorformulierte Vertragsbedingungen. Arbeitsgerichte prüfen sie wie AGB: Klauseln, die Mitarbeitende unangemessen benachteiligen, sind unwirksam (§ 307 BGB). Besonders riskant sind Regeln, die bei jeder Eigenkündigung auch schon verdiente Anteile ersatzlos streichen. Lasst die Leaver-Klauseln anwaltlich prüfen.",
+        "Bei echten GmbH-Anteilen wird Vesting meist über Rückübertragungs- oder Einziehungsrechte umgesetzt. Die Pflicht, einen Geschäftsanteil abzutreten, braucht die notarielle Form (§ 15 Abs. 4 GmbHG). Eine Einziehung gegen den Willen des Gesellschafters geht nur, wenn sie schon in der Satzung stand, als er den Anteil bekam (§ 34 Abs. 2 GmbHG)."
+      ]
     },
-    "doku": {
+    "bewertung": {
+      "description": "Beim VSOP legt ihr je virtuellem Anteil einen Basispreis (Strike oder Hurdle) fest; ausgezahlt wird nur der Wert darüber. Bei echten Anteilen bestimmt der gemeine Wert der Anteile, wie hoch der steuerpflichtige Vorteil ist.",
       "checklist": [
-        "Master-Beteiligungs-Vertrag durch Anwalt entwerfen",
-        "Vesting-Schedule pro Mitarbeiter (Anlage zum Vertrag)",
-        "Cap-Table aktuell halten (mit jeder Vergabe + Ausübung)",
-        "Mitarbeiter-Brief: Erklärung des Programms + Vesting + Steuer-Behandlung",
-        "Cap-Table-Tool: Carta (Premium, Standard für VC-funded), Ledgy (DACH-Mid-Tier), Capdesk (UK)",
-        "Jährliches Update an Mitarbeiter (vested-Anteile, Anteils-Wert, was bei Exit zu erwarten)",
-        "GoBD-konforme Aufbewahrung 10 Jahre + Backup"
+        "Bezugswert wählen: Bewertung der letzten Finanzierungsrunde oder ein nachvollziehbar hergeleiteter Wert",
+        "VSOP: Basispreis je virtuellem Anteil festlegen; Auszahlung = Erlös je Anteil beim Exit minus Basispreis",
+        "Echte Anteile oder Optionen: Ausübungspreis festlegen; die Differenz zum gemeinen Wert bei Übertragung ist steuerpflichtiger Arbeitslohn",
+        "Liquidationspräferenzen der Investoren einrechnen: Beim Exit wird zuerst die Präferenz bedient, VSOP-Zahlungen hängen meist am Erlös der Stammanteile",
+        "Für jede Person ein Rechenbeispiel mit drei Exit-Szenarien (niedrig, mittel, hoch) vorbereiten",
+        "Jede neue Zuteilungswelle neu bewerten; spätere Hires haben in der Regel höhere Basispreise",
+        "Bewertungsgrundlage schriftlich ablegen, für Finanzamt und Due Diligence"
       ],
       "externalLinks": [
         {
-          "label": "Bundesverband Deutsche Startups Templates",
-          "url": "https://deutschestartups.org"
+          "label": "§ 3 Nr. 39 EStG (Freibetrag 2.000 €, Wertansatz gemeiner Wert)",
+          "url": "https://www.gesetze-im-internet.de/estg/__3.html"
+        }
+      ],
+      "extendedNotes": [
+        "Den Begriff 409A-Bewertung liest man oft in US-Vorlagen; er gilt in Deutschland nicht. Für die Lohnsteuer auf echte Anteile ist der gemeine Wert anzusetzen (§ 3 Nr. 39 EStG). Als Anhaltspunkt dient häufig eine zeitnahe Finanzierungsrunde. Klärt die Methode vorab mit eurer Steuerberatung.",
+        "Ein externes Gutachten kostet je nach Umfang mehrere Tausend Euro (Richtwert 2.000-8.000 €). Vor der ersten Runde reicht oft eine dokumentierte eigene Herleitung."
+      ]
+    },
+    "steuer-zukunft": {
+      "description": "§ 19a EStG gilt nur für echte Vermögensbeteiligungen: Die Lohnsteuer auf den Vorteil wird erst später fällig, etwa beim Verkauf, nach 15 Jahren oder beim Ende des Arbeitsverhältnisses. VSOP-Zahlungen sind normaler Arbeitslohn im Jahr der Auszahlung.",
+      "checklist": [
+        "Unternehmen prüfen (§ 19a Abs. 3 EStG): Gründung höchstens 20 Jahre her, weniger als 1.000 Beschäftigte und höchstens 100 Mio. € Jahresumsatz oder 86 Mio. € Bilanzsumme (vierfache bzw. doppelte KMU-Schwellen); reicht auch, wenn die Werte in einem der sechs Vorjahre eingehalten wurden",
+        "Beteiligung muss zusätzlich zum ohnehin geschuldeten Arbeitslohn gewährt werden, also keine Gehaltsumwandlung",
+        "Freibetrag mitnehmen: bis 2.000 € Vorteil im Jahr steuerfrei, wenn das Angebot allen offensteht, die seit mindestens einem Jahr beschäftigt sind (§ 3 Nr. 39 EStG)",
+        "Aufschub läuft über die Lohnabrechnung und nur mit Zustimmung des Mitarbeiters; in der Einkommensteuererklärung nachholen geht nicht (§ 19a Abs. 2 EStG)",
+        "Steuer wird fällig bei Verkauf oder Übertragung der Anteile, 15 Jahre nach der Übertragung oder beim Ende des Dienstverhältnisses (§ 19a Abs. 4 EStG)",
+        "Option für die Firma: Erklärt ihr unwiderruflich, für die Lohnsteuer zu haften, entfallen die Auslöser 15 Jahre und Jobwechsel; dann zählt nur noch der Verkauf (§ 19a Abs. 4a EStG)",
+        "Liegen mindestens 3 Jahre zwischen Übertragung und Besteuerung, gilt die Fünftelregelung (§ 19a Abs. 4 EStG i. V. m. § 34 Abs. 1 EStG)",
+        "Sind die Anteile bei der späteren Besteuerung weniger wert, wird höchstens der niedrigere Wert (abzüglich Zuzahlungen) besteuert",
+        "Anrufungsauskunft beim Betriebsstättenfinanzamt einholen: Es bestätigt den nicht besteuerten Vorteil (§ 19a Abs. 5 EStG)",
+        "Im Lohnkonto aufzeichnen; Aufbewahrung endet frühestens 6 Jahre nach der späteren Besteuerung (§ 19a Abs. 6 EStG)",
+        "VSOP: kein § 19a. Die Auszahlung ist Arbeitslohn mit Lohnsteuer und Sozialabgaben bis zur Beitragsbemessungsgrenze"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 19a EStG",
+          "url": "https://www.gesetze-im-internet.de/estg/__19a.html"
         },
         {
-          "label": "Carta DE",
+          "label": "§ 3 EStG (Nr. 39: Freibetrag 2.000 €)",
+          "url": "https://www.gesetze-im-internet.de/estg/__3.html"
+        },
+        {
+          "label": "§ 34 EStG (Fünftelregelung)",
+          "url": "https://www.gesetze-im-internet.de/estg/__34.html"
+        }
+      ],
+      "extendedNotes": [
+        "Vor der Reform 2024 war das Problem Dry Income: Mitarbeitende mussten den Vorteil sofort versteuern, obwohl sie die Anteile nicht verkaufen konnten. § 19a löst das für echte Anteile, aber nur, wenn die Lohnabrechnung ihn im Monat der Übertragung anwendet.",
+        "Häufiger Irrtum: Mitarbeitende glauben, sie könnten § 19a selbst in der Steuererklärung beantragen. Das Gesetz schließt das aus. Sprecht vor der ersten Übertragung mit eurem Lohnbüro.",
+        "Die Haftungserklärung nach Abs. 4a schützt Mitarbeitende beim Jobwechsel vor einer Steuerzahlung ohne Verkaufserlös, verlagert aber das Lohnsteuerrisiko auf die Firma. Rechnet das mit der Steuerberatung durch."
+      ]
+    },
+    "doku": {
+      "description": "Pflichtunterlagen: Planbedingungen (VSOP-Plan oder Beteiligungsplan), Pool-Beschluss, Zuteilungsschreiben je Person und ein verständliches Erklärblatt. Ein einmal sauber aufgesetzter Master spart bei jeder weiteren Zuteilung Anwaltskosten.",
+      "checklist": [
+        "Planbedingungen einmal als Master anwaltlich aufsetzen lassen",
+        "Gesellschafterbeschluss zu Pool und Plan",
+        "Zuteilungsschreiben je Person: Anzahl, Basispreis, Vesting-Start, Cliff, Leaver-Regeln",
+        "Bei echten Anteilen: notarielle Urkunden und neue Gesellschafterliste beim Handelsregister",
+        "Erklärblatt in einfacher Sprache mit Rechenbeispiel und Steuerhinweis",
+        "Cap Table nach jeder Zuteilung, jedem Ausscheiden und jeder Runde aktualisieren",
+        "Jährliches Update an alle Beteiligten: verdiente Anteile, letzter Bewertungsstand",
+        "Bei § 19a: Angaben im Lohnkonto aufzeichnen (siehe Schritt 5)"
+      ],
+      "externalLinks": [
+        {
+          "label": "Startup-Verband",
+          "url": "https://startupverband.de"
+        },
+        {
+          "label": "Carta (Cap-Table-Software)",
           "url": "https://carta.com"
         },
         {
-          "label": "Ledgy (DACH-fokussiert)",
+          "label": "Ledgy (Cap-Table- und Beteiligungssoftware)",
           "url": "https://ledgy.com"
-        },
-        {
-          "label": "Capdesk (UK-Markt)",
-          "url": "https://www.capdesk.com"
         }
       ],
-      "description": "Pflicht-Dokumente: Beteiligungs-Vertrag, Vesting-Plan, Pool-Beschluss, Mitarbeiter-Brief mit Vergabe-Details. Standardisierung spart Anwalts-Kosten."
+      "extendedNotes": [
+        "Bis zur ersten Finanzierungsrunde reicht für den Cap Table meist eine saubere Tabelle. Software wie Ledgy oder Carta lohnt sich, wenn viele Beteiligte, mehrere Runden und Vesting-Pläne zusammenkommen. Preise stehen beim Anbieter.",
+        "Mustervorlagen aus dem Netz stammen oft aus den USA (Stock Options, 409A). Für eine deutsche GmbH passen sie nicht ohne Anpassung."
+      ]
     },
     "exit-handling": {
+      "description": "Bei einem Exit (Verkauf, Börsengang, Übernahme) greifen die Acceleration-Regeln, Ansprüche werden berechnet und ausgezahlt. VSOP-Zahlungen laufen über die Lohnabrechnung, echte Anteile werden mit verkauft.",
       "checklist": [
-        "Acceleration-Trigger prüfen (Single oder Double bei deinem Programm)",
-        "Vested-Anteile pro Mitarbeiter berechnen",
-        "Bei VSOP: Bonus-Auszahlung als Lohn-Bestandteil → ESt + SV-Pflicht",
-        "Bei ESOP: Anteils-Verkauf → ESt nach §19a (gestundet seit 2024) + ggf. Halbeinkünfte-Verfahren",
-        "Notar-Termin für Anteils-Übertragungen bei ESOP/echten Anteilen",
-        "Cap-Table-Update + Carta/Ledgy-Datenpflege",
-        "Tax-Notice an alle Mitarbeiter (Steuer-Beratungs-Empfehlung)"
+        "Planbedingungen ziehen: Welcher Trigger gilt (Single oder Double)? Was passiert mit nicht verdienten Anteilen?",
+        "Je Person verdiente Anteile und Auszahlungsbetrag berechnen, Liquidationspräferenzen berücksichtigen",
+        "VSOP: Auszahlung über die Lohnabrechnung als sonstiger Bezug mit Lohnsteuer und Sozialabgaben; die Fünftelregelung kann greifen, wenn die Zahlung eine Vergütung für eine mehrjährige Tätigkeit ist (§ 34 Abs. 2 Nr. 4 EStG)",
+        "Echte Anteile: Verkauf mit notariellem Vertrag (§ 15 GmbHG). Mit § 19a wird der aufgeschobene Vorteil jetzt als Arbeitslohn besteuert; der Wertzuwachs danach ist Veräußerungsgewinn (je nach Beteiligungshöhe § 17 oder § 20 EStG)",
+        "Mit dem Käufer klären, ob das Programm beim Closing abgelöst wird und ob Teile als Earn-out fließen",
+        "Cap Table und Gesellschafterliste nach dem Closing aktualisieren",
+        "Mitarbeitenden rechtzeitig empfehlen, eine eigene Steuerberatung einzuholen"
       ],
-      "warning": "Exit-Auszahlungen ohne korrekte §19a-Beachtung: Mitarbeiter zahlt ggf. doppelte Steuer. StB pro Mitarbeiter empfehlen vor Exit.",
-      "description": "Bei Exit (Verkauf, IPO, Übernahme): Acceleration-Klauseln greifen, Anteile werden ausgezahlt, Mitarbeiter werden zu Liquidität-Empfängern."
+      "warning": "VSOP-Zahlungen beim Exit sind Arbeitslohn: Arbeitgeber (oder Käufer) müssen Lohnsteuer und Sozialabgaben einbehalten und abführen. Plant das im Kaufvertrag ein, sonst fehlt am Closing-Tag Liquidität für die Abgaben.",
+      "externalLinks": [
+        {
+          "label": "§ 34 EStG (außerordentliche Einkünfte)",
+          "url": "https://www.gesetze-im-internet.de/estg/__34.html"
+        }
+      ]
     }
   },
   "co-founder-agreement": {
     "equity-split": {
       "checklist": [
-        "Beitrags-Faktoren bewerten: Idee (5-10 %), Time-Commitment (40-50 %), Kapital (10-23 %), Skills/Network (15-25 %), Risk-Taking (10-15 %)",
-        "Wer ist CEO? (Tendenz: +5-10 % wegen höherem Risiko)",
-        "Full-Time vs. Part-Time-Founder (Part-Time: 50-70 % vom Full-Time-Anteil)",
-        "Kapital-Investments separat behandeln (Convertible Loan oder Anteils-Kauf zum gleichen Bewertungs-Stand)",
-        "Reservoir für späte Founders/Key-Hires (5-10 % Pool)",
-        "Beispiel 2-Founder-Team: 60/40 wenn 1 CEO + Idee, 50/50 wenn alles gleich, 70/30 wenn 1 Vollzeit + 1 Teilzeit",
-        "Beispiel 3-Founder-Team: 40/30/30 oder 50/30/20 je nach Beitrag"
+        "Beiträge getrennt auflisten: Vollzeit oder Teilzeit, eingebrachtes Geld, Sacheinlagen (Code, Marke, Kundenkontakte), Branchenwissen, Rolle",
+        "Leitfrage: Wer trägt in den nächsten 4 Jahren welchen Teil der Arbeit und des Risikos? Die Idee allein ist selten viel wert.",
+        "Geld getrennt behandeln: als Darlehen, Wandeldarlehen oder Anteilskauf zum gleichen Wert wie bei allen anderen",
+        "Teilzeit-Gründer: niedrigerer Anteil oder Vesting erst ab dem Vollzeit-Start",
+        "Mehrheiten prüfen: Satzungsänderungen brauchen drei Viertel der abgegebenen Stimmen (§ 53 Abs. 2 GmbHG). Wer mehr als 25 % hält, kann sie blockieren.",
+        "Pool für Mitarbeitende und spätere Mitgründer vorab einplanen (Richtwert 10-15 %)",
+        "Ergebnis mit Begründung schriftlich festhalten; bei Uneinigkeit eine neutrale Moderation holen"
       ],
       "externalLinks": [
         {
-          "label": "Slicing Pie Framework",
+          "label": "Slicing Pie (dynamisches Modell zur Anteilsverteilung)",
           "url": "https://slicingpie.com"
         },
         {
-          "label": "Y Combinator Founder-Equity-Calculator",
-          "url": "https://www.ycombinator.com"
+          "label": "Y Combinator Library (Artikel zu Gründeranteilen)",
+          "url": "https://www.ycombinator.com/library"
         },
         {
-          "label": "FoundersBeta Equity-Split-Tool",
-          "url": "https://www.foundersbeta.com"
+          "label": "§ 53 GmbHG (Mehrheit für Satzungsänderungen)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__53.html"
         }
       ],
-      "warning": "Häufiger Fehler: '50/50 fühlt sich fair an' → bei späterer ungleicher Belastung wird es zur Konflikt-Bombe. Lieber 60/40 mit objektiver Begründung."
+      "warning": "50/50 ohne Regel für Pattsituationen ist das größte Risiko: Bei Stimmengleichheit kommt kein Beschluss zustande. Wenn ihr 50/50 wollt, braucht ihr einen Deadlock-Mechanismus (Schritt 5)."
     },
     "vesting-cliff": {
       "checklist": [
-        "Standard: 4 Jahre Vesting, 1 Jahr Cliff",
-        "Vor Cliff: Austritt = 0 vested Anteile (alle gehen zurück)",
-        "Cliff überschritten: 25 % sofort, dann 1/48 monatlich",
-        "Acceleration: Single-Trigger (bei Exit) ODER Double-Trigger (Exit + Kündigung)",
-        "Bad-Leaver: Bei Vertragsbruch / Diebstahl / Konkurrenz-Verbot-Verletzung → vested Anteile gehen zurück",
-        "Good-Leaver: Bei freiwilligem Ausstieg → vested Anteile bleiben",
-        "Death/Disability: 100 % Acceleration typisch",
-        "VC-Erwartung: Founder-Vesting ist Pre-Seed-Pflicht ab 2022. Ohne Vesting: keine Investorenrunde möglich."
+        "Marktüblich: 4 Jahre Vesting, 1 Jahr Cliff",
+        "Startpunkt festlegen (Gründung oder Vollzeitstart) und schon geleistete Zeit anrechnen",
+        "Umsetzung in der GmbH: Kaufoption (Call Option) der Gesellschaft oder der Mitgründer oder ein Einziehungsrecht in der Satzung (§ 34 GmbHG)",
+        "Die Pflicht, Anteile bei Ausscheiden abzutreten, braucht die notarielle Form (§ 15 Abs. 4 GmbHG); eine Vereinbarung nur unter Anwälten reicht nicht",
+        "Preis bei Rückübertragung festlegen: Good Leaver meist Verkehrswert (für verdiente Anteile), Bad Leaver oft Nennwert. Zu niedrige Abfindungen können unwirksam sein, deshalb anwaltlich prüfen.",
+        "Good Leaver definieren (z. B. Krankheit, Abberufung ohne wichtigen Grund) und Bad Leaver (z. B. Kündigung aus wichtigem Grund, Wettbewerbsverstoß)",
+        "Tod und Berufsunfähigkeit regeln",
+        "Acceleration bei Exit: Single Trigger oder Double Trigger",
+        "Investoren fragen in Finanzierungsrunden regelmäßig nach Founder-Vesting; wer es schon hat, verhandelt aus besserer Position"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 15 GmbHG (Abtretung, notarielle Form)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html"
+        },
+        {
+          "label": "§ 34 GmbHG (Einziehung)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__34.html"
+        }
       ],
       "extendedNotes": [
-        "Bei DE-GmbH: Vesting wird über 'Anteile-Treuhand' oder 'Verfallklausel' im Gesellschaftsvertrag implementiert. Notar-Pflicht.",
-        "Bei UG: gleiche Logik. Kapital-Erhöhung-Sperre wegen 25k Stamm-Schwelle ab UG → GmbH-Wechsel beachten."
+        "Eine Einziehung gegen den Willen des Gesellschafters ist nur möglich, wenn die Voraussetzungen schon in der Satzung standen, als er den Anteil erworben hat (§ 34 Abs. 2 GmbHG). Später nachschieben geht nur mit seiner Zustimmung. Deshalb gehört die Leaver-Regel in die Gründungssatzung oder in die erste Gesellschaftervereinbarung.",
+        "Gerichte schauen bei Klauseln genau hin, mit denen ein Gesellschafter aus der GmbH gedrängt werden kann. Knüpft die Rückübertragung an das Ende der Mitarbeit oder der Geschäftsführung und lasst die Formulierung von einer Anwältin mit Gesellschaftsrecht prüfen.",
+        "UG und GmbH funktionieren hier gleich, auch bei der UG ist für Abtretungspflichten ein Notar nötig."
       ]
     },
     "rollen-entscheidungen": {
       "checklist": [
-        "CEO: extern (Investoren, Kunden), Strategie, Finanzen",
-        "CTO: Tech, Product, Hiring-Engineering",
-        "COO: Operations, Logistik, Customer-Service",
-        "CMO/CPO: Marketing, Brand, ggf. Sales",
-        "Entscheidungs-Matrix: Solo-Entscheidung (Standard-Operativ), Co-Founder-Konsens (>50k Investitionen, neue Hires), Gesellschafter-Beschluss (Anteils-Verkauf, Liquidation)",
-        "Eskalations-Pfad bei Uneinigkeit (z.B. Mediation → Schiedsverfahren)",
-        "Quartals-Reviews: jeder Founder bewertet andere offen + Plan für nächstes Quartal",
-        "Salary-Politik: alle gleich? Nach Marktwert? Bonus-System?",
-        "Vertretungsregelung im Krankheitsfall / Urlaub"
+        "Wer wird Geschäftsführer, mit Einzel- oder Gesamtvertretung? Das steht im Handelsregister.",
+        "Rollen beschreiben: wer verantwortet Produkt/Technik, Vertrieb, Finanzen, Operations",
+        "Entscheidungsmatrix: allein (Tagesgeschäft), gemeinsam unter Gründern (z. B. Einstellungen, Ausgaben über einem Betrag), Gesellschafterbeschluss (Anteile, Satzung, Auflösung)",
+        "Zustimmungskatalog in Satzung oder Gesellschaftervereinbarung: Geschäfte, die die Geschäftsführung nur mit Gesellschafterbeschluss machen darf",
+        "Geschäftsführer-Anstellungsvertrag mit Gehalt, Urlaub, Vertretung bei Krankheit",
+        "Sozialversicherung klären: Bei geschäftsführenden Gesellschaftern einer GmbH stellt die Krankenkasse automatisch einen Antrag auf Statusfeststellung bei der DRV (§ 7a Abs. 1 Satz 2 SGB IV); das Ergebnis hängt vor allem an Anteil und Sperrminorität",
+        "Gehaltspolitik: gleiches Gehalt für alle Gründer oder nach Rolle?",
+        "Quartalsgespräch unter Gründern: was läuft, was ändern wir"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 7a SGB IV (Statusfeststellung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_4/__7a.html"
+        }
       ]
     },
     "exit-szenarien": {
+      "description": "Wichtige Klauseln: Drag-Along (eine festgelegte Mehrheit kann die übrigen zum Mitverkauf verpflichten), Tag-Along (Minderheit darf zu gleichen Bedingungen mitverkaufen), Vorkaufsrecht der Mitgründer und Vinkulierung (Anteilsverkauf nur mit Zustimmung).",
       "checklist": [
-        "Drag-Along: bei Mehrheits-Beschluss (>75 %) für Verkauf können Minderheits-Founder zum Mitverkauf gezwungen werden, Voraussetzung für Exit-Fähigkeit",
-        "Tag-Along: wenn Mehrheits-Founder verkauft, dürfen Minderheit zu gleichen Konditionen mitverkaufen",
-        "Right of First Refusal (RoFR): bei Anteils-Verkauf eines Founders haben anderen Vorkaufsrecht zu gleichen Konditionen",
-        "Lock-Up-Period: Founder dürfen Anteile in den ersten 3-5 Jahren nicht verkaufen ohne Konsens",
-        "IPO/Trade-Sale-Klausel: bei Liquidity-Event automatische Anteils-Verteilung nach Cap-Table",
-        "Liquidations-Präferenz: Investoren bekommen ihren Investment vor Founders zurück (1x, 2x oder mehr, Verhandlungsfrage)"
-      ],
-      "description": "Pflicht-Klauseln: Drag-Along (Mehrheit kann Minderheit zum Verkauf zwingen), Tag-Along (Minderheit darf bei Mehrheits-Verkauf mitverkaufen), Right-of-First-Refusal (Co-Founder hat Vorkaufsrecht)."
-    },
-    "konflikt-resolution": {
-      "checklist": [
-        "Stufe 1: Direkt-Gespräch (Pflicht 14 Tage Frist)",
-        "Stufe 2: Externer Mediator (typisch 200-400 €/Std, 1-3 Sitzungen)",
-        "Stufe 3: Schiedsgericht (DIS-Schiedsklausel im Vertrag), vertraulich, schneller als Gericht",
-        "Stufe 4: Ordentliches Gericht (letztes Mittel, vermeiden!)",
-        "Buy-Out-Mechanismus: ein Founder kann den anderen zum Buy-Out zwingen, wenn unauflösbar (Russian-Roulette / Texas-Shoot-Out)",
-        "Russian-Roulette: A bietet Preis pro Anteil, B kann zu diesem Preis kaufen ODER verkaufen",
-        "Texas Shoot-Out: beide bieten verdeckt einen Preis, höchster Bieter kauft",
-        "Founder-Insurance: einige Versicherungen decken Buy-Out-Cost (selten)"
+        "Drag-Along: Schwelle (z. B. 50-75 % der Stimmen) und Mindestpreis festlegen; ohne Mindestpreis kann die Mehrheit zu einem Billigverkauf zwingen",
+        "Tag-Along: Verkauft ein Gründer seine Mehrheit, dürfen die anderen zu gleichen Bedingungen mitverkaufen",
+        "Vorkaufsrecht (Right of First Refusal): Mitgründer dürfen Anteile zuerst zu den angebotenen Bedingungen kaufen",
+        "Vinkulierung in der Satzung: Abtretung nur mit Zustimmung der Gesellschaft (§ 15 Abs. 5 GmbHG)",
+        "Lock-up: kein Verkauf ohne Zustimmung in den ersten Jahren",
+        "Liquidationspräferenzen kommen mit Investoren dazu: Sie bekommen ihr Geld vor den Gründern zurück (1x non-participating ist verbreitet, alles darüber ist Verhandlung)",
+        "Alle Pflichten zur Anteilsübertragung (Drag-Along, Vorkauf mit Abtretungspflicht) notariell beurkunden lassen (§ 15 Abs. 4 GmbHG)"
       ],
       "externalLinks": [
         {
-          "label": "DIS (Deutsches Schiedsgerichts-Institut)",
+          "label": "§ 15 GmbHG",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__15.html"
+        }
+      ]
+    },
+    "konflikt-resolution": {
+      "description": "Ein Eskalationspfad für Streit: Gespräch, externe Mediation, Schiedsgericht. Dazu ein Ausweg für Pattsituationen, damit die Firma handlungsfähig bleibt.",
+      "checklist": [
+        "Stufe 1: Gespräch unter Gründern mit fester Frist (z. B. 14 Tage)",
+        "Stufe 2: Mediation mit externer Mediatorin; Kosten nach Stundensatz, meist teilen sich die Gründer",
+        "Stufe 3: Schiedsgericht statt staatlichem Gericht, z. B. nach der Schiedsgerichtsordnung der DIS; nicht öffentlich, aber nach Streitwert teuer",
+        "Deadlock-Regel für 50/50-Teams: Wer entscheidet bei Patt (Beirat, Stichentscheid, Losverfahren für bestimmte Fragen)?",
+        "Ausstiegsmechanismus für unlösbare Konflikte: Russian Roulette (A nennt einen Preis je Anteil, B muss zu diesem Preis kaufen oder verkaufen) oder Texas Shoot-out (beide bieten verdeckt, das höhere Gebot kauft)",
+        "Bei Shoot-out-Klauseln Finanzierungsfähigkeit beachten: Wer weniger Geld hat, ist im Nachteil"
+      ],
+      "externalLinks": [
+        {
+          "label": "DIS (Deutsche Institution für Schiedsgerichtsbarkeit)",
           "url": "https://www.disarb.org"
         },
         {
-          "label": "Mediations-Verbände",
+          "label": "BAFM (Mediatorinnen und Mediatoren finden)",
           "url": "https://www.bafm-mediation.de"
         }
       ],
-      "warning": "Häufige Fehler-Quelle: kein Konflikt-Mechanismus. Bei Streit landet die Firma im 'Shareholder-Deadlock' = paralysiert für 6-24 Monate.",
-      "description": "Eskalations-Pfad bei Uneinigkeit: Direkt-Gespräch → externer Mediator → Schiedsgericht. Verhindert Gerichtsstreit (öffentlich, teuer, Image-Schaden)."
+      "warning": "Ohne Regel für Pattsituationen kann eine 50/50-GmbH handlungsunfähig werden: Kein Beschluss kommt zustande, solange sich niemand bewegt. Ein Streit vor dem staatlichen Gericht ist öffentlich und dauert."
     },
     "ip-und-confidentiality": {
+      "description": "Code, Designs, Marken und Erfindungen müssen ausdrücklich auf die GmbH übergehen. Das passiert nicht automatisch: Gründer sind keine Arbeitnehmer, und das Urheberrecht selbst ist nicht übertragbar, nur Nutzungsrechte.",
       "checklist": [
-        "Alle IP der Founders (vor + während Firmen-Tätigkeit) wird automatisch der GmbH zugeordnet",
-        "Patente, Marken, Software-Code, Designs, alle assigned",
-        "Externe Auftrags-Arbeiten: Founder kann keine konkurrierende Tätigkeit für Dritte ohne Zustimmung",
-        "Confidentiality: Pflicht-Verschwiegenheit über Geschäfts-Geheimnisse, bleibt 5 Jahre nach Austritt",
-        "Non-Compete: 12-24 Monate nach Austritt kein Aufbau eines direkten Wettbewerbers (in DE: muss bezahlt werden, ~50 % letzter Vergütung pro Jahr)",
-        "Non-Solicitation: 12-24 Monate kein Abwerben von Kunden + Mitarbeitern"
-      ],
-      "description": "Founder-IP (Code, Designs, Patente) MUSS auf die GmbH übertragen werden, sonst kann ein Founder bei Streit IP zurückziehen + Firma killen."
-    },
-    "anwalt-doku": {
-      "checklist": [
-        "Anwalt mit Startup-Erfahrung (nicht General-Anwalt), 2.000-5.000 € pro Custom-Vertrag",
-        "Mediations-Klausel + DIS-Schiedsklausel einbauen",
-        "Vesting-Mechanismus über Treuhand oder Verfallklausel (Notar-Pflicht!)",
-        "Cap-Table-Tool wie Carta / Ledgy von Tag 1 nutzen (vermeidet spätere Recht-Streitigkeiten)",
-        "Jährlicher Review-Termin (Founder + Anwalt), Anpassung an Wachstum",
-        "Bei VC-Runde: SHA (Shareholders Agreement) ersetzt Founder-Agreement teilweise"
+        "IP-Übertragung schriftlich: alle Rechte an Code, Designs, Texten, Domains, Marken und Erfindungen, die für die Firma entstanden sind oder entstehen",
+        "Bei Software und Texten: ausschließliche, zeitlich und räumlich unbeschränkte Nutzungsrechte einräumen lassen (das Urheberrecht selbst ist nicht übertragbar, § 29 UrhG)",
+        "Vor der Gründung entstandene Arbeit (Prototyp, Domain, Social-Media-Accounts) ausdrücklich einbringen",
+        "Erfindungen: Patentanmeldungen auf die Gesellschaft, nicht auf einzelne Gründer",
+        "Vertraulichkeit über das Ausscheiden hinaus (z. B. 5 Jahre)",
+        "Wettbewerbsverbot während der Beteiligung in der Satzung oder Gesellschaftervereinbarung",
+        "Nachvertragliches Wettbewerbsverbot: für Arbeitnehmer nur mit Karenzentschädigung von mindestens der Hälfte der letzten Bezüge und höchstens 2 Jahre (§§ 74, 74a HGB). Für Gesellschafter-Geschäftsführer gelten andere Maßstäbe; Dauer, Gebiet und Gegenstand eng fassen und anwaltlich prüfen.",
+        "Abwerbeverbot für Kunden und Mitarbeitende (Non-Solicitation), zeitlich begrenzt"
       ],
       "externalLinks": [
         {
-          "label": "Bundesverband Deutsche Startups Anwalts-Verzeichnis",
-          "url": "https://deutschestartups.org"
+          "label": "§ 29 UrhG (Urheberrecht nicht übertragbar)",
+          "url": "https://www.gesetze-im-internet.de/urhg/__29.html"
         },
         {
-          "label": "Founders Foundation Anwalts-Pool",
-          "url": "https://www.foundersfoundation.de"
+          "label": "§ 74a HGB (Grenzen des Wettbewerbsverbots)",
+          "url": "https://www.gesetze-im-internet.de/hgb/__74a.html"
         }
+      ]
+    },
+    "anwalt-doku": {
+      "description": "In der GmbH steht ein Teil der Regeln in der notariellen Satzung, der Rest in einer Gesellschaftervereinbarung. Sobald diese Vereinbarung Pflichten zur Abtretung von Anteilen enthält (Vesting, Drag-Along, Vorkauf), muss auch sie notariell beurkundet werden.",
+      "checklist": [
+        "Anwältin oder Anwalt mit Startup- und Gesellschaftsrechtserfahrung beauftragen (Richtwert 2.000-5.000 € für eine Gesellschaftervereinbarung)",
+        "Klären, was in die Satzung muss (Einziehung, Vinkulierung, Zustimmungskatalog) und was in die Gesellschaftervereinbarung",
+        "Gesellschaftervereinbarung mit Abtretungspflichten notariell beurkunden (§ 15 Abs. 4 GmbHG); Notarkosten richten sich nach dem Geschäftswert (GNotKG)",
+        "Mediations- und Schiedsklausel einbauen",
+        "Cap Table von Anfang an führen und mit der Gesellschafterliste abgleichen",
+        "Jährlicher Review-Termin: passt die Vereinbarung noch zu Rollen und Anteilen?",
+        "Bei der ersten Finanzierungsrunde wird die Vereinbarung meist durch eine neue Gesellschaftervereinbarung mit den Investoren ersetzt"
       ],
-      "description": "Founder-Agreement wird typisch in 2 Dokumenten implementiert: Gesellschaftsvertrag (Notar-Pflicht bei GmbH) + Beteiligungsvertrag (Privat-Anwalt)."
+      "externalLinks": [
+        {
+          "label": "Startup-Verband",
+          "url": "https://startupverband.de"
+        },
+        {
+          "label": "Notarsuche der Bundesnotarkammer",
+          "url": "https://www.notar.de"
+        },
+        {
+          "label": "→ Guide GmbH gründen",
+          "url": "/guides/gmbh-gruendung"
+        }
+      ]
     }
   },
   "foerderung-stipendium": {
     "uebersicht": {
       "externalLinks": [
         {
-          "label": "BMWK Förderdatenbank",
+          "label": "Existenzgründungsportal des Bundeswirtschaftsministeriums",
+          "url": "https://www.existenzgruendungsportal.de"
+        },
+        {
+          "label": "Förderdatenbank des Bundes",
           "url": "https://www.foerderdatenbank.de"
         },
         {
-          "label": "Existenzgründer-Portal BMWK",
-          "url": "https://www.existenzgruender.de"
+          "label": "→ Förderung-Datenbank im Cockpit",
+          "url": "/cockpit/foerderung"
         },
         {
-          "label": "→ Förderung-Datenbank Tool",
-          "url": "/cockpit/foerderung"
+          "label": "→ Ratgeber Förderung für Gründer 2026",
+          "url": "/ratgeber/foerderung-gruender-2026"
         }
       ],
       "extendedNotes": [
-        "Pre-Seed (0-12 Monate): EXIST-Gründerstipendium (max 134k über 12 Mon), regionale Startup-Stipendien (Berlin, NRW, BY).",
-        "Seed (Tech): EXIST-Forschungstransfer (max 950k €), HTGF-Beteiligung (bis 600k Pre-Seed-Investment).",
-        "Wachstum: KfW-StartGeld (bis 125k Kredit, 80 % Haftungsfreistellung), KfW-ERP-Universal (bis 25 Mio).",
-        "Investitionen: BAFA INVEST (20-25 % Zuschuss auf Business-Angel-Investments).",
-        "Innovation: ZIM (Zentrales Innovationsprogramm Mittelstand, max 380k €), EUREKA, Horizon Europe (EU).",
-        "Kombinations-Strategie: EXIST-Stipendium → KfW-StartGeld → INVEST → ZIM (4 Programme über 2-3 Jahre möglich)."
+        "Aus der Arbeitslosigkeit: Gründungszuschuss der Arbeitsagentur, 6 Monate in Höhe des Arbeitslosengelds plus 300 €, danach bis zu 9 Monate 300 € (§ 94 SGB III). Antrag vor dem Start (eigener Schritt am Ende).",
+        "Aus Hochschule und Forschung: EXIST-Gründungsstipendium (12 Monate, 1.000-3.000 € im Monat je Person plus Sach- und Coachingmittel) und Länderstipendien (z. B. NRW 1.200 €, Berlin bis 2.500 € im Monat).",
+        "Förderkredite: KfW ERP-Gründerkredit StartGeld (067) bis 200.000 €, ERP-Förderkredit Gründung und Nachfolge (077) bis 500.000 € je Antragsteller. Antrag über die Hausbank, vor Beginn des Vorhabens.",
+        "Für Investoren: INVEST zahlt Business Angels 15 % ihrer Einlage zurück und beim Exit 25 % des Gewinns (bis zur Höhe des Erwerbszuschusses).",
+        "Beteiligungen: HTGF (Tech-Startups bis 3 Jahre, Erstinvestments typischerweise ab 800.000 €) und EIC Accelerator (EU, Zuschuss bis 2,5 Mio. €).",
+        "Beratung: BAFA bezuschusst Unternehmensberatungen für KMU; die Richtlinie läuft bis Ende 2028.",
+        "Reihenfolge: Zuerst alles, was vor dem Start beantragt werden muss (Gründungszuschuss, KfW, Beratungsförderung), dann Stipendien, dann Investorenförderung."
       ]
     },
     "exist-stipendium": {
       "checklist": [
-        "Voraussetzung: bis 5 Jahre nach Hochschul-Abschluss (oder noch im Studium)",
-        "Tech-Bezug + Innovations-Charakter (KEIN reines E-Commerce, muss Tech-IP haben)",
-        "Hochschul-Anbindung suchen (Mentor-Professor oder Gründer-Center der Uni)",
-        "Antrag-Inhalt: Idee + Markt + Team + Meilensteine + Finanzplan 12 Monate",
-        "Lebensunterhalt: 3.000 €/Monat (Promovierte 3.500 €), 12 Monate",
-        "Coaching: 5.000 € Jahres-Budget für externe Berater",
-        "Sachmittel: 30.000 € pro Team (Tech-Equipment, Software-Lizenzen)",
-        "Antragsbearbeitung: 8-16 Wochen via Hochschul-Gründer-Center",
-        "Erfolgsquote: ~30 % der Anträge, qualitäts-fokussierter Antrag entscheidend"
+        "Wer: Studierende (mindestens 50 % des Studiums geschafft), Absolventen bis 5 Jahre nach Abschluss, wissenschaftliche Mitarbeitende bis 5 Jahre nach Ausscheiden; Team bis 3 Personen, mehrheitlich Absolventen",
+        "Eine Person mit Berufsausbildung oder älterem Abschluss kann im Team dabei sein",
+        "Gründung darf noch nicht erfolgt sein: EXIST fördert die Vorgründungsphase",
+        "Stipendium je Person und Monat: Promovierte 3.000 €, Hochschulabschluss 2.500 €, Berufsausbildung 2.000 €, Studierende 1.000 €, plus 150 € je Kind",
+        "Sachpauschale: 10.000 € (Einzelgründung) bzw. 30.000 € (Team); Coachingpauschale 5.000 €",
+        "Dauer: 12 Monate",
+        "Weg: Gründungsnetzwerk der eigenen Hochschule ansprechen, Ideenpapier schreiben, Mentorin aus der Hochschule finden",
+        "Antragstellerin ist die Hochschule oder Forschungseinrichtung; sie stellt auch einen Arbeitsplatz für ein Jahr",
+        "Antrag jederzeit möglich, über den Projektträger Jülich",
+        "Die Idee muss innovativ sein (neues Produkt oder neue Dienstleistung mit klarem Alleinstellungsmerkmal); reine Handelsmodelle haben es schwer"
       ],
       "externalLinks": [
         {
-          "label": "EXIST-Gründerstipendium",
-          "url": "https://www.exist.de"
-        },
-        {
-          "label": "Hochschul-Gründungs-Netzwerk",
-          "url": "https://www.exist.de/EXIST-Gruender-Netzwerk"
+          "label": "EXIST (Programmseite)",
+          "url": "https://exist.de"
         }
       ],
       "extendedNotes": [
-        "Häufige Ablehnungsgründe: zu wenig Tech-IP, zu schwacher Markt, zu schwaches Team. Vor Antrag mit Hochschul-Coach reviewen.",
-        "Nachfolge-Programme: EXIST-Forschungstransfer (für Hochschul-Spin-offs, bis 950k über 18 Mon) für komplexere Tech."
+        "Weitere EXIST-Linien: EXIST-Women für Akademikerinnen mit einer ersten Gründungsidee und EXIST-Forschungstransfer für entwicklungsintensive Deep-Tech-Vorhaben mit vorhandenem Machbarkeitsnachweis. Konditionen auf exist.de.",
+        "Typische Schwächen in Ideenpapieren: unklarer Kundennutzen, kein Wettbewerbsvergleich, Meilensteine ohne Zahlen. Lasst das Papier vor der Einreichung vom Gründungsnetzwerk gegenlesen."
       ]
     },
     "kfw-startgeld": {
       "checklist": [
-        "Voraussetzung: bis 5 Jahre nach Gründung",
-        "Beantragung NICHT direkt bei KfW, sondern über deine Hausbank",
-        "Vor Antrag: Business-Plan + Finanzplan 5 Jahre + Lebenslauf + persönliches Vermögensverzeichnis",
-        "KfW-Beratungs-Stunden bezuschusst (50-90 % je nach Förder-Topf)",
-        "80 % Haftungsfreistellung: Bank trägt nur 20 % Risiko → höhere Bewilligungsquote",
-        "Tilgungsfreie Anlaufjahre: 1-2 Jahre (je nach Vertrag)",
-        "Laufzeit: bis 10 Jahre · Sondertilgung jederzeit möglich ohne Vorfälligkeit",
-        "Bewilligung typisch 4-12 Wochen"
+        "Wer: Gründer, Freiberufler und kleine Unternehmen, die weniger als 5 Jahre am Markt sind (gerechnet ab dem ersten Umsatz)",
+        "Kleines Unternehmen: weniger als 50 Mitarbeitende und höchstens 10 Mio. € Umsatz oder Bilanzsumme",
+        "Kreditbetrag: bis 200.000 € je Vorhaben, davon höchstens 80.000 € für Betriebsmittel; auch Nebenerwerb ist förderfähig",
+        "Antrag über eine Bank oder Sparkasse (Finanzierungspartner) vor Beginn des Vorhabens, nicht direkt bei der KfW",
+        "Die KfW stellt die Bank zu 80 % von der Haftung frei; die Bank prüft trotzdem Bonität und Konzept",
+        "Laufzeiten: bis 5 Jahre mit höchstens 1 tilgungsfreien Jahr oder bis 10 Jahre mit höchstens 2 tilgungsfreien Jahren; Zins fest für die ganze Laufzeit",
+        "Außerplanmäßige Tilgungen nur gegen Vorfälligkeitsentschädigung",
+        "Abruf binnen 12 Monaten; ab 6 Monaten nach Zusage kostet nicht abgerufenes Geld 0,15 % Bereitstellungsprovision pro Monat",
+        "Unterlagen: Businessplan mit Finanzplan, Lebenslauf, Vermögensübersicht",
+        "Nicht mit anderen haftungsfreigestellten KfW-Programmen für dasselbe Vorhaben kombinierbar"
       ],
       "externalLinks": [
         {
-          "label": "KfW-StartGeld Übersicht",
-          "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Erweitern/F%C3%B6rderprodukte/ERP-Gr%C3%BCndungskredit-StartGeld-(067)/"
+          "label": "KfW ERP-Gründerkredit StartGeld (067)",
+          "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCnden-Nachfolgen/F%C3%B6rderprodukte/ERP-Gr%C3%BCnderkredit-Startgeld-(067)/"
         },
         {
-          "label": "KfW Antragstellung über Hausbank",
-          "url": "https://www.kfw.de"
+          "label": "KfW ERP-Förderkredit Gründung und Nachfolge (077)",
+          "url": "https://www.kfw.de/inlandsfoerderung/Unternehmen/Gr%C3%BCndung-und-Nachfolge/F%C3%B6rderprodukte/ERP-F%C3%B6rderkredit-Gr%C3%BCndung-und-Nachfolge-(077)/"
+        },
+        {
+          "label": "KfW (Anbieterprofil)",
+          "url": "/anbieter/kfw-gruenderkredit"
+        },
+        {
+          "label": "Bürgschaftsbanken (Anbieterprofil)",
+          "url": "/anbieter/buergschaftsbanken"
         }
       ],
       "extendedNotes": [
-        "Hausbank-Wahl wichtig: nicht jede Bank ist KfW-affin. Kontist, FYRST, Holvi, Genossenschaftsbanken sind oft entgegenkommender als Großbanken.",
-        "Bei Ablehnung Hausbank: andere Bank fragen, KfW-Förderung ist nicht ausgeschlossen, nur weil eine Bank ablehnt."
+        "Größerer Bedarf: Der ERP-Förderkredit Gründung und Nachfolge (077) finanziert bis 500.000 € je Antragsteller, höchstens 35 % der förderfähigen Kosten, mit bis zu 15 Jahren Laufzeit und 5 tilgungsfreien Jahren (Merkblatt Stand 10.12.2025).",
+        "KfW-Kredite laufen immer über eine Bank, die den Antrag durchleitet. Reine Online-Konten ohne Kreditgeschäft können das nicht. Fragt eure Hausbank, eine Sparkasse oder Volksbank; lehnt eine Bank ab, ist eine andere Bank ein neuer Versuch.",
+        "Fehlen Sicherheiten, kann eine Bürgschaftsbank einen Teil des Kreditrisikos übernehmen."
       ]
     },
     "invest-bafa": {
+      "description": "Investiert ein Business Angel, bekommt er 15 % seiner Einlage vom BAFA zurück (Erwerbszuschuss) und beim späteren Verkauf 25 % des Gewinns (Exitzuschuss). Das Startup holt sich vorher eine Förderfähigkeitsbescheinigung und kann damit bei Angels werben.",
       "checklist": [
-        "Voraussetzung Startup: < 7 Jahre alt, < 50 MA, < 10 Mio Bilanz, KMU-Status",
-        "Voraussetzung Investor: privater Business Angel (kein institutioneller VC), DE-Steuersitz",
-        "Mindest-Investment: 10.000 € · Maximum 500.000 € pro Investor pro Jahr",
-        "Erwerbszuschuss: 20 % des Investments (Standard)",
-        "Erwerbszuschuss erhöht: 25 % wenn Innovation+Hochrisiko (Tech, Healthcare, Cleantech)",
-        "Zuschuss geht an den Angel (nicht ans Startup)",
-        "Effekt für Startup: Angel kann zu höherer Bewertung investieren (effektiv 20-25 % Bonus für ihn)",
-        "Antrag VOR dem Investment beim BAFA",
-        "Mind. 3 Jahre Beteiligungs-Pflicht durch den Angel"
+        "Startup: Kapitalgesellschaft oder eG, jünger als 7 Jahre, weniger als 50 Vollzeitstellen, höchstens 10 Mio. € Umsatz oder Bilanzsumme, Sitz im EWR mit Niederlassung oder Betriebsstätte in Deutschland",
+        "Innovativ: Patent bis 15 Jahre alt, öffentliche F&E-Förderung oder Innovationspreis in den letzten 2 Jahren, sonst ein kostenloses Kurzgutachten nach Aufforderung durch das BAFA",
+        "Investor: natürliche Person mit Hauptwohnsitz im EWR, nicht mit dem Startup verbunden; alternativ eine Business-Angel-GmbH/UG mit höchstens 10 Gesellschaftern (nur natürliche Personen)",
+        "Mindestens 10.000 € Einlage; bei Meilensteinzahlungen jede Zahlung mindestens 10.000 €",
+        "Bezuschusst werden pro Unternehmen bis 3 Mio. € Investitionen je Kalenderjahr",
+        "Erwerbszuschuss 15 %, ausgezahlt nach Übernahme der Anteile; bei Wandeldarlehen erst nach der Wandlung",
+        "Mindesthaltedauer 3 Jahre; Anteile voll an Chancen und Risiken beteiligt",
+        "Exitzuschuss 25 % des Veräußerungsgewinns (mindestens 2.000 € Gewinn), höchstens in Höhe des Erwerbszuschusses, nur für natürliche Personen",
+        "Nur Erstbeteiligungen; Anschlussinvestments desselben Investors werden nicht gefördert",
+        "Klauseln im Beteiligungsvertrag müssen marktüblich sein (aktualisierte BAFA-Kriterien seit 01.05.2025)"
       ],
       "externalLinks": [
         {
-          "label": "INVEST BAFA",
-          "url": "https://www.bafa.de/DE/Wirtschaft_Wagniskapital/Invest/invest_node.html"
+          "label": "BAFA: INVEST – Zuschuss für Wagniskapital",
+          "url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Invest/invest_node.html"
         }
-      ],
-      "description": "Wenn du einen Business-Angel hast, bezahlt das BAFA bis zu 25 % seines Investments als Zuschuss an den Angel. Effektiv erhöht das deine Bewertung."
+      ]
     },
     "regional": {
+      "description": "Viele Länder zahlen eigene Gründungsstipendien oder Zuschüsse, meist über Hochschulen, Inkubatoren oder Gründungsnetzwerke. Prüft, ob sich ein Landesprogramm zeitlich mit EXIST überschneidet; zwei Stipendien für denselben Zeitraum schließen sich meist aus.",
       "externalLinks": [
         {
-          "label": "Berlin Startup Stipendium",
-          "url": "https://www.berlin.de/sen/wirtschaft"
+          "label": "Berlin: Berliner Startup Stipendium (Pressemitteilung März 2026)",
+          "url": "https://www.berlin.de/sen/web/presse/pressemitteilungen/2026/pressemitteilung.1653813.php"
         },
         {
-          "label": "START NRW",
-          "url": "https://www.start-nrw.de"
+          "label": "NRW: Gründungsstipendium.NRW",
+          "url": "https://www.wirtschaft.nrw/gruendungsstipendiumnrw"
         },
         {
-          "label": "BayStartUP / FlügelStipendium",
-          "url": "https://www.baystartup.de"
+          "label": "Hamburg: IFB Innovationsstarter (InnoFounder, InnoRampUp, InnoFinTech)",
+          "url": "https://www.ifbhh.de/programme/gruender-unternehmen/gruenden-und-nachfolgen/innovatives-startup-gruenden"
         },
         {
-          "label": "Hamburg InnoFinTech",
-          "url": "https://www.hamburg.de"
+          "label": "Bayern: Wissens- und Technologietransfer (u. a. FLÜGGE)",
+          "url": "https://www.stmwk.bayern.de/ministerium/hochschule-und-forschung/forschung/wissenstransfer.html"
         },
         {
-          "label": "Junge Innovatoren BW",
+          "label": "Baden-Württemberg: Start-up BW",
           "url": "https://www.startupbw.de"
         }
       ],
       "extendedNotes": [
-        "Berlin Startup Stipendium: 2.000 €/Monat, 6 Monate, plus 5.000 € Sachmittel. Sweet-Spot für Berliner Hochschul-Spin-offs.",
-        "START NRW: bis 25.000 € pro Gründerteam. Für NRW-Tech-Startups.",
-        "BayStartUP / FlügelStipendium: Bayern-Startups, max 80.000 €.",
-        "Hamburg InnoFinTech / InnoRampUp: bis 200.000 € für Hamburg-Tech-Startups.",
-        "Junge Innovatoren BW: bis 110.000 € über 24 Monate, sehr selektiv.",
-        "Kombinations-Strategie: EXIST + regional-Stipendium möglich, wenn unterschiedlicher Förder-Zeitraum."
-      ],
-      "description": "Bundesländer haben eigene Pre-Seed-Stipendien (Berlin Startup-Stipendium, START NRW, Munich Startup-Voucher etc.). Oft kombinierbar mit EXIST."
+        "Berlin: Berliner Startup Stipendium, bis zu 12 Monate mit bis zu 2.500 € im Monat, vergeben über Inkubatoren und Hochschulen (2. Fördercall seit 1. März 2026).",
+        "NRW: Gründungsstipendium.NRW, 1.200 € im Monat für 1 Jahr plus Coaching; gemischte Teams erhalten über Diversität+ weitere 300 € pro Person und Monat. Bewerbung über zertifizierte Gründungsnetzwerke.",
+        "Hamburg: InnoFounder bis 75.000 € (2.500 € pro Monat und Person, bis 1 Jahr nach Gründung), InnoRampUp bis 150.000 € für Deep-Tech bis 2 Jahre nach Gründung, InnoFinTech bis 200.000 € bis 3 Jahre nach Gründung.",
+        "Bayern: FLÜGGE unterstützt Gründungswillige an staatlichen Hochschulen; Konditionen beim Gründungszentrum der Hochschule erfragen.",
+        "Baden-Württemberg: Junge Innovatoren fördert Ausgründungen aus Hochschulen über eine befristete Stelle an der Hochschule; Ansprechpartner ist das Gründungszentrum. Start-up BW bündelt die Landesangebote.",
+        "Andere Länder: In der Förderdatenbank des Bundes nach Bundesland filtern."
+      ]
     },
     "htgf-eic": {
+      "description": "HTGF (High-Tech Gründerfonds) investiert in Tech-Startups, die höchstens 3 Jahre alt sind; Erstinvestments liegen typischerweise bei 800.000 € und mehr. Der EIC Accelerator der EU kombiniert einen Zuschuss bis 2,5 Mio. € mit Beteiligungen von 1-10 Mio. €.",
       "checklist": [
-        "HTGF: 600k bis 4M € Investment, Pre-Seed/Seed-Tech, Beteiligung-Modell, sehr schnell (8-12 Wochen)",
-        "HTGF-Voraussetzung: TGFS-Bewertung + Tech-Innovation + skalierbares Business",
-        "EIC Accelerator: 0,5-2,5 Mio Grant + bis 15 Mio Equity, EU-weit",
-        "EIC-Voraussetzung: Innovations-Charakter, Marktreife in 12-24 Mon, EU-Bezug",
-        "EIC-Antrags-Erfolgsquote: ~5-10 %, extrem kompetitiv, aber lebensverändernd bei Erfolg",
-        "Kombinations-Strategie: EXIST → HTGF Pre-Seed → EIC Accelerator (typischer DACH-Tech-Path)"
+        "HTGF: Unternehmen höchstens 3 Jahre alt, Sitz in Deutschland oder deutsche Betriebsstätte",
+        "HTGF-Branchen: Digital Tech, Industrial Tech, Life Sciences, Chemie und angrenzende Bereiche",
+        "HTGF-Erstinvestment in Pre-Seed/Seed typischerweise ab 800.000 €, in Wachstumsrunden bis 30 Mio. € für Portfoliounternehmen",
+        "EIC Accelerator: KMU aus EU-Mitgliedstaaten oder assoziierten Ländern; Zuschuss bis 2,5 Mio. € (Technologiereife TRL 6-8), Investitionskomponente 1-10 Mio. €",
+        "EIC-Auswahl in 3 Stufen: Kurzantrag, Vollantrag, Interview mit der Jury",
+        "EIC-Budget 2027: Accelerator Open 428 Mio. €, Challenges 150 Mio. €",
+        "Beide verlangen ein belastbares Team, technologischen Vorsprung und einen klaren Markt"
       ],
       "externalLinks": [
         {
-          "label": "HTGF (High-Tech Gründerfonds)",
-          "url": "https://www.htgf.de"
+          "label": "HTGF: FAQ für Gründer",
+          "url": "https://www.htgf.de/en/venture-capital-investor-2/"
         },
         {
           "label": "EIC Accelerator",
           "url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en"
         }
-      ],
-      "description": "HTGF (High-Tech Gründerfonds): bis 600k Pre-Seed-Investment für Tech. EIC Accelerator (EU): bis 17,5 Mio € für Innovation. Höchste Hürde, aber game-changing."
+      ]
     },
     "antrags-strategie": {
+      "description": "Gute Anträge sind konkret: klarer Kundennutzen, belegte Marktzahlen, Meilensteine mit Zahlen, ein realistischer Finanzplan. Und sie kommen rechtzeitig, weil viele Programme den Antrag vor dem Start verlangen.",
       "externalLinks": [
         {
-          "label": "RKW Gründer-Verzeichnis (kostenlose Beratung)",
+          "label": "BAFA: Förderung von Unternehmensberatungen für KMU",
+          "url": "https://www.bafa.de/DE/Wirtschaft/Beratung_Finanzierung/Unternehmensberatung/unternehmensberatung_node.html"
+        },
+        {
+          "label": "RKW Kompetenzzentrum",
           "url": "https://www.rkw-kompetenzzentrum.de"
+        },
+        {
+          "label": "→ Tool: BAFA-Beratungsförderung",
+          "url": "/tools/bafa-beratung"
+        },
+        {
+          "label": "→ Tool: Förderdatenbank",
+          "url": "/tools/foerderung-db"
         }
       ],
       "extendedNotes": [
-        "Antrags-Quality > Quantity: 1 hochwertiger EXIST-Antrag schlägt 3 mittelmäßige.",
-        "Markt-Größe quantifizieren: TAM/SAM/SOM mit Quellen, kein Bauchgefühl.",
-        "Team-Komplementarität zeigen: tech-CTO + business-CEO ist Standard. Single-Founder-Team wird oft abgelehnt.",
-        "Meilensteine quantifizieren: 'in 6 Monaten 100 Beta-Kunden' statt 'wir wollen wachsen'.",
-        "Finanzplan realistisch: kein Hockey-Stick-Forecast ohne Begründung.",
-        "Beratungs-Stunden bezuschusst nutzen: kostenlose Pre-Review durch Gründer-Center (50-90 % Bezuschussung).",
-        "Bei Ablehnung: Feedback einholen + nochmal probieren (60 % der Erst-Ablehnungen werden bei Re-Submit angenommen)."
+        "Zeitpunkt zuerst: Gründungszuschuss, KfW-Kredite und viele Zuschüsse müssen beantragt sein, bevor ihr startet oder Verträge unterschreibt. Ein zu früh unterschriebener Mietvertrag kann eine Förderung kosten.",
+        "Markt mit Quellen beziffern (Gesamtmarkt, erreichbarer Markt, Ziel in 3 Jahren), nicht aus dem Bauch.",
+        "Meilensteine messbar formulieren: '100 zahlende Testkunden bis Monat 6' statt 'wir wollen wachsen'.",
+        "Finanzplan mit Annahmen: Jede Umsatzzahl braucht eine Herleitung (Kunden × Preis × Kaufhäufigkeit).",
+        "Kombinationen prüfen: Manche Programme schließen sich aus, viele Zuschüsse zählen als De-minimis-Beihilfe. Haltet alle erhaltenen Förderungen in einer Liste fest.",
+        "Beratung bezuschussen lassen: Das BAFA-Programm für Unternehmensberatungen läuft bis 31.12.2028; Anträge ab 1. Januar 2027 nur noch über ELSTER-Konto oder BundID.",
+        "Bei Ablehnung: Begründung erfragen, Schwächen beheben und neu einreichen oder ein anderes Programm nehmen."
+      ]
+    },
+    "gruendungszuschuss": {
+      "description": "Wer aus dem Arbeitslosengeld I gründet, kann bei der Arbeitsagentur einen Gründungszuschuss bekommen: 6 Monate in Höhe des Arbeitslosengelds plus 300 €, danach auf Antrag bis zu 9 Monate weitere 300 € im Monat. Der Antrag muss vor dem Start gestellt sein.",
+      "checklist": [
+        "Anspruch auf Arbeitslosengeld I mit einem Restanspruch von mindestens 150 Tagen am Tag des Starts (§ 93 Abs. 2 Nr. 1 SGB III)",
+        "Hauptberufliche Selbstständigkeit, mit der die Arbeitslosigkeit endet (§ 93 Abs. 1 SGB III)",
+        "Antrag vor Aufnahme der Selbstständigkeit stellen (§ 324 SGB III); Gewerbeanmeldung und erste Verträge erst danach",
+        "Tragfähigkeitsbescheinigung einer fachkundigen Stelle (z. B. IHK, Handwerkskammer, Fachverband, Kreditinstitut) beilegen",
+        "Eigene Kenntnisse und Fähigkeiten darlegen (Lebenslauf, Zeugnisse, Weiterbildungen)",
+        "Businessplan mit Finanzplan für mindestens 3 Jahre vorbereiten",
+        "Phase 1: 6 Monate Arbeitslosengeld plus 300 € (§ 94 Abs. 1 SGB III)",
+        "Phase 2: bis zu 9 Monate 300 € im Monat, wenn ihr die Geschäftstätigkeit mit Unterlagen nachweist (§ 94 Abs. 2 SGB III)",
+        "Kein Rechtsanspruch: Die Arbeitsagentur entscheidet nach Ermessen ('kann'). Ein überzeugender Plan und gute Gründe, warum keine Anstellung in Frage kommt, helfen",
+        "Wer Bürgergeld bezieht, fragt beim Jobcenter nach Einstiegsgeld"
       ],
-      "description": "Gewinner-Anträge folgen Mustern. 80 % der Ablehnungen wegen vermeidbarer Schwächen (zu schwacher Markt, unklare USPs, zu kleines Team)."
+      "externalLinks": [
+        {
+          "label": "§ 93 SGB III (Voraussetzungen)",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__93.html"
+        },
+        {
+          "label": "§ 94 SGB III (Höhe und Dauer)",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__94.html"
+        },
+        {
+          "label": "§ 324 SGB III (Antrag vor Leistung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__324.html"
+        },
+        {
+          "label": "→ Tool: Gründungszuschuss-Rechner",
+          "url": "/tools/gruendungszuschuss"
+        },
+        {
+          "label": "→ Tool: Einstiegsgeld",
+          "url": "/tools/einstiegsgeld"
+        }
+      ],
+      "warning": "Wer zuerst das Gewerbe anmeldet und dann den Antrag stellt, verliert den Anspruch in der Regel. Die Agentur kann eine verspätete Antragstellung nur zur Vermeidung unbilliger Härten zulassen (§ 324 Abs. 1 SGB III)."
     }
   },
   "vc-pitch-deck": {
     "round-strategie": {
       "checklist": [
-        "Aktuelle Metrics: Revenue, Wachstum, Kunden, Team-Größe, Brennrate",
-        "Geld-Bedarf für nächste 18 Mon (Brennrate × 18 = Round-Größe)",
-        "Investor-Fit prüfen: welche Runden machen Tier-1 VCs überhaupt? (Tickets-Range checken)",
-        "Konkurrenz-Beispiele: ähnliche Startups Round-Sizes letzte 24 Monate (per Crunchbase, Dealroom, Pitchbook)"
-      ],
-      "extendedNotes": [
-        "Pre-Seed (Pre-Revenue): Ticket 50-500k, Bewertung 1-3M Pre-Money, Lead = Friends&Family + Angels + EXIST + HTGF",
-        "Seed (Pre-Product-Market-Fit): Ticket 500k-2M, Bewertung 3-10M Pre-Money, Lead = Pre-Seed-VCs (Cherry, Earlybird, Atlantic Labs, Capital, Project A)",
-        "Series A (Post-PMF + Skalierung): Ticket 2-10M, Bewertung 10-50M, Lead = Tier-1 VCs (Insight, Index, Atomico, Lightspeed)",
-        "Series B+ (Scaling): Ticket 10-50M+, Bewertung 50-500M, Growth-VCs",
-        "Convertible Loans / SAFE: Bridge zwischen Runden (bis 1-2M, ohne Bewertung jetzt, bei nächster Runde Conversion)",
-        "Sweet-Spot 2026 DACH: Pre-Seed bei 300-700k @ 3-5M Pre-Money. Seed bei 1-3M @ 6-12M Pre-Money."
-      ]
-    },
-    "pitch-deck": {
-      "checklist": [
-        "Slide 1: Cover (Logo, 1-Sentence-Pitch, Round-Stage, Datum)",
-        "Slide 2: Problem (Quantifiziert, mit Daten/Quote)",
-        "Slide 3: Solution (Visual-First, in 30 Sek verständlich)",
-        "Slide 4: Market (TAM/SAM/SOM mit Quellen)",
-        "Slide 5: Product (Screenshots, Demo-Link)",
-        "Slide 6: Traction (Hockey-Stick wenn echt, sonst Pilot-Customers + Logos)",
-        "Slide 7: Business Model (Revenue-Streams + Unit-Economics)",
-        "Slide 8: Competition (Position-Matrix, USPs)",
-        "Slide 9: Team (Founders + Key-Hires + Advisors mit Vorgeschichte)",
-        "Slide 10: Financials (P&L 3-5 Jahre + Annahmen)",
-        "Slide 11: Use of Funds (Bar-Chart: Marketing X %, Hiring Y %, Tech Z %)",
-        "Slide 12: Ask (Round-Größe + Bewertung + Closing-Datum)",
-        "Anhang: detaillierte Financials, Tech-Architecture, IP-Status",
-        "Format: PDF (max 20MB) für Email-Versand + Editierbar (Notion/Pitch.com)",
-        "Lesedauer-Test: VCs lesen Deck in 3-5 Min, jeder Slide muss in 20 Sek wirken"
+        "Aktuelle Zahlen sammeln: Umsatz, Wachstum, Kunden, Team, monatlicher Geldverbrauch (Burn)",
+        "Rundengröße rückwärts planen: Burn × 18-24 Monate bis zum nächsten belegbaren Meilenstein, plus Puffer",
+        "Instrument wählen: Eigenkapitalrunde (Kapitalerhöhung beim Notar) oder Wandeldarlehen (schneller, Bewertung erst in der nächsten Runde). Deutsche Wandeldarlehen sind keine US-SAFEs und brauchen eigene Verträge.",
+        "Passende Investoren je Phase: Angels und Förderprogramme in Pre-Seed, Seed-VCs und Angels in Seed, VCs mit belegtem Wachstum ab Series A",
+        "Vergleichsdeals in eurer Branche und Region ansehen (Dealroom, Crunchbase), statt pauschale Bewertungstabellen zu übernehmen",
+        "INVEST prüfen: Angels bekommen 15 % ihrer Einlage als Zuschuss zurück, das macht eure Runde attraktiver"
       ],
       "externalLinks": [
         {
-          "label": "Sequoia Pitch-Deck-Template",
-          "url": "https://www.sequoiacap.com/article/writing-a-business-plan/"
-        },
-        {
-          "label": "Y Combinator Pitch-Templates",
-          "url": "https://www.ycombinator.com/library"
-        },
-        {
-          "label": "Slidebean Pitch-Generator",
-          "url": "https://slidebean.com"
-        }
-      ],
-      "extendedNotes": [
-        "Häufige Fehler: zu textlastig (>30 Wörter pro Slide = Tod), zu kleiner Font (< 18pt), Hockey-Stick ohne Daten-Begründung, fehlende Konkurrenz-Analyse.",
-        "Top-Decks haben: 1 Killer-Insight pro Slide, große Visuals, Confidence ohne Hype, Daten-driven Storytelling."
-      ]
-    },
-    "cap-table": {
-      "checklist": [
-        "Tool-Auswahl: Carta (US-Standard, premium), Ledgy (DACH-Mid-Tier), Capdesk (UK-Markt)",
-        "Aktueller Cap-Table: Founders + Pool + bestehende Investoren + Vesting-Status",
-        "Pre-Money + Post-Money für geplante Runde simulieren",
-        "Verwässerung pro Founder durchrechnen",
-        "ESOP-Pool refresh vor Runde (typisch VC-Forderung 10-15 %)",
-        "Liquidations-Präferenzen modellieren (1x/2x, participating/non-participating)",
-        "Anti-Dilution-Klauseln (Full-Ratchet, Weighted-Average) verstehen",
-        "Datenraum-fähige Cap-Table-Exports (PDF + Excel)"
-      ],
-      "externalLinks": [
-        {
-          "label": "Carta",
-          "url": "https://carta.com"
-        },
-        {
-          "label": "Ledgy (DACH)",
-          "url": "https://ledgy.com"
-        },
-        {
-          "label": "Capdesk (UK)",
-          "url": "https://www.capdesk.com"
-        }
-      ]
-    },
-    "datenraum": {
-      "checklist": [
-        "01_Corporate: Gesellschaftsvertrag, HR-Auszug, Cap-Table, Founder-Agreements",
-        "02_Financial: P&L 3 Jahre, Bilanz, Cashflow-Prognose, Bank-Auszüge, Tax-Returns",
-        "03_Team: CVs aller Founders + Key-Hires, Org-Chart, Salary-Plan",
-        "04_Product: Roadmap, Tech-Architecture, IP-Status, Open-Source-Lizenzen",
-        "05_Market: Markt-Studien, Konkurrenz-Analyse, Customer-Interviews",
-        "06_Customers: Kunden-Liste (anonymisiert oder NDA-required), Churn-Analyse, Retention-Cohorts",
-        "07_Sales: Sales-Pipeline, CRM-Export, Conversion-Rates",
-        "08_Marketing: Channel-Performance, Brand-Assets, Content-Plan",
-        "09_Legal: Verträge mit Lieferanten/Kunden, Patente/Marken, Compliance-Dokumente",
-        "10_Operations: Tech-Stack, Tools, KPI-Dashboard",
-        "Permissions: Read-only mit Watermark, Tracking wer wann was gelesen hat",
-        "Update-Disziplin: jeden Monat aktualisieren während Round läuft"
-      ],
-      "externalLinks": [
-        {
-          "label": "DocSend (gängig für Pitch+Datenraum)",
-          "url": "https://www.docsend.com"
-        },
-        {
-          "label": "Drooms (Enterprise)",
-          "url": "https://www.drooms.com"
-        }
-      ],
-      "description": "Investoren-Due-Diligence verlangt strukturierten Datenraum. Standard-Tool: DocSend, Drooms, oder einfach Google Drive mit Permissions."
-    },
-    "investoren-liste": {
-      "checklist": [
-        "VC-Filter: Stage (Pre-Seed/Seed/A), Sektor (B2B-SaaS/D2C/etc.), Region (DACH/EU/global)",
-        "100-150 relevante VCs identifizieren via Dealroom + Crunchbase",
-        "Priorisieren: Tier-1 (Top-5 Wunsch-VCs), Tier-2 (Backup, ähnliches Profil), Tier-3 (lange Tail)",
-        "Pro VC: 2-3 Portfolio-Companies notieren (Konflikt-Check)",
-        "Warm-Intro-Map: wer kennt wen über LinkedIn / bestehende Investoren / Founder-Friends",
-        "Outreach-Sequenz: Tier-3 zuerst (Übung), dann Tier-2, dann Tier-1 (Best Foot Forward)",
-        "Cold-Email-Template: 100-150 Wörter, Hook + Traction + Ask-Meeting",
-        "Pitch-Meeting: 30 min, 12 Slides, 50 % Pitch + 50 % Q&A",
-        "Follow-up nach 48h, dann nach 1 Woche, dann nach 2 Wochen",
-        "Kein-Response = Soft-No nach 3 Wochen ignorieren"
-      ],
-      "externalLinks": [
-        {
-          "label": "Dealroom (EU VC-Datenbank)",
+          "label": "Dealroom",
           "url": "https://dealroom.co"
         },
         {
@@ -7268,54 +7328,192 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.crunchbase.com"
         },
         {
-          "label": "VCStack (DACH-Liste)",
-          "url": "https://vcstack.io"
+          "label": "→ Guide Förderung (INVEST, HTGF, EIC)",
+          "url": "/guides/foerderung-stipendium"
+        },
+        {
+          "label": "→ Tool: Runway-Rechner",
+          "url": "/tools/runway-rechner"
         }
       ],
-      "description": "100+ relevante VCs identifizieren, priorisieren, dann sequentiell + warm-intro outreachen. Kalt-Email funktioniert, aber Warm-Intros 5-10x höhere Conversion."
+      "extendedNotes": [
+        "Rundengrößen und Bewertungen schwanken stark mit dem Markt. Belastbarer als Tabellen aus Blogs sind aktuelle Deals vergleichbarer Startups und die Einschätzung von Angels, die gerade investieren.",
+        "Wandeldarlehen: Bei der Wandlung braucht es meist eine Kapitalerhöhung mit Notar. Bei INVEST gibt es den Erwerbszuschuss erst nach der Wandlung.",
+        "Business Angels findet ihr u. a. über Angel-Netzwerke (z. B. Business Angels Netzwerk Deutschland), Inkubatoren und Gründerwettbewerbe."
+      ]
+    },
+    "pitch-deck": {
+      "checklist": [
+        "Titel: Logo, ein Satz, was ihr macht, Runde und Datum",
+        "Problem: konkret und mit Zahlen oder Kundenzitaten belegt",
+        "Lösung: in 30 Sekunden verständlich, möglichst mit Bild oder Screenshot",
+        "Markt: Gesamtmarkt, erreichbarer Markt, Zielmarkt mit Quellen",
+        "Produkt: Screenshots oder kurzer Demo-Link",
+        "Traktion: echte Kennzahlen (Umsatz, Kunden, Wachstum, Pilotkunden)",
+        "Geschäftsmodell: Preise, Marge, Kosten pro Kunde",
+        "Wettbewerb: ehrliche Einordnung, was ihr anders macht",
+        "Team: Gründer und Schlüsselpersonen mit relevanter Vorerfahrung",
+        "Finanzen: Plan für 3 Jahre mit den wichtigsten Annahmen",
+        "Mittelverwendung: wofür das Geld geht und welcher Meilenstein damit erreicht wird",
+        "Ask: Rundengröße, Instrument, geplanter Abschluss",
+        "Anhang: Details zu Finanzen, Technik, Schutzrechten",
+        "Zwei Fassungen: kurzes Deck zum Verschicken (PDF) und eins zum Präsentieren",
+        "Jede Folie mit einer klaren Aussage in der Überschrift"
+      ],
+      "externalLinks": [
+        {
+          "label": "Sequoia: Writing a Business Plan (Deck-Struktur)",
+          "url": "https://www.sequoiacap.com/article/writing-a-business-plan/"
+        },
+        {
+          "label": "Y Combinator Library",
+          "url": "https://www.ycombinator.com/library"
+        },
+        {
+          "label": "Pitch (Präsentationssoftware, Anbieterprofil)",
+          "url": "/anbieter/pitch-com"
+        },
+        {
+          "label": "→ Tool: Pitch-Deck",
+          "url": "/tools/pitch-deck"
+        }
+      ],
+      "extendedNotes": [
+        "Häufige Fehler: zu viel Text, Wachstumskurven ohne Herleitung, kein Wettbewerb ('wir haben keinen'), Team ohne relevanten Bezug zum Problem.",
+        "Selbst oder abgeben: Mit Vorlagen (z. B. Pitch, Free-Plan für 1-5 Seats laut Anbieterseite, Stand 12/2026) geht das Deck selbst. Ein Designer lohnt sich erst, wenn Inhalt und Story stehen."
+      ]
+    },
+    "cap-table": {
+      "checklist": [
+        "Aktuellen Stand erfassen: Gründer, Investoren, Pool, zugesagte Optionen/virtuelle Anteile, Wandeldarlehen",
+        "Mit der Gesellschafterliste im Handelsregister abgleichen; Abweichungen vor der Runde klären",
+        "Runde simulieren: Pre-Money, Post-Money, neue Anteile, Verwässerung je Gesellschafter",
+        "Wandeldarlehen einrechnen (Discount, Bewertungsobergrenze/Cap, Zinsen)",
+        "Pool-Aufstockung vor oder nach der Runde durchrechnen",
+        "Liquidationspräferenzen modellieren (1x non-participating vs. participating) und Exit-Szenarien rechnen",
+        "Verwässerungsschutz verstehen (Weighted Average vs. Full Ratchet)",
+        "Export für den Datenraum (PDF und Tabelle)"
+      ],
+      "externalLinks": [
+        {
+          "label": "Ledgy",
+          "url": "https://ledgy.com"
+        },
+        {
+          "label": "Carta",
+          "url": "https://carta.com"
+        }
+      ],
+      "extendedNotes": [
+        "Bis zur ersten Runde reicht eine gepflegte Tabelle. Software wie Ledgy oder Carta lohnt sich ab mehreren Runden, vielen Beteiligten und Vesting-Plänen; Preise nennen die Anbieter auf Anfrage bzw. auf ihren Seiten."
+      ]
+    },
+    "datenraum": {
+      "checklist": [
+        "01 Gesellschaft: Satzung, Handelsregisterauszug, Gesellschafterliste, Cap Table, Gesellschaftervereinbarungen",
+        "02 Finanzen: Jahresabschlüsse, BWA, Planung, Kontoauszüge auf Anfrage, Steuerbescheide",
+        "03 Team: Lebensläufe, Organigramm, Arbeitsverträge (Muster), Beteiligungsprogramm",
+        "04 Produkt und Technik: Roadmap, Architektur, Open-Source-Lizenzen, Schutzrechte",
+        "05 Markt und Wettbewerb: Analysen, Kundeninterviews",
+        "06 Kunden: Kundenliste anonymisiert, Kohorten, Churn",
+        "07 Vertrieb: Pipeline, Conversion-Raten",
+        "08 Recht: wesentliche Verträge, Marken und Patente, Datenschutzunterlagen (Verarbeitungsverzeichnis, AVVs)",
+        "Zugriff nur lesend, mit Protokoll, wer was angesehen hat",
+        "Während der Runde laufend aktualisieren"
+      ],
+      "externalLinks": [
+        {
+          "label": "DocSend",
+          "url": "https://www.docsend.com"
+        },
+        {
+          "label": "Drooms",
+          "url": "https://www.drooms.com"
+        }
+      ],
+      "description": "Investoren prüfen in der Due Diligence Gesellschaft, Finanzen, Team, Produkt und Verträge. Ein geordneter Datenraum spart Wochen. Für frühe Runden reicht ein Ordner in Google Drive oder Notion mit Leserechten; DocSend oder Drooms bieten Auswertung und Wasserzeichen."
+    },
+    "investoren-liste": {
+      "checklist": [
+        "Filter: Phase (Pre-Seed/Seed/A), Branche, Region, typische Ticketgröße",
+        "50-150 passende Investoren über Dealroom, Crunchbase, Angel-Netzwerke und Portfolio-Seiten sammeln",
+        "Priorisieren: Wunschinvestoren, gute Alternativen, Rest",
+        "Konflikte prüfen: Hat der Investor ein direktes Konkurrenzunternehmen im Portfolio?",
+        "Warme Einführungen suchen: über bestehende Investoren, Gründer aus deren Portfolio, Inkubatoren, LinkedIn",
+        "Reihenfolge: erst Gespräche mit weniger wichtigen Investoren zum Üben, dann die Wunschliste",
+        "Kurze Erstmail: was ihr macht, eine starke Kennzahl, warum gerade dieser Investor, Bitte um ein Gespräch",
+        "Nachfassen nach etwa einer Woche, dann noch einmal; danach ist keine Antwort auch eine Antwort",
+        "Alles in einer Tabelle oder im CRM festhalten (Kontakt, Stand, nächster Schritt)"
+      ],
+      "externalLinks": [
+        {
+          "label": "Dealroom",
+          "url": "https://dealroom.co"
+        },
+        {
+          "label": "Crunchbase",
+          "url": "https://www.crunchbase.com"
+        },
+        {
+          "label": "Business Angels Netzwerk Deutschland",
+          "url": "https://www.business-angels.de"
+        }
+      ],
+      "description": "Eine priorisierte Liste passender Investoren und ein geordneter Ablauf für die Ansprache. Warme Einführungen über gemeinsame Kontakte öffnen meist mehr Türen als kalte Mails."
     },
     "term-sheet": {
       "externalLinks": [
         {
-          "label": "NVCA Model Term Sheet",
+          "label": "NVCA Model Legal Documents (US-Vorlagen)",
           "url": "https://nvca.org/model-legal-documents/"
         },
         {
-          "label": "Y Combinator SAFE-Templates",
+          "label": "Y Combinator SAFE (US-Instrument)",
           "url": "https://www.ycombinator.com/documents"
         },
         {
-          "label": "Bundesverband Deutsche Startups Templates",
-          "url": "https://deutschestartups.org"
+          "label": "Startup-Verband",
+          "url": "https://startupverband.de"
         }
       ],
       "extendedNotes": [
-        "Bewertung: nicht alleine entscheidend! 5M @ Standard-Terms ist besser als 8M @ 2x participating.",
-        "Liquidations-Präferenz: 1x non-participating ist Standard. 2x participating = Investor bekommt 2x Investment + danach noch sein Anteil = TÖDLICH für Founder bei kleinen Exits.",
-        "Anti-Dilution: Weighted-Average ist fair. Full-Ratchet ist gefährlich (Investor wird bei Down-Round NICHT verwässert, alle anderen brutal).",
-        "Pool-Refresh: 'pre-money pool refresh' verwässert NUR Founder, 'post-money refresh' verwässert auch Investoren, versuche letzteres.",
-        "Board-Seats: 1 Investor-Seat bei Seed-A typisch. Founder kontrollieren typisch 2 von 3 Seats bei Seed.",
-        "Vesting-Refresh: Investoren wollen oft Founder-Re-Vesting (4 Jahre neu), verhandle mit bestehenden Vesting anrechnen.",
-        "Drag-Along: Standard 75 % Schwelle. Vorsicht bei niedrigerer Schwelle (50 %), Investoren können dich zu Exit zwingen.",
-        "Information Rights: monatliche/quartalsweise Reports, Standard.",
-        "Most-Favored-Nation: bei zukünftigen Runden bekommt dieser Investor automatisch beste Konditionen.",
-        "Approval Rights: was darf das Board verbieten? Hire/Fire CEO, Budget > X €, M&A, typisch."
+        "Bewertung ist nicht alles: Eine niedrigere Bewertung mit Standardbedingungen kann besser sein als eine hohe mit 2x participating Liquidationspräferenz.",
+        "Liquidationspräferenz: 1x non-participating ist verbreitet. Participating heißt: Der Investor bekommt sein Geld zurück und danach noch seinen Anteil am Rest, das trifft Gründer bei kleinen Exits hart.",
+        "Verwässerungsschutz: Weighted Average ist verbreitet; Full Ratchet schützt den Investor bei einer Down-Round vollständig zulasten aller anderen.",
+        "Pool-Aufstockung pre-money verwässert nur die bisherigen Gesellschafter; post-money tragen die neuen Investoren mit.",
+        "Board/Beirat: Wer sitzt drin, wer entscheidet bei Patt?",
+        "Founder-Vesting: Investoren verlangen oft ein neues Vesting; verhandelt, dass bereits geleistete Zeit angerechnet wird.",
+        "Drag-Along: Schwelle und Mindestpreis verhandeln, damit ihr nicht zu einem Verkauf gegen euren Willen gezwungen werdet.",
+        "Zustimmungsvorbehalte: Welche Entscheidungen brauchen die Zustimmung der Investoren (Budget, neue Runden, Geschäftsführung)?",
+        "Informationsrechte: monatliche oder quartalsweise Berichte sind üblich.",
+        "US-Vorlagen (NVCA, SAFE) zeigen die Logik, passen aber nicht ohne Anpassung auf eine deutsche GmbH."
       ],
-      "description": "Term-Sheet = nicht-bindendes Agreement der Schlüssel-Konditionen. Wichtigste Punkte: Bewertung, Liquidations-Präferenzen, Pool-Refresh, Anti-Dilution, Board-Seats."
+      "description": "Das Term Sheet hält die wichtigsten Bedingungen fest und ist meist unverbindlich, Exklusivität und Vertraulichkeit aber oft schon verbindlich. Wichtige Punkte: Bewertung, Liquidationspräferenz, Pool, Verwässerungsschutz, Board und Zustimmungsrechte."
     },
     "closing": {
       "checklist": [
-        "Term-Sheet unterschreiben (typisch nicht-bindend, aber Lock-Up von 30-60 Tagen)",
-        "SHA (Shareholders Agreement) wird in 4-8 Wochen verhandelt",
-        "Due Diligence: VC prüft Datenraum, IP, Verträge, Team",
-        "Beteiligungsvertrag (Reservierung) → Notar-Termin → Geld-Eingang",
-        "Anteils-Übertragung im HR aktualisieren",
-        "Cap-Table-Update in Carta/Ledgy",
-        "Investor-Welcome-Pack: Update-Cadence, KPI-Dashboard-Zugang, Board-Termine",
-        "Erste Board-Sitzung 4-8 Wochen nach Closing"
+        "Term Sheet unterschreiben; Exklusivitätsfrist im Blick behalten",
+        "Due Diligence: Investor prüft Datenraum, Verträge, Schutzrechte, Team",
+        "Beteiligungsvertrag und neue Gesellschaftervereinbarung verhandeln (meist mehrere Wochen)",
+        "Kapitalerhöhung: Beschluss notariell beurkunden (§ 53 Abs. 3 GmbHG), Übernahmeerklärung notariell beglaubigen, auch per Video möglich (§ 55 Abs. 1 GmbHG)",
+        "Enthält die Gesellschaftervereinbarung Abtretungspflichten (Drag-Along, Vesting), auch diese notariell beurkunden (§ 15 Abs. 4 GmbHG)",
+        "Einlage einzahlen, Kapitalerhöhung zum Handelsregister anmelden, neue Gesellschafterliste einreichen",
+        "INVEST: Der Erwerbszuschuss wird erst nach Übernahme der Anteile ausgezahlt; Ablauf und Fristen stehen im BAFA-Merkblatt für Investierende",
+        "Cap Table aktualisieren",
+        "Reporting-Rhythmus, Kennzahlen und Termine für Beirat oder Board festlegen"
       ],
-      "warning": "Closing-Risiken: Down-Round nach Term-Sheet (Bewertung sinkt), DD findet IP-Lücke (z.B. fehlende Founder-IP-Übertragung), Markt-Disruption (kompetitive Runde). Closings können in letzter Minute platzen.",
-      "description": "Term-Sheet → SHA (Shareholders Agreement) → Notar → Geld-Eingang → Cap-Table-Update. 6-12 Wochen typisch."
+      "externalLinks": [
+        {
+          "label": "§ 55 GmbHG (Übernahmeerklärung)",
+          "url": "https://www.gesetze-im-internet.de/gmbhg/__55.html"
+        },
+        {
+          "label": "Notarsuche der Bundesnotarkammer",
+          "url": "https://www.notar.de"
+        }
+      ],
+      "warning": "Typische Gründe, warum ein Closing platzt oder sich verzögert: Die Due Diligence findet fehlende IP-Übertragungen von Gründern oder Freelancern, mündliche Anteilszusagen oder Abweichungen zwischen Cap Table und Gesellschafterliste. Räumt das vor der Runde auf.",
+      "description": "Vom Term Sheet über Due Diligence und Verträge zum Notar, dann Einzahlung, Handelsregister und neue Gesellschafterliste. Rechnet mit mehreren Wochen bis Monaten."
     }
   },
   "performance-marketing-stack": {
@@ -7967,16 +8165,14 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "hiring-erste-10": {
     "rolle-definieren": {
       "checklist": [
-        "Outcome definieren: 'Was muss in 90 Tagen erreicht sein?' (NICHT 'Tasks')",
-        "Top-3-Verantwortlichkeiten (max, sonst zu unfocussiert)",
-        "Must-Have vs. Nice-to-Have Skills trennen",
-        "Senior/Mid/Junior-Tier definieren (Berufserfahrung Jahre + Verantwortungs-Tier)",
-        "Salary-Range festlegen (Marktforschung via kununu, Glassdoor, levels.fyi)",
-        "Remote / Hybrid / On-Site?, Pool-Größe vs. Kultur-Trade-Off",
-        "Stellenanzeige Header: klarer Job-Title + Company + Location",
-        "Stellenanzeige Body: Mission der Firma + Rolle + Erfolg-Definition + Pakets",
-        "Diversity-Statement (in DE seit AGG Pflicht-Formulierung achten)",
-        "Anti-Diskriminierungs-Sprache: 'm/w/d', neutrale Pronomen"
+        "Ergebnis definieren: Was muss nach 90 Tagen erreicht sein? (nicht nur Aufgabenliste)",
+        "Höchstens 3 Hauptverantwortungen, sonst wird die Rolle unscharf",
+        "Muss- und Kann-Anforderungen trennen; jede Muss-Anforderung begründen können",
+        "Erfahrungsstufe (Junior/Mid/Senior) und Gehaltsband festlegen (Vergleich: kununu, Glassdoor, levels.fyi für Tech)",
+        "Arbeitsort klären: remote, hybrid oder vor Ort, und ab welchem Land (Auslandsanstellung ist ein eigener Aufwand)",
+        "Anzeige: klarer Jobtitel mit (m/w/d), Aufgaben, Ergebnis nach 90 Tagen, Gehaltsband, Bewerbungsweg",
+        "AGG-neutral formulieren: keine Altersangaben wie 'junges Team', keine 'Muttersprache Deutsch' ohne sachlichen Grund, keine Fotos verlangen",
+        "Ab dem ersten Mitarbeiter mitdenken: Betriebsnummer, Unfallversicherung, Lohnabrechnung (Schritt Onboarding)"
       ],
       "externalLinks": [
         {
@@ -7988,57 +8184,75 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.glassdoor.de"
         },
         {
-          "label": "levels.fyi (Tech)",
+          "label": "levels.fyi (Tech-Gehälter)",
           "url": "https://www.levels.fyi"
         }
+      ],
+      "extendedNotes": [
+        "Gehaltsband in die Anzeige: Die EU-Entgelttransparenzrichtlinie (2023/970) verlangt Angaben zum Einstiegsgehalt vor dem Vorstellungsgespräch und hätte bis 7. Juni 2026 umgesetzt sein müssen. Ein deutsches Umsetzungsgesetz lag nach Angaben der Bundesregierung im Juli 2026 noch nicht vor. Wer jetzt schon ein Band nennt, ist vorbereitet und spart Gespräche mit falschen Erwartungen."
       ]
     },
     "channels": {
       "externalLinks": [
         {
+          "label": "Jobsuche der Bundesagentur für Arbeit (Stellenangebot melden)",
+          "url": "https://www.arbeitsagentur.de/unternehmen/arbeitskraefte/stellenangebot-melden"
+        },
+        {
           "label": "LinkedIn Talent Solutions",
-          "url": "https://business.linkedin.com/talent-solutions"
+          "url": "https://business.linkedin.com/hire"
         },
         {
           "label": "StepStone",
           "url": "https://www.stepstone.de"
         },
         {
-          "label": "Wellfound (Startups)",
-          "url": "https://wellfound.com"
-        },
-        {
           "label": "Indeed",
           "url": "https://de.indeed.com"
         },
         {
-          "label": "Honeypot (Tech)",
-          "url": "https://www.honeypot.io"
+          "label": "Wellfound (Startup-Jobs)",
+          "url": "https://wellfound.com"
+        },
+        {
+          "label": "JOIN (Multiposting, Anbieterprofil)",
+          "url": "/anbieter/join-com"
+        },
+        {
+          "label": "Workwise (Vermittlung, Anbieterprofil)",
+          "url": "/anbieter/workwise"
         }
       ],
       "extendedNotes": [
-        "LinkedIn: Standard für alle Rollen. LinkedIn Easy Apply = volume, LinkedIn Search = quality.",
-        "StepStone: gut für Mid-Level non-Tech (Vertrieb, Marketing, Office). Tech weniger.",
-        "Wellfound (Ex-AngelList): Standard für Tech-Startups. Founder-fokussiert.",
-        "Honeypot: Reverse-Marketplace für Tech (Developers bewerben sich bei Firmen). Premium-Pool.",
-        "Active Sourcing via LinkedIn Recruiter: Senior-Roles + Spezialisten. Personal-Outreach 5-10x höhere Conversion.",
-        "Employee-Referrals: 30-50 % Conversion + Bonus von 1.000-3.000 € pro Hire, günstigster Channel."
+        "Netzwerk und Empfehlungen zuerst: Fragt euer Team, Investoren und frühere Kollegen. Eine Empfehlungsprämie (z. B. nach bestandener Probezeit) ist üblich.",
+        "Jobbörsen: StepStone und Indeed für Breite, LinkedIn für Fach- und Senior-Rollen, Wellfound für Startup-Interessierte. Die Jobsuche der Bundesagentur für Arbeit ist ein zusätzlicher Kanal mit großer Reichweite.",
+        "Multiposting: Tools wie JOIN veröffentlichen eine Anzeige auf mehreren Börsen gleichzeitig (Standard 17 €/Job/Monat bei Jahreszahlung, Stand 12/2026).",
+        "Personalvermittlung: Workwise rechnet z. B. 14 % des Bruttojahreszielgehalts nur bei Einstellung ab (Stand 12/2026). Klassische Headhunter liegen oft deutlich höher; vereinbart vorab Garantie und Nachbesetzung.",
+        "Aktive Ansprache (Active Sourcing) für Senior- und Spezialrollen: persönliche, kurze Nachricht mit konkretem Grund, warum genau diese Person."
       ]
     },
     "ats": {
       "checklist": [
-        "Tool-Wahl basierend auf Team-Größe + Internationalität",
-        "Stellen-Templates pro Rolle (CTO, Marketing-Lead, Customer-Success, etc.)",
-        "Bewerber-Pipeline-Stages: New → Screening → Interview → Offer → Hired",
-        "Auto-Email-Templates für jede Stage",
-        "Interview-Scorecards (strukturiertes Interview, AGG-konform)",
-        "Datenschutz-konform: Datenspeicherung 6 Monate nach Absage (DSGVO-Frist)",
-        "Abgesagten-Pool für spätere Re-Engagement"
+        "Für 1-2 offene Stellen reicht eine Tabelle plus Mailvorlagen; ab mehreren parallelen Stellen spart ein Bewerbermanagement-System (ATS) Zeit",
+        "Pipeline-Stufen: Eingang → Screening → Interview → Angebot → Zusage/Absage",
+        "Mailvorlagen für Eingangsbestätigung, Einladung und Absage",
+        "Bewertungsbögen (Scorecards) je Rolle mit gleichen Kriterien für alle Interviewer",
+        "Löschfristen einstellen: Bewerberdaten nach Absage löschen; üblich sind rund 6 Monate, weil AGG-Ansprüche binnen 2 Monaten geltend gemacht (§ 15 Abs. 4 AGG) und binnen weiterer 3 Monate eingeklagt werden müssen (§ 61b ArbGG)",
+        "Talentpool nur mit ausdrücklicher Einwilligung der Bewerber",
+        "Zugriffsrechte: nur wer am Prozess beteiligt ist, sieht Bewerbungen"
       ],
       "externalLinks": [
         {
-          "label": "Personio (DACH-Standard)",
-          "url": "https://www.personio.de"
+          "label": "JOIN (Anbieterprofil)",
+          "url": "/anbieter/join-com"
+        },
+        {
+          "label": "Personio (Anbieterprofil)",
+          "url": "/anbieter/personio"
+        },
+        {
+          "label": "Factorial (Anbieterprofil)",
+          "url": "/anbieter/factorial-hr"
         },
         {
           "label": "Recruitee",
@@ -8046,93 +8260,130 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         },
         {
           "label": "Workable",
-          "url": "https://workable.com"
+          "url": "https://www.workable.com"
         },
         {
-          "label": "AshbyHQ",
-          "url": "https://www.ashbyhq.com"
+          "label": "§ 15 AGG (Frist 2 Monate)",
+          "url": "https://www.gesetze-im-internet.de/agg/__15.html"
         }
+      ],
+      "extendedNotes": [
+        "Preise (Stand 12/2026, laut Anbieterseiten): JOIN Standard 17 €/Job/Monat bei Jahreszahlung, Factorial ab 8 € je Mitarbeiter/Monat, Personio nur auf Anfrage. Recruitee, Workable und Ashby nennen ihre Preise auf den eigenen Seiten; vergleicht die Pakete für eure Stellenzahl."
       ]
     },
     "interview-prozess": {
+      "description": "Ein fester Ablauf für jede Stelle: kurzes Screening, fachliche Aufgabe, Gespräch mit dem Team, Abschlussgespräch mit Gründern. Alle bewerten nach denselben Kriterien.",
       "checklist": [
-        "Stage 1 (Screening, 30 min): Background, Motivation, Salary-Range, typisch HR/Recruiter",
-        "Stage 2 (Skill-Test, 60-120 min): rollen-relevant, NICHT 8h Take-Home für Junior!",
-        "Stage 3 (Hiring-Manager, 60 min): vertieft Skills + erste Kultur-Fit-Fragen",
-        "Stage 4 (Team-Interview, 60 min): zukünftige Kollegen + Kultur",
-        "Stage 5 (Founder/CEO, 30-45 min): Vision + Final-Decision",
-        "Strukturierte Scorecards: jeder Interviewer bewertet gleiche Kriterien (1-5)",
-        "Decision-Meeting nach allen Interviews: Hire / No-Hire / Re-Interview",
-        "AGG-Konform: keine Fragen zu Religion, Familie, Politik, Schwangerschaft",
-        "Total-Prozess max 2-3 Wochen, länger und Top-Bewerber ist weg"
+        "Stufe 1 (Screening, 20-30 min): Motivation, Gehaltsvorstellung, Verfügbarkeit",
+        "Stufe 2 (Fachaufgabe): realistisch und begrenzt; für Juniors kein Probewochenende",
+        "Stufe 3 (Fachgespräch mit der künftigen Führungskraft)",
+        "Stufe 4 (Team): künftige Kolleginnen und Kollegen",
+        "Stufe 5 (Gründer, 30-45 min): Erwartungen beidseitig, offene Fragen",
+        "Bewertungsbogen je Interviewer, danach gemeinsame Entscheidung: Einstellen / Absagen / Nachgespräch",
+        "AGG: keine Fragen zu Schwangerschaft, Familienplanung, Religion, Herkunft, Gesundheit (außer tätigkeitsrelevant)",
+        "Bezahlter Probearbeitstag: als kurzes Arbeitsverhältnis behandeln (Mindestlohn, Unfallversicherung)",
+        "Gesamtdauer kurz halten (Ziel: 2-3 Wochen); gute Leute haben oft mehrere Angebote"
       ],
-      "warning": "Häufiger Fehler: Take-Home-Tests > 4h erwartet. Top-Bewerber haben mehrere Angebote, akzeptieren keine endlos-Tests.",
-      "description": "Strukturiertes Interview-Setup: Screening → Skill-Test → Kultur-Fit → Founder-Final. AGG-konform, ohne Diskriminierungs-Risiko."
+      "warning": "Lange unbezahlte Probeaufgaben schrecken gute Bewerber ab. Begrenzt Aufgaben auf wenige Stunden oder bezahlt sie."
     },
     "vertrag": {
+      "description": "Der Arbeitsvertrag selbst ist formfrei, aber die wesentlichen Bedingungen müsst ihr nach dem Nachweisgesetz schriftlich oder in Textform nachweisen. Befristungen, Kündigungen und Aufhebungsverträge brauchen die Schriftform mit Unterschrift.",
       "checklist": [
-        "Vertragstyp: Befristet (max 2 Jahre ohne Sachgrund) oder Unbefristet",
-        "Probezeit: 6 Monate (max), Kündigungsfrist 2 Wochen während Probezeit",
-        "Vergütung: Brutto-Jahresgehalt + 13. Gehalt + Bonus + ggf. ESOP-Ankündigung",
-        "Arbeitszeit: 40h/Woche Standard, Teilzeit-Option, Mehrarbeit-Regelung",
-        "Urlaub: 24-30 Tage (gesetzlich min 24, marktüblich 28-30)",
-        "Krankheit: 6 Wochen Lohnfortzahlung Pflicht (kann nicht reduziert werden)",
-        "Kündigungsfrist nach Probezeit: 4 Wochen zum 15. oder Monatsende (gesetzlich)",
-        "Vertraulichkeit + Verschwiegenheit",
-        "Wettbewerbsverbot: nur mit 50 % letzter Vergütung pro Jahr, sonst unwirksam!",
-        "Nebenbeschäftigung: Genehmigungs-Pflicht NUR wenn Konflikt drohend",
-        "ESOP-/VSOP-Klausel mit Verweis auf Programm-Bedingungen",
-        "Datenschutz: Mitarbeiter-Daten + Geschäfts-Geheimnisse",
-        "Schlussbestimmung: Schriftform, Salvatorische Klausel, Gerichtsstand"
+        "Nachweisgesetz: wesentliche Bedingungen (u. a. Parteien, Beginn, Arbeitsentgelt, Arbeitszeit) spätestens am ersten Arbeitstag aushändigen, weitere Angaben nach 7 Tagen bzw. 1 Monat (§ 2 Abs. 1 NachwG)",
+        "Seit 2025 auch in Textform per E-Mail möglich, wenn der Mitarbeiter den Empfang bestätigt (§ 2 Abs. 1 Satz 2 NachwG); Verstöße kosten bis 2.000 € Bußgeld (§ 4 NachwG)",
+        "Befristung nur schriftlich (§ 14 Abs. 4 TzBfG): ohne Sachgrund bis 2 Jahre mit höchstens 3 Verlängerungen; in den ersten 4 Jahren nach Gründung bis 4 Jahre (§ 14 Abs. 2a TzBfG)",
+        "Probezeit höchstens 6 Monate, Kündigungsfrist darin 2 Wochen (§ 622 Abs. 3 BGB)",
+        "Kündigungsfrist danach mindestens 4 Wochen zum 15. oder Monatsende, für den Arbeitgeber mit der Betriebszugehörigkeit steigend (§ 622 BGB)",
+        "Vergütung: mindestens Mindestlohn (13,90 €/Std. 2026, 14,60 €/Std. ab 1. Januar 2027)",
+        "Urlaub: gesetzlich 24 Werktage bei 6-Tage-Woche, also 20 Arbeitstage bei 5-Tage-Woche (§ 3 BUrlG); 25-30 Tage sind verbreitet",
+        "Entgeltfortzahlung bei Krankheit 6 Wochen (§ 3 EntgFG)",
+        "Nachvertragliches Wettbewerbsverbot nur mit Karenzentschädigung von mindestens 50 % der letzten Bezüge und höchstens 2 Jahre (§§ 74, 74a HGB)",
+        "Software von Angestellten: Rechte liegen beim Arbeitgeber (§ 69b UrhG); für andere Werke Nutzungsrechte im Vertrag regeln",
+        "Verweis auf Beteiligungsprogramm (VSOP/ESOP), falls vorhanden",
+        "Kündigung und Aufhebungsvertrag nur mit eigenhändiger Unterschrift, nicht per E-Mail (§ 623 BGB)"
       ],
       "externalLinks": [
         {
-          "label": "BMAS Arbeitsrecht-Übersicht",
+          "label": "§ 2 NachwG (Nachweispflicht)",
+          "url": "https://www.gesetze-im-internet.de/nachwg/__2.html"
+        },
+        {
+          "label": "§ 14 TzBfG (Befristung)",
+          "url": "https://www.gesetze-im-internet.de/tzbfg/__14.html"
+        },
+        {
+          "label": "§ 622 BGB (Kündigungsfristen)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__622.html"
+        },
+        {
+          "label": "BMAS (Arbeitsrecht)",
           "url": "https://www.bmas.de"
         },
         {
-          "label": "Personio Vertrags-Templates",
-          "url": "https://www.personio.de"
+          "label": "Personio (Anbieterprofil, HR-Software mit Vorlagen)",
+          "url": "/anbieter/personio"
         }
       ],
-      "warning": "Wettbewerbsverbot ohne Karenzentschädigung (50 % letzte Vergütung) ist UNWIRKSAM. Häufiger Fehler, Klausel hilft Firma null wenn unwirksam formuliert.",
-      "description": "DE-Arbeitsrecht ist arbeitnehmer-freundlich. Standard-Templates + Anwalt-Review für Custom-Klauseln. Falsche Klauseln = unwirksam + Klage-Risiko."
+      "warning": "Ein Wettbewerbsverbot ohne Karenzentschädigung ist für den Arbeitgeber unverbindlich, ein Verbot über 2 Jahre hinaus ebenfalls. Lasst die Vorlage einmal anwaltlich prüfen, statt Muster aus dem Netz zu kopieren."
     },
     "probezeit": {
+      "description": "Probezeit (höchstens 6 Monate, 2 Wochen Kündigungsfrist) und Kündigungsschutz sind zwei verschiedene Dinge: Das Kündigungsschutzgesetz greift nach 6 Monaten Beschäftigung, aber nur in Betrieben mit mehr als 10 Arbeitnehmern.",
       "checklist": [
-        "Probezeit max 6 Monate (gesetzlich)",
-        "Kündigungsfrist Probezeit: 2 Wochen (kalendertäglich)",
-        "Nach Probezeit: gesetzliche Frist 4 Wochen zum 15./Monatsende",
-        "Verlängerte Fristen je Beschäftigungsdauer (§622 BGB)",
-        "Kündigungsschutz §1 KSchG ab 11 Mitarbeitern (Vollzeit-Äquivalent)",
-        "Personenbedingt / Verhaltensbedingt / Betriebsbedingt, nur diese 3 Gründe akzeptiert",
-        "Schwerbehinderten-Schutz, Schwangeren-Schutz, Eltern-Schutz, Betriebsräte-Schutz",
-        "Aufhebungsvertrag als Alternative zu Kündigung, typisch 0,5-1 Monatsgehalt pro Beschäftigungsjahr Abfindung",
-        "Probezeit-Trennung: dokumentiere Performance-Issues schriftlich (Feedback-Gespräche)"
-      ],
-      "warning": "Trennung nach Probezeit ist KOMPLEX. Pre-Probezeit klare Performance-Indikatoren setzen + monatliche 1:1s mit dokumentierten Feedback-Notes.",
-      "description": "Probezeit max 6 Monate, danach voller Kündigungsschutz §1 KSchG (ab 11 MA). Wichtig: Kündigungsfristen + Abfindungs-Risiken kennen."
-    },
-    "onboarding": {
-      "checklist": [
-        "Day -7 (vor Start): Welcome-Email + Equipment + Zugriffe + Buddy-Zuweisung",
-        "Day 1: Welcome + Founder-Coffee + Team-Intro + Tools-Setup",
-        "Week 1: Kontext-Sessions (Mission, Markt, Konkurrenz, Roadmap)",
-        "Week 2: Stakeholder-1:1s (alle Cross-funktionalen Partner)",
-        "Day 30: 30-Tage-Review mit Manager, Erste Eindrücke + Hindernisse",
-        "Day 60: 60-Tage-Review, erste Outputs + Direction-Setting",
-        "Day 90: 90-Tage-Review, Probezeit-Bestätigung oder Trennung",
-        "Buddy-System: Junior-MA bekommen Senior-Buddy (kein Manager) für Fragen",
-        "Onboarding-Doku: Tool-Setup-Guide, Org-Chart, Process-Wiki",
-        "Erste 90 Tage: kleine Projekte mit klaren Outcomes für Quick-Wins"
+        "Probezeit vereinbaren: höchstens 6 Monate, Kündigungsfrist 2 Wochen (§ 622 Abs. 3 BGB)",
+        "Kündigungsschutz nach § 1 KSchG: Arbeitsverhältnis länger als 6 Monate und Betrieb mit in der Regel mehr als 10 Arbeitnehmern",
+        "Mitarbeiterzahl richtig zählen (§ 23 KSchG): Teilzeit bis 20 Std./Woche zählt 0,5, bis 30 Std. 0,75; Auszubildende zählen nicht",
+        "Mit Kündigungsschutz braucht eine Kündigung einen personen-, verhaltens- oder betriebsbedingten Grund",
+        "Kündigungsschutzklage muss binnen 3 Wochen nach Zugang erhoben werden (§ 4 KSchG)",
+        "Sonderkündigungsschutz beachten (Schwangerschaft, Elternzeit, Schwerbehinderung): hier braucht ihr vorher eine behördliche Zustimmung",
+        "Einen gesetzlichen Abfindungsanspruch gibt es nur in Sonderfällen (z. B. § 1a KSchG: 0,5 Monatsverdienste je Beschäftigungsjahr bei betriebsbedingter Kündigung mit entsprechendem Hinweis)",
+        "In der Probezeit Feedback-Gespräche im Monat 1, 3 und 5 führen und dokumentieren"
       ],
       "externalLinks": [
         {
-          "label": "Personio Onboarding-Doku",
-          "url": "https://www.personio.de/hr-lexikon/onboarding-prozess/"
+          "label": "§ 1 KSchG",
+          "url": "https://www.gesetze-im-internet.de/kschg/__1.html"
+        },
+        {
+          "label": "§ 23 KSchG (Betriebsgröße)",
+          "url": "https://www.gesetze-im-internet.de/kschg/__23.html"
+        },
+        {
+          "label": "§ 622 BGB",
+          "url": "https://www.gesetze-im-internet.de/bgb/__622.html"
         }
       ],
-      "description": "Strukturiertes 90-Tage-Onboarding ist DER Hebel für Retention. Schlechte Onboardings = 30 % verlassen Firma in 90 Tagen."
+      "warning": "Die Entscheidung über die Probezeit fällt spätestens im 5. Monat: Die Kündigung muss vor Ablauf der 6 Monate zugehen, nicht nur geschrieben sein."
+    },
+    "onboarding": {
+      "description": "Ein geplanter Start mit Verwaltung vor Tag 1, Einarbeitung in den ersten Wochen und Gesprächen nach 30, 60 und 90 Tagen. Ein Ablaufplan, den ihr für jeden Hire wiederverwendet.",
+      "checklist": [
+        "Erster Mitarbeiter überhaupt: Betriebsnummer beim Betriebsnummern-Service der BA beantragen, bei der Berufsgenossenschaft anmelden (binnen einer Woche, § 192 SGB VII), Lohnabrechnung einrichten",
+        "Vor Tag 1 einsammeln: Steuer-ID, Sozialversicherungsnummer, Krankenkasse, Bankverbindung, ggf. Aufenthaltstitel",
+        "Anmeldung zur Sozialversicherung mit der ersten Lohnabrechnung, spätestens 6 Wochen nach Beginn (§ 6 DEÜV); in Branchen wie Bau, Gastronomie, Logistik Sofortmeldung vor Arbeitsbeginn (§ 28a Abs. 4 SGB IV)",
+        "Vor Tag 1: Willkommensmail, Hardware, Zugänge, Buddy",
+        "Tag 1: Begrüßung, Team, Werkzeuge, erste kleine Aufgabe",
+        "Woche 1-2: Produkt, Kunden, Markt, wer entscheidet was",
+        "Tag 30/60/90: Gespräch mit Führungskraft, Ziele nachjustieren, Probezeit-Entscheidung vorbereiten",
+        "Onboarding-Dokument (z. B. in Notion) nach jedem Hire verbessern"
+      ],
+      "externalLinks": [
+        {
+          "label": "Betriebsnummern-Service der Bundesagentur für Arbeit",
+          "url": "https://www.arbeitsagentur.de/unternehmen/betriebsnummern-service"
+        },
+        {
+          "label": "Zuständige Berufsgenossenschaft finden (DGUV)",
+          "url": "https://www.dguv.de/de/bg-uk-lv/index.jsp"
+        },
+        {
+          "label": "§ 6 DEÜV (Frist Anmeldung)",
+          "url": "https://www.gesetze-im-internet.de/de_v/__6.html"
+        },
+        {
+          "label": "→ Guide Festanstellung (Details zu Meldungen und Lohnkosten)",
+          "url": "/guides/hiring-festanstellung"
+        }
+      ]
     }
   },
   "cashflow-forecasting": {
@@ -9022,166 +9273,178 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "b2b-saas-spezifika": {
     "pricing-strategie": {
       "checklist": [
-        "Pricing-Modell wählen: Per-Seat (Slack, Zoom), Usage-Based (AWS, Twilio), Per-Workspace (Notion), Hybrid",
-        "3-Tier-Standard: Starter (Self-Service, niedrigster Preis), Pro (mid-market), Enterprise (custom)",
-        "Pricing-Anchor: höchster Tier definiert Wert-Wahrnehmung, bewusst hoch ansetzen",
-        "Decoy-Tier (Pro): macht Enterprise wertvoller wirken (Behavioral Pricing)",
-        "Annual-Discount: 15-23 % Rabatt für Jahres-Vorauszahlung, Cashflow-Boost",
-        "Free-Trial vs Freemium: Trial 14-30 Tage besser für SMB-Conversion, Freemium für Bottom-Up-Adoption",
-        "Geo-Pricing prüfen (DACH = Premium, EE/PL/CZ niedriger)",
-        "Pricing-Test-Strategie: A/B-Test alle 6 Monate via Pricing-Page-Variants"
+        "Preismetrik wählen, die mit dem Nutzen wächst: pro Nutzer (Seats), nach Nutzung (Usage), pro Workspace/Standort oder gemischt",
+        "Stufen definieren: Einstieg (Self-Service), Team/Pro, Enterprise (oft ohne Listenpreis, 'Kontakt aufnehmen')",
+        "Jede Stufe mit einem klaren Grund zum Upgrade (Funktionen, Limits, Support, Sicherheit wie SSO)",
+        "Jahresverträge mit Rabatt anbieten (verbreitet sind etwa 15-20 %); verbessert Cashflow und senkt Churn",
+        "Testphase oder Freemium: Test (14-30 Tage) passt zu Vertrieb an Teams, Freemium zu breiter Nutzung von unten",
+        "Preise für Geschäftskunden netto ausweisen und 'zzgl. USt' dazuschreiben",
+        "Preisanpassungen für Bestandskunden nur mit Grundlage im Vertrag (Preisanpassungsklausel, Ankündigungsfrist)",
+        "Preise regelmäßig prüfen: Abschlussquote, Rabatthäufigkeit im Vertrieb, Feedback aus Verlustgründen"
       ],
       "externalLinks": [
         {
-          "label": "ProfitWell Pricing-Resources",
-          "url": "https://www.profitwell.com"
+          "label": "Stripe Atlas: SaaS-Preisgestaltung",
+          "url": "https://stripe.com/de/guides/atlas/saas-pricing"
         },
         {
-          "label": "OpenView SaaS Benchmarks",
-          "url": "https://openviewpartners.com"
-        },
-        {
-          "label": "Stripe Pricing-Doku",
-          "url": "https://stripe.com/atlas/guides/saas-pricing"
+          "label": "ProfitWell Metrics (Paddle, kostenlose Abo-Kennzahlen)",
+          "url": "https://www.paddle.com/profitwell-metrics"
         }
       ],
       "extendedNotes": [
-        "Sweet-Spot Pricing-Steigerung: jährlich 5-10 % auf Bestandskunden + 15-30 % auf Neukunden möglich. Grandfathering für Loyalty.",
-        "Häufiger Fehler: Pricing zu niedrig im Launch → schwer nach oben zu korrigieren (Customer-Erwartungs-Setting).",
-        "Enterprise-Tier ohne Listenpreis: 'Contact Sales' triggert Sales-Process, ermöglicht Custom-Deal je Konto-Größe."
+        "Zu niedrige Startpreise sind schwer zu korrigieren, weil Bestandskunden sich daran gewöhnen. Lieber mit einem höheren Listenpreis und gezielten Rabatten starten.",
+        "Enterprise ohne Listenpreis gibt euch Raum für Vertragsgröße, Laufzeit und Zusatzleistungen (Onboarding, SLA, AVV-Anpassungen).",
+        "Bestandskunden bei Preiserhöhungen eine Zeit lang zum alten Preis weiterlaufen zu lassen (Grandfathering), senkt das Kündigungsrisiko."
       ]
     },
     "stripe-grundgeruest": {
       "checklist": [
-        "Stripe-Account erstellen + Business-Verifizierung (HR-Auszug, USt-ID, Bankverbindung)",
-        "Products in Stripe anlegen, pro Tier (Starter / Pro / Enterprise) ein Product",
-        "Prices pro Product: Monatlich + Jährlich (Annual-Discount typisch 15-23 %)",
-        "Trial-Period konfigurieren: 14 Tage Standard, optional Card-Required toggle",
-        "Webhook-Endpoint im Backend einrichten (URL + Signing-Secret)",
-        "Pflicht-Webhooks abonnieren: subscription.created, subscription.updated, subscription.deleted",
-        "Pflicht-Webhooks: invoice.payment_succeeded, invoice.payment_failed, customer.deleted",
-        "Customer-Portal aktivieren: Self-Service-Plan-Wechsel, Card-Update, Cancellation",
-        "Pricing-Page-Integration: Stripe Checkout (Standard) oder Custom mit Stripe Elements",
-        "Test-Mode: Test-Subscriptions durchspielen mit Test-Cards (4242 4242 4242 4242)",
-        "Live-Mode: erst nach 100% Webhook-Handling + Test-Subscription-Cycle"
+        "Stripe-Konto anlegen und Unternehmen verifizieren (Handelsregisterauszug, Ausweis, Bankverbindung, USt-IdNr.)",
+        "Je Stufe ein Produkt mit Monats- und Jahrespreis anlegen",
+        "Testphase konfigurieren (mit oder ohne Zahlungsmittel bei Anmeldung)",
+        "Webhook-Endpunkt mit Signaturprüfung einrichten",
+        "Abo-Events verarbeiten: customer.subscription.created, customer.subscription.updated, customer.subscription.deleted",
+        "Rechnungs-Events verarbeiten: invoice.paid, invoice.payment_failed",
+        "Kundenportal aktivieren: Planwechsel, Zahlungsmittel ändern, Kündigung",
+        "Checkout: Stripe Checkout (gehostet) oder eigene Seite mit Stripe Elements",
+        "SEPA-Lastschrift für Geschäftskunden anbieten; viele B2B-Kunden zahlen nicht gern per Kreditkarte",
+        "Im Testmodus komplette Zyklen durchspielen (Anmeldung, Verlängerung, Zahlungsausfall, Kündigung) mit Testkarten wie 4242 4242 4242 4242",
+        "Erst live schalten, wenn alle Webhooks zuverlässig verarbeitet werden"
       ],
       "externalLinks": [
         {
-          "label": "Stripe Billing",
-          "url": "https://stripe.com/billing"
+          "label": "Stripe Billing Preise",
+          "url": "https://stripe.com/de/billing/pricing"
         },
         {
-          "label": "Stripe Customer Portal",
-          "url": "https://stripe.com/docs/customer-management"
+          "label": "Stripe-Doku: Webhooks für Abos",
+          "url": "https://docs.stripe.com/billing/subscriptions/webhooks"
         },
         {
-          "label": "Stripe Webhooks-Doku",
-          "url": "https://stripe.com/docs/webhooks"
+          "label": "Stripe-Doku: Kundenportal",
+          "url": "https://docs.stripe.com/customer-management"
         },
         {
-          "label": "Chargebee (Stripe-Alternative)",
+          "label": "Stripe (Anbieterprofil)",
+          "url": "/anbieter/stripe"
+        },
+        {
+          "label": "Paddle (Anbieterprofil, Merchant of Record)",
+          "url": "/anbieter/paddle"
+        },
+        {
+          "label": "GoCardless (Lastschrift, Anbieterprofil)",
+          "url": "/anbieter/gocardless"
+        },
+        {
+          "label": "Chargebee",
           "url": "https://www.chargebee.com"
-        },
-        {
-          "label": "Paddle (Merchant-of-Record)",
-          "url": "https://www.paddle.com"
         }
       ],
       "extendedNotes": [
-        "**Stripe vs. Paddle**: Stripe = Payment-Processor (du verantwortest Tax + Compliance). Paddle = Merchant of Record (regelt globale Tax inkl. US-Sales-Tax, höhere Fee 5 % + 0,50 €).",
-        "**Chargebee Sweet-Spot**: ab 100k MRR wenn Komplex-Dunning, Custom-Coupons, B2B-Quotes nötig. Bis dahin Stripe Billing pur ausreichend."
+        "**Kosten Stripe (Stand 12/2026)**: Billing 0,7 % des Billing-Volumens im Pay-as-you-go, dazu die normalen Zahlungsgebühren (EWR-Standardkarten 1,5 % + 0,25 € laut Anbieterprofil).",
+        "**Stripe oder Merchant of Record**: Bei Stripe seid ihr selbst Verkäufer und verantwortet Umsatzsteuer und Rechnungen. Paddle tritt als Merchant of Record auf, verkauft also im eigenen Namen und kümmert sich um Steuern weltweit, für 5 % + 0,50 $ je Transaktion (Stand 12/2026). Bei hohem Auslandsanteil an Privatkunden kann das einfacher sein; bei reinen B2B-Kunden in der EU reicht meist Stripe.",
+        "**Chargebee** ergänzt Stripe um komplexere Angebote, Rabatte und Abrechnungslogik. Für den Start reicht Stripe Billing in der Regel."
       ]
     },
     "stripe-rechnungserstellung": {
       "checklist": [
-        "Stripe Tax aktivieren (Settings → Tax → Enable)",
-        "Tax-Registrierungen pro Land hinterlegen (DE-USt-ID Pflicht)",
-        "EU-OSS-Konfiguration: alle EU-Länder als 'OSS' markieren (eine USt-Meldung in DE)",
-        "USA-Sales-Tax: pro State separat (nur wenn Nexus erreicht)",
-        "UK-VAT: separate Registrierung ab UK-Sales > 0 £ (Post-Brexit)",
-        "Invoice-Template anpassen: Logo + Firmen-Adresse + USt-ID + Pflicht-Felder §14 UStG",
-        "Invoice-Nummer-Format: fortlaufend mit Präfix (z.B. 2026-0001)",
-        "Reverse-Charge-Klausel für B2B-EU-Verkäufe automatisch (Stripe Tax handhabt das)",
-        "Dunning-Email-Flow definieren: 1-3-7-Tage-Reminder bei Failed-Payment",
-        "Smart Retries aktiviert (Stripe-Algorithmus retried optimal, höhere Recovery-Rate)",
-        "Final-Dunning: nach 21 Tagen Subscription auto-cancel oder manuelles Review",
-        "PDF-Rechnung-Archivierung GoBD-konform (10 Jahre), via Stripe-API zu Lexoffice/sevDesk",
-        "Buchhaltung-Sync: Stripe → Lexoffice/sevDesk/DATEV (Plugins verfügbar)"
+        "Rechnungsvorlage mit allen Pflichtangaben nach § 14 Abs. 4 UStG (Name/Anschrift, Steuernummer oder USt-IdNr., fortlaufende Nummer, Datum, Leistung und Zeitraum, Netto, Steuersatz, Steuerbetrag)",
+        "EU-Geschäftskunden: USt-IdNr. des Kunden abfragen und prüfen; Rechnung ohne deutsche USt mit Hinweis auf die Steuerschuldnerschaft des Leistungsempfängers (Reverse Charge)",
+        "Zusammenfassende Meldung für EU-B2B-Umsätze nicht vergessen",
+        "Privatkunden in anderen EU-Ländern: Ab 10.000 € solcher Umsätze im Jahr gilt die Umsatzsteuer des Kundenlandes; abgerechnet wird über das OSS-Verfahren (§ 3a Abs. 5 UStG). Für reine B2B-SaaS spielt OSS kaum eine Rolle",
+        "Stripe Tax aktivieren, wenn ihr an Privatkunden oder in Länder außerhalb der EU verkauft; es zeigt, wo eine Registrierung nötig wird",
+        "E-Rechnung: Rechnungen an deutsche Unternehmen müssen ab 2027 grundsätzlich als E-Rechnung (XRechnung oder ZUGFeRD) raus; bei höchstens 800.000 € Vorjahresumsatz ist Papier oder PDF bis Ende 2027 erlaubt (§ 27 Abs. 38 UStG). Ein normales PDF ist keine E-Rechnung.",
+        "Prüfen, ob euer Rechnungsweg strukturierte E-Rechnungen erzeugt; sonst Rechnungen über ein Buchhaltungs- oder Rechnungstool ausstellen",
+        "Mahnlauf (Dunning) einstellen: Erinnerungen bei fehlgeschlagener Zahlung, automatische Wiederholungsversuche (Smart Retries), Kündigung oder manuelle Prüfung nach einer festen Frist",
+        "Rechnungen 8 Jahre aufbewahren (§ 14b UStG)",
+        "Stripe-Daten an die Buchhaltung anbinden (Lexware Office, sevDesk, DATEV über Schnittstellen oder Steuerkanzlei)"
       ],
       "externalLinks": [
         {
-          "label": "Stripe Tax",
-          "url": "https://stripe.com/tax"
+          "label": "Stripe Tax Preise",
+          "url": "https://stripe.com/de/tax/pricing"
         },
         {
-          "label": "Stripe Invoicing-Doku",
-          "url": "https://stripe.com/docs/invoicing"
+          "label": "Stripe-Doku: Rechnungen",
+          "url": "https://docs.stripe.com/invoicing"
         },
         {
-          "label": "Stripe Smart Retries (Dunning)",
-          "url": "https://stripe.com/docs/billing/revenue-recovery/smart-retries"
+          "label": "Stripe-Doku: Smart Retries",
+          "url": "https://docs.stripe.com/billing/revenue-recovery/smart-retries"
         },
         {
-          "label": "→ OSS-Anmeldung Playbook",
-          "url": "/playbook/oss-anmeldung"
+          "label": "§ 14 UStG",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html"
+        },
+        {
+          "label": "→ Ratgeber E-Rechnung B2B",
+          "url": "/ratgeber/e-rechnung-pflicht-b2b-2026"
+        },
+        {
+          "label": "→ Guide OSS-Anmeldung",
+          "url": "/guides/oss-anmeldung"
+        },
+        {
+          "label": "easybill (Anbieterprofil)",
+          "url": "/anbieter/easybill"
         }
       ],
-      "warning": "OSS-Pflicht ab 10k €/Jahr EU-Cross-Border. Ohne Setup: lokale USt-Registrierung in jedem EU-Land Pflicht (extrem teuer). Stripe Tax automatisiert das.",
+      "warning": "Die OSS-Schwelle von 10.000 € betrifft nur Privatkunden in anderen EU-Ländern. Die häufigeren Fehler bei B2B-SaaS sind fehlende oder ungeprüfte USt-IdNr. bei Reverse-Charge-Rechnungen und ab 2027 PDF-Rechnungen an deutsche Firmen, die eine E-Rechnung erwarten.",
       "extendedNotes": [
-        "**Stripe Tax-ROI**: 0,5 % auf Tax-relevant Transactions vs. Steuerberater-Stunden für manuelle USt-Berechnung pro EU-Land. Bei > 5k €/Mon EU-Sales lohnt es sich klar.",
-        "**Dunning-Realität**: Smart Retries recovern typisch 60-70 % der Failed Payments. Ohne Dunning: 30-50 % Subscriber-Churn durch reine Card-Updates die nicht passieren.",
-        "**Buchhaltung-Sync**: Lexoffice + sevDesk haben native Stripe-Integration (Plugins). DATEV via Drittanbieter wie BillBee oder Easybill als Bridge.",
-        "**Rechnungs-Pflicht-Felder DE**: Aussteller + Empfänger + Datum + fortlaufende Nr + Leistungs-Beschreibung + Netto + USt-Satz + USt-Betrag + Brutto + USt-ID Aussteller. Stripe-Standard-Template erfüllt das, aber prüfen!"
+        "**Stripe Tax (Stand 12/2026)**: 0,5 % je Transaktion bei Nutzung mit Billing, Checkout oder Invoicing; über die API 0,45 € je Transaktion. Lohnt sich vor allem, wenn ihr an Privatkunden in mehreren Ländern verkauft.",
+        "**Mahnlauf**: Viele Zahlungsausfälle sind abgelaufene Karten. Erinnerungsmails mit Link zum Kundenportal und automatische Wiederholungsversuche holen einen Teil davon zurück.",
+        "**Buchhaltung**: Gebühren, Auszahlungen und Rechnungen getrennt buchen. Fragt eure Steuerkanzlei, welcher Export ihr am meisten Arbeit spart."
       ]
     },
     "mrr-metrics": {
       "checklist": [
-        "MRR-Aufschlüsselung: New MRR (Neukunden), Expansion MRR (Upgrades + Add-Ons), Churn MRR (Cancels), Contraction MRR (Downgrades)",
-        "Net-Revenue-Retention (NRR): (Beginning MRR + Expansion - Churn - Contraction) / Beginning MRR. Ziel > 110 % bei Mid-Market, > 130 % bei Enterprise",
-        "Gross-Revenue-Retention: ohne Expansion. Ziel > 90 %",
-        "CAC (Customer Acquisition Cost): (Sales+Marketing-Costs) / Neukunden",
-        "CAC-Payback-Period: CAC / (Monthly Customer Revenue × Gross Margin). Ziel < 12 Mon SMB, < 18 Mon Mid-Market, < 24 Mon Enterprise",
-        "LTV: Monthly ARPU × Gross Margin / Monthly Churn-Rate",
-        "LTV/CAC-Ratio: > 3x ist gesund, > 5x ist exzellent",
-        "Cohort-Retention-Charts: Monatliche Sign-Up-Cohorts mit Retention-Decay über 12 Monate",
-        "Logo-Churn vs. Revenue-Churn: bei Enterprise-Mix ist Logo-Churn höher (kleine Logos churnen, große bleiben)"
+        "MRR aufteilen: Neu, Expansion (Upgrades, Zusatzmodule), Churn (Kündigungen), Contraction (Downgrades)",
+        "Net Revenue Retention (NRR) = (Start-MRR + Expansion − Churn − Contraction) ÷ Start-MRR",
+        "Gross Revenue Retention (GRR): wie NRR, aber ohne Expansion",
+        "CAC (Kosten pro Neukunde) = Vertriebs- und Marketingkosten ÷ Neukunden",
+        "CAC-Payback = CAC ÷ (monatlicher Umsatz pro Kunde × Bruttomarge)",
+        "LTV = monatlicher Umsatz pro Kunde × Bruttomarge ÷ monatliche Churn-Rate",
+        "LTV/CAC als Verhältnis verfolgen (oft genannte Orientierung: über 3)",
+        "Kohorten: Kunden nach Startmonat gruppieren und Bindung über 12 Monate verfolgen",
+        "Logo-Churn (Anzahl Kunden) und Umsatz-Churn getrennt betrachten"
       ],
       "externalLinks": [
         {
-          "label": "ChartMogul (SaaS-Metrics)",
-          "url": "https://chartmogul.com"
+          "label": "ChartMogul (Preise)",
+          "url": "https://chartmogul.com/pricing/"
         },
         {
           "label": "Baremetrics",
           "url": "https://baremetrics.com"
         },
         {
-          "label": "ProfitWell (free under 100k ARR)",
-          "url": "https://www.profitwell.com"
+          "label": "ProfitWell Metrics (Paddle)",
+          "url": "https://www.paddle.com/profitwell-metrics"
         }
       ],
       "extendedNotes": [
-        "Industry-Benchmarks 2026: Top-Quartil B2B-SaaS hat NRR > 120 %, CAC-Payback < 18 Mon, Annual Churn < 10 %.",
-        "Schlechte Metrics-Hierarchie: ARR ist 'Vanity'-KPI, NRR + Cohort-Retention sind 'Truth'-KPIs."
+        "Werkzeuge (Stand 12/2026): ChartMogul kostenlos bis 120.000 $ ARR, danach ab 69 $/Monat; ProfitWell Metrics von Paddle kostenlos; eigene Auswertung aus Stripe-Daten in einer Tabelle oder einem BI-Tool kostet nur Zeit.",
+        "ARR allein sagt wenig. NRR und Kohorten zeigen, ob Kunden bleiben und mehr kaufen."
       ],
-      "description": "SaaS lebt von MRR + Cohort-Retention. Pflicht-KPIs: MRR (New/Expansion/Churn), Net-Revenue-Retention (NRR), CAC-Payback, LTV/CAC-Ratio."
+      "description": "SaaS steuert man über wiederkehrenden Umsatz und Kundenbindung. Pflichtkennzahlen: MRR nach Komponenten, Net Revenue Retention, CAC-Payback und LTV/CAC, dazu Kohorten."
     },
     "customer-success": {
       "checklist": [
-        "Onboarding-Flow: 30-60-90-Tage-Plan pro Kunde mit klaren Outcomes",
-        "Activation-Metric definieren: was muss Kunde tun damit er 'aktiviert' ist? (Aha-Moment)",
-        "Time-to-Value (TTV): wie schnell erreicht Kunde ersten Wert? Ziel < 7 Tage SMB, < 30 Tage Enterprise",
-        "Health-Score-Modell: Engagement (Logins, Feature-Usage), Sentiment (NPS, Support-Tickets), Adoption (Key-Features), Commercial (Renewal-Datum)",
-        "Health-Score-Trigger: rote Konten → CS-Manager-Outreach, gelbe → Auto-Email, grüne → Expansion-Push",
-        "Quarterly Business Reviews (QBRs) für Mid-Market + Enterprise: ROI-Reports, Roadmap-Sneak-Peek, Expansion-Opportunities",
-        "Renewal-Process: 90 Tage vor Renewal CS-Outreach, 60 Tage Pre-Renewal-Meeting, 30 Tage Contract-Reviews",
-        "Churn-Process: Exit-Interviews bei Cancellation, Win-Back-Campaign 6 Monate später",
-        "NPS-Survey alle 6 Monate (Promoters → Reference-Customer-Programm)",
-        "CS-Hire-Schwelle: ab 50k MRR ersten CS-Manager, ab 500k MRR CS-Team"
+        "Onboarding-Plan pro Kunde mit klaren Zielen für 30/60/90 Tage",
+        "Aktivierung definieren: Was muss ein Kunde getan haben, damit er den Wert erlebt?",
+        "Time-to-Value messen: Tage bis zur Aktivierung",
+        "Health Score aus Nutzung (Logins, Kernfunktionen), Stimmung (Support, Umfragen) und Vertrag (Verlängerungsdatum)",
+        "Reaktion je Health Score: rot persönlicher Kontakt, gelb automatische Hilfe, grün Gespräch über Ausbau",
+        "Quartalsgespräche (QBR) mit größeren Kunden: erreichter Nutzen, Roadmap, nächste Ziele",
+        "Verlängerungen 90 Tage vorher vorbereiten",
+        "Kündigungsgründe erfassen und auswerten",
+        "Zufriedenheit regelmäßig abfragen (z. B. NPS), Promotoren als Referenzkunden gewinnen"
       ],
       "externalLinks": [
         {
-          "label": "Vitally (Customer-Success)",
+          "label": "Vitally",
           "url": "https://www.vitally.io"
         },
         {
@@ -9191,117 +9454,141 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "ChurnZero",
           "url": "https://churnzero.com"
+        },
+        {
+          "label": "Intercom (Anbieterprofil)",
+          "url": "/anbieter/intercom"
         }
       ],
       "extendedNotes": [
-        "Customer-Success-Manager-Ratio: 1 CSM pro 50-100 SMB-Konten ODER 5-15 Mid-Market ODER 1-3 Enterprise.",
-        "ROI-Berechnung: 1 CSM @ 70k €/Jahr senkt Churn von 8 % auf 5 % bei 1M ARR = 30k € geretteter ARR/Jahr, payback in 2 Jahren."
+        "Am Anfang reicht eine Tabelle oder Notion-Datenbank mit Stripe- und Nutzungsdaten. Customer-Success-Software (Vitally, Gainsight, ChurnZero) lohnt sich, wenn ein Team viele Konten betreut; Preise beim Anbieter.",
+        "Rechenbeispiel (Annahmen): Bei 1 Mio. € ARR und einer Senkung der jährlichen Churn-Rate von 8 % auf 5 % bleiben 30.000 € ARR im Jahr zusätzlich. Stellt das den Kosten einer Customer-Success-Stelle gegenüber."
       ],
-      "description": "B2B-SaaS lebt von Retention. Customer-Success ist NICHT Customer-Support, sondern proaktive Wertschöpfung. Onboarding + QBRs + Health-Score sind Pflicht."
+      "description": "Customer Success ist nicht Support: Es geht darum, dass Kunden den Nutzen erreichen und bleiben. Onboarding, Health Score und regelmäßige Gespräche sind die Grundausstattung."
     },
     "enterprise-sales": {
       "checklist": [
-        "MEDDIC-Qualifikation für jeden Enterprise-Deal: Metrics (was misst Käufer?), Economic Buyer (wer hat Budget?), Decision Criteria (auf was wird entschieden?), Decision Process (Schritte + Zeitlinie?), Identify Pain (echtes Problem?), Champion (interner Treiber?)",
-        "Sales-Stages: Lead → MQL → SQL → Discovery → Demo → Proposal → Negotiation → Closed-Won/Lost",
-        "Discovery-Call: 30-45 min, fokus auf Pain + Use-Case, KEINE Demo",
-        "Demo-Tailored: nicht 'Feature-Tour', sondern Kunde-spezifische Use-Cases zeigen",
-        "POC/Trial-Phase: 2-4 Wochen mit klarem Success-Criteria",
-        "Proposal-Template: Executive Summary + Use-Cases + ROI-Berechnung + Pricing + Implementation-Plan",
-        "Procurement-Process kennen: Verträge, Security-Reviews, Legal-Approval, Finance-Approval, kann 4-12 Wochen dauern",
-        "Master Service Agreement (MSA) + Order Form (OF) als 2-Doc-Strategie: MSA einmalig, OF pro Renewal",
-        "Security-Documentation parat: SOC2, ISO 27001, DSGVO-Compliance, Penetration-Tests",
-        "Pricing-Verhandlung: max 15-23 % Discount, dafür Multi-Year-Commitment oder Logo-Right"
+        "MEDDIC je Deal: Metrics (messbarer Nutzen), Economic Buyer (wer gibt Budget frei), Decision Criteria, Decision Process, Identify Pain, Champion (interne Fürsprecherin)",
+        "Pipeline-Stufen definieren: Lead → qualifiziert → Discovery → Demo → Angebot → Verhandlung → gewonnen/verloren",
+        "Discovery-Gespräch ohne Demo: Problem, Abläufe, Beteiligte verstehen",
+        "Demo auf den Anwendungsfall des Kunden zuschneiden",
+        "Pilot oder Proof of Concept mit vorher vereinbarten Erfolgskriterien und Ende",
+        "Angebot: Zusammenfassung, Anwendungsfälle, Nutzenrechnung, Preis, Einführungsplan",
+        "Einkauf und IT einplanen: Sicherheitsfragebogen, Rechtsprüfung, Lieferantenanlage",
+        "Vertragswerk: Rahmenvertrag (MSA) plus Bestellschein je Laufzeit oder Erweiterung",
+        "Datenschutz: Vertrag zur Auftragsverarbeitung (AVV, Art. 28 DSGVO), Liste der Unterauftragsverarbeiter, technische und organisatorische Maßnahmen (TOM), Angaben zu Datenübermittlungen außerhalb der EU",
+        "Sicherheitsnachweise: z. B. ISO 27001 oder SOC 2; ohne Zertifikat zumindest Sicherheitskonzept und Penetrationstest",
+        "Rabatte nur gegen Gegenleistung (längere Laufzeit, Vorauszahlung, Referenzrecht)"
       ],
       "externalLinks": [
         {
-          "label": "Pipedrive CRM",
-          "url": "https://www.pipedrive.com"
+          "label": "Art. 28 DSGVO (Auftragsverarbeitung)",
+          "url": "https://dsgvo-gesetz.de/art-28-dsgvo/"
         },
         {
-          "label": "HubSpot CRM",
-          "url": "https://www.hubspot.com"
+          "label": "HubSpot CRM (Anbieterprofil)",
+          "url": "/anbieter/hubspot-crm"
         },
         {
-          "label": "Apollo.io (Sales-Engagement)",
-          "url": "https://www.apollo.io"
+          "label": "Pipedrive (Anbieterprofil)",
+          "url": "/anbieter/pipedrive"
         },
         {
-          "label": "Outreach.io",
-          "url": "https://www.outreach.io"
+          "label": "Attio (Anbieterprofil)",
+          "url": "/anbieter/attio"
+        },
+        {
+          "label": "Salesforce Starter (Anbieterprofil)",
+          "url": "/anbieter/salesforce-starter"
+        },
+        {
+          "label": "Apollo.io (Anbieterprofil)",
+          "url": "/anbieter/apollo-io"
+        },
+        {
+          "label": "Vanta (Compliance-Automatisierung, Anbieterprofil)",
+          "url": "/anbieter/vanta"
+        },
+        {
+          "label": "Outreach",
+          "url": "https://www.outreach.ai"
         }
       ],
       "extendedNotes": [
-        "Enterprise-Sales-Cycle 2026 DACH: typisch 60-180 Tage für 50k+ ACV. Plane Sales-Pipeline 3x länger als gewünscht.",
-        "AE (Account Executive) hire: ab 1M ARR. Ratio: 1 AE pro 30-50 Outbound-Leads/Mon.",
-        "SDR (Sales Development Rep) für Outbound: ab 500k ARR. 1 SDR generiert ~10-20 SQLs/Monat in DACH."
+        "CRM-Preise (Stand 12/2026, laut Anbieterseiten): HubSpot Starter ab 7 $/Lizenz/Monat, Pipedrive Lite 14 €/Nutzer/Monat, Salesforce Starter Suite 25 €/Nutzer/Monat, Attio kostenlos bis 3 Plätze. Apollo.io für Kontaktdaten und Sequenzen ab 49 $/Monat.",
+        "Enterprise-Abschlüsse dauern oft Monate, weil Einkauf, IT-Sicherheit und Datenschutz eigene Prüfungen haben. Startet diese Prüfungen parallel zur fachlichen Evaluation, nicht danach.",
+        "Bereitet ein Paket vor, das ihr jedem großen Kunden schickt: AVV, TOM, Unterauftragsverarbeiter, Sicherheitskonzept, Muster-Rahmenvertrag. Das spart in jedem Deal Wochen."
       ],
-      "description": "Enterprise-Deals (50k+ ACV) brauchen Sales-Methodik. MEDDIC-Framework (Metrics, Economic Buyer, Decision Criteria, Decision Process, Identify Pain, Champion) + Procurement-Verständnis."
+      "description": "Große Deals brauchen eine Vertriebsmethode und vorbereitete Unterlagen. MEDDIC zeigt, ob ein Deal echt ist; AVV, Sicherheitsnachweise und ein Rahmenvertrag bringen ihn durch Einkauf und Rechtsabteilung."
     },
     "expansion-revenue": {
       "checklist": [
-        "Upsell-Triggers: Usage-Limits erreicht (Seats, API-Calls, Storage), Feature-Anfrage, Wachstum",
-        "Cross-Sell-Module: Add-On-Produkte (Analytics-Premium, AI-Features, White-Label)",
-        "Annual Pricing-Increase 5-10 % auf Bestandskunden (mit 60-Tage-Vorab-Notice)",
-        "Grandfathering-Strategie: Loyalty-Tier mit altem Preis bei Renewal, reduziert Churn-Risiko",
-        "Multi-Year-Commits: 3-Jahres-Verträge mit 10-23 % Discount → längere Retention + Cash-Vorauszahlung",
-        "Logo-Right-Trade: Logo-Veröffentlichung gegen 10 % Discount bei Mid-Market+",
-        "Volume-Discounts ab bestimmten Seat-/Volumen-Schwellen",
-        "Expansion-Dashboard: pro Konto Trend in MRR, Usage, Health-Score"
+        "Upgrade-Anlässe erkennen: Limits erreicht (Nutzer, API-Aufrufe, Speicher), Anfragen nach Funktionen, Wachstum beim Kunden",
+        "Zusatzmodule anbieten (z. B. erweiterte Auswertungen, KI-Funktionen, Integrationen)",
+        "Preisanpassungen bei Verlängerung nur nach Vertrag und mit rechtzeitiger Ankündigung",
+        "Mehrjahresverträge mit Rabatt gegen Planbarkeit und Vorauszahlung",
+        "Referenzrecht (Logo, Fallstudie) gegen kleinen Rabatt",
+        "Mengenstaffeln ab bestimmten Nutzer- oder Volumenschwellen",
+        "Je Konto Entwicklung von MRR, Nutzung und Health Score beobachten"
       ],
-      "description": "Top-Quartil-SaaS bekommt 30-50 % vom MRR-Wachstum aus Bestandskunden. Expansion ist günstiger als Acquisition."
+      "description": "Wachstum aus Bestandskunden ist meist günstiger als Neukundengewinnung. Upgrades, Zusatzmodule und Mehrjahresverträge gehören in den Customer-Success-Ablauf."
     },
     "retention-churn": {
       "checklist": [
-        "Churn-Reasons-Tracking: Cost, Lack-of-Value, Switched-Vendor, Project-Ended, Bad-Fit",
-        "Save-Plays: bei rotem Health-Score automatische CS-Outreach (Anruf, nicht Email)",
-        "Pause-Option als Save: Statt Cancel anbieten 'Account Pause' für 3-6 Monate (oft 50 % der Pause-User reaktivieren)",
-        "Win-Back-Campaign: 6 Monate nach Cancel mit neuen Features + Discount",
-        "Renewal-Risk-Score: 90 Tage vor Renewal Sentiment + Usage prüfen",
-        "Executive-Sponsor-Programm für Top-20-Konten: Quartals-Calls mit Founder/CEO",
-        "NPS-Promoter zu Reference-Customers konvertieren",
-        "Churn-Cohort-Analyse: welche Customers churned am meisten? (Persona, Onboarding-Quality, Use-Case)"
+        "Kündigungsgründe einheitlich erfassen: Preis, fehlender Nutzen, Wechsel zum Wettbewerb, Projekt beendet, falscher Kunde",
+        "Bei rotem Health Score persönlich anrufen statt nur zu mailen",
+        "Pausieren statt Kündigen als Option prüfen",
+        "Rückgewinnung: nach einigen Monaten mit konkreten Verbesserungen melden",
+        "90 Tage vor Verlängerung Nutzung und Stimmung prüfen",
+        "Gründer-Kontakt für die wichtigsten Konten",
+        "Kohorten auswerten: Welche Kundengruppen kündigen am häufigsten, und woran lag es im Onboarding?"
       ],
-      "description": "Churn ist Death-by-1000-Cuts. Proaktive Churn-Prevention via Health-Score + Save-Plays + Renewal-Prozess."
+      "description": "Churn entsteht meist schleichend. Health Score, Rettungsmaßnahmen und ein fester Verlängerungsprozess machen ihn früh sichtbar."
     }
   },
   "patente-schutzrechte": {
     "schutzrecht-wahl": {
       "checklist": [
-        "Was schützen? (Name → Marke, Tech → Patent/Gebrauchsmuster, Optik → Design)",
-        "Budget: Patent DE 5.000-15.000 € total, EP-Patent 15.000-30.000 €, Gebrauchsmuster 500-2.000 €, Design 70-500 €",
-        "Zeit-Druck: Patent dauert 12-36 Monate, Gebrauchsmuster 3-6 Wochen",
-        "Kombi-Strategie: parallel Marke + Design + ggf. Gebrauchsmuster ist Standard für Tech-Startups"
+        "Was soll geschützt werden? Name/Logo → Marke, technische Lösung → Patent oder Gebrauchsmuster, Aussehen → Design",
+        "Budget grob: Patent DE mit Anwalt meist mehrere Tausend Euro, Gebrauchsmuster und Design beim DPMA ab 30 € bzw. 60 € Amtsgebühr",
+        "Zeit: Ein Patent wird geprüft und dauert Jahre; Gebrauchsmuster und Design werden ohne inhaltliche Prüfung eingetragen",
+        "Nichts öffentlich zeigen, bevor angemeldet ist (Messe, Crowdfunding, Social Media, Pitch ohne Geheimhaltung)",
+        "Erfindungen von Angestellten: Diensterfindungen müssen gemeldet werden; der Arbeitgeber kann sie in Anspruch nehmen (Arbeitnehmererfindungsgesetz)",
+        "Kombination: Marke plus Design plus ggf. Gebrauchsmuster oder Patent ist für Produktfirmen üblich"
       ],
       "externalLinks": [
         {
-          "label": "DPMA-Übersicht Schutzrechte",
+          "label": "DPMA: Schutzrechte kurz erklärt",
           "url": "https://www.dpma.de"
         },
         {
-          "label": "→ Marke-Anmelden Playbook",
-          "url": "/playbook/marke-anmelden"
+          "label": "§ 6 ArbnErfG (Inanspruchnahme von Diensterfindungen)",
+          "url": "https://www.gesetze-im-internet.de/arbnerfg/__6.html"
+        },
+        {
+          "label": "→ Guide Marke anmelden",
+          "url": "/guides/marke-anmelden"
         }
       ],
       "extendedNotes": [
-        "**Patent**: technische Erfindung (Maschine, Verfahren, chemische Verbindung). Voraussetzung: Neuheit + Erfindungshöhe + gewerbliche Anwendbarkeit. Schutzdauer 20 Jahre. Aufwand hoch.",
-        "**Gebrauchsmuster**: 'kleines Patent' für technische Erfindungen. Niedrigere Erfindungshöhe, schnellere Eintragung (3-6 Wochen), max 10 Jahre Schutzdauer. Sweet-Spot für Tech-Startups.",
-        "**Design (Geschmacksmuster)**: schützt Erscheinungsbild eines Produkts (Form, Konturen, Farben, Materialien). Schutzdauer 25 Jahre (alle 5 Jahre verlängern). Günstig.",
-        "**Topographieschutz**: für Halbleiter-Mikrochip-Layouts. Sehr selten genutzt.",
-        "**Sortenschutz**: für Pflanzenzüchtungen.",
-        "**Sweet-Spot D2C-Brand**: Marke (Name+Logo) + Design (Verpackung, Produkt-Form) + ggf. Patent (innovative Tech). Software wird selten in DE patentiert (Patentierungs-Grenzen §1 PatG)."
+        "**Patent**: technische Erfindung (Vorrichtung, Verfahren, Stoff). Voraussetzungen: neu, erfinderische Tätigkeit, gewerblich anwendbar. Schutz bis 20 Jahre, nur mit Jahresgebühren.",
+        "**Gebrauchsmuster**: technische Erfindung ohne Verfahren, bis 10 Jahre. Wird ohne Prüfung auf Neuheit eingetragen, deshalb schnell und günstig, aber erst im Streit zeigt sich, ob es hält.",
+        "**Design**: Aussehen eines Produkts (Form, Farben, Oberfläche), bis 25 Jahre in 5-Jahres-Schritten.",
+        "**Software**: In Deutschland und beim EPA nur patentierbar, wenn sie ein technisches Problem technisch löst; Software als solche und reine Geschäftsmethoden nicht. Code ist ohnehin urheberrechtlich geschützt.",
+        "**Arbeitnehmererfindungen**: Gibt der Arbeitgeber eine gemeldete Diensterfindung nicht binnen 4 Monaten in Textform frei, gilt sie als in Anspruch genommen (§ 6 Abs. 2 ArbnErfG). Dann schuldet er eine angemessene Vergütung. Regelt das im Arbeitsvertrag und haltet Meldungen fest."
       ]
     },
     "patent-recherche": {
       "checklist": [
-        "Keywords definieren (Funktion, Eigenschaft, Zweck der Erfindung)",
-        "DEPATISnet (DPMA) für DE-Patente + Gebrauchsmuster",
-        "Espacenet (EPA) für EP + Worldwide-Patents",
-        "Google Patents für KI-unterstützte Suche",
-        "Klassifikationen prüfen: IPC (Internationale Patentklassifikation) eingrenzen",
-        "Familien-Patente: ein Patent kann in mehreren Ländern angemeldet sein, alle prüfen",
-        "Ähnliche Lösungen aus Wissenschafts-Publikationen prüfen (Google Scholar)",
-        "Wenn Stand-der-Technik gefunden: Anpassung der Erfindung oder Anmeldung verwerfen",
-        "Pro-Tipp: Recherche durch Patent-Anwalt = höhere Erfolgsquote (kennen Klassifikationen + Sprache der Patentprüfer)"
+        "Suchbegriffe sammeln: Funktion, Aufbau, Zweck, Synonyme, englische Begriffe",
+        "DEPATISnet (DPMA) für deutsche und internationale Dokumente",
+        "Espacenet (EPA) für weltweite Patentfamilien",
+        "Google Patents und WIPO Patentscope zur Ergänzung",
+        "Mit Klassen der Internationalen Patentklassifikation (IPC) eingrenzen",
+        "Auch Fachartikel, Produktseiten und Crowdfunding-Kampagnen prüfen; alles Veröffentlichte zählt zum Stand der Technik",
+        "Bei Treffern: Lösung abgrenzen, anpassen oder auf die Anmeldung verzichten",
+        "Amtliche Recherche: DPMA recherchiert auf Antrag für 300 € (Patent, § 43 PatG) bzw. 250 € (Gebrauchsmuster, § 7 GebrMG)",
+        "Kostenlose Erfindererstberatung durch Patentanwälte beim DPMA in München und Berlin nutzen, ähnlich bei Patentinformationszentren und IHKs"
       ],
       "externalLinks": [
         {
@@ -9319,135 +9606,171 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         {
           "label": "WIPO Patentscope",
           "url": "https://patentscope.wipo.int"
+        },
+        {
+          "label": "DPMA: Erfindererstberatung",
+          "url": "https://www.dpma.de/service/kundenservice/erfindererstberatung"
         }
       ],
-      "warning": "Patent-Anmeldung ohne Recherche = 50-70 % Ablehnungsrate. Investierte 6.000 € weg + 2 Jahre Zeit verloren."
+      "warning": "Ohne Recherche zahlt ihr womöglich Anwalt und Gebühren für eine Anmeldung, die am Stand der Technik scheitert. Und wer die Erfindung vor der Anmeldung veröffentlicht, zerstört die Neuheit: Beim Patent gibt es keine allgemeine Schonfrist, beim Gebrauchsmuster nur 6 Monate für eigene Veröffentlichungen (§ 3 Abs. 1 GebrMG)."
     },
     "patent-anmeldung": {
       "checklist": [
-        "Erfindungs-Beschreibung schriftlich (Patentanwalt-Pflicht für komplexe Fälle)",
-        "Patentansprüche formulieren (was genau wird beansprucht)",
-        "Zeichnungen + Beschreibungen einreichen",
-        "DE-Anmeldung: 60 € + Prüfungsantrag 350 € (binnen 7 Jahren)",
-        "Internationale Phase optional: PCT-Anmeldung binnen 12 Monaten (Priorität sichern)",
-        "EP-Validierung: in welchen Ländern Patent gelten soll (jeweils Übersetzung + nationale Gebühren)",
-        "Bearbeitungszeit DE: 18-36 Monate · EP: 24-48 Monate",
-        "Nach Erteilung: Jahresgebühren steigend (3.-20. Jahr, von 90 € auf 1.940 €/Jahr beim DPMA)"
+        "Beschreibung, Patentansprüche, Zeichnungen und Zusammenfassung erstellen (Ansprüche bestimmen den Schutzumfang)",
+        "DPMA-Anmeldegebühr elektronisch 40 € bis 10 Ansprüche, je weiterer Anspruch 20 €; in Papierform das 1,5-Fache (60 €)",
+        "Anmeldegebühr binnen 3 Monaten zahlen, sonst gilt die Anmeldung als zurückgenommen",
+        "Rechercheantrag 300 € (optional, § 43 PatG); Prüfungsantrag 150 € nach Recherche, sonst 350 €",
+        "Prüfungsantrag spätestens 7 Jahre nach Anmeldung stellen (§ 44 PatG)",
+        "Nach 18 Monaten wird die Anmeldung offengelegt",
+        "Priorität nutzen: Binnen 12 Monaten nach der deutschen Anmeldung beim EPA oder über PCT (WIPO) nachmelden",
+        "Europa: Europäisches Patent beim EPA, danach Validierung je Land oder Einheitspatent für derzeit 18 teilnehmende EU-Staaten",
+        "PCT: eine internationale Anmeldung, Eintritt in nationale Phasen meist nach 30 Monaten ab Priorität",
+        "Jahresgebühren ab dem 3. Jahr: 70 € (3. und 4. Jahr), 100 € (5.), steigend bis 2.030 € im 20. Jahr; Jahre 3-5 zusammen gezahlt 210 €; bei Verspätung 50 € Zuschlag"
       ],
       "externalLinks": [
         {
-          "label": "DPMA Patent-Anmeldung",
-          "url": "https://www.dpma.de/patente/anmeldung/index.html"
+          "label": "DPMA: Patentanmeldung",
+          "url": "https://www.dpma.de/schuetzen/patente/patentanmeldung"
         },
         {
-          "label": "EPA (Europäisches Patentamt)",
-          "url": "https://www.epo.org"
+          "label": "DPMA: Gebühren für Patente",
+          "url": "https://www.dpma.de/service/gebuehren/patente/index.html"
+        },
+        {
+          "label": "DPMA-Kostenmerkblatt (PDF, Stand Juli 2026)",
+          "url": "https://www.dpma.de/fileadmin/user_upload/Dokumente/Formulare/Deutsch/allgemein/a9510.pdf"
+        },
+        {
+          "label": "EPA: Einheitspatent",
+          "url": "https://www.epo.org/de/applying/european/unitary/unitary-patent"
         },
         {
           "label": "WIPO PCT",
-          "url": "https://www.wipo.int/pct/"
+          "url": "https://www.wipo.int/en/web/pct-system"
         }
       ],
       "extendedNotes": [
-        "Strategie 'Priorität sichern': zuerst DE-Patent (60 € + Anwalt) → binnen 12 Monaten EP/PCT-Folge-Anmeldung mit Priorität → Bedenkzeit für internationalen Ausbau ohne Konkurrenz-Risiko.",
-        "Software-Patent in DE/EU: nur erlaubt wenn 'technischer Effekt' (z.B. Daten-Komprimierung, Bildverarbeitung). Reine Geschäftsmethoden + Software 'as such' nicht patentierbar.",
-        "USA-Patent (USPTO): separate Strategie nötig. Software-Patente leichter, aber teurer (10.000-30.000 $).",
-        "PCT-Vorteil: 30 Monate Zeit-Puffer bevor du in Einzelländer-Phase eintrittst, Markt-Validierung möglich."
+        "Strategie Priorität: Erst beim DPMA anmelden (günstig), dann binnen 12 Monaten entscheiden, ob EP oder PCT folgen. So gewinnt ihr ein Jahr, um den Markt zu testen, ohne die Priorität zu verlieren.",
+        "Software in DE/EU: nur mit technischem Beitrag patentierbar (z. B. Datenkompression, Bildverarbeitung, Steuerung von Maschinen).",
+        "USA: eigenes Verfahren beim USPTO mit eigenen Kosten und Regeln; mit einer US-Kanzlei planen.",
+        "Die EP- und PCT-Gebühren stehen in den Gebührenverzeichnissen von EPA und WIPO; dazu kommen Anwalts- und Übersetzungskosten je Land."
       ]
     },
     "gebrauchsmuster": {
       "checklist": [
-        "Voraussetzung: technische Erfindung mit gewerblicher Anwendbarkeit",
-        "Niedrigere Erfindungshöhe als Patent (entscheidend bei kleinen Verbesserungen)",
-        "Anmeldung beim DPMA: Beschreibung + Schutzansprüche + Zeichnungen + 40 €",
-        "Eintragungs-Zeit: 3-6 Wochen (vs. Patent 18-36 Monate)",
-        "Schutzdauer max 10 Jahre (3-/6-/8-/10-Jahre-Verlängerungs-Gebühren)",
-        "Nicht für Verfahren oder biologische Erfindungen (nur Patent)",
-        "'Abzweigung': aus laufender Patent-Anmeldung kann Gebrauchsmuster abgezweigt werden, beste Strategie",
-        "Nicht international möglich: Gebrauchsmuster nur in DE. EU-/Welt-Schutz via Patent."
+        "Voraussetzung: technische Erfindung, neu, erfinderischer Schritt, gewerblich anwendbar",
+        "Keine Verfahren (z. B. Herstellungsverfahren) und keine biotechnologischen Erfindungen; dafür nur das Patent",
+        "Anmeldung beim DPMA mit Beschreibung, Schutzansprüchen, Zeichnungen: 30 € elektronisch, 40 € in Papierform",
+        "Eingetragen wird ohne Prüfung auf Neuheit und erfinderischen Schritt; Recherche auf Antrag 250 € (§ 7 GebrMG)",
+        "Schonfrist: eigene Veröffentlichungen bis 6 Monate vor der Anmeldung schaden nicht (§ 3 Abs. 1 GebrMG)",
+        "Schutz bis 10 Jahre; Aufrechterhaltung 210 € (Jahre 4-6), 350 € (7-8), 530 € (9-10)",
+        "Abzweigung: Aus einer laufenden Patentanmeldung kann ein Gebrauchsmuster mit deren Anmeldetag abgezweigt werden, bis 2 Monate nach Erledigung der Patentanmeldung, höchstens bis zum 10. Jahr (§ 5 GebrMG)",
+        "Ein Gebrauchsmuster gilt nur in Deutschland; einige andere Länder haben eigene Gebrauchsmuster, ein EU-weites gibt es nicht",
+        "Dritte können die Löschung beantragen (Löschungsverfahren 300 €)"
       ],
       "externalLinks": [
         {
-          "label": "DPMA Gebrauchsmuster",
-          "url": "https://www.dpma.de/gebrauchsmuster/index.html"
+          "label": "DPMA: Gebrauchsmuster",
+          "url": "https://www.dpma.de/schuetzen/gebrauchsmuster"
+        },
+        {
+          "label": "§ 5 GebrMG (Abzweigung)",
+          "url": "https://www.gesetze-im-internet.de/gebrmg/__5.html"
         }
       ],
       "extendedNotes": [
-        "Startup-Strategie: Gebrauchsmuster ALS ERSTES anmelden (3-6 Wo Schutz), dann parallel DE-Patent + EP/PCT für tieferen Schutz. Gebrauchsmuster wirkt als 'Lückenfüller' während Patent-Verfahren läuft.",
-        "Häufiger Anfänger-Fehler: nur Patent angemeldet, im Markt aktive Konkurrenz nutzt Verfahrens-Lücken. Gebrauchsmuster gibt schnellen Schutz."
+        "Strategie: Patent anmelden und bei Bedarf ein Gebrauchsmuster abzweigen. Das Gebrauchsmuster ist schnell eingetragen und durchsetzbar, während das Patent noch geprüft wird.",
+        "Weil das DPMA nicht prüft, ob die Erfindung neu ist, kann ein Gebrauchsmuster im Streit gelöscht werden. Vor einer Abmahnung deshalb unbedingt recherchieren."
       ],
-      "description": "Gebrauchsmuster ist 'kleines Patent', schneller, billiger, niedrigere Erfindungshöhe, max 10 Jahre. Sweet-Spot für DACH-Tech-Startups."
+      "description": "Das Gebrauchsmuster ist das schnelle, günstige Schutzrecht für technische Erfindungen (ohne Verfahren), bis 10 Jahre, eingetragen ohne inhaltliche Prüfung."
     },
     "design-anmeldung": {
       "checklist": [
-        "Design-Bilder vorbereiten: 1-7 Ansichten (Vorder-, Seiten-, Rück-, Drauf-, Untersicht, Detail, perspektivisch)",
-        "Bildformat: PNG/JPG, neutralem Hintergrund, technische Zeichnung möglich",
-        "DPMA-Anmeldung: 70 € (1 Design), Sammelantrag bis 100 Designs für 80-110 €",
-        "EU-Design (EUIPO): 350 € für 1 Design, Sammelantrag 175 €/zusätzliches",
-        "Schutzdauer: 5 Jahre, alle 5 Jahre verlängerbar bis max 25 Jahre",
-        "Hinterlegung beim DPMA = vorläufiger Schutz vor Plagiaten",
-        "Veröffentlichung 1-3 Wochen nach Anmeldung (eintragungs-bestätigt)",
-        "Hague-Anmeldung (WIPO) für international (1 Anmeldung, mehrere Länder)"
+        "Wiedergaben vorbereiten: mehrere Ansichten je Design (vorne, seitlich, oben, perspektivisch), neutraler Hintergrund, nur das Erzeugnis",
+        "Erzeugnis angeben (z. B. 'Trinkflasche') und Warenklasse nach Locarno-Klassifikation",
+        "DPMA-Gebühr: 60 € elektronisch (70 € Papier) für ein Design; Sammelanmeldung 60 € für 2-10 Designs, je weiteres 6 €",
+        "Neuheitsschonfrist: eigene Veröffentlichungen bis 12 Monate vor der Anmeldung schaden nicht (§ 6 DesignG)",
+        "Aufschiebung der Bekanntmachung um 30 Monate möglich (§ 21 DesignG), Gebühr 30 €; danach Erstreckung auf die volle Schutzdauer (40 €)",
+        "Schutzdauer bis 25 Jahre; Aufrechterhaltung je 5 Jahre: 90 € (Jahre 6-10), 120 € (11-15), 150 € (16-20), 180 € (21-25)",
+        "EU-weit: eingetragenes EU-Design beim EUIPO; Gebühren in der aktuellen Gebührenübersicht des EUIPO",
+        "International: Haager System der WIPO, eine Anmeldung für mehrere Länder"
       ],
       "externalLinks": [
         {
-          "label": "DPMA Design",
-          "url": "https://www.dpma.de/designs/index.html"
+          "label": "DPMA: Designs",
+          "url": "https://www.dpma.de/schuetzen/designs"
         },
         {
-          "label": "EUIPO RCD (EU-Design)",
-          "url": "https://euipo.europa.eu/ohimportal/de/registered-community-design"
+          "label": "§ 21 DesignG (Aufschiebung)",
+          "url": "https://www.gesetze-im-internet.de/geschmmg_2004/__21.html"
         },
         {
-          "label": "WIPO Hague-Anmeldung (international)",
-          "url": "https://www.wipo.int/hague/en/"
+          "label": "EUIPO: Designs",
+          "url": "https://euipo.europa.eu/ohimportal/de/designs"
+        },
+        {
+          "label": "WIPO: Haager System",
+          "url": "https://www.wipo.int/en/web/hague-system/"
         }
       ],
       "extendedNotes": [
-        "Beauty/Fashion/Kitchen-Brands sollten Design-Schutz für Verpackung + Produkt-Form anmelden, schützt vor Lookalike-Konkurrenten.",
-        "Pro-Tipp: 'Hinterlegung ohne Veröffentlichung' (geheime Hinterlegung) für 30 Monate möglich, schützt während Markt-Validierung."
+        "Für Produktmarken mit eigener Form (Flaschen, Verpackungen, Gadgets) ist das Design oft das wichtigste Schutzrecht gegen Nachahmer.",
+        "Das DPMA prüft beim Design nur formal, nicht ob es neu ist. Im Streit muss sich das Design behaupten; eine kurze Recherche in DPMAregister und bei EUIPO vorher lohnt sich."
       ],
-      "description": "Schützt Erscheinungsbild eines Produkts: Form, Konturen, Farben, Oberflächen. Sweet-Spot für D2C-Brands (Verpackung, Produkt-Optik)."
+      "description": "Das eingetragene Design schützt das Aussehen eines Produkts: Form, Konturen, Farben, Oberflächen. Anmeldung beim DPMA ab 60 €, Schutz bis 25 Jahre."
     },
     "anwalt-vs-diy": {
       "checklist": [
-        "WIPANO-Förderung prüfen (BMWK, 50 % Zuschuss bis 16.500 € für Patent-Anwaltskosten)",
-        "Anwalt-Vergleich: 3 Erstberatungs-Termine (typisch kostenlos)",
-        "Erfahrung in deinem Tech-Bereich (Software vs. Mechanik vs. Chemie)",
-        "Erfolgsquote pro Anwalt erfragen (gute liegen bei 70-85 % Eintragung)"
+        "Erst prüfen: WIPANO-Förderung des Bundes für KMU (50 % Zuschuss, Modul 1 bis 10.000 €, Modul 2 bis 6.000 €), nur wenn in den letzten 3 Jahren kein Patent oder Gebrauchsmuster angemeldet wurde; Anträge bis 31.10.2027",
+        "Kostenlose Erfindererstberatung beim DPMA nutzen, bevor ihr eine Kanzlei beauftragt",
+        "2-3 Patentanwaltskanzleien mit Erfahrung in eurem Technikfeld vergleichen (Software, Mechanik, Chemie)",
+        "Angebot mit Festpreis für Anmeldung inklusive Ansprüche und Zeichnungen erfragen",
+        "Klären, wer Fristen überwacht (Prüfungsantrag, Priorität, Jahresgebühren)"
       ],
       "externalLinks": [
         {
-          "label": "Patentanwaltskammer (Anwalts-Verzeichnis)",
+          "label": "Patentanwaltskammer (Patentanwaltssuche)",
           "url": "https://www.patentanwalt.de"
+        },
+        {
+          "label": "WIPANO beim Projektträger Jülich",
+          "url": "https://www.ptj.de/projektfoerderung/wipano-wissens-und-technologietransfer-durch-patente-und-normen"
+        },
+        {
+          "label": "DPMA: Erfindererstberatung",
+          "url": "https://www.dpma.de/service/kundenservice/erfindererstberatung"
         }
       ],
       "extendedNotes": [
-        "DIY-tauglich: Gebrauchsmuster (einfache Form), Design (visuell), kleine Patent-Anmeldungen mit eigener Recherche.",
-        "Anwalt-Pflicht: komplexe Patente, EP-/PCT-Anmeldung, Patent-Streit, internationale Strategien.",
-        "Patent-Anwalt-Kosten: 3.000-10.000 € pro DE-Patent, 8.000-20.000 € pro EP-Patent (inkl. Beschreibung + Ansprüche + Eintragungs-Begleitung).",
-        "Förderung WIPANO: BMWK-Programm fördert Patent-Anwalt-Kosten 50 % bis 16.500 € (Voraussetzung: KMU). Game-Changer für Tech-Startups."
+        "Selbst machbar: Design (vor allem Bilder und Erzeugnisangabe), einfache Gebrauchsmuster, eigene Vorrecherche.",
+        "Besser mit Patentanwalt: Patentansprüche, EP- und PCT-Anmeldungen, Streit um Verletzungen, internationale Strategie. Formulierungsfehler in den Ansprüchen lassen sich nach der Anmeldung kaum reparieren.",
+        "Kosten: Eine deutsche Patentanmeldung mit Anwalt kostet je nach Komplexität meist mehrere Tausend Euro (Richtwert 3.000-10.000 €); europäische Anmeldungen ein Vielfaches.",
+        "WIPANO: Förderfähig sind Leistungen externer Dienstleister, z. B. Recherche, Patentanwalt und Verwertungskonzept. Stellt den Antrag, bevor ihr Aufträge vergebt."
       ],
-      "description": "DIY möglich für Gebrauchsmuster + Design. Patent ist DIY-fähig aber riskant (technische Sprache). Anwalt für komplexe Patente Pflicht."
+      "description": "Design und einfache Gebrauchsmuster lassen sich selbst anmelden. Bei Patenten entscheiden die Ansprüche über den Wert des Schutzes, dafür lohnt sich eine Patentanwältin; WIPANO übernimmt für KMU die Hälfte bestimmter Kosten."
     },
     "verteidigung-durchsetzung": {
       "checklist": [
-        "Watch-Setup: regelmäßige Monitoring-Recherche nach ähnlichen Patenten + Produkten",
-        "Verletzungs-Indikatoren: Konkurrenz-Produkt am Markt mit ähnlichen technischen Merkmalen",
-        "Erste Maßnahme: Cease-and-Desist (C&D) durch Patent-Anwalt, kostengünstig, oft erfolgreich",
-        "Lizenz-Verhandlung als Alternative zu Klage: Gegenseite zahlt 2-5 % Royalty + Anerkennung",
-        "Klage als Letztes Mittel: 50-500k € Kosten, 1-3 Jahre Dauer, 50-70 % Erfolgsquote",
-        "Zoll-Beschlagnahme bei Import-Plagiaten via Zollanwalt (DPMA-Eintragung Pflicht)",
-        "Patent-Pool: Beitritt zu Konsortien gegen Plagiate (Branchen-Initiativen)"
+        "Markt beobachten: Wettbewerbsprodukte, Marktplätze, neue Anmeldungen in DEPATISnet oder DPMAregister",
+        "Verletzung prüfen lassen, bevor ihr reagiert; ein Gebrauchsmuster vorher recherchieren, weil die Gegenseite die Löschung beantragen kann",
+        "Erster Schritt bei Patenten oft eine Berechtigungsanfrage (höflicher Hinweis auf euer Schutzrecht), bei klarer Verletzung eine Abmahnung durch die Anwältin",
+        "Lizenz statt Streit: Gegenseite zahlt für die Nutzung",
+        "Gerichtsverfahren als letztes Mittel; Kosten nach Streitwert, Patentverfahren sind teuer und dauern",
+        "Zoll einschalten: Grenzbeschlagnahmeantrag für Patent, Gebrauchsmuster und Design, gebührenfrei, gilt zunächst 1 Jahr und lässt sich verlängern",
+        "Auf Amazon und anderen Marktplätzen die Meldewege für Schutzrechtsverletzungen nutzen"
       ],
       "externalLinks": [
         {
-          "label": "Wettbewerbszentrale",
-          "url": "https://www.wettbewerbszentrale.de"
+          "label": "Zoll: Antrag auf Grenzbeschlagnahme (EU-Recht)",
+          "url": "https://www.zoll.de/DE/Fachthemen/Verbote-Beschraenkungen/Gewerblicher-Rechtsschutz/Marken-und-Produktpiraterie/Antrag/Antrag-nach-Gemeinschaftsrecht/antrag-nach-gemeinschaftsrecht_node.html"
+        },
+        {
+          "label": "DPMA-Register",
+          "url": "https://register.dpma.de"
         }
       ],
-      "warning": "Patent ohne Durchsetzung ist wertlos. Setze von Tag 1 Watch-Service auf, sonst Plagiate etablieren sich + Klage wird teurer.",
-      "description": "IP ist nur wertvoll wenn durchgesetzt. Verletzungs-Klagen + Cease-and-Desist sind Tools. Patent-Pool + Lizenz-Verhandlungen alternative Strategien."
+      "warning": "Eine unberechtigte Abmahnung aus einem Schutzrecht, das einer Prüfung nicht standhält, kann euch selbst Schadensersatz kosten. Prüft vor jeder Abmahnung, ob euer Schutzrecht hält, besonders bei ungeprüften Gebrauchsmustern.",
+      "description": "Ein Schutzrecht hilft nur, wenn ihr es durchsetzt. Beobachtet den Markt, reagiert gestuft (Hinweis, Abmahnung, Lizenz, Klage) und nutzt den Zoll gegen importierte Nachahmungen."
     }
   },
   "ma-sell-side": {
@@ -16238,258 +16561,432 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "hiring-festanstellung": {
     "recruiting-stellenausschreibung": {
       "checklist": [
-        "Job-Profil: 3 Must-Haves + 3 Nice-to-Haves + Gehaltsband (z.B. 55-65k Senior-Dev)",
-        "Stellenanzeige: 1 starke Headline + Outcome (was wird der MA bewirken) + Stack/Tools + Benefits",
-        "AGG-konform formulieren: keine Diskriminierung (m/w/d Pflicht, keine Alters-/Herkunfts-Angaben)",
-        "Channels: Stepstone/Indeed (Volumen), LinkedIn (Senior), Honeypot/GitHub (Dev), Empfehlungen (beste Quality)",
-        "Interview-Prozess: 1) Screening-Call 30 min, 2) Fachgespräch 60-90 min, 3) Probearbeit/Case, 4) Founder-Final",
-        "Bias-Reduktion: strukturierte Fragen + 2 Interviewer + Scorecard pro Kandidat",
-        "Time-to-Hire-Ziel: 4-6 Wochen von Ausschreibung bis Vertragsunterschrift"
+        "Jobprofil: 3 Muss- und 3 Kann-Anforderungen plus Gehaltsband",
+        "Anzeige: Jobtitel (m/w/d), was die Person bewirken soll, Werkzeuge, Rahmenbedingungen, Gehaltsband",
+        "AGG-konform formulieren: keine Alters-, Herkunfts- oder Geschlechtsvorgaben",
+        "Kanäle: Empfehlungen, Jobsuche der Bundesagentur für Arbeit, StepStone/Indeed (Breite), LinkedIn (Fach- und Senior-Rollen), Multiposting über JOIN",
+        "Interviewablauf: Screening (30 min), Fachgespräch (60-90 min), Aufgabe oder bezahlter Probetag, Abschlussgespräch",
+        "Zwei Interviewer und ein Bewertungsbogen pro Kandidat",
+        "Zeitplan: Ziel 4-6 Wochen von Anzeige bis Unterschrift"
       ],
       "externalLinks": [
         {
-          "label": "Stepstone (Mainstream)",
+          "label": "Jobsuche der Bundesagentur für Arbeit (Stellenangebot melden)",
+          "url": "https://www.arbeitsagentur.de/unternehmen/arbeitskraefte/stellenangebot-melden"
+        },
+        {
+          "label": "StepStone",
           "url": "https://www.stepstone.de"
         },
         {
-          "label": "LinkedIn (Tech/Mid+)",
+          "label": "LinkedIn",
           "url": "https://www.linkedin.com"
         },
         {
-          "label": "Indeed (Volumen)",
+          "label": "Indeed",
           "url": "https://www.indeed.de"
         },
         {
-          "label": "Honeypot (Dev-spezifisch)",
-          "url": "https://www.honeypot.io"
+          "label": "JOIN (Anbieterprofil)",
+          "url": "/anbieter/join-com"
+        },
+        {
+          "label": "Workwise (Anbieterprofil)",
+          "url": "/anbieter/workwise"
         }
       ],
       "extendedNotes": [
-        "**Empfehlungs-Quote**: 30-40 % aller Hires kommen über Netzwerk, günstigster Kanal mit höchster Retention",
-        "**Probearbeit-Tag bezahlen**: 200-500 € für 1 Tag → zeigt Wertschätzung + senkt Bias",
-        "**Red Flags im Interview**: Lästern über Ex-AG, fehlende Selbstreflexion, unklare Lücken im Lebenslauf"
+        "**Selbst oder abgeben**: Selbst rekrutieren kostet vor allem Zeit (Anzeige, Sichtung, Gespräche). Vermittler wie Workwise berechnen z. B. 14 % des Bruttojahreszielgehalts nur bei Einstellung (Stand 12/2026); klassische Headhunter meist mehr. Achtet auf eine Nachbesetzungsgarantie, falls die Person in der Probezeit geht.",
+        "**Probetag bezahlen**: Ein Probetag mit echter Arbeit ist ein kurzes Arbeitsverhältnis, also Mindestlohn und Unfallversicherung.",
+        "**Warnsignale im Gespräch**: Lästern über frühere Arbeitgeber, keine eigenen Fehler benennen können, widersprüchliche Angaben."
       ]
     },
     "arbeitsvertrag": {
       "checklist": [
-        "Standard-Klauseln: Position, Aufgaben, Gehalt, Urlaub (20-30 Tage), Arbeitszeit, Probezeit (6 Monate)",
-        "Befristung: max 2 Jahre ohne Grund (sachgrundlos befristet), danach unbefristet ODER Sachgrund nötig",
-        "Probezeit-Klausel: 6 Monate mit 2-Wochen-Kündigungsfrist (statt 4 Wochen ab Mon 7)",
-        "Wettbewerbsverbot: nur mit Karenz-Entschädigung wirksam (50 % Gehalt für Dauer), oft nicht sinnvoll bei Junior-Hires",
-        "Geheimhaltungs-Klausel: für IP-Schutz + Customer-Data-Protection",
-        "Probezeit-Optionen: nach 6 Monaten Wechsel zu KSchG-Schutz (= viel schwerer kündbar), Probe genau nutzen"
+        "Inhalt: Tätigkeit, Beginn, Arbeitsort, Arbeitszeit, Gehalt und Fälligkeit, Urlaub, Probezeit, Kündigungsfristen, Hinweis auf Tarifverträge falls anwendbar",
+        "Nachweisgesetz einhalten: wesentliche Bedingungen spätestens am ersten Arbeitstag, Rest nach 7 Tagen bzw. 1 Monat; Textform mit Empfangsbestätigung ist seit 2025 zulässig (§ 2 NachwG)",
+        "Befristung nur schriftlich (§ 14 Abs. 4 TzBfG): ohne Sachgrund bis 2 Jahre, max. 3 Verlängerungen; in den ersten 4 Jahren nach Unternehmensgründung bis 4 Jahre (§ 14 Abs. 2a TzBfG). Wer schon einmal bei euch angestellt war, kann nicht sachgrundlos befristet werden.",
+        "Probezeit 6 Monate mit 2 Wochen Kündigungsfrist (§ 622 Abs. 3 BGB)",
+        "Urlaub: gesetzlich mindestens 20 Arbeitstage bei 5-Tage-Woche (§ 3 BUrlG)",
+        "Wettbewerbsverbot nach Ende: nur mit Karenzentschädigung (mind. 50 % der letzten Bezüge, max. 2 Jahre, §§ 74, 74a HGB); bei Junior-Rollen meist unnötig",
+        "Geheimhaltung und Rechte an Arbeitsergebnissen (Software: § 69b UrhG; Erfindungen: Arbeitnehmererfindungsgesetz)",
+        "Gehalt: mindestens Mindestlohn 13,90 €/Std. (2026), 14,60 €/Std. ab 2027"
       ],
       "externalLinks": [
         {
-          "label": "Bundesagentur für Arbeit",
-          "url": "https://www.arbeitsagentur.de"
+          "label": "§ 2 NachwG",
+          "url": "https://www.gesetze-im-internet.de/nachwg/__2.html"
         },
         {
-          "label": "Arbeitsrecht-Anwalts-Suche",
+          "label": "§ 14 TzBfG",
+          "url": "https://www.gesetze-im-internet.de/tzbfg/__14.html"
+        },
+        {
+          "label": "Anwaltssuche (anwalt.de)",
           "url": "https://www.anwalt.de"
         }
+      ],
+      "extendedNotes": [
+        "**Selbst oder abgeben**: Eine Vorlage aus HR-Software ist ein Startpunkt. Eine Anwältin prüft und passt einmal eine Mastervorlage an (Richtwert 800-2.500 €); danach füllt ihr sie je Hire selbst aus.",
+        "**Gute Vorlage erkennt ihr daran**, dass sie das Nachweisgesetz vollständig abdeckt, keine pauschale Abgeltung aller Überstunden enthält und Ausschlussfristen so formuliert, dass Mindestlohnansprüche ausgenommen sind."
       ]
     },
     "sozialvers-anmeldung": {
       "checklist": [
-        "Betriebsnummer beantragen: bei BA (Bundesagentur für Arbeit) → Pflicht-Voraussetzung für SV-Meldungen",
-        "Krankenkasse anmelden: bei der Krankenkasse des MA (Wunsch-Kasse)",
-        "DRV-Anmeldung: über SV-Meldeverfahren automatisch via Krankenkasse",
-        "Berufsgenossenschaft (BG): branchen-spezifisch (z.B. VBG für Verwaltung, BG Verkehr für Logistik)",
-        "Lohnsteuer-Anmeldung: monatlich bei FA via ELSTER",
-        "SV-Beiträge: ~21 % AG-Anteil zusätzlich zum Bruttogehalt (KV + RV + ALV + PV)",
-        "Lohn-Buchhaltung: extern via Lexoffice/sevDesk/DATEV ODER eigener Lohn-Buchhalter (30-100 €/Mon)"
+        "Betriebsnummer beim Betriebsnummern-Service der Bundesagentur für Arbeit beantragen (Voraussetzung für jede Meldung)",
+        "Unfallversicherung: Anmeldung bei der zuständigen Berufsgenossenschaft binnen einer Woche nach Beginn des Unternehmens (§ 192 SGB VII); die BG findet ihr über die DGUV",
+        "Krankenkasse des Mitarbeiters ist die Einzugsstelle; sie leitet Renten-, Arbeitslosen- und Pflegeversicherung weiter",
+        "Anmeldung mit der ersten Lohnabrechnung, spätestens 6 Wochen nach Beschäftigungsbeginn (§ 6 DEÜV); in Sofortmelde-Branchen vor Arbeitsbeginn (§ 28a Abs. 4 SGB IV)",
+        "Lohnsteuer: elektronische Lohnsteuerabzugsmerkmale (ELStAM) abrufen, Lohnsteuer-Anmeldung über ELSTER",
+        "Arbeitgeberanteil 2026 rund 21 % des Bruttos: KV 7,3 % plus halber Zusatzbeitrag der Kasse, RV 9,3 %, ALV 1,3 %, PV 1,8 %",
+        "Dazu Umlagen: U1 (Lohnfortzahlung, Betriebe bis 30 Beschäftigte), U2 (Mutterschaft), Insolvenzgeldumlage 0,15 %, plus BG-Beitrag",
+        "Lohnabrechnung selbst mit Software oder über die Steuerkanzlei"
       ],
       "externalLinks": [
         {
-          "label": "DRV (Rentenversicherung)",
-          "url": "https://www.deutsche-rentenversicherung.de"
+          "label": "Betriebsnummern-Service (BA)",
+          "url": "https://www.arbeitsagentur.de/unternehmen/betriebsnummern-service"
         },
         {
-          "label": "ELSTER (Lohnsteuer)",
+          "label": "Berufsgenossenschaft finden (DGUV)",
+          "url": "https://www.dguv.de/de/bg-uk-lv/index.jsp"
+        },
+        {
+          "label": "ELSTER",
           "url": "https://www.elster.de"
+        },
+        {
+          "label": "Lexware Lohn & Gehalt (Anbieterprofil)",
+          "url": "/anbieter/lexware-lohn-gehalt"
+        },
+        {
+          "label": "DATEV LODAS (Anbieterprofil)",
+          "url": "/anbieter/datev-lodas"
+        },
+        {
+          "label": "HeavenHR (Anbieterprofil)",
+          "url": "/anbieter/heavenhr"
         }
+      ],
+      "extendedNotes": [
+        "**Selbst oder abgeben** (Preise Stand 12/2026 laut Anbieterseiten): Lexware Lohn & Gehalt ab 12,90 €/Monat zzgl. MwSt., HeavenHR Lohnabrechnung 12,50 € je Mitarbeiter/Monat, DATEV LODAS über die Steuerkanzlei zu deren Preis. Selbst abrechnen spart Geld, kostet aber Einarbeitung; Fehler bei Meldungen fallen erst bei der Betriebsprüfung auf.",
+        "**Beiträge sind fällig** am drittletzten Bankarbeitstag des laufenden Monats. Den Beitragsnachweis schickt ihr vorher an die Krankenkasse."
       ]
     },
     "probezeit-management": {
-      "warning": "Nach 6 Monaten Probezeit gilt KSchG (Kündigungsschutz-Gesetz), Kündigung nur mit social-justified Grund + Sozialauswahl. PRE-KSCHG-PHASE für definitive Entscheidung nutzen.",
+      "warning": "Kündigungsschutz gilt nach 6 Monaten Beschäftigung, aber nur in Betrieben mit in der Regel mehr als 10 Arbeitnehmern (§§ 1, 23 KSchG). Die Kündigung muss vor Ablauf der 6 Monate zugehen.",
       "extendedNotes": [
-        "**Probezeit-Optionen**: Standard 6 Monate, max 6 Monate erlaubt. Kündigungsfrist 2 Wochen (statt 4 Wochen)",
-        "**Probezeit-Check-Routine**: Monat 1, 3, 5 strukturierte Reviews mit klaren Outcomes",
-        "**KSchG-Schutz nach 6 Monaten + Betriebsgröße >10 MA**: Kündigung nur 3 Gründe: betriebsbedingt, verhaltensbedingt, personenbedingt + Sozialauswahl",
-        "**Befristung als Alternative**: 2 Jahre sachgrundlos befristet → in 2 Jahren entscheiden ob entfristen oder beenden",
-        "**Worst-Case-Wechsel**: nach 6 Monaten Kündigung kann zu Abfindung 0,5 Monatsgehälter pro Beschäftigungs-Jahr werden (Vergleich vor Arbeitsgericht)"
+        "**Probezeit**: höchstens 6 Monate, Kündigungsfrist 2 Wochen (§ 622 Abs. 3 BGB)",
+        "**Reviews**: Monat 1, 3 und 5 mit klaren, schriftlich festgehaltenen Zielen",
+        "**Kündigungsschutz**: nur mit personen-, verhaltens- oder betriebsbedingtem Grund; bei betriebsbedingter Kündigung zusätzlich Sozialauswahl",
+        "**Mitarbeiter zählen** (§ 23 KSchG): Teilzeit bis 20 Std. = 0,5, bis 30 Std. = 0,75, Azubis zählen nicht",
+        "**Befristung als Alternative**: In den ersten 4 Jahren nach Gründung sind sachgrundlose Befristungen bis 4 Jahre möglich (§ 14 Abs. 2a TzBfG)",
+        "**Abfindung**: kein allgemeiner gesetzlicher Anspruch. Wird sie gezahlt, ist 0,5 Monatsgehälter pro Jahr eine verbreitete Orientierung (§ 1a KSchG nennt genau diesen Wert für seinen Sonderfall)."
       ],
-      "description": "6-Monate-Probezeit GENAU nutzen. Nach Probezeit greift KSchG → viel schwerer kündbar."
+      "description": "Nutzt die Probezeit für eine bewusste Entscheidung. Danach greift in Betrieben mit mehr als 10 Arbeitnehmern das Kündigungsschutzgesetz."
     },
     "onboarding": {
       "checklist": [
-        "Tag 1: Welcome-Pack (Laptop, Logins, Zugangsdaten), 1-h-Onboarding-Call mit Founder",
-        "Woche 1: Office-Tour (auch remote via Loom), Tool-Stack-Walkthrough, 5 Wichtige People-Intros",
-        "Woche 2-4: Buddy-System (1 Senior-MA als Mentor), Shadow-Tasks, kleine erste Verantwortung",
-        "Monat 1-Review: 1-zu-1 mit Founder, Feedback in beide Richtungen, Klärung Erwartungen",
-        "Monat 3-Review: erste echte KPI-Performance-Check, Adjust-Erwartungen wenn nötig",
-        "Monat 6-Review: Probezeit-Ende-Entscheidung (Continue / Befristen / Entlassen)",
-        "Documentation: Onboarding-Doc in Notion mit allen wichtigen Infos → Skalierbar für Hire 2-10"
+        "Vor Tag 1: Steuer-ID, Sozialversicherungsnummer, Krankenkasse, Bankverbindung, ggf. Aufenthaltstitel einsammeln",
+        "Tag 1: Laptop, Zugänge, Begrüßung durch Gründer",
+        "Woche 1: Werkzeuge, Abläufe, 5 wichtige Ansprechpartner",
+        "Woche 2-4: Buddy aus dem Team, erste eigene Aufgabe",
+        "Monat 1: Gespräch mit Gründer, Erwartungen klären",
+        "Monat 3: erste Ziele prüfen",
+        "Monat 5: Probezeit-Entscheidung (die Kündigung müsste vor Ablauf des 6. Monats zugehen)",
+        "Onboarding-Dokument pflegen, damit Hire 2 bis 10 schneller geht"
       ],
-      "description": "Strukturiertes Onboarding ist Retention-Hebel. Mitarbeiter die schlecht onboarded werden quitten 2-3x häufiger in Jahr 1."
+      "description": "Geplante Einarbeitung mit festen Gesprächsterminen. Der Monat-5-Termin ist der wichtigste, weil dann die Probezeit-Entscheidung fällt."
     },
     "trennung-kuendigung": {
       "checklist": [
-        "Trennungs-Entscheidung dokumentieren: Performance-Issues + Gespräche + Verbesserungs-Versuche",
-        "Probezeit-Kündigung: 2 Wochen Frist, kein Grund nötig (innerhalb 6 Monaten)",
-        "Verhaltens-Kündigung: Abmahnung Pflicht (mind. 1×, oft 2×) bevor Kündigung möglich",
-        "Aufhebungsvertrag: oft besser als Kündigung, keine Sperrzeit ALG bei einvernehmlich + Abfindung-Klausel",
-        "Abfindungs-Bandbreite: 0,5-1 Monatsgehalt pro Beschäftigungs-Jahr (Faustregel, kein gesetzlicher Anspruch)",
-        "Freistellung: ab Kündigungs-Ausspruch unwiderruflich freistellen → kein Wissensabfluss, Resturlaub abgegolten",
-        "Abmeldung Sozialversicherung: Krankenkasse + BG + Lohnsteuer-Schluss-Meldung via ELSTER",
-        "Arbeitszeugnis erstellen: qualifiziertes Zeugnis ist Pflicht, neutrale Sprache, keine geheimen Codes"
+        "Gründe und Gespräche dokumentieren (Leistung, Verhalten, Verbesserungsversuche)",
+        "Kündigung nur schriftlich mit eigenhändiger Unterschrift, nicht per E-Mail oder WhatsApp (§ 623 BGB); Zugang nachweisbar machen (Bote)",
+        "Probezeit: 2 Wochen Frist; ohne Kündigungsschutz ist kein Grund nötig",
+        "Verhaltensbedingte Kündigung: in der Regel vorher abmahnen",
+        "Aufhebungsvertrag: ebenfalls schriftlich (§ 623 BGB). Für den Mitarbeiter kann er eine Sperrzeit beim Arbeitslosengeld von bis zu 12 Wochen auslösen (§ 159 SGB III), deshalb wird oft eine Abfindung verhandelt",
+        "Freistellung: Resturlaub ausdrücklich anrechnen, sonst muss er abgegolten werden",
+        "Abmeldung bei der Krankenkasse mit der nächsten Lohnabrechnung, spätestens 6 Wochen nach Ende (§ 8 DEÜV)",
+        "Lohnsteuerbescheinigung elektronisch übermitteln",
+        "Arbeitszeugnis: einfaches Zeugnis ist Pflicht, ein qualifiziertes (mit Leistung und Verhalten) auf Verlangen (§ 109 GewO); keine versteckten Codes"
       ],
       "externalLinks": [
         {
-          "label": "Bundesagentur, Pflichten bei Trennung",
-          "url": "https://www.arbeitsagentur.de"
+          "label": "§ 623 BGB (Schriftform)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__623.html"
+        },
+        {
+          "label": "§ 159 SGB III (Sperrzeit)",
+          "url": "https://www.gesetze-im-internet.de/sgb_3/__159.html"
+        },
+        {
+          "label": "§ 109 GewO (Zeugnis)",
+          "url": "https://www.gesetze-im-internet.de/gewo/__109.html"
         }
       ],
-      "warning": "Nach 6 Monaten Probezeit + Betrieb >10 MA: KSchG-Schutz aktiv → Kündigung nur mit triftigem Grund (verhaltens-, personen-, betriebsbedingt) + Sozialauswahl. Risiko Kündigungsschutz-Klage hoch.",
+      "warning": "Mit Kündigungsschutz (mehr als 6 Monate beschäftigt, Betrieb mit mehr als 10 Arbeitnehmern) braucht jede Kündigung einen sozial gerechtfertigten Grund. Der Mitarbeiter hat 3 Wochen Zeit für eine Kündigungsschutzklage (§ 4 KSchG).",
       "extendedNotes": [
-        "**KSchG-Schutz greift bei**: >6 Monate Beschäftigung UND >10 Mitarbeiter im Betrieb (Vollzeit-Äquivalente).",
-        "**Sperrzeit ALG vermeiden**: Aufhebungsvertrag mit Abfindung in Höhe einer ordentlichen Kündigungsfrist UND klarem betriebs-/verhaltensbedingten Hintergrund → keine Sperrzeit",
-        "**Massenentlassung**: ab 6 Kündigungen in 30 Tagen + >20 MA = §17 KSchG Anzeigepflicht bei BA"
+        "**Kündigungsschutz greift bei** mehr als 6 Monaten Beschäftigung und in der Regel mehr als 10 Arbeitnehmern (§§ 1, 23 KSchG).",
+        "**Sperrzeit**: 12 Wochen bei Arbeitsaufgabe ohne wichtigen Grund (§ 159 Abs. 3 SGB III). Ob ein wichtiger Grund vorliegt, prüft die Arbeitsagentur im Einzelfall.",
+        "**Massenentlassung**: In Betrieben mit mehr als 20 und weniger als 60 Arbeitnehmern ist eine Anzeige bei der Agentur für Arbeit Pflicht, bevor mehr als 5 Arbeitnehmer innerhalb von 30 Tagen entlassen werden (§ 17 KSchG)."
       ],
-      "description": "Trennungs-Gespräch + KSchG-konforme Kündigung + Aufhebungsvertrag-Alternative. Saubere Trennungen schützen vor Klagen."
+      "description": "Trennung sauber vorbereiten: Gründe dokumentieren, Kündigung schriftlich und fristgerecht zustellen oder einen Aufhebungsvertrag verhandeln, danach Abmeldung und Zeugnis."
     }
   },
   "hiring-freelancer": {
-    "werkvertrag-sauber aufgesetzt": {
+    "werkvertrag-rechtssicher": {
       "checklist": [
-        "Werkvertrag-Pflicht: konkrete Werk-Definition (z.B. 'Fertige iOS-App nach Spec X')",
-        "Dienstvertrag (§611 BGB) als Alternative: Zeit-/Beratungs-Leistung ohne fixiertes Ergebnis. Höheres Scheinselbst-Risiko",
-        "Werk-Übergabe + Abnahme-Klausel: Werk gilt als geliefert nach schriftlicher Abnahme",
-        "Eigenverantwortlichkeit: Freelancer entscheidet selbst über Arbeitszeit + Arbeitsort + Methode",
-        "Mehrere Auftraggeber: Klausel im Vertrag dass Freelancer auch für andere arbeitet (Anti-Scheinselbst)",
-        "Haftung: für Werk-Mängel + Folgeschäden, kann begrenzt werden",
-        "Geheimhaltungs-Klausel: für Customer-Data + IP-Schutz"
+        "Werk konkret beschreiben: Ergebnis, Abnahmekriterien, Termin (z. B. 'iOS-App nach Spezifikation X, Version 1.0')",
+        "Abnahme regeln: Werk gilt nach Abnahme als geliefert; Fristen für Mängelrügen",
+        "Dienstvertrag (§ 611 BGB) als Alternative für Beratung oder laufende Leistung nach Zeit",
+        "Vergütung: Festpreis oder Meilensteine beim Werkvertrag, Stundensatz beim Dienstvertrag",
+        "Nutzungsrechte ausdrücklich einräumen: ausschließlich, zeitlich und räumlich unbeschränkt, inklusive Bearbeitung. Das Urheberrecht selbst ist nicht übertragbar (§ 29 UrhG), und die automatische Rechteregel für Software gilt nur für Angestellte (§ 69b UrhG)",
+        "Herausgabe von Quellcode, Rohdateien und Zugängen regeln",
+        "Freelancer bestimmt Ort, Zeit und Arbeitsweise selbst; keine festen Präsenzzeiten, kein Platz im Dienstplan",
+        "Verarbeitet der Freelancer personenbezogene Daten für euch: Vertrag zur Auftragsverarbeitung (AVV, Art. 28 DSGVO)",
+        "Haftung begrenzen und Nachweis einer Berufshaftpflicht verlangen",
+        "Vertraulichkeit und Kündigung/Laufzeit"
       ],
       "externalLinks": [
         {
-          "label": "BGB §631 (Werkvertrag)",
+          "label": "§ 631 BGB (Werkvertrag)",
           "url": "https://www.gesetze-im-internet.de/bgb/__631.html"
         },
         {
-          "label": "DRV-Statusfeststellungs-Antrag",
-          "url": "https://www.deutsche-rentenversicherung.de"
+          "label": "§ 29 UrhG (Nutzungsrechte statt Übertragung)",
+          "url": "https://www.gesetze-im-internet.de/urhg/__29.html"
+        },
+        {
+          "label": "DRV: Statusfeststellungsverfahren",
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Arbeitnehmer-und-Selbststaendige/03_Selbststaendige/statusfeststellungsverfahren"
+        },
+        {
+          "label": "→ Tool: Scheinselbstständigkeit prüfen",
+          "url": "/tools/scheinselbststaendigkeit"
         }
+      ],
+      "extendedNotes": [
+        "Ob jemand selbstständig ist, entscheidet die gelebte Praxis, nicht die Überschrift des Vertrags. Ein perfekter Werkvertrag hilft nicht, wenn der Freelancer faktisch wie ein Teammitglied geführt wird.",
+        "Berufshaftpflicht für Freelancer bieten z. B. exali und Hiscox an (siehe Anbieterprofile). Fragt nach einer aktuellen Police, wenn der Auftrag Schaden anrichten kann (Code, Daten, Kampagnen)."
       ]
     },
     "scheinselbst-vermeidung": {
-      "warning": "Scheinselbstständigkeit-Aufdeckung = Nachzahlung 4-Jahre-Sozialversicherungs-Beiträge (AG + AN-Anteil) + Strafverfahren wegen Vorenthaltens von Sozialbeiträgen (§266a StGB). EXISTENZBEDROHEND.",
+      "checklist": [
+        "Weisungen: Bestimmt ihr Zeit, Ort oder Art der Arbeit im Detail?",
+        "Eingliederung: feste Arbeitszeiten, Firmen-Mailadresse, Pflicht zu Team-Meetings, Vertretung von Angestellten?",
+        "Unternehmerisches Risiko: eigene Arbeitsmittel, eigene Kunden, Festpreis statt Stundenlohn, eigener Marktauftritt?",
+        "Macht die Person dasselbe wie Angestellte im Team? Dann besonders genau prüfen",
+        "Dauer und Umfang: Vollzeit über Monate für nur einen Auftraggeber erhöht das Risiko",
+        "Im Zweifel Statusfeststellung bei der DRV Bund beantragen (§ 7a SGB IV), schriftlich oder elektronisch, auch schon vor Beginn (§ 7a Abs. 4a)",
+        "Antrag binnen eines Monats nach Beginn: Stellt die DRV eine Beschäftigung fest, beginnt die Versicherungspflicht erst mit der Entscheidung, wenn der Freelancer zustimmt und selbst für Krankheit und Alter vorgesorgt hat (§ 7a Abs. 5)",
+        "Widerspruch und Klage gegen die Entscheidung haben aufschiebende Wirkung (§ 7a Abs. 6)",
+        "Bei vielen gleichartigen Aufträgen: Die DRV äußert sich auf Antrag gutachterlich zu gleichen Auftragsverhältnissen (§ 7a Abs. 4b)"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 7 SGB IV (Beschäftigung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_4/__7.html"
+        },
+        {
+          "label": "§ 7a SGB IV (Statusfeststellung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_4/__7a.html"
+        },
+        {
+          "label": "DRV: Statusfeststellungsverfahren",
+          "url": "https://www.deutsche-rentenversicherung.de/DRV/DE/Rente/Arbeitnehmer-und-Selbststaendige/03_Selbststaendige/statusfeststellungsverfahren"
+        },
+        {
+          "label": "→ Tool: Scheinselbstständigkeit prüfen",
+          "url": "/tools/scheinselbststaendigkeit"
+        }
+      ],
+      "warning": "Stellt die DRV bei einer Betriebsprüfung eine Beschäftigung fest, fordert sie Beiträge für bis zu 4 Jahre nach, bei Vorsatz bis zu 30 Jahre (§ 25 SGB IV), dazu Säumniszuschläge von 1 % je angefangenem Monat (§ 24 SGB IV). Den Arbeitnehmeranteil könnt ihr nur über die nächsten drei Gehaltszahlungen zurückholen (§ 28g SGB IV), meist tragt ihr ihn also selbst. Bei Vorsatz droht ein Strafverfahren (§ 266a StGB).",
       "extendedNotes": [
-        "**Top-5-Scheinselbst-Indikatoren**: 1) >5/6 Umsatz von 1 Auftraggeber, 2) fester Arbeitsort beim Auftraggeber, 3) Weisungsgebundenheit, 4) Eingliederung in Auftraggeber-Organisation, 5) keine eigene Infrastruktur",
-        "**Anti-Scheinselbst**: Freelancer hat 3+ Auftraggeber gleichzeitig, eigenes Office/Büro, eigenes Equipment, eigene Werkverträge",
-        "**Statusfeststellungs-Verfahren**: vor Engagement bei DRV einreichen (kostenfrei), gibt rechtliche Sicherheit ob Selbstständig oder Scheinselbst",
-        "**Worst-Case-Math**: Freelancer 5k €/Mon × 12 Mon × 4 Jahre × 40 % SV (AG+AN) = 96k € Nachzahlung + Strafe + Anwalt",
-        "**Safe-Practice**: Vertrag dokumentiert mehrere Auftraggeber, Werkverträge statt Dienstverträge, Eigenes Equipment"
+        "**Was das Gesetz sagt**: Anhaltspunkte für eine Beschäftigung sind eine Tätigkeit nach Weisungen und die Eingliederung in die Arbeitsorganisation (§ 7 Abs. 1 SGB IV). Die DRV wägt alle Umstände des Einzelfalls ab.",
+        "**Die 5/6-Regel** betrifft eigentlich etwas anderes: Selbstständige ohne eigene versicherungspflichtige Angestellte, die auf Dauer und im Wesentlichen nur für einen Auftraggeber arbeiten, sind selbst rentenversicherungspflichtig (§ 2 Satz 1 Nr. 9 SGB VI). Als Faustwert für 'im Wesentlichen' kursieren 5/6 der Einnahmen. Für euch ist das ein Warnsignal, aber kein automatischer Beweis für Scheinselbstständigkeit.",
+        "**Kosten**: Für das Verfahren bei der DRV fallen keine Gebühren an (§ 64 SGB X).",
+        "**Rechenbeispiel (vereinfacht)**: 5.000 € Honorar im Monat über 2 Jahre, Gesamtsozialversicherungsbeitrag grob 40 %, ergibt rund 48.000 € Nachzahlung, dazu Säumniszuschläge und gegebenenfalls Lohnsteuer.",
+        "**Gute Praxis**: mehrere Auftraggeber beim Freelancer, eigenes Equipment, Projektpreise, keine Einbindung in Dienstpläne, Statusfeststellung bei langen Vollzeit-Einsätzen."
       ]
     },
     "rechnungsstellung": {
       "checklist": [
-        "Freelancer-Rechnung: mit USt-ID, fortlaufende Rechnungs-Nr, Leistung + Datum + Brutto/Netto",
-        "Standard-USt: 19 % (Beratung, Programming, Design)",
-        "Kleinunternehmer §19 UStG-Hinweis bei KU-Freelancer (keine USt-Berechnung)",
-        "Reverse-Charge bei EU-B2B-Freelancern: §13b UStG-Hinweis, USt-Schuldner ist Empfänger",
-        "Drittland-Freelancer (USA, UK Post-Brexit): Reverse-Charge bei B2B, keine USt-Ausweis",
-        "Zahlungsziel: Net-14 / Net-30 (Standard), schneller = bessere Beziehung"
+        "Pflichtangaben prüfen (§ 14 Abs. 4 UStG): Name und Anschrift beider Seiten, Steuernummer oder USt-IdNr., Datum, fortlaufende Nummer, Leistung und Zeitraum, Entgelt, Steuersatz und Steuerbetrag",
+        "Kleinunternehmer (Vorjahr bis 25.000 €, laufendes Jahr bis 100.000 € Umsatz, § 19 UStG) stellen ohne Umsatzsteuer in Rechnung, mit Hinweis auf die Steuerbefreiung",
+        "Freelancer aus dem EU-Ausland oder Drittland (B2B-Dienstleistung): keine deutsche Umsatzsteuer auf der Rechnung; ihr schuldet sie per Reverse Charge (§ 13b UStG) und zieht sie bei vollem Vorsteuerabzug gleich wieder ab. Eure USt-IdNr. muss auf der Rechnung stehen",
+        "E-Rechnung: Rechnungen inländischer Freelancer kommen ab 2027 grundsätzlich als E-Rechnung; wer im Vorjahr höchstens 800.000 € Umsatz hatte, darf bis Ende 2027 noch Papier oder PDF schicken (§ 27 Abs. 38 UStG)",
+        "Rechnungen 8 Jahre aufbewahren (§ 14b UStG)",
+        "Künstlersozialabgabe prüfen: Beauftragt ihr selbstständige Designer, Texter, Fotografen o. ä. für Werbung oder eigene Zwecke und übersteigen die Entgelte im Jahr 1.000 €, seid ihr abgabepflichtig (§ 24 Abs. 2 KSVG); Satz 2026: 4,9 %",
+        "KSK-Meldung der Entgelte des Vorjahres bis 31. März (§ 27 KSVG); die Abgabe fällt auch an, wenn der Freelancer selbst nicht in der KSK versichert ist (§ 25 KSVG)",
+        "Zahlungsziel vereinbaren (z. B. 14 oder 30 Tage)"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 14 UStG (Rechnungspflichtangaben)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__14.html"
+        },
+        {
+          "label": "§ 13b UStG (Reverse Charge)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__13b.html"
+        },
+        {
+          "label": "Künstlersozialkasse: Infos für Unternehmen",
+          "url": "https://www.kuenstlersozialkasse.de/unternehmen-und-verwerter"
+        },
+        {
+          "label": "§ 24 KSVG (Abgabepflicht)",
+          "url": "https://www.gesetze-im-internet.de/ksvg/__24.html"
+        },
+        {
+          "label": "→ Ratgeber E-Rechnung B2B",
+          "url": "/ratgeber/e-rechnung-pflicht-b2b-2026"
+        }
+      ],
+      "extendedNotes": [
+        "Die Künstlersozialabgabe ist der häufigste übersehene Posten bei Freelancern: Logo, Website-Design, Texte für Werbung, Fotos. Bei einer Betriebsprüfung durch die DRV wird sie nachgefordert. Die Abgabe ist 2026 auf 4,9 % gesunken (KSA-Verordnung 2026)."
       ]
     },
     "freelancer-pool": {
       "checklist": [
-        "Pro Skill-Set 3-5 Freelancer als Pool (z.B. 3 Programmierer, 3 Designer, 3 Texter)",
-        "Recruiting via Upwork (Mid-Market), Toptal (Premium), Fiverr (Bootstrap), LinkedIn-Outreach",
-        "Test-Project: 200-500 € initialer Auftrag um Quality + Fit zu prüfen",
-        "Verfügbarkeits-Tracking: monatlich kurz Check-in mit jedem Freelancer",
-        "Reorientation bei Skalierung: Top-Performer als 'Lead-Freelancer' positionieren, koordinieren andere Freelancer"
+        "Pro Kompetenz 3-5 Freelancer kennen (z. B. Entwicklung, Design, Text), damit ein Ausfall nicht das Projekt stoppt",
+        "Quellen: Empfehlungen, freelancermap, freelance.de, Malt, Upwork, Toptal, Fiverr, LinkedIn",
+        "Plattformgebühren vor dem ersten Auftrag in den Bedingungen nachlesen; sie unterscheiden sich stark",
+        "Testprojekt mit klarem Umfang (z. B. 200-500 €), bevor ihr größere Aufträge vergebt",
+        "Jeden Auftrag einzeln beauftragen statt Dauerverfügbarkeit zu verlangen; feste Wochenkontingente sehen nach Anstellung aus",
+        "Ergebnisse und Rechte (Quellcode, Dateien) nach jedem Projekt einsammeln",
+        "Ausländische Freelancer: Bezahlung und Verträge über Plattformen wie Deel oder Remote möglich"
       ],
       "externalLinks": [
+        {
+          "label": "freelancermap",
+          "url": "https://www.freelancermap.de"
+        },
+        {
+          "label": "freelance.de",
+          "url": "https://www.freelance.de"
+        },
+        {
+          "label": "Malt",
+          "url": "https://www.malt.de"
+        },
         {
           "label": "Upwork",
           "url": "https://www.upwork.com"
         },
         {
-          "label": "Toptal (Premium)",
+          "label": "Toptal",
           "url": "https://www.toptal.com"
         },
         {
           "label": "Fiverr",
           "url": "https://www.fiverr.com"
+        },
+        {
+          "label": "Deel (Anbieterprofil)",
+          "url": "/anbieter/deel"
         }
       ],
-      "description": "Single-Freelancer-Risiko ist hoch. 3-5 pro Skill-Set für Resilienz + Skalierungs-Hebel."
+      "description": "Ein einzelner Freelancer ist ein Risiko für Termine. Mit 3-5 bekannten Leuten je Kompetenz könnt ihr Ausfälle abfangen und Spitzen verteilen."
     }
   },
   "hiring-minijob-werkstudent": {
     "minijob-538": {
       "checklist": [
-        "Minijob-Grenze: max 603 €/Mon Brutto (Stand 2026, dynamisch an Mindestlohn 13,90 € gekoppelt; 7.236 €/Jahr)",
-        "Lohnneben-Kosten: 13 % KV + 15 % RV (AG-Anteil) + 2 % Pauschalsteuer = ~30 % AG-Belastung",
-        "Anmeldung: bei Minijob-Zentrale (online, kostenlos)",
-        "Arbeitsvertrag: schriftlich Pflicht, einfacher als Vollzeit-Vertrag",
-        "Werkstudent-vs-Minijob: Minijob max 603€/Mon, Werkstudent bis 1.000+€ möglich aber max 20h/Woche während Semester",
-        "Probezeit + Kündigung: gleiche Regeln wie Vollzeit (Probezeit 6 Mon, Kündigungsfrist 4 Wochen ab Mon 7)"
+        "Verdienstgrenze: 603 € im Monat (2026), 7.236 € im Jahr; ab 1. Januar 2027: 633 € im Monat (7.596 € im Jahr)",
+        "Die Grenze hängt am Mindestlohn (Mindestlohn × 130 ÷ 3): 13,90 €/Std. in 2026, 14,60 €/Std. ab 2027, also rund 43 Stunden im Monat bei Mindestlohn",
+        "Unvorhersehbares Überschreiten (z. B. Krankheitsvertretung) ist in bis zu 2 Monaten innerhalb von 12 Monaten erlaubt, je höchstens bis zum Doppelten (2026: 1.206 €)",
+        "Abgaben (gewerblich, 2026): Krankenversicherung 13 % (nur wenn gesetzlich versichert), Rentenversicherung 15 %, Pauschsteuer 2 %, Umlage U1 0,8 %, U2 0,22 %, Insolvenzgeldumlage 0,15 %, zusammen bis 31,17 %, plus Beitrag zur Unfallversicherung",
+        "Rentenversicherung: Minijobber zahlen 3,6 % selbst, können sich aber auf Antrag befreien lassen",
+        "Anmeldung über die Lohnabrechnung an die Minijob-Zentrale; Betriebsnummer ist Voraussetzung",
+        "Arbeitszeit aufzeichnen (Beginn, Ende, Dauer) spätestens 7 Tage nach dem Arbeitstag, 2 Jahre aufbewahren (§ 17 MiLoG)",
+        "Arbeitsrecht wie bei allen Beschäftigten: Nachweisgesetz, Urlaub, Entgeltfortzahlung, Kündigungsfristen",
+        "Kurzfristige Beschäftigung als Alternative: höchstens 3 Monate oder 70 Arbeitstage im Kalenderjahr, dann ohne Verdienstgrenze (§ 8 Abs. 1 Nr. 2 SGB IV), aber nicht berufsmäßig"
       ],
       "externalLinks": [
         {
-          "label": "Minijob-Zentrale",
-          "url": "https://www.minijob-zentrale.de"
+          "label": "Minijob-Zentrale: Abgaben für Gewerbetreibende",
+          "url": "https://www.minijob-zentrale.de/DE/fuer-gewerbetreibende/abgaben-und-steuern"
+        },
+        {
+          "label": "Minijob-Zentrale: Verdienstgrenze 2027",
+          "url": "https://magazin.minijob-zentrale.de/minijob-grenze-2027/"
+        },
+        {
+          "label": "§ 17 MiLoG (Arbeitszeit aufzeichnen)",
+          "url": "https://www.gesetze-im-internet.de/milog/__17.html"
         }
+      ],
+      "extendedNotes": [
+        "Prüft zum Jahreswechsel die vereinbarten Stunden: Mit dem höheren Mindestlohn 2027 steigt zwar die Grenze, aber wer über Mindestlohn bezahlt wird, kann trotzdem drüberrutschen."
       ]
     },
     "werkstudent-status": {
       "checklist": [
-        "Werkstudent-Status-Voraussetzungen: immatrikuliert + max 20h/Woche während Vorlesungszeit (in Ferien 40h+ OK)",
-        "Immatrikulations-Bescheinigung: max 3 Monate alt, jährlich neu",
-        "Reduzierte SV: nur Rentenversicherung 9,3 % AG-Anteil + 9,3 % AN-Anteil (= 18,6 % total)",
-        "KEINE KV/PV/ALV-Pflicht: Student bleibt in Familienversicherung oder studentischen KV",
-        "Stundenlohn: Mindestlohn (13,90 €/h ab 01.01.2026) PFLICHT, gerne mehr",
-        "Vertrag: einfacher als Vollzeit, fokussiert auf Stunden + Stundenlohn + Tätigkeit",
-        "Steuer: bis 1.180 €/Mon meist steuerbegünstigt (Grundfreibetrag-Verteilung)"
+        "Immatrikulationsbescheinigung jedes Semester einsammeln und zu den Lohnunterlagen nehmen",
+        "In der Vorlesungszeit höchstens 20 Stunden pro Woche; mehrere Jobs werden zusammengerechnet",
+        "Mehr als 20 Stunden nur abends, nachts, am Wochenende oder in den Semesterferien, im Voraus festgelegt und höchstens 26 Wochen (182 Kalendertage) im Zeitjahr",
+        "26-Wochen-Prüfung: vom Ende des geplanten Einsatzes ein Jahr zurückrechnen, alle Zeiten mit mehr als 20 Stunden (auch bei anderen Arbeitgebern) zusammenzählen",
+        "Beiträge: nur Rentenversicherung 18,6 %, je 9,3 % Arbeitgeber und Werkstudent; keine Kranken-, Pflege- und Arbeitslosenversicherung",
+        "Umlagen (U1, U2, Insolvenzgeld) und Unfallversicherung fallen trotzdem an",
+        "Lohnsteuer normal nach Steuerklasse; zu viel gezahlte Steuer holen Studierende über die Steuererklärung zurück",
+        "Mindestlohn gilt (13,90 €/Std. 2026, 14,60 €/Std. ab 2027)",
+        "Befristete Verträge nur schriftlich (§ 14 Abs. 4 TzBfG)"
       ],
       "externalLinks": [
         {
-          "label": "Studentenwerk Status-Info",
-          "url": "https://www.studentenwerke.de"
+          "label": "TK: Werkstudenten über 20 Stunden (26-Wochen-Regel)",
+          "url": "https://www.tk.de/firmenkunden/versicherung/versicherung-richtig-einstufen/haeufige-fragen-zu-studenten-und-praktikanten/wie-oft-duerfen-werkstudenten-ueber-20-std-arbeiten-2036712"
+        },
+        {
+          "label": "Workwise (Werkstudenten-Vermittlung, Anbieterprofil)",
+          "url": "/anbieter/workwise"
         }
+      ],
+      "extendedNotes": [
+        "Wird die 26-Wochen-Grenze überschritten, ist der Job in allen Zweigen versicherungspflichtig. Plant Ferien-Vollzeit deshalb vorher mit Datum und prüft frühere Jobs des Studierenden.",
+        "Vermittlung: Workwise berechnet für Werkstudenten einen Festpreis von 800 € (Stand 12/2026, laut Anbieterseite)."
       ]
     },
     "midi-job-zone": {
       "extendedNotes": [
-        "**Midijob-Zone**: 603,01 € bis 2.000 €/Mon Brutto (Stand 2026)",
-        "**AG-Seite**: volle SV-Beiträge ~21 % wie bei Vollzeit",
-        "**AN-Seite**: reduzierte SV-Beiträge → mehr Netto in dieser Zone",
-        "**Anwendung**: gut für Teilzeit-Hires mit etwas mehr Stunden als Minijob, aber unter Vollzeit",
-        "**Steuerlich**: normal versteuert (kein Pauschalsteuer wie bei Minijob)"
+        "**Übergangsbereich (Midijob)**: 603,01 € bis 2.000 € im Monat (2026); ab 2027 beginnt er bei 633,01 €",
+        "**Arbeitgeber** zahlt mindestens den vollen Arbeitgeberanteil (rund 21 % plus Umlagen und Unfallversicherung); die Entlastung liegt beim Arbeitnehmer",
+        "**Arbeitnehmer** zahlt einen reduzierten Anteil, der mit dem Verdienst bis zum vollen Beitrag ansteigt; Rentenansprüche zählen trotzdem auf Basis des vollen Verdienstes",
+        "**Einzugsstelle** ist die Krankenkasse des Mitarbeiters, nicht die Minijob-Zentrale",
+        "**Steuer**: normal nach Steuerklasse, keine Pauschsteuer",
+        "**Beiträge genau berechnen** mit dem Midijob-Rechner der Krankenkassen"
+      ],
+      "externalLinks": [
+        {
+          "label": "TK: Midijobs im Übergangsbereich",
+          "url": "https://www.tk.de/firmenkunden/versicherung/versicherung-uebergangsbereich/midijobs-uebergangsbereich-2067052"
+        }
       ]
     },
     "use-cases": {
       "externalLinks": [
         {
-          "label": "→ Hiring-Festanstellung Track",
-          "url": "/playbook/hiring-festanstellung"
+          "label": "→ Guide Festanstellung",
+          "url": "/guides/hiring-festanstellung"
         },
         {
-          "label": "→ Hiring-Freelancer Track",
-          "url": "/playbook/hiring-freelancer"
+          "label": "→ Guide Freelancer",
+          "url": "/guides/hiring-freelancer"
+        },
+        {
+          "label": "§ 8 SGB IV (geringfügige und kurzfristige Beschäftigung)",
+          "url": "https://www.gesetze-im-internet.de/sgb_4/__8.html"
         }
       ],
       "extendedNotes": [
-        "**Minijob (603€/Mon)**: Test-Phase für neue Rolle, Side-Tasks (Social-Media, Customer-Support-Side-Gig), Mini-Aushilfe",
-        "**Werkstudent (max 20h/Woche)**: technische Aufgaben (Code, Design), günstiger Premium-Skill, oft langfristige Festanstellung-Pipeline",
-        "**Midijob (1.000-2.000€/Mon)**: Teilzeit-Rolle mit ernsthafterer Verantwortung (Marketing-Specialist Halbzeit)",
-        "**Festanstellung**: ab 2.500€+/Mon, Full-Time-Commitment, Skalierungs-Hebel",
-        "**Freelancer**: spezialisierte Projekt-Arbeit, keine langfristige Bindung, höchste Flexibilität",
-        "**Hire-Sequenz typisch**: Freelancer (test) → Werkstudent (validate) → Festanstellung (commit) bei guter Performance"
+        "**Minijob (bis 603 €, ab 2027 633 €)**: wenige Stunden pro Woche, etwa Versand, Kundenservice-Spitzen, Social-Media-Pflege",
+        "**Kurzfristige Beschäftigung**: Saison- oder Projektspitzen bis 3 Monate oder 70 Arbeitstage im Jahr",
+        "**Werkstudent (bis 20 Std./Woche im Semester)**: fachliche Aufgaben (Entwicklung, Design, Marketing) und ein Weg zur späteren Festanstellung",
+        "**Midijob (603,01-2.000 €)**: Teilzeit mit mehr Verantwortung, voll versichert",
+        "**Festanstellung**: dauerhafte Kernrollen; höchste Bindung und Kosten",
+        "**Freelancer**: abgegrenzte Projekte mit klarem Ergebnis; nicht für Daueraufgaben im Team (Scheinselbstständigkeit)"
       ],
-      "description": "Entscheidungs-Logik je Bedürfnis. Festanstellung nicht immer best Option."
+      "description": "Welche Beschäftigungsform passt, hängt an Stundenumfang, Dauer und Aufgabe. Eine Festanstellung ist nicht immer der erste Schritt."
     }
   },
   "amazon-brand-registry": {
