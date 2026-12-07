@@ -4257,479 +4257,598 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "dsgvo-shop": {
     "scope-check": {
       "checklist": [
-        "Impressum: Name, Adresse, Kontakt, USt-ID, HRB, Geschäftsführer, ggf. Berufshaftpflicht",
-        "Datenschutzerklärung: Art und Zweck der Datenverarbeitung, Cookies, Tracking-Tools, Empfänger, Speicherdauer, Betroffenen-Rechte",
-        "AGB: Vertragsschluss, Lieferung, Zahlung, Eigentumsvorbehalt, Mängelhaftung, Datenschutz-Verweis",
-        "Widerrufsbelehrung: 14 Tage Frist, Muster-Widerrufsformular, Wertersatz-Klausel",
-        "Cookie-Banner: Opt-In für nicht-essentielle Cookies (Analytics, Ads, Tracking)",
-        "AVV (Auftragsverarbeitungs-Verträge) mit ALLEN Drittanbietern (Shopify, Klaviyo, Meta, Google, etc.)",
-        "Datenschutz-Folgenabschätzung (DSFA) bei Hochrisiko-Verarbeitung (z.B. Profiling, Tracking)"
-      ],
-      "warning": "Abmahn-Risiko bei fehlenden/fehlerhaften Pflicht-Texten: 1.500-5.000 € Erstkosten + Unterlassungserklärung. Wettbewerbszentrale + IDO-Verband sind aktiv."
-    },
-    "impressum": {
-      "checklist": [
-        "Name + Anschrift (bei GmbH/UG: HR-Adresse, kein Postfach!)",
-        "Kontakt: Email + Telefonnummer (nicht nur Formular)",
-        "Vertretungsberechtigte (Geschäftsführer)",
-        "Handelsregister + HRB-Nummer + Registergericht",
-        "USt-ID (sobald vorhanden)",
-        "Bei Freiberufler: Berufsbezeichnung + Kammer + Berufshaftpflicht",
-        "Inhaltlich Verantwortlicher (V.i.S.d.P.), typisch Geschäftsführer",
-        "Online-Streitbeilegung-Link (EU-OS-Plattform): https://ec.europa.eu/consumers/odr/",
-        "Hinweis Verbraucherstreitbeilegung: nicht teilnahmebereit ODER teilnahmebereit + Schlichter angeben"
+        "Impressum nach § 5 DDG (vorher § 5 TMG): Pflicht für jede geschäftsmäßige Website, auch ohne Shop",
+        "Datenschutzerklärung nach Art. 13 DSGVO: Pflicht, sobald du personenbezogene Daten erhebst (Bestellung, Kontaktformular, Server-Logs, Tracking)",
+        "Widerrufsbelehrung + Muster-Widerrufsformular: Pflicht bei Verkäufen an Verbraucher im Fernabsatz",
+        "Widerrufsbutton (§ 356a BGB, seit 19.06.2026): Shop braucht eine Online-Funktion „Vertrag widerrufen“, die während der Widerrufsfrist ständig erreichbar ist",
+        "Cookie-Einwilligung nach § 25 TDDDG (vorher TTDSG): Pflicht, sobald du nicht unbedingt nötige Cookies oder Pixel setzt (Analytics, Meta-Pixel, TikTok-Pixel)",
+        "AGB: gesetzlich nicht vorgeschrieben, aber ohne AGB gelten nur die gesetzlichen Regeln, und Pflichtinformationen (Lieferzeit, Zahlungsarten, Vertragstext) musst du trotzdem irgendwo geben",
+        "AV-Verträge (Art. 28 DSGVO) mit allen Dienstleistern, die Kundendaten für dich verarbeiten",
+        "Verzeichnis von Verarbeitungstätigkeiten (Art. 30 DSGVO): die Ausnahme für unter 250 Beschäftigte greift praktisch nie, weil ein Shop regelmäßig Kundendaten verarbeitet",
+        "Datenschutzbeauftragter: Pflicht ab in der Regel 20 Personen, die ständig mit automatisierter Datenverarbeitung beschäftigt sind (§ 38 BDSG)",
+        "Barrierefreiheit nach BFSG (seit 28.06.2025): betrifft Shops für Verbraucher, ausgenommen Kleinstunternehmen mit weniger als 10 Beschäftigten und höchstens 2 Mio. € Umsatz oder Bilanzsumme (eigener Schritt am Ende)"
       ],
       "externalLinks": [
         {
-          "label": "eRecht24 Impressum-Generator (gratis)",
-          "url": "https://www.e-recht24.de/impressum-generator.html"
+          "label": "§ 5 DDG (Impressumspflicht)",
+          "url": "https://www.gesetze-im-internet.de/ddg/__5.html"
         },
         {
-          "label": "IT-Recht Kanzlei Generator",
-          "url": "https://www.it-recht-kanzlei.de"
+          "label": "§ 25 TDDDG (Cookie-Einwilligung)",
+          "url": "https://www.gesetze-im-internet.de/ttdsg/__25.html"
         },
         {
-          "label": "Trusted Shops Impressum-Service",
-          "url": "https://www.trustedshops.de"
+          "label": "§ 356a BGB (Widerrufsfunktion)",
+          "url": "https://www.gesetze-im-internet.de/bgb/__356a.html"
         }
       ],
       "extendedNotes": [
-        "Pflicht-Position: 'gut sichtbar, jederzeit erreichbar, leicht erkennbar', IMMER im Footer + 1-Klick-Link von jeder Seite.",
-        "Häufiger Abmahn-Grund: fehlende oder unleserliche USt-ID, fehlende Rechtsform-Angabe ('XYZ' statt 'XYZ GmbH').",
-        "Bei mehreren Marken/Shops gleicher Firma: 1 Impressum reicht, aber jeder Shop muss sein eigenes verlinken."
+        "Selbst machen oder abgeben: Die Pflichttexte selbst aus Gratis-Generatoren zusammenzusetzen kostet nichts, du haftest aber allein für Fehler und musst Gesetzesänderungen selbst nachziehen. Ein Rechtstexte-Abo kostet laut Preisseiten (Stand 12/2026) zum Beispiel bei der IT-Recht Kanzlei ab 5,90 € (nur Datenschutz) bzw. 9,90 € im Monat netto, beim Händlerbund ab 9,90 € netto, bei eRecht24 Business 40 € im Monat bei Jahreszahlung (Aktionspreis). Anbieter: /anbieter/it-recht-kanzlei, /anbieter/haendlerbund, /anbieter/erecht24.",
+        "Woran du ein gutes Rechtstexte-Angebot erkennst: Update-Service bei Gesetzesänderungen mit automatischer Aktualisierung über Schnittstelle (nicht nur Info-Mail), eigene Texte für jeden Marktplatz, auf dem du verkaufst, Haftungsübernahme für die gelieferten Texte schriftlich im Vertrag, Laufzeit und Kündigungsfrist klar.",
+        "Seit 27.09.2026 gelten zusätzliche vorvertragliche Informationspflichten, unter anderem zu umweltfreundlichen Lieferoptionen (soweit vorhanden), Gewährleistung und Garantien (IHK Braunschweig). Wer Texte aus einem Abo nutzt, sollte prüfen, ob das Update eingespielt ist."
+      ],
+      "warning": "Fehlende oder falsche Pflichtangaben sind Wettbewerbsverstöße. Mitbewerber und Verbände können abmahnen, und eine unterschriebene Unterlassungserklärung bindet dich dauerhaft mit Vertragsstrafe. Die Kosten hängen vom Einzelfall ab."
+    },
+    "impressum": {
+      "checklist": [
+        "Name und ladungsfähige Anschrift, bei GmbH/UG die Firma mit Rechtsform und die Anschrift laut Handelsregister (kein Postfach)",
+        "Vertretungsberechtigte: Geschäftsführer bei GmbH/UG, Inhaber beim Einzelunternehmen",
+        "Kontakt: E-Mail-Adresse plus ein zweiter schneller Weg; für Fernabsatzverträge verlangt Art. 246a EGBGB ohnehin Telefonnummer und E-Mail-Adresse in den Pflichtinformationen",
+        "Handelsregister, Registergericht und Registernummer (falls eingetragen)",
+        "USt-IdNr. oder Wirtschafts-Identifikationsnummer, sobald du eine hast (§ 5 Abs. 1 Nr. 6 DDG); die Steuernummer gehört nicht ins Impressum",
+        "Reglementierte Berufe: Berufsbezeichnung, Kammer, berufsrechtliche Regeln",
+        "Redaktionell Verantwortlicher nach § 18 Abs. 2 MStV nur, wenn du journalistisch-redaktionelle Inhalte anbietest (z. B. Blog oder Magazin); ein reiner Shop braucht das nicht",
+        "Den Link zur EU-OS-Plattform entfernen: Die Plattform ist seit 20.07.2025 abgeschaltet",
+        "Hinweis zur Verbraucherschlichtung (§ 36 VSBG): Wer eine Website hat oder AGB nutzt, muss angeben, ob er an Verfahren vor einer Verbraucherschlichtungsstelle teilnimmt. Ausgenommen ist, wer am 31.12. des Vorjahres 10 oder weniger Personen beschäftigt hat"
+      ],
+      "externalLinks": [
+        {
+          "label": "eRecht24 Impressum-Generator (kostenlos)",
+          "url": "https://www.e-recht24.de/impressum-generator.html"
+        },
+        {
+          "label": "§ 36 VSBG (Hinweis Verbraucherschlichtung)",
+          "url": "https://www.gesetze-im-internet.de/vsbg/__36.html"
+        },
+        {
+          "label": "EU-Kommission: ODR-Plattform eingestellt",
+          "url": "https://ec.europa.eu/consumers/odr/"
+        }
+      ],
+      "extendedNotes": [
+        "Platzierung: Das Impressum muss leicht erkennbar, unmittelbar erreichbar und ständig verfügbar sein (§ 5 Abs. 1 DDG). In der Praxis heißt das: Link „Impressum“ im Footer jeder Seite, auch im Checkout und in der mobilen Ansicht.",
+        "Marktplätze zählen mit: Auf Amazon, eBay, Kaufland oder Etsy brauchst du dort ebenfalls vollständige Anbieterangaben. Das Plattform-Impressum ist ein eigener Text, kein Link auf den eigenen Shop.",
+        "Typische Abmahnfehler: Rechtsform fehlt („Muster“ statt „Muster GmbH“), alter OS-Link steht noch drin, Vertretungsberechtigter fehlt, Impressum nur über zwei Klicks erreichbar."
       ]
     },
     "datenschutz": {
       "checklist": [
-        "Verantwortlicher (mit Kontakt) + ggf. DSB",
-        "Liste aller verarbeiteter Daten + Zwecke + Rechtsgrundlagen (Art. 6 DSGVO)",
-        "Speicherdauer pro Datenart",
-        "Empfänger/Auftragsverarbeiter (Shopify, Klaviyo, Meta, Google, Stripe, etc.)",
-        "Datenübertragung in Drittländer (USA-Cookies → EU-US Data Privacy Framework Hinweis)",
-        "Betroffenen-Rechte (Auskunft, Löschung, Widerspruch, Beschwerde)",
-        "Cookie-Banner mit 3 Auswahl-Buttons: 'Alle akzeptieren' / 'Nur essentiell' / 'Auswahl' (kein Dark Pattern)",
-        "Cookie-Setzung NUR nach Opt-In, Pre-Checked Boxes verboten (EuGH 2019)",
-        "Tracking-Tools (Meta-Pixel, GA4, TikTok-Pixel) müssen Consent-gated sein",
-        "Newsletter: Double-Opt-In Pflicht + Bestätigungs-Email mit Bestätigungs-Link"
+        "Verantwortlicher mit Kontaktdaten, ggf. Kontakt des Datenschutzbeauftragten",
+        "Jede Verarbeitung einzeln: Zweck, Rechtsgrundlage (Art. 6 DSGVO), Speicherdauer, Empfänger",
+        "Alle eingebundenen Dienste nennen: Shopsystem, Hosting, Zahlungsanbieter, Versanddienstleister, Newsletter-Tool, Analytics, Werbepixel, Bewertungs-Widget",
+        "Übermittlung in Drittländer: bei US-Anbietern angeben, ob sie unter dem EU-US Data Privacy Framework zertifiziert sind oder welche Garantien (Standardvertragsklauseln) gelten",
+        "Betroffenenrechte: Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch, Beschwerde bei der Aufsichtsbehörde",
+        "Cookie-Banner: „Ablehnen“ genauso einfach erreichbar wie „Alle akzeptieren“, keine vorausgewählten Häkchen",
+        "Technisch prüfen: Werbe- und Analytics-Skripte laden erst nach Einwilligung (im Browser bei geleertem Cache und ohne Klick nachsehen)",
+        "Einwilligungen protokollieren und jederzeit widerrufbar machen (Link „Cookie-Einstellungen“ im Footer)",
+        "Newsletter: Double-Opt-in mit Bestätigungsmail und Protokoll der Bestätigung"
       ],
       "externalLinks": [
         {
-          "label": "eRecht24 Datenschutz-Generator",
+          "label": "eRecht24 Muster-Datenschutzerklärung",
           "url": "https://www.e-recht24.de/muster-datenschutzerklaerung.html"
-        },
-        {
-          "label": "Borlabs Cookie (DE-Standard)",
-          "url": "https://de.borlabs.io/borlabs-cookie/"
         },
         {
           "label": "Cookiebot",
           "url": "https://www.cookiebot.com/de/"
         },
         {
-          "label": "Usercentrics CMP",
+          "label": "Usercentrics",
           "url": "https://usercentrics.com"
         },
         {
-          "label": "BfDI Datenschutz-Hinweise",
+          "label": "Borlabs Cookie (WordPress)",
+          "url": "https://de.borlabs.io/borlabs-cookie/"
+        },
+        {
+          "label": "BfDI (Datenschutzbeauftragte des Bundes)",
           "url": "https://www.bfdi.bund.de"
         }
       ],
-      "warning": "Cookie-Banner ohne 'Reject All'-Button auf gleicher Ebene wie 'Accept All' = Dark Pattern = Bußgeld bis 4 % Jahresumsatz. EuGH Urteil + DSK-Beschluss 2022."
+      "extendedNotes": [
+        "Cookie-Tools im Vergleich (Preise laut Anbieterseiten, Stand 12/2026): Cookiebot ab 7 € im Monat (1 Domain bis 50 Unterseiten, danach nach Unterseiten gestaffelt), Usercentrics kostenlos bis 1.000 Sitzungen im Monat, danach nach Sitzungen, Borlabs Cookie für WordPress ab 49 € netto, Complianz als kostenloses WordPress-Plugin, Premium 69 € im Jahr. Profile: /anbieter/cookiebot, /anbieter/usercentrics, /anbieter/borlabs, /anbieter/complianz, /anbieter/ccm19, /anbieter/real-cookie-banner.",
+        "Shopify und andere Shopsysteme haben eigene Consent-Lösungen. Prüfe trotzdem, ob Drittanbieter-Apps ihre Skripte vor der Einwilligung laden. Das ist der häufigste technische Fehler.",
+        "Die Einwilligung für Cookies und Pixel regelt § 25 TDDDG, wie sie aussehen muss, die DSGVO. Seit 2021 ist das Gesetz in Kraft, seit 14.05.2024 heißt es TDDDG."
+      ],
+      "warning": "Ein Banner, das Tracking schon vor dem Klick lädt, ist der Klassiker bei Abmahnungen und Beschwerden. Ein Verstoß gegen § 25 TDDDG kann mit Bußgeld bis 300.000 € geahndet werden (§ 28 TDDDG); für die Datenverarbeitung dahinter gelten zusätzlich die DSGVO-Bußgelder."
     },
     "agb": {
       "checklist": [
-        "Geltungsbereich + Vertragspartner",
-        "Vertragsschluss-Mechanismus (Bestellung = Angebot, Bestätigungsmail = Annahme)",
-        "Lieferung + Versandkosten + Lieferzeit",
-        "Zahlungsbedingungen + akzeptierte Zahlungsarten",
-        "Eigentumsvorbehalt bis vollständiger Zahlung",
-        "Mängelhaftung + Gewährleistung 2 Jahre (B2C nicht abdingbar!)",
-        "Speicherung des Vertragstextes",
-        "Streitbeilegung + Erfüllungsort + Gerichtsstand",
-        "Schlussbestimmung (salvatorische Klausel, Schriftform)"
+        "Geltungsbereich und Vertragspartner (Firma, Anschrift)",
+        "Vertragsschluss: wann das Angebot im Shop bindend wird, welche Schritte bis zur Bestellung führen, wann du annimmst",
+        "Lieferbedingungen, Liefergebiete, Lieferzeit",
+        "Preise und Versandkosten, Zahlungsarten",
+        "Eigentumsvorbehalt bis zur vollständigen Zahlung",
+        "Gewährleistung: bei Verbrauchern gilt die gesetzliche Mängelhaftung, sie lässt sich nicht ausschließen; Herstellergarantien getrennt beschreiben",
+        "Speicherung des Vertragstextes und Vertragssprache",
+        "Hinweis zur Verbraucherschlichtung nach § 36 VSBG, falls nötig (siehe Impressum)",
+        "Je Marktplatz eigene AGB-Fassung, weil Vertragsschluss und Zahlungsabwicklung dort anders laufen"
       ],
       "externalLinks": [
         {
-          "label": "Trusted Shops AGB-Service",
-          "url": "https://www.trustedshops.de/services/legal-products/"
-        },
-        {
-          "label": "IT-Recht Kanzlei AGB-Hosting",
+          "label": "IT-Recht Kanzlei (Rechtstexte-Abo)",
           "url": "https://www.it-recht-kanzlei.de"
         },
         {
-          "label": "Händlerbund AGB-Service",
+          "label": "Händlerbund (Rechtstexte + Abmahnschutz)",
           "url": "https://www.haendlerbund.de"
+        },
+        {
+          "label": "eRecht24 Premium",
+          "url": "https://www.e-recht24.de"
         }
       ],
       "extendedNotes": [
-        "Trusted Shops AGB-Service hat Update-Garantie: bei Gesetzes-Änderung automatische Anpassung. Bei Custom-Anwalts-AGB Pflicht zur jährlichen Review (~300-500 €).",
-        "Häufige unwirksame Klauseln: 'Eigentum nach voller Bezahlung' (OK) vs. 'Verfallklausel bei verspäteter Zahlung' (oft unwirksam) vs. 'Garantieausschluss B2C' (UNWIRKSAM)."
+        "Selbst schreiben oder abgeben: Kopierte AGB eines anderen Shops passen fast nie und können Urheberrechte verletzen. Abos liefern Texte mit Update-Service: IT-Recht Kanzlei Starter 9,90 €, Premium 24,90 € im Monat netto (5 Präsenzen), Händlerbund ab 9,90 € netto, eRecht24 Business 40 € im Monat (Aktionspreis bei Jahreszahlung). Stand 12/2026, Profile unter /anbieter/it-recht-kanzlei, /anbieter/haendlerbund, /anbieter/erecht24. Eine Kanzlei schreibt individuelle AGB nach Aufwand; lass dir vorher ein Festpreisangebot geben.",
+        "Klauseln, die bei Verbrauchern regelmäßig unwirksam sind: Ausschluss der Gewährleistung, „Rücksendung nur in Originalverpackung“, pauschale Bearbeitungsgebühren bei Widerruf, verkürzte Mängelfristen für Neuware.",
+        "Prüfe nach jedem Update des Abos, ob die neuen Texte wirklich im Shop und auf allen Marktplätzen ausgespielt werden. Bei Schnittstellen-Fehlern stehen sonst alte Fassungen online."
       ],
-      "description": "Nicht gesetzlich vorgeschrieben aber dringend empfohlen, regelt Vertragsschluss, Lieferung, Zahlung, Mängelhaftung, Datenschutz-Verweis. Bei B2C zusätzlich strenge AGB-Kontrolle (§§307-309 BGB)."
+      "description": "AGB sind gesetzlich nicht vorgeschrieben, regeln aber Vertragsschluss, Lieferung, Zahlung und Eigentumsvorbehalt so, wie du es brauchst. Bei Verbrauchern prüfen Gerichte jede Klausel streng (§§ 307 bis 309 BGB). Unwirksame Klauseln sind abmahnfähig."
     },
     "widerruf": {
       "checklist": [
-        "Korrekte gesetzliche Muster-Widerrufsbelehrung (Anlage 2 EGBGB) verwenden",
-        "Frist 14 Tage ab Erhalt der Ware (bei mehreren Teil-Lieferungen: ab letztem Paket)",
-        "Belehrung muss in Textform vor/spätestens bei Vertragsabschluss + nochmal nach Bestellung per Email",
-        "Muster-Widerrufsformular (Anlage 2B EGBGB), Pflicht-Beilage",
-        "Wertersatz-Klausel: Verlust durch Nutzung über Prüfungsumfang hinaus",
-        "Ausnahmen ankreuzen: Hygiene-Artikel (entsiegelt), individuell angefertigt, schnell verderblich",
-        "Bei Dienstleistungen: Sonder-Klauseln Beginn vor Frist-Ablauf"
+        "Gesetzliches Muster der Widerrufsbelehrung verwenden (Anlage 1 zu Art. 246a § 1 Abs. 2 EGBGB) und die Gestaltungshinweise genau befolgen",
+        "Muster-Widerrufsformular bereitstellen (Anlage 2 EGBGB)",
+        "Frist 14 Tage; bei Waren beginnt sie mit Erhalt der Ware, bei Teillieferungen mit Erhalt der letzten Ware",
+        "Belehrung vor der Bestellung im Shop und danach auf einem dauerhaften Datenträger (z. B. in der Bestellbestätigung per E-Mail)",
+        "Widerrufsbutton nach § 356a BGB einbauen: gut lesbar beschriftet mit „Vertrag widerrufen“, während der Frist ständig verfügbar, danach Bestätigungsschaltfläche „Widerruf bestätigen“",
+        "Eingangsbestätigung nach Nutzung des Buttons sofort per E-Mail mit Inhalt, Datum und Uhrzeit des Widerrufs",
+        "In der Widerrufsbelehrung den Absatz zur Online-Widerrufsfunktion ergänzen (Gestaltungshinweis im aktuellen Muster)",
+        "Rücksendekosten: Willst du sie dem Kunden auferlegen, muss das in der Belehrung stehen",
+        "Ausnahmen prüfen und korrekt benennen, z. B. versiegelte Hygieneartikel nach Entsiegelung, nach Kundenwunsch angefertigte Ware, schnell verderbliche Ware"
       ],
       "externalLinks": [
         {
-          "label": "BMJ Muster-Widerrufsbelehrung",
-          "url": "https://www.gesetze-im-internet.de/eginbgb/Anlage_2.html"
+          "label": "Muster-Widerrufsbelehrung (Anlage 1 EGBGB)",
+          "url": "https://www.gesetze-im-internet.de/bgbeg/art_253anlage_1.html"
         },
         {
-          "label": "eRecht24 Widerrufs-Generator",
-          "url": "https://www.e-recht24.de/widerrufsbelehrung-generator.html"
+          "label": "Muster-Widerrufsformular (Anlage 2 EGBGB)",
+          "url": "https://www.gesetze-im-internet.de/bgbeg/art_253anlage_2.html"
+        },
+        {
+          "label": "§ 356a BGB Widerrufsfunktion",
+          "url": "https://www.gesetze-im-internet.de/bgb/__356a.html"
+        },
+        {
+          "label": "IHK Braunschweig: Widerrufs-Button seit Juni 2026",
+          "url": "https://www.ihk.de/braunschweig/beratung-und-service/rechtsthemen/wirtschaftsrecht-von-a-bis-z/internet-und-recht2/widerrufs-button-verpflichtend-seit-juni-2026-7103310"
         }
       ],
-      "warning": "Falsche / fehlende Widerrufsbelehrung: Frist verlängert sich auf 12 Monate + 14 Tage. Plus Abmahn-Risiko 1.000-2.500 €.",
-      "description": "§312g BGB, 14 Tage Widerrufsrecht für B2C-Fernabsatz. Pflicht: rechtzeitige + korrekte Belehrung VOR Vertragsabschluss + Muster-Widerrufsformular."
+      "extendedNotes": [
+        "Shopsysteme liefern den Widerrufsbutton meist als App oder Update. Prüfe, ob er auch für Gastbestellungen funktioniert und ob die Eingangsbestätigung wirklich verschickt wird.",
+        "Auf Marktplätzen stellt in der Regel die Plattform die Widerrufsfunktion bereit. Deine Widerrufsbelehrung dort muss trotzdem zur Plattform passen."
+      ],
+      "warning": "Fehlt die Belehrung oder ist sie falsch, endet das Widerrufsrecht erst 12 Monate und 14 Tage nach dem normalen Fristbeginn (§ 356 Abs. 3 BGB). Das gilt laut IHK auch, wenn du nicht über den Widerrufsbutton und seine Platzierung informierst.",
+      "description": "Verbraucher können Fernabsatzverträge 14 Tage ohne Grund widerrufen (§ 312g, § 355 BGB). Du brauchst eine korrekte Belehrung nach gesetzlichem Muster, das Muster-Formular und seit 19.06.2026 eine Online-Widerrufsfunktion im Shop."
     },
     "avv": {
       "checklist": [
-        "Liste ALLER Drittanbieter erstellen (Shopify, Klaviyo, Meta-Pixel, GA4, Stripe, PayPal, Sendcloud, Trustpilot, etc.)",
-        "Bei jedem Anbieter: AVV im Account / DSGVO-Center finden + akzeptieren",
-        "AVV digital signieren / akzeptieren (Shopify: 'Settings → Privacy → DPA' / Klaviyo: 'Settings → Legal' / Meta: Business-Manager)",
-        "AVV-Kopien archivieren (PDF + Cloud-Backup)",
-        "Auftragsverarbeitungs-Verzeichnis (Art. 30 DSGVO Pflicht ab 250 MA, aber empfohlen für ALLE)",
-        "Bei US-Anbietern: TIA (Transfer Impact Assessment) zusätzlich nötig seit Schrems II"
+        "Liste aller Dienstleister, die Kundendaten für dich verarbeiten: Shopsystem, Hosting, E-Mail, Newsletter-Tool, Zahlungsanbieter, Versand-Tool, Fulfillment, Kundenservice-Software, Buchhaltung",
+        "Je Dienstleister den AV-Vertrag (Englisch: DPA) im Konto finden und abschließen, PDF ablegen",
+        "Abgrenzen: Zahlungsanbieter wie PayPal oder Stripe sind für Teile der Verarbeitung selbst Verantwortliche; Werbeplattformen wie Meta oder Google arbeiten teils als gemeinsam Verantwortliche oder eigenständig. Das steht in deren Datenschutzbedingungen und gehört in deine Datenschutzerklärung",
+        "US-Anbieter: Zertifizierung unter dem EU-US Data Privacy Framework prüfen oder Standardvertragsklauseln vereinbaren",
+        "Verzeichnis von Verarbeitungstätigkeiten (Art. 30 DSGVO) anlegen: welche Daten, wofür, bei wem, wie lange",
+        "Datenschutzbeauftragten benennen, wenn in der Regel mindestens 20 Personen ständig Daten automatisiert verarbeiten (§ 38 BDSG) oder du besonders riskante Verarbeitungen machst",
+        "Einmal im Jahr prüfen: neue Tools dazugekommen, alte gekündigt?"
       ],
       "externalLinks": [
         {
-          "label": "Shopify DPA",
+          "label": "Shopify Data Processing Addendum",
           "url": "https://www.shopify.com/legal/dpa"
         },
         {
-          "label": "Klaviyo DPA",
-          "url": "https://www.klaviyo.com/legal/dpa"
+          "label": "Klaviyo Data Processing Agreement",
+          "url": "https://www.klaviyo.com/legal/data-processing-agreement"
         },
         {
-          "label": "Meta Business DPA",
+          "label": "Stripe Datenverarbeitungsvereinbarung",
+          "url": "https://stripe.com/de/legal/dpa"
+        },
+        {
+          "label": "Google Ads Data Processing Terms",
+          "url": "https://business.safety.google/adsprocessorterms/"
+        },
+        {
+          "label": "Meta Datenverarbeitungsbedingungen",
           "url": "https://www.facebook.com/legal/terms/dataprocessing"
         },
         {
-          "label": "Google Ads DPA",
-          "url": "https://privacy.google.com/businesses/processorterms/"
-        },
-        {
-          "label": "Stripe DPA",
-          "url": "https://stripe.com/legal/dpa"
+          "label": "§ 38 BDSG (Datenschutzbeauftragter)",
+          "url": "https://www.gesetze-im-internet.de/bdsg_2018/__38.html"
         }
       ],
-      "description": "Für JEDEN Drittanbieter, der personenbezogene Daten verarbeitet (Hosting, Email, Analytics, Ads, Payment, CRM, etc.), Pflicht-AVV mit dem Anbieter."
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Für einen kleinen Shop reicht meist eine Tabelle (Tool, Zweck, Daten, AV-Vertrag ja/nein, Drittland). Datenschutz-Plattformen mit externem Datenschutzbeauftragten kosten laut Preisseiten zum Beispiel bei heyData ab 59 € im Monat bei Jahreszahlung, DataGuard nennt Preise nur auf Anfrage (Stand 12/2026, /anbieter/heydata, /anbieter/dataguard). Das lohnt sich vor allem, wenn du einen Datenschutzbeauftragten brauchst.",
+        "Woran du einen guten externen Datenschutzbeauftragten erkennst: Fachkunde nachgewiesen (Zertifikat oder Erfahrung im E-Commerce), feste Reaktionszeit, Haftpflicht, klare Leistung pro Monat (Audit, Schulung, Prüfung neuer Tools)."
+      ],
+      "description": "Jeder Dienstleister, der personenbezogene Daten in deinem Auftrag verarbeitet, braucht einen AV-Vertrag nach Art. 28 DSGVO. Dazu gehören das Verzeichnis von Verarbeitungstätigkeiten und, ab 20 Personen mit Datenverarbeitung, ein Datenschutzbeauftragter."
     },
     "abmahn-vermeidung": {
       "checklist": [
-        "Mitgliedschaft in Schutz-Verband (Trusted Shops / Händlerbund), bekommen automatische Updates + Anwalt im Falle einer Abmahnung",
-        "Jährlicher Self-Audit (Checkliste durch alle Pflicht-Texte)",
-        "Newsletter-Subscription bei eRecht24 / IT-Recht Kanzlei (Updates zu neuen Pflichten)",
-        "Pre-Submission Test mit DSGVO-Scanner (z.B. Trusted-Shops-Check, GDPR-Check.de)",
-        "Bei Abmahnung: NICHT direkt unterschreiben, immer Anwalt prüfen lassen (modifizierte Unterlassungserklärung)"
+        "Rechtstexte über ein Abo mit automatischem Update einbinden, statt sie einmal zu kopieren",
+        "Zweimal im Jahr selbst prüfen: Impressum, Datenschutzerklärung, Cookie-Verhalten, Widerrufsbutton, Grundpreise, Versandkosten, Lieferzeiten",
+        "Produktseiten: Grundpreis bei Waren nach Gewicht oder Volumen (Preisangabenverordnung), Pflichtangaben wie Energielabel, Textilkennzeichnung, Warnhinweise",
+        "Werbung mit Testsiegeln, „Bestseller“ oder Streichpreisen nur mit Beleg; Streichpreise nur gegen den niedrigsten Preis der letzten 30 Tage",
+        "Abmahnung erhalten: Frist notieren, nichts ungeprüft unterschreiben, Unterlassungserklärung nur nach anwaltlicher Prüfung (oft in geänderter Fassung)",
+        "Prüfen, ob der Abmahner überhaupt Mitbewerber oder ein klagebefugter Verband ist"
       ],
       "externalLinks": [
-        {
-          "label": "Trusted Shops Mitgliedschaft",
-          "url": "https://www.trustedshops.de/shopbetreiber/"
-        },
         {
           "label": "Händlerbund",
           "url": "https://www.haendlerbund.de"
         },
         {
-          "label": "Hiscox Abmahn-Versicherung",
-          "url": "https://www.hiscox.de"
+          "label": "IT-Recht Kanzlei",
+          "url": "https://www.it-recht-kanzlei.de"
+        },
+        {
+          "label": "Trusted Shops",
+          "url": "https://business.trustedshops.de"
         }
       ],
       "extendedNotes": [
-        "Häufigste Abmahn-Themen 2025/26: 1) Cookie-Banner-Mängel (Reject-All fehlt), 2) Datenschutzerklärung unvollständig (TIA fehlt), 3) Marketing-Einwilligung nicht doppelt opt-in, 4) USt-ID-Falschangaben, 5) Widerrufsbelehrung formal-Fehler, 6) Marketplace-Unterschiede zwischen DE/EU-Versionen.",
-        "Pro-Tipp: Trusted Shops 'Käufersiegel' ist nicht nur Trust-Badge, sondern enthält Abmahn-Schutz + jährliches Audit + Anwalt-Hotline. ROI ab 2-3 Abmahnungen pro Jahr ist gegeben."
+        "Abmahnschutz-Pakete (Preise laut Anbieterseiten, Stand 12/2026): Händlerbund Business mit Abmahnschutz und Beratung ab 57,90 € im Monat netto, IT-Recht Kanzlei Premium 24,90 € im Monat netto, Trusted Shops als Gütesiegel mit Käuferschutz bis 100.000 € Umsatz 119 € im Monat netto plus 99 € Einrichtung (Rechtstexte dort im Zusatzprodukt). Lies bei jedem Paket nach, ob Anwaltskosten im Abmahnfall gedeckt sind, bis zu welcher Höhe und ab wann (Wartezeit).",
+        "Häufige Abmahnthemen im Online-Handel: Cookie-Banner lädt Tracking vor der Einwilligung, fehlender Grundpreis, falsche Widerrufsbelehrung, unvollständiges Impressum, Werbung mit Garantien ohne Garantiebedingungen.",
+        "Die Wettbewerbszentrale und andere Verbände dürfen abmahnen, wenn sie in der Liste qualifizierter Wirtschaftsverbände beim Bundesamt für Justiz stehen. Die Liste ist öffentlich."
       ],
-      "description": "DE hat aktive Abmahn-Industrie (Wettbewerbszentrale, IDO-Verband, Anwälte). Pro-aktiver Schutz spart 4-stellige Beträge."
+      "description": "Abmahnungen kommen von Mitbewerbern, Verbänden und Verbraucherschützern. Wer Rechtstexte aktuell hält und die häufigsten Fehler kennt, senkt das Risiko deutlich. Ein Abo mit Abmahnschutz deckt Anwaltskosten, wenn trotzdem eine kommt."
+    },
+    "barrierefreiheit": {
+      "checklist": [
+        "Prüfen, ob du ausgenommen bist: Kleinstunternehmen mit weniger als 10 Beschäftigten und höchstens 2 Mio. € Jahresumsatz oder Jahresbilanzsumme (§ 2 Nr. 17, § 3 Abs. 3 BFSG)",
+        "Ausnahme gilt nur für deine Dienstleistung (den Shop), nicht für Produkte, die selbst unter das BFSG fallen (z. B. E-Reader, Computer, Smartphones)",
+        "Reiner B2B-Shop ohne Verbraucher ist grundsätzlich nicht erfasst; die Bezeichnung „B2B“ allein reicht aber nicht, Verbraucher müssen wirklich ausgeschlossen sein",
+        "Shop gegen WCAG 2.1 AA prüfen lassen oder selbst testen: Tastaturbedienung, Kontraste, Alternativtexte, Formular-Beschriftungen, Fehlermeldungen im Checkout",
+        "Informationen zur Barrierefreiheit deines Angebots bereitstellen (Barrierefreiheitserklärung bzw. Angaben nach Anlage 3 BFSG)",
+        "Shopsystem, Theme und Apps auf Barrierefreiheit prüfen, bevor du sie kaufst"
+      ],
+      "externalLinks": [
+        {
+          "label": "BFSG § 3 (Ausnahme Kleinstunternehmen)",
+          "url": "https://www.gesetze-im-internet.de/bfsg/__3.html"
+        },
+        {
+          "label": "Bundesfachstelle Barrierefreiheit",
+          "url": "https://www.bundesfachstelle-barrierefreiheit.de"
+        }
+      ],
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Kostenlose Browser-Prüfwerkzeuge (z. B. Lighthouse in Chrome) finden einen Teil der Fehler automatisch. Ein Audit durch eine Agentur prüft auch, was Werkzeuge nicht sehen, etwa die Bedienung mit Screenreader. Lass dir vorher zeigen, nach welcher Norm geprüft wird und ob ein Nachtest der Korrekturen im Preis ist.",
+        "Verstöße können mit Bußgeld bis 100.000 € geahndet werden (§ 37 BFSG). Bei neuen Shops gibt es keine allgemeine Übergangsfrist."
+      ],
+      "warning": "Die Ausnahme für Kleinstunternehmen hängt an Beschäftigten und Umsatz. Wer wächst, fällt irgendwann darunter, also beim Shop-Relaunch gleich barrierearm bauen.",
+      "description": "Seit 28.06.2025 müssen Online-Shops für Verbraucher barrierefrei nutzbar sein (Barrierefreiheitsstärkungsgesetz, BFSG). Kleinstunternehmen sind für ihre Dienstleistung ausgenommen. Prüfe, ob du darunter fällst, und wenn nicht, was dein Shop nachrüsten muss."
     }
   },
   "gpsr-compliance": {
     "scope-check": {
       "checklist": [
-        "Verbraucher-Produkt? Ja → GPSR. (B2B-only mit 'professional use' Hinweis = ggf. nicht)",
-        "EU-Markt? Verkauf an EU-Verbraucher = ja, auch von außerhalb",
-        "Kategorie ausgenommen? Lebensmittel/Pharma/Tiere/Pflanzen → eigene Verordnungen, nicht GPSR",
-        "Andere CE-Verordnung relevant? (z.B. CE-Spielzeug 2009/48, EMV 2014/30, RED 2014/53), GPSR gilt PARALLEL als 'Catch-all'",
-        "Alle Verkaufs-Kanäle prüfen: eigener Shop + Amazon + Kaufland + eBay + Etsy + soziale Plattformen"
+        "Ist es ein Verbraucherprodukt? Auch Produkte, die für Profis gedacht sind, fallen darunter, wenn Verbraucher sie absehbar nutzen können",
+        "Neu, gebraucht, repariert oder aufbereitet: alles zählt, sobald du es in der EU an Verbraucher verkaufst",
+        "Ausgenommen sind unter anderem Lebensmittel, Futtermittel, Arzneimittel, lebende Pflanzen und Tiere sowie Antiquitäten",
+        "Gibt es spezielles EU-Recht für dein Produkt (Spielzeug, Elektrogeräte mit CE, Kosmetik)? Dann gilt die GPSR nur für die Risiken, die dieses Recht nicht abdeckt; die Pflichten zu Angaben im Online-Angebot treffen dich trotzdem",
+        "Deine Rolle klären: Hersteller (auch wer unter eigener Marke verkauft), Einführer (Import aus Drittland), Händler oder Fulfilment-Dienstleister; davon hängen die Pflichten ab",
+        "Alle Verkaufskanäle auflisten: eigener Shop, Amazon, eBay, Kaufland, Etsy, Social Commerce"
       ],
       "externalLinks": [
         {
-          "label": "GPSR Volltext (EU 2023/988)",
+          "label": "IHK Berlin: FAQ zur GPSR",
+          "url": "https://www.ihk.de/berlin/service-und-beratung/innovation/product-compliance/gpsr-6376206"
+        },
+        {
+          "label": "§ 28 ProdSG (Bußgelder zur GPSR)",
+          "url": "https://www.gesetze-im-internet.de/prodsg_2021/__28.html"
+        },
+        {
+          "label": "GPSR Volltext (EUR-Lex, Verordnung (EU) 2023/988)",
           "url": "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX%3A32023R0988"
-        },
-        {
-          "label": "EU Commission GPSR Q&A",
-          "url": "https://commission.europa.eu/business-economy-euro/product-safety-and-requirements_en"
-        }
-      ],
-      "warning": "Verstöße seit 13.12.2024: Bußgelder bis 4 % Jahresumsatz, Verkaufsverbot, Marketplace-Listing-Sperrung. Amazon hat seit 2025 GPSR-Erfüllungs-Check eingebaut."
-    },
-    "responsible-person": {
-      "checklist": [
-        "Als EU-Hersteller: du selbst bist Responsible Person, keine externe nötig",
-        "Als EU-Importeur: dein EU-Firmensitz reicht",
-        "Als Non-EU-Seller (UK/US/HK/CN): Pflicht-Bestellung externe Responsible Person",
-        "Service-Auswahl: Vergleich Pricing + Sprachen + Marketplace-Coverage",
-        "Vertrag muss enthalten: Konformitäts-Prüfung-Pflicht, Aufbewahrung Tech-Doku 10 Jahre, Korrektur-Maßnahmen",
-        "Adresse + Name + Kontakt der Responsible Person auf JEDEM Produkt-Listing + Verpackung anzeigen"
-      ],
-      "externalLinks": [
-        {
-          "label": "EU Responsible Person (eurp.eu)",
-          "url": "https://eurp.eu"
-        },
-        {
-          "label": "Authorised Representative Service",
-          "url": "https://ars-eu.com"
-        },
-        {
-          "label": "Belysse EU-RP",
-          "url": "https://www.belysse.eu"
-        },
-        {
-          "label": "Avask GPSR Service",
-          "url": "https://www.avaskgroup.com"
         }
       ],
       "extendedNotes": [
-        "Service-Pricing 2026: eurp.eu ~30 €/Mon flat, ARS-EU ~50 €/Mon, Belysse 80-120 €/Mon (Premium-Service mit Recall-Hilfe), Avask ~60 €/Mon.",
-        "Eine Responsible Person kann mehrere Hersteller/Marken vertreten, kostenoptimierung möglich.",
-        "Marketplace-Trick: Amazon/eBay/Kaufland akzeptieren Responsible Person nur wenn sie im EU-Verifizierten-Verzeichnis hinterlegt ist. Vor Auswahl prüfen."
+        "Die GPSR (General Product Safety Regulation, Verordnung (EU) 2023/988) gilt seit 13.12.2024 und hat die alte Produktsicherheitsrichtlinie abgelöst. In Deutschland regelt das Produktsicherheitsgesetz (ProdSG) Verfahren und Bußgelder dazu.",
+        "Händler, die nur weiterverkaufen, müssen vor dem Verkauf prüfen, ob Hersteller- und gegebenenfalls Importeurangaben, Produktkennzeichnung und Sicherheitsinformationen vorhanden sind. Fehlen sie, darfst du das Produkt nicht anbieten."
+      ],
+      "warning": "Verstöße sind Ordnungswidrigkeiten nach § 28 ProdSG mit Bußgeld bis 10.000 €, in schweren Fällen bis 100.000 €. Fehlende Pflichtangaben im Angebot sind zusätzlich wettbewerbswidrig und abmahnfähig (die IHK Berlin nennt LG Hechingen, Urteil vom 23.04.2026, 5 O 37/25 KfH). Marktplätze entfernen Angebote mit fehlenden Angaben."
+    },
+    "responsible-person": {
+      "checklist": [
+        "Hersteller mit Sitz in der EU: du bist selbst der verantwortliche Wirtschaftsakteur, keine externe Person nötig",
+        "Einführer mit Sitz in der EU (du importierst aus China, USA usw.): du bist der verantwortliche Wirtschaftsakteur und musst Name und Kontakt zusätzlich auf Produkt oder Verpackung angeben",
+        "Hersteller außerhalb der EU ohne EU-Einführer: Bevollmächtigten mit Sitz in der EU schriftlich beauftragen oder einen Fulfilment-Dienstleister in der EU, der diese Rolle übernimmt",
+        "Vertrag mit einem externen Dienstleister prüfen: welche Aufgaben (Prüfung der Unterlagen, Behördenkontakt, Meldungen), welche Produkte, Kündigungsfrist, was passiert mit den Unterlagen nach Vertragsende",
+        "Name, Postanschrift und elektronische Adresse des verantwortlichen Wirtschaftsakteurs gehören auf Produkt, Verpackung oder Begleitdokument und ins Online-Angebot",
+        "Bei Marken ohne eigene EU-Gesellschaft: Angaben auf allen Marktplätzen einheitlich halten"
+      ],
+      "externalLinks": [
+        {
+          "label": "Obelis (EU-Bevollmächtigter, auch GPSR)",
+          "url": "https://www.obelis.net"
+        },
+        {
+          "label": "AVASK (GPSR & EU Responsible Person)",
+          "url": "https://avask.com"
+        },
+        {
+          "label": "IHK Berlin: Wer ist Wirtschaftsakteur?",
+          "url": "https://www.ihk.de/berlin/service-und-beratung/innovation/product-compliance/gpsr-6376206"
+        }
+      ],
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Sitzt deine Firma in der EU, kostet diese Rolle nichts extra. Nur Firmen außerhalb der EU (z. B. UK-Ltd., US-LLC, HK-Limited) brauchen einen externen Dienstleister. Obelis und AVASK nennen ihre Preise nur auf Anfrage (Stand 12/2026). Hole mindestens zwei Angebote ein.",
+        "Woran du ein gutes Angebot erkennst: Der Dienstleister prüft deine technischen Unterlagen tatsächlich, statt nur seine Adresse zu vermieten; er sagt, in welcher Frist er auf Behördenanfragen reagiert; die Gebühr ist pro Marke oder pro Produktgruppe klar beziffert; Rückrufe und Unfallmeldungen sind im Vertrag geregelt.",
+        "Englischer Fachbegriff: „EU Responsible Person“, in der Verordnung „verantwortlicher Wirtschaftsakteur“ (Art. 16 GPSR in Verbindung mit Art. 4 der Marktüberwachungsverordnung 2019/1020)."
       ]
     },
     "technical-doc": {
       "checklist": [
-        "Produkt-Beschreibung + Identifikation (Modell-Nummer, Bilder, Materialien)",
-        "Risk Assessment (Risiko-Kategorie + Vermeidungs-Maßnahmen + Restrisiken)",
-        "Anwendung relevanter EU-Normen (z.B. EN 71 für Spielzeug, EN 60598 für Leuchten)",
-        "Test-Berichte vom Labor (wenn anwendbar, z.B. CE-EMV-Test bei Elektronik)",
-        "Konformitätserklärung (DoC) mit Verweis auf alle Normen",
-        "Bedienungsanleitung in DE + Sprache des Verkaufs-Markts",
-        "Warn-Hinweise + Sicherheits-Symbole",
-        "Aufbewahrung: 10 Jahre nach Inverkehrbringen (auch nach Geschäftsaufgabe)"
+        "Produktbeschreibung mit Typ, Modell, Fotos und Materialien",
+        "Interne Risikoanalyse (siehe nächster Schritt) mit Ergebnis",
+        "Angewandte Normen oder andere Grundlagen, auf die du die Sicherheit stützt",
+        "Prüfberichte vom Lieferanten oder Labor, Konformitätserklärung, falls das Produkt zusätzlich CE-pflichtig ist",
+        "Produktidentifikation am Produkt: Typ-, Chargen- oder Seriennummer",
+        "Hersteller (und ggf. Einführer) mit Name, Postanschrift und elektronischer Adresse auf Produkt oder Verpackung",
+        "Gebrauchsanleitung und Sicherheitshinweise in der Sprache des Verkaufslandes",
+        "Aufbewahrung der Unterlagen: mindestens zehn Jahre nach dem Inverkehrbringen, aktuell halten"
       ],
       "extendedNotes": [
-        "Risk-Assessment-Standard: ISO 31000 oder ISO 12100 (für Maschinen). Bei einfachen Produkten reicht oft eine 1-seitige Risiko-Matrix.",
-        "Test-Labore Sweet-Spot: TÜV Süd (Premium, München-Sitz), DEKRA (Mittelfeld, breit aufgestellt), SGS (international). Pre-Test-Quote-Anfrage immer vergleichen.",
-        "Pro-Tipp: Tech-Doku als modulare Vorlage anlegen (1 Master pro Produkt-Familie + Anpassung pro Variante) statt jedes Produkt von Null."
+        "Bei zugekauften Produkten (Import, Eigenmarke) liefert der Fabrikant oft Prüfberichte. Lass dir die Originale mit Modellnummer schicken und prüfe, ob sie zu deinem Produkt und zur aktuellen Norm passen. Ein Prüfbericht für ein anderes Modell zählt nicht.",
+        "Prüflabore wie TÜV SÜD, DEKRA, SGS oder Intertek nennen Preise nur auf Anfrage, weil sie vom Produkt und der Norm abhängen. Hole mehrere Angebote mit demselben Prüfumfang ein.",
+        "Praktisch: eine Vorlage je Produktfamilie anlegen und pro Variante nur die Unterschiede ergänzen."
       ]
     },
     "risk-assessment": {
       "checklist": [
-        "Schritt 1: Bestimmungsgemäße Anwendung definieren (für wen + wie + wo)",
-        "Schritt 2: Vorhersehbarer Missbrauch identifizieren (Kinder, Senioren, ungewöhnliche Umstände)",
-        "Schritt 3: Gefährdungs-Analyse (mechanisch, elektrisch, chemisch, ergonomisch, brand)",
-        "Schritt 4: Risiko-Bewertung (Schwere × Wahrscheinlichkeit) → Risiko-Matrix",
-        "Schritt 5: Risiko-Minderung durch Konstruktion / Schutz-Maßnahmen / Warnhinweise (in dieser Reihenfolge!)",
-        "Schritt 6: Restrisiko dokumentieren + Warnhinweise im Listing + Verpackung + Anleitung",
-        "Schritt 7: Test-Verifikation der Maßnahmen (intern oder Labor)",
-        "Schritt 8: Dokumentation in der Tech-Doku ablegen"
+        "Bestimmungsgemäße Verwendung festlegen: wer nutzt das Produkt, wofür, wo",
+        "Vorhersehbare Fehlanwendung berücksichtigen, besonders durch Kinder und ältere Menschen",
+        "Gefahren durchgehen: mechanisch, elektrisch, chemisch, thermisch, Brand, Erstickung, Kleinteile",
+        "Wechselwirkung mit anderen Produkten bedenken (z. B. Zubehör, Ladegeräte)",
+        "Risiko bewerten (Schwere mal Wahrscheinlichkeit) und dokumentieren",
+        "Maßnahmen in dieser Reihenfolge: sichere Konstruktion, Schutzvorrichtung, Warnhinweis",
+        "Restrisiken als Warnhinweis auf Produkt, Verpackung, Anleitung und im Online-Angebot",
+        "Ergebnis in die technischen Unterlagen übernehmen und bei Produktänderung oder Beschwerden aktualisieren"
       ],
       "externalLinks": [
         {
-          "label": "EU Risk Assessment Guide",
-          "url": "https://commission.europa.eu/business-economy-euro/product-safety-and-requirements_en"
-        },
-        {
-          "label": "ISO 12100 (Maschinen-Sicherheit)",
-          "url": "https://www.iso.org/standard/51528.html"
-        }
-      ],
-      "warning": "Bei Schaden-Eintritt: ohne dokumentiertes Risk Assessment volle Produkthaftung (Strict Liability §1 ProdHaftG). MIT dokumentiertem RA + Warnhinweisen: Mitverschulden-Hebel.",
-      "description": "Pflicht-Bewertung: welche Risiken hat das Produkt im normalen + missbräuchlichen Gebrauch? Welche Maßnahmen mindern sie? Was bleibt als Restrisiko (→ Warnhinweis)?"
-    },
-    "recall-system": {
-      "checklist": [
-        "Customer-Datenbank für Tracking (wer hat welches Produkt + Charge gekauft), typisch via Email/Order-DB",
-        "Charge-/Seriennummern-System einrichten (Pflicht bei vielen Produkten ab 2024)",
-        "Recall-Communication-Template (Email + Webseiten-Banner + Marketplace-Buyer-Notification)",
-        "Behörden-Meldung-Pfad: BAuA / Safety-Gate-EU-Portal Account vorbereiten",
-        "Refund/Replacement-Logistik (Retoure-Adresse, Erstattungs-Prozess)",
-        "Recall-Versicherung evaluieren, typisch 200-500 €/Jahr für mittlere D2C-Brands",
-        "Erste 24h Krisenplan: Wer informiert wen? Eskalations-Pfad?"
-      ],
-      "externalLinks": [
-        {
-          "label": "EU Safety Gate (RAPEX-Nachfolger)",
+          "label": "EU Safety Gate (Warnmeldungen zu gefährlichen Produkten)",
           "url": "https://ec.europa.eu/safety-gate-alerts/"
         },
         {
-          "label": "BAuA Produktsicherheitsportal",
-          "url": "https://www.baua.de/DE/Themen/Anwendungssichere-Chemikalien-und-Produkte/Produktsicherheit/"
+          "label": "ICSMS (Marktüberwachungsdatenbank)",
+          "url": "https://www.icsms.eu"
         }
       ],
       "extendedNotes": [
-        "Frist Behörden-Meldung: 2 Werktage nach Kenntnis (Art. 20 GPSR). Bei Verspätung: Bußgeld zusätzlich zur Recall-Pflicht.",
-        "Recall-Häufigkeit DACH 2024: ~3.500 Produkt-Recalls/Jahr (BAuA-Statistik), deutlich gestiegen seit GPSR.",
-        "Pro-Tipp: jährlicher 'Recall-Drill' (Test-Szenario), wer macht was, wie lange dauert es, fehlen Daten? Zeigt Lücken auf vor dem Ernstfall."
+        "Schau vor der Analyse im EU Safety Gate nach Warnmeldungen zu ähnlichen Produkten. Die Meldungen zeigen, welche Gefahren Behörden bei dieser Produktart schon gefunden haben.",
+        "Eine fehlende oder unvollständige Risikoanalyse ist selbst bußgeldbewehrt (§ 28 Abs. 2 Nr. 1 ProdSG in Verbindung mit Art. 9 Abs. 2 GPSR)."
       ],
-      "description": "Art. 14 GPSR: bei Sicherheits-Mangel Pflicht zur Korrektur-Maßnahme + Behörden-Meldung binnen 2 Werktagen. Recall-Plan vorbereiten BEVOR ein Vorfall eintritt."
+      "warning": "Die Haftung nach Produkthaftungsgesetz hängt nicht vom Verschulden ab. Eine dokumentierte Risikoanalyse schützt nicht vor der Haftung, sie zeigt aber, dass du deine Pflichten erfüllt hast, und hilft beim Nachweis gegenüber Behörden und Versicherer.",
+      "description": "Die GPSR verlangt vom Hersteller eine interne Risikoanalyse vor dem Inverkehrbringen (Art. 9 Abs. 2). Du prüfst, welche Gefahren bei normaler und absehbarer Fehlanwendung bestehen, wie du sie verringerst und welche Restrisiken als Warnhinweis bleiben."
     },
-    "marketplace-implications": {
+    "recall-system": {
       "checklist": [
-        "Amazon: 'Compliance Reference Section' im Listing-Backend ausfüllen, Responsible Person + EU-Adresse",
-        "Kaufland: Hersteller-Daten vollständig + Responsible Person via Mirakl-Connector setzen",
-        "eBay: 'Produktinformationen' → 'Hersteller'-Feld + EU-Verantwortlichen-Adresse",
-        "Etsy: 'Listing-Compliance' Bereich seit 2024, Responsible Person Pflicht für EU-Versand",
-        "Bilder + Hauptbild prüfen: Warnhinweise auf Verpackung sichtbar?",
-        "Listing-Beschreibung: Sicherheitshinweise + Anwendungs-Beschränkungen integriert?",
-        "DoC (Konformitätserklärung) als PDF-Anhang oder Link zu eigener Seite mit DoC"
+        "Rückverfolgbarkeit: Charge oder Seriennummer je Verkauf speichern, damit du Käufer betroffener Chargen erreichst",
+        "Beschwerden zu Sicherheitsproblemen sammeln und auswerten (eigener Kanal im Kundenservice)",
+        "Zugang zum Safety Business Gateway der EU-Kommission vorbereiten; über dieses Portal meldest du gefährliche Produkte und Unfälle an die Behörden",
+        "Unfälle, die durch dein Produkt verursacht wurden, über das Safety Business Gateway melden (Art. 20 GPSR)",
+        "Rückrufanzeige nach EU-Vorlage vorbereiten (Art. 36 GPSR): Produktbeschreibung, Gefahr, was Käufer tun sollen",
+        "Abhilfe für Verbraucher festlegen: Reparatur, Ersatz oder Erstattung, kostenlos für den Käufer (Art. 37 GPSR)",
+        "Kommunikationswege: E-Mail an Käufer, Hinweis im Shop, Nachricht über Marktplatz-Kanäle",
+        "Rückrufkosten-Versicherung prüfen; viele Betriebshaftpflichten decken Rückrufkosten nicht automatisch"
       ],
       "externalLinks": [
         {
-          "label": "Amazon GPSR-Hilfe",
+          "label": "EU Safety Gate",
+          "url": "https://ec.europa.eu/safety-gate-alerts/"
+        },
+        {
+          "label": "IHK Berlin: Pflichten bei gefährlichen Produkten",
+          "url": "https://www.ihk.de/berlin/service-und-beratung/innovation/product-compliance/gpsr-6376206"
+        }
+      ],
+      "extendedNotes": [
+        "Hersteller und Einführer müssen Behörden unverzüglich über das Safety Business Gateway informieren, wenn ein Produkt gefährlich ist. Händler, die das merken, informieren Hersteller oder Einführer und sorgen dafür, dass die Behörden Bescheid wissen; ist das nicht geschehen, melden sie selbst.",
+        "Übe den Ablauf einmal mit einer erfundenen Charge: Findest du alle Käufer? Wer schreibt die Rückrufanzeige? Wie lange dauert es? So siehst du Lücken vor dem Ernstfall.",
+        "Rückrufkosten-Versicherungen bieten unter anderem Hiscox, Allianz und HDI an (Preise auf Anfrage). Frage beim Versicherer nach, ob Kosten für Benachrichtigung, Rücktransport und Vernichtung gedeckt sind."
+      ],
+      "description": "Wird ein Produkt gefährlich, müssen Hersteller und Einführer die Behörden unverzüglich über das Safety Business Gateway informieren, Käufer warnen und Abhilfe anbieten. Bereite Rückverfolgbarkeit, Meldeweg und Rückruftext vor, bevor ein Fall eintritt."
+    },
+    "marketplace-implications": {
+      "checklist": [
+        "Pflichtangaben im Online-Angebot nach Art. 19 GPSR: Name, eingetragener Handelsname oder Marke des Herstellers, Postanschrift und elektronische Adresse",
+        "Hersteller außerhalb der EU: zusätzlich Name, Anschrift und Kontakt des verantwortlichen Wirtschaftsakteurs in der EU",
+        "Angaben zur Identifizierung des Produkts inklusive Abbildung, Typ und sonstiger Kennung",
+        "Warn- und Sicherheitshinweise in der Sprache des Landes, in dem du verkaufst",
+        "Amazon: Hersteller, verantwortliche Person und Sicherheitsinformationen in den Produktsicherheits-Angaben des Listings hinterlegen, Sicherheitsbilder oder -dokumente hochladen",
+        "eBay, Kaufland, Etsy, Otto: Hersteller- und Verantwortlichen-Angaben in den dafür vorgesehenen Feldern pflegen, nicht nur im Freitext",
+        "Eigener Shop: dieselben Angaben auf jeder Produktseite, nicht nur im Impressum",
+        "Bestandslistings regelmäßig prüfen: Marktplätze sperren Angebote mit fehlenden Angaben"
+      ],
+      "externalLinks": [
+        {
+          "label": "Amazon Seller Central Hilfe",
           "url": "https://sellercentral.amazon.de/help"
         },
         {
-          "label": "Kaufland GPSR-Anforderungen",
-          "url": "https://verkaeufer.kaufland.de"
-        },
-        {
-          "label": "eBay GPSR-Compliance",
-          "url": "https://www.ebay.de"
+          "label": "IHK Berlin: Pflichtangaben im Fernabsatz (Art. 19)",
+          "url": "https://www.ihk.de/berlin/service-und-beratung/innovation/product-compliance/gpsr-6376206"
         }
       ],
-      "warning": "Amazon GPSR-Sperre: Listing wird ohne Vorwarnung deaktiviert wenn Pflicht-Felder fehlen. Reaktivierung dauert 5-15 Tage = Sales-Verlust.",
-      "description": "Marketplace-Plattformen haben ab 13.12.2024 GPSR-Compliance-Check eingebaut. Listings ohne Responsible Person + Konformitätserklärung werden gesperrt."
+      "extendedNotes": [
+        "Die IHK Berlin rät außerdem, einen direkten Kanal für Beschwerden zur Produktsicherheit einzurichten. Ein eigenes Formular oder eine eigene E-Mail-Adresse auf der Produktseite reicht dafür."
+      ],
+      "warning": "Fehlen die Angaben, darf der Marktplatz das Angebot nicht zeigen, und Mitbewerber können abmahnen. Prüfe auch Altlistings, die vor Dezember 2024 angelegt wurden.",
+      "description": "Wer online verkauft, muss im Angebot selbst Hersteller, gegebenenfalls den EU-Verantwortlichen, Produktidentifikation und Warnhinweise zeigen (Art. 19 GPSR). Marktplätze haben dafür eigene Felder und prüfen sie."
     }
   },
   "oss-anmeldung": {
     "schwelle-check": {
       "checklist": [
-        "EU-grenzüberschreitende B2C-Verkäufe pro Jahr berechnen (kumuliert)",
-        "Schwellenwert 10.000 € überschritten? Pflicht zur Anmeldung im Folge-Quartal",
-        "Unter 10.000 €: Wahlrecht, DE-USt anwenden ODER OSS freiwillig",
-        "Marketplace-Verkäufe (Amazon/Kaufland) separat behandeln (Marketplace-Facilitator-Rule)",
-        "B2B-Verkäufe NICHT OSS-relevant (Reverse-Charge anwenden)",
-        "Digitale Dienstleistungen (SaaS, eBooks), OSS-Schema separat (One-Stop-Shop-Union OSS)",
-        "Drittländer-Verkäufe (CH, UK, US, etc.): NICHT OSS, separate Behandlung"
+        "Alle Lieferungen an Privatkunden in anderen EU-Ländern (innergemeinschaftliche Fernverkäufe) plus elektronische Dienstleistungen an Privatkunden im EU-Ausland zusammenrechnen, netto, über alle Länder und Kanäle",
+        "Vorjahr und laufendes Jahr prüfen: Die 10.000-€-Grenze gilt für beide (§ 3c Abs. 4 UStG)",
+        "Unter 10.000 € im Vorjahr und bisher im laufenden Jahr: deutsche Umsatzsteuer, kein OSS nötig",
+        "Grenze wird im laufenden Jahr überschritten: ab dem Umsatz, mit dem du drüber gehst, gilt die Umsatzsteuer des Kundenlandes",
+        "Freiwillig verzichten (Bestimmungsland-Besteuerung von Anfang an): Erklärung gegenüber dem Finanzamt, bindet dich mindestens zwei Kalenderjahre",
+        "B2B-Lieferungen mit gültiger USt-IdNr. des Kunden gehören nicht in den OSS (steuerfreie innergemeinschaftliche Lieferung, Zusammenfassende Meldung)",
+        "Verkäufe aus einem Lager im EU-Ausland an Kunden im selben Land (z. B. Amazon-Lager in Polen an polnische Kunden) gehören nicht in den OSS, dafür brauchst du dort eine eigene USt-Registrierung",
+        "Verkäufe in die Schweiz, nach Großbritannien oder in die USA sind Ausfuhren und gehören nicht in den OSS"
       ],
       "externalLinks": [
         {
-          "label": "BZSt OSS-Portal",
-          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/UStOSS/ustoss_node.html"
+          "label": "BZSt: One-Stop-Shop, EU-Regelung",
+          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/One-Stop-Shop_EU/one_stop_shop_eu_node.html"
         },
         {
-          "label": "EU OSS-Q&A",
-          "url": "https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation_en"
-        }
-      ],
-      "warning": "Schwellen-Überschreitung im Q3 = OSS-Pflicht ab Q4. Rückwirkende USt-Korrektur in betroffenen EU-Ländern wenn nicht gemeldet (komplex + teuer)."
-    },
-    "oss-antrag": {
-      "checklist": [
-        "ELSTER-Account vorhanden (sonst Antrag dauert 2-4 Wochen für Aktivierung)",
-        "USt-ID + Steuernummer parat",
-        "Bankverbindung der Firma + IBAN für SEPA-Lastschrift",
-        "Im BZSt-Portal: 'OSS-EU-Regelung' wählen → Stamm-Daten ausfüllen",
-        "Geschäftsfeld + voraussichtlicher EU-Umsatz angeben",
-        "Bestätigungsbescheid abwarten (per Brief + im Portal)",
-        "OSS-Status aktiv ab dem Quartal nach Antrag (z.B. Antrag 15.10. → aktiv ab 1.1.)",
-        "Bei Marketplace-Anbietern (Shopify/Amazon) OSS-Status hinterlegen"
-      ],
-      "externalLinks": [
-        {
-          "label": "BZSt Online-Portal",
-          "url": "https://www.elsteronline.de/eportal/"
-        },
-        {
-          "label": "BZSt OSS-Antragsformular",
-          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/UStOSS/Antrag/antrag_node.html"
+          "label": "§ 3c UStG (Fernverkauf, 10.000-€-Grenze)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__3c.html"
         }
       ],
       "extendedNotes": [
-        "Kein nachträglicher Wechsel innerhalb des Jahres möglich, wenn du OSS aktivierst, gilt es für das ganze Quartal in dem es aktiviert wurde + alle Folgequartale.",
-        "Bei Falsch-Anmeldung: BZSt schickt Korrektur-Aufforderung. Korrekturfrist 14 Tage, dann automatische Strafgebühr."
+        "OSS ist ein Verfahren, keine Steuer: Die Umsatzsteuer des Kundenlandes schuldest du ab Überschreiten der Grenze so oder so. OSS erspart dir nur die Registrierung in jedem einzelnen Land.",
+        "Verzicht auf die Grenze lohnt sich, wenn dein Zielland einen niedrigeren Steuersatz hat als Deutschland oder du ohnehin bald drüber liegst. Wegen der Bindung von zwei Jahren vorher durchrechnen.",
+        "Richte im Shop oder in der Buchhaltung eine Auswertung „EU-Privatkunden nach Land“ ein und schau monatlich drauf, damit du das Überschreiten nicht verpasst."
+      ],
+      "warning": "Wer die Grenze überschreitet und weiter deutsche Umsatzsteuer berechnet, schuldet im Kundenland die dortige Steuer nach, oft aus eigener Tasche, weil die Kunden längst bezahlt haben."
+    },
+    "oss-antrag": {
+      "checklist": [
+        "Deutsche USt-IdNr. vorhanden? Ohne sie geht kein Antrag. Falls nicht: beim BZSt beantragen oder im Fragebogen zur steuerlichen Erfassung mit anfordern",
+        "Zugang zum BZStOnline-Portal (BOP) einrichten; der Antrag läuft dort, nicht in Mein ELSTER",
+        "Antrag „Teilnahme am One-Stop-Shop, EU-Regelung“ mit USt-IdNr. ausfüllen; bei Organschaft stellt der Organträger den Antrag",
+        "Registrierungsbeginn: grundsätzlich der erste Tag des Quartals nach dem Antrag",
+        "Grenze mitten im Quartal überschritten: Anmeldung bis zum 10. des Folgemonats mit Option „erstmalige Leistungserbringung“ und dem Datum der Überschreitung, dann gilt der OSS ab diesem Tag; später ist keine rückwirkende Registrierung möglich",
+        "Benachrichtigungsfunktion im Portal einschalten, damit du Nachrichten im BOP-Postfach mitbekommst",
+        "Änderungen (E-Mail, Bankverbindung, Ansprechpartner, Website, Lager im Ausland) bis zum 10. des Folgemonats im Portal melden; Firmenname, Steuernummer und Anschrift meldest du dem Finanzamt",
+        "Shop und Buchhaltungstool auf Bestimmungsland-Besteuerung umstellen"
+      ],
+      "externalLinks": [
+        {
+          "label": "BZStOnline-Portal",
+          "url": "https://online.portal.bzst.de"
+        },
+        {
+          "label": "BZSt: Teilnahme am OSS beantragen (Leistungsbeschreibung)",
+          "url": "https://online.portal.bzst.de/SharedDocs/Leistungsbeschreibung/DE/besteuerungsverfahren_one-stop-shop_fuer_EU_unternehmen.html"
+        },
+        {
+          "label": "BZSt: USt-IdNr. beantragen",
+          "url": "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/umsatzsteuer-identifikationsnummer_node.html"
+        }
+      ],
+      "extendedNotes": [
+        "Abmelden kannst du dich mit einer Frist von 15 Tagen zum Beginn eines neuen Quartals. Auch nach der Abmeldung musst du für die Quartale, in denen du registriert warst, noch Erklärungen abgeben.",
+        "Wer gegen die Pflichten (Fristen, Zahlung, Aufzeichnungen) wiederholt verstößt, wird aus dem Verfahren ausgeschlossen und muss sich dann in jedem Land einzeln registrieren.",
+        "Selbst machen oder abgeben: Der Antrag selbst kostet nichts und dauert mit vorhandener USt-IdNr. etwa eine Stunde. Dienstleister nehmen dir Antrag und Meldungen ab, zum Beispiel hellotax mit einem OSS-Paket für 89 € im Monat plus 149 € Onboarding oder Taxdoo, wo OSS in kleineren Paketen gegen Aufpreis und im Premium-Paket ab 399 € im Monat enthalten ist (Preise laut Anbieterseiten, Stand 12/2026, /anbieter/hellotax, /anbieter/taxdoo)."
       ]
     },
     "ust-saetze": {
       "checklist": [
-        "USt-Sätze 2026 pro EU-Land in Shopify/Amazon konfigurieren",
-        "Standard-Sätze: AT 20 %, BE 21 %, CZ 21 %, DE 19 %, DK 25 %, ES 21 %, FI 25,5 %, FR 20 %, GR 24 %, IE 23 %, IT 22 %, NL 21 %, PL 23 %, PT 23 %, SE 25 %",
-        "Reduzierte Sätze (Lebensmittel, Bücher, Medikamente): pro Land prüfen",
-        "Digitale Produkte: gleicher Satz wie physisch im Käufer-Land",
-        "Kindersitze, Bücher, einige Lebensmittel: oft reduzierter Satz im Zielland",
-        "Ausnahme Marketplace-Facilitator: Amazon/eBay/Etsy ziehen die USt selbst ein → für DICH 0 % USt-Pflicht in OSS"
+        "Je Produkt und Zielland den richtigen Steuersatz bestimmen; Normalsätze sind z. B. FR 20 %, IT 22 %, ES 21 %, AT 20 %, NL 21 %, PL 23 %",
+        "Ermäßigte Sätze gelten je Land für andere Waren als in Deutschland (Bücher, Lebensmittel, Kinderprodukte, Hygieneartikel); nie den deutschen 7 %-Satz übertragen",
+        "Sätze ändern sich: Prüfe vor jedem Quartal in der EU-Datenbank TEDB, ob sich in deinen Zielländern etwas geändert hat",
+        "Im Shop Preise je Land einstellen: Brutto gleich lassen (Marge schwankt) oder Netto gleich lassen (Endpreis schwankt)",
+        "Rechnungen an Privatkunden im EU-Ausland mit dem Steuersatz des Kundenlandes ausstellen",
+        "Lieferadresse entscheidet über das Land, nicht die Rechnungsadresse"
       ],
       "externalLinks": [
         {
-          "label": "EU USt-Sätze-Übersicht (offiziell)",
-          "url": "https://taxation-customs.ec.europa.eu/customs-4/calculation-customs-duties/customs-tariff/vat-rates_en"
+          "label": "EU-Datenbank TEDB (Steuersätze je Land)",
+          "url": "https://ec.europa.eu/taxation_customs/tedb/"
         },
         {
-          "label": "Shopify EU-USt-Setup",
+          "label": "Shopify Hilfe: Steuern",
           "url": "https://help.shopify.com"
         }
+      ],
+      "extendedNotes": [
+        "Das Einordnen eines Produkts in einen ermäßigten Satz hängt im Ausland oft am Zolltarif oder an nationalen Listen. Bei Grenzfällen frag den Dienstleister oder Steuerberater im Zielland, bevor du ermäßigt abrechnest."
       ]
     },
     "marketplace-rolle": {
       "checklist": [
-        "Amazon: Steuer-Behandlung im Settings → 'Marketplace Tax Collection' aktiv → Amazon zieht USt ein",
-        "Kaufland: ebenfalls Marketplace-Facilitator seit 2021, du bekommst NETTO-Auszahlung",
-        "eBay: Marketplace-Facilitator nur für USA (seit 2019). EU: Verkäufer behält USt-Verantwortung → muss in OSS deklariert werden",
-        "Etsy: Marketplace-Facilitator für EU seit 2021",
-        "Buchhaltung: Marketplace-Verkäufe in eigener BWA-Position 'Marketplace-Facilitator-Sales' getrennt",
-        "OSS-Meldung: NUR direkte Verkäufe (eigener Shop, Wholesale) eintragen",
-        "Bei Misch-Sortiment: pro Quartal Marketplace-Bericht herunterladen + nicht-Marketplace-Verkäufe extrahieren"
-      ],
-      "warning": "Häufiger Fehler: Marketplace-Verkäufe DOCH in OSS deklarieren → Doppelt-Versteuerung. Marketplace-Plattform hat schon abgeführt.",
-      "description": "Bei Verkäufen über Amazon/eBay/Kaufland/Etsy ziehen die Plattformen die USt im Käufer-Land ein. Du gibst in OSS NUR direkte Shopify-/Eigenshop-Verkäufe an, NICHT die Marketplace-Verkäufe."
-    },
-    "quartals-meldung": {
-      "checklist": [
-        "Q-Daten extrahieren: pro EU-Land getrennte Summe + USt-Satz + USt-Betrag",
-        "Aus Shopify/eigenem Shop: Bericht 'EU-Verkäufe nach Land' herunterladen",
-        "Marketplace-Sales NICHT eintragen (siehe vorigen Step)",
-        "BZSt-Portal: pro Land eine Zeile = Land + Netto + USt-Satz + USt-Betrag",
-        "Korrekturen vorheriger Quartale: separate Korrektur-Sektion",
-        "Total-USt zur Zahlung berechnet → SEPA-Lastschrift oder Überweisung",
-        "Frist 30. des Folgemonats nach Quartal-Ende (kein Aufschub möglich)",
-        "Bei Versäumnis: Säumniszuschlag 1 % pro Monat + automatische Mahnung"
+        "Sitzt deine Firma in Deutschland oder einem anderen EU-Land, bleibst du auch bei Verkäufen über Amazon, eBay, Kaufland oder Etsy selbst Steuerschuldner. Diese Verkäufe gehören in deinen OSS",
+        "Die Plattform wird nur dann wie ein Verkäufer behandelt (fiktiver Lieferer nach § 3 Abs. 3a UStG), wenn der Verkäufer außerhalb der EU sitzt oder wenn Waren aus Drittländern in Sendungen bis 150 € eingeführt werden",
+        "Amazon-Berechnungsservice für die Umsatzsteuer (VCS) berechnet nur die Steuer auf der Rechnung; abführen musst du sie trotzdem selbst",
+        "Marktplatz-Berichte (z. B. Amazon VAT Transactions Report) je Quartal herunterladen und Fernverkäufe nach Land filtern",
+        "FBA mit Lager im EU-Ausland: Verkäufe aus diesem Lager an Kunden im selben Land und das Verbringen der Ware dorthin laufen über eine Registrierung im Lagerland, nicht über OSS",
+        "Eigener Shop und Marktplätze zusammenzählen, sowohl für die 10.000-€-Grenze als auch für die Meldung"
       ],
       "externalLinks": [
         {
-          "label": "BZSt OSS-Meldung",
-          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/UStOSS/Erklaerung/erklaerung_node.html"
+          "label": "§ 3 Abs. 3a UStG (Plattform als fiktiver Lieferer)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__3.html"
         }
       ],
       "extendedNotes": [
-        "OSS-Filing-Tools: Lexoffice + Easybill haben automatische OSS-Reports. sevDesk seit 2024 ebenfalls. Reduziert manuelle Aufwand auf 15 min pro Quartal.",
-        "Auf Anfrage des Auslands-Finanzamts: BZSt leitet die OSS-Daten an die jeweilige nationale Behörde weiter, du musst nicht direkt mit denen kommunizieren."
+        "Für Firmen mit Sitz außerhalb der EU (z. B. UK-Ltd. oder US-LLC mit Lager in der EU) ist es umgekehrt: Bei Verkäufen innerhalb der EU über einen Marktplatz schuldet die Plattform die Steuer. Dann gehören diese Umsätze nicht in deinen OSS.",
+        "Buchhaltungsdienste für Online-Händler übernehmen die Zuordnung der Marktplatz-Daten, zum Beispiel Taxdoo (ab 49 € im Monat netto, OSS je nach Paket) oder hellotax (OSS-Paket 89 € im Monat). Stand 12/2026."
       ],
-      "description": "OSS-Meldung ist quartalsweise: 30.04. (Q1), 31.07. (Q2), 31.10. (Q3), 31.01. (Q4 Folgejahr). Online im BZSt-Portal mit zugleich-Zahlung."
+      "warning": "Der häufigste teure Fehler deutscher Händler: Amazon-Verkäufe aus dem OSS weglassen, weil man glaubt, Amazon führe die Steuer ab. Für Verkäufer mit Sitz in der EU stimmt das nicht. Die Steuer fehlt dann in allen Zielländern.",
+      "description": "Die Plattform zieht die Umsatzsteuer nur in Sonderfällen selbst ein: bei Verkäufern ohne Sitz in der EU und bei Importen aus Drittländern bis 150 €. Als deutscher Händler meldest du deine Fernverkäufe über Amazon, eBay und Co. selbst im OSS."
+    },
+    "quartals-meldung": {
+      "checklist": [
+        "Je Land: Nettoumsatz, Steuersatz, Steuerbetrag aus Shop und Marktplatz-Berichten zusammenstellen",
+        "Erklärung im BZStOnline-Portal abgeben: Q1 bis 30.04., Q2 bis 31.07., Q3 bis 31.10., Q4 bis 31.01. des Folgejahres",
+        "Auch ohne Umsätze im Quartal eine Nullmeldung abgeben",
+        "Zahlung per Überweisung an die Bundeskasse, Lastschrift ist nicht möglich",
+        "Im Verwendungszweck das Kassenzeichen und das Quartal angeben; das Kassenzeichen bekommst du nach deiner ersten Erklärung ins BOP-Postfach",
+        "Geld muss bis zum Monatsende nach dem Quartal bei der Bundeskasse eingegangen sein, also ein paar Tage Puffer für die Überweisung einplanen",
+        "Aufzeichnungen zu jedem OSS-Umsatz zehn Jahre aufbewahren und auf Anfrage elektronisch liefern"
+      ],
+      "externalLinks": [
+        {
+          "label": "BZSt: Fristen, Zahlung, Kassenzeichen",
+          "url": "https://www.bzst.de/DE/Unternehmen/Umsatzsteuer/One-Stop-Shop_EU/one_stop_shop_eu_node.html"
+        },
+        {
+          "label": "§ 18j UStG",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18j.html"
+        }
+      ],
+      "extendedNotes": [
+        "Für die erste Zahlung fehlt das Kassenzeichen oft noch, weil es erst nach der ersten Erklärung kommt. Gib die Erklärung deshalb früh im Monat ab, damit das Kassenzeichen rechtzeitig vor dem Zahlungstermin im Postfach liegt.",
+        "Buchhaltungstools wie Lexware Office, sevDesk oder Taxdoo liefern Auswertungen nach Land. Prüfe sie vor dem Übertragen gegen die Marktplatz-Berichte, besonders Retouren und Gutschriften.",
+        "Zahlst du zu spät, fallen Säumniszuschläge nach § 240 AO an."
+      ],
+      "description": "Die OSS-Erklärung gibst du vierteljährlich im BZStOnline-Portal ab, bis zum Ende des Monats nach dem Quartal: 30.04., 31.07., 31.10., 31.01. Die Steuer überweist du bis zum selben Termin mit Kassenzeichen an die Bundeskasse."
     },
     "retoure-handling": {
       "checklist": [
-        "Bei Retoure: dem Kunden Brutto-Betrag (inkl. lokaler USt) erstatten",
-        "Refund in Shopify/Amazon-Backend dokumentiert",
-        "In nächster OSS-Meldung: 'Korrektur' der vorigen Quartal-Meldung",
-        "Korrektur-Format: gleiche Land/Satz-Zeile, mit negativem Betrag (oder Korrektur-Spalte)",
-        "Bei Cross-Quartal-Retoure (Q1-Verkauf, Q2-Retoure): Korrektur in Q2-Meldung",
-        "Buchhaltung: Erträge + USt-Schuld minder-buchen"
+        "Kunde bekommt den Bruttobetrag inklusive der Steuer seines Landes zurück",
+        "Gutschrift oder Erstattung im Shop- bzw. Marktplatz-Backend nachvollziehbar dokumentieren",
+        "Fällt die Retoure in ein Quartal, das du schon gemeldet hast, korrigierst du über den Korrekturabschnitt einer späteren OSS-Erklärung, aufgeschlüsselt nach Quartal und Land",
+        "Korrekturen sind innerhalb von drei Jahren nach Ende des betroffenen Quartals in einer späteren Erklärung möglich (§ 18j Abs. 4 UStG)",
+        "Guthaben aus Korrekturen werden mit der Steuer für dasselbe Land verrechnet, den Rest erstattet der jeweilige Mitgliedstaat",
+        "Nach der Abmeldung vom OSS laufen Korrekturen direkt im betroffenen EU-Land"
       ],
-      "description": "Retoure-Behandlung: Brutto-Refund inkl. USt → Korrektur in der nächsten OSS-Meldung des selben oder Folge-Quartals."
+      "extendedNotes": [
+        "Wie du eine Retoure zeitlich zuordnest (Korrektur des ursprünglichen Quartals oder Erfassung im Quartal der Erstattung), legst du am besten einmal mit deinem Steuerberater fest und bleibst dann dabei. Wichtig ist, dass Shop-Daten, Buchhaltung und OSS-Erklärung zusammenpassen."
+      ],
+      "description": "Retouren mindern die Steuer im Kundenland. Bereits gemeldete Quartale korrigierst du im Korrekturabschnitt einer späteren OSS-Erklärung, innerhalb von drei Jahren."
     },
     "common-issues": {
-      "warning": "BZSt führt seit 2024 verstärkt Stichproben-Audits durch. Bei Diskrepanz zwischen Shop-Daten + OSS-Meldung: Nachforderung + Strafzuschlag bis 10 %.",
       "extendedNotes": [
-        "Problem 1: Marketplace-Sales doppelt deklariert → Doppelte USt-Last. Lösung: Marketplace-Bericht herunterladen + getrennt-tracken.",
-        "Problem 2: Falsche USt-Sätze (z.B. Bücher 7 % statt 5 % im Zielland). Lösung: pro Q neu prüfen, lokale Satz-Updates ankündigen sich oft 6 Monate vorher.",
-        "Problem 3: B2B-Verkäufe in OSS gemeldet → falsch (sollte Reverse-Charge mit XI-Nummer-Validierung). Lösung: B2B vom OSS ausschließen, Reverse-Charge-Workflow.",
-        "Problem 4: Schwellen-Überschreitung verspätet bemerkt. Lösung: monatliches Tracking mit Alert ab 8.000 € (80 %).",
-        "Problem 5: Drittländer-Verkäufe (CH/UK) versehentlich in OSS. Lösung: nur EU-27 in OSS, separate USt-Behandlung pro Drittland (CH-MwSt-Pflicht ab 100k CHF, UK-VAT-Reg ab £85k).",
-        "Problem 6: Kein OSS-konformes Tool. Lösung: Lexoffice / Easybill / sevDesk OSS-Modul aktivieren, Kosten 0-10 €/Mon zusätzlich."
+        "Problem 1: Marktplatz-Verkäufe fehlen im OSS, weil man Amazon für zuständig hält. Lösung: Für Verkäufer mit Sitz in der EU gehören sie hinein (siehe Schritt Marketplace).",
+        "Problem 2: Falscher Steuersatz, z. B. deutscher ermäßigter Satz für ein Produkt, das im Zielland voll besteuert wird. Lösung: Sätze je Land und Produkt in der TEDB prüfen.",
+        "Problem 3: B2B-Verkäufe im OSS. Lösung: Verkäufe an Firmen mit gültiger USt-IdNr. (vorher im MIAS- oder BZSt-Abfragedienst prüfen) als steuerfreie innergemeinschaftliche Lieferung buchen und in der Zusammenfassenden Meldung angeben.",
+        "Problem 4: Grenze zu spät bemerkt. Lösung: monatliche Auswertung und Anmeldung bis zum 10. des Folgemonats mit „erstmalige Leistungserbringung“.",
+        "Problem 5: Lager im Ausland ohne Registrierung (Amazon PAN-EU oder CEE). Lösung: Registrierung im Lagerland vor dem ersten Versand dorthin; OSS deckt das nicht ab.",
+        "Problem 6: Zahlung ohne Kassenzeichen kann nicht zugeordnet werden. Lösung: Kassenzeichen aus dem BOP-Postfach übernehmen und das Quartal im Verwendungszweck nennen.",
+        "Problem 7: Nullmeldung vergessen. Auch Quartale ohne Umsatz brauchen eine Erklärung, sonst droht nach wiederholten Verstößen der Ausschluss."
       ],
-      "description": "Pitfalls bei OSS-Setup + häufige BZSt-Korrektur-Aufforderungen."
+      "warning": "Wer Fristen oder Zahlungen wiederholt verpasst, wird laut BZSt aus dem OSS ausgeschlossen und muss sich dann in jedem Kundenland einzeln registrieren.",
+      "description": "Die häufigsten Fehler beim OSS und wie du sie vermeidest."
     }
   },
   "pan-eu-fba": {
@@ -5405,147 +5524,169 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "buchhaltung-setup": {
     "tool-wahl": {
       "checklist": [
-        "Aktuelles System inventarisieren (Excel? Papier? Andere Software?)",
-        "StB-Vorgabe prüfen, viele DE-StB nutzen NUR DATEV",
-        "Anzahl Rechnungen/Mon + Komplexität (Marketplace, Multi-Country) bewerten",
-        "Free-Trial mit eigenen Daten testen (1-2 Wochen)",
-        "Tool-Wahl treffen + Vertragsabschluss"
+        "Erst den Steuerberater fragen, mit welchem System er arbeitet; die meisten Kanzleien arbeiten mit DATEV und nehmen Daten aus Lexware Office, sevDesk und Co. per DATEV-Export",
+        "Bedarf festlegen: nur Belege sammeln, Rechnungen schreiben, selbst buchen inklusive EÜR und Voranmeldung, oder alles an die Kanzlei",
+        "E-Rechnungen: Das Tool muss XRechnung und ZUGFeRD empfangen, anzeigen und aufbewahren und ab deiner Versandpflicht auch erzeugen können",
+        "Marktplatz- und Shop-Anbindung prüfen (Amazon, Shopify, eBay, Stripe, PayPal), wenn du online verkaufst",
+        "ELSTER-Schnittstelle für Voranmeldung und EÜR, falls du selbst meldest",
+        "Testphase mit echten Belegen eines Monats nutzen",
+        "Laufzeit und Preis im Bestellprozess prüfen; viele Anbieter werben mit Rabatten für die ersten Monate"
       ],
       "externalLinks": [
         {
-          "label": "Lexoffice (Lexware)",
-          "url": "https://www.lexoffice.de"
+          "label": "Lexware Office Preise",
+          "url": "https://office.lexware.de/preise/"
         },
         {
           "label": "sevDesk",
-          "url": "https://www.sevdesk.de"
+          "url": "https://sevdesk.de"
         },
         {
-          "label": "DATEV Unternehmen Online",
-          "url": "https://www.datev.de"
+          "label": "DATEV Unternehmen online",
+          "url": "https://www.datev.de/web/de/shop/produkt-details/datev-unternehmen-online-95138"
         },
         {
-          "label": "Buchhaltungsbutler",
+          "label": "BuchhaltungsButler",
           "url": "https://www.buchhaltungsbutler.de"
         }
       ],
       "extendedNotes": [
-        "Lexoffice (Lexware): Marktführer DACH-KMU. Cloud, einfache UX, Multi-Marketplace-Integrationen (Amazon/Shopify/Stripe). Pricing 11-55 €/Mon. Sweet-Spot für Online-Brands.",
-        "sevDesk: Lexoffice-Alternative, ähnliche UX, oft etwas günstiger. Pricing 9-55 €/Mon. Stark in Rechnungs-Workflows.",
-        "DATEV Unternehmen Online: Standard für jeden StB. Komplex aber mächtig, wenn dein StB DATEV nutzt, ist es Pflicht-Tool. Pricing 25-100 €/Mon.",
-        "Buchhaltungsbutler: günstige Alternative für Selbstständige (KU). Weniger Features, ab 9 €/Mon.",
-        "Migration zwischen Tools schmerzhaft, Tool-Wahl gut überlegen. Wechsel typisch nur am Jahres-Anfang sinnvoll."
+        "Preise laut Anbieterseiten (Stand 12/2026, netto): Lexware Office (früher lexoffice) S 7,90 € (Belege), M 12,90 € (Rechnungen), L 21,90 € (Buchhaltung mit EÜR und Umsatzsteuer) im Monat, im Dezember 2026 mit befristetem Rabatt; sevDesk Rechnung ab 9,90 €, Buchhaltung ab 22,90 € im Monat bei 12 Monaten Laufzeit; DATEV Unternehmen online 11,56 € plus 3,83 € für Belege online, Bestellung meist über die Kanzlei; BuchhaltungsButler ab 29,90 € im Monat bei jährlicher Laufzeit. Profile: /anbieter/lexoffice, /anbieter/sevdesk, /anbieter/datev-unternehmen-online, /anbieter/buchhaltungsbutler, /anbieter/papierkram, /anbieter/accountable.",
+        "Online-Händler mit vielen Marktplatz-Umsätzen und EU-Versand können die Buchhaltung auch komplett abgeben, z. B. an Taxdoo (ab 49 € im Monat netto, bucht selbst, Jahresabschluss über Partnerkanzlei extra, /anbieter/taxdoo).",
+        "Ein Wechsel ist am einfachsten zum Jahreswechsel, weil du dann keine Salden mitten im Jahr übertragen musst."
       ]
     },
     "bank-sync": {
       "checklist": [
-        "Tool mit Geschäftskonto verbinden (FinAPI / FinTS-PSD2)",
-        "Auto-Import-Frequenz: täglich (Standard)",
-        "Auto-Kategorisierung: Tool lernt Buchungs-Muster nach 3-6 Monaten",
-        "Buchungs-Regeln definieren (z.B. 'Empfänger Stripe → Konto 8400 Erlöse')",
-        "Beleg-Anhängen pro Transaktion (Foto via App / Email-Forward)",
-        "Reconciliation: monatlich Bank-Stand vs. Buchhaltung abgleichen"
+        "Geschäftskonto im Tool verbinden (Bankzugang über PSD2-Schnittstelle oder FinTS); die Freigabe musst du regelmäßig erneuern, meist alle 90 bis 180 Tage je nach Bank",
+        "Auch PayPal, Stripe und Kreditkarte anbinden, damit alle Zahlungen im Tool landen",
+        "Regeln für wiederkehrende Buchungen anlegen (z. B. Miete, Software-Abos, Marktplatz-Auszahlungen)",
+        "Zu jeder Buchung den Beleg anhängen: per App fotografieren, per E-Mail-Weiterleitung oder per Upload",
+        "Einmal im Monat abstimmen: Kontostand laut Bank gleich Kontostand laut Buchhaltung, offene Posten geklärt",
+        "Privatentnahmen und -einlagen sauber buchen, besonders bei Einzelunternehmern ohne getrenntes Konto"
+      ],
+      "extendedNotes": [
+        "Bricht die Bankverbindung ab, fehlen Buchungen still. Prüfe nach jeder Erneuerungsaufforderung der Bank, ob der Import weiterläuft."
       ]
     },
     "rechnungs-workflow": {
       "checklist": [
-        "Rechnungs-Template anlegen mit Pflicht-Feldern §14 UStG",
-        "Pflicht-Felder: Aussteller, Empfänger, Datum, Rechnungs-Nr (fortlaufend), Leistungs-Beschreibung, Netto + USt-Satz + USt + Brutto, USt-ID Aussteller, Steuernummer",
-        "Kleinunternehmer §19 UStG-Hinweis bei KU-Rechnungen",
-        "Reverse-Charge §13b-Hinweis bei B2B-EU-Verkäufen",
-        "PDF-Erzeugung + GoBD-konforme Archivierung (Tool macht das automatisch)",
-        "e-Rechnung empfangen ab 1.1.2025 Pflicht (B2B): XRechnung (XML) oder ZUGFeRD (PDF+XML)",
-        "e-Rechnung versenden Pflicht ab 1.1.2027 (B2B-DE)",
-        "Bei Marketplace-Sales: Easybill für automatisch generierte Marketplace-Rechnungen (Amazon, Etsy, eBay)",
-        "USt-VA-Export: monatlich/quartalsweise im Tool generieren → ELSTER-Upload"
+        "Rechnungsvorlage mit Pflichtangaben nach § 14 Abs. 4 UStG: Name und Anschrift von dir und dem Kunden, Steuernummer oder USt-IdNr., Datum, fortlaufende Rechnungsnummer, Menge und Art der Leistung, Leistungsdatum, Entgelt nach Steuersätzen, Steuersatz und Steuerbetrag",
+        "Kleinunternehmer: Hinweis auf die Steuerbefreiung nach § 19 UStG statt Steuerausweis",
+        "Leistung an Firmen in anderen EU-Ländern: Hinweis auf Steuerschuldnerschaft des Leistungsempfängers und beide USt-IdNr.",
+        "E-Rechnung empfangen: seit 01.01.2025 Pflicht für alle Unternehmen im Inland; eine E-Mail-Adresse für den Empfang reicht",
+        "E-Rechnung senden: Rechnungen an andere Unternehmen im Inland für Umsätze ab 2027 als E-Rechnung, wenn dein Vorjahresumsatz über 800.000 € lag; bis Ende 2027 dürfen kleinere Unternehmen noch Papier- oder PDF-Rechnungen schicken (§ 27 Abs. 38 UStG)",
+        "Ausnahmen von der E-Rechnungspflicht: Kleinbetragsrechnungen bis 250 € brutto, Fahrausweise, Leistungen von Kleinunternehmern, Rechnungen an Privatkunden",
+        "Formate: XRechnung oder ZUGFeRD ab Profil EN 16931; ein reines PDF ist seit 2025 keine E-Rechnung mehr",
+        "E-Rechnungen im Originalformat (den strukturierten Teil) aufbewahren, nicht nur ein ausgedrucktes Bild",
+        "Umsatzsteuer-Voranmeldung aus dem Tool erstellen und per ELSTER übermitteln oder an die Kanzlei geben"
       ],
       "externalLinks": [
         {
-          "label": "BMF e-Rechnung-Schreiben",
-          "url": "https://www.bundesfinanzministerium.de"
+          "label": "BMF: Fragen und Antworten zur E-Rechnung",
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/FAQ/e-rechnung.html"
         },
         {
-          "label": "ZUGFeRD-Standard",
+          "label": "§ 27 Abs. 38 UStG (Übergangsfristen E-Rechnung)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__27.html"
+        },
+        {
+          "label": "FeRD (ZUGFeRD-Standard)",
           "url": "https://www.ferd-net.de"
         }
       ],
-      "warning": "e-Rechnungs-Empfangs-Pflicht ab 1.1.2025: B2B-Lieferanten KÖNNEN ab 2025 e-Rechnungen senden, du MUSST sie verarbeiten können. Pure-PDF-only ist ab 2025 nicht mehr ausreichend."
+      "extendedNotes": [
+        "Übergang beim Versand laut § 27 Abs. 38 UStG: Für Umsätze in 2025 und 2026 durften alle noch Papier oder (mit Zustimmung des Empfängers) andere elektronische Formate wie PDF schicken, die Rechnung muss bis 31.12.2026 ausgestellt sein. Für Umsätze in 2027 gilt das nur noch für Unternehmen mit höchstens 800.000 € Vorjahresumsatz. Ab 2028 gilt die Versandpflicht für alle.",
+        "Das dritte BMF-Schreiben zur E-Rechnung vom 15.10.2026 bringt Erleichterungen, z. B. für Anzahlungs- und Endrechnungen, und stellt klar, dass eine sonstige Rechnung statt einer E-Rechnung keine Ordnungswidrigkeit nach § 26a UStG ist. Die Pflicht selbst bleibt.",
+        "Marktplatz-Verkäufe an Privatkunden brauchen keine E-Rechnung. Verkaufst du über Amazon Business an Firmen, kann die Pflicht greifen; prüfe, ob der Rechnungsservice der Plattform E-Rechnungen erzeugt."
+      ],
+      "warning": "Rechnungen, die nicht den Formvorgaben entsprechen, können beim Kunden den Vorsteuerabzug gefährden. Firmenkunden lehnen solche Rechnungen deshalb zunehmend ab."
     },
     "marketplace-integration": {
       "checklist": [
-        "Amazon Seller Central → Lexoffice/sevDesk-API verbinden",
-        "Shopify → Lexoffice/sevDesk-Plugin",
-        "Stripe → automatischer Sync für Webshop-Sales",
-        "PayPal → Sync für Marketplace-Refunds + private Zahlungen",
-        "Easybill für Auto-Rechnungs-Generierung pro Marketplace-Bestellung",
-        "Buchungs-Regeln pro Channel: 'Amazon DE Sales → Konto 8400 + USt 19 %', 'Amazon FR Sales → 8400 + USt 20 % + OSS'",
-        "Settlement-Berichte (Amazon Payment Reports) automatisch zugeordnet",
-        "FBA-Fees-Tracking: separates Konto 4910 'Marketplace-Fees'"
+        "Auszahlungsberichte der Marktplätze (bei Amazon der Abrechnungsbericht je Auszahlungszeitraum) als Grundlage nehmen, nicht nur die Bankgutschrift",
+        "Bankgutschrift in Umsatz, Gebühren, Werbekosten, Erstattungen und einbehaltene Beträge aufteilen",
+        "Gebühren mit Rechnungen der Plattform belegen (Amazon, eBay und Kaufland stellen Gebührenrechnungen aus)",
+        "Umsätze nach Steuersatz und Lieferland trennen (Inland, EU-Privatkunden über OSS, B2B mit USt-IdNr., Drittland)",
+        "Shop-Zahlungen über Stripe, PayPal oder Klarna je Anbieter abgleichen, Gebühren getrennt buchen",
+        "Rechnungen an Kunden automatisch erzeugen lassen (Plattform-Rechnungsservice, easybill oder Buchhaltungstool) und archivieren",
+        "Monatlich prüfen, ob Summe der Bestellungen zur Summe der Auszahlungen passt"
       ],
       "externalLinks": [
         {
-          "label": "Lexoffice Amazon-Integration",
-          "url": "https://www.lexoffice.de/integrationen/"
-        },
-        {
-          "label": "Easybill (Marketplace-Rechnungen)",
+          "label": "easybill (Rechnungen für Marktplätze)",
           "url": "https://www.easybill.de"
         },
         {
-          "label": "TaxDoo (Pan-EU + Buchhaltung)",
-          "url": "https://taxdoo.com/de/"
+          "label": "Taxdoo (Buchhaltung für Online-Händler)",
+          "url": "https://www.taxdoo.com/de/"
+        },
+        {
+          "label": "Billbee (Auftragsabwicklung)",
+          "url": "https://www.billbee.io"
         }
       ],
-      "description": "Marketplace-Sales sind komplex (Provisionen, FBA-Fees, Refunds, mehrere Länder). Direkte API-Integration ist Pflicht für saubere Buchhaltung."
+      "extendedNotes": [
+        "Werkzeuge (Preise laut Anbieterseiten, Stand 12/2026): easybill ab 0 € (50 Dokumente), Starter 9 € im Monat netto bei Jahreszahlung; Billbee ab 9 € im Monat netto, Preis nach Bestellungen; Taxdoo als Buchhaltungsservice ab 49 € im Monat netto. Profile: /anbieter/easybill, /anbieter/billbee, /anbieter/taxdoo.",
+        "Kontennummern (z. B. für Erlöse oder Marktplatzgebühren) legt am besten die Kanzlei fest, damit sie zu ihrem Kontenrahmen passen."
+      ],
+      "description": "Marktplatz-Auszahlungen sind Sammelbuchungen aus Umsätzen, Gebühren, Werbung und Erstattungen in mehreren Ländern. Wer sie auf Basis der Abrechnungsberichte aufteilt statt nur die Bankgutschrift zu buchen, hat korrekte Umsätze, Vorsteuer und OSS-Zahlen."
     },
     "stb-handoff": {
       "checklist": [
-        "StB-Auswahl: bevorzugt mit DATEV-Erfahrung (90 % der DE-StB)",
-        "Tool → DATEV-Export-Format (CSV oder Stapel-Format)",
-        "Monatliches/quartalsweises Hand-off via DATEV-Cloud oder Email",
-        "Belegtransfer: Lexoffice/sevDesk → Steuerberater-Zugang",
-        "Quartals-Review-Termin mit StB (digital/Telefon, ~1-2h)",
-        "Year-End: Jahresabschluss + Steuer-Erklärung durch StB",
-        "GoBD-Compliance bestätigt durch StB-Verzeichnis"
+        "Mit der Kanzlei klären: Wer bucht (du oder die Kanzlei), in welchem Rhythmus, bis wann",
+        "Übergabeweg festlegen: DATEV-Export (Buchungsstapel mit Belegbildern) aus dem Tool oder direkter Zugang über DATEV Unternehmen online",
+        "Belege vollständig und lesbar übergeben, offene Fragen gesammelt statt einzeln",
+        "Termine im Kalender: Voranmeldung bis zum 10. des Folgemonats (mit Dauerfristverlängerung einen Monat später), Abgabe der Unterlagen ein paar Tage vorher",
+        "Jahresabschluss bzw. EÜR und Steuererklärungen über die Kanzlei",
+        "Honorar schriftlich vereinbaren; Grundlage ist die Steuerberatervergütungsverordnung (StBVV), Pauschalen sind üblich"
       ],
       "externalLinks": [
         {
-          "label": "Lexoffice DATEV-Export",
-          "url": "https://www.lexoffice.de/integrationen/datev/"
+          "label": "DATEV Unternehmen online",
+          "url": "https://www.datev.de/web/de/shop/produkt-details/datev-unternehmen-online-95138"
         },
         {
-          "label": "→ StB-Hand-off Tool",
+          "label": "GründerX: StB-Hand-off",
           "url": "/cockpit/stb-handoff"
         }
       ],
       "extendedNotes": [
-        "StB-Honorar-Senkung durch Tool: typisch 30-50 % gegenüber Excel-Übergabe. Bei 200 €/Mon StB-Honorar = 60-100 €/Mon Ersparnis.",
-        "Wenn StB DATEV nutzt: gib NICHT den Lexoffice-Login, sondern nur den DATEV-Export. Sonst macht StB unbeabsichtigt Änderungen in Lexoffice."
+        "Woran du eine passende Kanzlei erkennst: Erfahrung mit deinem Geschäftsmodell (z. B. Onlinehandel mit OSS), digitale Zusammenarbeit über DATEV Unternehmen online oder Export, feste Ansprechperson, klares Pauschalhonorar mit Leistungsbeschreibung.",
+        "Wer gut vorsortiert übergibt, spart der Kanzlei Arbeit; ob sich das im Honorar niederschlägt, hängt von der Vereinbarung ab. Frag konkret nach einer Pauschale für digital vorkontierte Daten."
       ],
-      "description": "DATEV-Export (oder Lexoffice/sevDesk DATEV-Schnittstelle) für StB-Übergabe. Spart StB-Honorar wenn alles digital + sortiert."
+      "description": "Die Kanzlei bekommt deine Daten per DATEV-Export oder über DATEV Unternehmen online. Lege Rhythmus, Übergabeweg und Honorar fest, damit Voranmeldungen und Jahresabschluss ohne Rückfragen laufen."
     },
     "gobd-compliance": {
       "checklist": [
-        "Verfahrensdokumentation erstellen (Word-Doc, ~5-10 Seiten)",
-        "Inhalt: Wer macht was wann mit Belegen? Welches System? Welche Sicherungen?",
-        "Beleg-Erfassung dokumentieren (Foto-App / Email-Eingang / Scan)",
-        "Aufbewahrungs-Speicherort (Cloud-Dienst + Backup)",
-        "Aufbewahrungsfristen: 10 Jahre für Bücher + Bilanzen, 6 Jahre für Geschäftsbriefe",
-        "Daten-Sicherheit: Passwort-Schutz, 2FA, Backup-Strategie",
-        "Bei FA-Audit: Doku zeigt prüfungsfähigen Ablauf"
+        "Verfahrensdokumentation schreiben: wie Belege reinkommen, wer sie prüft, wo sie digital liegen, wie gesichert wird, wer Zugriff hat",
+        "Belege unveränderbar archivieren (Tool mit GoBD-Archiv oder revisionssicherer Speicher), Original-E-Rechnungen im Originalformat",
+        "Papierbelege scannen: Ablauf beschreiben (ersetzendes Scannen), erst danach darf Papier weg",
+        "Aufbewahrungsfristen (§ 147 AO): 10 Jahre für Bücher, Jahresabschlüsse und Inventare, 8 Jahre für Buchungsbelege wie Rechnungen und Kontoauszüge, 6 Jahre für Handels- und Geschäftsbriefe",
+        "Kassenbuch bei Bargeld: täglich, lückenlos; elektronische Kassen brauchen eine zertifizierte technische Sicherheitseinrichtung (TSE)",
+        "Datensicherung und Zugriffsschutz (Passwörter, Zwei-Faktor-Anmeldung, regelmäßige Backups)",
+        "Bei Systemwechsel: alte Daten weiter lesbar und auswertbar halten, bis die Fristen abgelaufen sind"
       ],
       "externalLinks": [
         {
-          "label": "BMF GoBD-Schreiben",
-          "url": "https://www.bundesfinanzministerium.de"
+          "label": "BMF: GoBD (AO-Handbuch, Anhang 33)",
+          "url": "https://ao.bundesfinanzministerium.de/ao/2026/Anhaenge/BMF-Schreiben-und-gleichlautende-Laendererlasse/Anhang-33/inhalt.html"
         },
         {
-          "label": "Lexoffice GoBD-Vorlage",
-          "url": "https://www.lexoffice.de/wissen/gobd/"
+          "label": "BMF: 2. Änderung der GoBD vom 14.07.2025 (E-Rechnungen)",
+          "url": "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.pdf?__blob=publicationFile&v=4"
+        },
+        {
+          "label": "§ 147 AO (Aufbewahrungsfristen)",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__147.html"
         }
       ],
-      "warning": "Bei FA-Audit ohne Verfahrensdoku: Schätzungs-Recht des FA → Steuer-Nachforderung möglich. Doku = günstige Versicherung.",
-      "description": "Grundsätze ordnungsmäßiger Buchführung digital. Pflicht für jeden Unternehmer. Verfahrensdokumentation = schriftliche Beschreibung deines Buchungs-Prozesses."
+      "extendedNotes": [
+        "Seit der Änderung der GoBD vom 14.07.2025 reicht es bei E-Rechnungen, den strukturierten Teil aufzubewahren.",
+        "Eine Verfahrensdokumentation für einen kleinen Betrieb passt auf wenige Seiten. Viele Tools und Kammern bieten Muster an; wichtig ist, dass sie deinen echten Ablauf beschreibt."
+      ],
+      "warning": "Kann das Finanzamt die Buchführung nicht nachvollziehen, darf es die Besteuerungsgrundlagen schätzen (§ 162 AO). Fehlende Belege und eine fehlende Dokumentation des Ablaufs sind dafür typische Gründe.",
+      "description": "GoBD sind die Regeln der Finanzverwaltung für digitale Buchführung: nachvollziehbar, vollständig, unveränderbar, fristgerecht aufbewahrt. Die Verfahrensdokumentation beschreibt deinen Ablauf von Beleg bis Archiv."
     }
   },
   "wegzugsbesteuerung": {
@@ -6981,462 +7122,548 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "cashflow-forecasting": {
     "13-week-plan": {
       "checklist": [
-        "Spreadsheet aufsetzen: 13 Spalten (1 pro Woche), Zeilen für Inflows + Outflows",
-        "Inflows: Sales Receipts (verschiedene Channels), Investitionen, Förderungen, Kredite, Sonstige",
-        "Outflows: Salaries (inkl. SV), Rent, Software-Tools, Marketing-Spend, Inventory, Steuer-Vorauszahlungen, Tilgungen",
-        "Bank-Stand-Anfang: aktueller Stand auf allen Geschäftskonten",
-        "Bank-Stand-Ende-Woche: laufende Berechnung (Anfang + Inflows - Outflows)",
-        "Wöchentlich Updaten (Friday 30-min-Ritual)",
-        "Konservativ-Forecast: Inflows -23 %, Outflows +10 % als Sicherheits-Puffer",
-        "Trigger-Werte: bei Cash-Stand < 3 Mon Burn → Alarm + Sofort-Maßnahmen"
+        "Tabelle mit 13 Spalten (eine je Kalenderwoche) und einer Zeile je Zahlungsart anlegen",
+        "Startwert: Summe aller Geschäftskonten plus PayPal, Stripe und Marktplatz-Guthaben, die in den nächsten Tagen ausgezahlt werden",
+        "Einzahlungen je Kanal nach dem echten Zahlungstermin, nicht nach Rechnungsdatum (Marktplätze zahlen im Rhythmus aus, Rechnungskunden nach Zahlungsziel)",
+        "Auszahlungen: Wareneinkauf mit Anzahlung und Restzahlung, Gehälter und Sozialabgaben, Miete, Software, Werbung, Fracht und Zoll, Kredittilgung",
+        "Steuertermine eintragen: Umsatzsteuer-Voranmeldung und Lohnsteuer am 10. des Folgemonats (mit Dauerfristverlängerung einen Monat später), Einkommen- oder Körperschaftsteuer-Vorauszahlungen am 10.03., 10.06., 10.09. und 10.12., Gewerbesteuer-Vorauszahlungen am 15.02., 15.05., 15.08. und 15.11.",
+        "Endbestand je Woche = Anfangsbestand + Einzahlungen − Auszahlungen",
+        "Jede Woche aktualisieren: Ist-Zahlen der Vorwoche eintragen, eine neue Woche hinten anhängen, Abweichungen begründen",
+        "Mindestbestand festlegen (z. B. zwei Monate Fixkosten) und markieren, in welcher Woche er unterschritten würde"
       ],
       "externalLinks": [
         {
-          "label": "Pry (Cashflow-Tool)",
-          "url": "https://www.pry.co"
+          "label": "Agicap (Liquiditätsplanung)",
+          "url": "https://www.agicap.com/de/"
         },
         {
-          "label": "Causal",
-          "url": "https://www.causal.app"
-        },
-        {
-          "label": "Float",
+          "label": "Float (Cashflow-Prognose)",
           "url": "https://floatapp.com"
         }
       ],
       "extendedNotes": [
-        "Spreadsheet-Vorlage: Zeilen-Struktur 1) Sales Receipts pro Channel, 2) Other Inflows, 3) TOTAL INFLOWS, 4) Salaries + SV, 5) Marketing Spend, 6) Inventory, 7) Software/Tools, 8) Rent + Office, 9) Steuer-VZ, 10) Tilgungen, 11) Other Outflows, 12) TOTAL OUTFLOWS, 13) NET CASHFLOW, 14) BANK ENDING.",
-        "Tools wie Pry/Causal automatisieren Daten-Sync mit Bank + Buchhaltung, spart 60-90 % der manuellen Pflege."
+        "Selbst machen oder Tool: Für die meisten Gründer reicht eine Tabelle in Excel oder Google Sheets. Tools lohnen sich, wenn mehrere Konten, Gesellschaften oder Szenarien automatisch zusammenlaufen sollen. Agicap nennt Preise nur nach individuellem Angebot; Float kostet laut Preisseite im Growth-Tarif 185 € im Monat bei jährlicher Zahlung (230 € monatlich), ohne Mehrwertsteuer, und bindet Xero und QuickBooks an, aber keine deutschen Buchhaltungstools (Stand 12/2026). Prüfe vor dem Kauf, ob deine Bank und dein Buchhaltungstool unterstützt werden.",
+        "Liquiditätsauswertungen in Buchhaltungstools wie Lexware Office oder sevDesk zeigen offene Posten und Kontostände; eine echte 13-Wochen-Planung mit geplanten Ausgaben ersetzen sie meist nicht.",
+        "Pry wurde von Brex übernommen und ist kein eigenständiges Tool mehr; Causal gehört inzwischen zu Lucanet."
       ]
     },
     "burn-rate": {
       "checklist": [
-        "Gross Burn = Summe aller monatlichen Outflows (alle Kategorien)",
-        "Revenue = Summe aller monatlichen Inflows aus Geschäft (Sales, NICHT Investitionen)",
-        "Net Burn = Gross Burn - Revenue",
-        "Beispiel: Gross 80k €, Revenue 30k € → Net Burn 50k €/Mon",
-        "Pro Quartals: 3-Monats-Durchschnitt nehmen (smoothed)",
-        "Trend-Analyse: steigt/sinkt Net Burn über letzte 6 Monate?",
-        "Bei Wachstum: Net Burn steigt OK wenn LTV/CAC steigt parallel",
-        "Bei Stagnation: Net Burn senken durch Cost-Cuts oder Revenue-Push"
+        "Gross Burn: alle Auszahlungen eines Monats aus dem laufenden Geschäft",
+        "Net Burn: Gross Burn minus Einzahlungen aus dem Geschäft (ohne Investorengeld, Kredite und Fördermittel)",
+        "Beispiel: 40.000 € Auszahlungen, 25.000 € Einzahlungen aus Umsatz = 15.000 € Net Burn",
+        "Durchschnitt der letzten drei Monate nehmen, damit Einmaleffekte nicht verzerren",
+        "Einmalige Zahlungen (Wareneinkauf für die Saison, Jahreslizenzen) separat ausweisen",
+        "Entwicklung über sechs Monate verfolgen: steigt der Burn, ohne dass der Umsatz mitwächst?",
+        "Im E-Commerce den Warenbestand mitdenken: Ein sinkender Kontostand kann in Lagerware stecken, die erst später zu Geld wird"
       ],
       "extendedNotes": [
-        "Industry-Benchmarks 2026: Pre-Seed 30-80k Net Burn/Mon, Seed 80-200k, Series A 200-800k. Drüber = riskant ohne klares Wachstum."
+        "Burn-Kennzahlen kommen aus der Startup-Finanzierung. Für profitable oder fast profitable Firmen ist die 13-Wochen-Planung aussagekräftiger als der Durchschnitts-Burn."
       ]
     },
     "runway": {
       "checklist": [
-        "Aktueller Bank-Stand (alle Konten)",
-        "Net Burn aus letzten 3 Monaten (Durchschnitt)",
-        "Runway = Bank / Net Burn",
-        "Beispiel: 600k Bank / 50k Burn = 12 Monate Runway",
-        "Trigger-Werte definieren:",
-        "  > 18 Mon: gesund, normales Investment-Tempo",
-        "  12-18 Mon: gut, neue Round in nächsten 6 Mon planen",
-        "  6-12 Mon: kritisch, Round-Outreach JETZT starten",
-        "  3-6 Mon: notfall, Cost-Cuts + Bridge-Funding suchen",
-        "  < 3 Mon: rote Phase, Insolvenz-Risiko, Beratung Krisen-Anwalt",
-        "Wöchentliche Runway-Tracking im Cashflow-Sheet",
-        "Investor-Update inkl. aktueller Runway (transparente Kommunikation)"
+        "Liquide Mittel heute (Konten plus sicher verfügbare Kreditlinie, getrennt ausweisen)",
+        "Net Burn als Durchschnitt der letzten drei Monate",
+        "Runway in Monaten = liquide Mittel ÷ Net Burn",
+        "Beispiel: 180.000 € ÷ 15.000 € = 12 Monate",
+        "Eigene Schwellen festlegen, ab denen du handelst, z. B. Finanzierungsgespräche starten bei 12 Monaten, Kosten senken bei 6 Monaten",
+        "Finanzierungsrunden dauern oft mehrere Monate vom ersten Gespräch bis zum Geldeingang; plane diesen Vorlauf in die Schwellen ein",
+        "Runway in jedem Investoren-Update nennen"
       ],
-      "warning": "Runway < 6 Monate ohne aktive Round = ROTE FLAGGE. Sofort Maßnahmen + Investoren informieren. Versuch nicht zu verstecken, Investor-Vertrauen bricht bei Überraschungen."
+      "extendedNotes": [
+        "Rechne die Runway einmal mit und einmal ohne die Kreditlinie. Banken können Linien kündigen, wenn sich die Lage verschlechtert."
+      ],
+      "warning": "Eine kurze Runway ist kein Insolvenzgrund, aber ein Warnsignal. Bei einer GmbH oder UG musst du als Geschäftsführer die Lage laufend überwachen und gegensteuern (§ 1 StaRUG). Mehr dazu im Schritt Krisenfrüherkennung."
     },
     "scenarios": {
       "checklist": [
-        "Best Case: 20-30 % höher Revenue als Base, gleiche Costs",
-        "Base Case: realistische Erwartung basierend auf bisherigem Wachstum",
-        "Worst Case: -30 % Revenue, +15 % Costs (z.B. Inflation, Marketing-CPM-Anstieg)",
-        "Pro Szenario: Bank-Stand-Entwicklung 12 Monate vorausrechnen",
-        "Bei welchem Szenario reicht Cash bis zum geplanten Round-Closing?",
-        "Trigger-Plan: bei welchem Szenario welche Maßnahmen (Cost-Cut / Bridge / Round-Beschleunigung)",
-        "Quartals-Update der Szenarien basierend auf realer Performance"
+        "Basisfall: deine realistische Erwartung aus den letzten Monaten",
+        "Schlechter Fall: konkrete Annahmen statt pauschaler Prozente, z. B. Umsatz eines wichtigen Kanals fällt aus, Werbekosten je Bestellung steigen, Lieferant verlangt Vorkasse",
+        "Guter Fall: was passiert, wenn Umsatz schneller wächst? Wachstum bindet oft Geld in Ware und Werbung",
+        "Je Szenario Kontostand für 12 Monate fortschreiben",
+        "Festhalten, in welchem Szenario das Geld bis zur nächsten Finanzierung oder bis zur Gewinnschwelle reicht",
+        "Für jedes Szenario vorab entscheiden, welche Maßnahmen du auslöst",
+        "Szenarien jedes Quartal mit den echten Zahlen abgleichen"
       ],
-      "description": "Drei Szenarien pro Forecast: Best Case (alles läuft), Base Case (realistisch), Worst Case (-30 % Revenue, +15 % Costs). Plant für Worst."
+      "description": "Rechne mindestens einen Basisfall und einen schlechten Fall durch, mit konkreten Annahmen statt pauschaler Prozente. Entscheide vorher, welche Maßnahme du in welchem Fall auslöst."
     },
     "cost-levers": {
       "checklist": [
-        "Tier 1 (Soforthilfe, ohne Geschäftsschäden): Software-Lizenzen kündigen, Reise-Budgets stoppen, Discretionary Spend stop, Effekt 5-10 % Burn-Reduktion",
-        "Tier 2 (mittlere Eingriffe): Marketing-Budget halbieren, Hiring-Freeze, Tool-Konsolidierung, Effekt 15-30 %",
-        "Tier 3 (schmerzhaft): Salary-Cuts (Founder zuerst, dann Senior-MA), Layoffs (last in/first out OR performance-based), Office-Down-Sizing, Effekt 30-50 %",
-        "Tier 4 (existenziell): Asset-Verkauf, Crowdfunding, Bridge-Loan, Insolvenz-Anwalt",
-        "Pro Tier: Auswirkungen quantifizieren (€/Mon Ersparnis, Zeit-Aufwand, Geschäfts-Impact)",
-        "Decision-Tree: bei welchem Runway welcher Tier auslösen",
-        "Founder-Buy-In: alle Mitgründer kennen Plan + sind bei Trigger aligned"
+        "Liste aller Kosten mit Kündigungsfrist und Höhe anlegen",
+        "Sofort und ohne Schaden: ungenutzte Software, Abos, Reisen, nicht laufende Werbung",
+        "Mittel: Werbebudget auf profitable Kanäle konzentrieren, Einstellungen stoppen, Lagerbestand abverkaufen statt nachkaufen",
+        "Einnahmen beschleunigen: Zahlungsziele verkürzen, Mahnwesen straffen, Vorkasse oder Anzahlungen, Factoring prüfen",
+        "Ausgaben strecken: Zahlungsziele mit Lieferanten verhandeln, Stundung beim Finanzamt beantragen (§ 222 AO), Herabsetzung der Steuer-Vorauszahlungen beantragen, wenn der Gewinn sinkt",
+        "Personal: Kurzarbeit, Gehaltsverzicht der Gründer, Kündigungen nur mit arbeitsrechtlicher Beratung",
+        "Für jeden Hebel festhalten: Ersparnis pro Monat, Zeit bis zur Wirkung, Folgen fürs Geschäft",
+        "Mitgründer und Beirat kennen den Plan, bevor er gebraucht wird"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 222 AO (Stundung)",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__222.html"
+        }
       ],
       "extendedNotes": [
-        "Pro-Tipp: 'Half-the-Burn-Plan' fertig haben. Bei plötzlicher Krise: in 48h umsetzbar = 50 % weniger Burn = 2x Runway.",
-        "Layoffs-Reality: schmerzhaft aber notwendig. Lieber 25 % Layoffs früh als 100 % Insolvenz später. Severance fair (1-2 Mon-Gehalt)."
+        "Factoring-Anbieter kaufen offene Rechnungen an Geschäftskunden an und zahlen sofort aus, gegen Gebühr. Vergleiche Gebühr, Ankaufquote und ob deine Kunden informiert werden, z. B. bei /anbieter/abcfinance-factoring, /anbieter/crefo-factoring oder /anbieter/grenke-factoring.",
+        "Ein vorbereiteter Plan mit halbierten Kosten verschafft dir im Ernstfall Zeit für Entscheidungen statt hektischer Kürzungen."
       ],
-      "description": "Bei Cash-Crunch: Liste aller Cost-Levers vorbereitet, schnelle Entscheidungen wenn Krise eintritt. NICHT erst bei Krise nachdenken."
+      "description": "Lege fest, welche Kosten du wie schnell senken und welche Einnahmen du beschleunigen kannst, bevor es eng wird. Jede Maßnahme bekommt Betrag, Vorlauf und Folgen."
     },
     "investor-reporting": {
       "checklist": [
-        "Monatlich: 1-Pager an alle Investoren (max 5-Sentence-Summary + KPI-Highlights + Cash-Stand + Asks)",
-        "Pro Quartal: detaillierter Report mit P&L + Cashflow + Roadmap-Update",
-        "Format: Email mit PDF-Anhang ODER Notion/Pitch-Page",
-        "Investoren NICHT überraschen: bei schlechten News VOR Quarterly-Report informieren",
-        "KPI-Dashboard für Investoren (read-only Zugang zu Notion/Looker)",
-        "Annual In-Person-Review (oft Pflicht für Series A+ Investoren)",
-        "Cap-Table-Update bei Anteils-Veränderungen (typisch quartalsweise via Carta/Ledgy)"
+        "Monatlich kurzes Update: wichtigste Zahlen, Kontostand, Net Burn, Runway, was gut lief, was nicht, konkrete Bitten",
+        "Quartalsweise ausführlicher: Gewinn und Verlust, Cashflow, Abweichung vom Plan, Ausblick",
+        "Schlechte Nachrichten früh und mit Plan kommunizieren",
+        "Informationsrechte aus dem Beteiligungsvertrag einhalten (Fristen, Formate)",
+        "Kennzahlen gleich definieren und über die Zeit nicht ändern",
+        "Gesellschafterliste und Cap Table bei jeder Anteilsänderung aktuell halten"
       ],
-      "warning": "Cardinal Sin: Investor-Update auslassen oder Probleme verstecken. Transparenz schafft Vertrauen + öffnet Türen für Bridge-Loans wenn nötig.",
-      "description": "Monatliches Investor-Update mit Cashflow, Runway, KPIs. Schafft Vertrauen + ermöglicht Bridge-Funding bei Bedarf."
+      "description": "Ein kurzes monatliches Update mit Kontostand, Burn und Runway schafft Vertrauen. Investoren, die Probleme früh kennen, helfen eher mit Brückenfinanzierung."
+    },
+    "krisenfrueherkennung": {
+      "checklist": [
+        "GmbH, UG und andere haftungsbeschränkte Gesellschaften: Geschäftsführer müssen Entwicklungen, die den Fortbestand gefährden können, fortlaufend überwachen, gegensteuern und die Gesellschafter informieren (§ 1 StaRUG)",
+        "Zahlungsunfähigkeit (§ 17 InsO): Du kannst fällige Zahlungen nicht mehr leisten. Nach der Rechtsprechung des BGH ist eine Lücke, die sich in etwa drei Wochen schließen lässt, nur eine Zahlungsstockung",
+        "Drohende Zahlungsunfähigkeit (§ 18 InsO): Prognosezeitraum in der Regel 24 Monate",
+        "Überschuldung (§ 19 InsO): Vermögen deckt die Schulden nicht, und die Fortführung in den nächsten zwölf Monaten ist nicht überwiegend wahrscheinlich",
+        "Antragspflicht bei GmbH/UG: spätestens drei Wochen nach Eintritt der Zahlungsunfähigkeit, sechs Wochen nach Eintritt der Überschuldung (§ 15a InsO)",
+        "Nach Eintritt der Insolvenzreife darf der Geschäftsführer grundsätzlich keine Zahlungen mehr leisten, sonst haftet er persönlich (§ 15b InsO)",
+        "Den 13-Wochen-Plan als Nachweis nutzen: Er zeigt, ob die Liquidität reicht, und dokumentiert, dass du die Lage überwacht hast",
+        "Bei ersten Anzeichen früh Beratung holen (Steuerberater, Fachanwalt für Insolvenzrecht); das StaRUG bietet außergerichtliche Sanierungswege, solange die Insolvenz nur droht"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 1 StaRUG (Krisenfrüherkennung)",
+          "url": "https://www.gesetze-im-internet.de/starug/__1.html"
+        },
+        {
+          "label": "§ 15a InsO (Antragspflicht)",
+          "url": "https://www.gesetze-im-internet.de/inso/__15a.html"
+        },
+        {
+          "label": "§ 19 InsO (Überschuldung)",
+          "url": "https://www.gesetze-im-internet.de/inso/__19.html"
+        }
+      ],
+      "extendedNotes": [
+        "Einzelunternehmer haben keine Insolvenzantragspflicht wie Geschäftsführer, haften aber mit dem Privatvermögen. Auch für sie ist der 13-Wochen-Plan das beste Frühwarnsystem.",
+        "Die BGH-Grundsatzentscheidung zur Abgrenzung von Zahlungsstockung und Zahlungsunfähigkeit ist das Urteil vom 24.05.2005 (IX ZR 123/04); danach spricht eine Lücke von 10 % oder mehr der fälligen Verbindlichkeiten, die sich nicht binnen drei Wochen schließen lässt, regelmäßig für Zahlungsunfähigkeit."
+      ],
+      "warning": "Wer die Antragsfrist verpasst, haftet persönlich und macht sich strafbar (Insolvenzverschleppung). Warte bei einer Lücke im Plan nicht auf ein Wunder, sondern hol dir sofort Rat.",
+      "description": "Für Geschäftsführer einer GmbH oder UG ist Liquiditätsplanung Pflicht: Das StaRUG verlangt laufende Krisenfrüherkennung, die Insolvenzordnung feste Antragsfristen. Hier lernst du die Begriffe und Fristen, damit du rechtzeitig handelst."
     }
   },
   "insurance-stack": {
     "risiko-analyse": {
       "checklist": [
-        "Geschäftsmodell: Physisches Produkt → Produkthaftpflicht Pflicht",
-        "Software/SaaS → IT-Berufshaftpflicht + Cyber",
-        "B2B-Kunden → D&O ab Series A (Investoren erwarten)",
-        "Mitarbeiter → Berufshaftpflicht + Unfallversicherung",
-        "Online-Shop → Cyber-Versicherung (Datenleck-Risiko)",
-        "Lager-/Office → Inhaltsversicherung",
-        "Founder-Persönlich: Berufsunfähigkeit (BU) Pflicht-Empfehlung",
-        "Internationaler Verkauf → erweiterte Geltung in EU/USA"
+        "Pflicht sind nur wenige Versicherungen: Krankenversicherung für dich, gesetzliche Unfallversicherung über die Berufsgenossenschaft, sobald du Mitarbeiter hast, plus Pflichtversicherungen einzelner Berufe (z. B. Berufshaftpflicht für Steuerberater, Anwälte, Architekten)",
+        "Berufsgenossenschaft: Als Unternehmer meldest du dein Unternehmen binnen einer Woche nach Beginn beim zuständigen Unfallversicherungsträger (§ 192 SGB VII); dich selbst kannst du dort meist freiwillig versichern (§ 6 SGB VII)",
+        "Basis für fast jeden Betrieb: Betriebshaftpflicht (Personen- und Sachschäden bei Dritten); bei physischen Produkten mit Produkthaftpflicht-Baustein",
+        "Wer berät, programmiert oder Dienstleistungen erbringt: Berufs- bzw. Vermögensschadenhaftpflicht",
+        "Wer online verkauft oder Kundendaten speichert: Cyberversicherung prüfen",
+        "GmbH oder UG mit Geschäftsführer: D&O-Versicherung prüfen",
+        "Eigenes Lager oder Büro mit Werten: Inhalts- oder Warenversicherung",
+        "Für dich als Person: Berufsunfähigkeitsversicherung prüfen",
+        "Verträge mit Kunden, Marktplätzen und Vermietern auf geforderte Versicherungen durchsehen (z. B. verlangt Amazon ab einem Umsatz eine Haftpflicht, Vermieter oft eine Betriebshaftpflicht)"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 192 SGB VII (Meldung bei der Berufsgenossenschaft)",
+          "url": "https://www.gesetze-im-internet.de/sgb_7/__192.html"
+        },
+        {
+          "label": "DGUV (Berufsgenossenschaften)",
+          "url": "https://www.dguv.de"
+        }
+      ],
+      "extendedNotes": [
+        "Steuern auf Beiträge: Versicherungsbeiträge enthalten keine Umsatzsteuer (steuerfrei nach § 4 Nr. 10 UStG), du kannst also keine Vorsteuer ziehen. Stattdessen zahlst du Versicherungsteuer, in der Regel 19 % (§ 6 VersStG), bei Feuerversicherungen 22 %. Vergleiche Angebote deshalb immer inklusive Versicherungsteuer.",
+        "Betriebliche Versicherungen sind Betriebsausgaben. Private Absicherungen wie die Berufsunfähigkeitsversicherung zählen dagegen zu den Sonderausgaben und wirken steuerlich nur begrenzt.",
+        "Reihenfolge, wenn das Budget knapp ist: zuerst die Risiken, die dich ruinieren können (Haftung gegenüber Dritten, Ausfall deiner Arbeitskraft), dann Sachwerte."
       ]
     },
     "produkthaft": {
       "checklist": [
-        "Deckungssumme 1-5 Mio € je nach Produkt-Risiko",
-        "Geltungs-Bereich: DACH minimum, EU empfohlen, USA bei Amazon-US-Verkäufen Pflicht",
-        "Versicherte Risiken: Personenschäden + Sachschäden + Vermögensfolgeschäden",
-        "Recall-Cost-Versicherung als Add-On (200-500 €/Jahr), deckt Rückruf-Aktionen",
-        "Erweiterungen: GPSR-Compliance-Schäden, Kosmetik-/Lebensmittel-Pflichten",
-        "Selbstbehalt: typisch 250-1.000 € pro Schadensfall",
-        "Amazon-Anforderung: Pro-Account ab 10k$/Mon Sales, Versicherungs-Nachweis hochladen",
-        "Bei Lieferanten-Schäden: Regress-Klausel an Lieferanten weiterleiten"
+        "Produkthaftpflicht ist meist ein Baustein der Betriebshaftpflicht; Hersteller, Importeure und Eigenmarken brauchen eine erweiterte Produkthaftpflicht",
+        "Geltungsbereich passend zu den Lieferländern (Deutschland, EU, ggf. UK oder USA ausdrücklich einschließen)",
+        "Deckungssumme für Personen- und Sachschäden festlegen; Kunden und Marktplätze schreiben oft Mindestsummen vor",
+        "Bausteine prüfen: Aus- und Einbaukosten, Rückrufkosten, Vermögensschäden durch mangelhafte Produkte",
+        "Amazon: Übersteigen deine Bruttoverkaufserlöse in einem Monat die Versicherungspflichtgrenze (5.000 € bei amazon.de, .fr, .it, .es und .nl), musst du binnen 30 Tagen eine Betriebshaftpflicht mit Produkthaftung abschließen",
+        "Amazon-Vorgaben an die Police: Amazon und seine Bevollmächtigten als zusätzliche Versicherte, Selbstbeteiligung höchstens 10.000 €, Deckung für alle angebotenen Produkte, Nachweis im Seller Central hochladen",
+        "Gilt auch für Händler, die nur weiterverkaufen; Amazon macht keine Ausnahme für Reseller",
+        "Bei Importware: Regress gegen den Lieferanten im Einkaufsvertrag regeln, auch wenn er im Ausland sitzt"
       ],
       "externalLinks": [
         {
-          "label": "Hiscox Geschäftsversicherungen",
+          "label": "Händlerbund: Amazon-Versicherungspflicht (mit Vertragstext)",
+          "url": "https://www.haendlerbund.de/de/ratgeber/online-handel-business/amazon-betriebshaftpflichtversicherung"
+        },
+        {
+          "label": "Hiscox",
           "url": "https://www.hiscox.de"
         },
         {
-          "label": "ProSight Specialty (Amazon-konform)",
-          "url": "https://www.prosightspecialty.com"
+          "label": "exali",
+          "url": "https://www.exali.de"
         },
         {
-          "label": "GettsureKMU/Allianz",
-          "url": "https://www.allianz.de"
+          "label": "Allianz Firmenkunden",
+          "url": "https://www.allianz.de/firmen/"
+        },
+        {
+          "label": "HDI Firmenkunden",
+          "url": "https://www.hdi.de/firmen"
         }
       ],
-      "warning": "Amazon Pro-Account ohne Produkthaftpflicht ab 10k$/Mon: Account-Sperre + Listing-Sperre. Unbedingt vor Schwellen-Überschreitung versichern."
+      "extendedNotes": [
+        "Anbieter: Hiscox, exali, Allianz, AXA, HDI und mailo (nur über Makler) bieten Betriebs- und Produkthaftpflicht für Händler an; Preise gibt es fast nur nach Angabe von Umsatz, Produkten und Lieferländern. Profile: /anbieter/hiscox, /anbieter/exali, /anbieter/allianz-business, /anbieter/axa-business, /anbieter/hdi-business, /anbieter/mailo.",
+        "Woran du ein gutes Angebot erkennst: Alle deine Produktgruppen und Vertriebsländer stehen in der Police, Import aus Drittländern ist eingeschlossen, die Selbstbeteiligung passt zu Amazons Vorgabe, Rückwirkung und Nachhaftung sind geregelt, Amazon kann als zusätzlich Versicherter eingetragen werden.",
+        "Die Haftung nach Produkthaftungsgesetz hängt nicht vom Verschulden ab. Wer Ware aus Nicht-EU-Ländern einführt, haftet wie ein Hersteller."
+      ],
+      "warning": "Fehlt der Nachweis, kann Amazon das Konto einschränken. Laut Händlerbund prüft Amazon bei Schadensfällen, ob eine Versicherung besteht. Schließe die Police deshalb ab, bevor du die Grenze erreichst."
     },
     "cyber": {
       "checklist": [
-        "Deckungssumme: 500k € (Mid-Tier) bis 5 Mio € (Series A+)",
-        "Versicherte Risiken: Datenleck-Kosten, Ransomware-Lösegeld, IT-Forensik, Krisen-Kommunikation, Anwalts-Kosten",
-        "DSGVO-Bußgeld-Deckung Pflicht-Add-On (typisch im Premium-Tarif)",
-        "Selbstbehalt: 1.000-10.000 € (höher = günstigere Prämie)",
-        "Voraussetzung: dokumentierte IT-Sicherheit (Firewall + Backup + 2FA)",
-        "Notfall-Hotline im Schadenfall, bei Cyberangriffen schnelle Reaktion",
-        "Reputations-Schaden-Deckung als Add-On"
+        "Eigenschäden: IT-Forensik, Datenwiederherstellung, Betriebsunterbrechung, Krisenkommunikation",
+        "Drittschäden: Ansprüche von Kunden oder Partnern nach einem Datenleck",
+        "Kosten für Benachrichtigung Betroffener und Anwalt bei Meldepflichten nach DSGVO",
+        "Notfall-Hotline mit Reaktionszeit rund um die Uhr",
+        "Voraussetzungen des Versicherers erfüllen: Backups, Zwei-Faktor-Anmeldung, Updates, Virenschutz; die Antragsfragen ehrlich beantworten, sonst droht Leistungsfreiheit",
+        "Ausschlüsse lesen: Krieg und staatliche Angriffe, nicht gepatchte Systeme, Vertrauensschäden durch eigene Mitarbeiter",
+        "Lösegeldzahlungen und Bußgelder: Ob und wie weit sie gedeckt sind, steht in den Bedingungen; ob Bußgelder überhaupt versicherbar sind, ist rechtlich umstritten"
       ],
       "externalLinks": [
         {
-          "label": "Hiscox Cyber-Versicherung",
-          "url": "https://www.hiscox.de/geschaeftsversicherung/cyber-versicherung"
+          "label": "Hiscox",
+          "url": "https://www.hiscox.de"
         },
         {
-          "label": "AXA Cyber",
-          "url": "https://www.axa.de"
+          "label": "exali",
+          "url": "https://www.exali.de"
         },
         {
-          "label": "Allianz Cyber-Schutz",
-          "url": "https://www.allianz.de"
+          "label": "AXA Geschäftskunden",
+          "url": "https://www.axa.de/geschaeftskunden"
         }
       ],
       "extendedNotes": [
-        "Realistische Schaden-Häufigkeit: 1 von 10 KMU pro Jahr erleidet Cyber-Vorfall (Ransomware, Phishing, Datenleck). Average Schaden 30-150k €.",
-        "DSGVO-Bußgeld bei Datenleck: bis 4 % Jahresumsatz oder 20 Mio € (höher gilt). Cyber-Versicherung deckt typisch 80-100 % davon."
-      ]
+        "Selbst machen oder abgeben: Kleine Shops schließen Cyberpolicen oft online ab (Hiscox, exali). Bei mehreren Systemen, Mitarbeitern und Zahlungsdaten lohnt ein Makler, der Bedingungswerke verschiedener Versicherer vergleicht.",
+        "Vergleiche nicht nur den Preis, sondern Wartezeit bei Betriebsunterbrechung, Höhe der Selbstbeteiligung und ob die Notfall-Dienstleister des Versicherers deine Systeme (z. B. Shopify, WooCommerce) kennen."
+      ],
+      "warning": "Viele Cyberpolicen zahlen nicht, wenn vereinbarte Sicherheitsmaßnahmen fehlten. Dokumentiere Backups und Zwei-Faktor-Anmeldung."
     },
     "do-versicherung": {
       "checklist": [
-        "Deckungssumme: 1-10 Mio € je Größe (Series A typisch 2-5 Mio)",
-        "Versicherte Personen: alle Geschäftsführer + Beirats-Mitglieder + leitende Angestellte",
-        "Versicherte Risiken: persönliche Schadensersatz-Klagen wegen Fehlverhalten, Pflichtverletzung",
-        "Klassische Trigger: Insolvenz-Verschleppung, Steuerverstöße, Vertragsverstöße, IP-Verletzungen",
-        "Continuity-Klausel: deckt auch Ex-GF nach Austritt für Vorgänge in Amtszeit",
-        "Side-A-Coverage: persönliche Asset-Protection wenn Firma nicht zahlen kann",
-        "Insolvenz-Trigger: D&O ist Pflicht in Insolvenz-Phase",
-        "Anwaltskosten-Deckung: typisch 100 % der Verteidigungs-Kosten"
+        "Versicherte Personen: Geschäftsführer, gegebenenfalls Beirat und leitende Angestellte",
+        "Typische Haftungsgründe: Pflichtverletzung als Geschäftsführer (§ 43 GmbHG), Zahlungen nach Eintritt der Insolvenzreife (§ 15b InsO), nicht abgeführte Steuern (§ 69 AO)",
+        "Innenhaftung (die eigene Gesellschaft fordert Schadensersatz) und Außenhaftung (Dritte klagen) eingeschlossen?",
+        "Abwehrkosten: Anwalts- und Gerichtskosten auch bei unbegründeten Ansprüchen",
+        "Claims-made-Prinzip: Versichert ist, was während der Vertragslaufzeit geltend gemacht wird; deshalb Rückwärtsdeckung und Nachmeldefrist nach Vertragsende prüfen",
+        "Ausschlüsse: Vorsatz und wissentliche Pflichtverletzung sind nicht versichert",
+        "Steuerhaftung nach § 69 AO: prüfen, ob und in welchem Umfang sie gedeckt ist",
+        "Persönliche D&O (Geschäftsführer schließt selbst ab) als Ergänzung, wenn die Gesellschaft keine Firmen-D&O hat oder die Deckung mit anderen teilt"
       ],
       "externalLinks": [
         {
-          "label": "Howden D&O",
-          "url": "https://www.howdengroup.com/de/"
+          "label": "VOV (D&O-Spezialversicherer)",
+          "url": "https://www.vov.de"
         },
         {
-          "label": "Marsh D&O",
-          "url": "https://www.marsh.com/de"
-        },
-        {
-          "label": "Hiscox D&O",
+          "label": "Hiscox",
           "url": "https://www.hiscox.de"
+        },
+        {
+          "label": "§ 15b InsO (Zahlungen nach Insolvenzreife)",
+          "url": "https://www.gesetze-im-internet.de/inso/__15b.html"
         }
       ],
       "extendedNotes": [
-        "VC-Anforderung: Series A-Investoren verlangen typisch D&O als Closing-Bedingung. Deckungssumme proportional zur Round-Größe.",
-        "GF-Privat-Haftung in DE: Ja, mit eigenem Vermögen. D&O ist letzter Schutz-Schild bei Fehlverhalten-Vorwürfen.",
-        "Häufigste Trigger 2024-26: Insolvenz-Verschleppung (Schadensersatz an Gläubiger), Steuer-Pflichtverletzung (Geschäftsführer-Haftung §69 AO), DSGVO-Bußgeld-Regress."
+        "Bei kleinen GmbHs, in denen der Geschäftsführer auch Alleingesellschafter ist, ist der Nutzen einer Firmen-D&O geringer, weil die Gesellschaft ihn selten selbst verklagt. Relevant wird sie mit Investoren, Fremd-Geschäftsführern oder wenn Insolvenzverwalter Ansprüche geltend machen.",
+        "Investoren verlangen oft eine D&O-Versicherung; die nötige Summe steht dann im Beteiligungsvertrag.",
+        "VOV bietet laut Anbieterverzeichnis eine persönliche D&O („ChefSache“) online an, Preise für Firmenpolicen auf Anfrage (/anbieter/vov)."
       ],
-      "description": "Schützt Founder + GF persönlich vor Schadensersatz-Klagen aus operativer Tätigkeit. VC-Pflicht ab Series A."
+      "description": "Die D&O-Versicherung schützt Geschäftsführer vor persönlicher Haftung, etwa für Zahlungen nach Insolvenzreife oder nicht abgeführte Steuern. Wichtig sind Innenhaftung, Abwehrkosten und eine Nachmeldefrist."
     },
     "bu-private": {
       "checklist": [
-        "Antrag früh stellen (jünger = günstiger + leichter Abschluss-Test)",
-        "Gesundheits-Prüfung: Wahrheits-Pflicht ist STRENG, falsche Angaben = Vertrag-Anfechtung",
-        "Rente-Höhe: ~70-80 % vom aktuellen Brutto (typisch 2.000-3.500 €/Mon)",
-        "Laufzeit: bis Renten-Eintritt 67 (max). Längere Laufzeit = höhere Prämie.",
-        "Rückwirkende Leistung: bei nachträglicher BU-Diagnose 6-Monats-Rückwirkungs-Zeit",
-        "Verzicht-Klausel: Versicherer darf NICHT auf konkurrierende-Berufe verweisen",
-        "Inflations-Anpassung: Dynamik-Klausel (Beitrag + Leistung steigt automatisch)",
-        "Steuer-Aspekt: Beiträge eingeschränkt absetzbar (Sonderausgaben mit Höchstbetrag)"
+        "Gesundheitsfragen vollständig und wahr beantworten; sonst kann der Versicherer vom Vertrag zurücktreten",
+        "Vor dem Antrag eine anonyme Risikovoranfrage über einen Berater stellen lassen; Versicherer bewerten dieselben Angaben laut Verbraucherzentrale sehr unterschiedlich",
+        "Verzicht auf abstrakte Verweisung: Der Versicherer darf dich nicht auf einen anderen Beruf verweisen, den du theoretisch noch ausüben könntest",
+        "Für Selbstständige: Regelung zur Umorganisation des Betriebs prüfen (muss ich meinen Betrieb umbauen, bevor ich Leistung bekomme?)",
+        "Rentenhöhe: so viel, wie du zum Leben brauchst; Laufzeit bis zum geplanten Rentenbeginn",
+        "Nachversicherungsgarantie: Rente später ohne neue Gesundheitsprüfung erhöhen (z. B. bei Gründung, Heirat, Kind)",
+        "Beiträge bei finanziellen Engpässen stunden können"
       ],
       "externalLinks": [
         {
-          "label": "Check24 BU-Vergleich",
-          "url": "https://www.check24.de/berufsunfaehigkeitsversicherung/"
-        },
-        {
-          "label": "MLP/AXA/Continentale BU-Anbieter",
-          "url": "https://www.bu-versicherung.de"
-        }
-      ],
-      "warning": "BU früh abschließen: ab 35+ Jahren werden Tests strenger + Krankheits-Ausschlüsse größer. Ideal-Zeitpunkt: 25-32 Jahre.",
-      "description": "Privat-Versicherung für Founder. Bei Berufsunfähigkeit (Burnout, Unfall, Krankheit): Rente bis Renteneintritt. Pflicht-Empfehlung für jeden Founder."
-    },
-    "berufshaftpflicht": {
-      "checklist": [
-        "Deckungssumme: 500k € (Beratung) bis 3 Mio € (IT-Dienstleister mit Großkunden)",
-        "Versicherte Risiken: Falsch-Beratung, Verschwiegenheits-Verletzung, IT-Fehler bei Programmierung",
-        "Erweiterungen: Cyber-Komponente (Datenleck bei Kunden), Internationale Geltung",
-        "Bei B2B-SaaS: Kunden-Verträge prüfen, oft mind. 1 Mio € Versicherung Pflicht",
-        "Selbstbehalt: 250-1.000 €"
-      ],
-      "externalLinks": [
-        {
-          "label": "Hiscox Berufshaftpflicht",
-          "url": "https://www.hiscox.de/geschaeftsversicherung/berufshaftpflichtversicherung"
-        }
-      ],
-      "description": "Versichert Schäden durch fachliche Beratung. Pflicht für Berater + Coaches + IT-Dienstleister. Bei B2B-SaaS oft Vertrags-Pflicht durch Kunden."
-    },
-    "sach-inhalt": {
-      "checklist": [
-        "Inventory-Wert berechnen (Büro-Möbel + Tech + Waren-Lager)",
-        "Versicherungs-Summe: 100-500k € typisch für Mid-Tier-Brand",
-        "Versicherte Risiken: Brand, Wasser, Einbruch, Diebstahl, Vandalismus",
-        "Optional: Elementar-Schäden (Hochwasser, Sturm), bei Risikolage Pflicht",
-        "Lager-Coverage: separate Polize wenn großes Inventory (>50k Wert)",
-        "Bei 3PL: Ware oft durch 3PL-Versicherung gedeckt, vor Doppel-Versicherung prüfen"
-      ],
-      "description": "Versichert Büro-Equipment, Inventory, Lager-Bestände gegen Brand, Wasserschaden, Einbruch, Diebstahl. Pflicht bei eigenem Lager + Office."
-    },
-    "broker-vergleich": {
-      "checklist": [
-        "Broker-Vergleichs-Anfrage mit Liste aller benötigter Versicherungen",
-        "3-5 Angebote pro Versicherungs-Typ einholen",
-        "Vertragsverhandlung über Broker (höhere Verhandlungsmacht)",
-        "Konsolidierungs-Rabatt wenn alle Versicherungen bei einem Anbieter",
-        "Jährliche Review (Anbieter-Wechsel kann 20-40 % Ersparnis bringen)",
-        "Schadensfall: Broker übernimmt Kommunikation mit Versicherer"
-      ],
-      "externalLinks": [
-        {
-          "label": "Hiscox (DACH-Standard)",
-          "url": "https://www.hiscox.de"
-        },
-        {
-          "label": "Howden Broker",
-          "url": "https://www.howdengroup.com/de/"
-        },
-        {
-          "label": "Marsh Specialty",
-          "url": "https://www.marsh.com/de"
-        },
-        {
-          "label": "GettSure (Online-Broker)",
-          "url": "https://gettsure.de"
+          "label": "Verbraucherzentrale: Berufsunfähigkeit absichern",
+          "url": "https://www.verbraucherzentrale.de/wissen/geld-versicherungen/weitere-versicherungen/berufsunfaehigkeit-wie-sie-sich-gegen-verlust-des-einkommens-absichern-13931"
         }
       ],
       "extendedNotes": [
-        "Broker-Provision: typisch 5-15 % der Prämie. Wird vom Versicherer bezahlt, du zahlst nichts extra.",
-        "Direkt-Versicherer (Allianz, AXA) sind oft 10-23 % teurer als Broker-Tarife, Broker hat Verhandlungs-Macht."
+        "Der Beitrag hängt von Alter, Beruf, Gesundheit, Rentenhöhe und Laufzeit ab. Je früher du abschließt, desto weniger Vorerkrankungen müssen angegeben werden.",
+        "Unabhängige Beratung gegen Honorar (Versicherungsberater) oder Makler, die viele Versicherer vergleichen, sind meist besser als ein einzelner Vertreter einer Gesellschaft."
       ],
-      "description": "Broker (Hiscox, Howden, Marsh, GettSure) vergleichen Anbieter + verhandeln. Provision durch Versicherer bezahlt, kostet dich nichts. Oft 20-40 % günstigere Polizen."
+      "warning": "Wer Gesundheitsfragen unvollständig beantwortet, riskiert, im Leistungsfall ohne Rente dazustehen. Hol dir im Zweifel deine Patientenakte, bevor du den Antrag ausfüllst.",
+      "description": "Die Berufsunfähigkeitsversicherung zahlt eine Rente, wenn du wegen Krankheit oder Unfall dauerhaft nicht mehr arbeiten kannst. Für Selbstständige ohne gesetzliche Absicherung ist sie oft die wichtigste private Versicherung."
+    },
+    "berufshaftpflicht": {
+      "checklist": [
+        "Für wen: Berater, Agenturen, IT-Dienstleister, Coaches, alle, deren Fehler beim Kunden Vermögensschäden auslösen können",
+        "Pflicht nur für bestimmte Berufe (z. B. Steuerberater, Rechtsanwälte, Architekten); für andere freiwillig, aber oft von Kunden verlangt",
+        "Tätigkeit im Antrag genau beschreiben; versichert ist nur, was dort steht",
+        "Deckungssumme an Kundenverträge anpassen; Rahmenverträge nennen oft Mindestsummen",
+        "Rückwärtsdeckung (Fehler vor Vertragsbeginn) und Nachhaftung (Ansprüche nach Vertragsende) prüfen",
+        "Schäden früh melden und nichts ohne Rücksprache mit dem Versicherer anerkennen"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hiscox",
+          "url": "https://www.hiscox.de"
+        },
+        {
+          "label": "exali",
+          "url": "https://www.exali.de"
+        }
+      ],
+      "extendedNotes": [
+        "Preise laut Anbieterseiten (Stand 12/2026): Hiscox nennt ab 11,25 € im Monat zuzüglich Versicherungsteuer, gerechnet für einen Content Creator mit 30.000 € Umsatz, 100.000 € Versicherungssumme und 3 Jahren Laufzeit; exali nennt 115,06 € im Jahr als Einstieg und rund 450 € netto im Jahr im Schnitt über alle Versicherten. Mit mehr Umsatz und höherer Summe steigt der Beitrag. Profile: /anbieter/hiscox, /anbieter/exali."
+      ],
+      "description": "Die Berufshaftpflicht (Vermögensschadenhaftpflicht) zahlt, wenn ein Fehler in deiner Arbeit einem Kunden Geld kostet. Für einige Berufe ist sie Pflicht, für Berater und IT-Dienstleister verlangen sie oft die Kunden."
+    },
+    "sach-inhalt": {
+      "checklist": [
+        "Werte erfassen: Einrichtung, Technik, Warenbestand, zum Neuwert",
+        "Gefahren wählen: Feuer, Leitungswasser, Einbruchdiebstahl, Sturm und Hagel; Elementarschäden (Hochwasser, Starkregen) separat",
+        "Unterversicherung vermeiden: Versicherungssumme regelmäßig an den Warenbestand anpassen, besonders vor dem Weihnachtsgeschäft",
+        "Ware beim Logistiker oder bei Amazon FBA: klären, wer bei Verlust zahlt und bis zu welchem Wert (Vertrag bzw. Erstattungsrichtlinie lesen)",
+        "Waren auf dem Transport: Transportversicherung oder Haftung des Paketdienstes prüfen",
+        "Betriebsunterbrechung: zahlt laufende Kosten weiter, wenn nach einem Sachschaden nichts verkauft werden kann"
+      ],
+      "description": "Die Inhaltsversicherung ersetzt Einrichtung, Technik und Ware nach Feuer, Wasser oder Einbruch. Lagert deine Ware bei einem Dienstleister, kläre, wer bei Verlust zahlt, bevor du doppelt versicherst."
+    },
+    "broker-vergleich": {
+      "checklist": [
+        "Unterschied kennen: Vertreter arbeiten für einen Versicherer, Makler für dich und vergleichen mehrere, Versicherungsberater arbeiten gegen Honorar ohne Provision",
+        "Liste aller Risiken und gewünschten Deckungen schreiben und mehreren Maklern oder Direktanbietern vorlegen",
+        "Angebote mit gleichen Summen, Selbstbeteiligungen und Bausteinen vergleichen, inklusive Versicherungsteuer",
+        "Nach dem Maklervertrag fragen: Welche Versicherer vergleicht er, wie wird er bezahlt, betreut er auch im Schadenfall?",
+        "Einmal im Jahr prüfen: Umsatz, Produkte, Länder oder Mitarbeiter geändert? Dann Policen anpassen",
+        "Kündigungsfristen notieren (oft drei Monate vor Ablauf)"
+      ],
+      "externalLinks": [
+        {
+          "label": "Hiscox (Direktversicherer)",
+          "url": "https://www.hiscox.de"
+        },
+        {
+          "label": "exali (Spezialmakler für Selbstständige)",
+          "url": "https://www.exali.de"
+        },
+        {
+          "label": "mailo (Vertrieb über Makler)",
+          "url": "https://www.mailo.de"
+        }
+      ],
+      "extendedNotes": [
+        "Maklerprovisionen zahlt der Versicherer aus der Prämie; für dich entsteht kein separater Rechnungsbetrag, die Kosten stecken im Beitrag.",
+        "Online-Abschlüsse (z. B. Hiscox, exali) sind für Standardrisiken schnell. Bei Import, Eigenmarken, USA-Verkauf oder mehreren Policen lohnt ein Gewerbemakler, der die Bedingungen nebeneinanderlegt.",
+        "Prüfe beim Makler das Vermittlerregister (DIHK) und ob er als Makler oder als Vertreter eingetragen ist."
+      ],
+      "description": "Direkt beim Versicherer, über einen Makler oder mit einem Versicherungsberater gegen Honorar: Vergleiche gleiche Deckungen und lass dir zeigen, wie viele Versicherer wirklich angefragt wurden."
     }
   },
   "logistik-3pl": {
     "phase-self-ship": {
       "checklist": [
-        "Sendcloud-Account erstellen + Shopify/Amazon-Connector",
-        "Carrier-Verträge: DHL Geschäftskonto, Hermes ProfiPaket, DPD Online",
-        "Verpackungs-Material: Kartons (3-4 Standard-Größen), Polster, Klebeband, Etiketten-Drucker",
-        "Versand-Tarife verhandeln: DHL Standard 4,99 €, Hermes 3,99 €, DPD 4,49 € (DACH B2C)",
-        "Prozess: Bestellung → Sendcloud-Auto-Pull → Pick & Pack → Label drucken → Übergabe Carrier",
-        "Tracking-Auto-Email an Kunden via Sendcloud",
-        "Retoure-Label vorab gedruckt + beilegen (Conversion-Boost +5-10%)",
-        "Versand-Zeit-Garantie: Bestellung vor 14 Uhr → Versand am gleichen Tag",
-        "DHL Express für Premium-Versand (Add-On 9,99-15 €)"
+        "Verpackungen registrieren: Vor dem ersten Versand im Verpackungsregister LUCID registrieren (§ 6 VerpackDG) und Versandkartons, Füllmaterial und Produktverpackungen bei einem System beteiligen (§ 7 VerpackDG)",
+        "Geschäftskundenkonto bei einem oder zwei Paketdiensten (DHL, DPD, GLS, Hermes, UPS) oder Versand über ein Multi-Carrier-Tool",
+        "Versand-Tool mit Shop und Marktplätzen verbinden: Labels drucken, Sendungsnummer automatisch an Kunden und Marktplatz",
+        "Verpackung standardisieren: wenige Kartongrößen, passendes Füllmaterial, Etikettendrucker",
+        "Gewicht und Maße je Artikel erfassen, damit Labels und Zuschläge stimmen",
+        "Versandschluss festlegen und im Shop kommunizieren (z. B. „Bestellung bis 14 Uhr, Versand am selben Tag“), nur wenn du ihn halten kannst",
+        "Retouren: Rücksendeweg festlegen (Label beilegen oder über Portal); wer die Kosten trägt, muss in der Widerrufsbelehrung stehen",
+        "Zeit messen: Wie lange brauchst du pro Bestellung? Das ist die Grundlage für die spätere 3PL-Entscheidung"
       ],
       "externalLinks": [
         {
-          "label": "Sendcloud (Multi-Carrier)",
-          "url": "https://www.sendcloud.de"
+          "label": "LUCID Verpackungsregister",
+          "url": "https://lucid.verpackungsregister.org"
+        },
+        {
+          "label": "§ 6 VerpackDG (Registrierung)",
+          "url": "https://www.gesetze-im-internet.de/verpackdg/__6.html"
+        },
+        {
+          "label": "Sendcloud",
+          "url": "https://www.sendcloud.com/de/"
         },
         {
           "label": "DHL Geschäftskunden",
           "url": "https://www.dhl.de/de/geschaeftskunden.html"
         },
         {
-          "label": "Hermes ProfiPaket",
-          "url": "https://www.myhermes.de/profi"
-        },
-        {
-          "label": "DPD Online",
-          "url": "https://www.dpd.com/de"
+          "label": "Packlink PRO",
+          "url": "https://pro.packlink.de"
         }
       ],
       "extendedNotes": [
-        "Self-Ship-Realität: 30-60 min pro 10 Bestellungen. Bei 100 Bestellungen/Tag = 5-10h Pack-Zeit täglich → Bottleneck.",
-        "Übergangs-Schwelle: 300-500 Bestellungen/Mon = Self-Ship platzt. Vorbereitung 3PL-Wechsel ab 200/Mon."
-      ]
+        "Versand-Tools (Preise laut Anbieterseiten, Stand 12/2026): Sendcloud Free 0 €, Lite 31 € im Monat plus 0,11 € je Label; shipcloud ab 9 € im Monat; Packlink PRO ohne Grundgebühr, Bezahlung je Label. DHL Geschäftskunden nennt ab 4,24 € netto für ein 1-kg-Paket bei 3.000 Sendungen im Jahr, plus Monatsentgelt. Profile: /anbieter/sendcloud, /anbieter/shipcloud, /anbieter/packlink-pro, /anbieter/dhl-geschaeftskunden, /anbieter/dpd, /anbieter/gls, /anbieter/hermes.",
+        "Verpackungslizenz für kleine Mengen gibt es z. B. bei Lizenzero ab 39 € im Jahr (/anbieter/lizenzero); daneben /anbieter/zentek, /anbieter/reclay, /anbieter/der-gruene-punkt.",
+        "Typische Nachberechnungen der Paketdienste: falsches Gewicht, Sperrgut, Treibstoff- und Saisonzuschläge. Lies die Zuschlagsliste vor Vertragsabschluss."
+      ],
+      "warning": "Ohne LUCID-Registrierung und Systembeteiligung darfst du verpackte Ware nicht anbieten; Marktplätze fragen die Registrierungsnummer ab. Das gilt auch, wenn später ein 3PL für dich verpackt."
     },
     "3pl-wahl": {
       "checklist": [
-        "Standort-Strategie: 1 Lager DE für DACH, +UK ab 200k £/Jahr, +US ab 500k $/Jahr",
-        "Pricing-Modell: pro Pick + Pack + Versand + Lager-m³ + Onboarding (typisch ~6-12 € pro Bestellung total)",
-        "Mindest-Volumen: viele 3PLs verlangen 100-500 Bestellungen/Mon Minimum",
-        "Integrationen: Shopify-Connector, Amazon-FBA-Bridge, Multi-Carrier-Optionen",
-        "Retour-Service: Quality-Check, Refurbishment, Wieder-Einlagerung",
-        "Branchen-Spezialisierung: Beauty (Hygiene-Lager), Lebensmittel (Kühlkette), Mode (Anprobe-Quote)",
-        "Onboarding: 4-12 Wochen, Inventory-Übergabe + System-Integration",
-        "Testlauf: 100-500 Bestellungen über 2-4 Wochen vor Voll-Migration",
-        "SLA-Vertrag: Pick-Zeit < 24h, Versand-Quote > 99 %, Retoure-Bearbeitung < 5 Tage"
+        "Eigenes Volumen und Profil beschreiben: Bestellungen pro Monat, Artikel pro Bestellung, Anzahl SKUs, Größe und Gewicht, Saisonspitzen",
+        "Preismodell vergleichen: Wareneingang, Einlagerung (pro Palette, Fach oder Kubikmeter), Pick je Auftrag und je Artikel, Verpackungsmaterial, Versand, Retouren, Mindestumsatz, Einrichtungsgebühr",
+        "Rechenbeispiel mit deinen echten Zahlen anfordern, nicht nur Preislisten vergleichen",
+        "Schnittstellen: Shop, Marktplätze, Warenwirtschaft; Bestände in Echtzeit zurück an Shop und Marktplatz",
+        "Standort und Laufzeiten zu deinen Kunden, Cut-off-Zeit für Versand am selben Tag",
+        "Retourenabwicklung: Prüfung, Wiedereinlagerung, Fotos bei Schäden, Fristen",
+        "Spezialanforderungen: Mindesthaltbarkeit und Chargen, Gefahrgut (Akkus), Kühlung, Kosmetik",
+        "Vertrag: Laufzeit und Kündigung, Haftung bei Verlust und Beschädigung (bis zu welchem Wert je Artikel), Service-Level mit Messung, Ausstieg und Warenrückgabe",
+        "Testphase mit einem Teil des Sortiments vor dem kompletten Umzug"
       ],
       "externalLinks": [
         {
-          "label": "byrd (DE 3PL)",
-          "url": "https://getbyrd.com"
+          "label": "byrd",
+          "url": "https://www.getbyrd.com"
         },
         {
-          "label": "Salesupply (EU 3PL)",
+          "label": "Monta",
+          "url": "https://gomonta.com/de/"
+        },
+        {
+          "label": "Salesupply",
           "url": "https://www.salesupply.com"
-        },
-        {
-          "label": "Sendinz (DACH 3PL)",
-          "url": "https://www.sendinz.de"
-        },
-        {
-          "label": "Bergler & Müller (D2C-spezialisiert)",
-          "url": "https://www.berglermueller.de"
-        },
-        {
-          "label": "Mosaic (UK/EU)",
-          "url": "https://mosaicfulfilment.com"
         }
       ],
       "extendedNotes": [
-        "byrd: DACH-Standard für E-Commerce, Sweet-Spot 200-2k Bestellungen/Mon. Pricing transparent online.",
-        "Salesupply: EU-weit aufgestellt, gut für Multi-Country-Brands. Premium-Pricing.",
-        "Bergler & Müller: spezialisiert auf D2C-Beauty/Health, Hygiene-Standards.",
-        "FBA als Alternative: Amazon FBA als 3PL für eigenen Shop nutzen (MCF, Multi-Channel Fulfillment). Pricing 3-8 €/Versand, gut für DE+EU+UK."
+        "Anbieter in DACH (Stand 12/2026, laut Anbieterverzeichnis): byrd mit Lagern in AT, DE, FR, UK und PL, Zielgruppe laut Website ab ca. 500 Sendungen im Monat, Preise auf Anfrage; Hive ab ca. 300 Bestellungen im Monat; everstox als Software über mehrere Lagerpartner inkl. B2B und FBA-Nachschub; Monta, Fulfillment Box, warehousing1 und alaiko mit individuellen Preisen; Zenfulfillment mit Preisliste (Pick ab 0,10 €, Standort Stettin). Profile: /anbieter/byrd, /anbieter/hive-fulfillment, /anbieter/everstox, /anbieter/monta-fulfillment, /anbieter/fulfillment-box, /anbieter/warehousing1, /anbieter/alaiko, /anbieter/zenfulfillment.",
+        "Amazon Multi-Channel-Fulfillment versendet Bestellungen aus deinem eigenen Shop aus dem FBA-Lager (Professionell-Tarif 39 € im Monat netto plus Gebühr je Sendung, /anbieter/amazon-mcf). Prüfe, ob neutrale Verpackung und Versanddienstleister zu deinem Shop passen.",
+        "Woran du ein gutes Angebot erkennst: alle Gebührenpositionen auf einer Seite, Rechenbeispiel mit deinem Profil, Haftung über den gesetzlichen Mindestwert hinaus, Zugang zu Live-Beständen, klare Regelung für Inventurdifferenzen.",
+        "Ab wann sich ein 3PL lohnt, hängt an deiner eigenen Zeit pro Bestellung, Lagerkosten und Wachstum. Rechne Kosten je Bestellung selbst gegen das 3PL-Angebot."
       ]
     },
     "internationaler-versand": {
       "checklist": [
-        "EORI-Nummer beantragen (Zoll-Pflicht für EU-Importe + Drittland-Versand)",
-        "IOSS (Import One-Stop-Shop) für Bestellungen < 150 € in EU (USt-Vereinfachung)",
-        "UK seit Brexit: HMRC VAT-Reg ab £85k Umsatz + UK-EORI",
-        "Versand UK: DDP (Delivered Duty Paid) für Customer-Convenience, du zahlst Zoll/USt",
-        "USA-Strategie: kleine Mengen via DHL Express (3-5 Tage, 25-50 $/Paket) ODER 3PL in USA (lokale Lieferung)",
-        "USA-3PL: ShipBob, Flowspace, ShipMonk, Sweet-Spot ab 500-1k Bestellungen/Mon US",
-        "Zoll-Tarif HS-Codes pro Produkt korrekt setzen (Tools: TARIC EU + USITC für US)"
+        "EU: Innerhalb der Zollunion keine Zollformalitäten; Umsatzsteuer ab 10.000 € EU-Fernverkäufen im Kundenland, über den OSS (eigener Guide)",
+        "EORI-Nummer beim deutschen Zoll beantragen, sobald du Waren aus der EU ausführst oder einführst",
+        "Zolltarifnummer (HS-Code) je Produkt bestimmen; sie entscheidet über Zollsatz und Einfuhrregeln",
+        "Großbritannien: Bei Direktverkäufen bis 135 £ je Sendung (nicht über einen Marktplatz) berechnest du die britische Umsatzsteuer beim Verkauf und brauchst dafür eine UK-VAT-Registrierung; über 135 £ fallen Einfuhrumsatzsteuer und ggf. Zoll bei der Einfuhr an",
+        "Verkäufe über Marktplätze nach Großbritannien bis 135 £: Die Plattform berechnet die Umsatzsteuer",
+        "DDP (Delivered Duty Paid) oder DAP: Entscheide, ob du Zoll und Steuern vorab übernimmst oder der Kunde bei Zustellung zahlt; DAP führt häufiger zu verweigerten Paketen",
+        "USA: Seit 29.08.2025 gilt die Zollbefreiung für Sendungen bis 800 $ (de minimis) für alle Länder nicht mehr; auch kleine Sendungen werden verzollt",
+        "Ursprungsnachweise prüfen: Präferenzabkommen (z. B. EU-UK) senken Zoll nur mit korrekter Ursprungserklärung",
+        "Verbote und Auflagen je Zielland prüfen (Lebensmittel, Kosmetik, Akkus)"
       ],
       "externalLinks": [
         {
-          "label": "Bundeszollamt EORI",
+          "label": "Zoll: EORI-Nummer",
           "url": "https://www.zoll.de/DE/Fachthemen/Zoelle/EORI-Nummer/eori-nummer_node.html"
         },
         {
-          "label": "EU IOSS-Portal",
-          "url": "https://taxation-customs.ec.europa.eu/online-services/online-services-and-databases-taxation_en"
+          "label": "GOV.UK: VAT bei Sendungen bis 135 £",
+          "url": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk"
         },
         {
-          "label": "ShipBob (US 3PL)",
+          "label": "GOV.UK: EORI für Großbritannien",
+          "url": "https://www.gov.uk/eori"
+        },
+        {
+          "label": "CBP: E-Commerce FAQ (de minimis)",
+          "url": "https://www.cbp.gov/trade/basic-import-export/e-commerce/faqs"
+        },
+        {
+          "label": "ShipBob (3PL in den USA)",
           "url": "https://www.shipbob.com"
         }
       ],
-      "warning": "UK-Brexit-Realität: ohne UK-EORI + UK-VAT bei £85k+ → Pakete bleiben am Zoll hängen. Pflicht-Setup vor UK-Skalierung."
+      "extendedNotes": [
+        "Für Großbritannien und die USA sind lokale Lager eine Alternative zum Einzelversand: Ware geht gesammelt per Spedition, verzollt wird einmal, Kunden bekommen Inlandsversand. Dafür brauchst du dort Steuerregistrierungen und einen Importeur. Anbieter für US-Lager sind z. B. ShipBob (/anbieter/shipbob, Preise auf Anfrage).",
+        "IOSS (Import-One-Stop-Shop) betrifft Händler, die aus Drittländern in die EU verkaufen, nicht deutsche Händler, die aus Deutschland versenden."
+      ],
+      "warning": "Großbritannien kennt für Händler aus dem Ausland, die Ware bis 135 £ direkt an Kunden verkaufen, keine Umsatzgrenze: Die Registrierung ist ab dem ersten Verkauf nötig. Die 90.000-£-Grenze gilt nur für Unternehmen mit Sitz in Großbritannien (GOV.UK: „You must also register (regardless of taxable turnover)“ für Firmen außerhalb des UK)."
     },
     "retoure-system": {
       "checklist": [
-        "Retoure-Portal für Kunden (Selfservice, ohne Kontakt zu Customer-Service)",
-        "Vorgedruckte Retoure-Labels in Original-Sendung",
-        "Quality-Check beim 3PL: Original-Verpackung? Wiederverkaufs-fähig? Defekt?",
-        "Refund-Workflow: Retoure-Eingang → 24h Quality-Check → Refund-Trigger automatisch",
-        "Retoure-Quote-Tracking pro SKU: Top-Retoure-Produkte für Quality-Improvement identifizieren",
-        "Refurbishment-Strategie: leicht beschädigte Ware als 'B-Ware' verkaufen (10-30 % Discount)",
-        "EU-Widerrufs-Recht: 14 Tage gesetzlich, ohne Begründung, kein Umgehen möglich",
-        "Retoure-Insights für Produkt-Verbesserung (Größen-Tabelle, Bilder, Bedienungsanleitung)"
+        "Rücksendeweg festlegen: Retourenportal, beigelegtes Label oder Label auf Anfrage",
+        "Kosten klären: Verbraucher tragen die Rücksendekosten nur, wenn das in der Widerrufsbelehrung steht",
+        "Erstattung spätestens 14 Tage nach Eingang des Widerrufs; zurückhalten darfst du sie, bis die Ware zurück ist oder der Kunde den Versand nachweist",
+        "Wareneingangsprüfung: vollständig, unbenutzt, wiederverkäuflich, Fotos bei Schäden (Grundlage für Wertersatz)",
+        "Wiederverkaufbare Ware sofort zurück in den Bestand buchen",
+        "Retourengründe je Artikel auswerten (Größe, Beschreibung, Qualität) und Produktseiten verbessern",
+        "Beschädigte Ware als B-Ware nur mit klarer Kennzeichnung verkaufen"
       ],
       "externalLinks": [
         {
-          "label": "ReBOUND Returns",
-          "url": "https://www.reboundreturns.com"
-        },
-        {
-          "label": "Returnly (Affirm)",
-          "url": "https://www.returnly.com"
+          "label": "Sendcloud (Retourenportal)",
+          "url": "https://www.sendcloud.com/de/"
         },
         {
           "label": "Loop Returns",
           "url": "https://www.loopreturns.com"
+        },
+        {
+          "label": "ReBOUND Returns",
+          "url": "https://www.reboundreturns.com"
         }
       ],
-      "description": "Retoure-Quote 5-30 % je Branche (Mode am höchsten). Professionelles Retoure-System reduziert Kosten + erhöht Customer-Lifetime-Value."
+      "extendedNotes": [
+        "Viele Versand-Tools haben ein Retourenportal dabei (z. B. Sendcloud). Spezialisierte Tools wie Loop Returns lohnen sich eher bei großem Volumen und Umtausch-Logik.",
+        "Achtung bei beigelegten Labels: Manche Versand-Tools berechnen Retourenlabels sofort, auch wenn der Kunde sie nie nutzt. Prüfe das im Tarif."
+      ],
+      "description": "Retouren kosten Porto, Arbeitszeit und Wertverlust. Ein klarer Rücksendeweg, schnelle Prüfung und die Auswertung der Gründe senken die Kosten und zeigen, welche Produktseiten nachgebessert werden müssen."
     },
     "wms-erp": {
       "checklist": [
-        "Plentymarkets: All-in-One für E-Commerce (Shop + WMS + Marketplace + Buchhaltung)",
-        "Xentral: Modern, API-First, beliebt bei DTC-Brands. Sweet-Spot 500-50k Bestellungen/Mon.",
-        "JTL: Open-Source-Lite-WMS, kostenlos, weniger Features",
-        "ERP-Integration: Kombiniert Buchhaltung + Lager + Verkauf in einem System",
-        "Pick-Path-Optimierung im WMS reduziert Pick-Zeit um 30-50 %",
-        "Multi-Channel-Inventory-Sync: Shopify + Amazon + Kaufland + 3PL synced",
-        "Forecasting: WMS sagt Stock-Outs voraus + auto-trigger Re-Order"
+        "Warenwirtschaft (WaWi) zentral: ein Bestand für Shop, Marktplätze und 3PL, damit nichts doppelt verkauft wird",
+        "Funktionen prüfen: Auftragsimport, Rechnungen, Bestandsabgleich, Lieferanten-Bestellungen, Retouren, Schnittstelle zur Buchhaltung bzw. DATEV",
+        "Eigenes Lager: Lagerplätze, Pickliste, Barcode-Scan beim Packen",
+        "3PL: Schnittstelle zwischen WaWi und 3PL klären (wer ist führend beim Bestand?)",
+        "Migration planen: Artikelstamm bereinigen (SKU, EAN, Gewicht, Maße) vor dem Umzug",
+        "Kosten nach Aufträgen, Nutzern und Modulen hochrechnen, nicht nur den Einstiegspreis ansehen"
       ],
       "externalLinks": [
         {
-          "label": "Plentymarkets",
-          "url": "https://www.plentymarkets.com"
+          "label": "JTL-Wawi",
+          "url": "https://www.jtl-software.com/de/"
+        },
+        {
+          "label": "plentyONE (plentymarkets)",
+          "url": "https://www.plentyone.com/de/"
         },
         {
           "label": "Xentral",
-          "url": "https://www.xentral.com"
+          "url": "https://xentral.com/de"
         },
         {
-          "label": "JTL Software",
-          "url": "https://www.jtl-software.de"
+          "label": "Billbee",
+          "url": "https://www.billbee.io"
         }
       ],
-      "description": "Ab 1.000+ Bestellungen/Tag: dediziertes Warehouse-Management-System (WMS) oder ERP wie Plentymarkets / Xentral / JTL."
+      "extendedNotes": [
+        "Einstiegspreise laut Anbieterverzeichnis (Stand 12/2026): JTL Start 0 € bis 500 Artikel, Marktplatz-Aufträge ab 25 € im Monat; Billbee ab 9 € im Monat netto nach Bestellungen; plentymarkets ab 59 € im Monat netto; Xentral ab 99 € im Monat (Launch, max. 100 Aufträge), Starter 349 €; Pickware ab 99 € im Monat netto; weclapp ab 163 € je Nutzer und Monat netto. Profile: /anbieter/jtl-wawi, /anbieter/billbee, /anbieter/plentymarkets, /anbieter/xentral, /anbieter/pickware, /anbieter/weclapp-warenwirtschaft.",
+        "Einrichtung durch Agenturen wird meist nach Tagessätzen abgerechnet. Lass dir einen Projektplan mit Festpreis für die Grundeinrichtung geben."
+      ],
+      "description": "Sobald du über mehrere Kanäle verkaufst oder einen 3PL anbindest, brauchst du eine Warenwirtschaft, die Bestände, Aufträge und Rechnungen zentral führt. Die Wahl hängt an Kanälen, Auftragsvolumen und Lager."
     },
     "kpis-monitoring": {
       "checklist": [
-        "On-Time-Delivery-Rate: Ziel > 95 % (Standard-Versand 1-3 Tage DACH)",
-        "Order-Accuracy: Ziel > 99,5 % (richtige Produkte in richtiger Bestellung)",
-        "Damage-Rate: Ziel < 0,5 % (Verpackung-Qualität)",
-        "Cost-per-Order: Ziel 8-15 € total (Pick + Pack + Versand)",
-        "Retoure-Quote pro Channel + SKU-Tracking",
-        "Carrier-Performance-Vergleich (DHL vs. Hermes vs. DPD on-time-rate)",
-        "Customer-Service-Tickets pro 100 Bestellungen (Logistik-Probleme)",
-        "Wöchentliches Review mit 3PL-Account-Manager bei Ausreißern"
+        "Versand pünktlich: Anteil der Bestellungen, die innerhalb der zugesagten Zeit übergeben wurden",
+        "Lieferzeit bis zum Kunden je Paketdienst und Land",
+        "Fehlerquote: falscher Artikel, falsche Menge",
+        "Beschädigungen und Verluste je Paketdienst",
+        "Kosten je Bestellung: Pick, Verpackung, Porto, Retouren zusammen",
+        "Retourenquote je Artikel und Kanal",
+        "Marktplatz-Kennzahlen im Blick behalten (z. B. Verspätungsrate und Rate gültiger Sendungsverfolgung bei Amazon)",
+        "Zielwerte im Vertrag mit dem 3PL festhalten und monatlich besprechen"
       ],
-      "description": "Logistik ohne KPIs = blind. Pflicht-KPIs: On-Time-Delivery, Order-Accuracy, Damage-Rate, Cost-per-Order."
+      "description": "Miss Pünktlichkeit, Fehler, Schäden und Kosten je Bestellung. Diese Werte zeigen, wann der eigene Versand an Grenzen kommt, und sind die Grundlage für Gespräche mit 3PL und Paketdiensten."
     }
   },
   "seo-ecommerce": {
@@ -8491,67 +8718,88 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "elster-fse-fillout": {
     "elster-konto": {
       "checklist": [
-        "elster.de → 'Benutzerkonto erstellen'",
-        "Persönliche Daten + Email + Telefonnummer",
-        "Steuer-ID parat (11-stellig, vom FA per Brief erhalten)",
-        "Aktivierungs-Code per Brief abwarten (Registrierung laut ELSTER bis zu 10 Werktage)",
-        "Login + Software-Zertifikat herunterladen + speichern (Pflicht für jede Anmeldung!)",
-        "Zertifikat-Backup (Cloud + USB-Stick), Verlust = neuer Antrags-Prozess",
-        "2-Faktor-Authentifizierung optional aktivieren"
+        "elster.de → „Benutzerkonto erstellen“ → mit Zertifikatsdatei (Standard) oder ELSTER-Stick, Signaturkarte bzw. Personalausweis-Online-Funktion",
+        "Steuer-Identifikationsnummer bereithalten (11 Ziffern, steht auf Lohnsteuerbescheinigung oder Steuerbescheid)",
+        "Aktivierungs-ID kommt per E-Mail, der Aktivierungs-Code per Brief an deine Meldeadresse; laut ELSTER dauert die Registrierung bis zu zehn Werktage",
+        "Nach Eingabe beider Codes die Zertifikatsdatei (Endung .pfx) herunterladen und mit Passwort sichern",
+        "Zertifikatsdatei und Passwort an zwei Orten sichern (z. B. Passwort-Manager plus USB-Stick)",
+        "Mit Personalausweis-Online-Funktion geht die Registrierung ohne Brief schneller, wenn die Funktion freigeschaltet ist",
+        "Den Fragebogen findest du nach dem Login unter „Formulare & Leistungen“ → „Alle Formulare“, Suche nach „Fragebogen zur steuerlichen Erfassung“; für Einzelunternehmer die Variante für gewerbliche, selbständige oder land- und forstwirtschaftliche Tätigkeit"
       ],
       "externalLinks": [
         {
-          "label": "ELSTER Login + Registrierung",
-          "url": "https://www.elster.de"
+          "label": "Mein ELSTER: Registrierung",
+          "url": "https://www.elster.de/eportal/registrierung-auswahl"
         },
         {
-          "label": "ELSTER FsE direkt",
-          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare/fsegewnatp"
+          "label": "Mein ELSTER: Alle Formulare",
+          "url": "https://www.elster.de/eportal/formulare-leistungen/alleformulare"
+        },
+        {
+          "label": "ELSTER-Ausfüllhilfe zum Fragebogen (Einzelunternehmen)",
+          "url": "https://www.elster.de/eportal/helpGlobal?themaGlobal=help_fseeun_202501"
         }
       ],
-      "warning": "Zertifikat-Verlust = 4-8 Wochen ohne ELSTER-Zugriff bis neues Zertifikat kommt. Backup ist Pflicht."
+      "warning": "Geht die Zertifikatsdatei verloren, brauchst du eine Zugangserneuerung mit neuen Aktivierungsdaten per Post. Plane das nicht kurz vor einer Frist, sondern sichere die Datei sofort.",
+      "extendedNotes": [
+        "Der Fragebogen muss innerhalb eines Monats nach Betriebseröffnung oder Aufnahme der freiberuflichen Tätigkeit beim Finanzamt sein, elektronisch über ELSTER (§ 138 Abs. 1b und Abs. 4 AO). Papier gibt es nur in Härtefällen. Beantrage den ELSTER-Zugang deshalb vor dem Start."
+      ]
     },
     "stamm-anschrift": {
       "checklist": [
-        "Tätigkeitsbeginn: REALES Datum (auch zurückliegend, dann ggf. Steuer-Effekte rückwirkend)",
-        "Anschrift: Wohnsitz = Unternehmensanschrift bei Solo-Selbstständigen",
-        "Geschäftsadresse separat: nur wenn echtes Office (Mietvertrag), Postfach-Adresse vermeiden",
-        "Steuernummer: LEER LASSEN (wird nach Bearbeitung vergeben)",
-        "Steuer-ID (11-stellig): aus FA-Brief eintragen",
-        "Familienstand + Kinder: relevant für Splitting + Freibeträge",
-        "Religion: für Kirchensteuer (8-9 % auf ESt + KapErtragsteuer)"
+        "Abschnitt Steuernummer: „Neue Steuernummer beantragen“ und das zuständige Finanzamt wählen (Finanzamtssuche beim BZSt)",
+        "Steuer-Identifikationsnummer und, falls schon vorhanden, Wirtschafts-Identifikationsnummer eintragen",
+        "Wohnanschrift, Familienstand, Religion (für Kirchensteuer)",
+        "Bezeichnung des Betriebs, z. B. „Max Muster – Onlinehandel mit Sportartikeln“",
+        "Ort der Geschäftsleitung und Betriebsstätten (bei Solo-Selbstständigen oft die Wohnung)",
+        "Beginn der Tätigkeit: das echte Datum, an dem du angefangen hast (erste Ausgaben für das Geschäft zählen mit)",
+        "Empfangsvollmacht: nur ausfüllen, wenn Post an jemand anderen (z. B. Steuerberater) gehen soll"
+      ],
+      "externalLinks": [
+        {
+          "label": "BZSt: Finanzamtssuche",
+          "url": "https://www.bzst.de/gemfa"
+        }
+      ],
+      "extendedNotes": [
+        "Hast du die Gewerbeanmeldung schon gemacht, informiert das Gewerbeamt das Finanzamt. Den Fragebogen musst du trotzdem selbst abgeben."
       ]
     },
     "taetigkeit": {
       "checklist": [
-        "Tätigkeit konkret beschreiben (NICHT 'IT-Tätigkeit', sondern 'Softwareentwicklung im Bereich SaaS')",
-        "Mehrere Tätigkeiten? Hauptaktivität zuerst, andere mit %-Anteil schätzen",
-        "Bei unsicherer Freiberuf/Gewerbe-Klassifikation: vorher schriftliche Anfrage beim zuständigen FA",
-        "Wirtschaftszweig-Code (WZ 2008): in ELSTER auswählbar, passenden Code finden"
+        "Tätigkeit so konkret beschreiben, wie du sie wirklich ausübst, z. B. „Onlinehandel mit Haushaltswaren über eigenen Shop und Amazon“",
+        "Bei mehreren Tätigkeiten alle nennen, die Haupttätigkeit zuerst",
+        "Gewerbe oder freier Beruf: Freie Berufe stehen im Katalog des § 18 EStG (z. B. Ärzte, Rechtsanwälte, Ingenieure, Journalisten, Künstler); Handel, Vermittlung und Agenturgeschäft sind Gewerbe",
+        "Unsicher, ob freiberuflich? Vorher beim Finanzamt nachfragen oder Steuerberater fragen",
+        "Wirtschaftszweig aus der Liste wählen (Art des ausgeübten Gewerbes)"
       ],
       "externalLinks": [
         {
-          "label": "§18 EStG Freiberufler-Katalog",
+          "label": "§ 18 EStG (freie Berufe)",
           "url": "https://www.gesetze-im-internet.de/estg/__18.html"
+        },
+        {
+          "label": "§ 89 AO (verbindliche Auskunft, Gebühren)",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__89.html"
         }
       ],
       "extendedNotes": [
-        "**Freiberufler-Tätigkeiten** (§18 EStG, kein Gewerbe): Softwareentwicklung, Beratung, Coaching, Journalistische Tätigkeit, Künstlerische Tätigkeit, Heilpraktiker, Architekten, Anwälte, Ärzte, Steuerberater.",
-        "**Gewerbliche Tätigkeiten**: Online-Shop, Vermittlung, Agentur, Handel, Produktion, Marketing-Services, Reinigung, etc.",
-        "**Mischtätigkeit**: Abfärbetheorie, wenn > 3 % der Einkünfte gewerblich → GESAMTE Tätigkeit wird gewerblich (auch wenn 97 % freiberuflich).",
-        "**Pro-Tipp**: bei unsicherer Klassifikation 'Verbindliche Auskunft' beim FA (100-200 €), gibt rechtliche Sicherheit.",
-        "**Beispiele richtig formuliert**: 'Softwareentwicklung mit Schwerpunkt SaaS-Anwendungen' (Freiberuf) vs. 'Online-Vermittlung von Software-Lizenzen' (Gewerbe)."
-      ]
+        "Freiberufler zahlen keine Gewerbesteuer und müssen nicht ins Handelsregister; Gewerbetreibende melden ein Gewerbe an, werden IHK-Mitglied und zahlen ab einem Gewerbeertrag über dem Freibetrag Gewerbesteuer.",
+        "Mehrere Tätigkeiten als Einzelunternehmer: Das Finanzamt behandelt eine gewerbliche und eine freiberufliche Tätigkeit getrennt, wenn sie sich trennen lassen (eigene Aufzeichnungen, eigene Rechnungen). Die „Abfärbung“, bei der alles gewerblich wird, betrifft nach § 15 Abs. 3 Nr. 1 EStG Personengesellschaften, etwa eine GbR.",
+        "Verbindliche Auskunft (§ 89 AO): Die Gebühr richtet sich nach dem Gegenstandswert, unter 10.000 € Gegenstandswert ist sie gebührenfrei. Lässt sich kein Wert schätzen, gilt eine Zeitgebühr von 50 € je angefangene halbe Stunde, unter zwei Stunden Bearbeitung kostenlos. Für die reine Einordnung beim Start reicht meist eine formlose Nachfrage beim Finanzamt.",
+        "Beispiel: „Softwareentwicklung im Kundenauftrag“ kann freiberuflich sein, „Verkauf von Software-Lizenzen“ ist Handel und damit Gewerbe. Entscheidend ist, was du tatsächlich tust, nicht die Formulierung."
+      ],
+      "warning": "Beschreibe die Tätigkeit wahrheitsgemäß. Eine geschönte Beschreibung, um Gewerbesteuer zu vermeiden, fällt spätestens bei der Betriebsprüfung auf und führt zu Nachzahlungen mit Zinsen."
     },
     "gewinn": {
       "checklist": [
-        "Gewinnermittlung: 'Einnahmenüberschussrechnung (§4 Abs. 3 EStG)' wählen",
-        "Pflicht-Bilanzierung erst ab Umsatz > 800.000 € ODER Gewinn > 80.000 € (Schwellen 2024+)",
-        "Wirtschaftsjahr: Kalenderjahr (Standard, alles andere komplex)",
-        "Voraussichtlicher Umsatz: realistische Schätzung (relevant für Kleinunternehmer-Schwelle 25k/100k €)",
-        "Voraussichtlicher Gewinn: KONSERVATIV schätzen (-30-50 % unter realistisch)",
-        "Erstes Jahr Verlust plausibel: Setup-Kosten + Marketing + kein voller Umsatz → Verlust angeben",
-        "Anpassungs-Antrag möglich wenn Schätzung danach falsch (formloses Schreiben ans FA)"
+        "Gewinnermittlung: Einnahmenüberschussrechnung (§ 4 Abs. 3 EStG) für die meisten Gründer",
+        "Bilanz nötig, wenn du nach Handelsrecht Bücher führen musst (eingetragener Kaufmann) oder wenn das Finanzamt dich auffordert, weil der Umsatz über 800.000 € oder der Gewinn aus Gewerbebetrieb über 80.000 € liegt (§ 141 AO)",
+        "Wirtschaftsjahr: Kalenderjahr (Standard)",
+        "Voraussichtliche Einkünfte für das Gründungsjahr und das Folgejahr realistisch schätzen; das Finanzamt setzt danach die Vorauszahlungen fest",
+        "Erstes Jahr mit Anlaufkosten und Verlust? Dann auch einen Verlust angeben",
+        "Schätzung mit dem BMF-Steuerrechner grob in Steuer umrechnen und Geld dafür zurücklegen",
+        "Ändern sich die Zahlen deutlich, formlos beim Finanzamt die Anpassung der Vorauszahlungen beantragen"
       ],
       "fields": [
         {
@@ -8565,105 +8813,132 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "type": "number"
         }
       ],
-      "extendedNotes": [
-        "Vorauszahlungs-Effekt: bei 60k geschätztem Gewinn → ESt-VZ ~17k €/Jahr = 4.250 €/Quartal. Bei 30k geschätzt → VZ ~5k €/Jahr = 1.250 €/Quartal. Cashflow-Unterschied massiv.",
-        "Risiko Über-Schätzung: Cashflow-Belastung + Steuer-Vorauszahlung kann höher sein als tatsächliche Steuer.",
-        "Risiko Unter-Schätzung: Nachzahlung am Jahresende + Säumniszuschläge möglich (1 % pro angefangenem Monat ab > 10 % Abweichung)."
+      "externalLinks": [
+        {
+          "label": "BMF-Steuerrechner",
+          "url": "https://www.bmf-steuerrechner.de"
+        }
       ],
-      "description": "EÜR vs. Bilanz wählen + voraussichtlichen Gewinn schätzen. Schätzung beeinflusst Quartals-Vorauszahlungen direkt."
+      "extendedNotes": [
+        "Einkommensteuer-Vorauszahlungen sind am 10.03., 10.06., 10.09. und 10.12. fällig (§ 37 EStG).",
+        "Zu niedrig geschätzt: Es kommt eine Nachzahlung mit dem Steuerbescheid. Zinsen fallen erst an, wenn der Bescheid später als 15 Monate nach Ende des Steuerjahres kommt, dann 0,15 % pro Monat (§ 233a, § 238 AO). Leg die erwartete Steuer deshalb monatlich zur Seite.",
+        "Zu hoch geschätzt: Die Vorauszahlungen binden Liquidität, das Geld kommt erst mit dem Bescheid zurück. Eine realistische Schätzung ist besser als eine absichtlich niedrige.",
+        "Säumniszuschläge (1 % pro angefangenem Monat, § 240 AO) entstehen nur, wenn du eine festgesetzte Zahlung zu spät leistest, nicht wegen einer falschen Schätzung."
+      ],
+      "description": "EÜR oder Bilanz wählen und die Einkünfte für Gründungs- und Folgejahr schätzen. Das Finanzamt setzt danach die Einkommensteuer-Vorauszahlungen fest, die du vierteljährlich zahlst."
     },
     "umsatzsteuer": {
       "checklist": [
-        "**Kleinunternehmer-Regel (§19 UStG)** ankreuzen wenn:",
-        "  - Vorjahres-Umsatz ≤ 25.000 € (Reform 2025, vorher 22.000 €)",
-        "  - Aktueller Jahres-Umsatz ≤ 100.000 € (Reform 2025, vorher 50.000 €)",
-        "**KU NICHT wählen wenn**:",
-        "  - B2B-Hauptkunden (sie ziehen Vorsteuer; deine 19 % USt = ihr Vorsteuerabzug)",
-        "  - Hohe Vorsteuer-Eingänge geplant (Inventory, Equipment) → ohne USt-Pflicht keine Rückerstattung",
-        "  - EU-grenzüberschreitend geplant (Reverse-Charge / OSS funktioniert nicht für KU)",
-        "**Ist-Versteuerung** ankreuzen ('Berechnung der USt nach vereinnahmten Entgelten'):",
-        "  - USt entsteht bei GELDEINGANG (nicht bei Rechnung)",
-        "  - Liquiditäts-Vorteil ~30-60 Tage",
-        "  - Erlaubt wenn Vorjahres-Umsatz < 800k €",
-        "**Soll-Versteuerung** = Default wenn nicht angekreuzt, VERMEIDEN!",
-        "**USt-VA-Rhythmus**: erstes Jahr immer monatlich, ab Jahr 2 abhängig von Vorjahres-USt-Last",
-        "**Dauerfristverlängerung** beantragen (1 Monat länger Zeit für USt-VA, kostet 1/11 der Vorjahres-Last als Sondervorauszahlung), lohnt fast immer"
-      ],
-      "warning": "KU-Status NACH 5 Jahren Bindungsfrist freiwilliger Wechsel zur Regelbesteuerung. KU-Pflicht-Wechsel bei Schwellen-Überschreitung im Folgejahr.",
-      "description": "Kleinunternehmer-Regelung §19 UStG vs. Regelbesteuerung. Ist-Versteuerung vs. Soll-Versteuerung. Diese Wahl beeinflusst Pricing + Cashflow erheblich."
-    },
-    "bank-mandat": {
-      "checklist": [
-        "Geschäftskonto angeben (auch wenn nur 'verbessertes Privatkonto' wie Kontist/Holvi/Finom)",
-        "IBAN + BIC eintragen",
-        "SEPA-Lastschriftmandat AKTIVIEREN: FA zieht VZ + Steuer-Erstattungen automatisch",
-        "Mandat-Vorteil: keine Säumniszuschläge bei vergessener Überweisung",
-        "Bank-Wechsel später: einfach via ELSTER-Update möglich",
-        "→ Anbieter-Vergleich Konten: /anbieter#banking-de"
-      ],
-      "description": "Geschäftskonto angeben + SEPA-Lastschriftmandat aktivieren. Spart Säumniszuschläge bei vergessenen VZ."
-    },
-    "lohnsteuer-beratung": {
-      "checklist": [
-        "Lohnsteuer: 'keine Mitarbeiter' wenn Solo-Selbstständig",
-        "Bei geplanten Mini-Jobs / Voll-Mitarbeiter: 'monatlich' Anmeldungs-Zeitraum",
-        "Steuerberater leer wenn DIY",
-        "Mit StB: dessen Steuernummer + Vollmacht-Code eintragen",
-        "Vollmacht-Code: 'StB-Vollmacht' bei deinem StB anfordern (kostenfrei)"
-      ],
-      "description": "Lohnsteuer nur wenn Mitarbeiter eingestellt werden. Steuerberater-Eintragung wenn StB beauftragt."
-    },
-    "beteiligungen": {
-      "checklist": [
-        "Beteiligungen an anderen Firmen (auch ausländische) eintragen",
-        "% der Beteiligung + Firma + Adresse",
-        "Bei Auslands-Beteiligungen: Hinzurechnungsbesteuerung §AStG mögliche Folge",
-        "Anlagen-Verweis: 'Anlage EÜR' ankündigen (wird mit jährlicher ESt eingereicht)"
-      ],
-      "description": "Andere Beteiligungen an Personen-/Kapitalgesellschaften eintragen. Relevant für spätere Hinzurechnung + Cap-Table-Tracking."
-    },
-    "submit": {
-      "checklist": [
-        "Alle Daten nochmal Korrektur-prüfen vor Submit",
-        "Verbindliche Versicherung ankreuzen (§150 AO Wahrheitsbekenntnis)",
-        "Elektronisch signieren mit Software-Zertifikat",
-        "Submit-Bestätigung speichern (PDF + Email-Archiv)",
-        "Bearbeitung 4-12 Wochen warten (saisonal, Q1 langsamer)"
-      ],
-      "description": "Verbindliche Versicherung + elektronische Signatur via Software-Zertifikat. Ohne Submit keine Bearbeitung."
-    },
-    "post-submit": {
-      "checklist": [
-        "Steuernummer-Bescheid per Brief abwarten + dokumentieren",
-        "USt-ID separat beim BZSt online beantragen (sofort nach Steuernummer-Erhalt)",
-        "Bei Kleinunternehmer: KEINE USt-ID nötig (außer für EU-Reverse-Charge)",
-        "Erste USt-VA-Pflicht startet: monatlich für Erst-Jahr (auch wenn 0 Umsatz)",
-        "ESt-Vorauszahlungs-Bescheid kommt 4-8 Wochen nach Steuernummer",
-        "Anpassungs-Antrag stellen wenn VZ zu hoch geschätzt",
-        "Geschäfts-Stempel + Briefbogen mit Steuernummer + USt-ID erstellen",
-        "Lexoffice / sevDesk / Excel-Setup für Buchhaltung (siehe buchhaltung-setup-Playbook)"
+        "Summe der Umsätze schätzen (alle steuerpflichtigen, steuerfreien und nicht steuerbaren Umsätze)",
+        "Kleinunternehmerregelung (§ 19 UStG) seit 2025: Vorjahresumsatz höchstens 25.000 € und laufendes Jahr höchstens 100.000 €",
+        "Im Gründungsjahr gilt nur die Grenze von 25.000 € auf den tatsächlich erzielten Umsatz, ohne Hochrechnung; der Umsatz, mit dem du sie überschreitest, ist schon steuerpflichtig",
+        "Kleinunternehmer: keine Umsatzsteuer auf Rechnungen, kein Vorsteuerabzug aus Einkäufen",
+        "Kleinunternehmerregelung eher nicht, wenn deine Kunden überwiegend Unternehmen sind, du viel Ware oder Technik einkaufst (Vorsteuer) oder schnell über 25.000 € kommst",
+        "Verzicht auf die Kleinunternehmerregelung bindet dich mindestens fünf Kalenderjahre (§ 19 Abs. 3 UStG)",
+        "Ist-Versteuerung (Steuer erst bei Zahlungseingang) beantragen, wenn dein Umsatz im Vorjahr bzw. voraussichtlich im ersten Jahr höchstens 800.000 € beträgt (§ 20 UStG); sonst gilt Soll-Versteuerung (Steuer bei Leistung bzw. Rechnung)",
+        "Voraussichtliche Zahllast angeben; danach richtet sich, ob du monatlich oder vierteljährlich Voranmeldungen abgibst",
+        "Umsatzsteuer-Identifikationsnummer im Fragebogen mitbeantragen, wenn du Waren aus dem EU-Ausland einkaufst, an EU-Firmen lieferst oder Leistungen von Plattformen wie Google oder Meta beziehst",
+        "Dauerfristverlängerung: verschiebt die Abgabe der Voranmeldung um einen Monat; Monatszahler leisten dafür eine Sondervorauszahlung von 1/11 der Vorjahressumme"
       ],
       "externalLinks": [
         {
-          "label": "BZSt USt-ID online beantragen",
+          "label": "§ 19 UStG (Kleinunternehmer)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__19.html"
+        },
+        {
+          "label": "§ 18 UStG (Voranmeldungszeitraum)",
+          "url": "https://www.gesetze-im-internet.de/ustg_1980/__18.html"
+        },
+        {
+          "label": "IHK München: Kleinunternehmerregelung bei Neugründung",
+          "url": "https://www.ihk-muenchen.de/de/Service/Recht-und-Steuern/Steuerrecht/Umsatzsteuer/kleinunternehmerregelung/"
+        }
+      ],
+      "extendedNotes": [
+        "Voranmeldungsrhythmus: Für die Jahre 2021 bis 2026 richtet er sich auch bei Gründern nach der erwarteten Steuer (über 9.000 € im Jahr monatlich, sonst vierteljährlich). Für Gründungen ab 2027 gilt im Gründungsjahr und im Folgejahr wieder automatisch der Monat als Voranmeldungszeitraum, falls der Gesetzgeber die Übergangsregel nicht verlängert (§ 18 Abs. 2 UStG, Stand 12/2026).",
+        "Die Voranmeldung ist bis zum 10. des Folgemonats fällig, mit Dauerfristverlängerung einen Monat später.",
+        "Ist-Versteuerung hilft vor allem, wenn Kunden auf Rechnung zahlen. Im Onlinehandel mit Vorkasse ist der Unterschied klein."
+      ],
+      "warning": "Die Kleinunternehmerregelung endet sofort mit dem Umsatz, der die Grenze überschreitet. Prüfe deinen Umsatz deshalb laufend, nicht erst am Jahresende.",
+      "description": "Kleinunternehmer oder Regelbesteuerung, Ist- oder Soll-Versteuerung, und ob du eine USt-IdNr. brauchst: Diese Angaben bestimmen, wie du Rechnungen schreibst, wann du Umsatzsteuer zahlst und wie oft du Voranmeldungen abgibst."
+    },
+    "bank-mandat": {
+      "checklist": [
+        "Bankverbindung für Erstattungen angeben, am besten das Geschäftskonto",
+        "SEPA-Lastschriftmandat erteilen, wenn das Finanzamt Steuern abbuchen soll; das Mandat schickst du unterschrieben ans Finanzamt (Formular gibt es dort bzw. in ELSTER)",
+        "Mit Lastschrift gilt die Zahlung am Fälligkeitstag als geleistet, Säumniszuschläge durch vergessene Überweisungen fallen weg",
+        "Konto muss am Fälligkeitstag gedeckt sein, Rücklastschriften kosten Gebühren",
+        "Kontowechsel später über ELSTER oder formlos beim Finanzamt melden",
+        "Geschäftskonten im Vergleich, z. B. /anbieter/kontist, /anbieter/qonto, /anbieter/finom, /anbieter/fyrst"
+      ],
+      "description": "Bankverbindung für Erstattungen angeben und, wenn gewünscht, ein SEPA-Lastschriftmandat erteilen. Dann zieht das Finanzamt Vorauszahlungen und Umsatzsteuer pünktlich ein."
+    },
+    "lohnsteuer-beratung": {
+      "checklist": [
+        "Keine Angestellten geplant: Abschnitt Lohnsteuer entsprechend ausfüllen (keine Arbeitnehmer)",
+        "Angestellte geplant: voraussichtliche Lohnsteuer im Jahr schätzen; bis 1.080 € jährliche, bis 5.000 € vierteljährliche, darüber monatliche Lohnsteuer-Anmeldung",
+        "Minijobber mit Pauschsteuer laufen über die Minijob-Zentrale (Knappschaft-Bahn-See), nicht über die Lohnsteuer-Anmeldung",
+        "Steuerberater beauftragt? Dann seine Daten und gegebenenfalls Empfangsvollmacht angeben; Vollmachten laufen üblicherweise über die Vollmachtsdatenbank der Steuerberaterkammern",
+        "Mit Angestellten zusätzlich: Betriebsnummer bei der Bundesagentur für Arbeit und Anmeldung bei der Berufsgenossenschaft"
+      ],
+      "description": "Lohnsteuer nur, wenn du Mitarbeiter einstellst. Die Grenzen für den Anmeldezeitraum stehen in der ELSTER-Ausfüllhilfe. Hast du einen Steuerberater, trägst du ihn hier ein."
+    },
+    "beteiligungen": {
+      "checklist": [
+        "Beteiligungen an anderen Firmen angeben, wenn der Fragebogen danach fragt (Name, Sitz, Anteil)",
+        "Beteiligungen an ausländischen Gesellschaften sind dem Finanzamt zusätzlich nach § 138 Abs. 2 AO mitzuteilen (zusammen mit der Steuererklärung)",
+        "Bei Übernahme eines bestehenden Betriebs: Geschäftsveräußerung im Ganzen angeben",
+        "Weitere Unternehmen oder Vermietungen, die umsatzsteuerlich zählen, nicht vergessen"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 138 AO (Anzeigepflichten)",
+          "url": "https://www.gesetze-im-internet.de/ao_1977/__138.html"
+        }
+      ],
+      "description": "Beteiligungen an anderen Gesellschaften und frühere Tätigkeiten angeben. Für Beteiligungen im Ausland gibt es eine eigene Mitteilungspflicht."
+    },
+    "submit": {
+      "checklist": [
+        "Alle Abschnitte prüfen; ELSTER zeigt Pflichtfelder und Plausibilitätsfehler an",
+        "Vorschau als PDF speichern",
+        "Mit Zertifikat übermitteln und das Übermittlungsprotokoll speichern",
+        "Rückfragen des Finanzamts im ELSTER-Postfach beobachten und zügig beantworten",
+        "Frist: innerhalb eines Monats nach Beginn der Tätigkeit (§ 138 Abs. 4 AO)"
+      ],
+      "description": "Angaben prüfen, mit dem ELSTER-Zertifikat übermitteln und Protokoll speichern. Danach Rückfragen im ELSTER-Postfach im Blick behalten."
+    },
+    "post-submit": {
+      "checklist": [
+        "Steuernummer kommt per Brief vom Finanzamt; erst damit kannst du Rechnungen mit Steuernummer schreiben und Voranmeldungen abgeben",
+        "USt-IdNr.: Hast du sie im Fragebogen beantragt, leitet das Finanzamt den Antrag ans BZSt weiter, das BZSt schickt sie dir. Ein Online-Antrag beim BZSt wird erst bearbeitet, wenn das Finanzamt die umsatzsteuerliche Erfassung abgeschlossen hat",
+        "Erste Umsatzsteuer-Voranmeldung im festgelegten Rhythmus abgeben, auch bei null Umsatz",
+        "Bescheid über Einkommensteuer-Vorauszahlungen prüfen und bei Bedarf Anpassung beantragen",
+        "Rechnungsvorlage mit Pflichtangaben nach § 14 UStG anlegen",
+        "Buchhaltung einrichten (siehe Guide Buchhaltungs-Setup)",
+        "Gewerbesteuer: Vorauszahlungen setzt die Gemeinde fest, nicht das Finanzamt"
+      ],
+      "externalLinks": [
+        {
+          "label": "BZSt: USt-IdNr. beantragen",
           "url": "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/umsatzsteuer-identifikationsnummer_node.html"
         }
       ],
-      "description": "Steuernummer-Bescheid kommt per Brief. USt-ID separat beim BZSt beantragen für EU-Reverse-Charge. Erste USt-VA-Pflicht startet."
+      "description": "Steuernummer und, falls beantragt, USt-IdNr. kommen per Post. Danach starten Voranmeldungen und Vorauszahlungen; Rechnungsvorlage und Buchhaltung sollten dann bereitstehen."
     },
     "common-mistakes": {
-      "warning": "Häufige Fehler kosten: Verzögerung 4-8 Wochen + ggf. falsche Vorauszahlungen + Reklassifizierungs-Aufwand.",
       "extendedNotes": [
-        "**Fehler 1**: 'Online-Shop für Mode' als Tätigkeit → FA klassifiziert als Gewerbe (auch wenn Software dahinter ist) → GewSt-Pflicht. Lösung: 'Softwareentwicklung mit Verkaufsplattform' als Freiberuf.",
-        "**Fehler 2**: Voraussichtlichen Umsatz statt Gewinn angegeben → VZ explodieren (FA berechnet Steuer auf Umsatz statt auf Gewinn).",
-        "**Fehler 3**: KU-Regel angekreuzt trotz B2B-Hauptkunden → Mehrwertsteuer fehlt im Pricing, später schwer nachzuholen.",
-        "**Fehler 4**: Soll-Versteuerung durch Vergessen → USt schon bei Rechnung pflichtig, schmerzhaft bei Zahlungs-Verzug.",
-        "**Fehler 5**: Kein SEPA-Mandat → Säumniszuschläge wenn VZ vergessen werden.",
-        "**Fehler 6**: Anlage EÜR nicht angekündigt → FA mahnt sie nach, bringt 4-8 Wochen Verzögerung.",
-        "**Fehler 7**: Tätigkeitsbeginn nachträglich auf Anmelde-Datum gesetzt → Setup-Kosten der Vor-Phase nicht absetzbar.",
-        "**Fehler 8**: Mehrere Tätigkeiten ohne Aufteilung → Abfärbetheorie macht alles gewerblich."
+        "Fehler 1: Frist verpasst. Der Fragebogen muss innerhalb eines Monats nach Beginn der Tätigkeit beim Finanzamt sein. ELSTER-Zugang deshalb früh beantragen.",
+        "Fehler 2: Umsatz statt Gewinn bei den voraussichtlichen Einkünften eingetragen. Dann setzt das Finanzamt viel zu hohe Vorauszahlungen fest.",
+        "Fehler 3: Kleinunternehmerregelung gewählt, obwohl die Kunden Firmen sind oder du schnell über 25.000 € kommst. Ab dem Überschreiten musst du Umsatzsteuer berechnen, die in alten Preisen nicht drin ist.",
+        "Fehler 4: Ist-Versteuerung nicht beantragt, obwohl Kunden auf Rechnung zahlen. Dann zahlst du Umsatzsteuer, bevor das Geld da ist.",
+        "Fehler 5: USt-IdNr. nicht beantragt, obwohl du Werbung bei Google, Meta oder Amazon schaltest oder Ware in der EU einkaufst. Die Anbieter verlangen sie für die Abrechnung ohne Umsatzsteuer.",
+        "Fehler 6: Tätigkeit geschönt beschrieben (z. B. Onlinehandel als freiberufliche Tätigkeit). Das fällt spätestens bei der Prüfung auf.",
+        "Fehler 7: Beginn der Tätigkeit zu spät angesetzt. Kosten vor dem Start (Laptop, Beratung, Ware) sind als vorweggenommene Betriebsausgaben trotzdem absetzbar, wenn du sie belegen kannst.",
+        "Fehler 8: Zertifikatsdatei nicht gesichert. Ohne sie kein Zugang zu ELSTER, bis neue Aktivierungsdaten per Post da sind."
       ],
-      "description": "Häufigste FsE-Fehler im Überblick. Vor Submit checken erspart 4-8 Wochen Korrektur-Schleifen."
+      "warning": "Die meisten Fehler lassen sich korrigieren, kosten aber Zeit: Rückfragen des Finanzamts, geänderte Bescheide, Rechnungskorrekturen.",
+      "description": "Die häufigsten Fehler im Fragebogen zur steuerlichen Erfassung und wie du sie vermeidest."
     }
   },
   "brand-owner-d2c-setup": {
@@ -13131,46 +13406,140 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "weee-registrierung": {
     "einordnung": {
       "checklist": [
-        "Hat das Produkt Stromversorgung (Netz, Akku, Batterie, Solar) oder elektronische Komponenten? → meist WEEE-pflichtig",
-        "Eine der 6 Gerätekategorien bestimmen (z.B. Kleingeräte, IT, Leuchten)",
-        "B2C oder B2B? (B2C erfordert zusätzlich eine insolvenzsichere Garantie)",
-        "Bist du \"Hersteller\" im Sinne des ElektroG? (auch Importeur/Eigenmarke = Hersteller)"
+        "Braucht das Produkt Strom (Netz, Akku, Batterie, Solarzelle) oder ein elektromagnetisches Feld, um seine Funktion zu erfüllen? Dann ist es meist ein Elektrogerät im Sinne des ElektroG",
+        "Grenzfälle prüfen: Kleidung oder Schuhe mit LEDs, Spielzeug mit Sound, Möbel mit Motor, Kabel und Ladegeräte",
+        "Kategorie bestimmen (§ 2 ElektroG): Wärmeüberträger, Bildschirme über 100 cm², Lampen, Großgeräte (eine Kante über 50 cm), Kleingeräte, kleine IT- und Telekommunikationsgeräte",
+        "Geräteart innerhalb der Kategorie wählen; die stiftung ear hat dafür eine Gerätezuordnung",
+        "Nutzen private Haushalte das Gerät (B2C) oder nur Firmen (B2B)? B2C braucht eine insolvenzsichere Garantie, B2B eine Glaubhaftmachung und ein Rücknahmekonzept",
+        "Bist du Hersteller? Ja, wenn du Geräte unter eigener Marke verkaufst, sie als Erster in Deutschland anbietest (Import) oder als Firma im Ausland direkt an deutsche Kunden verkaufst",
+        "Batterien oder Akkus im Gerät oder beigelegt? Dafür gilt zusätzlich das Batterierecht (Schritt „Andere EU-Länder und Batterien“)"
       ],
       "externalLinks": [
         {
           "label": "stiftung ear",
           "url": "https://www.stiftung-ear.de"
+        },
+        {
+          "label": "stiftung ear: Pflichten als Hersteller",
+          "url": "https://www.stiftung-ear.de/themenwelten/pflichten-hersteller/"
+        },
+        {
+          "label": "§ 2 ElektroG (Kategorien)",
+          "url": "https://www.gesetze-im-internet.de/elektrog_2015/__2.html"
         }
       ],
-      "warning": "\"Ich verkaufe doch nur weiter\" schützt nicht: Wer aus dem Ausland importiert oder unter Eigenmarke verkauft, gilt als Hersteller und ist registrierungspflichtig."
+      "warning": "„Ich verkaufe doch nur weiter“ schützt nicht: Wer Geräte importiert oder unter eigener Marke verkauft, gilt als Hersteller und muss registriert sein, bevor er das erste Gerät anbietet."
     },
     "registrieren": {
       "checklist": [
-        "Konto im ear-Portal anlegen",
-        "Marke(n) und jeweilige Geräteart(en) registrieren",
-        "Für B2C-Geräte: insolvenzsichere Garantie nachweisen (Bürgschaft/Versicherung, jährlich)",
-        "Auf Erteilung der WEEE-Reg.-Nr. (Format DE + Ziffern) warten"
+        "Benutzerkonto im ear-Portal anlegen (oder mit „Mein Unternehmenskonto“ anmelden) und die E-Mail-Adresse innerhalb von sieben Tagen bestätigen",
+        "Registrierungsantrag je Marke und Geräteart stellen (§ 6 ElektroG); Angaben nach Anlage 2 ElektroG",
+        "B2C: insolvenzsichere Garantie beifügen (§ 7 ElektroG), meist über ein kollektives Garantiesystem, alternativ individuell (Bürgschaft, Versicherung)",
+        "B2B: Glaubhaftmachung, dass die Geräte nur außerhalb privater Haushalte genutzt werden, plus Rücknahmekonzept",
+        "Firma ohne Niederlassung in Deutschland: Bevollmächtigten in Deutschland beauftragen (§ 8 ElektroG), der die Registrierung übernimmt",
+        "Bescheid mit WEEE-Reg.-Nr. (DE plus 8 Ziffern) abwarten, erst dann Geräte anbieten",
+        "Änderungen (neue Marke, neue Geräteart, Ende des Verkaufs) unverzüglich im Portal melden"
       ],
       "externalLinks": [
         {
-          "label": "ear-Portal (Registrierung)",
-          "url": "https://www.stiftung-ear.de"
+          "label": "stiftung ear: WEEE-Registrierung beantragen",
+          "url": "https://www.stiftung-ear.de/anleitungen/weee-registrierung-beantragen/"
+        },
+        {
+          "label": "stiftung ear: Kosten und Gebühren",
+          "url": "https://www.stiftung-ear.de/anleitungen/kosten-und-gebuehren/"
+        },
+        {
+          "label": "Gebührenverzeichnis ElektroGBattDGGebV",
+          "url": "https://www.gesetze-im-internet.de/elektroggebv/anlage.html"
         }
       ],
       "extendedNotes": [
-        "Die Garantie für B2C-Geräte ist der größte Kostenblock und muss jährlich erneuert/angepasst werden, Höhe richtet sich nach gemeldeten Mengen.",
-        "Bearbeitung der Registrierung dauert oft mehrere Wochen, früh starten, BEVOR du Geräte listest."
+        "Amtliche Gebühren (Gebührenverordnung, Stand 12/2026): 9,50 € je Registrierung (pro Marke und Geräteart), 32,80 € Quartalsgebühr je Registrierungsnummer, 3,80 € Garantiebetragsprüfung je Geräteart und Jahr, 156,90 € für die Prüfung einer individuellen Garantie, 18,90 € für Glaubhaftmachung und Rücknahmekonzept bei B2B. Beispiel der stiftung ear: 1 Marke in 5 Gerätearten, B2C mit kollektiver Garantie = 47,50 € einmalig plus 150,20 € im Jahr.",
+        "Dazu kommen die Kosten für Garantie und Entsorgung. Kollektive Garantiesysteme und Rücknahmesysteme rechnen nach gemeldeter Menge und Geräteart ab; Preise gibt es nur auf Anfrage.",
+        "Selbst machen oder abgeben: Die Registrierung im ear-Portal kannst du selbst machen, wenn du Geräteart und Garantie geklärt hast. Dienstleister wie take-e-way oder Deutsche Recycling übernehmen Registrierung, Garantie, Meldungen und Rücknahme (Preise auf Anfrage, /anbieter/take-e-way, /anbieter/deutsche-recycling). Ein gutes Angebot nennt Preise je Geräteart und Kilogramm, schließt die Monats- und Jahresmeldungen ein und regelt, wer bei Fristversäumnis haftet.",
+        "Bearbeitungszeit laut stiftung ear: bei vollständigem Antrag in der Regel 2 bis 4 Wochen, bei hohem Aufkommen länger."
       ]
     },
     "marktplatz-pflichten": {
       "checklist": [
-        "WEEE-Reg.-Nr. im Amazon Seller Central (Compliance) und in anderen Marktplätzen hinterlegen",
-        "Symbol \"durchgestrichene Mülltonne\" auf Geräten/Verpackung anbringen",
-        "Mengen regelmäßig an die ear melden (in Verkehr gebrachte Mengen)",
-        "Rücknahme-/Entsorgungspflichten beachten",
-        "Für ANDERE EU-Länder: separate WEEE-Registrierung + Bevollmächtigter pro Land (DE-Nr. gilt NICHT für FR/IT/ES/…)"
+        "WEEE-Reg.-Nr. bei jedem Angebot und auf jeder Rechnung angeben (§ 6 Abs. 3 ElektroG)",
+        "Nummer bei Amazon, eBay, Kaufland, Otto und im eigenen Shop in den dafür vorgesehenen Feldern hinterlegen",
+        "Geräte dauerhaft mit dem Symbol der durchgestrichenen Mülltonne kennzeichnen (§ 9 ElektroG); nur wenn Größe oder Funktion es nicht erlauben, auf Verpackung, Anleitung oder Garantieschein",
+        "Hersteller eindeutig erkennbar machen und kennzeichnen, dass das Gerät nach dem 13.08.2005 in Verkehr gebracht wurde",
+        "Fulfilment-Dienstleister (auch Amazon FBA) dürfen Geräte nicht registrierter Hersteller nicht lagern oder versenden",
+        "Rücknahme: Händler mit mindestens 400 m² Verkaufsfläche für Elektrogeräte (online: Lager- und Versandfläche) müssen Altgeräte zurücknehmen (§ 17 ElektroG); kleinere Händler nicht",
+        "Verbraucher über Rücknahme und Entsorgung informieren (Pflichtinfo auf der Website)"
       ],
-      "warning": "Eine deutsche WEEE-Nr. deckt nur Deutschland ab. Wer Pan-EU/in andere EU-Länder verkauft, braucht je Land eine eigene WEEE-Registrierung über einen Bevollmächtigten, sonst drohen dort Sperren/Bußgelder."
+      "externalLinks": [
+        {
+          "label": "§ 6 ElektroG (Registrierung, Marktplätze)",
+          "url": "https://www.gesetze-im-internet.de/elektrog_2015/__6.html"
+        },
+        {
+          "label": "§ 9 ElektroG (Kennzeichnung)",
+          "url": "https://www.gesetze-im-internet.de/elektrog_2015/__9.html"
+        }
+      ],
+      "extendedNotes": [
+        "Seit 2023 dürfen Marktplätze Geräte nicht registrierter Hersteller nicht mehr anbieten lassen und Fulfilment-Dienstleister sie nicht mehr lagern oder verschicken (§ 6 Abs. 2 ElektroG). Deshalb fragen Amazon und Co. die Nummer ab und sperren Angebote ohne gültige Registrierung.",
+        "Die Registrierung gilt nur für die eingetragene Marke und Geräteart. Ein neues Produkt in einer anderen Geräteart braucht eine eigene Registrierung, bevor du es listest."
+      ],
+      "warning": "Verkaufen ohne Registrierung, fehlende Garantie oder fehlende Kennzeichnung sind Ordnungswidrigkeiten mit Bußgeld bis 100.000 €, andere Verstöße bis 10.000 € (§ 45 ElektroG). Mitbewerber mahnen fehlende Registrierungen ab."
+    },
+    "mitteilungen": {
+      "checklist": [
+        "Monatlich die in Deutschland in Verkehr gebrachten Mengen je Geräteart melden, B2C-Mengen mit Garantie gesondert (§ 27 Abs. 1 Nr. 1 ElektroG)",
+        "Frist: bis zum 15. des Folgemonats; abweichende Zeiträume nur nach Vereinbarung mit der stiftung ear",
+        "Angaben in Kilogramm; wenn nicht genau möglich, fundiert schätzen und die Schätzung dokumentieren",
+        "Auch Monate ohne Verkauf melden (Nullmeldung)",
+        "Jahres-Statistik-Mitteilung bis 30.04. des Folgejahres; welche Angaben du machen musst, zeigt das ear-Portal je Registrierung",
+        "Garantie jedes Jahr erneuern bzw. an die gemeldeten Mengen anpassen",
+        "Gewicht je Artikel einmal sauber erfassen (mit Verpackungsanteil getrennt), dann rechnet die Warenwirtschaft die Meldung"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 27 ElektroG (Mitteilungspflichten)",
+          "url": "https://www.gesetze-im-internet.de/elektrog_2015/__27.html"
+        },
+        {
+          "label": "stiftung ear: Garantierechner und Anleitungen",
+          "url": "https://www.stiftung-ear.de"
+        }
+      ],
+      "extendedNotes": [
+        "Verspätete, falsche oder fehlende Mitteilungen sind Ordnungswidrigkeiten (§ 45 ElektroG). Lege einen festen Termin in den Kalender, zum Beispiel jeden 10. des Monats.",
+        "Wer einen Dienstleister beauftragt, sollte die Monatsmeldung trotzdem selbst gegenprüfen: Die Mengen kommen aus deiner Warenwirtschaft."
+      ],
+      "description": "Als registrierter Hersteller meldest du jeden Monat bis zum 15. die Mengen, die du in Deutschland in Verkehr gebracht hast, und einmal im Jahr bis 30.04. eine Jahresstatistik. Die Garantie passt du jährlich an die Mengen an."
+    },
+    "eu-und-batterien": {
+      "checklist": [
+        "Verkauf an Endkunden in anderen EU-Ländern (eigener Shop, Amazon EFN oder PAN-EU): Die deutsche WEEE-Nummer gilt dort nicht; je Land ist eine eigene Registrierung nötig, für Firmen ohne Sitz im Land meist über einen Bevollmächtigten",
+        "Länder priorisieren: zuerst dort registrieren, wo du schon verkaufst oder lagerst",
+        "Batterien und Akkus (eingebaut oder beigelegt): Registrierung nach Batterierecht bei der stiftung ear je Marke und Batteriekategorie (§ 5 BattDG in Verbindung mit der EU-Batterieverordnung 2023/1542)",
+        "Für Batterien eine Organisation für Herstellerverantwortung bzw. ein Rücknahmesystem beauftragen",
+        "Verpackungen der Geräte nicht vergessen: Registrierung im Verpackungsregister LUCID und Systembeteiligung (Verpackungsrecht-Durchführungsgesetz, VerpackDG)"
+      ],
+      "externalLinks": [
+        {
+          "label": "stiftung ear: Batterieregistrierung beantragen",
+          "url": "https://www.stiftung-ear.de/anleitungen/batterieregistrierung-beantragen/"
+        },
+        {
+          "label": "§ 5 BattDG (Registrierung Batteriehersteller)",
+          "url": "https://www.gesetze-im-internet.de/battdg/__5.html"
+        },
+        {
+          "label": "LUCID Verpackungsregister",
+          "url": "https://lucid.verpackungsregister.org"
+        }
+      ],
+      "extendedNotes": [
+        "Selbst machen oder abgeben: Für ein bis zwei weitere Länder kann sich ein Bevollmächtigter je Land lohnen; für viele Länder bieten Dienstleister Pakete für WEEE, Batterien und Verpackung aus einer Hand an, z. B. take-e-way oder Deutsche Recycling (Preise auf Anfrage, /anbieter/take-e-way, /anbieter/deutsche-recycling). Vergleiche, ob Meldungen und Gebühren der nationalen Register im Preis enthalten sind."
+      ],
+      "warning": "Eine deutsche WEEE-Nummer deckt nur Deutschland ab. Wer ohne Registrierung in andere EU-Länder liefert, riskiert dort Sperren und Bußgelder.",
+      "description": "Die WEEE-Registrierung gilt nur in dem Land, in dem du registriert bist. Für jedes weitere EU-Land brauchst du eine eigene Registrierung. Batterien und Verpackungen haben eigene Register, die du parallel erledigst."
     }
   },
   "amazon-produkt-anlegen": {
@@ -13333,33 +13702,87 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
   "dac7": {
     "verstehen": {
       "checklist": [
-        "Betroffen: alle, die über Plattformen Waren/Dienstleistungen verkaufen (gewerblich und teils privat)",
-        "DAC7 schafft KEINE neue Steuer, es ist Transparenz: die Plattform meldet, das Finanzamt gleicht mit deiner Erklärung ab",
-        "Die Plattform sammelt + verifiziert deine Daten und meldet jährlich",
-        "Falsche/fehlende Angaben → Plattform friert Auszahlungen/Konto ein"
+        "DAC7 ist eine EU-Richtlinie, in Deutschland umgesetzt im Plattformen-Steuertransparenzgesetz (PStTG), in Kraft seit 2023",
+        "Gemeldet werden vier Tätigkeiten: Verkauf von Waren, persönliche Dienstleistungen, Vermietung von Immobilien und Vermietung von Verkehrsmitteln (§ 5 PStTG)",
+        "Betroffen sind gewerbliche und private Verkäufer gleichermaßen; die Plattform unterscheidet nicht nach Steuerpflicht",
+        "DAC7 schafft keine neue Steuer. Die Plattform meldet ans Bundeszentralamt für Steuern (BZSt), die Daten gehen an das zuständige Finanzamt bzw. an andere EU-Staaten",
+        "Gemeldet wird jeweils bis 31.01. für das Vorjahr (§ 13 PStTG)",
+        "Bis zum selben Datum muss die Plattform dir mitteilen, was sie über dich gemeldet hat (§ 22 PStTG)"
+      ],
+      "externalLinks": [
+        {
+          "label": "BZSt: Meldepflichten digitaler Plattformbetreiber (DAC7)",
+          "url": "https://www.bzst.de/DE/Unternehmen/Intern_Informationsaustausch/DAC7/dac7_node.html"
+        },
+        {
+          "label": "PStTG (Gesetzestext)",
+          "url": "https://www.gesetze-im-internet.de/psttg/"
+        }
       ]
     },
     "schwellen": {
       "checklist": [
-        "De-minimis (Warenverkäufer): weniger als 30 Verkäufe UND unter 2.000 € Erlös pro Plattform/Jahr → keine DAC7-Meldung",
-        "Beide Bedingungen müssen erfüllt sein, ab 30 Verkäufen ODER 2.000 € wird gemeldet",
-        "Schwelle gilt PRO Plattform, auf mehreren Marktplätzen jeweils einzeln prüfen",
-        "Wichtig: Die Steuerpflicht selbst hängt NICHT an dieser Schwelle, wer gewerblich handelt, muss ohnehin versteuern"
+        "Nicht gemeldet wird beim Warenverkauf, wer auf derselben Plattform im Jahr weniger als 30 Verkäufe hatte und dabei insgesamt weniger als 2.000 € Vergütung bekommen hat (§ 4 PStTG)",
+        "Beide Bedingungen müssen erfüllt sein: Ab 30 Verkäufen oder ab 2.000 € wirst du gemeldet",
+        "Die Grenze gilt je Plattform, nicht über alle Plattformen zusammen",
+        "Für Dienstleistungen und Vermietungen gibt es diese Bagatellgrenze nicht",
+        "Weitere Ausnahmen: staatliche Stellen, börsennotierte Unternehmen und Rechtsträger mit mehr als 2.000 Vermietungen derselben Immobilieneinheit über dieselbe Plattform",
+        "Die Steuerpflicht hängt nicht an DAC7. Wer gewerblich handelt, muss versteuern, auch wenn er unter der Meldegrenze bleibt"
       ],
-      "warning": "Verlass dich nicht auf die Bagatellgrenze, um Einkünfte \"unter dem Radar\" zu halten, Gewerblichkeit und Steuerpflicht bestehen unabhängig von DAC7. DAC7 macht es nur transparent."
+      "externalLinks": [
+        {
+          "label": "§ 4 PStTG (Ausnahmen, Bagatellgrenze)",
+          "url": "https://www.gesetze-im-internet.de/psttg/__4.html"
+        }
+      ],
+      "warning": "Die Bagatellgrenze ist keine Steuerfreigrenze. Wer gewerblich verkauft, muss alle Umsätze versteuern, ob die Plattform meldet oder nicht."
     },
     "daten-liefern": {
       "checklist": [
-        "Steuerliche Identifikationsnummer (Steuer-ID) bzw. USt-IdNr. bereithalten",
-        "Vollständige Firmendaten: Name, Anschrift, Rechtsform, ggf. Handelsregisternummer",
-        "Bei Aufforderung der Plattform (Amazon/eBay/Kaufland …) die DAC7-Datenfelder korrekt und zeitnah ausfüllen",
-        "Daten müssen mit deiner Steuererklärung/Buchhaltung konsistent sein",
-        "Frist der Plattform einhalten, sonst Auszahlungs-/Konto-Stopp"
+        "Einzelunternehmer (natürliche Person): Vor- und Nachname, Wohnanschrift, Steuer-Identifikationsnummer (11 Ziffern, nicht die Steuernummer), Geburtsdatum, USt-IdNr. falls vorhanden",
+        "GmbH, UG und andere Rechtsträger: eingetragener Name, Anschrift des Sitzes, das steuerliche Identifikationsmerkmal, das die Plattform abfragt (z. B. Steuernummer oder Wirtschafts-Identifikationsnummer), USt-IdNr. falls vorhanden, Handelsregisternummer",
+        "Bankverbindung (IBAN) und Kontoinhaber, falls abweichend",
+        "Daten exakt so eintragen, wie sie bei Finanzamt und Handelsregister stehen",
+        "Aufforderungen der Plattform ernst nehmen: Nach zwei Erinnerungen muss sie dich frühestens 60 und spätestens 180 Tage nach der ersten Aufforderung sperren oder Auszahlungen einbehalten (§ 23 PStTG)",
+        "Nach dem Nachreichen muss die Plattform Sperre oder Einbehalt wieder aufheben",
+        "Änderungen (Umzug, neue Rechtsform, neue USt-IdNr.) sofort in allen Plattformkonten nachtragen"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 14 PStTG (meldepflichtige Informationen)",
+          "url": "https://www.gesetze-im-internet.de/psttg/__14.html"
+        },
+        {
+          "label": "§ 23 PStTG (Sperre bei fehlenden Angaben)",
+          "url": "https://www.gesetze-im-internet.de/psttg/__23.html"
+        }
       ],
       "extendedNotes": [
-        "Die gemeldeten Erlöse fließen ans Finanzamt, stelle sicher, dass deine USt-Voranmeldung/EÜR/Bilanz dazu passt, sonst gibt es Rückfragen.",
-        "Wenn eine Auszahlung wegen fehlender DAC7-Daten hängt: Daten vollständig nachreichen, dann gibt die Plattform i.d.R. wieder frei."
+        "Häufiger Fehler: In das Feld für die Steuer-Identifikationsnummer wird die Steuernummer des Betriebs eingetragen. Bei Einzelunternehmern gehört dort die persönliche 11-stellige Steuer-ID hin.",
+        "Die Abfragen kommen per E-Mail und im Konto. Prüfe, ob die Nachricht wirklich von der Plattform stammt, und gib die Daten nur im eingeloggten Konto ein, nie über einen Link aus einer E-Mail."
       ]
+    },
+    "meldung-abgleichen": {
+      "checklist": [
+        "Ab Januar die DAC7-Mitteilung jeder Plattform abrufen (meist im Konto unter Steuerdokumenten oder per E-Mail), spätestens bis 31.01. muss sie da sein",
+        "Prüfen, ob Name, Steuer-ID, Anschrift und Bankverbindung stimmen; Fehler sofort bei der Plattform korrigieren lassen",
+        "Gemeldete Zahlen verstehen: Die Plattform meldet je Quartal die Zahl der Verkäufe, die Vergütung nach Abzug ihrer Gebühren, Provisionen und einbehaltenen Steuern, und die Gebühren separat (§ 5 Abs. 2, § 14 PStTG)",
+        "Mit der Buchhaltung abgleichen: Umsatz laut Buchhaltung minus Gebühren sollte grob zur gemeldeten Vergütung passen; Unterschiede (Retouren, Erstattungen, Zeitpunkt der Gutschrift) notieren",
+        "Abgleich in den Unterlagen ablegen, damit du Rückfragen des Finanzamts beantworten kannst",
+        "Mehrere Plattformen: jede einzeln abgleichen"
+      ],
+      "externalLinks": [
+        {
+          "label": "§ 22 PStTG (Information der Anbieter)",
+          "url": "https://www.gesetze-im-internet.de/psttg/__22.html"
+        }
+      ],
+      "extendedNotes": [
+        "Die gemeldete Vergütung ist nicht dein Umsatz laut Buchhaltung: Die Plattform zieht ihre Gebühren ab und rechnet nach Zahlungs- bzw. Gutschriftzeitpunkt. Wer das weiß, kann Abweichungen erklären.",
+        "Buchhaltungstools mit Marktplatz-Anbindung (z. B. Lexware Office, sevDesk, Taxdoo) machen den Abgleich leichter, weil sie Auszahlungsberichte schon zuordnen. Profile unter /anbieter/lexoffice, /anbieter/sevdesk, /anbieter/taxdoo."
+      ],
+      "warning": "Stimmen gemeldete Erlöse und deine Steuererklärung nicht zusammen, fragt das Finanzamt nach. Gib im Zweifel eine Erklärung zur Abweichung, bevor eine Schätzung kommt.",
+      "description": "Bis 31.01. teilt dir jede Plattform mit, was sie für das Vorjahr ans BZSt gemeldet hat. Prüfe die Daten auf Fehler und gleiche die gemeldete Vergütung mit deiner Buchhaltung ab, damit Rückfragen des Finanzamts schnell erledigt sind."
     }
   },
   "amazon-verkaeuferkonto-setup": {
