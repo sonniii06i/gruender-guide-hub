@@ -144,29 +144,29 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "us-llc": {
     "seoTitle": "US-LLC gründen 2026, Anleitung für Deutsche",
-    "seoDescription": "US-LLC gründen (Wyoming/Delaware/New Mexico) als Nicht-US-Founder: Schritt für Schritt zu EIN, US-Bankkonto und korrekter US/DE-Steuer in 4-8 Wochen.",
-    "lead": "Dieser Guide führt dich Schritt für Schritt durch die Gründung einer US-LLC als Nicht-US-Gründer, mit allen Postadressen für SS-4, Form 5472 und W-7, EIN-Beantragung, US-Bankkonto und sauberer US/DE-Steuer-Einordnung. Für Founder, die in den US-Markt wollen.",
-    "urgency": "Eine US-LLC öffnet dir Stripe, US-Banking und den US-Markt, aber die Pflichten dahinter unterschätzen viele. Ein vergessenes Form 5472 kann 25.000 $ Strafe kosten, und eine falsche steuerliche Einordnung führt zu Doppelbesteuerung in DE und USA. Geh die Gründung Schritt für Schritt mit GründerX, mit allen richtigen Adressen und Formularen, damit deine LLC funktioniert, statt teure US-Strafen zu produzieren.",
+    "seoDescription": "US-LLC gründen (Wyoming, Delaware, New Mexico) als Gründer aus Deutschland: EIN ohne SSN, Form 5472, US-Bankkonto und die deutsche Steuerseite. Mit Gebühren Stand 12/2026.",
+    "lead": "Dieser Guide führt dich durch die Gründung einer US-LLC als Nicht-US-Gründer: Bundesstaat, Registered Agent, Articles, EIN per Telefon oder Fax, Form 5472 mit Pro-forma-1120, US-Bankkonto und die Frage, wie Deutschland deine LLC besteuert.",
+    "urgency": "Eine US-LLC ist schnell gegründet, die Pflichten danach unterschätzen viele. Fehlt Form 5472, drohen 25.000 $ Strafe je Formular. Und wer die LLC von Deutschland aus führt, zahlt die Steuer meist hier, egal was in den USA anfällt. Der Guide zeigt dir Formulare, Fristen, Adressen und die Kosten, die ab dem zweiten Jahr wirklich anfallen.",
     "outcomes": [
-      "Registrierte US-LLC im gewählten State (Wyoming/Delaware/New Mexico)",
-      "EIN (Steuernummer) vom IRS über Form SS-4",
-      "Eröffnetes US-Geschäftskonto und Zahlungs-Anbindung (z. B. Stripe)",
-      "Erledigte Pflichtmeldungen: Form 5472/1120 und ggf. W-7 (BOI entfällt seit 26.03.2025)",
-      "Klare US/DE-Steuer-Einordnung zur Vermeidung von Doppelbesteuerung"
+      "Registrierte US-LLC im passenden Bundesstaat, mit Gebühren für Gründung und Folgejahre im Blick",
+      "EIN der IRS über Telefon, Fax oder Post, mit korrekt ausgefülltem SS-4",
+      "US-Konto bei einem Anbieter, der deine Adresse akzeptiert",
+      "Jährliche Form 5472 mit Pro-forma-1120 fristgerecht eingereicht (die BOI-Meldung ist für US-LLCs entfallen)",
+      "Geklärte deutsche Seite: Typenvergleich, Ort der Geschäftsleitung, Meldung nach § 138 AO"
     ],
     "disclaimer": "Dieser Guide ist strukturierte Orientierung, keine Rechts- oder Steuerberatung, US- und deutsche Steuer- sowie Meldepflichten sind komplex und können sich ändern."
   },
   "hk-limited": {
     "seoTitle": "Hong Kong Limited gründen, Anleitung & Steuer",
-    "seoDescription": "HK-Limited gründen mit Substanz: Two-Tiered Profits Tax & ggf. Offshore-Status (0 %). Schritt für Schritt zu Bankkonto, BR-Certificate & Audit-Setup.",
-    "lead": "Dieser Guide führt dich Schritt für Schritt durch die Gründung einer Hong Kong Limited mit Substanz, von Registrierung, BR-Certificate und Significant-Controllers-Register über das Bankkonto bis zur Two-Tiered Profits Tax und ggf. Offshore-Status. Für erfahrene Founder mit internationalem Geschäft.",
-    "urgency": "Eine HK-Limited kann mit Two-Tiered Profits Tax oder Offshore-Status extrem steuereffizient sein, aber die Compliance ist anspruchsvoll und unverzeihlich. Ein verpasster Annual Return, ein fehlendes Audit oder ein schlecht vorbereiteter Offshore-Antrag führen zu Strafen, abgelehnten Bankkonten oder dem Verlust des Steuervorteils. Auch die deutsche Seite (Wegzug, AStG, Substanz) muss stimmen. Bau die HK-Limited Schritt für Schritt mit GründerX auf, mit echter Substanz und sauberer Audit- und Bank-Vorbereitung.",
+    "seoDescription": "Hong Kong Limited gründen: Gebühren der Companies Registry und IRD 2026, Company Secretary, Two-tiered Profits Tax, Offshore-Claim nach DIPN 21 und die deutsche Steuerseite.",
+    "lead": "Dieser Guide führt dich durch die Gründung einer Hong Kong Limited: Name, Company Secretary, Gründung über e-Registry, Business Registration, Significant Controllers Register, Bankkonto, Profits Tax, Audit und Auflösung. Dazu die deutsche Seite, die für Gründer mit Wohnsitz in Deutschland meist entscheidet.",
+    "urgency": "Eine HK-Limited kostet jedes Jahr Geld: Business Registration, Annual Return, Company Secretary und Pflicht-Audit. Steuerlich bringt sie nur etwas, wenn Geschäftsleitung und Gewinne wirklich in Hongkong liegen. Wer in Deutschland wohnt und von hier steuert, zahlt die Steuer meist in Deutschland, und ein DBA mit Hongkong gibt es nicht. Der Guide zeigt dir Gebühren, Fristen und die Prüfpunkte, bevor du gründest.",
     "outcomes": [
-      "Registrierte HK-Limited mit Business-Registration-Certificate",
-      "Eröffnetes Geschäftsbankkonto nach bestandenem KYC",
-      "Geführtes Significant-Controllers-Register und Company-Secretary-Setup",
-      "Eingerichteter Audit-Prozess für die jährliche Prüfungspflicht",
-      "Geprüfte Eignung für Offshore-Profits-Tax-Status (0 % Profits Tax)"
+      "Registrierte HK-Limited mit Business Registration Certificate",
+      "Company Secretary und Significant Controllers Register sauber aufgesetzt",
+      "Geschäftskonto nach bestandener Prüfung",
+      "Audit-Prozess für die jährliche Prüfungspflicht eingerichtet",
+      "Geprüft, ob ein Offshore-Claim trägt und was die deutsche Seite (§ 10 AO, AStG, § 138 AO) dazu sagt"
     ],
     "disclaimer": "Dieser Guide gibt strukturierte Orientierung und ersetzt keine Rechts- oder Steuerberatung, HK- und deutsche Steuer-, Substanz- und Meldepflichten sind komplex und können sich ändern."
   },
@@ -283,16 +283,16 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Dieser Guide dient der Orientierung und ersetzt keine Steuerberatung, buchhalterische und gesetzliche Anforderungen können sich ändern und hängen von deinem Einzelfall ab."
   },
   "wegzugsbesteuerung": {
-    "seoTitle": "Wegzugsbesteuerung §6 AStG vermeiden, Strategien",
-    "seoDescription": "Wegzugsteuer bei GmbH-Anteilen vermeiden: Stundung, Holding-Restrukturierung & Substanz im Zielland. 12-24 Monate Vorlauf richtig planen.",
-    "lead": "Dieser Guide erklärt die Strategien rund um §6 AStG bei einem Wegzug aus Deutschland, für GmbH-Gesellschafter und Unternehmer, die einen Umzug ins Ausland planen.",
-    "urgency": "Bei einem Wegzug mit GmbH-Anteilen gelten diese steuerlich als verkauft, du zahlst Steuer auf einen Gewinn, den du gar nicht realisiert hast. Ohne Vorbereitung kann das sechsstellige Beträge kosten. Stundung, Holding-Strukturen und Substanz-Aufbau brauchen 12-24 Monate Vorlauf und lassen sich kurz vor dem Umzug nicht mehr sauber aufsetzen. Plan deinen Wegzug rechtzeitig Schritt für Schritt mit GründerX.",
+    "seoTitle": "Wegzugsbesteuerung § 6 AStG: Wegzug mit GmbH-Anteilen",
+    "seoDescription": "Wegzugsteuer bei GmbH-Anteilen ab 1 %: wer betroffen ist, wie die Steuer berechnet wird, sieben zinslose Jahresraten, Rückkehrregel und typische Fehler. Gesetzesstand 12/2026.",
+    "lead": "Dieser Guide erklärt § 6 AStG für Gesellschafter, die aus Deutschland wegziehen wollen: wer betroffen ist, wie die Steuer berechnet wird, wie die Ratenzahlung funktioniert und welche Gestaltungen Berater prüfen.",
+    "urgency": "Wer mit GmbH-Anteilen ab 1 % auswandert, wird so besteuert, als hätte er die Anteile verkauft. Bei einer wertvollen Firma sind das schnell sechsstellige Beträge ohne einen Euro Verkaufserlös. Die Steuer lässt sich auf sieben zinslose Jahresraten verteilen, meist nur gegen Sicherheit. Gestaltungen brauchen Vorlauf und einen Berater, der UmwStG und AStG zusammen kennt.",
     "outcomes": [
-      "Klarheit, ob und in welcher Höhe §6 AStG dich betrifft",
-      "Ein vorbereiteter Stundungs-Antrag für deinen Fall",
-      "Eine geprüfte Holding- oder Restrukturierungs-Option",
-      "Ein realistischer Plan für Substanz-Aufbau im Zielland",
-      "Eine minimierte oder vermiedene Wegzugsteuer-Belastung"
+      "Klarheit, ob § 6 AStG dich betrifft",
+      "Eine nachvollziehbare Berechnung der Steuer für deinen Fall",
+      "Ein vorbereiteter Antrag auf sieben Jahresraten mit Plan für die Sicherheit",
+      "Ein sauberer Wohnsitzwechsel, der die unbeschränkte Steuerpflicht wirklich beendet",
+      "Eine Liste der Gestaltungsfragen für deinen Steuerberater"
     ],
     "disclaimer": "Dieser Guide bietet ausschließlich Orientierung und ersetzt keine individuelle Steuer- oder Rechtsberatung, internationale Steuerregeln sind komplex und können sich ändern."
   },
@@ -468,7 +468,7 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
     "seoTitle": "M&A Sell-Side: Exit vorbereiten & Firma verkaufen",
     "seoDescription": "Unternehmen verkaufen: Sell-Side-Prozess von Vendor-DD über Information Memorandum bis SPA-Signing. Strukturierter Exit in 6-18 Monaten.",
     "lead": "Dieser Guide führt dich durch den Sell-Side-Prozess: Exit-Readiness-Audit, Käufer-Liste, Vendor-DD-Paket, Information Memorandum, Term-Sheet und SPA-Verhandlung bis zum Closing. Für Founder, die ihren Exit professionell vorbereiten.",
-    "urgency": "Ein Firmenverkauf zieht sich 6-18 Monate - und schlecht vorbereitete Zahlen, Verträge oder Cap-Table drücken den Kaufpreis oder kippen den Deal in der Due Diligence. Wer ohne Vendor-DD und Information Memorandum in Gespräche geht, verhandelt aus der Schwäche. Bereite den Exit jetzt sauber vor. Mit GründerX gehst du den Prozess Schritt für Schritt durch.",
+    "urgency": "Ein Firmenverkauf zieht sich oft über viele Monate. Schlecht vorbereitete Zahlen, Verträge oder Cap Table drücken den Preis oder kippen den Deal in der Due Diligence. Und wer erst kurz vor dem Verkauf an eine Holding denkt, ist zu spät dran. Der Guide geht den Prozess mit dir Schritt für Schritt durch.",
     "outcomes": [
       "Exit-Readiness-Audit, das Deal-Breaker früh aufdeckt und behebt",
       "Strukturierte Käufer-Liste und gezielte Ansprache statt Zufallstreffer",
@@ -634,9 +634,9 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "immobilien-gmbh": {
     "seoTitle": "Immobilien-GmbH gründen: erweiterte Kürzung nutzen",
-    "seoDescription": "Vermögensverwaltende Immobilien-GmbH gründen: erweiterte Kürzung § 9 GewStG = nur 15,825 % Steuer auf Mieten. Setup in 6-10 Wochen.",
+    "seoDescription": "Vermögensverwaltende Immobilien-GmbH gründen: erweiterte Kürzung nach § 9 Nr. 1 GewStG, 15,825 % Steuer auf Mietgewinne, schädliche Tätigkeiten, 20-%-Grenze für PV-Strom, AfA.",
     "lead": "Dieser Guide zeigt dir, wie du eine vermögensverwaltende Immobilien-GmbH mit erweiterter gewerbesteuerlicher Kürzung aufsetzt, sodass auf reine Mieterträge nur die Körperschaftsteuer anfällt. Für Vermieter und Investoren, die Mieteinnahmen steueroptimiert bündeln wollen.",
-    "urgency": "Die erweiterte Kürzung nach § 9 GewStG bringt enorme Vorteile, aber schon eine einzige schädliche Tätigkeit oder ein Formfehler im Satzungszweck kippt sie für das ganze Jahr. Wer das ohne Plan startet, verschenkt genau den Steuervorteil, für den die GmbH gedacht war. Sauber aufgesetzt sicherst du dir die 15,825-%-Belastung dauerhaft. GründerX führt dich Schritt für Schritt durch Gründung, Satzung und StB-Setup.",
+    "urgency": "Die erweiterte Kürzung spart die Gewerbesteuer auf Mietgewinne, aber nur, wenn die GmbH im ganzen Jahr ausschließlich eigenen Grundbesitz verwaltet. Vermietung an die eigene Firma, zu viele Nebenleistungen oder Objekthandel kosten sie für das ganze Jahr. Der Guide zeigt dir, was erlaubt ist, wo die Grenzen liegen und wie du die Kürzung jedes Jahr sicher beantragst.",
     "outcomes": [
       "Vermögensverwaltende GmbH mit kürzungssicherem Satzungszweck gegründet",
       "Erweiterte Kürzung nach § 9 GewStG korrekt beantragt",
@@ -676,7 +676,7 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "unternehmenskauf": {
     "seoTitle": "Unternehmen kaufen: Asset vs. Share Deal & DD",
-    "seoDescription": "Unternehmen kaufen Schritt für Schritt: Asset Deal vs. Share Deal, Due Diligence, Finanzierung & Übergabe. Mit 100-Tage-Plan, in 4-9 Monaten.",
+    "seoDescription": "Unternehmen kaufen Schritt für Schritt: Suche über nexxt-change und Kammern, Due Diligence, Asset Deal vs. Share Deal, KfW-Finanzierung bis 500.000 € und Übergabe mit 100-Tage-Plan.",
     "lead": "Dieser Guide führt dich durch den Kauf eines bestehenden Unternehmens, von Asset- vs. Share-Deal über Due Diligence und Finanzierung bis zur Übergabe und dem 100-Tage-Plan. Für Nachfolger und Käufer, die statt bei null lieber etabliert starten.",
     "urgency": "Beim Unternehmenskauf übernimmst du im Share Deal auch verborgene Schulden, Altlasten und Risiken, eine schlampige Due Diligence kann dich teurer kommen als der Kaufpreis selbst. Diesen Punkt unterschätzen viele Käufer im Verhandlungseifer. Wer Struktur und Prüfung von Anfang an ernst nimmt, kauft sicher und finanzierbar. GründerX führt dich Schritt für Schritt durch Deal-Struktur, Prüfung, Finanzierung und Übernahme.",
     "outcomes": [
@@ -1111,16 +1111,16 @@ export const GUIDE_COPY: Record<string, LandingCopy> = {
   },
   "amex-us-beantragen": {
     "seoTitle": "Amex US aus Deutschland beantragen: Global Transfer",
-    "seoDescription": "US-Amex aus Deutschland: Global Transfer, Cloud Residence, Utility-Bill, Tello eSIM und US-Bankkonto (Wise-Risiko vs. Chase/Bank of America). Stand 11/2026.",
-    "lead": "Wir zeigen dir Schritt für Schritt, was du für eine private US-Amex per Global Transfer und für den Weg zur US-Business-Amex wirklich brauchst: echte US-Adresse, Utility-Rechnung, Tello eSIM für den Amex-Anruf und ein passendes US-Bankkonto.",
+    "seoDescription": "US-Amex aus Deutschland über Global Card Relationship: Voraussetzungen laut Amex, US-Adresse und Adressnachweis, US-eSIM, US-Bankkonto (Wise vs. Filialbank) und US Amex Gold. Stand 12/2026.",
+    "lead": "Wir zeigen dir Schritt für Schritt, was du für eine private US-Amex über Global Card Relationship und später für eine US-Business-Amex brauchst: US-Adresse mit Nachweis, US-Telefonnummer, ein passendes US-Bankkonto und was Amex selbst über den Weg sagt.",
     "urgency": "Bei US-Karten scheitern die meisten an der Reihenfolge oder an falschen Abkürzungen: Briefkasten-Adresse statt echter Wohnadresse, VoIP statt echter eSIM oder ein Fintech-Konto, das bei einer Bankprüfung abgelehnt wird. Hier siehst du vor dem Antrag, welcher Weg sicher steht und wo echte Risiken liegen.",
     "outcomes": [
-      "Klare Reihenfolge für US-Adresse (z. B. Cloud Residence), Utility-Bill und Tello eSIM",
-      "Ehrliche Einschätzung zum US-Bankkonto: Wise-Risiko vs. Chase oder Bank of America mit Filialbesuch und Reisepass",
-      "Vorbereitung auf den Global-Transfer-Antrag und den Verifizierungsanruf von Amex",
-      "Nutzung in Deutschland (4x Restaurants) und DE-zu-US-Punktetransfer (2x im Jahr) sauber verstanden",
-      "Klare Abgrenzung zur US-Business-Amex und zu EIN-only-Alternativen"
+      "Klare Reihenfolge für US-Adresse, Adressnachweis und US-eSIM",
+      "Ehrliche Einschätzung zum US-Bankkonto: Wise-Risiko vs. Filialbank mit Besuch vor Ort",
+      "Vorbereitung auf den Antrag über Global Card Relationship und den Verifizierungsanruf",
+      "Gold-Card-Konditionen laut Amex und offene Punkte-Fragen sauber getrennt",
+      "Klare Abgrenzung zur US-Business-Amex und zu Firmenkarten ohne ITIN"
     ],
-    "disclaimer": "Stand November 2026. GründerX ist Software und keine Rechts-, Finanz- oder Steuerberatung. Vergabekriterien, Gebühren und Transferkurse von American Express und US-Banken können sich jederzeit ändern."
+    "disclaimer": "Stand Dezember 2026. GründerX ist Software und keine Rechts-, Finanz- oder Steuerberatung. Vergabekriterien, Gebühren und Punkteregeln von American Express und US-Banken können sich jederzeit ändern."
   }
 };
