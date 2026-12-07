@@ -1028,7 +1028,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "On-Page-SEO (Inhalte, die ranken)",
       "Google Search Console & Sitemap",
       "Indexierung prüfen & überwachen",
-      "Local, Analytics & Tool-Stack"
+      "Local, Analytics & Tool-Stack",
+      "Pflichtseiten: Impressum, Datenschutz, Cookie-Banner, Barrierefreiheit"
     ]
   },
   "eigene-app-launchen": {
