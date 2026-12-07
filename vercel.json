@@ -10,6 +10,7 @@
     { "source": "/anbieter/fulfillment-box", "destination": "/anbieter/warehousing1", "statusCode": 301 },
     { "source": "/anbieter/alaiko", "destination": "/anbieter/zenfulfillment", "statusCode": 301 },
     { "source": "/anbieter/logward", "destination": "/anbieter", "statusCode": 301 },
+    { "source": "/anbieter/trademarkvault", "destination": "/anbieter", "statusCode": 301 },
     {
       "source": "/pricing",
       "destination": "/preise",

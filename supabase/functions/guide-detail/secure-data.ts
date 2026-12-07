@@ -1359,10 +1359,6 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
           "url": "https://www.tmdn.org/tmview/"
         },
         {
-          "label": "TrademarkVault (Anbieterprofil, Markenüberwachung)",
-          "url": "/anbieter/trademarkvault"
-        },
-        {
           "label": "Markify (Markenüberwachung)",
           "url": "https://markify.com"
         }
@@ -8810,7 +8806,7 @@ export const GUIDE_SECURE: Record<string, Record<string, Record<string, unknown>
         }
       ],
       "extendedNotes": [
-        "Anbieter in DACH (Stand 12/2026, laut Anbieterverzeichnis): byrd mit Lagern in AT, DE, FR, UK und PL, Zielgruppe laut Website ab ca. 500 Sendungen im Monat, Preise auf Anfrage; Hive ab ca. 300 Bestellungen im Monat; everstox als Software über mehrere Lagerpartner inkl. B2B und FBA-Nachschub; Monta, Fulfillment Box, warehousing1 und alaiko mit individuellen Preisen; Zenfulfillment mit Preisliste (Pick ab 0,10 €, Standort Stettin). Profile: /anbieter/byrd, /anbieter/hive-fulfillment, /anbieter/everstox, /anbieter/monta-fulfillment, /anbieter/fulfillment-box, /anbieter/warehousing1, /anbieter/alaiko, /anbieter/zenfulfillment.",
+        "Anbieter in DACH (Stand 12/2026, laut Anbieterverzeichnis): byrd mit Lagern in AT, DE, FR, UK und PL, Zielgruppe laut Website ab ca. 500 Sendungen im Monat, Preise auf Anfrage; Hive ab ca. 300 Bestellungen im Monat; everstox als Software über mehrere Lagerpartner inkl. B2B und FBA-Nachschub; Monta und warehousing1 mit individuellen Preisen; Zenfulfillment (früher alaiko) mit Preisliste (Pick ab 0,10 €, Standort Stettin). Profile: /anbieter/byrd, /anbieter/hive-fulfillment, /anbieter/everstox, /anbieter/monta-fulfillment, /anbieter/warehousing1, /anbieter/warehousing1, /anbieter/zenfulfillment, /anbieter/zenfulfillment.",
         "Amazon Multi-Channel-Fulfillment versendet Bestellungen aus deinem eigenen Shop aus dem FBA-Lager (Professionell-Tarif 39 € im Monat netto plus Gebühr je Sendung, /anbieter/amazon-mcf). Prüfe, ob neutrale Verpackung und Versanddienstleister zu deinem Shop passen.",
         "Woran du ein gutes Angebot erkennst: alle Gebührenpositionen auf einer Seite, Rechenbeispiel mit deinem Profil, Haftung über den gesetzlichen Mindestwert hinaus, Zugang zu Live-Beständen, klare Regelung für Inventurdifferenzen.",
         "Ab wann sich ein 3PL lohnt, hängt an deiner eigenen Zeit pro Bestellung, Lagerkosten und Wachstum. Rechne Kosten je Bestellung selbst gegen das 3PL-Angebot."

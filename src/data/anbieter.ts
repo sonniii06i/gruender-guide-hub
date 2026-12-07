@@ -4134,27 +4134,6 @@ export const PROVIDERS: Provider[] = [
     url: "https://www.brandshield.com",
   },
   {
-    slug: "trademarkvault",
-    name: "TrademarkVault",
-    category: "Brand-Protection",
-    region: "DE",
-    starting: "ab 39 €/Mon",
-    rating: 3.5,
-    tagline: "Markenüberwachung, Angebot bei der Prüfung nicht verifizierbar",
-    fullDescription: "TrademarkVault wird hier als Dienst zur Überwachung neuer Markenanmeldungen bei DPMA und EUIPO geführt. Die Website zeigte bei der Prüfung im Dezember 2026 nur eine Cloudflare-Sicherheitsabfrage, Leistungen und Preis ließen sich nicht bestätigen. Auch eine Websuche fand keine unabhängigen Belege für das Angebot. Wer eine Markenüberwachung sucht, sollte Anbieter und Preis direkt prüfen oder die Überwachung über einen Markenanwalt beauftragen.",
-    pros: [
-      "Markenüberwachung hilft, Widerspruchsfristen nicht zu verpassen",
-    ],
-    cons: [
-      "Angebot und Preis 12/2026 nicht prüfbar",
-      "Reines Monitoring ohne Takedowns",
-      "Widerspruch braucht ohnehin anwaltliche Begleitung",
-    ],
-    forumNotes: "Hinweis: Website 12/2026 hinter einer Sicherheitsabfrage, Angaben nicht geprüft. Gegen eine neue deutsche Marke kann innerhalb von drei Monaten nach Veröffentlichung der Eintragung Widerspruch eingelegt werden, deshalb ist eine Überwachung sinnvoll.",
-    signupTime: "Unklar",
-    url: "https://trademarkvault.com",
-  },
-  {
     slug: "tracer",
     name: "Tracer",
     category: "Brand-Protection",
