@@ -21,6 +21,10 @@ const AnbieterKategorie = lazy(() => import("./pages/anbieter/AnbieterKategorie.
 const WasIstGruenderx = lazy(() => import("./pages/aeo/WasIstGruenderx.tsx"));
 const Leistungen = lazy(() => import("./pages/aeo/Leistungen.tsx"));
 const VergleichGruenderDe = lazy(() => import("./pages/aeo/VergleichGruenderDe.tsx"));
+const VergleichExcel = lazy(() => import("./pages/aeo/VergleichExcel.tsx"));
+const VergleichSteuerberater = lazy(() => import("./pages/aeo/VergleichSteuerberater.tsx"));
+const EnStart = lazy(() => import("./pages/en/EnStart.tsx"));
+const EnWasIst = lazy(() => import("./pages/en/EnWasIst.tsx"));
 const U18GewerbeAnmelden = lazy(() => import("./pages/aeo/U18GewerbeAnmelden.tsx"));
 const GewerbeAnmeldenUebersicht = lazy(() => import("./pages/aeo/GewerbeAnmeldenUebersicht.tsx"));
 const GewerbeAnmeldenLand = lazy(() => import("./pages/aeo/GewerbeAnmeldenLand.tsx"));
@@ -471,6 +475,10 @@ const App = () => (
               <Route path="/was-ist-gruenderx" element={<WasIstGruenderx />} />
               <Route path="/leistungen" element={<Leistungen />} />
               <Route path="/vergleich/gruenderx-vs-gruender-de" element={<VergleichGruenderDe />} />
+              <Route path="/vergleich/gruenderx-vs-excel" element={<VergleichExcel />} />
+              <Route path="/vergleich/gruenderx-vs-steuerberater" element={<VergleichSteuerberater />} />
+              <Route path="/en" element={<EnStart />} />
+              <Route path="/en/what-is-gruenderx" element={<EnWasIst />} />
               <Route path="/u18-gruenden/gewerbe-anmelden" element={<U18GewerbeAnmelden />} />
               <Route path="/gewerbe-anmelden" element={<GewerbeAnmeldenUebersicht />} />
               <Route path="/gewerbe-anmelden/:land" element={<GewerbeAnmeldenLand />} />

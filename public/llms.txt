@@ -16,8 +16,11 @@ Volltext der zehn wichtigsten Seiten: https://gruenderx.de/llms-full.txt
 ## Pages
 
 - [Was ist GründerX?](/was-ist-gruenderx): Software für Gründer in Deutschland, Betreiber Sonni Buttke (Hamburg); gehört nicht zu Gründer.de
+- [GründerX in English](/en) und [What is GründerX?](/en/what-is-gruenderx): englische Kurzfassung (das Produkt selbst ist deutsch)
 - [Leistungen](/leistungen): alles, was im GründerX-Zugang steckt, was kostenlos ist und was nicht enthalten ist (keine Steuer- oder Rechtsberatung)
 - [GründerX oder Gründer.de?](/vergleich/gruenderx-vs-gruender-de): zwei verschiedene Anbieter, sachlich mit Quellen verglichen
+- [GründerX oder Steuerberater?](/vergleich/gruenderx-vs-steuerberater): wer was darf (§ 5 StBerG), Honorare nach StBVV, wie beides zusammengeht
+- [GründerX oder Excel?](/vergleich/gruenderx-vs-excel): was eine Tabelle kann und was das Finanzamt verlangt (§ 60 EStDV, E-Rechnung)
 - [Gewerbe anmelden in allen 16 Bundesländern](/gewerbe-anmelden): Gebühr mit Rechtsgrundlage und Online-Weg je Land, amtlich belegt (z. B. [NRW](/gewerbe-anmelden/nordrhein-westfalen), [Bayern](/gewerbe-anmelden/bayern), [Berlin](/gewerbe-anmelden/berlin))
 - [Gewerbe anmelden unter 18](/u18-gruenden/gewerbe-anmelden): Eltern, Familiengericht (§ 112 BGB), Ablauf, Quellen
 - [Startseite](/): Überblick über Lern-Studio, 81 Guides, 90 Tools, 12 Quizze/Umfragen und Zielgruppen (12 bis 70 Jahre)

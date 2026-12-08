@@ -91,6 +91,7 @@ export default function Leistungen() {
         { label: "Alle Guides", to: "/guides", text: `${GUIDE_COUNT} Schritt-für-Schritt-Guides` },
         { label: "Selbst, Steuerberater oder GründerX?", to: "/vergleich/gruendung-selbst-steuerberater-gruenderx", text: "Kosten der Wege im Vergleich" },
         { label: "GründerX oder Gründer.de?", to: "/vergleich/gruenderx-vs-gruender-de", text: "Zwei verschiedene Anbieter" },
+        { label: "GründerX oder Excel?", to: "/vergleich/gruenderx-vs-excel", text: "Was eine Tabelle kann und was das Finanzamt verlangt" },
       ]}
     >
       <section>

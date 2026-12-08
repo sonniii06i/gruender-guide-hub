@@ -309,6 +309,8 @@ const VergleichWege = () => (
           <li><Link to="/guides/elster-fse-fillout" className="font-medium text-foreground underline underline-offset-2">Fragebogen in ELSTER ausfüllen</Link>: die Ausfüllhilfe</li>
           <li><Link to="/tools/fse-wizard" className="font-medium text-foreground underline underline-offset-2">Fragebogen-Begleiter</Link> und <Link to="/tools/gewerbeanmeldung-wizard" className="font-medium text-foreground underline underline-offset-2">Gewerbeanmeldung-Wizard</Link></li>
           <li><Link to="/ratgeber/ug-oder-gmbh" className="font-medium text-foreground underline underline-offset-2">UG oder GmbH?</Link>, wenn es keine Einzelfirma bleiben soll</li>
+          <li><Link to="/vergleich/gruenderx-vs-steuerberater" className="font-medium text-foreground underline underline-offset-2">GründerX oder Steuerberater?</Link>: wer was darf und wie beides zusammengeht</li>
+          <li><Link to="/vergleich/gruenderx-vs-excel" className="font-medium text-foreground underline underline-offset-2">GründerX oder Excel?</Link>: was eine Tabelle kann und was das Finanzamt verlangt</li>
           <li><Link to="/preise" className="font-medium text-foreground underline underline-offset-2">Preise von GründerX</Link></li>
         </ul>
 

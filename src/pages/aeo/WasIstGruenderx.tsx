@@ -92,6 +92,7 @@ export default function WasIstGruenderx() {
         { label: "Leistungen im Überblick", to: "/leistungen", text: "Was im Abo steckt, was kostenlos ist" },
         { label: "Preise", to: "/preise", text: `${MONAT} im Monat, ${JAHR} im Jahr` },
         { label: "GründerX oder Gründer.de?", to: "/vergleich/gruenderx-vs-gruender-de", text: "Zwei verschiedene Anbieter" },
+        { label: "GründerX oder Excel?", to: "/vergleich/gruenderx-vs-excel", text: "Was eine Tabelle kann und was das Finanzamt verlangt" },
         { label: "Anbieter-Vergleich", to: "/anbieter", text: `${ANBIETER_ANZAHL} Anbieter in ${ANBIETER_KATEGORIEN} Kategorien` },
         { label: "Kostenlose Gründer-Tools", to: "/gratis-tools", text: "Ohne Konto, Ergebnis sofort" },
         { label: "Gewerbe anmelden nach Bundesland", to: "/gewerbe-anmelden", text: "Gebühr und Online-Weg je Land" },
