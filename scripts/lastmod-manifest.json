@@ -317,9 +317,9 @@
     "/umfrage/huerden-check": {"hash":"075dfe3ba9298985","lastmod":"2026-12-07"},
     "/us-setup": {"hash":"6b73ff1045e88c5b","lastmod":"2026-11-26"},
     "/ust-id-beantragen": {"hash":"4d820ff7930a84db","lastmod":"2026-12-03"},
-    "/vergleich/gruenderx-vs-excel": {"hash":"0b3f294747219361","lastmod":"2026-12-08"},
+    "/vergleich/gruenderx-vs-excel": {"hash":"efd89ca770630346","lastmod":"2026-12-08"},
     "/vergleich/gruenderx-vs-gruender-de": {"hash":"cdcb75477c7c263b","lastmod":"2026-12-08"},
-    "/vergleich/gruenderx-vs-steuerberater": {"hash":"b84b322c6c4b9662","lastmod":"2026-12-08"},
+    "/vergleich/gruenderx-vs-steuerberater": {"hash":"0a0ba9fcfdc1dae5","lastmod":"2026-12-08"},
     "/vergleich/gruendung-selbst-steuerberater-gruenderx": {"hash":"7cf470cb5086c2a5","lastmod":"2026-12-08"},
     "/vertrag-widerrufen": {"hash":"8603ccc660edeb5c","lastmod":"2026-10-27"},
     "/vorlagen": {"hash":"4c89cff19dc6131b","lastmod":"2026-11-27"},
@@ -434,7 +434,7 @@
     "/vorlagen/widerspruch-rechnung": {"hash":"13744870d28b4a1c","lastmod":"2026-10-24"},
     "/vorlagen/zahlungserinnerung": {"hash":"acb18f6f79ff8d8f","lastmod":"2026-11-23"},
     "/vorlagen/zielvereinbarung-bonus": {"hash":"7b843ad9725bf00b","lastmod":"2026-10-24"},
-    "/was-ist-gruenderx": {"hash":"7e119c37df3b319d","lastmod":"2026-12-08"},
+    "/was-ist-gruenderx": {"hash":"d7ddfa1bdc717f67","lastmod":"2026-12-08"},
     "/webseite-und-app": {"hash":"43b77edfbbb57c43","lastmod":"2026-11-26"},
     "/widerruf": {"hash":"ac762539340e0ecb","lastmod":"2026-11-21"}
   }

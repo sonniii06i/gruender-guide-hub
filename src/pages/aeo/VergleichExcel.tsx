@@ -53,7 +53,7 @@ export default function VergleichExcel() {
   return (
     <KonzeptSeite
       pfad="/vergleich/gruenderx-vs-excel"
-      seoTitel="GründerX oder Excel für die Gründung? Vergleich 2026 | GründerX"
+      seoTitel="GründerX oder Excel? Vergleich für Gründer 2026"
       beschreibung="Excel oder GründerX für Gründung, Rechnungen und EÜR: was eine Tabelle kann, was das Finanzamt verlangt (§ 60 EStDV, E-Rechnung) und für wen was passt. Stand 8.12.2026, mit Quellen."
       h1="GründerX oder Excel: was du für die Gründung wirklich brauchst"
       antwort={

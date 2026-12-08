@@ -57,7 +57,7 @@ export default function VergleichSteuerberater() {
   return (
     <KonzeptSeite
       pfad="/vergleich/gruenderx-vs-steuerberater"
-      seoTitel="GründerX oder Steuerberater? Wer was darf und was es kostet | GründerX"
+      seoTitel="GründerX oder Steuerberater? Wer was darf, was es kostet"
       beschreibung="GründerX oder Steuerberater bei der Gründung: was nur Befugte dürfen (§ 5 StBerG), was GründerX übernimmt, Honorare nach StBVV und wie beides zusammengeht. Stand 8.12.2026, mit Quellen."
       h1="GründerX oder Steuerberater: wer was übernimmt"
       antwort={

@@ -96,6 +96,7 @@ export default function WasIstGruenderx() {
         { label: "Anbieter-Vergleich", to: "/anbieter", text: `${ANBIETER_ANZAHL} Anbieter in ${ANBIETER_KATEGORIEN} Kategorien` },
         { label: "Kostenlose Gründer-Tools", to: "/gratis-tools", text: "Ohne Konto, Ergebnis sofort" },
         { label: "Gewerbe anmelden nach Bundesland", to: "/gewerbe-anmelden", text: "Gebühr und Online-Weg je Land" },
+        { label: "What is GründerX? (English)", to: "/en/what-is-gruenderx", text: "Diese Seite auf Englisch" },
       ]}
     >
       <section>

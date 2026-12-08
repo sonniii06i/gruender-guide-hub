@@ -124,7 +124,12 @@ export const Footer = () => (
 
       <div className="mt-10 flex flex-col justify-between gap-2 border-t border-border pt-6 text-xs text-muted-foreground md:flex-row">
         <span>© {new Date().getFullYear()} GründerX. Alle Rechte vorbehalten.</span>
-        <span>Gebaut in Deutschland · Software, keine Steuer- oder Rechtsberatung</span>
+        <span>
+          Gebaut in Deutschland · Software, keine Steuer- oder Rechtsberatung ·{" "}
+          <Link to="/en" hrefLang="en" lang="en" className="underline hover:text-primary">
+            English
+          </Link>
+        </span>
       </div>
       <p className="mt-3 max-w-4xl text-[11px] leading-relaxed text-muted-foreground">
         <strong className="font-semibold text-foreground">*Affiliate-Hinweis:</strong> Manche Links auf dieser Seite sind Partner-Links. Bei einem
