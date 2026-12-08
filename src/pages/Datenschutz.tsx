@@ -33,7 +33,7 @@ const Datenschutz = () => (
           </span>
         }
         title="Datenschutzerklärung"
-        lead={<p className="text-base tabular">Stand: November 2026 · Version 2.2 (GründerX-spezifisch)</p>}
+        lead={<p className="text-base tabular">Stand: Dezember 2026 · Version 2.3 (GründerX-spezifisch)</p>}
       />
       <div className="container max-w-3xl px-4 py-10 md:py-14">
       <div className="prose prose-slate max-w-none rounded-2xl border border-border bg-card p-5 shadow-card prose-headings:scroll-mt-24 prose-headings:tracking-tight prose-a:text-accent-blue sm:p-8 md:p-10">
@@ -271,7 +271,7 @@ const Datenschutz = () => (
       <h3 id="bestandskunden" className="font-semibold mt-6">3.9e Infos an Kunden zu ähnlichen Produkten (§ 7 Abs. 3 UWG)</h3>
       <p>
         Wenn du bei uns etwas kaufst (Abo oder Gründungspaket), nutzen wir die E-Mail-Adresse, die du im Checkout angibst, auch
-        für Infos zu ähnlichen Produkten von GründerX – etwa Aktionen, neue Funktionen oder wichtige Änderungen, höchstens zwei
+        für Infos zu ähnlichen Produkten von GründerX – etwa Aktionen, neue Funktionen oder wichtige Änderungen sowie einmalig nach einer abgeschlossenen Gründung die Bitte, GründerX auf einem Bewertungsportal zu bewerten, höchstens zwei
         Mails pro Woche. Darauf weisen wir dich im Checkout und in der Kaufbestätigung hin; Kunden, die vor dem 27.10.2026 gekauft
         haben, bekommen den Hinweis einmal per Mail, bevor wir ihnen solche Infos schicken. Du kannst dem jederzeit widersprechen –
         über den Abmeldelink in jeder Mail oder per Nachricht an uns –, ohne dass andere als die Übermittlungskosten nach den
@@ -573,7 +573,7 @@ const Datenschutz = () => (
         wir dich zusätzlich per E-Mail.
       </p>
 
-      <p className="mt-8 text-sm text-muted-foreground">Stand: November 2026 · Version 2.2</p>
+      <p className="mt-8 text-sm text-muted-foreground">Stand: Dezember 2026 · Version 2.3</p>
       </div>
       </div>
     </main>
