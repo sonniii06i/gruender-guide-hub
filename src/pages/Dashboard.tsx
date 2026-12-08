@@ -34,37 +34,39 @@ import { ALL_BADGES, GAMIFICATION_EVENT, getLevelInfo, readGamification } from "
 import {
   ArrowRight,
   ArrowUpRight,
-  Award,
-  Building2,
-  Calculator,
-  CalendarDays,
-  CheckCircle2,
-  FileText,
   Flame,
-  GraduationCap,
-  Landmark,
   Lock,
-  MessageSquare,
-  Route,
-  Scale,
   Search,
   Settings2,
-  Sparkles,
-  Store,
-  Trophy,
-  Zap,
 } from "lucide-react";
+import {
+  Bank,
+  Buildings,
+  Calculator as PhCalculator,
+  CalendarDots,
+  ChatCircleDots,
+  CheckCircle,
+  Coins,
+  GraduationCap as PhGraduationCap,
+  Lightning,
+  Medal,
+  Path,
+  Receipt,
+  Scales,
+  Storefront,
+  Trophy as PhTrophy,
+} from "@/components/icons/phosphor";
 import { hapticSelection } from "@/lib/haptics";
 import { ANBIETER_ANZAHL, ANBIETER_KATEGORIEN } from "@/data/kennzahlen";
 import { cn } from "@/lib/utils";
 
 const MOBILE_QUICK_ACTIONS = [
-  { to: "/cockpit/steuer", label: "Steuern", icon: Calculator, bg: "bg-[#EDF4FF]", fg: "text-[#1E40AF]" },
-  { to: "/cockpit/anbieter", label: "Anbieter", icon: Building2, bg: "bg-[#ECF8F3]", fg: "text-brand-green" },
-  { to: "/cockpit/chancen-radar", label: "Förderung", icon: Sparkles, bg: "bg-[#FDF6E7]", fg: "text-[#B45309]" },
-  { to: "/quiz", label: "Quizze", icon: Trophy, bg: "bg-[#F3EEFF]", fg: "text-[#6D28D9]" },
-  { to: "/gruender-events", label: "Events", icon: CalendarDays, bg: "bg-[#FFF1F2]", fg: "text-[#BE123C]" },
-  { to: "/cockpit/rechnungs-generator", label: "Rechnung", icon: FileText, bg: "bg-[#ECFDF5]", fg: "text-[#047857]" },
+  { to: "/cockpit/steuer", label: "Steuern", icon: PhCalculator },
+  { to: "/cockpit/anbieter", label: "Anbieter", icon: Buildings },
+  { to: "/cockpit/chancen-radar", label: "Förderung", icon: Coins },
+  { to: "/quiz", label: "Quizze", icon: PhTrophy },
+  { to: "/gruender-events", label: "Events", icon: CalendarDots },
+  { to: "/cockpit/rechnungs-generator", label: "Rechnung", icon: Receipt },
 ] as const;
 
 const TOP_QUICK_TOOLS = [
@@ -72,49 +74,37 @@ const TOP_QUICK_TOOLS = [
     to: "/cockpit/gewerbe-check",
     title: "Gewerbe-Check",
     sub: "Freiberuf oder Gewerbe klären",
-    icon: CheckCircle2,
-    bg: "bg-[#EDF4FF]",
-    fg: "text-[#1E40AF]",
+    icon: CheckCircle,
   },
   {
     to: "/wizard/rechtsform",
     title: "Rechtsform-Finder",
     sub: "Einzelunternehmen, UG oder GmbH",
-    icon: Scale,
-    bg: "bg-[#ECF8F3]",
-    fg: "text-brand-green",
+    icon: Scales,
   },
   {
     to: "/cockpit/steuer",
     title: "Steuer-Dashboard",
     sub: "Rücklage, USt und Fristen",
-    icon: Calculator,
-    bg: "bg-[#FDF6E7]",
-    fg: "text-[#B45309]",
+    icon: PhCalculator,
   },
   {
     to: "/cockpit/brutto-netto-solo",
     title: "Brutto-Netto Solo",
     sub: "Was am Monatsende bleibt",
-    icon: Landmark,
-    bg: "bg-[#F3EEFF]",
-    fg: "text-[#6D28D9]",
+    icon: Bank,
   },
   {
     to: "/cockpit/shop-profit-rechner",
     title: "Shop-Profit",
     sub: "Marge und RoAS kalkulieren",
-    icon: Store,
-    bg: "bg-[#FFF1F2]",
-    fg: "text-[#BE123C]",
+    icon: Storefront,
   },
   {
     to: "/cockpit/anbieter",
     title: "Anbieter-Vergleich",
     sub: `${ANBIETER_ANZAHL} Anbieter in ${ANBIETER_KATEGORIEN} Kategorien`,
-    icon: Building2,
-    bg: "bg-[#ECFDF5]",
-    fg: "text-[#047857]",
+    icon: Buildings,
   },
 ] as const;
 
@@ -253,7 +243,7 @@ const Dashboard = () => {
   }, []);
 
   return (
-    <div className="container max-w-6xl px-4 pb-24 pt-5 md:px-6 md:pb-16 md:pt-7">
+    <div className="container max-w-6xl px-4 pb-28 pt-5 md:px-6 md:pb-16 md:pt-7">
       {params.get("checkout") === "success" && <AffiliateSuccessBanner />}
 
       {/* Ruhiger Revolut × Lexoffice Begrüßungskopf direkt auf der hellen Fläche */}
@@ -292,29 +282,29 @@ const Dashboard = () => {
                 to="/playbooks"
                 className="press inline-flex h-10 items-center gap-1.5 rounded-[10px] bg-primary px-4 text-xs font-semibold text-white hover:bg-primary/90"
               >
-                <GraduationCap className="h-4 w-4" aria-hidden="true" />
+                <PhGraduationCap size={16} weight="duotone" aria-hidden="true" />
                 Alle {PLAYBOOKS.length} Kurse
               </Link>
               <Link
                 to="/felix"
                 className="press inline-flex h-10 items-center gap-1.5 rounded-[10px] border border-border bg-white px-3.5 text-xs font-semibold text-foreground hover:border-primary/40 hover:text-primary"
               >
-                <MessageSquare className="h-3.5 w-3.5 text-brand-green" aria-hidden="true" />
+                <ChatCircleDots size={16} weight="duotone" className="text-primary" aria-hidden="true" />
                 Felix fragen
               </Link>
             </div>
           </header>
 
-          {/* 4 kompakte Revolut Status-Kacheln: in 2 Sekunden Orientierung */}
+          {/* 4 kompakte Status-Kacheln — monochrome Phosphor-Icons ohne bunte KI-Pastellboxen */}
           <section aria-label="Dein aktueller Stand" className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
             <Link
               to={nextStepTarget}
-              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-md"
+              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/35 hover:shadow-md"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-semibold text-muted-foreground">Fahrplan</span>
-                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#EDF4FF] text-[#1E40AF]">
-                  <Route className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                  <Path size={15} weight="duotone" aria-hidden="true" />
                 </span>
               </div>
               <p className="mt-2 text-lg font-bold tracking-tight text-primary tabular">
@@ -327,12 +317,12 @@ const Dashboard = () => {
 
             <Link
               to="/playbooks"
-              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-md"
+              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/35 hover:shadow-md"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-semibold text-muted-foreground">Kurse</span>
-                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#ECF8F3] text-brand-green">
-                  <GraduationCap className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                  <PhGraduationCap size={15} weight="duotone" aria-hidden="true" />
                 </span>
               </div>
               <p className="mt-2 text-lg font-bold tracking-tight text-primary tabular">
@@ -347,12 +337,12 @@ const Dashboard = () => {
 
             <Link
               to="/quiz"
-              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-md"
+              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/35 hover:shadow-md"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-semibold text-muted-foreground">Level {lvl.level}</span>
-                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-brand-green-soft text-brand-green">
-                  <Zap className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-brand-green-soft text-brand-green ring-1 ring-brand-green/15">
+                  <Lightning size={15} weight="duotone" aria-hidden="true" />
                 </span>
               </div>
               <p className="mt-2 text-lg font-bold tracking-tight text-primary tabular">{gam.xp} XP</p>
@@ -374,12 +364,12 @@ const Dashboard = () => {
 
             <Link
               to="/quiz"
-              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-md"
+              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/35 hover:shadow-md"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-semibold text-muted-foreground">Abzeichen</span>
-                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#FDF6E7] text-[#B45309]">
-                  <Award className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                  <Medal size={15} weight="duotone" aria-hidden="true" />
                 </span>
               </div>
               <p className="mt-2 text-lg font-bold tracking-tight text-primary tabular">
@@ -391,7 +381,7 @@ const Dashboard = () => {
             </Link>
           </section>
 
-          {/* Revolut Mobile Quick-Action Rail: direkter 1-Tap-Zugang zu den wichtigsten Bereichen */}
+          {/* Ruhige Mobile Quick-Action Rail: Phosphor Duotone Icons in einheitlichem Tinte-auf-Kiesel-Stil */}
           <section aria-label="Schnellzugriff" className="mb-5 grid grid-cols-3 gap-2 sm:grid-cols-6 md:hidden">
             {MOBILE_QUICK_ACTIONS.map((item) => {
               const Icon = item.icon;
@@ -402,8 +392,8 @@ const Dashboard = () => {
                   onClick={() => hapticSelection()}
                   className="press flex min-h-[72px] flex-col items-center justify-center gap-1.5 rounded-2xl border border-border bg-white px-2 py-2.5 shadow-card"
                 >
-                  <span className={cn("flex h-9 w-9 items-center justify-center rounded-xl", item.bg, item.fg)}>
-                    <Icon className="h-4 w-4" aria-hidden="true" />
+                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                    <Icon size={19} weight="duotone" aria-hidden="true" />
                   </span>
                   <span className="truncate text-[11px] font-semibold text-foreground">{item.label}</span>
                 </Link>
@@ -528,7 +518,7 @@ const Dashboard = () => {
                       <div className="mb-2 flex items-center justify-between gap-2 text-[11px] font-bold">
                         <span className="rounded-[6px] bg-secondary px-2 py-0.5 text-primary">{qz.kategorie}</span>
                         <span className="inline-flex items-center gap-0.5 text-brand-green tabular">
-                          <Trophy className="h-3 w-3" aria-hidden="true" /> +{qz.xp} XP
+                          <PhTrophy size={13} weight="duotone" aria-hidden="true" /> +{qz.xp} XP
                         </span>
                       </div>
                       <p className="text-sm font-bold leading-snug text-foreground group-hover:text-primary">{qz.titel}</p>
@@ -639,8 +629,8 @@ const Dashboard = () => {
                       onClick={() => hapticSelection()}
                       className="press group flex flex-col gap-2.5 rounded-2xl border border-border bg-white p-3.5 shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-md sm:flex-row sm:items-start sm:gap-3 sm:p-4"
                     >
-                      <span className={cn("flex h-9 w-9 shrink-0 items-center justify-center rounded-xl sm:h-10 sm:w-10", tool.bg, tool.fg)}>
-                        <Icon className="h-[18px] w-[18px] sm:h-5 sm:w-5" aria-hidden="true" />
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06] sm:h-10 sm:w-10">
+                        <Icon size={20} weight="duotone" aria-hidden="true" />
                       </span>
                       <div className="min-w-0 flex-1">
                         <p className="text-[13px] font-bold leading-snug text-primary group-hover:text-accent-blue sm:text-sm">

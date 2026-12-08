@@ -34,7 +34,7 @@ const CockpitShell = ({ eyebrow, title, subtitle, children, showRelated = true, 
   const zusatz = rest.join(" · ");
 
   return (
-    <div className="container max-w-6xl overflow-x-clip px-4 pb-24 pt-5 md:px-6 md:pb-16 md:pt-7">
+    <div className="container max-w-6xl overflow-x-clip px-4 pb-28 pt-5 md:px-6 md:pb-16 md:pt-7">
       <header className="mb-6 rounded-2xl border border-border bg-white p-5 shadow-card md:mb-7 md:p-6">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div className="min-w-0 max-w-3xl">

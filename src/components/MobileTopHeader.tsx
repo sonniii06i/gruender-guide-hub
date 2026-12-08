@@ -63,11 +63,11 @@ function resolveMobileHeader(pathname: string, search: string): MobileHeaderMeta
   if (pathname.startsWith("/cockpit/") || pathname.startsWith("/wizard/")) {
     return { title: "Tool", backTo: "/dashboard?view=tools" };
   }
-  if (pathname.startsWith("/profile")) return { title: "Mein Profil", backTo: "/dashboard" };
-  if (pathname.startsWith("/support")) return { title: "Support", backTo: "/dashboard" };
-  if (pathname.startsWith("/faq")) return { title: "FAQ", backTo: "/dashboard" };
-  if (pathname.startsWith("/kuendigen")) return { title: "Kündigen", backTo: "/dashboard" };
-  if (pathname.startsWith("/admin")) return { title: "Admin", backTo: "/dashboard" };
+  if (pathname.startsWith("/profile")) return { title: "Konto" };
+  if (pathname.startsWith("/support")) return { title: "Support", backTo: "/profile" };
+  if (pathname.startsWith("/faq")) return { title: "FAQ", backTo: "/profile" };
+  if (pathname.startsWith("/kuendigen")) return { title: "Kündigen", backTo: "/profile" };
+  if (pathname.startsWith("/admin")) return { title: "Admin", backTo: "/profile" };
   return { title: "GründerX", backTo: "/dashboard" };
 }
 

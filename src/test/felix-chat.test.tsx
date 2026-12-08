@@ -48,13 +48,12 @@ describe("FelixChat — Empty-State", () => {
       JSON.stringify({ first_name: "Sonni", onboarding_completed: true }),
     );
     renderChat();
-    expect(screen.getByText("Willkommen zurück, Sonni")).toBeTruthy();
-    expect(screen.getByText(/Wobei kann ich dir heute helfen/)).toBeTruthy();
+    expect(screen.getByText("Woran arbeitest du heute, Sonni?")).toBeTruthy();
   });
 
   it("fällt ohne Namen auf neutrale Begrüßung zurück", () => {
     renderChat();
-    expect(screen.getByText("Willkommen zurück")).toBeTruthy();
+    expect(screen.getByText("Woran arbeitest du heute?")).toBeTruthy();
   });
 
   it("zeigt den Disclaimer genau einmal (im Footer) mit StB-Finder-Link", () => {

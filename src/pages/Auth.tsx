@@ -12,22 +12,30 @@ import { toast } from "sonner";
 import {
   ArrowLeft,
   ArrowRight,
-  Briefcase,
-  Building2,
   Check,
   CreditCard,
   Eye,
   EyeOff,
-  Globe2,
   Loader2,
   Lock,
   Mail,
   ShieldCheck,
-  ShoppingBag,
-  Sparkles,
-  Store,
 } from "lucide-react";
+import {
+  Briefcase,
+  Buildings,
+  ChatCircleDots,
+  Compass,
+  EnvelopeSimple,
+  GlobeHemisphereWest,
+  GraduationCap,
+  ShoppingBag,
+  SquaresFour,
+  Storefront,
+  type Icon as PhosphorIcon,
+} from "@/components/icons/phosphor";
 import Logo from "@/components/Logo";
+import { Mascot } from "@/components/landing/Mascot";
 import { KontoRahmen, FormFehler, kontoCta, SUPPORT_MAIL } from "@/components/KontoRahmen";
 import { PLANS, formatEurCents, netCentsOf } from "@/config/pricing";
 import { TOOL_COUNT, GUIDE_COUNT, ANBIETER_ANZAHL } from "@/data/kennzahlen";
@@ -35,6 +43,12 @@ import { WERBE_HINWEIS } from "@/lib/werbeHinweis";
 import { trackAdConversion } from "@/utils/adConversions";
 import { StartAngebotButton } from "@/components/StartAngebotButton";
 import { isGruenderXIosApp } from "@/lib/iosApp";
+import {
+  getCapturedIosOAuthReturn,
+  openExternalInIosApp,
+  signInWithAppleNative,
+} from "@/lib/iosBridge";
+import { hapticSelection, hapticSuccess } from "@/lib/haptics";
 import { cn } from "@/lib/utils";
 
 type GoalKey = "gewerbe" | "ecom" | "gmbh" | "us" | "app";
@@ -42,7 +56,7 @@ type GoalKey = "gewerbe" | "ecom" | "gmbh" | "us" | "app";
 const SIGNUP_GOALS: {
   id: GoalKey;
   label: string;
-  icon: typeof Briefcase;
+  icon: PhosphorIcon;
   headline: string;
   items: string[];
 }[] = [
@@ -71,7 +85,7 @@ const SIGNUP_GOALS: {
   {
     id: "gmbh",
     label: "UG / GmbH gründen",
-    icon: Building2,
+    icon: Buildings,
     headline: "Dein Startpaket für UG & GmbH",
     items: [
       "Rechtsform-Wizard: Einzelunternehmen vs. UG vs. GmbH im Zahlenvergleich",
@@ -82,7 +96,7 @@ const SIGNUP_GOALS: {
   {
     id: "us",
     label: "US-LLC & Amex US",
-    icon: Globe2,
+    icon: GlobeHemisphereWest,
     headline: "Dein Startpaket für US-Setup & Global Transfer",
     items: [
       "US-Amex-Kurs: US-Adresse, Tello eSIM & Global Transfer aus DE",
@@ -93,7 +107,7 @@ const SIGNUP_GOALS: {
   {
     id: "app",
     label: "Website & App",
-    icon: Store,
+    icon: Storefront,
     headline: "Dein Startpaket für SaaS, App & digitale Produkte",
     items: [
       "App-Store-Umsatz- & Runway-Rechner mit Cash-Verlauf",
@@ -102,6 +116,18 @@ const SIGNUP_GOALS: {
     ],
   },
 ];
+
+function formatOAuthError(provider: "apple" | "google", raw: string): string {
+  if (/provider is not enabled|unsupported provider/i.test(raw)) {
+    return provider === "apple"
+      ? "Apple-Anmeldung wird gerade eingerichtet. Nutze kurz Google oder deine E-Mail-Adresse."
+      : "Google-Anmeldung ist momentan nicht erreichbar. Nutze kurz Apple oder deine E-Mail-Adresse.";
+  }
+  if (/cancel|abgebrochen/i.test(raw)) {
+    return "Anmeldung abgebrochen.";
+  }
+  return raw || "Anmeldung fehlgeschlagen. Bitte versuch es erneut.";
+}
 
 const Auth = () => {
   const navigate = useNavigate();
@@ -112,6 +138,8 @@ const Auth = () => {
   const vonMitgliederSeite = typeof wandZiel === "string" && wandZiel.startsWith("/");
   const { user, loading: authLoading } = useAuth();
   const iosApp = isGruenderXIosApp();
+  const isIosOAuthReturn = !iosApp && params.get("ios_oauth_return") === "1";
+
   const [mode, setMode] = useState<"signin" | "signup">(
     iosApp || params.get("mode") === "signin" ? "signin" : "signup",
   );
@@ -126,9 +154,20 @@ const Auth = () => {
   const [firstName, setFirstName] = useState("");
   const [lastName, setLastName] = useState("");
   const [loading, setLoading] = useState(false);
+  const [socialLoading, setSocialLoading] = useState<"apple" | "google" | null>(null);
   const [showPw, setShowPw] = useState(false);
+  const [emailOpen, setEmailOpen] = useState<boolean>(() => {
+    if (iosApp) return false;
+    if (typeof window === "undefined") return true;
+    return window.innerWidth >= 640;
+  });
   const [signupEmail, setSignupEmail] = useState<string | null>(null);
-  const [errorMsg, setErrorMsg] = useState<string | null>(null);
+  const [errorMsg, setErrorMsg] = useState<string | null>(() =>
+    params.get("oauth_error") === "1"
+      ? "Die Anmeldung konnte nicht abgeschlossen werden. Bitte versuch es noch einmal."
+      : null,
+  );
+  const [iosReturnLink, setIosReturnLink] = useState<string | null>(null);
 
   const pwChecks = {
     length: password.length >= 8,
@@ -137,9 +176,51 @@ const Auth = () => {
   };
   const pwValid = pwChecks.length && pwChecks.digit && pwChecks.special;
 
+  // Rücksprung aus SFSafariViewController in die native GründerX iOS-App (gruenderx://auth-callback)
   useEffect(() => {
+    if (!isIosOAuthReturn) return;
+    let cancelled = false;
+
+    const handoff = async () => {
+      const captured = getCapturedIosOAuthReturn();
+      const rawSearch = captured?.search ?? window.location.search ?? "";
+      const rawHash = captured?.hash ?? window.location.hash ?? "";
+
+      let target = "";
+      if (rawHash.includes("access_token=") || rawSearch.includes("code=")) {
+        target = `gruenderx://auth-callback${rawSearch}${rawHash}`;
+      } else {
+        try {
+          const { data } = await supabase.auth.getSession();
+          const s = data.session;
+          if (s?.access_token && s?.refresh_token) {
+            const hash = new URLSearchParams({
+              access_token: s.access_token,
+              refresh_token: s.refresh_token,
+            }).toString();
+            target = `gruenderx://auth-callback#${hash}`;
+          }
+        } catch {
+          /* ignore */
+        }
+      }
+
+      if (cancelled) return;
+      const finalLink = target || "gruenderx://auth-callback?error=missing_session";
+      setIosReturnLink(finalLink);
+      window.location.href = finalLink;
+    };
+
+    void handoff();
+    return () => {
+      cancelled = true;
+    };
+  }, [isIosOAuthReturn]);
+
+  useEffect(() => {
+    if (isIosOAuthReturn) return;
     if (!authLoading && user) navigate("/onboarding", { replace: true });
-  }, [user, authLoading, navigate]);
+  }, [user, authLoading, navigate, isIosOAuthReturn]);
 
   const signupStartedAt = useRef<number | null>(null);
   const markSignupStarted = () => {
@@ -149,6 +230,7 @@ const Auth = () => {
   };
 
   const selectGoal = (g: GoalKey) => {
+    hapticSelection();
     setGoal(g);
     try {
       sessionStorage.setItem("gx-signup-goal", g);
@@ -157,16 +239,100 @@ const Auth = () => {
     }
   };
 
-  const handleGoogleAuth = async () => {
-    trackSignup.ssoClicked("google");
-    setLoading(true);
-    const { error } = await supabase.auth.signInWithOAuth({
-      provider: "google",
-      options: { redirectTo: `${window.location.origin}/onboarding` },
+  const startIosOAuthInBrowser = async (provider: "google" | "apple") => {
+    const { data, error } = await supabase.auth.signInWithOAuth({
+      provider,
+      options: {
+        redirectTo: `${window.location.origin}/auth?ios_oauth_return=1`,
+        skipBrowserRedirect: true,
+      },
     });
-    if (error) {
-      toast.error(error.message);
-      setLoading(false);
+    if (error || !data?.url) {
+      throw new Error(error?.message || "Anmelde-Link konnte nicht erstellt werden.");
+    }
+    const opened = await openExternalInIosApp(data.url);
+    if (!opened) {
+      window.location.href = data.url;
+    }
+  };
+
+  const handleGoogleAuth = async () => {
+    hapticSelection();
+    trackSignup.ssoClicked("google");
+    setErrorMsg(null);
+    setSocialLoading("google");
+    try {
+      if (iosApp) {
+        await startIosOAuthInBrowser("google");
+        setSocialLoading(null);
+        return;
+      }
+      const { error } = await supabase.auth.signInWithOAuth({
+        provider: "google",
+        options: { redirectTo: `${window.location.origin}/onboarding` },
+      });
+      if (error) throw error;
+    } catch (err: unknown) {
+      const msg = formatOAuthError("google", err instanceof Error ? err.message : "");
+      setErrorMsg(msg);
+      toast.error(msg);
+      setSocialLoading(null);
+    }
+  };
+
+  const handleAppleAuth = async () => {
+    hapticSelection();
+    trackSignup.ssoClicked("apple");
+    setErrorMsg(null);
+    setSocialLoading("apple");
+    try {
+      if (iosApp) {
+        const nativeRes = await signInWithAppleNative();
+        if (nativeRes.status === "cancelled") {
+          setSocialLoading(null);
+          return;
+        }
+        if (nativeRes.status === "ok") {
+          const { error } = await supabase.auth.signInWithIdToken({
+            provider: "apple",
+            token: nativeRes.identityToken,
+            nonce: nativeRes.rawNonce,
+          });
+          if (error) throw error;
+          if (nativeRes.givenName || nativeRes.familyName) {
+            await supabase.auth
+              .updateUser({
+                data: {
+                  given_name: nativeRes.givenName ?? "",
+                  family_name: nativeRes.familyName ?? "",
+                  full_name: [nativeRes.givenName, nativeRes.familyName].filter(Boolean).join(" "),
+                },
+              })
+              .catch(() => undefined);
+          }
+          hapticSuccess();
+          navigate("/onboarding", { replace: true });
+          return;
+        }
+        if (nativeRes.status === "error") {
+          throw new Error(nativeRes.message);
+        }
+        // Native Apple-Plugin nicht aktiv → sauberer SFSafariViewController-Fallback
+        await startIosOAuthInBrowser("apple");
+        setSocialLoading(null);
+        return;
+      }
+
+      const { error } = await supabase.auth.signInWithOAuth({
+        provider: "apple",
+        options: { redirectTo: `${window.location.origin}/onboarding` },
+      });
+      if (error) throw error;
+    } catch (err: unknown) {
+      const msg = formatOAuthError("apple", err instanceof Error ? err.message : "");
+      setErrorMsg(msg);
+      toast.error(msg);
+      setSocialLoading(null);
     }
   };
 
@@ -190,6 +356,7 @@ const Auth = () => {
           setErrorMsg("Diese E-Mail ist bereits registriert. Bitte melde dich an.");
           setPassword("");
           setMode("signin");
+          setEmailOpen(true);
           return;
         }
         trackSignup.completed("password", signupStartedAt.current ? Date.now() - signupStartedAt.current : undefined);
@@ -198,7 +365,8 @@ const Auth = () => {
           setSignupEmail(email);
           return;
         }
-        toast.success("Konto erstellt! Richte jetzt dein Profil ein.");
+        hapticSuccess();
+        toast.success("Konto erstellt. Jetzt richten wir deinen Fahrplan ein.");
         navigate("/onboarding");
         return;
       }
@@ -206,12 +374,13 @@ const Auth = () => {
       const { data: signIn, error } = await supabase.auth.signInWithPassword({ email, password });
       if (error) throw error;
 
+      hapticSuccess();
       if (!signIn.user?.app_metadata?.two_factor_enabled) {
-        toast.success("Willkommen zurück!");
+        toast.success("Angemeldet.");
       }
       navigate("/dashboard");
-    } catch (err: any) {
-      const raw = err?.message ?? "";
+    } catch (err: unknown) {
+      const raw = err instanceof Error ? err.message : "";
       let msg = raw || "Etwas ist schiefgelaufen. Bitte versuch es erneut.";
       if (/invalid login credentials/i.test(raw))
         msg = "E-Mail oder Passwort falsch, oder es gibt noch keinen Account mit dieser E-Mail.";
@@ -228,6 +397,7 @@ const Auth = () => {
 
   const handleForgot = async () => {
     if (!email) {
+      setEmailOpen(true);
       setErrorMsg("Bitte gib oben deine E-Mail-Adresse ein, dann schicke ich dir einen Link.");
       return;
     }
@@ -244,166 +414,336 @@ const Auth = () => {
     toast.success("Link zum Zurücksetzen gesendet. Schau in dein Postfach (auch Spam).");
   };
 
-  // Native GründerX iOS-App (Apple Guideline 3.1.1):
-  // Reiner Login + kostenloses Konto ohne Preise, Testwoche, Checkout-Wege oder WebView-Google-OAuth.
-  if (iosApp && !signupEmail) {
+  const anyBusy = loading || socialLoading !== null;
+
+  // SFSafariViewController-Rücksprung zurück in die native iOS-App
+  if (isIosOAuthReturn) {
     return (
       <KontoRahmen
         backLink={false}
-        kicker="GründerX iOS"
-        title={mode === "signin" ? "Bei GründerX anmelden" : "Kostenloses Konto anlegen"}
-        subtitle={
-          mode === "signin"
-            ? "Melde dich mit deinem GründerX-Konto an. Alle Kurse, Fortschritte und Tools sind sofort synchron."
-            : "Richte dein Konto ein, um deinen Gründungs-Fahrplan und alle Inhalte zu nutzen."
-        }
+        title="Weiter zur GründerX-App"
+        subtitle="Deine Anmeldung wird an die GründerX-App übergeben. Falls sie sich nicht automatisch öffnet, tippe kurz unten."
       >
-        <div
-          role="tablist"
-          aria-label="Anmeldeart"
-          className="mb-5 grid grid-cols-2 gap-1 rounded-xl border border-border bg-secondary/75 p-1"
-        >
-          <button
-            type="button"
-            role="tab"
-            aria-selected={mode === "signin"}
-            onClick={() => { setErrorMsg(null); setMode("signin"); }}
-            className={cn(
-              "min-h-10 rounded-[9px] text-sm font-semibold transition-colors",
-              mode === "signin" ? "bg-white text-primary shadow-sm" : "text-muted-foreground",
-            )}
-          >
-            Anmelden
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={mode === "signup"}
-            onClick={() => { setErrorMsg(null); setMode("signup"); }}
-            className={cn(
-              "min-h-10 rounded-[9px] text-sm font-semibold transition-colors",
-              mode === "signup" ? "bg-white text-primary shadow-sm" : "text-muted-foreground",
-            )}
-          >
-            Konto anlegen
-          </button>
-        </div>
-
-        <form onSubmit={handleSubmit} className="space-y-4">
-          {mode === "signup" && (
-            <div className="grid grid-cols-2 gap-3">
-              <div className="space-y-1.5">
-                <Label htmlFor="ios-first-name">Vorname</Label>
-                <Input
-                  id="ios-first-name"
-                  value={firstName}
-                  onChange={(e) => setFirstName(e.target.value)}
-                  placeholder="Max"
-                  required
-                  autoComplete="given-name"
-                  className="h-11 rounded-xl"
-                />
-              </div>
-              <div className="space-y-1.5">
-                <Label htmlFor="ios-last-name">Nachname</Label>
-                <Input
-                  id="ios-last-name"
-                  value={lastName}
-                  onChange={(e) => setLastName(e.target.value)}
-                  placeholder="Muster"
-                  required
-                  autoComplete="family-name"
-                  className="h-11 rounded-xl"
-                />
-              </div>
+        <div className="flex flex-col items-center gap-4">
+          <div className="flex h-20 w-20 items-center justify-center">
+            <Mascot name="felix-wave" alt="Felix" className="h-20 w-20 object-contain" priority />
+          </div>
+          {iosReturnLink ? (
+            <Button asChild size="lg" className={kontoCta}>
+              <a href={iosReturnLink}>In GründerX öffnen</a>
+            </Button>
+          ) : (
+            <div className="flex items-center gap-2 text-sm text-muted-foreground">
+              <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+              Anmeldung wird übergeben …
             </div>
           )}
+        </div>
+      </KontoRahmen>
+    );
+  }
 
-          <div className="space-y-1.5">
-            <Label htmlFor="ios-email">E-Mail</Label>
-            <Input
-              id="ios-email"
-              type="email"
-              value={email}
-              onChange={(e) => setEmail(e.target.value)}
-              placeholder="du@firma.de"
-              required
-              autoComplete="username"
-              className="h-11 rounded-xl"
-            />
-          </div>
+  // Native GründerX iOS-App (Apple Guideline 3.1.1 & 4.8):
+  // Value-first Welcome + Apple & Google Login + Progressive Email + freies 60-Sekunden-Quiz.
+  // Strikt ohne Preise, Testwoche oder Checkout-Wege.
+  if (iosApp && !signupEmail) {
+    return (
+      <div
+        className="flex min-h-[100dvh] flex-col bg-background px-4"
+        style={{
+          paddingTop: "calc(14px + env(safe-area-inset-top, 0px))",
+          paddingBottom: "calc(24px + env(safe-area-inset-bottom, 0px))",
+        }}
+      >
+        <div className="mx-auto flex w-full max-w-[420px] flex-1 flex-col justify-between gap-5 py-2">
+          {/* Brand + Value-First Hero für Neukunden & Bestandskunden */}
+          <header className="space-y-3 pt-1 text-center">
+            <div className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-3 py-1.5 shadow-card">
+              <Logo asImage className="h-5 w-5" />
+              <span className="text-xs font-bold tracking-tight text-primary">GründerX</span>
+            </div>
 
-          <div className="space-y-1.5">
-            <div className="flex items-center justify-between gap-2">
-              <Label htmlFor="ios-pw">Passwort</Label>
-              {mode === "signin" && (
+            <div className="flex justify-center pt-1">
+              <Mascot
+                name="felix-wave"
+                alt="Felix, dein GründerX-Begleiter"
+                className="h-24 w-24 object-contain drop-shadow-sm"
+                priority
+              />
+            </div>
+
+            <div className="space-y-1.5">
+              <h1 className="text-balance text-[1.6rem] font-bold leading-[1.15] tracking-[-0.03em] text-primary">
+                {mode === "signin"
+                  ? "Gründen in der richtigen Reihenfolge."
+                  : "Dein persönlicher Gründungs-Fahrplan."}
+              </h1>
+              <p className="mx-auto max-w-[34ch] text-[13.5px] leading-relaxed text-muted-foreground">
+                Kurse, Rechner, Anbieter-Vergleich und dein KI-Begleiter Felix — alles an einem Ort.
+              </p>
+            </div>
+
+            {/* 3 klare, belegbare Leistungs-Pills ohne Hype */}
+            <div className="flex flex-wrap items-center justify-center gap-1.5 pt-0.5 text-[11.5px] font-semibold text-primary">
+              <span className="inline-flex items-center gap-1 rounded-lg border border-border bg-white px-2.5 py-1 shadow-card">
+                <GraduationCap size={14} weight="duotone" aria-hidden="true" />
+                {GUIDE_COUNT} Kurse
+              </span>
+              <span className="inline-flex items-center gap-1 rounded-lg border border-border bg-white px-2.5 py-1 shadow-card">
+                <SquaresFour size={14} weight="duotone" aria-hidden="true" />
+                {TOOL_COUNT} Tools
+              </span>
+              <span className="inline-flex items-center gap-1 rounded-lg border border-border bg-white px-2.5 py-1 shadow-card">
+                <ChatCircleDots size={14} weight="duotone" aria-hidden="true" />
+                Begleiter Felix
+              </span>
+            </div>
+          </header>
+
+          {/* Hauptkarte: Erst wählen (Apple / Google), dann tippen (E-Mail) */}
+          <main className="space-y-3.5">
+            <section className="rounded-2xl border border-border bg-white p-5 shadow-card">
+              <div
+                role="tablist"
+                aria-label="Anmeldeart"
+                className="mb-4 grid grid-cols-2 gap-1 rounded-xl border border-border bg-[#F2F4F8] p-1"
+              >
                 <button
                   type="button"
-                  onClick={handleForgot}
-                  className="text-xs font-semibold text-accent-blue hover:underline"
+                  role="tab"
+                  aria-selected={mode === "signin"}
+                  onClick={() => {
+                    hapticSelection();
+                    setErrorMsg(null);
+                    setMode("signin");
+                  }}
+                  className={cn(
+                    "min-h-10 rounded-[9px] text-sm font-semibold transition-colors",
+                    mode === "signin" ? "bg-white text-primary shadow-sm" : "text-muted-foreground",
+                  )}
                 >
-                  Passwort vergessen?
+                  Anmelden
                 </button>
-              )}
-            </div>
-            <div className="relative">
-              <Input
-                id="ios-pw"
-                type={showPw ? "text" : "password"}
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                placeholder={mode === "signin" ? "Dein Passwort" : "Mind. 8 Zeichen"}
-                minLength={8}
-                required
-                className="h-11 rounded-xl pr-11"
-                autoComplete={mode === "signin" ? "current-password" : "new-password"}
-              />
-              <button
-                type="button"
-                onClick={() => setShowPw((s) => !s)}
-                aria-label={showPw ? "Passwort verbergen" : "Passwort anzeigen"}
-                className="absolute inset-y-0 right-1 flex min-w-[40px] items-center justify-center text-muted-foreground"
-              >
-                {showPw ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
-              </button>
-            </div>
-            {mode === "signup" && (
-              <div className="flex flex-wrap gap-1.5 pt-1 text-[11px] font-medium">
-                {[
-                  { ok: pwChecks.length, label: "Min. 8 Zeichen" },
-                  { ok: pwChecks.digit, label: "1 Zahl" },
-                  { ok: pwChecks.special, label: "1 Sonderzeichen" },
-                ].map((c) => (
-                  <span
-                    key={c.label}
-                    className={cn(
-                      "rounded-md px-2 py-0.5",
-                      c.ok ? "bg-brand-green-soft text-brand-green" : "bg-secondary text-muted-foreground",
-                    )}
-                  >
-                    {c.ok ? "✓ " : ""}{c.label}
-                  </span>
-                ))}
+                <button
+                  type="button"
+                  role="tab"
+                  aria-selected={mode === "signup"}
+                  onClick={() => {
+                    hapticSelection();
+                    setErrorMsg(null);
+                    setMode("signup");
+                  }}
+                  className={cn(
+                    "min-h-10 rounded-[9px] text-sm font-semibold transition-colors",
+                    mode === "signup" ? "bg-white text-primary shadow-sm" : "text-muted-foreground",
+                  )}
+                >
+                  Neu starten
+                </button>
               </div>
-            )}
-          </div>
 
-          {errorMsg && <FormFehler>{errorMsg}</FormFehler>}
+              {/* Gleichrangige Apple + Google Buttons (Apple HIG 4.8) */}
+              <div className="space-y-2.5">
+                <AppleSignInButton
+                  disabled={anyBusy}
+                  loading={socialLoading === "apple"}
+                  label={mode === "signin" ? "Mit Apple fortfahren" : "Mit Apple starten"}
+                  onClick={() => void handleAppleAuth()}
+                />
+                <GoogleSignInButton
+                  disabled={anyBusy}
+                  loading={socialLoading === "google"}
+                  label={mode === "signin" ? "Mit Google fortfahren" : "Mit Google starten"}
+                  onClick={() => void handleGoogleAuth()}
+                />
+              </div>
 
-          <Button type="submit" size="lg" disabled={loading} className={kontoCta}>
-            {loading ? (
-              <>
-                <Loader2 className="mr-2 h-4 w-4 animate-spin" aria-hidden="true" />
-                {mode === "signin" ? "Anmeldung läuft …" : "Konto wird angelegt …"}
-              </>
-            ) : mode === "signin" ? (
-              "Anmelden"
-            ) : (
-              "Kostenloses Konto anlegen"
-            )}
-          </Button>
-        </form>
-      </KontoRahmen>
+              <div className="relative my-4">
+                <div className="absolute inset-0 flex items-center">
+                  <span className="w-full border-t border-border" />
+                </div>
+                <div className="relative flex justify-center text-xs">
+                  <span className="bg-white px-2.5 text-muted-foreground">oder mit E-Mail</span>
+                </div>
+              </div>
+
+              {!emailOpen ? (
+                <Button
+                  type="button"
+                  variant="outline"
+                  size="lg"
+                  disabled={anyBusy}
+                  onClick={() => {
+                    hapticSelection();
+                    setEmailOpen(true);
+                  }}
+                  className="press h-12 w-full gap-2 rounded-xl border-border bg-[#F7F8FB] text-sm font-semibold text-primary hover:bg-secondary/70"
+                >
+                  <EnvelopeSimple size={18} weight="duotone" aria-hidden="true" />
+                  {mode === "signin" ? "Mit E-Mail anmelden" : "Mit E-Mail registrieren"}
+                </Button>
+              ) : (
+                <form onSubmit={handleSubmit} className="space-y-3.5 animate-in fade-in duration-150">
+                  {mode === "signup" && (
+                    <div className="grid grid-cols-2 gap-2.5">
+                      <div className="space-y-1">
+                        <Label htmlFor="ios-first-name" className="text-xs font-semibold">
+                          Vorname
+                        </Label>
+                        <Input
+                          id="ios-first-name"
+                          value={firstName}
+                          onChange={(e) => setFirstName(e.target.value)}
+                          placeholder="Max"
+                          required
+                          autoComplete="given-name"
+                          className="h-11 rounded-xl"
+                        />
+                      </div>
+                      <div className="space-y-1">
+                        <Label htmlFor="ios-last-name" className="text-xs font-semibold">
+                          Nachname
+                        </Label>
+                        <Input
+                          id="ios-last-name"
+                          value={lastName}
+                          onChange={(e) => setLastName(e.target.value)}
+                          placeholder="Muster"
+                          required
+                          autoComplete="family-name"
+                          className="h-11 rounded-xl"
+                        />
+                      </div>
+                    </div>
+                  )}
+
+                  <div className="space-y-1">
+                    <Label htmlFor="ios-email" className="text-xs font-semibold">
+                      E-Mail
+                    </Label>
+                    <Input
+                      id="ios-email"
+                      type="email"
+                      value={email}
+                      onChange={(e) => setEmail(e.target.value)}
+                      placeholder="du@firma.de"
+                      required
+                      autoComplete="username"
+                      className="h-11 rounded-xl"
+                    />
+                  </div>
+
+                  <div className="space-y-1">
+                    <div className="flex items-center justify-between gap-2">
+                      <Label htmlFor="ios-pw" className="text-xs font-semibold">
+                        Passwort
+                      </Label>
+                      {mode === "signin" && (
+                        <button
+                          type="button"
+                          onClick={handleForgot}
+                          className="text-xs font-semibold text-accent-blue hover:underline"
+                        >
+                          Vergessen?
+                        </button>
+                      )}
+                    </div>
+                    <div className="relative">
+                      <Input
+                        id="ios-pw"
+                        type={showPw ? "text" : "password"}
+                        value={password}
+                        onChange={(e) => setPassword(e.target.value)}
+                        placeholder={mode === "signin" ? "Dein Passwort" : "Mind. 8 Zeichen"}
+                        minLength={8}
+                        required
+                        className="h-11 rounded-xl pr-11"
+                        autoComplete={mode === "signin" ? "current-password" : "new-password"}
+                      />
+                      <button
+                        type="button"
+                        onClick={() => setShowPw((s) => !s)}
+                        aria-label={showPw ? "Passwort verbergen" : "Passwort anzeigen"}
+                        className="absolute inset-y-0 right-1 flex min-w-[40px] items-center justify-center text-muted-foreground"
+                      >
+                        {showPw ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                      </button>
+                    </div>
+                    {mode === "signup" && (
+                      <div className="flex flex-wrap gap-1.5 pt-1 text-[11px] font-medium">
+                        {[
+                          { ok: pwChecks.length, label: "Min. 8 Zeichen" },
+                          { ok: pwChecks.digit, label: "1 Zahl" },
+                          { ok: pwChecks.special, label: "1 Sonderzeichen" },
+                        ].map((c) => (
+                          <span
+                            key={c.label}
+                            className={cn(
+                              "rounded-md px-2 py-0.5",
+                              c.ok ? "bg-brand-green-soft text-brand-green" : "bg-secondary text-muted-foreground",
+                            )}
+                          >
+                            {c.ok ? "✓ " : ""}
+                            {c.label}
+                          </span>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+
+                  <Button type="submit" size="lg" disabled={anyBusy} className={kontoCta}>
+                    {loading ? (
+                      <>
+                        <Loader2 className="mr-2 h-4 w-4 animate-spin" aria-hidden="true" />
+                        {mode === "signin" ? "Anmeldung läuft …" : "Konto wird angelegt …"}
+                      </>
+                    ) : mode === "signin" ? (
+                      "Anmelden"
+                    ) : (
+                      "Kostenloses Konto anlegen"
+                    )}
+                  </Button>
+                </form>
+              )}
+
+              {errorMsg && (
+                <div className="mt-3.5">
+                  <FormFehler>{errorMsg}</FormFehler>
+                </div>
+              )}
+            </section>
+
+            {/* Einstieg für Neugierige ohne Konto (Apple 3.1.1-konform, 100 % frei) */}
+            <Link
+              to="/quiz/gruendertyp"
+              onClick={() => hapticSelection()}
+              className="press flex items-center gap-3 rounded-2xl border border-border bg-white p-4 shadow-card transition-colors hover:border-primary/35"
+            >
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                <Compass size={20} weight="duotone" aria-hidden="true" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-xs font-semibold text-muted-foreground">Noch kein Konto?</span>
+                <span className="block text-[13.5px] font-bold text-primary">
+                  60-Sekunden-Gründer-Quiz ohne Konto testen
+                </span>
+              </span>
+              <ArrowRight className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+            </Link>
+          </main>
+
+          <footer className="pb-1 text-center text-[11px] leading-relaxed text-muted-foreground">
+            EU-Server (Frankfurt) ·{" "}
+            <Link to="/datenschutz" className="underline">
+              Datenschutz
+            </Link>{" "}
+            ·{" "}
+            <Link to="/agb" className="underline">
+              AGB
+            </Link>
+          </footer>
+        </div>
+      </div>
     );
   }
 
@@ -436,7 +776,6 @@ const Auth = () => {
         </header>
 
         <main className="container max-w-4xl flex-1 px-4 py-8 md:py-12">
-          {/* Schritt-Leiste */}
           <ol className="mb-7 flex flex-wrap items-center justify-center gap-2 text-xs font-semibold">
             {["1. Zugang wählen", "2. Sichere Zahlung bei Stripe", "3. Konto & Sofort-Start"].map((step, i) => (
               <li
@@ -462,7 +801,6 @@ const Auth = () => {
                 Alle Preise sind Endpreise inkl. 19 % USt.
               </p>
 
-              {/* Interaktive 3-Wege-Wahl */}
               <div className="mt-5 space-y-2.5" role="radiogroup" aria-label="Zugangs-Variante wählen">
                 {[
                   {
@@ -544,7 +882,6 @@ const Auth = () => {
               </div>
             </section>
 
-            {/* Rechte Zusammenfassung */}
             <aside className="rounded-2xl border-2 border-primary bg-white p-5 shadow-soft lg:sticky lg:top-8">
               <h2 className="text-base font-bold text-primary">Deine Übersicht</h2>
               <dl className="mt-4 space-y-2 text-sm">
@@ -568,7 +905,11 @@ const Auth = () => {
                 </div>
               </dl>
 
-              {errorMsg && <div className="mt-4"><FormFehler>{errorMsg}</FormFehler></div>}
+              {errorMsg && (
+                <div className="mt-4">
+                  <FormFehler>{errorMsg}</FormFehler>
+                </div>
+              )}
 
               <div className="mt-5">
                 {isTrial ? (
@@ -604,21 +945,38 @@ const Auth = () => {
               </div>
 
               <ul className="mt-4 space-y-1.5 border-t border-border pt-4 text-[11px] text-muted-foreground">
-                <li className="flex items-center gap-2"><Lock className="h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" /> Gesicherte Zahlung über Stripe</li>
-                <li className="flex items-center gap-2"><CreditCard className="h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" /> Apple Pay · Karte · Klarna · USt-Rechnung</li>
-                <li className="flex items-center gap-2"><ShieldCheck className="h-3.5 w-3.5 shrink-0 text-brand-green" aria-hidden="true" /> Kündigung jederzeit per 1 Klick im Dashboard</li>
+                <li className="flex items-center gap-2">
+                  <Lock className="h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" /> Gesicherte Zahlung über Stripe
+                </li>
+                <li className="flex items-center gap-2">
+                  <CreditCard className="h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" /> Apple Pay · Karte · Klarna · USt-Rechnung
+                </li>
+                <li className="flex items-center gap-2">
+                  <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-brand-green" aria-hidden="true" /> Kündigung jederzeit per 1 Klick im Dashboard
+                </li>
               </ul>
 
               <p className="mt-4 text-[11px] leading-relaxed text-muted-foreground">
                 Mit dem Kauf akzeptierst du unsere{" "}
-                <Link to="/agb" className="underline">AGB</Link>,{" "}
-                <Link to="/datenschutz" className="underline">Datenschutz</Link> und{" "}
-                <Link to="/widerruf" className="underline">Widerrufsbelehrung</Link>. {WERBE_HINWEIS}
+                <Link to="/agb" className="underline">
+                  AGB
+                </Link>
+                ,{" "}
+                <Link to="/datenschutz" className="underline">
+                  Datenschutz
+                </Link>{" "}
+                und{" "}
+                <Link to="/widerruf" className="underline">
+                  Widerrufsbelehrung
+                </Link>
+                . {WERBE_HINWEIS}
               </p>
 
               <div className="mt-4 border-t border-border pt-3 text-center text-xs text-muted-foreground">
                 Erst kostenlos reinschauen?{" "}
-                <Link to="/auth" className="font-semibold text-accent-blue hover:underline">Gratis-Konto anlegen</Link>
+                <Link to="/auth" className="font-semibold text-accent-blue hover:underline">
+                  Gratis-Konto anlegen
+                </Link>
               </div>
             </aside>
           </div>
@@ -647,6 +1005,7 @@ const Auth = () => {
             setSignupEmail(null);
             setPassword("");
             setMode("signin");
+            setEmailOpen(true);
           }}
           className={kontoCta}
         >
@@ -654,7 +1013,13 @@ const Auth = () => {
         </Button>
         <p className="mt-4 text-center text-xs text-muted-foreground">
           Keine E-Mail erhalten? Prüfe den Spam-Ordner oder{" "}
-          <button onClick={() => { setSignupEmail(null); setMode("signup"); }} className="font-semibold text-accent-blue hover:underline">
+          <button
+            onClick={() => {
+              setSignupEmail(null);
+              setMode("signup");
+            }}
+            className="font-semibold text-accent-blue hover:underline"
+          >
             erneut registrieren
           </button>
           .
@@ -663,84 +1028,157 @@ const Auth = () => {
     );
   }
 
-  // Login bleibt kompakt zentriert im KontoRahmen
+  // Web Login (Desktop & Mobile Web): ruhig, direkt, mit Apple + Google + Nicht-Kunden-Brücke
   if (mode === "signin") {
     return (
       <KontoRahmen
-        kicker="Willkommen zurück"
         title="Bei GründerX anmelden"
-        subtitle="Melde dich mit Google oder deiner E-Mail-Adresse an."
+        subtitle="Weiter mit Apple, Google oder deiner E-Mail-Adresse."
+        extra={
+          <Link
+            to="/quiz/gruendertyp"
+            className="press flex items-center gap-3 rounded-2xl border border-border bg-white p-4 shadow-card transition-colors hover:border-primary/35"
+          >
+            <Mascot name="felix-wave" alt="" className="h-12 w-12 shrink-0 object-contain" />
+            <span className="min-w-0 flex-1">
+              <span className="block text-xs font-semibold text-muted-foreground">Noch nicht dabei?</span>
+              <span className="block text-sm font-bold text-primary">
+                60-Sekunden-Gründer-Quiz ohne Konto testen
+              </span>
+            </span>
+            <ArrowRight className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+          </Link>
+        }
       >
-        <Button
-          type="button"
-          variant="outline"
-          size="lg"
-          disabled={loading}
-          onClick={handleGoogleAuth}
-          className="h-11 w-full gap-2 rounded-xl border-border bg-white font-semibold hover:bg-secondary/50"
-        >
-          <GoogleIcon />
-          Mit Google anmelden
-        </Button>
-
-        <div className="relative my-5">
-          <div className="absolute inset-0 flex items-center"><span className="w-full border-t border-border" /></div>
-          <div className="relative flex justify-center text-xs"><span className="bg-card px-2.5 text-muted-foreground">oder mit E-Mail</span></div>
+        <div className="space-y-2.5">
+          <AppleSignInButton
+            disabled={anyBusy}
+            loading={socialLoading === "apple"}
+            label="Mit Apple fortfahren"
+            onClick={() => void handleAppleAuth()}
+          />
+          <GoogleSignInButton
+            disabled={anyBusy}
+            loading={socialLoading === "google"}
+            label="Mit Google fortfahren"
+            onClick={() => void handleGoogleAuth()}
+          />
         </div>
 
-        <form onSubmit={handleSubmit} className="space-y-4">
-          <div className="space-y-1.5">
-            <Label htmlFor="email">E-Mail</Label>
-            <Input id="email" type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="du@firma.de" required className="h-11 rounded-xl" />
+        <div className="relative my-5">
+          <div className="absolute inset-0 flex items-center">
+            <span className="w-full border-t border-border" />
           </div>
-          <div className="space-y-1.5">
-            <div className="flex items-center justify-between gap-2">
-              <Label htmlFor="pw">Passwort</Label>
-              <button type="button" onClick={handleForgot} className="text-xs font-medium text-accent-blue hover:underline">
-                Passwort vergessen?
-              </button>
-            </div>
-            <div className="relative">
-              <Input
-                id="pw"
-                type={showPw ? "text" : "password"}
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                placeholder="Dein Passwort"
-                minLength={8}
-                required
-                className="h-11 rounded-xl pr-10"
-                autoComplete="current-password"
-              />
-              <button
-                type="button"
-                onClick={() => setShowPw((s) => !s)}
-                aria-label={showPw ? "Passwort verbergen" : "Passwort anzeigen"}
-                className="absolute inset-y-0 right-2 flex items-center px-1 text-muted-foreground hover:text-foreground"
-              >
-                {showPw ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
-              </button>
-            </div>
+          <div className="relative flex justify-center text-xs">
+            <span className="bg-card px-2.5 text-muted-foreground">oder mit E-Mail</span>
           </div>
+        </div>
 
-          {errorMsg && <FormFehler>{errorMsg}</FormFehler>}
-
-          <Button type="submit" size="lg" disabled={loading} className={kontoCta}>
-            {loading ? <><Loader2 className="mr-2 h-4 w-4 animate-spin" aria-hidden="true" />Anmeldung läuft …</> : "Anmelden"}
+        {!emailOpen ? (
+          <Button
+            type="button"
+            variant="outline"
+            size="lg"
+            disabled={anyBusy}
+            onClick={() => {
+              hapticSelection();
+              setEmailOpen(true);
+            }}
+            className="press h-12 w-full gap-2 rounded-xl border-border bg-[#F7F8FB] text-sm font-semibold text-primary hover:bg-secondary/70"
+          >
+            <EnvelopeSimple size={18} weight="duotone" aria-hidden="true" />
+            Mit E-Mail anmelden
           </Button>
-        </form>
+        ) : (
+          <form onSubmit={handleSubmit} className="space-y-4">
+            <div className="space-y-1.5">
+              <Label htmlFor="email">E-Mail</Label>
+              <Input
+                id="email"
+                type="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                placeholder="du@firma.de"
+                required
+                className="h-11 rounded-xl"
+              />
+            </div>
+            <div className="space-y-1.5">
+              <div className="flex items-center justify-between gap-2">
+                <Label htmlFor="pw">Passwort</Label>
+                <button
+                  type="button"
+                  onClick={handleForgot}
+                  className="text-xs font-medium text-accent-blue hover:underline"
+                >
+                  Passwort vergessen?
+                </button>
+              </div>
+              <div className="relative">
+                <Input
+                  id="pw"
+                  type={showPw ? "text" : "password"}
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  placeholder="Dein Passwort"
+                  minLength={8}
+                  required
+                  className="h-11 rounded-xl pr-10"
+                  autoComplete="current-password"
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowPw((s) => !s)}
+                  aria-label={showPw ? "Passwort verbergen" : "Passwort anzeigen"}
+                  className="absolute inset-y-0 right-2 flex items-center px-1 text-muted-foreground hover:text-foreground"
+                >
+                  {showPw ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                </button>
+              </div>
+            </div>
 
-        <div className="mt-6 border-t border-border pt-5 text-center text-sm text-muted-foreground">
-          Neu hier?{" "}
-          <button onClick={() => setMode("signup")} className="font-semibold text-accent-blue hover:underline">
-            Kostenlos registrieren
-          </button>
+            <Button type="submit" size="lg" disabled={anyBusy} className={kontoCta}>
+              {loading ? (
+                <>
+                  <Loader2 className="mr-2 h-4 w-4 animate-spin" aria-hidden="true" />
+                  Anmeldung läuft …
+                </>
+              ) : (
+                "Anmelden"
+              )}
+            </Button>
+          </form>
+        )}
+
+        {errorMsg && (
+          <div className="mt-4">
+            <FormFehler>{errorMsg}</FormFehler>
+          </div>
+        )}
+
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-2 border-t border-border pt-5 text-sm text-muted-foreground">
+          <span>
+            Neu hier?{" "}
+            <button
+              type="button"
+              onClick={() => {
+                setErrorMsg(null);
+                setMode("signup");
+              }}
+              className="font-semibold text-accent-blue hover:underline"
+            >
+              Kostenlos starten
+            </button>
+          </span>
+          <Link to="/gratis-tools" className="text-xs font-semibold text-primary hover:underline">
+            Gratis-Tools →
+          </Link>
         </div>
       </KontoRahmen>
     );
   }
 
-  // Interaktiver 2-Spalten-Signup im Revolut × Lexoffice Stil
+  // Web Signup (2-Spalten, optimiert für Interessenten & Neukunden)
   const activeGoal = SIGNUP_GOALS.find((g) => g.id === goal) ?? SIGNUP_GOALS[0];
 
   return (
@@ -752,11 +1190,14 @@ const Auth = () => {
             <span className="text-[17px] font-bold tracking-tight text-primary">GründerX</span>
           </Link>
           <div className="flex items-center gap-3 text-sm">
-            <span className="hidden text-muted-foreground sm:inline">Schon dabei?</span>
+            <span className="hidden text-muted-foreground sm:inline">Schon ein Konto?</span>
             <button
               type="button"
-              onClick={() => setMode("signin")}
-              className="rounded-xl border border-border bg-white px-3.5 py-1.5 text-sm font-semibold text-primary hover:bg-secondary"
+              onClick={() => {
+                setErrorMsg(null);
+                setMode("signin");
+              }}
+              className="min-h-10 rounded-xl border border-border bg-white px-3.5 py-1.5 text-sm font-semibold text-primary hover:bg-secondary"
             >
               Anmelden
             </button>
@@ -793,7 +1234,11 @@ const Auth = () => {
                   <Link to="/preise" data-cta="auth-wand:preise" className="inline-flex min-h-11 items-center hover:underline">
                     Preise ansehen
                   </Link>
-                  <Link to="/gratis-tools" data-cta="auth-wand:gratis-tools" className="inline-flex min-h-11 items-center hover:underline">
+                  <Link
+                    to="/gratis-tools"
+                    data-cta="auth-wand:gratis-tools"
+                    className="inline-flex min-h-11 items-center hover:underline"
+                  >
                     Kostenlose Tools öffnen
                   </Link>
                 </div>
@@ -801,23 +1246,31 @@ const Auth = () => {
             </div>
           </aside>
         )}
+
         <div className="grid items-start gap-7 lg:grid-cols-[minmax(0,1fr)_440px] lg:gap-10">
-          {/* Links: Interaktiver Ziel-Konfigurator */}
+          {/* Links: Interaktiver Ziel-Konfigurator für Neukunden */}
           <section className="order-2 space-y-5 lg:order-1 lg:pt-2">
-            <div>
-              <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-green-soft px-3 py-1 text-xs font-semibold text-brand-green">
-                <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                Kostenloses Konto · ohne Kreditkarte
-              </span>
-              <h1 className="mt-3 text-balance text-2xl font-bold leading-tight tracking-[-0.025em] text-primary sm:text-3xl md:text-[2.1rem]">
-                Starte mit einem klaren Fahrplan statt 20 offenen Tabs.
-              </h1>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
-                Wähle kurz dein Hauptziel, dann richten wir dein Dashboard direkt passend ein.
-              </p>
+            <div className="flex items-start gap-4">
+              <div className="min-w-0 flex-1">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-green-soft px-3 py-1 text-xs font-semibold text-brand-green">
+                  Kostenloses Konto · ohne Kreditkarte
+                </span>
+                <h1 className="mt-3 text-balance text-2xl font-bold leading-tight tracking-[-0.025em] text-primary sm:text-3xl md:text-[2.1rem]">
+                  Gründen in der richtigen Reihenfolge.
+                </h1>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
+                  Wähle kurz dein Vorhaben, dann richten wir deinen Fahrplan direkt passend ein.
+                </p>
+              </div>
+              <Mascot
+                name="felix-wave"
+                alt="Felix, dein GründerX-Begleiter"
+                className="hidden h-24 w-24 shrink-0 object-contain sm:block"
+                priority
+              />
             </div>
 
-            {/* Interaktive Ziel-Auswahl */}
+            {/* Interaktive Ziel-Auswahl mit Phosphor-Icons */}
             <div>
               <p className="mb-2 text-xs font-semibold uppercase tracking-wider text-muted-foreground">
                 Wobei soll GründerX dir zuerst helfen?
@@ -839,7 +1292,7 @@ const Auth = () => {
                           : "border-border bg-white text-foreground/85 hover:border-primary/40 hover:text-primary",
                       )}
                     >
-                      <Icon className="h-4 w-4 shrink-0" aria-hidden="true" />
+                      <Icon size={16} weight={active ? "fill" : "duotone"} aria-hidden="true" />
                       {g.label}
                     </button>
                   );
@@ -863,11 +1316,34 @@ const Auth = () => {
                 ))}
               </ul>
               <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1 border-t border-border pt-3 text-xs text-muted-foreground tabular">
-                <span><strong className="text-primary">{GUIDE_COUNT}</strong> Kurse</span>
-                <span><strong className="text-primary">{TOOL_COUNT}</strong> Rechner &amp; Tools</span>
-                <span><strong className="text-primary">{ANBIETER_ANZAHL}</strong> Anbieter im Vergleich</span>
+                <span>
+                  <strong className="text-primary">{GUIDE_COUNT}</strong> Kurse
+                </span>
+                <span>
+                  <strong className="text-primary">{TOOL_COUNT}</strong> Rechner &amp; Tools
+                </span>
+                <span>
+                  <strong className="text-primary">{ANBIETER_ANZAHL}</strong> Anbieter im Vergleich
+                </span>
               </div>
             </div>
+
+            {/* Erst ohne Konto reinschauen */}
+            <Link
+              to="/quiz/gruendertyp"
+              className="press flex items-center gap-3.5 rounded-2xl border border-border bg-white p-4 shadow-card transition-colors hover:border-primary/35"
+            >
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                <Compass size={20} weight="duotone" aria-hidden="true" />
+              </span>
+              <span className="min-w-0 flex-1">
+                <span className="block text-sm font-bold text-primary">Erst ohne Konto testen?</span>
+                <span className="block text-xs text-muted-foreground">
+                  Mach das 60-Sekunden-Gründer-Quiz und sieh deinen Gründertyp sofort.
+                </span>
+              </span>
+              <ArrowRight className="h-4 w-4 shrink-0 text-primary" aria-hidden="true" />
+            </Link>
 
             {/* Direkter 1€-Startangebot-Shortcut */}
             <div className="rounded-2xl border border-border bg-white p-5 shadow-card">
@@ -878,14 +1354,14 @@ const Auth = () => {
                     7 Tage alle Kurse, Tools und Felix für 1 €, danach {formatEurCents(PLANS.gruenderx.grossCents)}/Monat (jederzeit kündbar).
                   </p>
                 </div>
-                <div className="sm:w-52 shrink-0">
+                <div className="shrink-0 sm:w-52">
                   <StartAngebotButton variant="outline" cta="auth-signup-trial" />
                 </div>
               </div>
             </div>
           </section>
 
-          {/* Rechts: Reibungsloses Signup-Formular */}
+          {/* Rechts: Reibungsloses Signup mit Apple + Google + E-Mail */}
           <section className="order-1 rounded-2xl border border-border bg-white p-6 shadow-soft sm:p-7 lg:order-2">
             <div className="mb-4 flex items-center justify-between text-xs font-semibold text-muted-foreground">
               <span className="text-primary">Schritt 1 von 2: Konto anlegen</span>
@@ -895,130 +1371,181 @@ const Auth = () => {
               <div className="h-full w-1/2 rounded-full bg-brand-green" />
             </div>
 
-            {/* 1-Klick Google Signup ganz oben */}
-            <Button
-              type="button"
-              variant="outline"
-              size="lg"
-              disabled={loading}
-              onClick={handleGoogleAuth}
-              className="press h-12 w-full gap-2.5 rounded-xl border-border bg-white text-sm font-semibold text-foreground shadow-sm hover:border-primary/40 hover:bg-secondary/40"
-            >
-              <GoogleIcon />
-              Mit Google kostenlos starten
-            </Button>
-
-            <div className="relative my-5">
-              <div className="absolute inset-0 flex items-center"><span className="w-full border-t border-border" /></div>
-              <div className="relative flex justify-center text-xs"><span className="bg-white px-2.5 text-muted-foreground">oder mit E-Mail</span></div>
+            {/* 1-Klick Apple + Google Signup ganz oben */}
+            <div className="space-y-2.5">
+              <AppleSignInButton
+                disabled={anyBusy}
+                loading={socialLoading === "apple"}
+                label="Mit Apple kostenlos starten"
+                onClick={() => void handleAppleAuth()}
+              />
+              <GoogleSignInButton
+                disabled={anyBusy}
+                loading={socialLoading === "google"}
+                label="Mit Google kostenlos starten"
+                onClick={() => void handleGoogleAuth()}
+              />
             </div>
 
-            <form onSubmit={handleSubmit} className="space-y-3.5">
-              <div className="grid grid-cols-2 gap-3">
-                <div className="space-y-1">
-                  <Label htmlFor="first" className="text-xs font-semibold">Vorname</Label>
-                  <Input
-                    id="first"
-                    value={firstName}
-                    onChange={(e) => { markSignupStarted(); setFirstName(e.target.value); }}
-                    placeholder="Max"
-                    required
-                    className="h-11 rounded-xl"
-                  />
-                </div>
-                <div className="space-y-1">
-                  <Label htmlFor="last" className="text-xs font-semibold">Nachname</Label>
-                  <Input
-                    id="last"
-                    value={lastName}
-                    onChange={(e) => { markSignupStarted(); setLastName(e.target.value); }}
-                    placeholder="Mustermann"
-                    required
-                    className="h-11 rounded-xl"
-                  />
-                </div>
+            <div className="relative my-5">
+              <div className="absolute inset-0 flex items-center">
+                <span className="w-full border-t border-border" />
               </div>
-
-              <div className="space-y-1">
-                <Label htmlFor="email" className="text-xs font-semibold">E-Mail</Label>
-                <Input
-                  id="email"
-                  type="email"
-                  value={email}
-                  onChange={(e) => { markSignupStarted(); setEmail(e.target.value); }}
-                  placeholder="du@firma.de"
-                  required
-                  className="h-11 rounded-xl"
-                />
+              <div className="relative flex justify-center text-xs">
+                <span className="bg-white px-2.5 text-muted-foreground">oder mit E-Mail</span>
               </div>
+            </div>
 
-              <div className="space-y-1">
-                <Label htmlFor="pw" className="text-xs font-semibold">Passwort</Label>
-                <div className="relative">
-                  <Input
-                    id="pw"
-                    type={showPw ? "text" : "password"}
-                    value={password}
-                    onChange={(e) => setPassword(e.target.value)}
-                    placeholder="Mindestens 8 Zeichen"
-                    minLength={8}
-                    required
-                    className="h-11 rounded-xl pr-10"
-                    autoComplete="new-password"
-                  />
-                  <button
-                    type="button"
-                    onClick={() => setShowPw((s) => !s)}
-                    aria-label={showPw ? "Passwort verbergen" : "Passwort anzeigen"}
-                    className="absolute inset-y-0 right-2 flex items-center px-1 text-muted-foreground hover:text-foreground"
-                  >
-                    {showPw ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
-                  </button>
-                </div>
-                <div className="flex flex-wrap gap-1.5 pt-1 text-[11px] font-medium">
-                  {[
-                    { ok: pwChecks.length, label: "8+ Zeichen" },
-                    { ok: pwChecks.digit, label: "1 Zahl" },
-                    { ok: pwChecks.special, label: "1 Sonderzeichen" },
-                  ].map((c) => (
-                    <span
-                      key={c.label}
-                      className={cn(
-                        "inline-flex items-center gap-1 rounded-md px-2 py-0.5",
-                        c.ok ? "bg-brand-green-soft text-brand-green" : "bg-secondary text-muted-foreground",
-                      )}
-                    >
-                      {c.ok ? "✓" : "○"} {c.label}
-                    </span>
-                  ))}
-                </div>
-              </div>
-
-              {errorMsg && <FormFehler>{errorMsg}</FormFehler>}
-
+            {!emailOpen ? (
               <Button
-                type="submit"
+                type="button"
+                variant="outline"
                 size="lg"
-                disabled={loading}
-                className="press h-12 w-full rounded-xl bg-primary text-sm font-semibold text-white hover:bg-primary/90"
+                disabled={anyBusy}
+                onClick={() => {
+                  hapticSelection();
+                  setEmailOpen(true);
+                }}
+                className="press h-12 w-full gap-2 rounded-xl border-border bg-[#F7F8FB] text-sm font-semibold text-primary hover:bg-secondary/70"
               >
-                {loading ? (
-                  <>
-                    <Loader2 className="mr-2 h-4 w-4 animate-spin" aria-hidden="true" />
-                    Konto wird erstellt …
-                  </>
-                ) : (
-                  <>
-                    Kostenloses Konto erstellen <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
-                  </>
-                )}
+                <EnvelopeSimple size={18} weight="duotone" aria-hidden="true" />
+                Mit E-Mail registrieren
               </Button>
-            </form>
+            ) : (
+              <form onSubmit={handleSubmit} className="space-y-3.5">
+                <div className="grid grid-cols-2 gap-3">
+                  <div className="space-y-1">
+                    <Label htmlFor="first" className="text-xs font-semibold">
+                      Vorname
+                    </Label>
+                    <Input
+                      id="first"
+                      value={firstName}
+                      onChange={(e) => {
+                        markSignupStarted();
+                        setFirstName(e.target.value);
+                      }}
+                      placeholder="Max"
+                      required
+                      className="h-11 rounded-xl"
+                    />
+                  </div>
+                  <div className="space-y-1">
+                    <Label htmlFor="last" className="text-xs font-semibold">
+                      Nachname
+                    </Label>
+                    <Input
+                      id="last"
+                      value={lastName}
+                      onChange={(e) => {
+                        markSignupStarted();
+                        setLastName(e.target.value);
+                      }}
+                      placeholder="Mustermann"
+                      required
+                      className="h-11 rounded-xl"
+                    />
+                  </div>
+                </div>
+
+                <div className="space-y-1">
+                  <Label htmlFor="email" className="text-xs font-semibold">
+                    E-Mail
+                  </Label>
+                  <Input
+                    id="email"
+                    type="email"
+                    value={email}
+                    onChange={(e) => {
+                      markSignupStarted();
+                      setEmail(e.target.value);
+                    }}
+                    placeholder="du@firma.de"
+                    required
+                    className="h-11 rounded-xl"
+                  />
+                </div>
+
+                <div className="space-y-1">
+                  <Label htmlFor="pw" className="text-xs font-semibold">
+                    Passwort
+                  </Label>
+                  <div className="relative">
+                    <Input
+                      id="pw"
+                      type={showPw ? "text" : "password"}
+                      value={password}
+                      onChange={(e) => setPassword(e.target.value)}
+                      placeholder="Mindestens 8 Zeichen"
+                      minLength={8}
+                      required
+                      className="h-11 rounded-xl pr-10"
+                      autoComplete="new-password"
+                    />
+                    <button
+                      type="button"
+                      onClick={() => setShowPw((s) => !s)}
+                      aria-label={showPw ? "Passwort verbergen" : "Passwort anzeigen"}
+                      className="absolute inset-y-0 right-2 flex items-center px-1 text-muted-foreground hover:text-foreground"
+                    >
+                      {showPw ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+                    </button>
+                  </div>
+                  <div className="flex flex-wrap gap-1.5 pt-1 text-[11px] font-medium">
+                    {[
+                      { ok: pwChecks.length, label: "8+ Zeichen" },
+                      { ok: pwChecks.digit, label: "1 Zahl" },
+                      { ok: pwChecks.special, label: "1 Sonderzeichen" },
+                    ].map((c) => (
+                      <span
+                        key={c.label}
+                        className={cn(
+                          "inline-flex items-center gap-1 rounded-md px-2 py-0.5",
+                          c.ok ? "bg-brand-green-soft text-brand-green" : "bg-secondary text-muted-foreground",
+                        )}
+                      >
+                        {c.ok ? "✓" : "○"} {c.label}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <Button
+                  type="submit"
+                  size="lg"
+                  disabled={anyBusy}
+                  className="press h-12 w-full rounded-xl bg-primary text-sm font-semibold text-white hover:bg-primary/90"
+                >
+                  {loading ? (
+                    <>
+                      <Loader2 className="mr-2 h-4 w-4 animate-spin" aria-hidden="true" />
+                      Konto wird erstellt …
+                    </>
+                  ) : (
+                    <>
+                      Kostenloses Konto erstellen <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
+                    </>
+                  )}
+                </Button>
+              </form>
+            )}
+
+            {errorMsg && (
+              <div className="mt-4">
+                <FormFehler>{errorMsg}</FormFehler>
+              </div>
+            )}
 
             <p className="mt-4 text-center text-[11px] leading-relaxed text-muted-foreground">
               Mit der Registrierung akzeptierst du unsere{" "}
-              <Link to="/agb" className="underline hover:text-foreground">AGB</Link> und{" "}
-              <Link to="/datenschutz" className="underline hover:text-foreground">Datenschutzerklärung</Link>. {WERBE_HINWEIS}
+              <Link to="/agb" className="underline hover:text-foreground">
+                AGB
+              </Link>{" "}
+              und{" "}
+              <Link to="/datenschutz" className="underline hover:text-foreground">
+                Datenschutzerklärung
+              </Link>
+              . {WERBE_HINWEIS}
             </p>
 
             <p className="mt-4 flex items-center justify-center gap-1.5 border-t border-border pt-4 text-xs text-muted-foreground">
@@ -1035,8 +1562,58 @@ const Auth = () => {
   );
 };
 
+const AppleSignInButton = ({
+  disabled,
+  loading,
+  label,
+  onClick,
+}: {
+  disabled: boolean;
+  loading: boolean;
+  label: string;
+  onClick: () => void;
+}) => (
+  <button
+    type="button"
+    disabled={disabled}
+    onClick={onClick}
+    className="press flex h-12 w-full items-center justify-center gap-2.5 rounded-xl bg-[#0B1220] px-4 text-sm font-semibold text-white shadow-sm transition-opacity hover:opacity-95 disabled:cursor-not-allowed disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+  >
+    {loading ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> : <AppleIcon />}
+    <span>{label}</span>
+  </button>
+);
+
+const GoogleSignInButton = ({
+  disabled,
+  loading,
+  label,
+  onClick,
+}: {
+  disabled: boolean;
+  loading: boolean;
+  label: string;
+  onClick: () => void;
+}) => (
+  <button
+    type="button"
+    disabled={disabled}
+    onClick={onClick}
+    className="press flex h-12 w-full items-center justify-center gap-2.5 rounded-xl border border-border bg-white px-4 text-sm font-semibold text-foreground shadow-sm transition-colors hover:border-primary/40 hover:bg-[#F7F8FB] disabled:cursor-not-allowed disabled:opacity-60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+  >
+    {loading ? <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" /> : <GoogleIcon />}
+    <span>{label}</span>
+  </button>
+);
+
+const AppleIcon = () => (
+  <svg className="h-[18px] w-[18px] -mt-0.5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M16.365 1.43c0 1.14-.493 2.27-1.177 3.08-.744.9-1.99 1.57-2.987 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.572-2.27 1.206-2.98.804-.94 2.142-1.64 3.248-1.68.03.13.05.28.05.43zm4.565 15.71c-.03.07-.463 1.58-1.518 3.12-.945 1.34-1.94 2.71-3.43 2.71-1.517 0-1.9-.88-3.63-.88-1.698 0-2.302.91-3.67.91-1.377 0-2.332-1.26-3.428-2.8-1.287-1.82-2.323-4.63-2.323-7.28 0-4.28 2.797-6.55 5.552-6.55 1.448 0 2.675.95 3.6.95.865 0 2.222-1.01 3.902-1.01.613 0 2.886.06 4.374 2.19-.13.09-2.383 1.37-2.383 4.19 0 3.26 2.854 4.42 2.955 4.45z" />
+  </svg>
+);
+
 const GoogleIcon = () => (
-  <svg className="h-4 w-4" viewBox="0 0 24 24" aria-hidden="true">
+  <svg className="h-[18px] w-[18px]" viewBox="0 0 24 24" aria-hidden="true">
     <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
     <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.99.66-2.26 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
     <path fill="#FBBC05" d="M5.84 14.1c-.22-.66-.35-1.36-.35-2.1s.13-1.44.35-2.1V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.83z" />

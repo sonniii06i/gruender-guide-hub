@@ -1,5 +1,5 @@
 import { Link, Outlet, useLocation, useNavigate } from "react-router-dom";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
 import { AppSidebar } from "@/components/AppSidebar";
 import HeaderActions from "@/components/HeaderActions";
@@ -29,6 +29,44 @@ const GGH_TOUR: TourStep[] = [
   { selector: '[data-tour="gruppe-netzwerk"]', menue: true, title: "Events & Netzwerk", text: "Gründer-Events, dein Event-Radar, die Mitgründer-Börse und das Partnerprogramm." },
   { selector: '[data-tour="hilfe"]', title: "Hilfe und Konto", text: "Das Fragezeichen startet diesen Rundgang noch einmal. Daneben liegen Benachrichtigungen und dein Konto. Support und FAQ stehen unten in der Seitenleiste." },
 ];
+
+/**
+ * Ruhiger, flackerfreier Platzhalter innerhalb des bestehenden AppLayout:
+ * Kopfzeile, Sidebar und schwebendes Bottom-Dock bleiben beim Routenwechsel immer stabil stehen.
+ */
+const CockpitRouteFallback = () => (
+  <div className="container max-w-6xl px-4 py-6 md:px-6" aria-busy="true" aria-label="Ansicht wird geladen …">
+    <div className="animate-pulse space-y-4">
+      <div className="h-6 w-44 rounded-lg bg-secondary" />
+      <div className="h-4 w-64 rounded-md bg-secondary/80" />
+      <div className="grid gap-3 pt-2 sm:grid-cols-2">
+        <div className="h-28 rounded-2xl border border-border/60 bg-white" />
+        <div className="h-28 rounded-2xl border border-border/60 bg-white" />
+      </div>
+      <div className="h-44 rounded-2xl border border-border/60 bg-white" />
+    </div>
+  </div>
+);
+
+let corePrefetched = false;
+function prefetchCoreAppRoutes() {
+  if (corePrefetched || typeof window === "undefined") return;
+  corePrefetched = true;
+  const run = () => {
+    void import("@/pages/Playbooks.tsx").catch(() => undefined);
+    void import("@/pages/PlaybookRun.tsx").catch(() => undefined);
+    void import("@/pages/PlaybookPreview.tsx").catch(() => undefined);
+    void import("@/pages/FelixChat.tsx").catch(() => undefined);
+    void import("@/pages/Profile.tsx").catch(() => undefined);
+    void import("@/pages/QuizIndex.tsx").catch(() => undefined);
+  };
+  const win = window as unknown as { requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => void };
+  if (typeof win.requestIdleCallback === "function") {
+    win.requestIdleCallback(run, { timeout: 1500 });
+  } else {
+    window.setTimeout(run, 350);
+  }
+}
 
 export default function AppLayout() {
   const { user, loading } = useAuth();
@@ -66,6 +104,11 @@ export default function AppLayout() {
   }, [uid]);
 
   useEffect(() => { merkeBesuch(user?.id, pathname); }, [user?.id, pathname]);
+
+  // Kern-Tabs im Hintergrund vorladen, damit Klicks auf Kurse, Fahrplan, Felix & Konto ohne Pause umschalten.
+  useEffect(() => {
+    if (user) prefetchCoreAppRoutes();
+  }, [user]);
 
   // Wer in diesem Aufruf schon angemeldet war, hat sich abgemeldet: dann kein Hinweis auf /auth.
   const warAngemeldet = useRef(false);
@@ -139,8 +182,10 @@ export default function AppLayout() {
               <HeaderActions />
             </div>
           </header>
-          <main className={isMobileFocusRoute(pathname) ? "flex-1 min-h-0" : "flex-1 min-h-0 pb-20 md:pb-0"}>
-            <Outlet />
+          <main className={isMobileFocusRoute(pathname) ? "flex-1 min-h-0" : "flex-1 min-h-0 pb-28 md:pb-0"}>
+            <Suspense fallback={<CockpitRouteFallback />}>
+              <Outlet />
+            </Suspense>
           </main>
           <FelixCelebrationHost />
         </div>

@@ -250,12 +250,14 @@ const ScrollToTop = () => {
 };
 
 const PageFallback = () => (
-  <div className="container max-w-6xl py-12 px-4">
-    <div className="animate-pulse space-y-4">
-      <div className="h-4 w-32 bg-secondary rounded" />
-      <div className="h-8 w-2/3 bg-secondary rounded" />
-      <div className="h-4 w-1/2 bg-secondary rounded" />
-      <div className="h-32 w-full bg-secondary rounded mt-6" />
+  <div className="min-h-[100dvh] bg-background">
+    <div className="container max-w-5xl px-4 py-10">
+      <div className="animate-pulse space-y-4">
+        <div className="h-4 w-28 rounded-md bg-secondary" />
+        <div className="h-8 w-2/3 rounded-lg bg-secondary" />
+        <div className="h-4 w-1/2 rounded-md bg-secondary" />
+        <div className="mt-6 h-36 w-full rounded-2xl border border-border/60 bg-white/80" />
+      </div>
     </div>
   </div>
 );

@@ -1,6 +1,6 @@
 /**
  * Native iOS-Bridge für die GründerX-App (@capacitor/browser, @capacitor/app,
- * @capacitor/push-notifications, Web Share API).
+ * @capacitor/push-notifications, @capacitor-community/apple-sign-in, Web Share API).
  * Alle Funktionen fallen im regulären Webbrowser sicher und lautlos zurück.
  */
 import { isGruenderXIosApp, initIosApp } from "./iosApp";
@@ -8,6 +8,28 @@ import { hapticLight, hapticSuccess } from "./haptics";
 
 interface CapacitorBrowserPlugin {
   open?: (opts: { url: string; presentationStyle?: "fullscreen" | "popover"; toolbarColor?: string }) => Promise<void>;
+  close?: () => Promise<void>;
+}
+
+interface CapacitorAppleSignInResponse {
+  response?: {
+    user?: string | null;
+    email?: string | null;
+    givenName?: string | null;
+    familyName?: string | null;
+    identityToken?: string | null;
+    authorizationCode?: string | null;
+  };
+}
+
+interface CapacitorAppleSignInPlugin {
+  authorize?: (opts: {
+    clientId: string;
+    redirectURI: string;
+    scopes?: string;
+    state?: string;
+    nonce?: string;
+  }) => Promise<CapacitorAppleSignInResponse>;
 }
 
 type ListenerHandle = { remove?: () => Promise<void> | void };
@@ -61,6 +83,7 @@ interface CapacitorWindow {
       Browser?: CapacitorBrowserPlugin;
       App?: CapacitorAppPlugin;
       PushNotifications?: CapacitorPushPlugin;
+      SignInWithApple?: CapacitorAppleSignInPlugin;
     };
   };
 }
@@ -68,6 +91,31 @@ interface CapacitorWindow {
 function getPlugins() {
   if (typeof window === "undefined") return null;
   return (window as unknown as CapacitorWindow).Capacitor?.Plugins ?? null;
+}
+
+let capturedIosOAuthReturn: { search: string; hash: string } | null = null;
+
+/**
+ * Sichert `?ios_oauth_return=1` inkl. `#access_token=...` oder `?code=...`,
+ * bevor der Supabase-Client die URL im SFSafariViewController bereinigt.
+ */
+export function captureIosOAuthReturn(): void {
+  if (typeof window === "undefined") return;
+  try {
+    const search = window.location.search || "";
+    if (!search.includes("ios_oauth_return=1")) return;
+    if (isGruenderXIosApp()) return;
+    capturedIosOAuthReturn = {
+      search,
+      hash: window.location.hash || "",
+    };
+  } catch {
+    /* ignore */
+  }
+}
+
+export function getCapturedIosOAuthReturn(): { search: string; hash: string } | null {
+  return capturedIosOAuthReturn;
 }
 
 /**
@@ -88,6 +136,86 @@ export async function openExternalInIosApp(url: string): Promise<boolean> {
     return true;
   } catch {
     return false;
+  }
+}
+
+export async function closeIosBrowser(): Promise<void> {
+  if (!isGruenderXIosApp()) return;
+  try {
+    await getPlugins()?.Browser?.close?.();
+  } catch {
+    /* ignore */
+  }
+}
+
+export function hasNativeAppleSignIn(): boolean {
+  if (!isGruenderXIosApp()) return false;
+  return typeof getPlugins()?.SignInWithApple?.authorize === "function";
+}
+
+async function generateNoncePair(): Promise<{ rawNonce: string; hashedNonce: string }> {
+  const bytes = new Uint8Array(24);
+  crypto.getRandomValues(bytes);
+  const rawNonce = Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(rawNonce));
+  const hashedNonce = Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
+  return { rawNonce, hashedNonce };
+}
+
+export type NativeAppleSignInResult =
+  | {
+      status: "ok";
+      identityToken: string;
+      rawNonce: string;
+      givenName?: string;
+      familyName?: string;
+    }
+  | { status: "cancelled" }
+  | { status: "unavailable" }
+  | { status: "error"; message: string };
+
+/**
+ * Startet natives „Mit Apple anmelden“ über @capacitor-community/apple-sign-in.
+ * Fällt mit `unavailable` sauber zurück, wenn Plugin oder Entitlement noch nicht aktiv sind.
+ */
+export async function signInWithAppleNative(): Promise<NativeAppleSignInResult> {
+  if (!isGruenderXIosApp()) return { status: "unavailable" };
+  const plugin = getPlugins()?.SignInWithApple;
+  if (!plugin?.authorize) return { status: "unavailable" };
+
+  try {
+    const { rawNonce, hashedNonce } = await generateNoncePair();
+    const res = await plugin.authorize({
+      clientId: "de.gruenderx.app",
+      redirectURI: `${window.location.origin}/auth`,
+      scopes: "email name",
+      nonce: hashedNonce,
+    });
+    const identityToken = res?.response?.identityToken;
+    if (!identityToken) {
+      return { status: "error", message: "Apple hat keinen gültigen Anmeldetoken zurückgegeben." };
+    }
+    return {
+      status: "ok",
+      identityToken,
+      rawNonce,
+      givenName: res.response?.givenName || undefined,
+      familyName: res.response?.familyName || undefined,
+    };
+  } catch (err: unknown) {
+    const msg = err instanceof Error ? err.message : String(err ?? "");
+    const code = (err as { code?: unknown } | null)?.code;
+    if (
+      code === 1001 ||
+      code === "1001" ||
+      /cancel|abgebrochen|1001/i.test(msg)
+    ) {
+      return { status: "cancelled" };
+    }
+    if (/entitlement|not implemented|unimplemented|capability|1000/i.test(msg)) {
+      return { status: "unavailable" };
+    }
+    return { status: "error", message: msg || "Apple-Anmeldung fehlgeschlagen." };
   }
 }
 
@@ -243,9 +371,57 @@ export function getSavedIosPushTokenPreview(): string | null {
   }
 }
 
+async function handleIosOAuthCallbackUrl(rawUrl: string, navigate: (path: string) => void): Promise<void> {
+  await closeIosBrowser();
+  try {
+    const normalized = rawUrl.replace(/^gruenderx:\/\//i, "https://gruenderx.local/");
+    const parsed = new URL(normalized);
+    const queryParams = parsed.searchParams;
+    const hashParams = new URLSearchParams(parsed.hash.replace(/^#/, ""));
+
+    const accessToken = hashParams.get("access_token") ?? queryParams.get("access_token");
+    const refreshToken = hashParams.get("refresh_token") ?? queryParams.get("refresh_token");
+    const code = queryParams.get("code") ?? hashParams.get("code");
+
+    if (!accessToken && !code) {
+      navigate("/auth?oauth_error=1");
+      return;
+    }
+
+    const { ladeSupabase } = await import("@/integrations/supabase/lazy");
+    const supabase = await ladeSupabase();
+
+    if (accessToken && refreshToken) {
+      const { error } = await supabase.auth.setSession({
+        access_token: accessToken,
+        refresh_token: refreshToken,
+      });
+      if (error) {
+        navigate("/auth?oauth_error=1");
+        return;
+      }
+      hapticSuccess();
+      navigate("/onboarding");
+      return;
+    }
+
+    if (code) {
+      const { error } = await supabase.auth.exchangeCodeForSession(code);
+      if (error) {
+        navigate("/auth?oauth_error=1");
+        return;
+      }
+      hapticSuccess();
+      navigate("/onboarding");
+    }
+  } catch {
+    navigate("/auth?oauth_error=1");
+  }
+}
+
 /**
- * Verarbeitet Universal Links (https://gruenderx.de/...) und Custom-Scheme-Deep-Links
- * (gruenderx://...) direkt im React Router und hält die Statusleiste nach App-Resume hell.
+ * Verarbeitet Universal Links (https://gruenderx.de/...), OAuth-Rücksprünge (gruenderx://auth-callback)
+ * und Custom-Scheme-Deep-Links (gruenderx://...) direkt im React Router und hält die Statusleiste nach App-Resume hell.
  */
 export function attachIosDeepLinks(navigate: (path: string) => void): () => void {
   if (!isGruenderXIosApp()) return () => undefined;
@@ -276,6 +452,10 @@ export function attachIosDeepLinks(navigate: (path: string) => void): () => void
     "appUrlOpen",
     (event) => {
       if (!active || !event?.url) return;
+      if (/^gruenderx:\/\/auth-callback/i.test(event.url)) {
+        void handleIosOAuthCallbackUrl(event.url, navigate);
+        return;
+      }
       const target = parseInternalTarget(event.url);
       if (target) {
         hapticLight();
