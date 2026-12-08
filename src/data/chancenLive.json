@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-07T15:31:03.313Z",
+ "stand": "2026-12-08T15:35:00.059Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-07T15:29:35.057Z"
+   "letzterErfolg": "2026-12-08T15:33:38.651Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1236,
+   "roh": 1235,
    "uebernommen": 29,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 621,
-    "kein KMU-/Startup-Bezug": 494,
+    "kein KMU-/Startup-Bezug": 493,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-07T15:29:51.818Z"
+   "letzterErfolg": "2026-12-08T15:33:54.266Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,7 +27,7 @@
     "keine offene Frist": 159,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-07T15:29:55.045Z"
+   "letzterErfolg": "2026-12-08T15:33:57.855Z"
   },
   "ausschreibungen": {
    "ok": false,
@@ -40,13 +40,13 @@
    "roh": 500,
    "uebernommen": 4,
    "verworfen": {
-    "kein Gründer-Bezug": 49,
-    "älter als 45 Tage": 447
+    "kein Gründer-Bezug": 50,
+    "älter als 45 Tage": 446
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-07T15:30:44.550Z"
+   "letzterErfolg": "2026-12-08T15:34:42.776Z"
   },
   "messen": {
    "ok": true,
@@ -57,10 +57,10 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-07T15:31:03.296Z"
+   "letzterErfolg": "2026-12-08T15:35:00.045Z"
   }
  },
- "anzahl": 310,
+ "anzahl": 297,
  "eintraege": [
   {
    "id": "recht-he3yuu",
@@ -125,214 +125,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "foerderung-bund-cbor1e",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Spitzeninitiative Hochschulmedizin zur Stärkung von Transfer und Wertschöpfung",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/11/2026-11-09-bekanntmachung-hochschulmedizin.html",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie der Spitzeninitiative Hochschulmedizin zur Stärkung von Transfer und Wertschöpfung. BAnz vom 09.11.2026. Die Maßnahme erfolgt im Rahmen der Hightech Agenda Deutschland und gilt in Verbindung mit dem Rahmenprogramm Gesundheitsfors",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-10"
-  },
-  {
-   "id": "ausschreibungen-1lqx5h2",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "externer Dienstleister für Redesign zukünftige Netzwerk- und Sicherheitsarchitektur und anschließende Projektumsetzung",
-   "geber": "Kassenärztliche Vereinigung Bayerns Angebotsfrist: 07.12.2026 10:00 Veröffentlic",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/352904.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-25"
-  },
-  {
-   "id": "ausschreibungen-1c5v3ei",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Lieferung von Komponenten und Computersystemen für die Mess-Steuer-und Regelungstechnik",
-   "geber": "Technische Hochschule Wildau Angebotsfrist: 07.12.2026 10:00 Veröffentlichungsen",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263280.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "id": "ausschreibungen-l7e5pj",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "SW Eudi Wallet- Adapter",
-   "geber": "Informationstechnikzentrum Bund (ITZBund) Angebotsfrist: 07.12.2026 12:00 Veröff",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/905010.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-09"
-  },
-  {
-   "id": "ausschreibungen-11ck4bc",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Wartung DIFA Kundeninformationssysteme",
-   "geber": "Berliner Verkehrsbetriebe",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a16270d215-39b7dc881e48eff5.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-07"
-  },
-  {
-   "id": "ausschreibungen-6ccb7",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvereinbarung über Betriebsunterstützungsleistungen für den operativen IT-Betrieb",
-   "geber": "Medizinischer Dienst Westfalen-Lippe Angebotsfrist: 07.12.2026 10:00 Veröffentli",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-dabl/2026/11/54321-Tender-19ff45b8044-419e24a86250e2e.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-03"
-  },
-  {
-   "id": "ausschreibungen-5196bm",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Krankenhaus-Haftpflichtversicherung nach dem Anspruchserhebungsprinzip oder nach dem Schadenereignisprinzip inkl. UHV-Basisversicherung und Umweltschadensversicherung USV (inkl. Zusatzbaustein 1 und 2)",
-   "geber": "LA-Regio Kliniken Anstalt des öffentlichen Rechts der Stadt und des Landkreises",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/11/2aeddcc8-a530-4936-b024-d2ed3d6b04fb.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-8k1ew1",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Wartung und Reparaturen Großküchentechnik",
-   "geber": "Helmholtz-Zentrum hereon GmbH Angebotsfrist: 07.12.2026 12:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263793.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "id": "ausschreibungen-1dds5kz",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Ethernet switches",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 07.12.2026 09:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1f3d51e24-216a9a2b1e7fa127.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-24"
-  },
-  {
-   "id": "ausschreibungen-xzjc9s",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Universität zu Köln - Wartung, Inspektion, Prüfbegleitung und Reinigung von Aufzugsanlagen im Bereich Chemie - Physik",
-   "geber": "Universität zu Köln",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/230102.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "id": "ausschreibungen-7k2kt3",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Entwicklung der Virtual Reality Plattform \"Virtuelle Flusskartierung\"",
-   "geber": "Technische Hochschule Köln Angebotsfrist: 07.12.2026 12:00 Veröffentlichungsende",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/229895.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "ausschreibungen-1vhmxl5",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Fully automated in-line OCD and dimensional shape metrology system (IZM-133.3)",
-   "geber": "Fraunhofer-Gesellschaft - Einkauf B12 Angebotsfrist: 07.12.2026 08:00 Veröffentl",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a15db67cb1-61d408c4190e42e0.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-07"
-  },
-  {
-   "id": "ausschreibungen-ygkufy",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Forschungsvorhaben F2630 - Hybrides, ortsflexibles, multilokales Arbeiten? Praxis in Aktion",
-   "geber": "Bundesanstalt für Arbeitsschutz und Arbeitsmedizin Angebotsfrist: 07.12.2026 12:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/10/348094.html#track=feed-callforbids",
-   "frist": "2026-12-07",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-10-21"
   },
   {
    "id": "wettbewerbe-i7o11m",
@@ -3712,7 +3504,7 @@
    "tags": [
     "KMU"
    ],
-   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"KI-Cybersecurity-Competition\" in Kooperation mit dem AI Safety and Security Institute (AISI) Deutschland. BAnz vom 27.11.2026",
+   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"KI-Cybersecurity-Competition\" in Kooperation mit dem AI Safety and Security Institute (AISI) Deutschland. BAnz vom 27.11.2026. Zur Förderbekanntmachung „KI-Cybersecurity-Competition“ findet ",
    "_q": "foerderung-bund",
    "entdeckt": "2026-11-30"
   },
@@ -4458,7 +4250,7 @@
    "id": "foerderung-bund-1juulo8",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
-   "titel": "10. Förderaufruf für 2025 - Exportinitiative Umweltschutz (EXI)",
+   "titel": "10. Förderaufruf für 2027 - Exportinitiative Umweltschutz (EXI)",
    "geber": "Bundesregierung (Förderberatung des Bundes)",
    "url": "https://www.exportinitiative-umweltschutz.de/foerderung/antragstellende/",
    "frist": "2027-02-12",
@@ -4655,6 +4447,22 @@
    "entdeckt": "2026-11-27"
   },
   {
+   "id": "foerderung-bund-bcqms1",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Bioökonomie International (Bioeconomy International) 2028",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-07-bekanntmachung-biooekonomie-international-2028.html",
+   "frist": "2027-03-17",
+   "region": "bund",
+   "tags": [
+    "KMU"
+   ],
+   "kurz": "Richtlinie zur Förderung internationaler Verbundvorhaben im Rahmen der Nationalen Bioökonomiestrategie \"Bioökonomie International 2028\". Gefördert werden FuEuI-Vorhaben in Verbünden mit internationalen Partnern außerhalb von Europa. Das Ant",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-08"
+  },
+  {
    "id": "eu-calls-vl5ump",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -4743,22 +4551,6 @@
    "kurz": "HORIZON-EIT-2025-MOC-IBA",
    "_q": "eu-calls",
    "entdeckt": "2026-10-21"
-  },
-  {
-   "id": "foerderung-bund-12s4wj9",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "ZIM: 1. Deutsch-Italienische Ausschreibung",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.zim.de/ZIM/Redaktion/DE/Meldungen/2026/4/2026-12-15-1-gemeinsame-Ausschreibung-mit-Italien.html",
-   "frist": "2027-05-31",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Gefördert werden können FuE-Projekte, in denen neue Produkte, technische Dienstleistungen oder Verfahren mit großem Marktpotenzial entwickelt und im Anschluss an das Projekt in vermarktungsfähige Produkte überführt werden.. Die Antragstellu",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-12-07"
   },
   {
    "id": "eu-calls-1gsxce",

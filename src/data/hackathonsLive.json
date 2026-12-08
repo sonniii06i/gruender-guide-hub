@@ -1,36 +1,21 @@
 {
- "stand": "2026-12-07T15:31:07.756Z",
+ "stand": "2026-12-08T15:35:04.327Z",
  "quelle": {
   "ok": true,
-  "roh": 152,
+  "roh": 153,
   "uebernommen": 20,
   "verworfen": {
-   "nur_einladung": 11,
+   "nur_einladung": 12,
    "vor_ort_fern": 49,
-   "frist_vorbei": 7,
-   "preis_unter_5000_usd": 58,
+   "frist_vorbei": 3,
+   "preis_unter_5000_usd": 62,
    "kein_usd_betrag": 7,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-07T15:31:07.755Z"
+  "letzterErfolg": "2026-12-08T15:35:04.326Z"
  },
  "anzahl": 20,
  "eintraege": [
-  {
-   "id": "devpost-31644",
-   "titel": "Reddit’s Game of the Day Hackathon",
-   "url": "https://redditgameofday2026.devpost.com/",
-   "ende": "2026-12-08",
-   "preisUsd": 35000,
-   "geldpreise": 5,
-   "anmeldungen": 4807,
-   "ort": "Online",
-   "veranstalter": "reddit",
-   "themen": [
-    "Beginner Friendly",
-    "Gaming"
-   ]
-  },
   {
    "id": "devpost-31642",
    "titel": "AWS MSP AI Hackathon",
@@ -38,7 +23,7 @@
    "ende": "2026-12-11",
    "preisUsd": 64000,
    "geldpreise": 16,
-   "anmeldungen": 749,
+   "anmeldungen": 762,
    "ort": "Online",
    "veranstalter": "AWS",
    "themen": [
@@ -54,7 +39,7 @@
    "ende": "2026-12-15",
    "preisUsd": 50000,
    "geldpreise": 1,
-   "anmeldungen": 4045,
+   "anmeldungen": 4156,
    "ort": "Online",
    "veranstalter": "QNX",
    "themen": [
@@ -64,13 +49,29 @@
    ]
   },
   {
+   "id": "devpost-31552",
+   "titel": "UGREEN Hackathon 2026 on AI NAS",
+   "url": "https://ugreenhackathon.devpost.com/",
+   "ende": "2026-12-16",
+   "preisUsd": 46000,
+   "geldpreise": 4,
+   "anmeldungen": 2792,
+   "ort": "Online",
+   "veranstalter": "UGREEN",
+   "themen": [
+    "Lifehacks",
+    "Machine Learning/AI",
+    "Productivity"
+   ]
+  },
+  {
    "id": "devpost-30789",
    "titel": "Arbiter Hacks V1",
    "url": "https://arbiter-hacks-v1.devpost.com/",
    "ende": "2026-12-21",
    "preisUsd": 7800,
    "geldpreise": 5,
-   "anmeldungen": 1963,
+   "anmeldungen": 2018,
    "ort": "Online",
    "veranstalter": "Arbiter ",
    "themen": [
@@ -85,8 +86,8 @@
    "url": "https://codegeist2026.devpost.com/",
    "ende": "2026-12-22",
    "preisUsd": 120000,
-   "geldpreise": 1,
-   "anmeldungen": 8349,
+   "geldpreise": 7,
+   "anmeldungen": 8657,
    "ort": "Online",
    "veranstalter": "Atlassian",
    "themen": [
@@ -100,9 +101,9 @@
    "titel": "ForgeHacks December 2026",
    "url": "https://forgehacks-december-2026.devpost.com/",
    "ende": "2026-12-27",
-   "preisUsd": 11808,
+   "preisUsd": 29961,
    "geldpreise": 3,
-   "anmeldungen": 153,
+   "anmeldungen": 203,
    "ort": "Online",
    "veranstalter": "ForgeHacks",
    "themen": [
@@ -118,7 +119,7 @@
    "ende": "2026-12-31",
    "preisUsd": 15000,
    "geldpreise": 1,
-   "anmeldungen": 596,
+   "anmeldungen": 643,
    "ort": "Online",
    "veranstalter": "Zyrelyx",
    "themen": [
@@ -134,7 +135,7 @@
    "ende": "2026-12-31",
    "preisUsd": 5000,
    "geldpreise": 3,
-   "anmeldungen": 137,
+   "anmeldungen": 174,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -150,7 +151,7 @@
    "ende": "2027-01-06",
    "preisUsd": 358620,
    "geldpreise": 10,
-   "anmeldungen": 36,
+   "anmeldungen": 40,
    "ort": "Online",
    "veranstalter": "CodeTheCure",
    "themen": [
@@ -166,7 +167,7 @@
    "ende": "2027-01-10",
    "preisUsd": 15560,
    "geldpreise": 8,
-   "anmeldungen": 223,
+   "anmeldungen": 235,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -182,7 +183,7 @@
    "ende": "2027-01-11",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 4151,
+   "anmeldungen": 4569,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -197,8 +198,8 @@
    "url": "https://cloud9.devpost.com/",
    "ende": "2027-01-12",
    "preisUsd": 25000,
-   "geldpreise": 7,
-   "anmeldungen": 2453,
+   "geldpreise": 1,
+   "anmeldungen": 2583,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -212,9 +213,9 @@
    "titel": "FrostByte",
    "url": "https://frost-byte.devpost.com/",
    "ende": "2027-01-17",
-   "preisUsd": 35000,
-   "geldpreise": 5,
-   "anmeldungen": 10,
+   "preisUsd": 35025,
+   "geldpreise": 6,
+   "anmeldungen": 19,
    "ort": "Online",
    "veranstalter": "FrostByte",
    "themen": [
@@ -230,7 +231,7 @@
    "ende": "2027-01-18",
    "preisUsd": 147105,
    "geldpreise": 15,
-   "anmeldungen": 2364,
+   "anmeldungen": 2435,
    "ort": "Online",
    "veranstalter": "Cosmo Hacks",
    "themen": [
@@ -245,8 +246,8 @@
    "url": "https://twilio.devpost.com/",
    "ende": "2027-01-25",
    "preisUsd": 30000,
-   "geldpreise": 1,
-   "anmeldungen": 2046,
+   "geldpreise": 5,
+   "anmeldungen": 2381,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -262,7 +263,7 @@
    "ende": "2027-02-01",
    "preisUsd": 51000,
    "geldpreise": 19,
-   "anmeldungen": 789,
+   "anmeldungen": 823,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -278,7 +279,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 288,
+   "anmeldungen": 291,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -294,7 +295,7 @@
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 99,
+   "anmeldungen": 101,
    "ort": "Online",
    "veranstalter": "AI for Human Impact",
    "themen": [
@@ -310,7 +311,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 140,
+   "anmeldungen": 141,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -326,7 +327,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 112,
+   "anmeldungen": 123,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [
