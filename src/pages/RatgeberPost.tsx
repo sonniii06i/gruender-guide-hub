@@ -3,7 +3,8 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { ohneTitelzeile } from "@/lib/ratgeberMarkdown";
+import { faqAlsUeberschriften, faqAusMarkdown, ohneTitelzeile } from "@/lib/ratgeberMarkdown";
+import { GX_ORG_ID, SONNI_PERSON } from "@/config/entitaet";
 import { supabase } from "@/integrations/supabase/client";
 import PublicShell from "@/layouts/PublicShell";
 import { Seo } from "@/components/Seo";
@@ -192,7 +193,10 @@ const RatgeberPost = () => {
   const teilbaresBild = titelbildAbsolut(post.slug, post.hero_image_url);
   const bildMasse = titelbildMasse(post.slug, post.hero_image_url);
 
-  const [teil1, teil2] = nachErstemAbschnitt(ohneTitelzeile(post.body_md));
+  // AEO 08.12.2026: FAQ-Fragen als H3 + FAQPage-Schema (vorher fette Absätze ohne Schema).
+  const koerper = faqAlsUeberschriften(ohneTitelzeile(post.body_md));
+  const faq = faqAusMarkdown(ohneTitelzeile(post.body_md));
+  const [teil1, teil2] = nachErstemAbschnitt(koerper);
 
   return (
     <PublicShell>
@@ -217,10 +221,12 @@ const RatgeberPost = () => {
             dateModified: post.updated_at,
             // 12.11.2026 (Betreiber: „Byline Sonni Buttke“): Autor ist die verantwortliche, echte Person; dass die Texte
             // KI-gestützt entstehen, steht sichtbar am Artikelende (vorher 25.10.: Organisation „GründerX-Redaktion“ als Autor).
-            author: { "@type": "Person", name: "Sonni Buttke", jobTitle: "Gründer von GründerX", url: "https://gruenderx.de/impressum" },
-            accountablePerson: { "@type": "Person", name: "Sonni Buttke", jobTitle: "Gründer von GründerX", url: "https://gruenderx.de/impressum" },
+            // 08.12.2026: dieselbe Person-@id wie auf arbitragex.de und sonnibuttke.com (Entitäts-Cluster).
+            author: SONNI_PERSON,
+            accountablePerson: SONNI_PERSON,
             publisher: {
               "@type": "Organization",
+              "@id": GX_ORG_ID,
               name: "GründerX",
               logo: { "@type": "ImageObject", url: "https://gruenderx.de/favicon.png" },
             },
@@ -228,6 +234,17 @@ const RatgeberPost = () => {
             keywords: post.keywords.join(", "),
           },
           breadcrumbLd,
+          ...(faq.length >= 2
+            ? [{
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: faq.map((f) => ({
+                  "@type": "Question",
+                  name: f.frage,
+                  acceptedAnswer: { "@type": "Answer", text: f.antwort },
+                })),
+              }]
+            : []),
         ]}
       />
 

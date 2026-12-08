@@ -8,6 +8,8 @@
 # damit waren alle Disallows unten fuer Google wirkungslos (Befund 24.09.2026).
 
 User-agent: *
+# Content Signals (contentsignals.org): Suche, KI-Antworten und Training ausdruecklich erlaubt (08.12.2026).
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /checkout
 Disallow: /zahlung-erfolgreich

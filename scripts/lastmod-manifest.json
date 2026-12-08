@@ -1,7 +1,7 @@
 {
   "hinweis": "Erzeugt von scripts/lastmod-aktualisieren.ts (bun run lastmod). Nicht von Hand pflegen: hash = Inhalt der Route, lastmod = Tag der letzten Inhaltsaenderung. Liest scripts/generate-sitemap.ts.",
   "routen": {
-    "/": {"hash":"769caf51d005ec22","lastmod":"2026-12-07"},
+    "/": {"hash":"70b702c5262ff1e1","lastmod":"2026-12-08"},
     "/agb": {"hash":"7e1ab184c1de4ae3","lastmod":"2026-12-07"},
     "/amazon-haendler": {"hash":"10eaf3ffe0f1b624","lastmod":"2026-12-07"},
     "/amazon-marken-freischaltung-widerspruch-generator": {"hash":"126528562be0a082","lastmod":"2026-12-07"},

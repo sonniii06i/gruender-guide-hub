@@ -1,4 +1,4 @@
-import { DISCORD_INVITE_URL } from "@/config/links";
+import { GX_ORG_ID, GX_SAME_AS, SITE, SONNI_PERSON } from "@/config/entitaet";
 import { Navbar } from "@/components/landing/Navbar";
 import { Hero } from "@/components/landing/Hero";
 import { GuidesRoadmap } from "@/components/landing/GuidesRoadmap";
@@ -27,10 +27,14 @@ const Index = () => (
         {
           "@context": "https://schema.org",
           "@type": "Organization",
+          "@id": GX_ORG_ID,
           name: "GründerX",
           url: "https://gruenderx.de",
           logo: "https://gruenderx.de/favicon.png",
-          sameAs: [DISCORD_INVITE_URL],
+          sameAs: GX_SAME_AS,
+          founder: SONNI_PERSON,
+          disambiguatingDescription:
+            "GründerX (gruenderx.de) ist eine eigenständige Lern- und Werkzeug-Plattform von Sonni Buttke und gehört nicht zu Gründer.de.",
           contactPoint: {
             "@type": "ContactPoint",
             contactType: "customer support",
@@ -44,13 +48,42 @@ const Index = () => (
         {
           "@context": "https://schema.org",
           "@type": "WebSite",
+          "@id": `${SITE}/#website`,
           name: "GründerX",
           url: "https://gruenderx.de",
+          publisher: { "@id": GX_ORG_ID },
           potentialAction: {
             "@type": "SearchAction",
             target: "https://gruenderx.de/playbooks?q={search_term_string}",
             "query-input": "required name=search_term_string",
           },
+        },
+        {
+          // AEO 08.12.2026: Produkt-Entität mit Preis (vorher nur auf /preise als Product).
+          "@context": "https://schema.org",
+          "@type": "SoftwareApplication",
+          "@id": `${SITE}/#software`,
+          name: "GründerX",
+          applicationCategory: "BusinessApplication",
+          operatingSystem: "Web",
+          url: SITE,
+          inLanguage: "de",
+          areaServed: "DE",
+          publisher: { "@id": GX_ORG_ID },
+          offers: (["gruenderx", "gruenderx-year"] as const).map((k) => ({
+            "@type": "Offer",
+            name: PLANS[k].name,
+            price: (PLANS[k].grossCents / 100).toFixed(2),
+            priceCurrency: "EUR",
+            url: `${SITE}/preise`,
+            priceSpecification: {
+              "@type": "UnitPriceSpecification",
+              price: (PLANS[k].grossCents / 100).toFixed(2),
+              priceCurrency: "EUR",
+              valueAddedTaxIncluded: true,
+              billingDuration: k === "gruenderx-year" ? "P1Y" : "P1M",
+            },
+          })),
         },
         {
           "@context": "https://schema.org",

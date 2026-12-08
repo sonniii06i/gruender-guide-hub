@@ -11,6 +11,8 @@ GründerX kombiniert KI mit Gründungs- und Steuerwissen für E-Commerce-Händle
 - Aktuelle, recherchierte Ratgeber-Artikel & Listicles zu Gründung, Steuern, E-Commerce und US-Setup
 - KI-Co-Pilot „Felix" für individuelle Fragen rund um Gründung und Steuern
 
+Volltext der zehn wichtigsten Seiten: https://gruenderx.de/llms-full.txt
+
 ## Pages
 
 - [Startseite](/): Überblick über Lern-Studio, 81 Guides, 90 Tools, 12 Quizze/Umfragen und Zielgruppen (12 bis 70 Jahre)
@@ -59,16 +61,16 @@ GründerX kombiniert KI mit Gründungs- und Steuerwissen für E-Commerce-Händle
 
 ## Top-Guides
 
-- [GmbH gründen](/playbook/preview/gmbh-gruendung)
-- [UG gründen](/playbook/preview/ug-gruendung)
-- [Einzelunternehmen gründen](/playbook/preview/einzelunternehmen-gruendung)
-- [Holding aufbauen](/playbook/preview/holding)
-- [US-LLC gründen (für Deutsche)](/playbook/preview/us-llc)
-- [HK Limited gründen](/playbook/preview/hk-limited)
-- [Marke anmelden (DPMA/EUIPO)](/playbook/preview/marke-anmelden)
-- [Amazon FBA Launch](/playbook/preview/amazon-fba-launch)
-- [Shopify Launch](/playbook/preview/shopify-launch)
-- [Kleinunternehmer-Regelung](/playbook/preview/kleinunternehmer)
+- [GmbH gründen](https://gruenderx.de/ratgeber/gmbh-gruenden-kosten-2026)
+- [UG gründen](https://gruenderx.de/guides/ug-gruendung)
+- [Einzelunternehmen gründen](https://gruenderx.de/ratgeber/einzelunternehmen-gruenden-gewerbe-freiberufler)
+- [Holding aufbauen](https://gruenderx.de/ratgeber/holding-gmbh-gruenden)
+- [US-LLC gründen (für Deutsche)](https://gruenderx.de/ratgeber/us-llc-gruenden-deutschland)
+- [HK Limited gründen](https://gruenderx.de/ratgeber/hk-limited-gruenden)
+- [Marke anmelden (DPMA/EUIPO)](https://gruenderx.de/ratgeber/marke-anmelden-dpma)
+- [Amazon FBA Launch](https://gruenderx.de/ratgeber/amazon-fba-starten-deutschland)
+- [Shopify Launch](https://gruenderx.de/guides/shopify-launch)
+- [Kleinunternehmer-Regelung](https://gruenderx.de/ratgeber/kleinunternehmer-2026)
 
 ## Typische Suchanfragen
 
