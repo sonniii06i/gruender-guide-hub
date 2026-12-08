@@ -143,7 +143,7 @@ export const Features = () => (
           </div>
         </Link>
 
-        {/* Kachel 5: 210 Anbieter-Vergleich */}
+        {/* Kachel 5: Anbieter-Vergleich */}
         <Link
           to="/anbieter"
           className="gx-card gx-card-hover press flex flex-col justify-between gap-4 p-6 lg:col-span-4"

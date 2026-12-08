@@ -10,17 +10,25 @@ import { describe, expect, it } from "vitest";
 const robots = readFileSync("public/robots.txt", "utf8");
 const llms = readFileSync("public/llms.txt", "utf8");
 
-function sperrenFuerAlle(txt: string): string[] {
-  const sperren: string[] = [];
+type Regel = { art: "allow" | "disallow"; pfad: string };
+
+function regelnFuerAlle(txt: string): Regel[] {
+  const regeln: Regel[] = [];
   let inStern = false;
   for (const roh of txt.split("\n")) {
     const zeile = roh.replace(/#.*/, "").trim();
     const ua = /^user-agent:\s*(.+)$/i.exec(zeile);
     if (ua) { inStern = ua[1].trim() === "*"; continue; }
-    const d = /^disallow:\s*(\S+)/i.exec(zeile);
-    if (inStern && d) sperren.push(d[1]);
+    const r = /^(allow|disallow):\s*(\S+)/i.exec(zeile);
+    if (inStern && r) regeln.push({ art: r[1].toLowerCase() as Regel["art"], pfad: r[2] });
   }
-  return sperren;
+  return regeln;
+}
+
+/** Wie Google: die längste passende Regel gewinnt, bei Gleichstand Allow. */
+export function gesperrt(regeln: Regel[], pfad: string): boolean {
+  const treffer = regeln.filter((r) => pfad.startsWith(r.pfad)).sort((a, b) => b.pfad.length - a.pfad.length || (a.art === "allow" ? -1 : 1));
+  return treffer[0]?.art === "disallow";
 }
 
 function eigenePfade(txt: string): string[] {
@@ -34,17 +42,23 @@ function eigenePfade(txt: string): string[] {
 }
 
 describe("llms.txt gegen robots.txt", () => {
-  const sperren = sperrenFuerAlle(robots);
+  const regeln = regelnFuerAlle(robots);
   const pfade = eigenePfade(llms);
 
   it("findet Sperren und Links", () => {
-    expect(sperren.length).toBeGreaterThan(5);
+    expect(regeln.filter((r) => r.art === "disallow").length).toBeGreaterThan(5);
     expect(pfade.length).toBeGreaterThan(20);
   });
 
   it("verlinkt keinen gesperrten Pfad", () => {
-    const gesperrt = pfade.filter((p) => sperren.some((s) => p.startsWith(s)));
-    expect(gesperrt).toEqual([]);
+    expect(pfade.filter((p) => gesperrt(regeln, p))).toEqual([]);
+  });
+
+  it("Anbieter-Kategorien offen, Testberichte gesperrt (längste Regel gewinnt)", () => {
+    expect(gesperrt(regeln, "/anbieter")).toBe(false);
+    expect(gesperrt(regeln, "/anbieter/kategorie/banking-de")).toBe(false);
+    expect(gesperrt(regeln, "/anbieter/qonto")).toBe(true);
+    expect(gesperrt(regeln, "/playbook/preview/x")).toBe(true);
   });
 
   it("robots.txt hat nur die *-Gruppe (keine Bot-Einzelgruppen, die die Sperren aushebeln)", () => {

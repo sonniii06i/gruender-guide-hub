@@ -43,7 +43,7 @@ export function isMobileFocusRoute(pathname: string): boolean {
 const MEHR_BEREICHE = [
   { to: "/quiz", label: "Quizze & Checks", sub: "Kurz-Checks mit Bonus-XP", icon: Sparkles, tint: "bg-[#ECF8F3] text-brand-green" },
   { to: "/cockpit/steuer", label: "Steuern & Fristen", sub: "USt, EÜR, Kalender & Stichtage", icon: Calculator, tint: "bg-[#EEF2F9] text-primary" },
-  { to: "/anbieter", label: "Anbieter-Vergleich", sub: `${ANBIETER_ANZAHL} Anbieter in ${ANBIETER_KATEGORIEN} Kategorien`, icon: Trophy, tint: "bg-[#FDF6E7] text-[#B45309]" },
+  { to: "/cockpit/anbieter", label: "Anbieter-Vergleich", sub: `${ANBIETER_ANZAHL} Anbieter in ${ANBIETER_KATEGORIEN} Kategorien`, icon: Trophy, tint: "bg-[#FDF6E7] text-[#B45309]" },
   { to: "/cockpit/chancen-radar", label: "Chancen & Förderung", sub: "Zuschüsse, Credits & Wettbewerbe", icon: Target, tint: "bg-[#EDF4FF] text-[#1E40AF]" },
   { to: "/gruender-events", label: "Events & Netzwerk", sub: "Termine, Radar & Mitgründer-Börse", icon: CalendarDays, tint: "bg-[#F3EEFE] text-[#5B21B6]" },
 ];

@@ -59,7 +59,7 @@ import { cn } from "@/lib/utils";
 
 const MOBILE_QUICK_ACTIONS = [
   { to: "/cockpit/steuer", label: "Steuern", icon: Calculator, bg: "bg-[#EDF4FF]", fg: "text-[#1E40AF]" },
-  { to: "/anbieter", label: "Anbieter", icon: Building2, bg: "bg-[#ECF8F3]", fg: "text-brand-green" },
+  { to: "/cockpit/anbieter", label: "Anbieter", icon: Building2, bg: "bg-[#ECF8F3]", fg: "text-brand-green" },
   { to: "/cockpit/chancen-radar", label: "Förderung", icon: Sparkles, bg: "bg-[#FDF6E7]", fg: "text-[#B45309]" },
   { to: "/quiz", label: "Quizze", icon: Trophy, bg: "bg-[#F3EEFF]", fg: "text-[#6D28D9]" },
   { to: "/gruender-events", label: "Events", icon: CalendarDays, bg: "bg-[#FFF1F2]", fg: "text-[#BE123C]" },
@@ -108,7 +108,7 @@ const TOP_QUICK_TOOLS = [
     fg: "text-[#BE123C]",
   },
   {
-    to: "/anbieter",
+    to: "/cockpit/anbieter",
     title: "Anbieter-Vergleich",
     sub: `${ANBIETER_ANZAHL} Anbieter in ${ANBIETER_KATEGORIEN} Kategorien`,
     icon: Building2,

@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { faqAlsUeberschriften, faqAusMarkdown, ohneTitelzeile } from "@/lib/ratgeberMarkdown";
+import { faqAlsUeberschriften, faqAusMarkdown, ohneTitelzeile, quellenAusMarkdown } from "@/lib/ratgeberMarkdown";
 import { GX_ORG_ID, SONNI_PERSON, SONNI_PERSON_ID } from "@/config/entitaet";
 import { supabase } from "@/integrations/supabase/client";
 import PublicShell from "@/layouts/PublicShell";
@@ -196,6 +196,7 @@ const RatgeberPost = () => {
   // AEO 08.12.2026: FAQ-Fragen als H3 + FAQPage-Schema (vorher fette Absätze ohne Schema).
   const koerper = faqAlsUeberschriften(ohneTitelzeile(post.body_md));
   const faq = faqAusMarkdown(ohneTitelzeile(post.body_md));
+  const quellen = quellenAusMarkdown(post.body_md);
   const [teil1, teil2] = nachErstemAbschnitt(koerper);
 
   return (
@@ -232,6 +233,9 @@ const RatgeberPost = () => {
             },
             mainEntityOfPage: { "@type": "WebPage", "@id": url },
             keywords: post.keywords.join(", "),
+            ...(quellen.length
+              ? { citation: quellen.map((q) => ({ "@type": "CreativeWork", name: q.name, url: q.url })) }
+              : {}),
           },
           breadcrumbLd,
           ...(faq.length >= 2

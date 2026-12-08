@@ -252,7 +252,7 @@
     { "source": "/playbooks", "destination": "/app-shell.html" },
     { "source": "/playbook/preview/:slug", "destination": "/app-shell.html" },
     { "source": "/playbook/:runId", "destination": "/app-shell.html" },
-    { "source": "/anbieter", "destination": "/app-shell.html" },
+    { "source": "/cockpit/anbieter", "destination": "/app-shell.html" },
     { "source": "/anbieter/:slug", "destination": "/app-shell.html" },
     { "source": "/felix", "destination": "/app-shell.html" },
     { "source": "/felix/chats", "destination": "/app-shell.html" },

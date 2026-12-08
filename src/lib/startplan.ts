@@ -360,7 +360,7 @@ export function empfohleneVergleiche(profil: PlanProfil, anzahl = 4): VergleichT
   return liste.filter((v) => (gesehen.has(v.kategorie) ? false : (gesehen.add(v.kategorie), true))).slice(0, anzahl);
 }
 
-export const vergleichRoute = (kategorie: string) => `/anbieter?cat=${encodeURIComponent(kategorie).replace(/%20/g, "+")}`;
+export const vergleichRoute = (kategorie: string) => `/cockpit/anbieter?cat=${encodeURIComponent(kategorie).replace(/%20/g, "+")}`;
 
 // ───────────────────────── Fragen an Felix ─────────────────────────
 

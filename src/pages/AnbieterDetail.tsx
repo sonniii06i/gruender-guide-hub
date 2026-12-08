@@ -76,7 +76,7 @@ const AnbieterDetail = () => {
           description="Vielleicht wurde er umbenannt oder entfernt. Im Vergleich findest du alle aktuellen Anbieter nach Kategorie."
           action={
             <Button asChild variant="outline">
-              <Link to="/anbieter">
+              <Link to="/cockpit/anbieter">
                 <ArrowLeft className="mr-1.5 h-4 w-4" aria-hidden="true" /> Zurück zum Vergleich
               </Link>
             </Button>
@@ -161,13 +161,13 @@ const AnbieterDetail = () => {
       {/* Breadcrumb-Navigation zurück zur Kategorie */}
       <div className="mb-4 flex flex-wrap items-center gap-2 text-sm">
         <Button asChild variant="ghost" size="sm" className="-ml-2 text-muted-foreground hover:text-foreground">
-          <Link to="/anbieter">
+          <Link to="/cockpit/anbieter">
             <ArrowLeft className="mr-1 h-4 w-4" aria-hidden="true" /> Alle Anbieter
           </Link>
         </Button>
         <span className="text-muted-foreground" aria-hidden="true">/</span>
         <Link
-          to={`/anbieter?cat=${encodeURIComponent(p.category)}`}
+          to={`/cockpit/anbieter?cat=${encodeURIComponent(p.category)}`}
           className="font-medium text-accent-blue hover:underline"
         >
           {p.category}
@@ -416,7 +416,7 @@ const AnbieterDetail = () => {
               </div>
               <div className="mt-4 text-right">
                 <Link
-                  to={`/anbieter?cat=${encodeURIComponent(p.category)}`}
+                  to={`/cockpit/anbieter?cat=${encodeURIComponent(p.category)}`}
                   className="inline-flex items-center gap-1 text-xs font-semibold text-accent-blue hover:underline"
                 >
                   Alle Anbieter in {p.category} ansehen <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

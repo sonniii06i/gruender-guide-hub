@@ -184,7 +184,7 @@ export const ROADMAP_TASKS: RoadmapTask[] = [
     ],
     zeitaufwand: "30-60 Min",
     kostenHint: "0-15 €/Mon",
-    toolLink: { route: "/anbieter?cat=Banking%20DE", label: "Banking-Anbieter vergleichen" },
+    toolLink: { route: "/cockpit/anbieter?cat=Banking%20DE", label: "Banking-Anbieter vergleichen" },
     triggers: {},
   },
   {

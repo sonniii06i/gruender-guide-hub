@@ -70,3 +70,38 @@ export function faqAusMarkdown(md: string): { frage: string; antwort: string }[]
     .map((p) => ({ frage: p.frage, antwort: klartext(p.antwort.join("\n")) }))
     .filter((p) => p.antwort.length > 0);
 }
+
+/**
+ * AEO 08.12.2026: Links im Abschnitt „Quellen“ (auch „Quellen und Rechtsgrundlagen“,
+ * „Rechtsgrundlagen“, „Weiterführende Links“) → `citation` im Article-Schema.
+ * Nur externe http(s)-Adressen, jede einmal; der Abschnitt endet an der nächsten
+ * Überschrift gleicher oder höherer Ebene. Fett gesetzte Kopfzeile („**Quellen:**“) zählt mit.
+ */
+const QUELLEN_KOPF = /^(?:(#{1,6})[ \t]+|\*\*)(Quellen|Rechtsgrundlagen|Quellen und Rechtsgrundlagen|Weiterführende (?:Links|Quellen)|Amtliche Quellen)\b/i;
+
+export function quellenAusMarkdown(md: string): { name: string; url: string }[] {
+  const aus: { name: string; url: string }[] = [];
+  const gesehen = new Set<string>();
+  let ebene = 0;
+  for (const zeile of md.split("\n")) {
+    const h = UEBERSCHRIFT.exec(zeile);
+    const kopf = QUELLEN_KOPF.exec(zeile);
+    if (kopf) {
+      ebene = kopf[1] ? kopf[1].length : 7;
+    } else if (h && ebene && h[1].length <= Math.min(ebene, 6)) ebene = 0;
+    if (!ebene) continue;
+    for (const m of zeile.matchAll(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)|(?<!\()(https?:\/\/[^\s)<>\]]+)/g)) {
+      const url = (m[2] ?? m[3]).replace(/[.,;:]+$/, "");
+      let host: string;
+      try {
+        host = new URL(url).hostname.replace(/^www\./, "");
+      } catch {
+        continue;
+      }
+      if (/(^|\.)gruenderx\.de$/i.test(host) || gesehen.has(url)) continue;
+      gesehen.add(url);
+      aus.push({ name: klartext(m[1] ?? host), url });
+    }
+  }
+  return aus;
+}

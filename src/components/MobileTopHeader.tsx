@@ -22,8 +22,8 @@ function resolveMobileHeader(pathname: string, search: string): MobileHeaderMeta
   if (pathname.startsWith("/playbook/")) return { title: "Kurs", backTo: "/playbooks" };
   if (pathname === "/felix") return { title: "Felix", backTo: "/dashboard" };
   if (pathname.startsWith("/felix/")) return { title: "Meine Chats", backTo: "/felix" };
-  if (pathname === "/anbieter") return { title: "Anbieter-Vergleich" };
-  if (pathname.startsWith("/anbieter/")) return { title: "Anbieter", backTo: "/anbieter" };
+  if (pathname === "/cockpit/anbieter") return { title: "Anbieter-Vergleich" };
+  if (pathname.startsWith("/anbieter/")) return { title: "Anbieter", backTo: "/cockpit/anbieter" };
   if (pathname === "/quiz") return { title: "Quizze & Checks", backTo: "/dashboard" };
   if (pathname.startsWith("/quiz/")) return { title: "Kurz-Check", backTo: "/quiz" };
   if (pathname.startsWith("/cockpit/steuer") || pathname.startsWith("/cockpit/ust") || pathname.startsWith("/cockpit/anlage") || pathname.startsWith("/cockpit/quartals") || pathname.startsWith("/cockpit/aktuell")) {

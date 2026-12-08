@@ -11,6 +11,7 @@ import { PLANS, VAT_RATE, formatEurCents, NOT_INCLUDED } from "@/config/pricing"
 import { START_ANGEBOT } from "@/utils/startAngebot";
 import { EST_HONORAR, EUER_HONORAR, EUER_HONORAR_50K, STBVV, STBVV_EST, VERGLEICH_STAND } from "@/data/vergleichWege";
 import { ANBIETER_ANZAHL, ANBIETER_KATEGORIEN } from "@/data/kennzahlen";
+import { SONNI_PERSON } from "@/config/entitaet";
 
 /**
  * /vergleich/gruendung-selbst-steuerberater-gruenderx – Vergleichsseite (08.11.2026, im Index erwünscht). Szalinski:
@@ -98,7 +99,8 @@ const FAQ: { q: string; a: string }[] = [
   { q: "Kann ich GründerX und Steuerberater kombinieren?", a: "Ja. GründerX hilft dir, vorbereitet zum Termin zu kommen und Belege, Fristen und Anmeldungen im Griff zu haben. Nicht enthalten: " + NOT_INCLUDED },
 ];
 
-const AUTOR = { "@type": "Person", name: "Sonni Buttke", jobTitle: "Gründer von GründerX", url: `${SITE}/impressum` };
+// 08.12.2026: dieselbe Person-@id wie überall (Entitäts-Cluster), nur hier voll definiert.
+const AUTOR = SONNI_PERSON;
 
 const VergleichWege = () => (
   <div className="min-h-screen bg-background">
@@ -207,8 +209,8 @@ const VergleichWege = () => (
           <Link to="/anbieter/sevdesk" className="underline underline-offset-2 hover:text-foreground">sevdesk</Link>,{" "}
           <Link to="/anbieter/accountable" className="underline underline-offset-2 hover:text-foreground">Accountable</Link> und{" "}
           <Link to="/anbieter/wiso-meinbuero" className="underline underline-offset-2 hover:text-foreground">WISO MeinBüro</Link>.
-          Den Überblick gibt der{" "}
-          <Link to="/tools/vergleich-buchhaltung" className="underline underline-offset-2 hover:text-foreground">Buchhaltungs-Vergleich</Link>.
+          Den Überblick mit Einstiegspreisen gibt die öffentliche Seite{" "}
+          <Link to="/anbieter/kategorie/buchhaltung" className="underline underline-offset-2 hover:text-foreground">Buchhaltungssoftware im Vergleich</Link>.
         </p>
       </section>
 

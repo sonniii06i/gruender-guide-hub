@@ -39,6 +39,8 @@ import { BUERO } from "../src/data/buero/katalog";
 import { QUIZZES } from "../src/data/quizzes";
 import { LISTICLES } from "../src/data/listicles";
 import { EIGENE_DATUMSLOGIK, festeRouten } from "./generate-sitemap";
+import { kategorieAusSlug } from "../src/lib/anbieterOeffentlich";
+import { GEWERBE_LAENDER } from "../src/data/gewerbeLaender";
 
 export const WURZEL = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const MANIFEST_DATEI = "scripts/lastmod-manifest.json";
@@ -94,6 +96,12 @@ export interface Manifest {
 /** Eigene Seitenkomponenten: Route → Dateien, deren Inhalt die Seite ausmacht. */
 const SEITEN: Record<string, string[]> = {
   "/": ["src/pages/Index.tsx"],
+  "/anbieter": ["src/pages/anbieter/AnbieterUebersicht.tsx", "src/lib/anbieterOeffentlich.ts"],
+  "/was-ist-gruenderx": ["src/pages/aeo/WasIstGruenderx.tsx"],
+  "/leistungen": ["src/pages/aeo/Leistungen.tsx", "src/config/pricing.ts"],
+  "/vergleich/gruenderx-vs-gruender-de": ["src/pages/aeo/VergleichGruenderDe.tsx"],
+  "/u18-gruenden/gewerbe-anmelden": ["src/pages/aeo/U18GewerbeAnmelden.tsx"],
+  "/gewerbe-anmelden": ["src/pages/aeo/GewerbeAnmeldenUebersicht.tsx", "src/data/gewerbeLaender.ts"],
   "/preise": ["src/pages/Preise.tsx"],
   "/tools": ["src/pages/Tools.tsx"],
   "/guides": ["src/pages/GuidesIndex.tsx"],
@@ -275,6 +283,21 @@ function standEinerRoute(path: string): RoutenStand | null {
       hash: sha(["listicle", json(l)]),
       quellen: ["src/data/listicles.ts"],
     };
+  }
+
+  // Gewerbeanmeldung je Bundesland: der Datensatz des Landes + die Seitenkomponente.
+  if ((m = path.match(/^\/gewerbe-anmelden\/([^/]+)$/))) {
+    const l = GEWERBE_LAENDER.find((x) => x.slug === m![1]);
+    if (!l) return null;
+    return { hash: sha(["gewerbe-land", json(l), lies("src/pages/aeo/GewerbeAnmeldenLand.tsx")]), quellen: ["src/data/gewerbeLaender.ts", "src/pages/aeo/GewerbeAnmeldenLand.tsx"] };
+  }
+
+  // Öffentliche Anbieter-Kategorie: nur die Daten, die die Seite zeigt (Preise, Taglines, Einschätzung).
+  if ((m = path.match(/^\/anbieter\/kategorie\/([^/]+)$/))) {
+    const k = kategorieAusSlug(m[1]);
+    if (!k) return null;
+    const zeilen = k.anbieter.map((p) => [p.slug, p.name, p.tagline, p.starting, p.region, p.rating]);
+    return { hash: sha(["anbieter-kategorie", k.name, json(zeilen)]), quellen: ["src/data/anbieter.ts"] };
   }
 
   const dateien = SEITEN[path];

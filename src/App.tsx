@@ -16,6 +16,14 @@ import { attachIosDeepLinks } from "./lib/iosBridge";
 
 // Alle großen Routen lazy laden, damit eingeloggte Nutzer auf /dashboard nie die Marketing-Startseite mitladen müssen.
 const Index = lazy(() => import("./pages/Index.tsx"));
+const AnbieterUebersicht = lazy(() => import("./pages/anbieter/AnbieterUebersicht.tsx"));
+const AnbieterKategorie = lazy(() => import("./pages/anbieter/AnbieterKategorie.tsx"));
+const WasIstGruenderx = lazy(() => import("./pages/aeo/WasIstGruenderx.tsx"));
+const Leistungen = lazy(() => import("./pages/aeo/Leistungen.tsx"));
+const VergleichGruenderDe = lazy(() => import("./pages/aeo/VergleichGruenderDe.tsx"));
+const U18GewerbeAnmelden = lazy(() => import("./pages/aeo/U18GewerbeAnmelden.tsx"));
+const GewerbeAnmeldenUebersicht = lazy(() => import("./pages/aeo/GewerbeAnmeldenUebersicht.tsx"));
+const GewerbeAnmeldenLand = lazy(() => import("./pages/aeo/GewerbeAnmeldenLand.tsx"));
 const Auth = lazy(() => import("./pages/Auth.tsx"));
 const Willkommen = lazy(() => import("./pages/Willkommen.tsx"));
 const ZahlungErfolgreich = lazy(() => import("./pages/ZahlungErfolgreich.tsx"));
@@ -393,7 +401,7 @@ const App = () => (
                 <Route path="/playbooks" element={<PaywallGate title="Alle Guides"><Playbooks /></PaywallGate>} />
                 <Route path="/playbook/preview/:slug" element={<PaywallGate title="Guide"><PlaybookPreview /></PaywallGate>} />
                 <Route path="/playbook/:runId" element={<PaywallGate title="Guide"><PlaybookRun /></PaywallGate>} />
-                <Route path="/anbieter" element={<PaywallGate title="Anbieter-Vergleich"><Anbieter /></PaywallGate>} />
+                <Route path="/cockpit/anbieter" element={<PaywallGate title="Anbieter-Vergleich"><Anbieter /></PaywallGate>} />
                 <Route path="/anbieter/:slug" element={<PaywallGate title="Anbieter-Vergleich"><AnbieterDetail /></PaywallGate>} />
                 <Route path="/felix" element={<PaywallGate title="Felix-Chat"><FelixChat /></PaywallGate>} />
                 <Route path="/felix/chats" element={<PaywallGate title="Chatverlauf"><FelixChatsOverview /></PaywallGate>} />
@@ -449,6 +457,16 @@ const App = () => (
               <Route path="/tiktok-shop" element={<ZielgruppeLanding slug="tiktok-shop" />} />
               <Route path="/amazon-haendler" element={<ZielgruppeLanding slug="amazon-haendler" />} />
               <Route path="/u18-gruenden" element={<ZielgruppeLanding slug="u18-gruenden" />} />
+              {/* Öffentlicher Anbieter-Vergleich (AEO 08.12.2026): Übersicht + Kategorieseiten, Mitglieder → /cockpit/anbieter */}
+              <Route path="/anbieter" element={<AnbieterUebersicht />} />
+              <Route path="/anbieter/kategorie/:slug" element={<AnbieterKategorie />} />
+              {/* AEO-Konzeptseiten (Betreiber-Freigabe 08.12.2026) */}
+              <Route path="/was-ist-gruenderx" element={<WasIstGruenderx />} />
+              <Route path="/leistungen" element={<Leistungen />} />
+              <Route path="/vergleich/gruenderx-vs-gruender-de" element={<VergleichGruenderDe />} />
+              <Route path="/u18-gruenden/gewerbe-anmelden" element={<U18GewerbeAnmelden />} />
+              <Route path="/gewerbe-anmelden" element={<GewerbeAnmeldenUebersicht />} />
+              <Route path="/gewerbe-anmelden/:land" element={<GewerbeAnmeldenLand />} />
               <Route path="/studenten-azubis" element={<ZielgruppeLanding slug="studenten-azubis" />} />
               <Route path="/nebengewerbe" element={<ZielgruppeLanding slug="nebengewerbe" />} />
               <Route path="/webseite-und-app" element={<ZielgruppeLanding slug="webseite-und-app" />} />

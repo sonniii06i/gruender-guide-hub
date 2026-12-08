@@ -123,7 +123,7 @@ export const FelixFragen = ({ profil }: { profil: PlanProfil }) => (
 // ───────────────────────── Anbieter-Vergleiche ─────────────────────────
 
 export const VergleichTipps = ({ profil }: { profil: PlanProfil }) => (
-  <Karte titel="Anbieter vergleichen" icon={Scale} aktion={<KartenLink to="/anbieter"><span aria-hidden="true">Alle {ANBIETER_KATEGORIEN}</span><span className="sr-only">Alle {ANBIETER_KATEGORIEN} Kategorien im Anbieter-Vergleich</span></KartenLink>}>
+  <Karte titel="Anbieter vergleichen" icon={Scale} aktion={<KartenLink to="/cockpit/anbieter"><span aria-hidden="true">Alle {ANBIETER_KATEGORIEN}</span><span className="sr-only">Alle {ANBIETER_KATEGORIEN} Kategorien im Anbieter-Vergleich</span></KartenLink>}>
     <ul className="divide-y divide-border">
       {empfohleneVergleiche(profil).map((v) => (
         <li key={v.kategorie}>

@@ -174,7 +174,7 @@ export function AppSidebar() {
               <Item to="/playbooks" icon={GraduationCap} label="Kurse & Guides" hint="Alle 81 Kurse" active={isKurse} dataTour="gruppe-lernen" />
               <Item to="/dashboard?view=tools" icon={Wrench} label="Tools & Rechner" hint="90 Rechner & Wizards" active={isTools} dataTour="gruppe-werkzeuge" />
               <Item to="/cockpit/steuer" icon={Calculator} label="Steuern & Fristen" hint="Steuer-Dashboard & Kalender" active={isSteuer} />
-              <Item to="/anbieter" icon={Trophy} label="Anbieter-Vergleich" hint={`${ANBIETER_ANZAHL} Anbieter`} active={pathname === "/anbieter" || pathname.startsWith("/anbieter/")} />
+              <Item to="/cockpit/anbieter" icon={Trophy} label="Anbieter-Vergleich" hint={`${ANBIETER_ANZAHL} Anbieter`} active={pathname === "/cockpit/anbieter" || pathname.startsWith("/anbieter/")} />
               <Item to="/felix" icon={MessageSquare} label="Felix fragen" hint="KI-Co-Pilot & Chats" active={pathname === "/felix" || pathname.startsWith("/felix/")} />
               {isAdmin && <Item to="/admin" icon={Shield} label="Admin" active={pathname === "/admin"} />}
             </SidebarMenu>
