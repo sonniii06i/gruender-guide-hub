@@ -185,9 +185,9 @@ export function getMascotMood(input: {
   };
 }
 
-/** Trockene Duolingo-Feiertexte für abgeschlossene Lektionen, Guides und Quizze. */
+/** Trockene Duolingo-Feiertexte für abgeschlossene Lektionen, Guides, Tages-Checks und Quizze. */
 export function getCelebrationCopy(input: {
-  kind: "step" | "guide" | "quiz";
+  kind: "step" | "guide" | "quiz" | "daily" | "roadmap";
   earnedXp: number;
   streak: number;
   newBadges: string[];
@@ -204,6 +204,24 @@ export function getCelebrationCopy(input: {
       subline: input.title
         ? `${input.title} abgeschlossen (+${input.earnedXp} XP).`
         : `Kurs komplett abgeschlossen (+${input.earnedXp} XP).`,
+      badgeTitles,
+    };
+  }
+
+  if (input.kind === "daily") {
+    return {
+      mood: "cheer",
+      headline: input.streak >= 2 ? `Tages-Check drin. ${input.streak} Tage Serie.` : "Tages-Check bestanden.",
+      subline: `+${input.earnedXp} XP gutgeschrieben. So bleibst du locker im Takt.`,
+      badgeTitles,
+    };
+  }
+
+  if (input.kind === "roadmap") {
+    return {
+      mood: "cheer",
+      headline: input.title ? `${shortenStep(input.title)} erledigt.` : "Fahrplan-Schritt abgehakt.",
+      subline: `+${input.earnedXp} XP gutgeschrieben. Ein Punkt weniger auf dem Zettel.`,
       badgeTitles,
     };
   }
@@ -227,6 +245,44 @@ export function getCelebrationCopy(input: {
     subline: `+${input.earnedXp} XP gutgeschrieben. Der nächste Schritt wartet schon.`,
     badgeTitles,
   };
+}
+
+/** Kurze, trockene Antworten beim Antippen von Mini-Chef Felix im Dashboard. */
+export function getFelixTapReaction(mood: MascotMood, tapCount: number, nextStep?: string | null): string {
+  const step = shortenStep(nextStep);
+  const pools: Record<MascotMood, string[]> = {
+    ready: [
+      `Kaffee steht. Als Erstes: ${step}.`,
+      "Fünf Minuten heute sparen dir nächste Woche zwei Stunden.",
+      "Ein Haken nach dem anderen. Der Papierkram rennt nicht weg.",
+    ],
+    cheer: [
+      "Läuft sauber. Heute abgeliefert.",
+      "Serie steht. Hol dir noch den Tages-Check oder mach direkt weiter.",
+      "So gefällt mir das: erst machen, dann Kaffee.",
+    ],
+    nudge: [
+      `${step} wartet immer noch. Mein Mittagsschlaf auch.`,
+      "Zwei Klicks, +100 XP und der Kopf ist wieder frei.",
+      "Ich schau auf die Uhr, du machst kurz den nächsten Haken.",
+    ],
+    slump: [
+      "Mein Kaffee ist kalt. Ein einziger Schritt reicht fürs Comeback.",
+      `Komm, wir ziehen ${step} in drei Minuten zusammen durch.`,
+      "Kein Stress wegen der Pause. Hauptsache, du steigst heute wieder ein.",
+    ],
+    overwhelmed: [
+      "Atmen. Wir sortieren den Stapel von oben nach unten.",
+      `Vergiss den Rest für heute: nur ${step}.`,
+      "Behördendeutsch klären wir zusammen im Chat, wenn du hängst.",
+    ],
+    working: [
+      "Ich rechne schon mal mit. Mach ruhig im eigenen Tempo.",
+      "Guter Fokus. Direkt abhaken, sobald du durch bist.",
+    ],
+  };
+  const list = pools[mood] ?? pools.ready;
+  return list[Math.abs(tapCount) % list.length];
 }
 
 /** Einzeiler für den Felix-Chat-Startzustand, abgestimmt auf den aktuellen Stand. */

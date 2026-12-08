@@ -1,8 +1,11 @@
 import { describe, expect, it, beforeEach } from "vitest";
 import {
+  awardDailyCheckXp,
   awardQuizXp,
+  awardRoadmapStepXp,
   awardStepXp,
   FELIX_CELEBRATION_EVENT,
+  getTodayXp,
   type FelixCelebrationDetail,
   type GamificationState,
 } from "@/lib/gamification";
@@ -11,6 +14,7 @@ import {
   getCelebrationCopy,
   getChatEmptyLine,
   getDemoMood,
+  getFelixTapReaction,
   getMascotMood,
 } from "@/lib/mascotMood";
 
@@ -108,6 +112,16 @@ describe("Duolingo-Zustandsmaschine (mascotMood)", () => {
       expect(events[0].earnedXp).toBe(100);
       expect(events[1].kind).toBe("quiz");
       expect(events[1].earnedXp).toBe(150);
+
+      const roadmapRes = awardRoadmapStepXp("step-gewerbe", { userId: "u-test", title: "Gewerbe anmelden" });
+      expect(roadmapRes.earnedXp).toBe(100);
+      // Zweiter Aufruf für denselben Fahrplan-Schritt vergibt keine doppelten XP
+      expect(awardRoadmapStepXp("step-gewerbe", { userId: "u-test" }).earnedXp).toBe(0);
+
+      const dailyRes = awardDailyCheckXp("2026-12-08", { userId: "u-test", title: "Umsatzsteuer" });
+      expect(dailyRes.earnedXp).toBe(50);
+      expect(awardDailyCheckXp("2026-12-08", { userId: "u-test" }).earnedXp).toBe(0);
+      expect(getTodayXp(dailyRes.state)).toBeGreaterThanOrEqual(400);
     } finally {
       window.removeEventListener(FELIX_CELEBRATION_EVENT, listener);
     }
@@ -121,6 +135,8 @@ describe("Duolingo-Zustandsmaschine (mascotMood)", () => {
       getMascotMood({ gam: { ...BASE_GAM, lastActiveDay: "2026-12-08", streak: 5, xp: 600 }, erledigt: 3, gesamt: 6, naechsterTitel: "LUCID", todayIso: "2026-12-08" }),
       getMascotMood({ gam: BASE_GAM, erledigt: 6, gesamt: 6, todayIso: "2026-12-08" }),
       getCelebrationCopy({ kind: "step", earnedXp: 100, streak: 1, newBadges: ["first_step"] }),
+      getCelebrationCopy({ kind: "roadmap", earnedXp: 100, streak: 2, newBadges: [], title: "Gewerbe anmelden" }),
+      getCelebrationCopy({ kind: "daily", earnedXp: 50, streak: 3, newBadges: [] }),
       getCelebrationCopy({ kind: "guide", earnedXp: 350, streak: 4, newBadges: ["first_guide"], title: "UG gründen" }),
       getCelebrationCopy({ kind: "quiz", earnedXp: 150, streak: 2, newBadges: ["quiz_starter"], score: 5, total: 5 }),
       getChatEmptyLine(BASE_GAM, "2026-12-08"),
@@ -128,6 +144,9 @@ describe("Duolingo-Zustandsmaschine (mascotMood)", () => {
       getDemoMood(0, 3),
       getDemoMood(1, 3),
       getDemoMood(3, 3),
+      ...(["ready", "cheer", "nudge", "slump", "overwhelmed", "working"] as const).flatMap((m) =>
+        [0, 1, 2].map((i) => getFelixTapReaction(m, i, "UG gründen")),
+      ),
     ];
 
     const payload = JSON.stringify(samples);

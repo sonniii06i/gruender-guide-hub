@@ -1,9 +1,12 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Check, ChevronRight, Loader2, Route, Zap } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { useAuth } from "@/hooks/useAuth";
 import { useStartplan } from "@/hooks/useStartplan";
 import { useGuideStart } from "@/hooks/useGuideStart";
-import { hapticLight } from "@/lib/haptics";
+import { awardRoadmapStepXp } from "@/lib/gamification";
+import { hapticLight, hapticSuccess } from "@/lib/haptics";
 import { istAutomatisch, istErledigt, phaseVon, PHASE_LABEL, type PlanProfil, type PlanSchritt } from "@/lib/startplan";
 import { cn } from "@/lib/utils";
 
@@ -25,11 +28,34 @@ export const Startplan = ({
   planAendernLink?: string;
   planState?: StartplanState;
 }) => {
+  const { user } = useAuth();
   const internalState = useStartplan(profil, !planState);
   const { schritte, signale, laufend, umschalten, naechster, erledigt } = planState ?? internalState;
   const { start, starting } = useGuideStart();
+  const [recentXpStepId, setRecentXpStepId] = useState<string | null>(null);
   const phase = phaseVon(profil.founder_stage);
   const pct = Math.round((erledigt / Math.max(1, schritte.length)) * 100);
+
+  const handleToggleStep = (s: PlanSchritt, warFertig: boolean) => {
+    umschalten(s.id);
+    if (!warFertig) {
+      hapticSuccess();
+      const willBeAllDone = erledigt + 1 >= schritte.length;
+      const res = awardRoadmapStepXp(s.id, {
+        userId: user?.id,
+        title: s.titel,
+        allDone: willBeAllDone,
+      });
+      if (res.earnedXp > 0) {
+        setRecentXpStepId(s.id);
+        window.setTimeout(() => {
+          setRecentXpStepId((cur) => (cur === s.id ? null : cur));
+        }, 1400);
+      }
+    } else {
+      hapticLight();
+    }
+  };
 
   const hauptknopf = (s: PlanSchritt) => {
     if (s.guideSlug) {
@@ -172,15 +198,12 @@ export const Startplan = ({
                 aria-label={`${s.titel}: ${fertig ? "erledigt" : "als erledigt markieren"}`}
                 disabled={automatisch}
                 title={automatisch ? "Automatisch erkannt" : undefined}
-                onClick={() => {
-                  hapticLight();
-                  umschalten(s.id);
-                }}
+                onClick={() => handleToggleStep(s, fertig)}
                 className="group flex w-14 shrink-0 items-center justify-center focus-visible:outline-none disabled:cursor-default"
               >
                 <span
                   className={cn(
-                    "flex h-7 w-7 items-center justify-center rounded-[7px] border-[1.5px] text-xs font-bold tabular transition-colors",
+                    "flex h-7 w-7 items-center justify-center rounded-[7px] border-[1.5px] text-xs font-bold tabular transition-[background-color,border-color,color,transform] duration-150 group-active:scale-[0.92]",
                     fertig
                       ? "border-brand-green bg-brand-green text-white"
                       : aktuell
@@ -193,7 +216,7 @@ export const Startplan = ({
               </button>
               <Link
                 to={s.guideSlug && laufend[s.guideSlug] ? `/playbook/${laufend[s.guideSlug]}` : s.ziel}
-                className="group flex min-w-0 flex-1 items-center gap-3 py-3.5 pr-4 focus-visible:outline-none"
+                className="group relative flex min-w-0 flex-1 items-center gap-3 py-3.5 pr-4 focus-visible:outline-none"
               >
                 <span className="min-w-0 flex-1">
                   <span
@@ -210,6 +233,11 @@ export const Startplan = ({
                     </span>
                   )}
                 </span>
+                {recentXpStepId === s.id && (
+                  <span className="gx-animate-xp-pop shrink-0 rounded-full bg-brand-green px-2 py-0.5 text-[11px] font-bold text-white tabular">
+                    +100 XP
+                  </span>
+                )}
                 {fertig ? (
                   <span className="shrink-0 rounded-[6px] bg-brand-green-soft px-2 py-0.5 text-[11px] font-semibold text-brand-green">
                     Erledigt

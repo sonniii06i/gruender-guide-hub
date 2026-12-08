@@ -17,6 +17,7 @@ import { DeineWoche } from "@/components/dashboard/DeineWoche";
 import { JahreswechselKachel } from "@/components/dashboard/JahreswechselKachel";
 import { Startplan } from "@/components/dashboard/Startplan";
 import { FelixCoachCard } from "@/components/mascot/FelixCoachCard";
+import { DailyQuickCheckCard } from "@/components/mascot/DailyQuickCheckCard";
 import { fristenFuer, type FristProfil } from "@/lib/steuerFristen";
 import { stichtageZwischen } from "@/data/stichtage";
 import {
@@ -471,6 +472,8 @@ const Dashboard = () => {
                 nextStepTarget={nextStepTarget}
                 offeneFristen={offeneFristen}
               />
+
+              <DailyQuickCheckCard userId={user?.id} gam={gam} />
 
               <ContinueLearning />
 

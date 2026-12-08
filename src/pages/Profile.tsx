@@ -40,7 +40,14 @@ import { readProfileCache, writeProfileCache } from "@/lib/profileCache";
 import type { Database } from "@/integrations/supabase/types";
 import { interpretDeleteAccountResult } from "@/lib/deleteAccount";
 import { isGruenderXIosApp } from "@/lib/iosApp";
-import { isHapticsEnabled, setHapticsEnabled, hapticSelection } from "@/lib/haptics";
+import { isHapticsEnabled, setHapticsEnabled, hapticSelection, hapticSuccess } from "@/lib/haptics";
+import {
+  applyManualIosMascotIcon,
+  getIosIconPreference,
+  type IosIconPreference,
+} from "@/lib/iosMascotBridge";
+import { MOOD_ASSET } from "@/lib/mascotMood";
+import { Mascot } from "@/components/landing/Mascot";
 import {
   getIosPushStatus,
   getSavedIosPushTokenPreview,
@@ -81,6 +88,8 @@ const Profile = () => {
   const [saving, setSaving] = useState(false);
   const [busy, setBusy] = useState<string | null>(null);
   const [hapticsOn, setHapticsOn] = useState<boolean>(() => isHapticsEnabled());
+  const [iconPref, setIconPref] = useState<IosIconPreference>(() => getIosIconPreference());
+  const [iconBusy, setIconBusy] = useState(false);
   const [pushStatus, setPushStatus] = useState<IosPushStatus>("unsupported");
   const [pushBusy, setPushBusy] = useState(false);
   const [pushTokenPreview, setPushTokenPreview] = useState<string | null>(() => getSavedIosPushTokenPreview());
@@ -160,6 +169,29 @@ const Profile = () => {
     setHapticsEnabled(next);
     setHapticsOn(next);
     toast.success(next ? "Haptik-Feedback aktiviert." : "Haptik-Feedback deaktiviert.");
+  };
+
+  const handleSelectIcon = async (pref: IosIconPreference) => {
+    hapticSelection();
+    setIconBusy(true);
+    try {
+      setIconPref(pref);
+      const res = await applyManualIosMascotIcon(pref);
+      if (res.applied) {
+        hapticSuccess();
+        toast.success(
+          pref === "auto"
+            ? "Felix wechselt dein App-Icon jetzt automatisch nach Serie und Pause."
+            : "Neues Felix App-Icon auf deinem Homescreen gesetzt.",
+        );
+      } else if (!inIosApp) {
+        toast.info("Auswahl gespeichert. In der GründerX iOS-App wechselt damit direkt dein Homescreen-Icon.");
+      } else {
+        toast.info("Icon-Auswahl gespeichert.");
+      }
+    } finally {
+      setIconBusy(false);
+    }
   };
 
   const handleEnablePush = async () => {
@@ -443,6 +475,52 @@ const Profile = () => {
                   <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" /> Neu laden
                 </Button>
               </div>
+            </div>
+          </ToolSection>
+
+          <ToolSection
+            title="Felix App-Icon (Duolingo-Modus)"
+            description="Lass Felix dein iOS-Homescreen-Icon je nach Serie und Pause automatisch anpassen oder wähle deinen Favoriten fest aus."
+            icon={Smartphone}
+          >
+            <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-5">
+              {(
+                [
+                  { id: "auto", label: "Auto (Stimmung)", sub: "Passt sich an", asset: MOOD_ASSET.ready },
+                  { id: "default", label: "Aktiv", sub: "Standard", asset: MOOD_ASSET.ready },
+                  { id: "cheer", label: "Jubel", sub: "Serie läuft", asset: MOOD_ASSET.cheer },
+                  { id: "nudge", label: "Side-Eye", sub: "Erinnerung", asset: MOOD_ASSET.nudge },
+                  { id: "slump", label: "Kaffee kalt", sub: "Pause", asset: MOOD_ASSET.slump },
+                ] as const
+              ).map((opt) => {
+                const active = iconPref === opt.id;
+                return (
+                  <button
+                    key={opt.id}
+                    type="button"
+                    disabled={iconBusy}
+                    onClick={() => void handleSelectIcon(opt.id)}
+                    aria-pressed={active}
+                    className={cn(
+                      "press flex flex-col items-center rounded-2xl border p-3 text-center transition-[border-color,background-color,transform] duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring",
+                      active
+                        ? "border-primary bg-[#F4F7FC] shadow-sm"
+                        : "border-border bg-white hover:border-primary/35",
+                    )}
+                  >
+                    <div className="relative flex h-14 w-14 items-center justify-center overflow-hidden rounded-[14px] border border-primary/20 bg-[#122B64] p-1 shadow-sm">
+                      <Mascot name={opt.asset} alt="" className="h-full w-full object-contain" />
+                      {active && (
+                        <span className="absolute bottom-1 right-1 flex h-4 w-4 items-center justify-center rounded-full bg-brand-green text-white ring-2 ring-[#122B64]">
+                          <Check className="h-2.5 w-2.5" strokeWidth={3} aria-hidden="true" />
+                        </span>
+                      )}
+                    </div>
+                    <span className="mt-2 text-xs font-bold text-primary">{opt.label}</span>
+                    <span className="text-[10px] font-medium text-muted-foreground">{opt.sub}</span>
+                  </button>
+                );
+              })}
             </div>
           </ToolSection>
 

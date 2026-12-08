@@ -10,11 +10,14 @@ interface CapacitorBrowserPlugin {
   open?: (opts: { url: string; presentationStyle?: "fullscreen" | "popover"; toolbarColor?: string }) => Promise<void>;
 }
 
+type ListenerHandle = { remove?: () => Promise<void> | void };
+type ListenerReturn = ListenerHandle | Promise<ListenerHandle> | void;
+
 interface CapacitorAppPlugin {
   addListener?: (
     event: "appUrlOpen" | "appStateChange",
     cb: (data: { url?: string; isActive?: boolean }) => void,
-  ) => Promise<{ remove: () => Promise<void> }>;
+  ) => ListenerReturn;
 }
 
 interface CapacitorPushPlugin {
@@ -24,7 +27,32 @@ interface CapacitorPushPlugin {
   addListener?: (
     event: "registration" | "registrationError",
     cb: (data: { value?: string; error?: string }) => void,
-  ) => Promise<{ remove: () => Promise<void> }>;
+  ) => ListenerReturn;
+}
+
+function safeAddListener(
+  addFn: ((...args: any[]) => ListenerReturn) | undefined,
+  event: string,
+  cb: (data: any) => void,
+  onHandle: (h: ListenerHandle) => void,
+): void {
+  if (typeof addFn !== "function") return;
+  try {
+    const res = addFn(event, cb);
+    if (!res) return;
+    // Natives Capacitor-8-Bridge-JS gibt { remove } synchron zurück; @capacitor/app gibt ein Promise zurück.
+    void Promise.resolve(res)
+      .then((handle) => {
+        if (handle && typeof handle.remove === "function") {
+          onHandle(handle);
+        }
+      })
+      .catch(() => {
+        /* ignore */
+      });
+  } catch {
+    /* ignore */
+  }
 }
 
 interface CapacitorWindow {
@@ -137,28 +165,59 @@ export async function requestIosPushNotifications(): Promise<{ status: IosPushSt
     try {
       token = await new Promise<string | undefined>((resolve) => {
         let done = false;
-        const finish = (val?: string) => {
-          if (done) return;
-          done = true;
-          resolve(val);
-        };
-        const timer = window.setTimeout(() => finish(undefined), 4000);
-        void push.addListener?.("registration", (data) => {
-          window.clearTimeout(timer);
-          if (data.value) {
+        const listenerHandles: ListenerHandle[] = [];
+        const cleanupListeners = () => {
+          listenerHandles.forEach((h) => {
             try {
-              localStorage.setItem(PUSH_TOKEN_KEY, data.value.slice(0, 12));
+              void Promise.resolve(h.remove?.()).catch(() => undefined);
             } catch {
               /* ignore */
             }
-          }
-          finish(data.value);
-        });
-        void push.addListener?.("registrationError", () => {
+          });
+          listenerHandles.length = 0;
+        };
+        const finish = (val?: string) => {
+          if (done) return;
+          done = true;
+          cleanupListeners();
+          resolve(val);
+        };
+        const timer = window.setTimeout(() => finish(undefined), 4000);
+        safeAddListener(
+          push.addListener?.bind(push),
+          "registration",
+          (data) => {
+            window.clearTimeout(timer);
+            if (data?.value) {
+              try {
+                localStorage.setItem(PUSH_TOKEN_KEY, String(data.value).slice(0, 12));
+              } catch {
+                /* ignore */
+              }
+            }
+            finish(data?.value);
+          },
+          (h) => {
+            if (done) void Promise.resolve(h.remove?.()).catch(() => undefined);
+            else listenerHandles.push(h);
+          },
+        );
+        safeAddListener(
+          push.addListener?.bind(push),
+          "registrationError",
+          () => {
+            window.clearTimeout(timer);
+            finish(undefined);
+          },
+          (h) => {
+            if (done) void Promise.resolve(h.remove?.()).catch(() => undefined);
+            else listenerHandles.push(h);
+          },
+        );
+        void Promise.resolve(push.register?.()).catch(() => {
           window.clearTimeout(timer);
           finish(undefined);
         });
-        void push.register?.();
       });
     } catch {
       /* APNs-Registrierung optional (z. B. Simulator) */
@@ -193,7 +252,7 @@ export function attachIosDeepLinks(navigate: (path: string) => void): () => void
   const app = getPlugins()?.App;
   if (!app?.addListener) return () => undefined;
 
-  const handles: Array<{ remove: () => Promise<void> }> = [];
+  const handles: ListenerHandle[] = [];
   let active = true;
 
   const parseInternalTarget = (rawUrl: string): string | null => {
@@ -212,34 +271,46 @@ export function attachIosDeepLinks(navigate: (path: string) => void): () => void
     return null;
   };
 
-  void app
-    .addListener("appUrlOpen", (event) => {
-      if (!active || !event.url) return;
+  safeAddListener(
+    app.addListener.bind(app),
+    "appUrlOpen",
+    (event) => {
+      if (!active || !event?.url) return;
       const target = parseInternalTarget(event.url);
       if (target) {
         hapticLight();
         navigate(target);
       }
-    })
-    .then((h) => {
+    },
+    (h) => {
       if (active) handles.push(h);
-      else void h.remove();
-    });
+      else void Promise.resolve(h.remove?.()).catch(() => undefined);
+    },
+  );
 
-  void app
-    .addListener("appStateChange", (state) => {
-      if (active && state.isActive) {
+  safeAddListener(
+    app.addListener.bind(app),
+    "appStateChange",
+    (state) => {
+      if (active && state?.isActive) {
         initIosApp();
       }
-    })
-    .then((h) => {
+    },
+    (h) => {
       if (active) handles.push(h);
-      else void h.remove();
-    });
+      else void Promise.resolve(h.remove?.()).catch(() => undefined);
+    },
+  );
 
   return () => {
     active = false;
-    handles.forEach((h) => void h.remove());
+    handles.forEach((h) => {
+      try {
+        void Promise.resolve(h.remove?.()).catch(() => undefined);
+      } catch {
+        /* ignore */
+      }
+    });
   };
 }
 

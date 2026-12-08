@@ -13,6 +13,10 @@ interface CapacitorStatusBarPlugin {
   setOverlaysWebView?: (opts: { overlay: boolean }) => Promise<void>;
 }
 
+interface CapacitorSplashScreenPlugin {
+  hide?: (opts?: { fadeOutDuration?: number }) => Promise<void>;
+}
+
 /**
  * Initialisiert das native iOS-Verhalten einmalig beim Start:
  * - setzt die HTML-Klasse `is-ios-app` für saubere Safe-Area- & Touch-Regeln
@@ -22,10 +26,29 @@ export function initIosApp(): void {
   if (typeof document === "undefined" || !isGruenderXIosApp()) return;
   document.documentElement.classList.add("is-ios-app");
   try {
-    const cap = (window as unknown as { Capacitor?: { Plugins?: { StatusBar?: CapacitorStatusBarPlugin } } }).Capacitor;
-    void cap?.Plugins?.StatusBar?.setOverlaysWebView?.({ overlay: true });
-    void cap?.Plugins?.StatusBar?.setStyle?.({ style: "LIGHT" });
+    const cap = (
+      window as unknown as {
+        Capacitor?: { Plugins?: { StatusBar?: CapacitorStatusBarPlugin } };
+      }
+    ).Capacitor;
+    void Promise.resolve(cap?.Plugins?.StatusBar?.setOverlaysWebView?.({ overlay: true })).catch(() => undefined);
+    void Promise.resolve(cap?.Plugins?.StatusBar?.setStyle?.({ style: "LIGHT" })).catch(() => undefined);
   } catch {
     /* im Browser nicht vorhanden */
+  }
+}
+
+/** Blendet den nativen SplashScreen sanft aus, sobald die Oberfläche bereit ist. */
+export function hideIosSplashScreen(): void {
+  if (typeof window === "undefined" || !isGruenderXIosApp()) return;
+  try {
+    const cap = (
+      window as unknown as {
+        Capacitor?: { Plugins?: { SplashScreen?: CapacitorSplashScreenPlugin } };
+      }
+    ).Capacitor;
+    void Promise.resolve(cap?.Plugins?.SplashScreen?.hide?.({ fadeOutDuration: 220 })).catch(() => undefined);
+  } catch {
+    /* ignore */
   }
 }

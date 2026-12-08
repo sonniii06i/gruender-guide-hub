@@ -11,7 +11,7 @@ const AppLayout = lazy(() => import("./layouts/AppLayout.tsx"));
 import { PaywallGate } from "./components/PaywallGate.tsx";
 import { AdminGate } from "./components/AdminGate.tsx";
 import { useTrackPageview } from "./hooks/useTrackPageview";
-import { isGruenderXIosApp } from "./lib/iosApp";
+import { isGruenderXIosApp, hideIosSplashScreen } from "./lib/iosApp";
 import { attachIosDeepLinks } from "./lib/iosBridge";
 
 // Alle großen Routen lazy laden, damit eingeloggte Nutzer auf /dashboard nie die Marketing-Startseite mitladen müssen.
@@ -218,7 +218,14 @@ const RouteTracker = () => { useTrackPageview(); return null; };
 
 const IosDeepLinkBridge = () => {
   const navigate = useNavigate();
-  useEffect(() => attachIosDeepLinks((target) => navigate(target)), [navigate]);
+  useEffect(() => {
+    hideIosSplashScreen();
+    try {
+      return attachIosDeepLinks((target) => navigate(target));
+    } catch {
+      return undefined;
+    }
+  }, [navigate]);
   return null;
 };
 
@@ -279,7 +286,6 @@ const App = () => (
       <BrowserRouter>
         <AuthProvider>
           <ScrollToTop />
-          <IosDeepLinkBridge />
           {EINBETTUNG && <EinbettungsWache />}
           {!EINBETTUNG && <RouteTracker />}
           {!EINBETTUNG && <AnalyticsCapture />}
@@ -288,6 +294,7 @@ const App = () => (
           {!EINBETTUNG && <MailBestaetigenHinweis />}
           {!EINBETTUNG && <AuthLinkFehler />}
           <AppErrorBoundary>
+          <IosDeepLinkBridge />
           <TwoFactorGate>
           <Suspense fallback={<PageFallback />}>
             <Routes>

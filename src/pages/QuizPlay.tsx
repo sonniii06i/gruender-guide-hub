@@ -20,6 +20,7 @@ import { Button } from "@/components/ui/button";
 import { getQuiz, QUIZZES, type QuizOption, type QuizResultProfile } from "@/data/quizzes";
 import { awardQuizXp } from "@/lib/gamification";
 import { getCelebrationCopy, MOOD_ASSET, MOOD_FACE } from "@/lib/mascotMood";
+import { hapticSelection, hapticSuccess, hapticWarning } from "@/lib/haptics";
 import { Mascot } from "@/components/landing/Mascot";
 import { useAuth } from "@/hooks/useAuth";
 import { isPrerender } from "@/lib/prerender";
@@ -155,10 +156,13 @@ const QuizPlay = ({ forcedSlug }: { forcedSlug?: string }) => {
     setAnswers(nextAnswers);
 
     if (quiz.isKnowledgeQuiz) {
+      if (opt.correct) hapticSuccess();
+      else hapticWarning();
       setRevealed(true);
       return;
     }
 
+    hapticSelection();
     if (stepIndex < total - 1) {
       setTimeout(() => setStepIndex((i) => Math.min(total - 1, i + 1)), 180);
     } else {
