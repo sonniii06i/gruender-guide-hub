@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { faqAlsUeberschriften, faqAusMarkdown, ohneTitelzeile } from "@/lib/ratgeberMarkdown";
-import { GX_ORG_ID, SONNI_PERSON } from "@/config/entitaet";
+import { GX_ORG_ID, SONNI_PERSON, SONNI_PERSON_ID } from "@/config/entitaet";
 import { supabase } from "@/integrations/supabase/client";
 import PublicShell from "@/layouts/PublicShell";
 import { Seo } from "@/components/Seo";
@@ -223,7 +223,7 @@ const RatgeberPost = () => {
             // KI-gestützt entstehen, steht sichtbar am Artikelende (vorher 25.10.: Organisation „GründerX-Redaktion“ als Autor).
             // 08.12.2026: dieselbe Person-@id wie auf arbitragex.de und sonnibuttke.com (Entitäts-Cluster).
             author: SONNI_PERSON,
-            accountablePerson: SONNI_PERSON,
+            accountablePerson: { "@id": SONNI_PERSON_ID },
             publisher: {
               "@type": "Organization",
               "@id": GX_ORG_ID,
