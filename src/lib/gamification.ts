@@ -53,6 +53,28 @@ export const ALL_BADGES: GamificationBadge[] = [
 ];
 
 export const GAMIFICATION_EVENT = "gx-gamification-updated";
+export const FELIX_CELEBRATION_EVENT = "gx-felix-celebration";
+
+export interface FelixCelebrationDetail {
+  kind: "step" | "guide" | "quiz";
+  earnedXp: number;
+  streak: number;
+  newBadges: string[];
+  xp: number;
+  level: number;
+  levelTitle: string;
+  levelUp: boolean;
+  title?: string;
+}
+
+function emitCelebration(detail: FelixCelebrationDetail): void {
+  if (typeof window === "undefined" || detail.earnedXp <= 0) return;
+  try {
+    window.dispatchEvent(new CustomEvent(FELIX_CELEBRATION_EVENT, { detail }));
+  } catch {
+    /* ignore */
+  }
+}
 
 const KEY_PREFIX = "gx-gamification-v1-";
 
@@ -134,9 +156,10 @@ function evaluateBadges(state: GamificationState): string[] {
 export function awardStepXp(
   guideSlug: string,
   stepSlug: string,
-  opts?: { userId?: string | null; bonusXp?: number; guideCompleted?: boolean },
+  opts?: { userId?: string | null; bonusXp?: number; guideCompleted?: boolean; title?: string },
 ): { state: GamificationState; earnedXp: number; newBadges: string[] } {
   const prev = readGamification(opts?.userId);
+  const prevLvl = getLevelInfo(prev.xp).level;
   const key = `${guideSlug}:${stepSlug}`;
   const already = prev.completedSteps.includes(key);
   let earnedXp = already ? 0 : 100;
@@ -165,6 +188,20 @@ export function awardStepXp(
   const newBadges = badges.filter((b) => !prev.badges.includes(b));
   const next: GamificationState = { ...draft, badges };
   writeGamification(next, opts?.userId);
+  const nextLvl = getLevelInfo(next.xp);
+  if (earnedXp > 0) {
+    emitCelebration({
+      kind: opts?.guideCompleted ? "guide" : "step",
+      earnedXp,
+      streak: next.streak,
+      newBadges,
+      xp: next.xp,
+      level: nextLvl.level,
+      levelTitle: nextLvl.titel,
+      levelUp: nextLvl.level > prevLvl,
+      title: opts?.title,
+    });
+  }
   return { state: next, earnedXp, newBadges };
 }
 
@@ -173,6 +210,7 @@ export function awardQuizXp(
   userId?: string | null,
 ): { state: GamificationState; earnedXp: number; newBadges: string[] } {
   const prev = readGamification(userId);
+  const prevLvl = getLevelInfo(prev.xp).level;
   const already = prev.completedQuizzes.includes(quizSlug);
   const earnedXp = already ? 25 : 150;
   const completedQuizzes = already ? prev.completedQuizzes : [...prev.completedQuizzes, quizSlug];
@@ -188,6 +226,17 @@ export function awardQuizXp(
   const newBadges = badges.filter((b) => !prev.badges.includes(b));
   const next: GamificationState = { ...draft, badges };
   writeGamification(next, userId);
+  const nextLvl = getLevelInfo(next.xp);
+  emitCelebration({
+    kind: "quiz",
+    earnedXp,
+    streak: next.streak,
+    newBadges,
+    xp: next.xp,
+    level: nextLvl.level,
+    levelTitle: nextLvl.titel,
+    levelUp: nextLvl.level > prevLvl,
+  });
   return { state: next, earnedXp, newBadges };
 }
 

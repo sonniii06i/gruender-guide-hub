@@ -501,6 +501,7 @@ const PlaybookRun = () => {
         const reward = awardStepXp(pb.slug, step.slug, {
           userId: user.id,
           guideCompleted: isComplete,
+          title: pb.title,
         });
         if (reward.earnedXp > 0) {
           toast.success(`+${reward.earnedXp} XP · Lektion ${activeIndex + 1} abgeschlossen!`);

@@ -16,6 +16,9 @@ import { EventRadarKachel } from "@/components/dashboard/EventRadarKachel";
 import { DeineWoche } from "@/components/dashboard/DeineWoche";
 import { JahreswechselKachel } from "@/components/dashboard/JahreswechselKachel";
 import { Startplan } from "@/components/dashboard/Startplan";
+import { FelixCoachCard } from "@/components/mascot/FelixCoachCard";
+import { fristenFuer, type FristProfil } from "@/lib/steuerFristen";
+import { stichtageZwischen } from "@/data/stichtage";
 import {
   FelixFragen,
   ToolEmpfehlungen,
@@ -232,6 +235,22 @@ const Dashboard = () => {
       : startplanState.naechster.ziel
     : "/playbooks";
 
+  const offeneFristen = useMemo(() => {
+    const heute = new Date().toISOString().slice(0, 10);
+    const plus14 = new Date(Date.parse(`${heute}T12:00:00Z`) + 14 * 864e5).toISOString().slice(0, 10);
+    let count = stichtageZwischen(heute, plus14).length;
+    try {
+      const roh = localStorage.getItem("gx-steuerkalender-v1");
+      if (roh) {
+        const p = JSON.parse(roh) as FristProfil;
+        count += fristenFuer(p, heute, 1).fristen.filter((f) => f.datum <= plus14).length;
+      }
+    } catch {
+      /* kein Profil */
+    }
+    return count;
+  }, []);
+
   return (
     <div className="container max-w-6xl px-4 pb-24 pt-5 md:px-6 md:pb-16 md:pt-7">
       {params.get("checkout") === "success" && <AffiliateSuccessBanner />}
@@ -442,8 +461,17 @@ const Dashboard = () => {
         <>
           <ZuletztGeoeffnet pfade={zuletzt} />
           <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
-            {/* LINKE HAUPTSPALT: Weiterlernen, Fahrplan, Kurse, Quizze, Tools */}
+            {/* LINKE HAUPTSPALT: Felix-Status, Weiterlernen, Fahrplan, Kurse, Quizze, Tools */}
             <div className="min-w-0 space-y-6">
+              <FelixCoachCard
+                gam={gam}
+                erledigt={startplanState.erledigt}
+                gesamt={startplanState.schritte.length}
+                naechsterTitel={startplanState.naechster?.titel}
+                nextStepTarget={nextStepTarget}
+                offeneFristen={offeneFristen}
+              />
+
               <ContinueLearning />
 
               <Startplan

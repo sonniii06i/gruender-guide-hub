@@ -16,14 +16,21 @@ interface MascotProps {
 // Intrinsische Maße der 1x-Dateien (public/mascots), damit der Browser Platz reserviert (CLS).
 const MASSE: Record<string, [number, number]> = {
   "bundle-duo": [1016, 589],
-  "felix-34-t": [330, 407],
-  "felix-boxes": [590, 840],
-  "felix-hero-desk": [1376, 768],
-  "felix-paperstack": [780, 903],
-  "felix-present": [513, 634],
-  "felix-pricecard": [829, 851],
-  "felix-roadmap": [372, 422],
-  "felix-wave": [712, 838],
+  "felix-34-t": [360, 448],
+  "felix-boxes": [480, 597],
+  "felix-cheer": [320, 339],
+  "felix-hero-desk": [460, 424],
+  "felix-mood-cheer": [360, 381],
+  "felix-mood-nudge": [360, 536],
+  "felix-mood-overwhelmed": [360, 287],
+  "felix-mood-ready": [360, 584],
+  "felix-mood-slump": [360, 242],
+  "felix-mood-working": [360, 332],
+  "felix-paperstack": [460, 367],
+  "felix-present": [480, 597],
+  "felix-pricecard": [420, 681],
+  "felix-roadmap": [400, 595],
+  "felix-wave": [440, 466],
 };
 
 export const Mascot = ({

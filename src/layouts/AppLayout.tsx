@@ -14,6 +14,8 @@ import { merkeRundgang, rundgangGesehen } from "@/lib/cockpitZustand";
 import { MobileAppTabs, isMobileFocusRoute } from "@/components/MobileAppTabs";
 import { MobileTopHeader } from "@/components/MobileTopHeader";
 import { GAMIFICATION_EVENT, getLevelInfo, readGamification } from "@/lib/gamification";
+import { getMascotMood } from "@/lib/mascotMood";
+import { FelixCelebrationHost } from "@/components/mascot/FelixCelebration";
 
 const GGH_TOUR: TourStep[] = [
   { title: "Einmal kurz durchs Dashboard", text: "Etwa eine Minute. Danach weißt du, wo dein Fahrplan steht, wo du Guides und Tools findest und wo du Hilfe bekommst." },
@@ -44,6 +46,10 @@ export default function AppLayout() {
 
   const gam = useMemo(() => readGamification(user?.id), [user?.id, gamTick]);
   const lvl = useMemo(() => getLevelInfo(gam.xp), [gam.xp]);
+  const felixMood = useMemo(
+    () => getMascotMood({ gam, erledigt: gam.completedSteps.length, gesamt: Math.max(6, gam.completedSteps.length) }),
+    [gam],
+  );
 
   const uid = user?.id;
   const imCockpit = pathname === "/dashboard" && !search;
@@ -99,9 +105,16 @@ export default function AppLayout() {
             </div>
             <Link
               to="/quiz"
-              title={`Level ${lvl.level} (${lvl.titel}) · ${gam.xp} XP · ${gam.streak} Tage Serie`}
-              className="hidden sm:inline-flex items-center gap-2 rounded-lg border border-border bg-secondary/60 px-2.5 py-1 text-xs font-semibold text-foreground transition-colors hover:border-primary/30 hover:bg-secondary"
+              title={`Felix (${felixMood.badge}) · Level ${lvl.level} (${lvl.titel}) · ${gam.xp} XP · ${gam.streak} Tage Serie`}
+              className="hidden sm:inline-flex items-center gap-2 rounded-lg border border-border bg-secondary/60 py-1 pl-1.5 pr-2.5 text-xs font-semibold text-foreground transition-colors hover:border-primary/30 hover:bg-secondary"
             >
+              <img
+                src={felixMood.faceSrc}
+                alt=""
+                width={22}
+                height={22}
+                className="h-5 w-5 rounded-md border border-border bg-white object-cover"
+              />
               <span className="inline-flex items-center gap-1 text-brand-green tabular">
                 <Zap className="h-3.5 w-3.5" aria-hidden="true" />
                 L{lvl.level} · {gam.xp} XP
@@ -129,6 +142,7 @@ export default function AppLayout() {
           <main className={isMobileFocusRoute(pathname) ? "flex-1 min-h-0" : "flex-1 min-h-0 pb-20 md:pb-0"}>
             <Outlet />
           </main>
+          <FelixCelebrationHost />
         </div>
         <MobileAppTabs />
         <OnboardingTour steps={GGH_TOUR} autoStart={rundgangFaellig} onEnde={rundgangEnde} />
