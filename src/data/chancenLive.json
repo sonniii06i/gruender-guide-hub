@@ -1,12 +1,12 @@
 {
- "stand": "2026-12-08T15:35:00.059Z",
+ "stand": "2026-12-09T17:59:48.717Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-08T15:33:38.651Z"
+   "letzterErfolg": "2026-12-09T17:58:27.054Z"
   },
   "eu-calls": {
    "ok": true,
@@ -17,22 +17,22 @@
     "kein KMU-/Startup-Bezug": 493,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-08T15:33:54.266Z"
+   "letzterErfolg": "2026-12-09T17:58:44.063Z"
   },
   "wettbewerbe": {
    "ok": true,
    "roh": 187,
-   "uebernommen": 3,
+   "uebernommen": 2,
    "verworfen": {
-    "keine offene Frist": 159,
+    "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-08T15:33:57.855Z"
+   "letzterErfolg": "2026-12-09T17:58:46.964Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 252,
+   "behaltenVomLetztenLauf": 240,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -46,21 +46,21 @@
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-08T15:34:42.776Z"
+   "letzterErfolg": "2026-12-09T17:59:31.621Z"
   },
   "messen": {
    "ok": true,
-   "roh": 225,
+   "roh": 226,
    "uebernommen": 2,
    "verworfen": {
-    "Karriere-/Bildungsmesse": 194,
+    "Karriere-/Bildungsmesse": 195,
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-08T15:35:00.045Z"
+   "letzterErfolg": "2026-12-09T17:59:48.702Z"
   }
  },
- "anzahl": 297,
+ "anzahl": 282,
  "eintraege": [
   {
    "id": "recht-he3yuu",
@@ -125,246 +125,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "wettbewerbe-i7o11m",
-   "kategorie": "wettbewerb",
-   "quelle": "fuer-gruender.de",
-   "titel": "Deutscher Gastro-Gründerpreis",
-   "geber": "Gründungswettbewerb",
-   "url": "https://www.fuer-gruender.de/gruenderwettbewerb/datenbank/deutscher-gastro-gruenderpreis/",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "10.000 €"
-   ],
-   "kurz": "Preisgeld insgesamt 10.000 €",
-   "_q": "wettbewerbe",
-   "entdeckt": "2026-10-08"
-  },
-  {
-   "id": "ausschreibungen-u0wsv",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "externer SAP SF & HCM Experte",
-   "geber": "Kassenärztliche Vereinigung Bayerns Angebotsfrist: 08.12.2026 10:00 Veröffentlic",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/353325.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-17tvp4b",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Personalsoftware",
-   "geber": "RWI - Leibniz-Institut für Wirtschaftsforschung e.V. Angebotsfrist: 08.12.2026 2",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-dabl/2026/11/54321-Tender-1a207f4807d-56b4902bb236c575.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-24"
-  },
-  {
-   "id": "ausschreibungen-ollg69",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Erneuerung der Audiotechnik inkl. LED-Wall im Ratssaal der Verbandsgemeinde Weißenthurm",
-   "geber": "Verbandsgemeinde Weißenthurm Angebotsfrist: 08.12.2026 10:00 Veröffentlichungsen",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/rlp-komm/2026/11/19257.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "id": "ausschreibungen-rz5gld",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Betrieb, Anpassung und Weiterentwicklung der BMV-Lernplattform ILIAS 10",
-   "geber": "Bundesministerium für Verkehr Angebotsfrist: 08.12.2026 10:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-balm/2026/11/157.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-09"
-  },
-  {
-   "id": "ausschreibungen-1t9os1",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Unterstützungsleistungen in der Standardisierung von Cyber- und Informationssicherheit für das BSI",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 08.12.2026 11:30 Veröffentlichungsende: 0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/904722.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-06"
-  },
-  {
-   "id": "ausschreibungen-195yl9w",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Pflege und Weiterentwicklung des Tarifdatenbanksystems",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 08.12.2026 11:30 Veröffentlichungsende: 0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903339.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-02"
-  },
-  {
-   "id": "ausschreibungen-kzlx61",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Beschaffung einer Plattform für digitale IHK-Prüfungen",
-   "geber": "DIHK | Deutsche Industrie und Handelskammer Angebotsfrist: 08.12.2026 10:00 Verö",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-ihk/2026/10/1357.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-10-28"
-  },
-  {
-   "id": "ausschreibungen-15hevxy",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "ÖA_LK_04-26-0645 Reinraumlaminarflowarbeitsplatz für TLE-System",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 08.12.2026 09:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1a1bd4a9a-124db7019890e5c5.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "id": "ausschreibungen-10qds13",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Zukunft Bau - Kriteriensteckbrief Rohstoffeinsatz - Übertragung in das neue Nachweisverfahren des Bundes",
-   "geber": "Bundesinstitut für Bau-",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/905097.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-07"
-  },
-  {
-   "id": "ausschreibungen-ck71oo",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Zukunft Bau - Zirkularitäts-Tool - Weiterentwicklung und Integration in die digitale Infrastruktur des Bundes",
-   "geber": "Bundesinstitut für Bau-",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/905087.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-07"
-  },
-  {
-   "id": "ausschreibungen-170sewg",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Strahlstromtransformer",
-   "geber": "GSI Helmholtzzentrum für Schwerionenforschung GmbH Angebotsfrist: 08.12.2026 11:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/350345.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-07"
-  },
-  {
-   "id": "ausschreibungen-1mwei3n",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "OV_LK_08-26-0886 Cz-Züchtungsanlage-Fluoride-2027",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 08.12.2026 09:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a16749edec-553985324f4f6d1e.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-06"
-  },
-  {
-   "id": "ausschreibungen-1iw51la",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Evaluierung von Promillegrenzen für Fahrrad- und Pedelec-Fahrende",
-   "geber": "Bundesanstalt für Straßen- und Verkehrswesen Angebotsfrist: 08.12.2026 06:00 Ver",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/899494.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-18"
-  },
-  {
-   "id": "ausschreibungen-1j3c4ms",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Forschungsprojekt - DZSF - Bedingungen für die Inbetriebnahme fahrerloser Straßenbahnen",
-   "geber": "Eisenbahnbundesamt Angebotsfrist: 08.12.2026 12:00 Veröffentlichungsende: 08.12.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/896354.html#track=feed-callforbids",
-   "frist": "2026-12-08",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
   },
   {
    "id": "ausschreibungen-o6z7j2",
@@ -4033,22 +3793,6 @@
    "entdeckt": "2026-11-25"
   },
   {
-   "id": "foerderung-bund-e5o2gg",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Förderung interdisziplinärer Verbünde zur Erforschung der Pathomechanismen von postinfektiösen Erkrankungen",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/10/2026-10-20-bekanntmachung-postinfektioese-erkrankungen.html?templateQueryString=Pathomechanismen",
-   "frist": "2027-01-27",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie zur Förderung interdisziplinärer Verbünde zur Erforschung der Pathomechanismen von postinfektiösen Erkrankungen – Nationale Dekade gegen Postinfektiöse Erkrankungen. BAnz vom 20.10.2026.",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-10-21"
-  },
-  {
    "id": "eu-calls-3tnf1f",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -4688,6 +4432,22 @@
    "kurz": "HORIZON-CL6-2027-02-COMMUNITIES-02",
    "_q": "eu-calls",
    "entdeckt": "2026-11-24"
+  },
+  {
+   "id": "foerderung-bund-w8pthi",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Dritte Änderung der Richtlinie: Europäische EUREKA-Cluster (Schlüsseltechnologien - ITEA 4)",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-08-aenderungsbekanntmachung-eureka.html",
+   "frist": "2027-09-30",
+   "region": "bund",
+   "tags": [
+    "KMU"
+   ],
+   "kurz": "Dritte Änderung der Richtlinie zur Förderung von Projekten im Rahmen der europäischen EUREKA-Cluster. BAnz vom 8.12.2026. Während der Laufzeit des Clusters werden die Termine für die jährlichen Aufrufe zur Einreichung von Projektvorschlägen",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-09"
   },
   {
    "id": "eu-calls-deykz3",
