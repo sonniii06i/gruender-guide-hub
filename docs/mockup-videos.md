@@ -11,6 +11,8 @@ Kurze Clips der GründerX-Oberfläche mit Felix, gebaut für Shorts (obere Hälf
 | Ansicht im Browser | `~/video-produktion/shorts_screens/mockups.html` |
 | Clips | `~/video-produktion/shorts_screens/gruenderx/mockup/` (mp4) und `…/mockup/frei/` (WebM, durchsichtig) |
 | Quelle (Remotion) | `~/video-produktion/remotion/src/mockup/GxFelix.tsx` |
+| Bildschirm-Aufnahmen mit Eingaben (14 Abläufe, Desktop und Handy: tippen, klicken, Ergebnis) | `~/video-produktion/shorts_screens/gruenderx/video/sinn-*__desktop.mp4` und `…__mobil.mp4`; Liste im Katalog unter „Rohmaterial → Mit Eingaben“ |
+| Aufnahme-Skript dazu | `~/video-produktion/shorts_screens/werkzeug/gx_sinn.mjs` (lokale App auf Port 8097, gestellte Sitzung „Mara Beispiel“) |
 
 Wer einen Clip sucht, liest `mockups.json` und nimmt zuerst Einträge mit `wahl = erste`.
 
