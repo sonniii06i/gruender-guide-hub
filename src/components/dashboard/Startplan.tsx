@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check, ChevronRight, Loader2, Route, Zap } from "lucide-react";
+import { ArrowRight, Check, ChevronRight, Loader2, Route, Zap } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { useAuth } from "@/hooks/useAuth";
 import { useStartplan } from "@/hooks/useStartplan";

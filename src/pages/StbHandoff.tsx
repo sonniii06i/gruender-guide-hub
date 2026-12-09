@@ -15,7 +15,7 @@ import {
   Paperclip,
   ArrowUpRight,
   Lightbulb,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { EmptyState, Field, ResultPanel, ToneBadge, ToolLayout, ToolSection, selectCls } from "@/components/cockpit/kit";
 
 type Anhang = { id: string; name: string; typ: string; bemerkung: string };

@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Building2, FileCheck2, Inbox } from "lucide-react";
+import { ArrowRight, Building2, FileCheck2, Inbox } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { Input } from "@/components/ui/input";

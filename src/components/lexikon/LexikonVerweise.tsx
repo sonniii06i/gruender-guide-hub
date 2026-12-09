@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { BookA } from "lucide-react";
+import { BookA } from "@/components/icons/gx";
 import { lexikonFuerSeite, lexikonPfad } from "@/data/lexikon";
 
 /**

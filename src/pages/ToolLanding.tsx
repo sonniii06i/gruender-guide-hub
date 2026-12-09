@@ -10,7 +10,7 @@ import { toolDaten } from "@/lib/landingDaten";
 import { RATGEBER_VORRANG, relatedGuidesFor } from "@/lib/internalLinks";
 import { RelatedArticles } from "@/components/landing/RelatedArticles";
 import { LexikonVerweise } from "@/components/lexikon/LexikonVerweise";
-import { Gift, ArrowRight } from "lucide-react";
+import { Gift, ArrowRight } from "@/components/icons/gx";
 import { TRIAL_TOOL_BY_SLUG, TRIAL_CLAIM } from "@/lib/freetools/trialTools";
 import { PRO_MONTH_GROSS_CENTS, formatEurCents, schemaPrice } from "@/config/pricing";
 import { guideHref } from "@/data/guideMerges";

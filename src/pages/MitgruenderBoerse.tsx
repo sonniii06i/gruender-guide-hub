@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { Check, Clock, Inbox, MapPin, Search, Send, UserPlus, Users } from "lucide-react";
+import { Check, Clock, Inbox, MapPin, Search, Send, UserPlus, Users } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";

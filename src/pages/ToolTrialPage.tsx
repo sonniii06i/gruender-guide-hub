@@ -1,6 +1,6 @@
 import { lazy, Suspense } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
-import { SearchX } from "lucide-react";
+import { SearchX } from "@/components/icons/gx";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { Seo } from "@/components/Seo";

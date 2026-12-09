@@ -1,6 +1,6 @@
 import { type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, ChevronRight, Clock, Compass, GraduationCap, History, ListChecks, Lock, MessageSquare, Scale, Wrench, type LucideIcon } from "lucide-react";
+import { ArrowRight, ChevronRight, Clock, Compass, GraduationCap, History, ListChecks, Lock, MessageSquare, Scale, Wrench, type LucideIcon } from "@/components/icons/gx";
 import { CATEGORIES, type Feature } from "@/data/features";
 import type { Playbook } from "@/data/playbooks";
 import { empfohleneToolSlugs, empfohleneVergleiche, felixFragen, vergleichRoute, type PlanProfil } from "@/lib/startplan";

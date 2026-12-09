@@ -11,7 +11,7 @@ import { Seo } from "@/components/Seo";
 import { Button } from "@/components/ui/button";
 import { PLANS, formatEurCents } from "@/config/pricing";
 import { NewsletterOptin } from "@/components/NewsletterOptin";
-import { Clock, ChevronLeft, BookOpen, Wrench, ListChecks, ArrowRight, Info } from "lucide-react";
+import { Clock, ChevronLeft, BookOpen, Wrench, ListChecks, ArrowRight, Info } from "@/components/icons/gx";
 import { relatedToolsFor, relatedGuidesFor, BLOG_CATEGORY_TOPIC, type LinkItem } from "@/lib/internalLinks";
 import { findGuideIndex } from "@/data/guideIndex";
 import { guideHref, guidesMergedInto } from "@/data/guideMerges";

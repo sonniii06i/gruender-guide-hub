@@ -15,13 +15,13 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 
-// lucide-react liefert nur Icon-Komponenten. Fuer die Titel ist egal, was
+// Das Icon-Modul (@/components/icons/gx, früher lucide-react) liefert nur Icon-Komponenten. Fuer die Titel ist egal, was
 // dahinter steckt — aber esbuild verlangt, dass jeder importierte Name
 // wirklich exportiert wird. Ein Proxy reicht deshalb nicht; der Stub
 // exportiert genau die Namen, die playbooks.ts anfordert. Faellt ein
 // Icon-Import weg oder kommt einer dazu, passt sich das von selbst an.
 const quelle = readFileSync("src/data/playbooks.ts", "utf8");
-const importZeile = quelle.match(/import\s*\{([^}]*)\}\s*from\s*"lucide-react"/);
+const importZeile = quelle.match(/import\s*\{([^}]*)\}\s*from\s*"(?:lucide-react|@\/components\/icons\/gx)"/);
 if (!importZeile) throw new Error("lucide-Import in playbooks.ts nicht gefunden");
 const iconNamen = importZeile[1]
   .split(",").map((n) => n.trim())
@@ -30,7 +30,7 @@ const iconNamen = importZeile[1]
 const stub = {
   name: "lucide-stub",
   setup(b) {
-    b.onResolve({ filter: /^lucide-react$/ }, () => ({ path: "lucide", namespace: "stub" }));
+    b.onResolve({ filter: /^(?:lucide-react|@\/components\/icons\/gx)$/ }, () => ({ path: "lucide", namespace: "stub" }));
     b.onLoad({ filter: /.*/, namespace: "stub" }, () => ({
       contents: "const leer = () => null;\n" +
         iconNamen.map((n) => `export const ${n} = leer;`).join("\n"),

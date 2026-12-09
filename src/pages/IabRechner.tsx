@@ -4,7 +4,7 @@ import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { Input } from "@/components/ui/input";
 import { HebesatzPicker } from "@/components/ui/hebesatz-picker";
 import { Callout, EmptyState, Field, KitTable, ResultPanel, ToolLayout, ToolSection, selectCls } from "@/components/cockpit/kit";
-import { Calculator, ArrowRight, CalendarRange, Layers } from "lucide-react";
+import { Calculator, ArrowRight, CalendarRange, Layers } from "@/components/icons/gx";
 import {
   progressionESt,
   grenzSteuerSatz,

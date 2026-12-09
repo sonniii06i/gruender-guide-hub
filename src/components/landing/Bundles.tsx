@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Check, Loader2, ShoppingCart, PackageCheck, ClipboardList } from "lucide-react";
+import { Check, Loader2, ShoppingCart, PackageCheck, ClipboardList } from "@/components/icons/gx";
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 import { Link, useNavigate } from "react-router-dom";

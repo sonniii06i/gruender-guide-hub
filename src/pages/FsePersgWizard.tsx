@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
-import { Star, Info, FileText, ListChecks, Link2, ArrowRight } from "lucide-react";
+import { Star, Info, FileText, ListChecks, Link2, ArrowRight } from "@/components/icons/gx";
 import { Callout, ToolSection } from "@/components/cockpit/kit";
 
 /**

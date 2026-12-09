@@ -1,4 +1,4 @@
-import { Scale } from "lucide-react";
+import { Scale } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, DISCLAIMER } from "./types";
 import {
   RECHTSFORM_RABATT,

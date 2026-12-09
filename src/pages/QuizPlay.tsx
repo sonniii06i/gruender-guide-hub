@@ -13,7 +13,7 @@ import {
   Trophy,
   XCircle,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { AdaptiveAppShell } from "@/components/AdaptiveAppShell";
 import { Button } from "@/components/ui/button";

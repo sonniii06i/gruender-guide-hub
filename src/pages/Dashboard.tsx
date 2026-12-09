@@ -38,7 +38,7 @@ import {
   Lock,
   Search,
   Settings2,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   Bank,
   Buildings,

@@ -1,6 +1,6 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, Check, Lock, type LucideIcon } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, Lock, type LucideIcon } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import type { Screenshot } from "@/data/screenshots";

@@ -4,7 +4,7 @@ import { Seo } from "@/components/Seo";
 import { Button } from "@/components/ui/button";
 import Logo from "@/components/Logo";
 import { startGuestCheckout } from "@/utils/guestCheckout";
-import { ArrowRight, Check, CalendarClock, FileSpreadsheet, Landmark, Wallet } from "lucide-react";
+import { ArrowRight, Check, CalendarClock, FileSpreadsheet, Landmark, Wallet } from "@/components/icons/gx";
 import { TOOL_COUNT } from "@/data/features";
 import { WERBE_HINWEIS } from "@/lib/werbeHinweis";
 

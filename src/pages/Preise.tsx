@@ -1,6 +1,6 @@
 import { Link, useNavigate } from "react-router-dom";
 import { PageHeader } from "@/components/landing/PageHeader";
-import { Check, Gift, ShoppingCart, Receipt, CalendarX, Info, Plus, Sparkles } from "lucide-react";
+import { Check, Gift, ShoppingCart, Receipt, CalendarX, Info, Plus, Sparkles } from "@/components/icons/gx";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { Seo } from "@/components/Seo";

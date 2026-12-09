@@ -1,5 +1,5 @@
 import { Link, Navigate } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, BadgeCheck, CalendarDays, Calculator, FileSpreadsheet, FileText, Gift, Info, Package, PlugZap, Receipt, ShoppingBag, Sparkles, Store, TrendingUp, type LucideIcon } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BadgeCheck, CalendarDays, Calculator, FileSpreadsheet, FileText, Gift, Info, Package, PlugZap, Receipt, ShoppingBag, Sparkles, Store, TrendingUp, type LucideIcon } from "@/components/icons/gx";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { Seo } from "@/components/Seo";

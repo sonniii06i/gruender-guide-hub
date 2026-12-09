@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Bot, Check, Copy, LifeBuoy, MessageSquare } from "lucide-react";
+import { ArrowRight, Bot, Check, Copy, LifeBuoy, MessageSquare } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { Seo } from "@/components/Seo";
 import { Navbar } from "@/components/landing/Navbar";

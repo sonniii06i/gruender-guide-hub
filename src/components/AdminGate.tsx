@@ -2,7 +2,7 @@ import { Link } from "react-router-dom";
 import { useAccess } from "@/hooks/useAccess";
 import { AccessErrorState } from "@/components/PaywallGate";
 import { Button } from "@/components/ui/button";
-import { ShieldAlert, Loader2 } from "lucide-react";
+import { ShieldAlert, Loader2 } from "@/components/icons/gx";
 
 export const AdminGate = ({ children }: { children: React.ReactNode }) => {
   const { loading, isAdmin, error, known, refresh } = useAccess();

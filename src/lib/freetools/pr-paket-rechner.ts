@@ -1,4 +1,4 @@
-import { Gift } from "lucide-react";
+import { Gift } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, type FieldDef, s, DISCLAIMER, zahl } from "./types";
 
 // PR-Paket-Rechner (25.10.2026): erfasst Gratis-Produkte und -Leistungen gegen Werbung

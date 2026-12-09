@@ -16,7 +16,7 @@ import {
   Camera,
   Building2,
   Receipt,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 /**
  * Kompakt-Guide + Entscheidungshilfe: Buchhaltungssoftware für Gründer.

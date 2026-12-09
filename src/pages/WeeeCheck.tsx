@@ -16,7 +16,7 @@ import {
   Building2,
   Hash,
   Tag,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 /** Die 6 offiziellen ElektroG-Kategorien → interne stiftung-ear kategorienummer (11–16). */
 const KATEGORIEN: { nr: number; label: string }[] = [

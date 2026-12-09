@@ -1,4 +1,4 @@
-import { Check, X } from "lucide-react";
+import { Check, X } from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { StartAngebotButton } from "@/components/StartAngebotButton";
 import { ScreenshotFrame } from "@/components/marketing/Marketing";

@@ -1,5 +1,5 @@
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, ArrowRight, CheckCircle2, Clock, ExternalLink, Lightbulb, ShieldAlert, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, Clock, ExternalLink, Lightbulb, ShieldAlert, Sparkles } from "@/components/icons/gx";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { Seo } from "@/components/Seo";

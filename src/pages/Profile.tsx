@@ -14,7 +14,7 @@ import {
   RefreshCw,
   Settings2,
   Trash2,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   ArrowsClockwise,
   BellRinging,

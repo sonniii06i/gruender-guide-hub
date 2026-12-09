@@ -15,7 +15,7 @@ import {
   Star,
   ListTree,
   BookOpen,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   ALL_AMAZON_CODES,
   PREFIX_CODES,

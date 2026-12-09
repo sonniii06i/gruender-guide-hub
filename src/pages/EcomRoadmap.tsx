@@ -2,7 +2,7 @@ import { useState, type ElementType } from "react";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Link } from "react-router-dom";
 import { CATEGORIES_ROADMAP, type CategoryRoadmap } from "@/data/ecomCategories";
-import { ChevronRight, AlertTriangle, CheckCircle2, ExternalLink, ArrowRight, ArrowLeft, ShieldAlert, Landmark, Globe2, Flag } from "lucide-react";
+import { ChevronRight, AlertTriangle, CheckCircle2, ExternalLink, ArrowRight, ArrowLeft, ShieldAlert, Landmark, Globe2, Flag } from "@/components/icons/gx";
 import { Callout, ToneBadge, ToolSection, type Tone } from "@/components/cockpit/kit";
 import { Button } from "@/components/ui/button";
 

@@ -1,4 +1,4 @@
-import { FileText } from "lucide-react";
+import { FileText } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, DISCLAIMER } from "./types";
 
 const BRANCHE_LABEL: Record<string, string> = {

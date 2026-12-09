@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { AlertTriangle, Building2, Cloud, ExternalLink, Leaf, Sparkles, Star, Zap } from "lucide-react";
+import { AlertTriangle, Building2, Cloud, ExternalLink, Leaf, Sparkles, Star, Zap } from "@/components/icons/gx";
 import { AnbieterLink, PartnerFussnote } from "@/components/PartnerLink";
 
 type BankType = "hausbank" | "neobank" | "online" | "sustainable";

@@ -3,7 +3,7 @@
 // Reine Optik: zentrierte Karte mit Logo, genau einer H1 und optionalem Fuß.
 import type { ElementType, ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { ArrowLeft, Lock } from "lucide-react";
+import { ArrowLeft, Lock } from "@/components/icons/gx";
 import Logo from "@/components/Logo";
 import { cn } from "@/lib/utils";
 import { toneSoft, toneText, type Tone } from "@/components/cockpit/kit";

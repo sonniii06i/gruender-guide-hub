@@ -35,7 +35,7 @@ import {
   Download,
   CalendarPlus,
   Mail,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 // === ICS-Builder für .ics-Download / Calendar-Invite ===
 const buildIcsContent = (slotIso: string, topic: string, attendeeName: string, attendeeEmail: string) => {

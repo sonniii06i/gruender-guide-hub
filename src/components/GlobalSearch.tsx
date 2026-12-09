@@ -7,7 +7,7 @@ import {
 import { PLAYBOOKS } from "@/data/playbooks";
 import { CATEGORIES } from "@/data/features";
 import { Button } from "@/components/ui/button";
-import { Search, MessageSquare, ArrowRight, Clock, Wrench, GraduationCap } from "lucide-react";
+import { Search, MessageSquare, ArrowRight, Clock, Wrench, GraduationCap } from "@/components/icons/gx";
 import { useGuideStart } from "@/hooks/useGuideStart";
 
 type Hit = {

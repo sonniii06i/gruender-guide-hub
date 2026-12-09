@@ -14,7 +14,7 @@ import {
   ArrowRight,
   Scale,
   BookOpen,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   Callout,
   ChoiceGroup,

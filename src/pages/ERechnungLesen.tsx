@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Download, FileUp, ShieldCheck, XCircle } from "lucide-react";
+import { ArrowRight, CheckCircle2, Download, FileUp, ShieldCheck, XCircle } from "@/components/icons/gx";
 import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
 import { Button } from "@/components/ui/button";

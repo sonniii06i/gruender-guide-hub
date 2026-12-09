@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, RefreshCw, Sparkles, XCircle, Zap } from "lucide-react";
+import { ArrowRight, CheckCircle2, RefreshCw, Sparkles, XCircle, Zap } from "@/components/icons/gx";
 import { awardDailyCheckXp, getTodayIso, type GamificationState } from "@/lib/gamification";
 import { MOOD_FACE } from "@/lib/mascotMood";
 import { hapticLight, hapticSuccess, hapticWarning } from "@/lib/haptics";

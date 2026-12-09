@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Gift, ListChecks } from "lucide-react";
+import { ArrowRight, Gift, ListChecks } from "@/components/icons/gx";
 import { TRIAL_TOOLS, TRIAL_CLAIM } from "@/lib/freetools/trialTools";
 import { GUIDE_LANDINGS } from "@/data/guides";
 import { guideHref } from "@/data/guideMerges";

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { ArrowRight, Eye, FileText, Search, ShieldCheck, Sparkles } from "lucide-react";
+import { ArrowRight, Eye, FileText, Search, ShieldCheck, Sparkles } from "@/components/icons/gx";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";

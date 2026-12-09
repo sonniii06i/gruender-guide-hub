@@ -14,7 +14,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import {
   Loader2, Send, Inbox, Users, CreditCard, BarChart3, Search, Download,
   TrendingUp, UserPlus, Activity, MessageSquare, Calendar, Megaphone, MousePointerClick,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { BookingsAdmin } from "@/components/admin/BookingsAdmin";
 import { AdminGuideAnnounce } from "@/components/admin/AdminGuideAnnounce";
 import { toast } from "sonner";

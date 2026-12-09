@@ -15,16 +15,16 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 
-// lucide-react stubben wie in generate-playbook-steps.mjs: Icons sind für die Daten egal.
+// Icon-Modul (@/components/icons/gx, früher lucide-react) stubben wie in generate-playbook-steps.mjs: Icons sind für die Daten egal.
 const iconNamen = new Set();
 for (const f of ["src/data/playbooks.ts", "src/data/features.ts"]) {
-  const m = readFileSync(f, "utf8").match(/import\s*\{([^}]*)\}\s*from\s*"lucide-react"/);
+  const m = readFileSync(f, "utf8").match(/import\s*\{([^}]*)\}\s*from\s*"(?:lucide-react|@\/components\/icons\/gx)"/);
   if (m) m[1].split(",").map((n) => n.trim()).filter((n) => n && !n.startsWith("type ")).forEach((n) => iconNamen.add(n.split(" as ")[0].trim()));
 }
 const stub = {
   name: "lucide-stub",
   setup(b) {
-    b.onResolve({ filter: /^lucide-react$/ }, () => ({ path: "lucide", namespace: "stub" }));
+    b.onResolve({ filter: /^(?:lucide-react|@\/components\/icons\/gx)$/ }, () => ({ path: "lucide", namespace: "stub" }));
     b.onLoad({ filter: /.*/, namespace: "stub" }, () => ({
       contents: "const leer = () => null;\n" + [...iconNamen].map((n) => `export const ${n} = leer;`).join("\n"),
       loader: "js",

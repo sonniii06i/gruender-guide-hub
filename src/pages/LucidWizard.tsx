@@ -19,7 +19,7 @@ import {
   ListChecks,
   Lightbulb,
   RotateCcw,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 type MaterialKey = "papier" | "kunststoff" | "glas" | "metall" | "holz" | "verbund";
 

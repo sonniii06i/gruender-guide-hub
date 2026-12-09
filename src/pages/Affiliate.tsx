@@ -7,7 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Callout, EmptyState, Field, StatGrid, StatTile, ToneBadge, ToolSection } from "@/components/cockpit/kit";
 import { Input } from "@/components/ui/input";
-import { Copy, Gift, Percent, Wallet, Users, Loader2, Check, X, ShieldCheck, Lock, Pencil } from "lucide-react";
+import { Copy, Gift, Percent, Wallet, Users, Loader2, Check, X, ShieldCheck, Lock, Pencil } from "@/components/icons/gx";
 import { useRole } from "@/hooks/useRole";
 
 interface AffiliateData {

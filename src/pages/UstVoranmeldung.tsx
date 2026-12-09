@@ -4,7 +4,7 @@ import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { Input } from "@/components/ui/input";
 import { useTrackToolEvent } from "@/hooks/useTrackToolEvent";
-import { ArrowRight, Calculator, CalendarClock, Star, Info } from "lucide-react";
+import { ArrowRight, Calculator, CalendarClock, Star, Info } from "@/components/icons/gx";
 import { Callout, Field, ResultPanel, ToolSection } from "@/components/cockpit/kit";
 
 /**

@@ -4,7 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Copy, Gift, Percent } from "lucide-react";
+import { Copy, Gift, Percent } from "@/components/icons/gx";
 
 // Erscheint nach dem Kauf: Kaeufer wird Affiliate und bekommt sofort seinen
 // Reflink (25 % fuer 12 Monate je Kunde, Konditionen 27.10.2026) zum Teilen.

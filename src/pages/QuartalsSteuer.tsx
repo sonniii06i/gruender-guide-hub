@@ -3,7 +3,7 @@ import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { Input } from "@/components/ui/input";
 import { HebesatzPicker } from "@/components/ui/hebesatz-picker";
-import { Calendar, Calculator, Info, Wallet } from "lucide-react";
+import { Calendar, Calculator, Info, Wallet } from "@/components/icons/gx";
 import {
   Callout,
   Field,

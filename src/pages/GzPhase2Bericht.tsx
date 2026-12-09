@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { Download, Info, UserRound, Wallet, PenLine, AlertTriangle, CheckCircle2, XCircle } from "lucide-react";
+import { Download, Info, UserRound, Wallet, PenLine, AlertTriangle, CheckCircle2, XCircle } from "@/components/icons/gx";
 import { ToolLayout, ToolSection, Field, ResultPanel, Callout, KitTable } from "@/components/cockpit/kit";
 import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";

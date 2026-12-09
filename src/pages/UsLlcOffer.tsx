@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import Logo from "@/components/Logo";
 import { GUIDE_COUNT, TOOL_COUNT } from "@/data/kennzahlen";
 import { startGuestCheckout } from "@/utils/guestCheckout";
-import { ArrowRight, Building2, Check, Megaphone, PackageSearch } from "lucide-react";
+import { ArrowRight, Building2, Check, Megaphone, PackageSearch } from "@/components/icons/gx";
 import { WERBE_HINWEIS } from "@/lib/werbeHinweis";
 
 /**

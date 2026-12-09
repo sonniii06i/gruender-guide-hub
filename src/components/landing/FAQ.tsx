@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Plus } from "lucide-react";
+import { Plus } from "@/components/icons/gx";
 import { PLANS, FOUNDER_SATZ, formatEurCents, netCentsOf } from "@/config/pricing";
 import { ANBIETER_ANZAHL, ANBIETER_KATEGORIEN, GUIDE_COUNT, TOOL_COUNT } from "@/data/kennzahlen";
 

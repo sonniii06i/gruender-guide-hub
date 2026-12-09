@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type FormEvent, type ReactNode } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router-dom";
-import { ArrowLeft, ArrowRight, Check, ChevronDown, Loader2 } from "lucide-react";
+import { ArrowLeft, ArrowRight, Check, ChevronDown, Loader2 } from "@/components/icons/gx";
 import {
   Briefcase,
   Buildings,

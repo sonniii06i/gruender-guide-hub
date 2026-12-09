@@ -19,7 +19,7 @@ import {
   Target,
   Wrench,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { EmptyState, ToneBadge, type Tone } from "@/components/cockpit/kit";
 import { getCourseTheme } from "@/components/CourseCoverCard";

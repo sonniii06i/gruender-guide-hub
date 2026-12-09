@@ -25,7 +25,7 @@ import {
   Compass,
   ArrowRight,
   Share2,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Callout, EmptyState, ToolSection } from "@/components/cockpit/kit";
 import { FULL_DESCRIPTIONS, isCoopActive, LEGAL_URLS, PROVIDERS } from "./Anbieter";
 import { Seo } from "@/components/Seo";

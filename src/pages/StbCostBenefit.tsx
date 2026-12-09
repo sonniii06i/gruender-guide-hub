@@ -32,7 +32,7 @@ import {
   ArrowLeft,
   ArrowRight,
   ChevronDown,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { cn } from "@/lib/utils";
 import {
   Callout,

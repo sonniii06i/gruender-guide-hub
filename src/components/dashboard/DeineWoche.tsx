@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { CalendarClock, MessageSquare } from "lucide-react";
+import { CalendarClock, MessageSquare } from "@/components/icons/gx";
 import { fristenFuer, type FristProfil } from "@/lib/steuerFristen";
 import { ladeRadar, passt, istNeu } from "@/lib/eventRadar";
 import type { GruenderEvent, GruenderFrist } from "@/data/gruenderEvents";

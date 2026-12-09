@@ -2,7 +2,7 @@ import { useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { toast } from "sonner";
-import { Megaphone, Loader2 } from "lucide-react";
+import { Megaphone, Loader2 } from "@/components/icons/gx";
 import { PLAYBOOKS } from "@/data/playbooks";
 
 // Admin-Tool: einen Guide an ALLE User ankündigen (prominente Notification).

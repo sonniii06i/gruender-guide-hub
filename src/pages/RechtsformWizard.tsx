@@ -1,7 +1,7 @@
 import { useState } from "react";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Input } from "@/components/ui/input";
-import { CheckCircle2, AlertTriangle, Info, SlidersHorizontal } from "lucide-react";
+import { CheckCircle2, AlertTriangle, Info, SlidersHorizontal } from "@/components/icons/gx";
 import { Callout, ChoiceGroup, Field, KitTable, ResultPanel, ToolLayout, ToolSection } from "@/components/cockpit/kit";
 
 type Branche = "freier-beruf" | "dienstleistung" | "ecommerce" | "produktion";

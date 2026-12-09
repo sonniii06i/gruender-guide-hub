@@ -3,7 +3,7 @@ import { ladeSupabase } from "@/integrations/supabase/lazy";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { ShieldCheck, Loader2 } from "lucide-react";
+import { ShieldCheck, Loader2 } from "@/components/icons/gx";
 import { toast } from "sonner";
 
 interface Props {

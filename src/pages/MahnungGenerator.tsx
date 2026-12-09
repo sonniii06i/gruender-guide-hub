@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { Building2, Download, FileText, Gavel, User } from "lucide-react";
+import { Building2, Download, FileText, Gavel, User } from "@/components/icons/gx";
 import jsPDF from "jspdf";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { eur } from "@/components/cockpit/AmpelCheck";

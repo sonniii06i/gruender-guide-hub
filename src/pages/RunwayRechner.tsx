@@ -25,7 +25,7 @@ import {
   HelpCircle,
   PiggyBank,
   ChevronDown,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 const MAX_MONATE = 60;
 

@@ -9,7 +9,7 @@ import {
   Trophy,
   Wrench,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { SectionHead } from "@/components/marketing/Marketing";
 import { ANBIETER_ANZAHL, GUIDE_COUNT, TOOL_COUNT } from "@/data/kennzahlen";
 

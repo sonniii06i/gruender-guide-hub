@@ -10,7 +10,7 @@ import {
   Sparkles,
   Target,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import Logo from "@/components/Logo";
 import { GlobalSearch } from "@/components/GlobalSearch";
 import HeaderActions from "@/components/HeaderActions";

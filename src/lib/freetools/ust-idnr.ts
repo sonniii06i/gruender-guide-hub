@@ -1,4 +1,4 @@
-import { BadgeCheck } from "lucide-react";
+import { BadgeCheck } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, b, DISCLAIMER } from "./types";
 
 // USt-IdNr beantragen (29.10.2026): Bedarfs-Check, richtiger Antragsweg und

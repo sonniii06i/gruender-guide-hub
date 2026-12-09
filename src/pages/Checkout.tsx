@@ -28,7 +28,7 @@ import {
   Sparkles,
   Tag,
   Target,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { toast } from "sonner";
 import {
   FOUNDER_CODE,

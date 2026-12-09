@@ -15,7 +15,7 @@ import {
   Lightbulb,
   Package,
   PieChart,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   Callout,
   EmptyState,

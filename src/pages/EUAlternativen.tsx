@@ -19,7 +19,7 @@ import {
   Landmark,
   Wallet,
   Building2,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Callout, ChoiceGroup, KitTable, ToneBadge, ToolSection, type Tone } from "@/components/cockpit/kit";
 import { EU_ALTERNATIVES, type EUAlternative } from "@/data/euAlternatives";
 import { REAL_STRUCTURES, type RealStructure } from "@/data/realStructureExamples";

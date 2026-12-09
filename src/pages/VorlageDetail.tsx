@@ -2,7 +2,7 @@ import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
 import {
   AlertTriangle, ArrowRight, CheckCircle2, ClipboardCopy, Download, FileText, FileType2, ListChecks, Lock, Sparkles, Unlock,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";

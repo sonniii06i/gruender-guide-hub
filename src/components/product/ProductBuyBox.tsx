@@ -1,6 +1,6 @@
 import { Badge } from "@/components/ui/badge";
 import { cn } from "@/lib/utils";
-import { CreditCard, Lock, Store } from "lucide-react";
+import { CreditCard, Lock, Store } from "@/components/icons/gx";
 import { DeliveryFacts } from "./DeliveryFacts";
 
 export type Variant = {

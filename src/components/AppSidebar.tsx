@@ -32,7 +32,7 @@ import {
   Wrench,
   FileX,
   Sparkles,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { useRole } from "@/hooks/useRole";
 import { useRadarZaehler } from "@/lib/eventRadar";
 import { LANDING_TOOLS } from "@/data/features";

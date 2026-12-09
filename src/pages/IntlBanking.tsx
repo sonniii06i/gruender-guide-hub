@@ -17,7 +17,7 @@ import {
   Star,
   AlertTriangle,
   Info,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { AnbieterLink, PartnerFussnote } from "@/components/PartnerLink";
 
 // ============================================================

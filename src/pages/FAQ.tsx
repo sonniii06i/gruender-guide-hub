@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { HelpCircle, LifeBuoy, MessageSquare, Plus } from "lucide-react";
+import { HelpCircle, LifeBuoy, MessageSquare, Plus } from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { AdaptiveAppShell } from "@/components/AdaptiveAppShell";
 import { PLANS, formatEurCents } from "@/config/pricing";

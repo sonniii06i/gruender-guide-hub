@@ -17,7 +17,7 @@ import {
   Layers,
   ListTree,
   Play,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { lookupAmazonCode } from "@/lib/amazonBookingCodes";
 
 type Mode = "amazon" | "stripe";

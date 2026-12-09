@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/icons/gx";
 
 const TOPICS = [
   "Fragebogen zur steuerlichen Erfassung",

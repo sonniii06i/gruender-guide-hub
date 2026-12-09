@@ -28,7 +28,7 @@ import {
   Calculator,
   RotateCcw,
   Scale,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 // ============================================================
 // TYPES

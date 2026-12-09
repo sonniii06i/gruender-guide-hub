@@ -4,7 +4,7 @@ import CockpitShell from "@/components/cockpit/CockpitShell";
 import { NumberField } from "@/components/ui/number-field";
 import { HebesatzPicker } from "@/components/ui/hebesatz-picker";
 import { Button } from "@/components/ui/button";
-import { Calendar, Calculator, PiggyBank, ShoppingCart, Settings2, Sparkles, ArrowRight, CalendarClock, TrendingDown } from "lucide-react";
+import { Calendar, Calculator, PiggyBank, ShoppingCart, Settings2, Sparkles, ArrowRight, CalendarClock, TrendingDown } from "@/components/icons/gx";
 import { Callout, ChoiceGroup, EmptyState, Field, ToneBadge, ToolSection, type Tone } from "@/components/cockpit/kit";
 import { kstGewstRate, IAB_GEWINN_GRENZE } from "@/lib/germanTax";
 import { einzelSteuer } from "@/lib/einzelSteuer";

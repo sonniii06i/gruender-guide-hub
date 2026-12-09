@@ -20,7 +20,7 @@ import { useNavigate, useSearchParams, Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { CheckCircle2, Eye, EyeOff, Loader2, Lock, LifeBuoy, AlertTriangle, UserCheck, Receipt } from "lucide-react";
+import { CheckCircle2, Eye, EyeOff, Loader2, Lock, LifeBuoy, AlertTriangle, UserCheck, Receipt } from "@/components/icons/gx";
 import { KontoRahmen, kontoCta } from "@/components/KontoRahmen";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Flame, MessageSquare, Target, Zap } from "lucide-react";
+import { ArrowRight, CheckCircle2, Flame, MessageSquare, Target, Zap } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import {
   DAILY_XP_GOAL,

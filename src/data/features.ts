@@ -11,7 +11,7 @@ import {
   HeartHandshake,
   Sprout,
   type LucideIcon,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 export type FeatureStatus = "live" | "beta" | "soon" | "planned";
 

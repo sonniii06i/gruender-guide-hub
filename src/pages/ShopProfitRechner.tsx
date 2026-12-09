@@ -30,7 +30,7 @@ import {
   HelpCircle,
   AlertTriangle,
   ChevronDown,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 const UST_SAETZE = [19, 7, 0];
 

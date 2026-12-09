@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CalendarRange, ClipboardList, ExternalLink } from "lucide-react";
+import { ArrowRight, CalendarRange, ClipboardList, ExternalLink } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { FrageZeile } from "@/components/cockpit/AmpelCheck";

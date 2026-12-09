@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { CalendarPlus, SlidersHorizontal, Clock } from "lucide-react";
+import { CalendarPlus, SlidersHorizontal, Clock } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";

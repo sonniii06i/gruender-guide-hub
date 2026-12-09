@@ -17,7 +17,7 @@ import {
   Layers,
   Sparkles,
   Type,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 type Scope = "dpma" | "euipo" | "wipo";
 

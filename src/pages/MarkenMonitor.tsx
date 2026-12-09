@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Input } from "@/components/ui/input";
-import { Plus, Trash2, RefreshCcw, Bell, Loader2, ExternalLink, AlertCircle, CheckCircle2, Tag, ArrowRight } from "lucide-react";
+import { Plus, Trash2, RefreshCcw, Bell, Loader2, ExternalLink, AlertCircle, CheckCircle2, Tag, ArrowRight } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { Callout, EmptyState, ToolSection } from "@/components/cockpit/kit";
 import { supabase } from "@/integrations/supabase/client";

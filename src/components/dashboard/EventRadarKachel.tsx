@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/icons/gx";
 import { BellRinging } from "@/components/icons/phosphor";
 import { useRadarZaehler } from "@/lib/eventRadar";
 import { BUNDESLAND_NAMES } from "@/data/foerderprogramme";

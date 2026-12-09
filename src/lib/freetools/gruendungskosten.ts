@@ -1,4 +1,4 @@
-import { Calculator } from "lucide-react";
+import { Calculator } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, b, DISCLAIMER, zahl } from "./types";
 
 // Art. 7, Art. 13 Abs. 3 KostBRÄG 2025 (BGBl. 2025 I Nr. 109): neue Tabelle B seit 01.06.2025. Die HRegGebV wurde dort nicht geändert.

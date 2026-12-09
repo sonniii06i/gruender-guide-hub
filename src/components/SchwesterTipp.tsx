@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight, Sparkles } from "@/components/icons/gx";
 
 // Schwester-Marken-Tipp (27.10.2026, HQ growth-schwester): genau eine kontextuelle Empfehlung pro Guide – nur für Paare mit
 // belegtem Kaufmoment (GründerX → ArbitrageX bei Amazon). Messbar per UTM.

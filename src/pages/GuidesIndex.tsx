@@ -7,7 +7,7 @@ import { HubNav } from "@/components/landing/HubNav";
 import { PageHeader } from "@/components/landing/PageHeader";
 import { Input } from "@/components/ui/input";
 import { CourseCoverCard } from "@/components/CourseCoverCard";
-import { ArrowRight, CreditCard, Search, Sparkles } from "lucide-react";
+import { ArrowRight, CreditCard, Search, Sparkles } from "@/components/icons/gx";
 import { GUIDE_LANDINGS } from "@/data/guides";
 import { guideHref } from "@/data/guideMerges";
 import { MobileCtaBar } from "@/components/landing/MobileCtaBar";

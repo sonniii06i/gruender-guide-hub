@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Award, Flame, Trophy, Zap } from "lucide-react";
+import { Award, Flame, Trophy, Zap } from "@/components/icons/gx";
 import {
   ALL_BADGES,
   GAMIFICATION_EVENT,

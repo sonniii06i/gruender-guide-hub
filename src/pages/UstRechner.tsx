@@ -26,7 +26,7 @@ import {
   ListChecks,
   SlidersHorizontal,
   XCircle,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 // ============================================================
 // USt-RECHNER · Stand Mai 2026

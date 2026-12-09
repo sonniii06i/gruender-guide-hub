@@ -15,7 +15,7 @@ import {
   Plus,
   Copy,
   Check,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { MOOD_FACE } from "@/lib/mascotMood";
 import {
   Buildings,

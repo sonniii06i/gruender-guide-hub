@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Clock, Gift, Sparkles, Trophy, Zap, ClipboardList } from "lucide-react";
+import { ArrowRight, CheckCircle2, Clock, Gift, Sparkles, Trophy, Zap, ClipboardList } from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { HubNav } from "@/components/landing/HubNav";
 import { AdaptiveAppShell } from "@/components/AdaptiveAppShell";

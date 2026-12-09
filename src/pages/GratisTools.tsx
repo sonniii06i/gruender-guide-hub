@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Gift, Sparkles, Rocket } from "lucide-react";
+import { ArrowRight, Gift, Sparkles, Rocket } from "@/components/icons/gx";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";

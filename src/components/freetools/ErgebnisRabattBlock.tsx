@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Check, Copy } from "lucide-react";
+import { ArrowRight, Check, Copy } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import type { ErgebnisRabatt } from "@/lib/freetools/types";
 import { trackTraffic } from "@/utils/analytics";

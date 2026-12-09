@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { stripEmoji } from "@/components/cockpit/kit";
 import { CANCEL_NOTE, PLANS, formatEurCents } from "@/config/pricing";
 import { StartAngebotButton } from "@/components/StartAngebotButton";
-import { ArrowRight, Check, Lock, WifiOff, MessageSquare, Scale, Calculator, Receipt, ShoppingCart, Globe2, BookOpen } from "lucide-react";
+import { ArrowRight, Check, Lock, WifiOff, MessageSquare, Scale, Calculator, Receipt, ShoppingCart, Globe2, BookOpen } from "@/components/icons/gx";
 
 // Nutzen aus dem echten Leistungsumfang (pricing.ts / SOLO_CONTENTS), hier nur kurz gefasst.
 const NUTZEN = [

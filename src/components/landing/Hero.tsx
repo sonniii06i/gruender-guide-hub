@@ -12,7 +12,7 @@ import {
   Store,
   Trophy,
   UserCheck,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { TOOL_COUNT, GUIDE_COUNT, ANBIETER_ANZAHL } from "@/data/kennzahlen";
 import { PLAYBOOKS } from "@/data/playbooks";
 import { PLANS, FOUNDER_CODE, FOUNDER_KURZ, formatEurCents } from "@/config/pricing";

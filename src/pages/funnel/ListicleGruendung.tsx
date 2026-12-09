@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { Button } from "@/components/ui/button";
 import { FunnelShell, Quellen, QUELLEN } from "@/components/funnel/FunnelShell";

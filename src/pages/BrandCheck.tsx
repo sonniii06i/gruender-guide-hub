@@ -4,7 +4,7 @@ import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Callout, EmptyState, Field, ResultPanel, ToneBadge, ToolSection } from "@/components/cockpit/kit";
-import { Search, CheckCircle2, XCircle, ExternalLink, Loader2, Tag, Globe, AtSign, Smartphone, Lightbulb } from "lucide-react";
+import { Search, CheckCircle2, XCircle, ExternalLink, Loader2, Tag, Globe, AtSign, Smartphone, Lightbulb } from "@/components/icons/gx";
 import { supabase } from "@/integrations/supabase/client";
 import { TrialResult, useToolTrial } from "@/components/freetools/ToolTrial";
 

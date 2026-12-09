@@ -4,7 +4,7 @@
 // ohne ein Wort dazu, ob Geld geflossen ist. Wer unsicher war, hat entweder
 // ein zweites Mal bezahlt oder aufgegeben.
 import { Link, useSearchParams } from "react-router-dom";
-import { XCircle, CircleSlash, ShieldCheck } from "lucide-react";
+import { XCircle, CircleSlash, ShieldCheck } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { KontoRahmen, kontoCta } from "@/components/KontoRahmen";
 import { Seo } from "@/components/Seo";

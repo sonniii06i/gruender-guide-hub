@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { AlertTriangle, ArrowRight, Check, CheckCircle2, Copy, Download, MessagesSquare, Mic, Presentation, RotateCcw, Sparkles, XCircle } from "lucide-react";
+import { AlertTriangle, ArrowRight, Check, CheckCircle2, Copy, Download, MessagesSquare, Mic, Presentation, RotateCcw, Sparkles, XCircle } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";

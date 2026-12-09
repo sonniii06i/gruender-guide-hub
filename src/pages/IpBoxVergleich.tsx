@@ -31,7 +31,7 @@ import {
   Microscope,
   NotebookPen,
   Sparkles,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { IP_BOX_REGIMES, type IPBoxRegime } from "@/data/ipBoxRegimes";
 
 const FIT_TONE: Record<IPBoxRegime["fitForGermans"], Tone> = {

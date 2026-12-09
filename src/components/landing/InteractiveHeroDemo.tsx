@@ -8,7 +8,7 @@ import {
   Smartphone,
   Wrench,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { cn } from "@/lib/utils";
 import { getDemoMood, MOOD_FACE } from "@/lib/mascotMood";
 

@@ -28,7 +28,7 @@ import {
   Minus,
   Plus,
   RotateCcw,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   HOLDING_STRUCTURES,
   recommendStructures,

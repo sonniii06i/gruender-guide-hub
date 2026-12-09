@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import { Link, useParams } from "react-router-dom";
-import { ArrowRight, ChevronLeft, Info } from "lucide-react";
+import { ArrowRight, ChevronLeft, Info } from "@/components/icons/gx";
 import PublicShell from "@/layouts/PublicShell";
 import { Seo } from "@/components/Seo";
 import { Button } from "@/components/ui/button";

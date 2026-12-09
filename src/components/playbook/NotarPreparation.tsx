@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover";
-import { CheckCircle2, Copy, Download, FileText, Info, Plus, Sparkles, Trash2, Loader2 } from "lucide-react";
+import { CheckCircle2, Copy, Download, FileText, Info, Plus, Sparkles, Trash2, Loader2 } from "@/components/icons/gx";
 import { toast } from "sonner";
 
 type Answers = Record<string, any>;

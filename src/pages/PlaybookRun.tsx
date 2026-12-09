@@ -46,7 +46,7 @@ import {
   Wallet,
   Wrench,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { CompanyNameCheck, NotarFinder } from "@/components/playbook/StepWidgets";
 import { NotarPreparation } from "@/components/playbook/NotarPreparation";
 import { BankComparison } from "@/components/playbook/BankComparison";

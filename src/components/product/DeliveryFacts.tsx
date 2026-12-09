@@ -1,4 +1,4 @@
-import { CheckCircle2, Truck, Undo2 } from "lucide-react";
+import { CheckCircle2, Truck, Undo2 } from "@/components/icons/gx";
 
 /**
  * Der Block, der im Shop direkt unter dem Preis steht: Verfügbarkeit,

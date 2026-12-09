@@ -3,7 +3,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { KitTable } from "@/components/cockpit/kit";
 import { Badge } from "@/components/ui/badge";
-import { Loader2, RefreshCw, Sparkles, ExternalLink } from "lucide-react";
+import { Loader2, RefreshCw, Sparkles, ExternalLink } from "@/components/icons/gx";
 import { toast } from "sonner";
 import { Link } from "react-router-dom";
 

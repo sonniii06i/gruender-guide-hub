@@ -11,7 +11,7 @@ import {
   ShieldCheck,
   Boxes,
   Undo2,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 const ARBITRAGEX_URL = "https://arbitragex.de";
 

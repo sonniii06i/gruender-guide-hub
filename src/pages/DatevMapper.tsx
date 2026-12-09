@@ -6,7 +6,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { EmptyState, Field, KitTable, StatGrid, StatTile, ToneBadge, ToolSection } from "@/components/cockpit/kit";
-import { Download, Upload, Plus, Trash2, FileSpreadsheet, Wand2, ListChecks, Info } from "lucide-react";
+import { Download, Upload, Plus, Trash2, FileSpreadsheet, Wand2, ListChecks, Info } from "@/components/icons/gx";
 
 type Direction = "soll" | "haben"; // S = Aufwand/Vermögen, H = Erlös/Verbindlichkeit aus Sicht des "Haupt"-Kontos
 

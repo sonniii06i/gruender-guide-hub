@@ -16,7 +16,7 @@ import {
   Wrench,
   Zap,
   type LucideIcon,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 

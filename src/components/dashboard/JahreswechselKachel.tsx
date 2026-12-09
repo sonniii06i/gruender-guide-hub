@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/icons/gx";
 import { CalendarDots } from "@/components/icons/phosphor";
 
 /** Dashboard-Kachel: Verweis auf „Was sich ändert“, bis die Werte 2027 gelten. Ab 01.02.2027 ausgeblendet. */

@@ -3,7 +3,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { Seo } from "@/components/Seo";
 import { FaqList } from "@/components/public/PublicBlocks";
-import { ArrowRight, ArrowUpRight, Check, Lock, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, Lock, Sparkles } from "@/components/icons/gx";
 import { FinalCta, HeroCentered, ScreenshotFrame, SectionHead, StepsPath } from "@/components/marketing/Marketing";
 import type { Screenshot } from "@/data/screenshots";
 import { GUIDE_COUNT, TOOL_COUNT } from "@/data/kennzahlen";

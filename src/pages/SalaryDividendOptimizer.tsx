@@ -4,7 +4,7 @@ import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { Input } from "@/components/ui/input";
 import { HebesatzPicker } from "@/components/ui/hebesatz-picker";
-import { AlertTriangle, ArrowRight, Info, SlidersHorizontal } from "lucide-react";
+import { AlertTriangle, ArrowRight, Info, SlidersHorizontal } from "@/components/icons/gx";
 import { Callout, ChoiceGroup, Field, KitTable, ResultPanel, ToneBadge, ToolLayout, ToolSection, selectCls } from "@/components/cockpit/kit";
 import {
   progressionESt as calcEst2026,

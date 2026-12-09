@@ -1,4 +1,4 @@
-import { KeyRound } from "lucide-react";
+import { KeyRound } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, b, DISCLAIMER } from "./types";
 
 // ELSTER-Zertifikat / ELSTER-Zugang beantragen (07.11.2026): Kontotyp, Login-Option,

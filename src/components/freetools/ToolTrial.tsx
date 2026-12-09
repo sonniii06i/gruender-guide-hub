@@ -1,7 +1,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { toast } from "sonner";
-import { Gift, Lock, Sparkles, Unlock } from "lucide-react";
+import { Gift, Lock, Sparkles, Unlock } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { EmailGateDialog } from "./EmailGateDialog";
 import { isToolUnlockedLocally } from "@/lib/freetools/leads";

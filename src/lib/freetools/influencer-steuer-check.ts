@@ -1,4 +1,4 @@
-import { Sparkles } from "lucide-react";
+import { Sparkles } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, b, DISCLAIMER, zahl } from "./types";
 
 // Influencer-Steuer-Check (25.10.2026): Pflichten-Fahrplan für Creator.

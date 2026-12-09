@@ -21,7 +21,7 @@ import {
   Users,
   Wrench,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { EmptyState } from "@/components/cockpit/kit";
 import { Seo } from "@/components/Seo";
 import { cn } from "@/lib/utils";

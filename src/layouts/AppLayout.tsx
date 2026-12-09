@@ -6,7 +6,7 @@ import HeaderActions from "@/components/HeaderActions";
 import { GlobalSearch } from "@/components/GlobalSearch";
 import { useAuth } from "@/hooks/useAuth";
 import { useAccess } from "@/hooks/useAccess";
-import { Loader2, HelpCircle, Zap, Flame } from "lucide-react";
+import { Loader2, HelpCircle, Zap, Flame } from "@/components/icons/gx";
 import OnboardingTour, { TourStep } from "@/components/OnboardingTour";
 import { TOOL_COUNT } from "@/data/kennzahlen";
 import { merkeBesuch } from "@/lib/zuletztGenutzt";

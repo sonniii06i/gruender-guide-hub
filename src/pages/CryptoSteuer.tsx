@@ -4,7 +4,7 @@ import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { Calculator, Plus, Trash2, AlertTriangle, Coins, Download, Upload, ChevronDown, ArrowLeftRight } from "lucide-react";
+import { Calculator, Plus, Trash2, AlertTriangle, Coins, Download, Upload, ChevronDown, ArrowLeftRight } from "@/components/icons/gx";
 import {
   Callout,
   EmptyState,

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Check, ClipboardCheck, Store } from "lucide-react";
+import { ArrowRight, Check, ClipboardCheck, Store } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { Mascot } from "./Mascot";
 

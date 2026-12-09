@@ -19,7 +19,7 @@ import {
   ClipboardList,
   HeartHandshake,
   type LucideIcon,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { progressionESt, ABG_ST, kstGewstRate, holdingRate, SOLZ_RATE, IAB_GEWINN_GRENZE } from "@/lib/germanTax";
 import { abzugVorgezogeneInvestition, type InvestArt } from "@/lib/jahresendHebel";
 

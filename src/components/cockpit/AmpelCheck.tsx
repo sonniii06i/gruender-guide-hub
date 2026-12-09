@@ -1,4 +1,4 @@
-import { AlertTriangle, CheckCircle2, HelpCircle, XCircle } from "lucide-react";
+import { AlertTriangle, CheckCircle2, HelpCircle, XCircle } from "@/components/icons/gx";
 
 /** Ja/Nein-Schalter für Prüf-Fragen im Lexoffice-Stil (null = noch nicht beantwortet). */
 export const JaNein = ({ wert, setze }: { wert: boolean | null; setze: (v: boolean) => void }) => (

@@ -71,7 +71,7 @@ import {
   GraduationCap,
   LayoutGrid,
   ChevronDown,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { AnbieterLink } from "@/components/PartnerLink";
 import {

@@ -23,7 +23,7 @@ import {
   Target,
   UserCog,
   Users,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 
 // ============================================================

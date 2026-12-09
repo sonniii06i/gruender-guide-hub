@@ -14,7 +14,7 @@ import {
   ToolLayout,
   ToolSection,
 } from "@/components/cockpit/kit";
-import { Calculator, AlertTriangle, MapPin, ExternalLink, Store, Info, Wrench } from "lucide-react";
+import { Calculator, AlertTriangle, MapPin, ExternalLink, Store, Info, Wrench } from "@/components/icons/gx";
 
 // ============================================================
 // US-SALES-TAX-NEXUS · Stand Mai 2026

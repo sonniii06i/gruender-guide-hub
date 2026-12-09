@@ -1,4 +1,4 @@
-import { CalendarDays } from "lucide-react";
+import { CalendarDays } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, b, DISCLAIMER } from "./types";
 import type { FristProfil, Rechtsform, UstRhythmus } from "@/lib/steuerFristen";
 import { drittletzterBankarbeitstag, verschiebe } from "@/lib/steuerFristen";

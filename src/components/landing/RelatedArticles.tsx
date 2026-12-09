@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { BookOpen, Clock } from "lucide-react";
+import { BookOpen, Clock } from "@/components/icons/gx";
 import { supabase } from "@/integrations/supabase/client";
 import { mitVorrang, rankItems, type MatchContext } from "@/lib/internalLinks";
 import { prerenderDaten, prerenderDatenMerken } from "@/lib/prerender";

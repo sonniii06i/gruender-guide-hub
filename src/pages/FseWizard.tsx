@@ -28,7 +28,7 @@ import {
   ChevronDown,
   ArrowLeft,
   ArrowRight,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 const FseWizard = () => {
   return (

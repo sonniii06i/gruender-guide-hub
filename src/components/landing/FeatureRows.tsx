@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check } from "@/components/icons/gx";
 import { ScreenshotFrame, SectionHead } from "@/components/marketing/Marketing";
 import { SCREENS, type ScreenKey } from "@/data/screenshots";
 import { cn } from "@/lib/utils";

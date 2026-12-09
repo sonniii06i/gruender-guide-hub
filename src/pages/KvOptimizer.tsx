@@ -25,7 +25,7 @@ import {
   UserRound,
   Lightbulb,
   FileText,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 // === Stand 2026 (recherchiert Mai 2026) ===
 const GKV_ALLG_SATZ = 14.6; // % — unverändert seit 2015

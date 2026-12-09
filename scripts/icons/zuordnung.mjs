@@ -1,0 +1,40 @@
+// Zuordnung: bisheriger Icon-Name (wie er im Code importiert wird) → Phosphor-Icon und Strichart.
+// "d" = duotone (Standard für alles Gegenständliche), "b" = bold (Pfeile, Haken, Kreuze neben Text), "f" = gefüllt.
+// Ändern: Zeile anpassen, dann `node scripts/icons/erzeugen.mjs`.
+export const ZUORDNUNG = {
+  Activity: "Pulse:b", AlertCircle: "WarningCircle", AlertTriangle: "Warning", Archive: "Archive", Armchair: "Armchair",
+  ArrowDown: "ArrowDown:b", ArrowDownCircle: "ArrowCircleDown", ArrowLeft: "ArrowLeft:b", ArrowLeftRight: "ArrowsLeftRight:b", ArrowRight: "ArrowRight:b",
+  ArrowUp: "ArrowUp:b", ArrowUpCircle: "ArrowCircleUp", ArrowUpRight: "ArrowUpRight:b", AtSign: "At", Award: "Medal", BadgeCheck: "SealCheck", BadgePercent: "SealPercent",
+  Banknote: "Money", BarChart3: "ChartBar", BatteryCharging: "BatteryCharging", Bell: "Bell", BellRing: "BellRinging", Bitcoin: "CurrencyBtc", BookA: "BookOpenText",
+  BookOpen: "BookOpen", Bot: "Robot", Boxes: "Package", Brain: "Brain", Briefcase: "Briefcase", Building2: "Buildings", Calculator: "Calculator",
+  Calendar: "CalendarBlank", CalendarCheck: "CalendarCheck", CalendarClock: "CalendarDots", CalendarDays: "CalendarDots", CalendarPlus: "CalendarPlus",
+  CalendarRange: "Calendar", CalendarSearch: "CalendarDot", CalendarX: "CalendarX", Camera: "Camera", Car: "Car", Check: "Check:b", CheckCircle2: "CheckCircle",
+  CheckSquare: "CheckSquare", ChevronDown: "CaretDown:b", ChevronLeft: "CaretLeft:b", ChevronRight: "CaretRight:b", ChevronUp: "CaretUp:b", Circle: "Circle",
+  CircleDashed: "CircleDashed", CircleSlash: "Prohibit", Clipboard: "Clipboard", ClipboardCheck: "ClipboardText", ClipboardCopy: "Copy", ClipboardList: "ClipboardText",
+  Clock: "Clock", Cloud: "Cloud", Code2: "Code", Coins: "Coins", Combine: "ArrowsMerge", Compass: "Compass", Cookie: "Cookie", Copy: "Copy", CreditCard: "CreditCard",
+  Crown: "Crown", Dot: "DotOutline:f", Download: "DownloadSimple", Dumbbell: "Barbell", EuroIcon: "CurrencyEur", ExternalLink: "ArrowSquareOut", Eye: "Eye", EyeOff: "EyeSlash",
+  FileCheck: "FileText", FileCheck2: "FileText", FileDown: "FileArrowDown", FileSignature: "Signature", FileSpreadsheet: "Table", FileText: "FileText", FileType2: "FileText",
+  FileUp: "FileArrowUp", FileX: "FileX", FileX2: "FileX", Film: "FilmStrip", Filter: "Funnel", Fingerprint: "Fingerprint", Flag: "Flag", Flame: "Fire", FlaskConical: "Flask",
+  Gauge: "Gauge", Gavel: "Gavel", Gift: "Gift", Globe: "Globe", Globe2: "GlobeHemisphereWest", GraduationCap: "GraduationCap", GripVertical: "DotsSixVertical:b", Hammer: "Hammer",
+  Handshake: "Handshake", HardDrive: "HardDrives", Hash: "Hash", Headphones: "Headphones", Heart: "Heart", HeartHandshake: "HandHeart", HelpCircle: "Question",
+  History: "ClockCounterClockwise", Home: "House", Hourglass: "Hourglass", ImagePlus: "ImageSquare", Inbox: "Tray", Info: "Info", Key: "Key", KeyRound: "Key", Landmark: "Bank",
+  Laptop: "Laptop", Layers: "Stack", LayoutDashboard: "SquaresFour", LayoutGrid: "GridFour", Leaf: "Leaf", LifeBuoy: "Lifebuoy", Lightbulb: "Lightbulb", LineChart: "ChartLine",
+  Link2: "Link", Link2Off: "LinkBreak", List: "List", ListChecks: "ListChecks", ListOrdered: "ListNumbers", ListTree: "TreeStructure", Loader2: "CircleNotch:b", Lock: "Lock",
+  LogOut: "SignOut", Mail: "EnvelopeSimple", MailCheck: "EnvelopeOpen", MailWarning: "Envelope", Mailbox: "Mailbox", MapPin: "MapPin", Megaphone: "Megaphone", Menu: "List:b",
+  MessageCircle: "ChatCircle", MessageSquare: "Chat", MessageSquareText: "ChatText", MessagesSquare: "Chats", Mic: "Microphone", Microscope: "Microscope", Minus: "Minus:b",
+  MonitorSmartphone: "Devices", MoreHorizontal: "DotsThree:b", MousePointerClick: "CursorClick", Network: "Graph", NotebookPen: "NotePencil", Package: "Package",
+  PackageCheck: "Package", PackageSearch: "Package", Palette: "Palette", PanelLeft: "SidebarSimple", Paperclip: "Paperclip", Pause: "Pause", PenLine: "PencilLine",
+  Pencil: "PencilSimple", Percent: "Percent", Phone: "Phone", PieChart: "ChartPie", PiggyBank: "PiggyBank", Plane: "Airplane", Play: "Play", PlugZap: "PlugCharging", Plus: "Plus:b",
+  Presentation: "PresentationChart", Printer: "Printer", Quote: "Quotes", Receipt: "Receipt", Recycle: "Recycle", RefreshCcw: "ArrowsCounterClockwise", RefreshCw: "ArrowsClockwise",
+  Repeat: "Repeat", Rocket: "RocketLaunch", RotateCcw: "ArrowCounterClockwise", Route: "Path", Rows3: "Rows", Save: "FloppyDisk", Scale: "Scales", ScanLine: "Scan",
+  ScanSearch: "Scan", Scissors: "Scissors", ScrollText: "Scroll", Search: "MagnifyingGlass", SearchX: "MagnifyingGlassMinus", Send: "PaperPlaneRight", Server: "HardDrives",
+  Settings: "Gear", Settings2: "SlidersHorizontal", Share2: "ShareNetwork", Shield: "Shield", ShieldAlert: "ShieldWarning", ShieldCheck: "ShieldCheck", ShieldOff: "ShieldSlash",
+  ShoppingBag: "ShoppingBag", ShoppingCart: "ShoppingCart", Signpost: "Signpost", SlidersHorizontal: "SlidersHorizontal", Smartphone: "DeviceMobile", Sparkles: "Sparkle",
+  Sprout: "Plant", Stamp: "Stamp", Star: "Star", Stethoscope: "Stethoscope", Store: "Storefront", Sun: "Sun", Tag: "Tag", Target: "Target", Tent: "Tent", ThumbsUp: "ThumbsUp",
+  Ticket: "Ticket", Timer: "Timer", Trash2: "Trash", TrendingDown: "TrendDown", TrendingUp: "TrendUp", Trophy: "Trophy", Truck: "Truck", Type: "TextT", Umbrella: "Umbrella",
+  Undo2: "ArrowUUpLeft", Unlock: "LockOpen", Upload: "UploadSimple", User: "User", UserCheck: "UserCheck", UserCog: "UserGear", UserPlus: "UserPlus", UserRound: "User",
+  Users: "Users", Utensils: "ForkKnife", Video: "VideoCamera", Wallet: "Wallet", Wand2: "MagicWand", Warehouse: "Warehouse", Wifi: "WifiHigh", WifiOff: "WifiSlash",
+  Workflow: "FlowArrow", Wrench: "Wrench", X: "X:b", XCircle: "XCircle", Zap: "Lightning",
+};
+// Diese Icons bekommen zusätzlich die gefüllte Fassung; sie greift, sobald am Icon eine fill-Klasse steht (fill-current, fill-warning …).
+export const AUCH_GEFUELLT = ["Star", "Circle", "Play", "Heart", "Flame", "Zap"];

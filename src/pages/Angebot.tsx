@@ -1,4 +1,4 @@
-import { ArrowRight, Briefcase, Building2, Calculator, Check, Megaphone, MessageSquare, ShoppingBag } from "lucide-react";
+import { ArrowRight, Briefcase, Building2, Calculator, Check, Megaphone, MessageSquare, ShoppingBag } from "@/components/icons/gx";
 import Logo from "@/components/Logo";
 import { Button } from "@/components/ui/button";
 import { Seo } from "@/components/Seo";

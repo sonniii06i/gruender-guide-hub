@@ -1,7 +1,7 @@
 import { useMemo, useState, type ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { toast } from "sonner";
-import { AlertTriangle, ArrowRight, CheckCircle2, Download, FileUp, Loader2, Plus, ShieldCheck, Trash2, XCircle } from "lucide-react";
+import { AlertTriangle, ArrowRight, CheckCircle2, Download, FileUp, Loader2, Plus, ShieldCheck, Trash2, XCircle } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";

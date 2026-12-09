@@ -1,4 +1,4 @@
-import { FileX2 } from "lucide-react";
+import { FileX2 } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, b, DISCLAIMER } from "./types";
 import {
   GEWA3_PDF_PFAD,

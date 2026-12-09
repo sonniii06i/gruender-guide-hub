@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { Award, Flame, X, Zap } from "lucide-react";
+import { Award, Flame, X, Zap } from "@/components/icons/gx";
 import {
   FELIX_CELEBRATION_EVENT,
   getLevelInfo,

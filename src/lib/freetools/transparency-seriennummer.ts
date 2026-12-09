@@ -1,4 +1,4 @@
-import { ScanLine } from "lucide-react";
+import { ScanLine } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, DISCLAIMER } from "./types";
 
 // Widerspruch gegen abgelehnte Seriennummern- bzw. Transparency-Code-Uploads im

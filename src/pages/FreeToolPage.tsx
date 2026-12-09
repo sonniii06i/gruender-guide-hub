@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, Download, Gift, Clock, ShieldCheck } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Download, Gift, Clock, ShieldCheck } from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";

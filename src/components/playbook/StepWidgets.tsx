@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { Loader2, Search, MapPin, ExternalLink, AlertTriangle, CheckCircle2, Mail, Copy, Info, Star } from "lucide-react";
+import { Loader2, Search, MapPin, ExternalLink, AlertTriangle, CheckCircle2, Mail, Copy, Info, Star } from "@/components/icons/gx";
 import { toast } from "sonner";
 
 /* ============ COMPANY NAME CHECK ============ */

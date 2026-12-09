@@ -4,7 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Copy, Percent, X } from "lucide-react";
+import { Copy, Percent, X } from "@/components/icons/gx";
 import { valueEventCount, referralNudgeDismissed, dismissReferralNudge } from "@/utils/valueEvent";
 import { trackReferral, trackActivation } from "@/utils/analytics";
 

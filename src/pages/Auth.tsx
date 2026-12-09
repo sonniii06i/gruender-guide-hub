@@ -20,7 +20,7 @@ import {
   Lock,
   Mail,
   ShieldCheck,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   Briefcase,
   Buildings,

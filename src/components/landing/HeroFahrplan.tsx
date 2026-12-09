@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Check } from "lucide-react";
+import { Check } from "@/components/icons/gx";
 
 /**
  * Hero-Szene: ein Gruendungs-Fahrplan, wie Felix ihn aus einer kurzen

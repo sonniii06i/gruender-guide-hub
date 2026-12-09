@@ -43,7 +43,7 @@ import {
   Rocket,
   Target,
   Wallet,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   ROADMAP_TASKS,
   PHASE_LABELS,

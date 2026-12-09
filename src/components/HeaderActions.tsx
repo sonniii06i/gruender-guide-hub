@@ -7,7 +7,7 @@ import {
   DropdownMenuSeparator, DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
-import { Bell, User as UserIcon, CreditCard, LogOut, Settings, Check, Sparkles } from "lucide-react";
+import { Bell, User as UserIcon, CreditCard, LogOut, Settings, Check, Sparkles } from "@/components/icons/gx";
 import { formatDistanceToNow } from "date-fns";
 import { de } from "date-fns/locale";
 import { isGruenderXIosApp } from "@/lib/iosApp";

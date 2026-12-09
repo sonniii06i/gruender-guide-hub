@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { ScreenshotFrame } from "@/components/marketing/Marketing";
 import { SCREENS } from "@/data/screenshots";
