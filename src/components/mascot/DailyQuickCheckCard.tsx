@@ -71,7 +71,7 @@ const DAILY_QUESTIONS: DailyQuestion[] = [
       { id: "c", label: "Nur bei eigenen Kartons, nie bei Amazon FBA", ok: false },
     ],
     erklaerung: "Es gibt keine Bagatellgrenze. Sobald verkaufsfertige Ware mit Verpackung an Endkunden in Deutschland geht, muss LUCID vorher stehen.",
-    quelle: "§ 6, § 9 VerpackG",
+    quelle: "§ 6, § 7 VerpackDG",
     zielLink: "/cockpit/lucid-wizard",
     zielLabel: "LUCID-Wizard starten",
   },

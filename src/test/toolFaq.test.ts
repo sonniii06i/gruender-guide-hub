@@ -24,16 +24,17 @@ describe("TOOL_FAQ lucid-wizard", () => {
     expect(antwort).toContain(`${eur(kunststoff.low)} bis ${eur(kunststoff.high)} € für Kunststoff`);
   });
 
-  it("rechnet das Beispiel wie der Rechner (200 kg Karton, 50 kg Kunststoff, Untergrenze 75 €)", () => {
-    expect(quelle).toContain("Math.max(75, low)");
+  it("rechnet das Beispiel wie der Rechner (200 kg Karton, 50 kg Kunststoff, Untergrenze 39 €)", () => {
+    expect(quelle).toContain("const KLEINMENGEN_AB = 39;");
+    expect(quelle).toContain("Math.max(KLEINMENGEN_AB, low)");
     const papier = spanne("papier");
     const kunststoff = spanne("kunststoff");
-    const low = Math.max(75, 200 * papier.low + 50 * kunststoff.low);
-    const high = Math.max(75, 200 * papier.high + 50 * kunststoff.high);
+    const low = Math.max(39, 200 * papier.low + 50 * kunststoff.low);
+    const high = Math.max(39, 200 * papier.high + 50 * kunststoff.high);
     expect(antwort).toContain(`rund ${Math.round(low)} bis ${Math.round(high)} € im Jahr`);
-    // Die 75 € sind die Untergrenze des Rechners, keine Marktuntergrenze (Anbieter mit Tarifen darunter gemessen 30.11.2026).
-    expect(antwort).toContain("setzt er 75 € an, einzelne Anbieter beginnen darunter");
-    expect(antwort).not.toContain("mindestens 75 €");
+    // 39 € = Einstiegspreis laut lizenzero.de (abgerufen 10.12.2026), bis dahin 75 € ohne Beleg.
+    expect(antwort).toContain("setzt er 39 € an, den Einstiegspreis von Lizenzero");
+    expect(antwort).not.toContain("mindestens");
   });
 
   it("bleibt bei höchstens 60 Wörtern je Antwort", () => {

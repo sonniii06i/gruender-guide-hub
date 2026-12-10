@@ -44,83 +44,26 @@ type DualesSystem = {
   url: string;
 };
 
-// 9-10 zugelassene duale Systeme (Stand Mai 2026, ZSVR-Liste).
-// Marktanteile via EUWID Q1 2026. PreZero neuer Marktführer (~22,9%),
-// Edeka-Wechsel von BellandVision zu Zentek 2025 = ~9% Verschiebung.
+// Duale Systeme laut Zentraler Stelle Verpackungsregister (ZSVR), Übersicht Systembetreiber, abgerufen 10.12.2026.
+// Marktanteile: ZSVR „Zuzuordnende Marktanteile für das Kalenderjahr 2025" (veröffentlicht 07.10.2026), alle
+// Materialien zusammen. Preise nur, wo der Anbieter selbst einen nennt (lizenzero.de: „ab 39 Euro pro Jahr").
+// Lizenzero ist der Onlineshop der Interzero Recycling Alliance GmbH, kein eigenes System.
+const PREIS_OFFEN = "Preis beim Anbieter anfragen";
 const SYSTEMS: DualesSystem[] = [
-  {
-    slug: "prezero",
-    name: "PreZero (Schwarz-Gruppe) ★ Marktführer",
-    marketShare: "~22,9% (neu seit 2025)",
-    pricing: "Mid-Range · skalierende Tarife",
-    bestFor: "Mittelständler bis Großunternehmen",
-    url: "https://www.prezero.com",
-  },
-  {
-    slug: "bellandvision",
-    name: "BellandVision (Veolia seit 2017)",
-    marketShare: "~18% (führt bei LVP+Glas)",
-    pricing: "Standard-Tarife",
-    bestFor: "Mittelständische DACH-Marken",
-    url: "https://www.bellandvision.de",
-  },
-  {
-    slug: "interzero",
-    name: "Interzero (vormals Interseroh+)",
-    marketShare: "~15%",
-    pricing: "Mid-Range · Online-Shop ab €300 Mindestlizenz",
-    bestFor: "Mittelständler mit gemischten Materialien",
-    url: "https://www.interzero.de",
-  },
-  {
-    slug: "der-gruene-punkt",
-    name: "Der Grüne Punkt (DSD)",
-    marketShare: "~12%",
-    pricing: "Premium-Range",
-    bestFor: "Etablierte Marken mit Branding-Bezug",
-    url: "https://www.gruener-punkt.de",
-  },
-  {
-    slug: "zentek",
-    name: "Zentek (Edeka-Partner seit 2025)",
-    marketShare: "~10% (stark wachsend nach Edeka-Wechsel)",
-    pricing: "Mid-Range · Volumen-Rabatte",
-    bestFor: "Retail + große D2C-Marken",
-    url: "https://www.zentek.de",
-  },
-  {
-    slug: "lizenzero",
-    name: "Lizenzero (Veolia)",
-    marketShare: "~8%",
-    pricing: "Online-Self-Service · ab €75 Kleinmengen",
-    bestFor: "★ E-Commerce-Solos / kleine D2C-Brands",
-    url: "https://www.lizenzero.de",
-  },
-  {
-    slug: "noventiz",
-    name: "Noventiz",
-    marketShare: "~6%",
-    pricing: "Günstig · Online-First",
-    bestFor: "Solo-Founder + Startup-Brands",
-    url: "https://www.noventiz.de",
-  },
-  {
-    slug: "reclay",
-    name: "Reclay/Redual (eigenständig, nicht Veolia)",
-    marketShare: "~4%",
-    pricing: "Eher hochpreisig · für größere Mengen",
-    bestFor: "Industrie + Großverpackungen",
-    url: "https://www.reclay-group.com",
-  },
-  {
-    slug: "ekopunkt",
-    name: "Eko-Punkt (Remondis)",
-    marketShare: "~3%",
-    pricing: "Mid-Range",
-    bestFor: "Remondis-Kunden",
-    url: "https://www.eko-punkt.de",
-  },
+  { slug: "bellandvision", name: "BellandVision (Veolia)", marketShare: "21,4 %", pricing: PREIS_OFFEN, bestFor: "Mittelstand und große Mengen", url: "https://www.bellandvision.com" },
+  { slug: "prezero", name: "PreZero Dual (Schwarz-Gruppe)", marketShare: "17,6 %", pricing: PREIS_OFFEN, bestFor: "Mittelstand und große Mengen", url: "https://prezero.de" },
+  { slug: "der-gruene-punkt", name: "Der Grüne Punkt (DSD)", marketShare: "15,3 %", pricing: PREIS_OFFEN, bestFor: "Marken mit größeren Mengen", url: "https://www.gruener-punkt.de" },
+  { slug: "interzero", name: "Interzero", marketShare: "11,7 %", pricing: "Individuelles Angebot, Kleinmengen über Lizenzero", bestFor: "Mittelstand mit gemischten Materialien", url: "https://www.interzero.de" },
+  { slug: "zentek", name: "Zentek", marketShare: "11,3 %", pricing: PREIS_OFFEN, bestFor: "Handel und größere Marken", url: "https://www.zentek.de" },
+  { slug: "reclay", name: "Reclay", marketShare: "9,0 %", pricing: PREIS_OFFEN, bestFor: "Größere Mengen", url: "https://reclay-group.com" },
+  { slug: "landbell", name: "Landbell", marketShare: "6,5 %", pricing: PREIS_OFFEN, bestFor: "Händler und Mittelstand", url: "https://landbell.de" },
+  { slug: "noventiz", name: "Noventiz", marketShare: "3,5 %", pricing: PREIS_OFFEN, bestFor: "Kleine und mittlere Mengen", url: "https://www.noventiz.de" },
+  { slug: "ekopunkt", name: "Eko-Punkt (Remondis)", marketShare: "2,2 %", pricing: PREIS_OFFEN, bestFor: "Mittlere Mengen", url: "https://www.eko-punkt.de" },
+  { slug: "recycling-dual", name: "Recycling Dual", marketShare: "1,4 %", pricing: PREIS_OFFEN, bestFor: "Mittlere Mengen", url: "https://recycling-dual.de" },
+  { slug: "lizenzero", name: "Lizenzero (Onlineshop von Interzero)", marketShare: "Teil von Interzero", pricing: "Online abschließen, laut Anbieter ab 39 € im Jahr", bestFor: "Kleine Online-Shops", url: "https://www.lizenzero.de" },
 ];
+/** Einstiegspreis bei Kleinstmengen: Lizenzero „ab 39 Euro pro Jahr" (lizenzero.de, abgerufen 10.12.2026). */
+const KLEINMENGEN_AB = 39;
 
 // rahmen=false (11.11.2026): ohne CockpitShell – für /tools/lucid-wizard (Tool direkt auf der Landing) und
 // die Einbettung /einbetten/verpackungslizenz-rechner. Im Cockpit und auf /gratis unverändert mit Rahmen.
@@ -169,9 +112,9 @@ const LucidWizard = ({ rahmen = true }: { rahmen?: boolean } = {}) => {
       (sum, [k, kg]) => sum + kg * MATERIAL_LABELS[k as MaterialKey].ratePerKg.high,
       0,
     );
-    // Floor 75€ greift nur bei tatsächlichen Mengen — bei 0 kg keine künstliche Mindest-Anzeige
+    // Untergrenze (KLEINMENGEN_AB) greift nur bei tatsächlichen Mengen — bei 0 kg keine künstliche Mindest-Anzeige
     if (totalKg === 0) return { low: 0, mid: 0, high: 0 };
-    return { low: Math.max(75, low), mid: Math.max(75, mid), high: Math.max(75, high) };
+    return { low: Math.max(KLEINMENGEN_AB, low), mid: Math.max(KLEINMENGEN_AB, mid), high: Math.max(KLEINMENGEN_AB, high) };
   }, [materialMengen, totalKg]);
 
   // VE-Pflicht-Schwellen (§ 10 Abs. 4 VerpackDG: 80 t Glas, 50 t PPK, 30 t übrige Materialarten)
@@ -210,7 +153,7 @@ const LucidWizard = ({ rahmen = true }: { rahmen?: boolean } = {}) => {
     "Pflicht für jeden, der Verpackungen erstmals in Verkehr bringt: Versand-, Produkt- und Serviceverpackungen.",
     "Stammdaten für die LUCID-Anmeldung.",
     "Trage die Gesamtmenge pro Material ein (Schätzung bis Jahresende). LUCID und das duale System brauchen das jährlich.",
-    "Du lizenzierst bei einem der 9 zugelassenen dualen Systeme. Diese passen am besten zu deinen Mengen:",
+    "Du lizenzierst bei einem der 10 dualen Systeme. Diese passen am besten zu deinen Mengen:",
     "Zusammenfassung deiner Daten und Action-Plan.",
   ];
   const STEP_ICONS = [HelpCircle, Building2, Scale, Package, ListChecks];
@@ -334,7 +277,7 @@ const LucidWizard = ({ rahmen = true }: { rahmen?: boolean } = {}) => {
             <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl bg-secondary/60 px-4 py-3 text-sm">
               <span className="font-semibold tabular">Gesamt: {totalKg.toLocaleString("de-DE")} kg/Jahr</span>
               {isKleinmenge && totalKg > 0 && (
-                <ToneBadge tone="success">Kleinmengen-Tarif möglich (oft 75-150 €/Jahr)</ToneBadge>
+                <ToneBadge tone="success">Kleinmengen-Tarif möglich (ab 39 €/Jahr bei Lizenzero)</ToneBadge>
               )}
             </div>
             {!step3HasMengen && (
@@ -366,7 +309,7 @@ const LucidWizard = ({ rahmen = true }: { rahmen?: boolean } = {}) => {
                     <span className="text-sm font-semibold">{s.name}</span>
                     <ExternalLink className="mt-0.5 h-3.5 w-3.5 shrink-0 text-muted-foreground transition-colors group-hover:text-accent-blue" aria-hidden="true" />
                   </div>
-                  <span className="mt-1 text-xs text-muted-foreground tabular">Marktanteil {s.marketShare}</span>
+                  <span className="mt-1 text-xs text-muted-foreground tabular">Marktanteil 2025: {s.marketShare}</span>
                   <span className="mt-2 text-sm text-muted-foreground">{s.pricing}</span>
                   <span className="mt-3 border-t border-border/70 pt-3 text-xs">
                     <span className="font-medium text-success">Passt für:</span> {s.bestFor}
@@ -520,12 +463,16 @@ const LucidWizard = ({ rahmen = true }: { rahmen?: boolean } = {}) => {
               PPWR. ZSVR (Zentrale Stelle Verpackungsregister) führt weiter das Register LUCID
             </li>
             <li>
+              <strong>Verträge für 2027 prüfen</strong>: Systembeteiligungen nach altem Recht, abgeschlossen vor dem 12.8.2026,
+              gelten längstens bis <strong>31.12.2026</strong> fort (§ 68 Abs. 1 VerpackDG, abweichende Vereinbarungen möglich).
+              Lass dir von deinem System die Beteiligung für 2027 bestätigen
+            </li>
+            <li>
               <strong>Marketplace-Verkäufer</strong>: Seit 2022 sind Amazon, eBay, Kaufland verpflichtet, die
               LUCID-Nummer ihrer Seller zu prüfen. Wer keine hat, wird gesperrt
             </li>
             <li>
-              <strong>Kleinmengen</strong> (typisch &lt; 80 kg/Jahr): Mehrere Systeme bieten Mini-Lizenzen ab 75
-              €/Jahr
+              <strong>Kleinmengen</strong> (typisch &lt; 80 kg/Jahr): Lizenzero nennt einen Einstieg ab 39 € im Jahr (Dezember 2026)
             </li>
             <li>
               <strong>Vollständigkeitserklärung (§ 10 VerpackDG)</strong> ab 80.000 kg Glas, 50.000 kg
@@ -540,7 +487,7 @@ const LucidWizard = ({ rahmen = true }: { rahmen?: boolean } = {}) => {
     <CockpitShell
       eyebrow="LUCID-Wizard · 5-Schritte-Rechner (kein Verzeichnis)"
       title="Verpackungslizenz-Rechner + Anbieter-Empfehlung"
-      subtitle="Schätzt deine jährlichen Lizenzkosten anhand der Materialmengen, vergleicht 9 zugelassene duale Systeme und gibt dir einen Action-Plan für die LUCID-Eintragung (die machst du selbst auf verpackungsregister.org). Tarife 2026 (+9-24 % ggü. 2025), inkl. PPWR (EU 2025/40, Hauptpflichten 12.8.2026), EWKFondsG-Doppelbelastung, Mehrweg-Angebotspflicht (§ 60 VerpackDG) und Prüfpflichten für Plattformen und Fulfilment-Dienstleister. Seit 12.8.2026 gilt das VerpackDG statt des VerpackG."
+      subtitle="Schätzt deine jährlichen Lizenzkosten anhand der Materialmengen, vergleicht die 10 dualen Systeme und gibt dir einen Action-Plan für die LUCID-Eintragung (die machst du selbst auf verpackungsregister.org). Tarife 2026 (+9-24 % ggü. 2025), inkl. PPWR (EU 2025/40, Hauptpflichten 12.8.2026), EWKFondsG-Doppelbelastung, Mehrweg-Angebotspflicht (§ 60 VerpackDG) und Prüfpflichten für Plattformen und Fulfilment-Dienstleister. Seit 12.8.2026 gilt das VerpackDG statt des VerpackG."
     >
       {inhalt}
     </CockpitShell>

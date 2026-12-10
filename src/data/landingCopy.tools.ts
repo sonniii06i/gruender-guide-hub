@@ -914,12 +914,12 @@ export const TOOL_COPY: Record<string, LandingCopy> = {
   },
   "lucid-wizard": {
     "seoTitle": "Verpackungslizenz-Rechner 2026: Kosten & duale Systeme",
-    "seoDescription": "LUCID-Verpackungslizenz schnell berechnen: Material-Mengen eingeben, Kostenspanne & Anbieter-Empfehlung aus 9 dualen Systemen erhalten. Tarife 2026.",
-    "lead": "Was eine Verpackungslizenz kostet, hängt von Material und Jahresmenge ab. Der Rechner schätzt in 5 Schritten die Kostenspanne für deine Mengen und vergleicht 9 duale Systeme, mit Tarifen 2026.",
+    "seoDescription": "LUCID-Verpackungslizenz schnell berechnen: Material-Mengen eingeben, Kostenspanne & Anbieter-Empfehlung aus 10 dualen Systemen erhalten. Tarife 2026.",
+    "lead": "Was eine Verpackungslizenz kostet, hängt von Material und Jahresmenge ab. Der Rechner schätzt in 5 Schritten die Kostenspanne für deine Mengen und vergleicht die 10 dualen Systeme, mit Tarifen 2026. Wer seinen Vertrag vor dem 12. August 2026 geschlossen hat, sollte ihn für 2027 prüfen: Alte Systembeteiligungen gelten längstens bis 31. Dezember 2026 (§ 68 Abs. 1 VerpackDG).",
     "urgency": "Ohne LUCID-Registrierung und Lizenzierung drohen Verkaufsverbote und Bußgelder, und Marktplätze sperren nicht registrierte Händler. Je länger du Mengen ohne Lizenz verschickst, desto höher das Risiko. Berechne deine Verpackungslizenz jetzt mit GründerX und werde sauber compliant.",
     "outcomes": [
       "Konkrete Kostenspanne für deine Verpackungslizenz nach Material-Mengen",
-      "Empfehlung des passenden dualen Systems aus 9 Anbietern",
+      "Empfehlung des passenden dualen Systems aus 10 Anbietern",
       "Aktuelle Tarife 2026 als Kalkulationsgrundlage",
       "Klarheit über deine LUCID-Pflichten vor dem Verkaufsstart"
     ],
