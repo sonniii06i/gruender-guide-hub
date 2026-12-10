@@ -506,8 +506,16 @@ const Auth = () => {
               <div
                 role="tablist"
                 aria-label="Anmeldeart"
-                className="mb-4 grid grid-cols-2 gap-1 rounded-xl border border-border bg-[#F2F4F8] p-1"
+                className="relative mb-4 grid h-11 grid-cols-2 rounded-xl bg-[#E9EDF4] p-[3px] shadow-[inset_0_1px_2px_rgba(18,43,100,0.06)] ring-1 ring-inset ring-primary/[0.06]"
               >
+                <span
+                  aria-hidden="true"
+                  style={{ transitionTimingFunction: "var(--ease-out)" }}
+                  className={cn(
+                    "pointer-events-none absolute inset-y-[3px] left-[3px] w-[calc(50%-3px)] rounded-[13px] bg-white shadow-[0_1px_3px_rgba(18,43,100,0.14),0_1px_1px_rgba(18,43,100,0.06)] ring-1 ring-primary/[0.06] transition-transform duration-200 motion-reduce:transition-none",
+                    mode === "signup" ? "translate-x-full" : "translate-x-0",
+                  )}
+                />
                 <button
                   type="button"
                   role="tab"
@@ -518,8 +526,8 @@ const Auth = () => {
                     setMode("signin");
                   }}
                   className={cn(
-                    "min-h-10 rounded-[9px] text-sm font-semibold transition-colors",
-                    mode === "signin" ? "bg-white text-primary shadow-sm" : "text-muted-foreground",
+                    "relative z-10 flex h-full items-center justify-center rounded-[13px] px-3 text-[13.5px] font-semibold tracking-[-0.01em] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1",
+                    mode === "signin" ? "text-primary" : "text-muted-foreground hover:text-primary/80",
                   )}
                 >
                   Anmelden
@@ -534,8 +542,8 @@ const Auth = () => {
                     setMode("signup");
                   }}
                   className={cn(
-                    "min-h-10 rounded-[9px] text-sm font-semibold transition-colors",
-                    mode === "signup" ? "bg-white text-primary shadow-sm" : "text-muted-foreground",
+                    "relative z-10 flex h-full items-center justify-center rounded-[13px] px-3 text-[13.5px] font-semibold tracking-[-0.01em] transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1",
+                    mode === "signup" ? "text-primary" : "text-muted-foreground hover:text-primary/80",
                   )}
                 >
                   Neu starten
