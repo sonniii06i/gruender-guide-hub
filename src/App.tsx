@@ -522,6 +522,7 @@ const App = () => (
               <Route path="/elster-zertifikat-beantragen" element={<FreeToolRoute slug="elster-zertifikat-beantragen" />} />
               <Route path="/gewerbe-abmelden" element={<FreeToolRoute slug="gewerbe-abmelden" />} />
               <Route path="/steuertermine-2027" element={<FreeToolRoute slug="steuertermine-2027" />} />
+              <Route path="/kleinunternehmer-rechner" element={<FreeToolRoute slug="kleinunternehmer-rechner" />} />
               <Route path="/amazon-marken-freischaltung-widerspruch-generator" element={<FreeToolRoute slug="amazon-marken-freischaltung-widerspruch-generator" />} />
               <Route path="/amazon-transparency-seriennummer-widerspruch-generator" element={<FreeToolRoute slug="amazon-transparency-seriennummer-widerspruch-generator" />} />
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

@@ -269,7 +269,7 @@ const QuizPlay = ({ forcedSlug }: { forcedSlug?: string }) => {
               finished
                 ? MOOD_FACE.cheer
                 : quiz.isKnowledgeQuiz && revealed
-                  ? answers[currentQuestion.id]?.korrekt
+                  ? answers[currentQuestion.id]?.correct
                     ? MOOD_FACE.cheer
                     : MOOD_FACE.nudge
                   : MOOD_FACE.working
@@ -288,7 +288,7 @@ const QuizPlay = ({ forcedSlug }: { forcedSlug?: string }) => {
               {finished
                 ? "Auswertung steht. Dein nächster Schritt ist direkt darunter."
                 : quiz.isKnowledgeQuiz && revealed
-                  ? answers[currentQuestion.id]?.korrekt
+                  ? answers[currentQuestion.id]?.correct
                     ? "Sitzt. Genau so."
                     : "Knapp daneben. Schau dir kurz die Regel unten an."
                   : "Kurz antworten, direkt die passende Reihenfolge sehen."}

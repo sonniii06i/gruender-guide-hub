@@ -181,6 +181,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://gruenderx.de/kleinunternehmer-rechner</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://gruenderx.de/ratgeber</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
