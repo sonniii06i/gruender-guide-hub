@@ -3,11 +3,11 @@ import { PLAYBOOKS, type Playbook } from "@/data/playbooks";
 // Dashboard „Direkt loslegen“: Guides passend zum Geschäftsmodell aus dem Onboarding
 // (profiles.business_model, kommagetrennt). Ohne Angabe die ersten Guides wie bisher.
 const NACH_MODELL: Record<string, string[]> = {
-  creator: ["creator-influencer-setup", "creator-setup", "tiktok-shop-starten", "creator-tiktok-instagram"],
-  amazon_fba: ["amazon-fba-launch", "reseller-marketplace-setup", "tiktok-shop-starten"],
-  shopify: ["shopify-launch", "brand-owner-d2c-setup", "tiktok-shop-starten"],
-  agency: ["agency-services-setup"],
-  saas: ["b2b-saas-spezifika", "vc-pitch-deck", "foerderung-stipendium"],
+  creator: ["creator-setup", "tiktok-shop-starten", "creator-influencer-setup", "creator-tiktok-instagram"],
+  amazon_fba: ["amazon-verkaeuferkonto-setup", "amazon-fba-launch", "reseller-marketplace-setup", "tiktok-shop-starten"],
+  shopify: ["shopify-launch", "dsgvo-shop", "brand-owner-d2c-setup", "tiktok-shop-starten"],
+  agency: ["agency-services-setup", "buchhaltung-setup"],
+  saas: ["b2b-saas-spezifika", "buchhaltung-setup", "foerderung-stipendium"],
 };
 const NACH_ALTER: Record<string, string[]> = {
   "12-17": ["einzelunternehmen-gruendung", "erste-webseite-seo", "eigene-app-launchen", "creator-setup"],

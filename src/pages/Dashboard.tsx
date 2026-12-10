@@ -4,6 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { useAccess } from "@/hooks/useAccess";
 import { useStartplan } from "@/hooks/useStartplan";
+import { useGuideFreischaltung } from "@/hooks/useGuideFreischaltung";
 import { readProfileCache, writeProfileCache, PROFILE_UPDATE_EVENT, type CachedProfile } from "@/lib/profileCache";
 import { Input } from "@/components/ui/input";
 import { CATEGORIES, STATUS_LABEL, type Feature, type FeatureCategory } from "@/data/features";
@@ -26,7 +27,7 @@ import {
   VergleichTipps,
   ZuletztGeoeffnet,
 } from "@/components/dashboard/Empfehlungen";
-import { GRUENDUNGS_GUIDE, profilMerkmale, rechtsformVon } from "@/lib/startplan";
+import { GRUENDUNGS_GUIDE, phaseVon, profilMerkmale, rechtsformVon } from "@/lib/startplan";
 import { zuletztGenutzt } from "@/lib/zuletztGenutzt";
 import { AffiliateSuccessBanner } from "@/components/AffiliateSuccessBanner";
 import { EmptyState, ToneBadge, stripEmoji, type Tone } from "@/components/cockpit/kit";
@@ -188,13 +189,29 @@ const Dashboard = () => {
     [profile?.business_model, profile?.founder_stage, profile?.legal_form],
   );
   const startplanState = useStartplan(planProfil);
+  const { statusFuer: guideStatusFuer, uebersicht: guideUebersicht } = useGuideFreischaltung();
   const planPct = Math.round((startplanState.erledigt / Math.max(1, startplanState.schritte.length)) * 100);
   const activeRunsCount = Object.keys(startplanState.laufend).length;
 
   const featuredGuides = useMemo(() => {
+    const phase = phaseVon(planProfil.founder_stage);
     const form = rechtsformVon(planProfil.legal_form);
-    return empfohleneGuides(planProfil.business_model, 4, form ? GRUENDUNGS_GUIDE[form] : null);
+    const startGuide = phase === "running" ? null : form ? GRUENDUNGS_GUIDE[form] : "einzelunternehmen-gruendung";
+    return empfohleneGuides(planProfil.business_model, 4, startGuide);
   }, [planProfil]);
+  const sortedPlaybooks = useMemo(
+    () =>
+      [...PLAYBOOKS].sort((a, b) => {
+        const sa = guideStatusFuer(a.slug);
+        const sb = guideStatusFuer(b.slug);
+        const bucket = (st: typeof sa) => (st.freigeschaltet && !st.erledigt ? 0 : st.erledigt ? 1 : 2);
+        const ba = bucket(sa);
+        const bb = bucket(sb);
+        if (ba !== bb) return ba - bb;
+        return sa.stufe - sb.stufe;
+      }),
+    [guideStatusFuer],
+  );
   const merkmale = useMemo(() => profilMerkmale(planProfil), [planProfil]);
   const zuletzt = useMemo(() => zuletztGenutzt(user?.id), [user?.id]);
 
@@ -326,12 +343,12 @@ const Dashboard = () => {
                 </span>
               </div>
               <p className="mt-2 text-lg font-bold tracking-tight text-primary tabular">
-                {activeRunsCount > 0 ? `${activeRunsCount} aktiv` : `${PLAYBOOKS.length} Kurse`}
+                {activeRunsCount > 0 ? `${activeRunsCount} aktiv` : `${guideUebersicht.freigeschaltet} / ${PLAYBOOKS.length} frei`}
               </p>
               <p className="mt-1 truncate text-[11px] font-medium text-muted-foreground tabular">
                 {gam.completedSteps.length > 0
                   ? `${gam.completedSteps.length} Lektionen erledigt`
-                  : `${PLAYBOOKS.length} Kurse verfügbar`}
+                  : `${guideUebersicht.freigeschaltet} von ${PLAYBOOKS.length} freigeschaltet`}
               </p>
             </Link>
 
@@ -477,7 +494,7 @@ const Dashboard = () => {
               <section>
                 <SectionHead
                   title="Kurse für dein Vorhaben"
-                  lead="Schritt für Schritt mit Checklisten, Tipps und Arbeitsfenstern."
+                  lead="In der richtigen Reihenfolge: Abschluss schaltet die nächste Stufe automatisch frei."
                   action={
                     <Link
                       to="/playbooks"
@@ -553,10 +570,18 @@ const Dashboard = () => {
           <section>
             <SectionHead
               title={`Alle ${PLAYBOOKS.length} Kurse`}
-              lead="Mit Fortschrittsanzeige, Checklisten, Kurz-Checks und Arbeitsfenstern."
+              lead={`${guideUebersicht.freigeschaltet} von ${PLAYBOOKS.length} freigeschaltet · Abschluss schaltet die nächste Stufe frei.`}
+              action={
+                <Link
+                  to="/playbooks"
+                  className="inline-flex items-center gap-1 text-xs font-bold text-accent-blue hover:underline"
+                >
+                  Nach Pfad filtern <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </Link>
+              }
             />
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {PLAYBOOKS.map((p) => (
+              {sortedPlaybooks.map((p) => (
                 <GuideCard key={p.slug} pb={p} />
               ))}
             </div>

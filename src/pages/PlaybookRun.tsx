@@ -1,11 +1,19 @@
-import { useEffect, useRef, useState } from "react";
-import { Link, useNavigate, useParams } from "react-router-dom";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
+import { useAccess } from "@/hooks/useAccess";
 import { getPlaybook, type PlaybookStep } from "@/data/playbooks";
 import { GUIDE_THEMEN } from "@/data/guides";
 import { getCourseTheme } from "@/components/CourseCoverCard";
 import { useGuideDetail, mergeStepDetail } from "@/hooks/useGuideDetail";
+import { useGuideStart } from "@/hooks/useGuideStart";
+import {
+  invalidateGuideProgress,
+  ladeFreischaltungKontext,
+  useGuideFreischaltung,
+} from "@/hooks/useGuideFreischaltung";
+import { pruefeGuideFreischaltung } from "@/lib/guideFreischaltung";
 import { awardStepXp, readGamification, getLevelInfo } from "@/lib/gamification";
 import { hapticLight, hapticSelection, hapticSuccess } from "@/lib/haptics";
 import { Field } from "@/components/cockpit/kit";
@@ -43,6 +51,7 @@ import {
   NotebookPen,
   Sparkles,
   Trophy,
+  Unlock,
   Wallet,
   Wrench,
   Zap,
@@ -262,8 +271,12 @@ const CURRICULUM_PAGE_SIZE = 5;
 
 const PlaybookRun = () => {
   const { runId } = useParams();
+  const [searchParams] = useSearchParams();
   const navigate = useNavigate();
   const { user, loading: authLoading } = useAuth();
+  const { isAdmin } = useAccess();
+  const { start: startGuide, starting: startingNext } = useGuideStart();
+  const { neuFreigeschaltet } = useGuideFreischaltung();
   const [run, setRun] = useState<RunRow | null>(null);
   const [steps, setSteps] = useState<Record<number, StepRow>>({});
   const [loading, setLoading] = useState(true);
@@ -309,6 +322,21 @@ const PlaybookRun = () => {
           navigate(`/playbook/${existing.id}`, { replace: true });
           return;
         }
+        const adminBypass = isAdmin && searchParams.get("admin") === "1";
+        if (!adminBypass) {
+          const kontext = await ladeFreischaltungKontext(user.id);
+          const freigabe = pruefeGuideFreischaltung(slug, kontext);
+          if (!freigabe.freigeschaltet) {
+            const ziel = freigabe.naechsterFreierGuide?.kurzTitel ?? freigabe.fehlend[0]?.label;
+            toast.info(
+              ziel
+                ? `Erst „${ziel}“ abschließen — danach wird dieser Kurs freigeschaltet.`
+                : "Dieser Kurs wird nach Abschluss der vorherigen Stufe freigeschaltet.",
+            );
+            navigate(`/playbook/preview/${slug}`, { replace: true });
+            return;
+          }
+        }
         const pbInit = getPlaybook(slug)!;
         const { data: created, error } = await supabase
           .from("playbook_runs")
@@ -326,6 +354,7 @@ const PlaybookRun = () => {
           navigate("/playbooks");
           return;
         }
+        void invalidateGuideProgress({ gestartet: slug });
         navigate(`/playbook/${created.id}`, { replace: true });
         return;
       }
@@ -363,11 +392,15 @@ const PlaybookRun = () => {
     })().finally(() => {
       initInFlight.current = false;
     });
-  }, [runId, user, navigate]);
+  }, [runId, user, navigate, isAdmin, searchParams]);
 
   const slug = (run as any)?.playbook_slug as string | undefined;
   const pb = slug ? getPlaybook(slug) : null;
   const { detail, loading: detailLoading } = useGuideDetail(slug);
+  const freigeschalteteFolgekurse = useMemo(
+    () => (slug ? neuFreigeschaltet(slug) : []),
+    [slug, neuFreigeschaltet],
+  );
 
   useEffect(() => {
     const cur = steps[activeIndex];
@@ -509,6 +542,7 @@ const PlaybookRun = () => {
       }
 
       if (neuAbgeschlossen) {
+        void invalidateGuideProgress({ erledigt: pb.slug });
         await supabase.from("notifications").insert({
           user_id: user.id,
           kind: "success",
@@ -811,17 +845,67 @@ const PlaybookRun = () => {
                   <Trophy className="h-5 w-5" aria-hidden="true" />
                 </span>
                 <div>
-                  <p className="text-xs font-semibold text-brand-green">Ziel erreicht · +{pb.steps.length * 100 + 250} XP</p>
+                  <p className="text-xs font-semibold text-brand-green tabular">Ziel erreicht · +{pb.steps.length * 100 + 250} XP</p>
                   <h2 className="mt-0.5 text-lg font-bold tracking-tight text-primary">Kurs komplett abgeschlossen!</h2>
                   <p className="mt-1 text-sm text-muted-foreground">{pb.outcome}</p>
                 </div>
               </div>
-              <Button asChild size="sm" className="press rounded-[10px]">
+              <Button asChild size="sm" variant="outline" className="press rounded-[10px] bg-white">
                 <Link to="/playbooks">
-                  Nächsten Kurs wählen <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
+                  Alle Kurse ansehen <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
             </div>
+
+            {freigeschalteteFolgekurse.length > 0 && (
+              <div className="mt-4 rounded-xl border border-brand-green/25 bg-white p-4">
+                <p className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-brand-green">
+                  <Unlock className="h-3.5 w-3.5" aria-hidden="true" />
+                  Neu für dich freigeschaltet ({freigeschalteteFolgekurse.length})
+                </p>
+                <div className="mt-3 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                  {freigeschalteteFolgekurse.slice(0, 3).map((folge) => (
+                    <div
+                      key={folge.slug}
+                      className="flex flex-col justify-between gap-3 rounded-xl border border-border bg-[#FAFBFD] p-3.5"
+                    >
+                      <div className="min-w-0">
+                        <p className="line-clamp-2 text-sm font-bold leading-snug text-primary">{folge.title}</p>
+                        <p className="mt-1 text-xs text-muted-foreground tabular">
+                          {folge.steps.length} Schritte · {folge.duration}
+                        </p>
+                      </div>
+                      <Button
+                        type="button"
+                        size="sm"
+                        disabled={startingNext === folge.slug}
+                        onClick={() => void startGuide(folge.slug)}
+                        className="press h-9 w-full gap-1.5 rounded-lg bg-primary text-xs font-semibold text-white hover:bg-primary/90"
+                      >
+                        {startingNext === folge.slug ? (
+                          <>
+                            <Loader2 className="h-3.5 w-3.5 animate-spin" aria-hidden="true" /> Startet…
+                          </>
+                        ) : (
+                          <>
+                            Jetzt starten <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                          </>
+                        )}
+                      </Button>
+                    </div>
+                  ))}
+                </div>
+                {freigeschalteteFolgekurse.length > 3 && (
+                  <p className="mt-3 text-xs text-muted-foreground">
+                    Und {freigeschalteteFolgekurse.length - 3} weitere Kurse in deiner{" "}
+                    <Link to="/playbooks" className="font-semibold text-accent-blue hover:underline">
+                      Kursbibliothek
+                    </Link>
+                    .
+                  </p>
+                )}
+              </div>
+            )}
           </section>
         )}
 

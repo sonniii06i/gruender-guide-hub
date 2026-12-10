@@ -20,6 +20,7 @@ import { MOOD_ASSET } from "@/lib/mascotMood";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { useAccess, invalidateAccess } from "@/hooks/useAccess";
+import { invalidateGuideProgress } from "@/hooks/useGuideFreischaltung";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -84,9 +85,9 @@ const FRAGE: Record<OnbSchritt, { titel: string; text: string; felix: string; ti
   },
   phase: {
     titel: "Wo stehst du gerade?",
-    text: "Davon hängt ab, welche Schritte dein Fahrplan ganz oben zeigt.",
+    text: "Davon hängt ab, welche Schritte dein Fahrplan zeigt und welche Kurse sofort freigeschaltet sind.",
     felix: MOOD_ASSET.working,
-    tipp: "So sparen wir dir Schritte, die du längst erledigt hast.",
+    tipp: "Hast du schon ein Unternehmen, starten Aufbau- und Marktplatz-Kurse direkt ohne Umweg.",
   },
   rechtsform: {
     titel: "Welche Rechtsform hast oder planst du?",
@@ -318,6 +319,13 @@ const Onboarding = () => {
       legal_form: rechtsform || "unsure",
       age_group: ageGroup || null,
     });
+    void invalidateGuideProgress({
+      profil: {
+        business_model: modelle.join(","),
+        founder_stage: phase || null,
+        legal_form: rechtsform || "unsure",
+      },
+    });
     if (ageGroup) {
       supabase
         .from("profiles")
@@ -473,11 +481,13 @@ const Onboarding = () => {
               profil.business_model,
               3,
               (() => {
+                if (phase === "running") return null;
                 const f = rechtsformVon(rechtsform);
-                return f ? GRUENDUNGS_GUIDE[f] : null;
+                return f ? GRUENDUNGS_GUIDE[f] : "einzelunternehmen-gruendung";
               })(),
               ageGroup,
             ).map((g) => g.title)}
+            hatUnternehmen={phase === "running"}
             rundgangHinweis={modus === "neu" && hatZugang}
           />
         ) : (
@@ -578,8 +588,9 @@ const Onboarding = () => {
                         </div>
                         {ageGroup === "12-17" && (
                           <p className="mt-3 rounded-xl border border-brand-green/30 bg-brand-green-soft/60 px-3.5 py-2.5 text-xs leading-relaxed text-foreground">
-                            Hinweis für Jugendliche und Eltern: Alle Guides stehen offen. Wo Verträge oder ein Gewerbe
-                            nötig sind, zeigen wir direkt den Ablauf mit Eltern und Familiengericht (§ 112 BGB).
+                            Hinweis für Jugendliche und Eltern: Du startest mit der Gründungs-Basis und schaltest die
+                            Folgekurse Schritt für Schritt frei. Wo Verträge oder ein Gewerbe nötig sind, zeigen wir
+                            direkt den Ablauf mit Eltern und Familiengericht (§ 112 BGB).
                           </p>
                         )}
                       </fieldset>
@@ -1033,7 +1044,17 @@ const PlanVorschau = ({ plan, merkmale }: { plan: PlanSchritt[]; merkmale: strin
   </aside>
 );
 
-const KurzListe = ({ titel, icon: Icon, punkte }: { titel: string; icon: PhosphorIcon; punkte: string[] }) =>
+const KurzListe = ({
+  titel,
+  icon: Icon,
+  punkte,
+  hinweis,
+}: {
+  titel: string;
+  icon: PhosphorIcon;
+  punkte: string[];
+  hinweis?: string;
+}) =>
   punkte.length === 0 ? null : (
     <section className="rounded-2xl border border-border bg-white shadow-card">
       <h2 className="flex items-center gap-2 border-b border-border px-4 py-3 text-[15px] font-bold leading-tight text-primary">
@@ -1047,6 +1068,11 @@ const KurzListe = ({ titel, icon: Icon, punkte }: { titel: string; icon: Phospho
           </li>
         ))}
       </ul>
+      {hinweis && (
+        <p className="border-t border-border bg-[#FAFBFD] px-4 py-2.5 text-xs leading-relaxed text-muted-foreground">
+          {hinweis}
+        </p>
+      )}
     </section>
   );
 
@@ -1061,6 +1087,7 @@ const PlanSeite = ({
   inIosApp,
   tools,
   guides,
+  hatUnternehmen,
   rundgangHinweis,
 }: {
   titelRef: React.RefObject<HTMLHeadingElement>;
@@ -1072,6 +1099,7 @@ const PlanSeite = ({
   inIosApp: boolean;
   tools: string[];
   guides: string[];
+  hatUnternehmen?: boolean;
   rundgangHinweis?: boolean;
 }): ReactNode => {
   const erster = plan[0];
@@ -1175,7 +1203,16 @@ const PlanSeite = ({
 
       <div className="mt-6 grid gap-4 sm:grid-cols-2">
         <KurzListe titel="Passende Tools" icon={Wrench} punkte={tools} />
-        <KurzListe titel="Passende Kurse" icon={GraduationCap} punkte={guides} />
+        <KurzListe
+          titel="Passende Kurse"
+          icon={GraduationCap}
+          punkte={guides}
+          hinweis={
+            hatUnternehmen
+              ? "Aufbau- und Marktplatz-Kurse sind über deinen Status direkt frei. Weiterführende Stufen schalten sich nach Abschluss frei."
+              : "Du startest mit deinem Gründungs-Kurs — nach Abschluss schalten sich Konto-, Shop- und Marktplatz-Kurse automatisch frei."
+          }
+        />
       </div>
     </div>
   );

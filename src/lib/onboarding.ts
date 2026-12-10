@@ -48,7 +48,7 @@ export const PHASE_OPTIONEN: { id: string; titel: string; text: string }[] = [
   { id: "idea", titel: "Ich habe eine Idee", text: "Noch nichts angemeldet, ich sortiere mich gerade" },
   { id: "planning", titel: "Ich plane die Gründung", text: "Rechtsform, Finanzen und Förderung stehen an" },
   { id: "ready", titel: "Ich gründe jetzt", text: "Anmeldung, Finanzamt und Geschäftskonto stehen an" },
-  { id: "running", titel: "Ich bin schon selbstständig", text: "Steuern, Buchhaltung und der laufende Betrieb" },
+  { id: "running", titel: "Ich habe schon ein Unternehmen", text: "Gewerbe, Freiberuf oder Firma läuft — Aufbau- und Marktplatz-Kurse direkt frei" },
 ];
 
 export const RECHTSFORM_OPTIONEN: { id: string; titel: string; text: string }[] = [
