@@ -1,13 +1,30 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
-import { Check, Clock, Inbox, MapPin, Search, Send, UserPlus, Users } from "@/components/icons/gx";
+import { useCallback, useEffect, useMemo, useState, type FormEvent } from "react";
+import { Check, CircleSlash, Clock, Flag, Inbox, Loader2, MapPin, Search, Send, ShieldCheck, UserPlus, Users } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Button } from "@/components/ui/button";
+import {
+  Dialog,
+  DialogContent,
+  DialogDescription,
+  DialogFooter,
+  DialogHeader,
+  DialogTitle,
+} from "@/components/ui/dialog";
 import { Input } from "@/components/ui/input";
 import { Callout, EmptyState, Field, ToneBadge, ToolSection, selectCls, type Tone } from "@/components/cockpit/kit";
 import { Textarea } from "@/components/ui/textarea";
 import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { BUNDESLAND_NAMES } from "@/data/foerderprogramme";
+import {
+  MELDE_GRUENDE,
+  baueMeldeTicket,
+  blockiereNutzerId,
+  entblockeNutzerId,
+  erzeugeTicketId,
+  ladeBlockierteNutzer,
+  type MeldeGrund,
+} from "@/lib/mitgruenderModeration";
 
 // Mitgründer-Börse. Tabellen: supabase/migrations/20261008120000_mitgruender_boerse.sql
 // (noch nicht in den generierten Supabase-Typen, daher ein schmaler, untypisierter Zugriff).
@@ -29,6 +46,12 @@ type Profil = {
   updated_at?: string;
 };
 type Anfrage = { id: string; von: string; an: string; nachricht: string; antwort: string | null; status: string; created_at: string };
+type ModerationsZiel = {
+  userId: string;
+  anzeigename: string;
+  kontext: "profil" | "anfrage";
+  inhaltAuszug?: string;
+};
 
 const ROLLEN: Record<string, string> = { tech: "Tech / Entwicklung", business: "Business / Finanzen", design: "Design / UX", vertrieb: "Vertrieb / Marketing", produkt: "Produkt", andere: "Andere" };
 const PHASEN: Record<string, string> = { idee: "Idee", prototyp: "Prototyp", "erste-kunden": "Erste Kunden", umsatz: "Umsatz" };
@@ -54,6 +77,18 @@ const MitgruenderBoerse = () => {
   const [filter, setFilter] = useState({ rolle: "", region: "", suche: "" });
   const [nachricht, setNachricht] = useState<Record<string, string>>({});
   const [meldung, setMeldung] = useState("");
+  const [blockierteIds, setBlockierteIds] = useState<string[]>([]);
+  const [meldeZiel, setMeldeZiel] = useState<ModerationsZiel | null>(null);
+  const [meldeGrund, setMeldeGrund] = useState<MeldeGrund>("spam");
+  const [meldeDetails, setMeldeDetails] = useState("");
+  const [meldeUndBlockieren, setMeldeUndBlockieren] = useState(true);
+  const [meldeLaedt, setMeldeLaedt] = useState(false);
+  const [meldeFehler, setMeldeFehler] = useState<string | null>(null);
+  const [blockZiel, setBlockZiel] = useState<ModerationsZiel | null>(null);
+
+  useEffect(() => {
+    setBlockierteIds(ladeBlockierteNutzer(user?.id));
+  }, [user?.id]);
 
   const laden = useCallback(async () => {
     if (!user) return;
@@ -86,17 +121,112 @@ const MitgruenderBoerse = () => {
     laden();
   }, [laden]);
 
+  const blockiertSet = useMemo(() => new Set(blockierteIds), [blockierteIds]);
+  const sichtbareProfile = useMemo(
+    () => profile.filter((p) => !blockiertSet.has(p.user_id)),
+    [profile, blockiertSet],
+  );
+
   const gefiltert = useMemo(() => {
     const q = filter.suche.trim().toLowerCase();
-    return profile.filter(
+    return sichtbareProfile.filter(
       (p) =>
         (!filter.rolle || p.ich_bin === filter.rolle) &&
         (!filter.region || p.region === filter.region || p.region === "remote") &&
         (!q || [p.pitch, p.branche ?? "", p.skills.join(" "), p.anzeigename].some((s) => s.toLowerCase().includes(q))),
     );
-  }, [profile, filter]);
+  }, [sichtbareProfile, filter]);
 
   const name = (uid: string) => profile.find((p) => p.user_id === uid)?.anzeigename ?? (uid === user?.id ? "Du" : "Mitglied");
+
+  const oeffneMelden = (ziel: ModerationsZiel) => {
+    setBlockZiel(null);
+    setMeldeZiel(ziel);
+    setMeldeGrund("spam");
+    setMeldeDetails("");
+    setMeldeUndBlockieren(true);
+    setMeldeFehler(null);
+  };
+
+  const blockieren = async (ziel: ModerationsZiel, opts?: { stilleMeldung?: boolean }) => {
+    if (!user) return;
+    setBlockierteIds((prev) => blockiereNutzerId(user.id, ziel.userId, prev));
+    setBlockZiel(null);
+
+    const offeneVonZiel = anfragen.filter(
+      (a) => a.an === user.id && a.von === ziel.userId && a.status === "offen",
+    );
+    if (offeneVonZiel.length > 0) {
+      setAnfragen((prev) =>
+        prev.map((a) =>
+          a.an === user.id && a.von === ziel.userId && a.status === "offen" ? { ...a, status: "abgelehnt" } : a,
+        ),
+      );
+      void Promise.all(
+        offeneVonZiel.map((a) => db.from("mitgruender_anfragen").update({ status: "abgelehnt" }).eq("id", a.id)),
+      ).catch(() => {});
+    }
+
+    if (!opts?.stilleMeldung) {
+      setMeldung(`${ziel.anzeigename} wurde blockiert. Profil und Anfragen werden dir nicht mehr angezeigt.`);
+    }
+  };
+
+  const entblocken = (uid: string, anzeigename: string) => {
+    if (!user) return;
+    setBlockierteIds((prev) => entblockeNutzerId(user.id, uid, prev));
+    setMeldung(`Blockierung für ${anzeigename} aufgehoben.`);
+  };
+
+  const meldenAbsenden = async (e: FormEvent) => {
+    e.preventDefault();
+    if (!user || !meldeZiel || meldeLaedt) return;
+    setMeldeLaedt(true);
+    setMeldeFehler(null);
+
+    const ticketId = erzeugeTicketId();
+    const fullName = typeof user.user_metadata?.full_name === "string" ? user.user_metadata.full_name : undefined;
+    const nutzlast = baueMeldeTicket({
+      melderName: meins.anzeigename.trim() || fullName,
+      melderEmail: user.email,
+      kontext: meldeZiel.kontext,
+      zielUserId: meldeZiel.userId,
+      zielName: meldeZiel.anzeigename,
+      grund: meldeGrund,
+      details: meldeDetails,
+      inhaltAuszug: meldeZiel.inhaltAuszug,
+      auchBlockiert: meldeUndBlockieren,
+    });
+
+    const { error } = await supabase.from("contact_tickets").insert({
+      id: ticketId,
+      user_id: user.id,
+      ...nutzlast,
+    });
+
+    if (error) {
+      setMeldeLaedt(false);
+      setMeldeFehler("Die Meldung konnte gerade nicht gesendet werden. Bitte versuche es erneut.");
+      return;
+    }
+
+    // Sofortige Benachrichtigung an das Team (wie im Kontaktformular, nicht blockierend).
+    supabase.functions.invoke("send-ticket-email", { body: { ticketId } }).catch(() => {});
+
+    const aktuellesZiel = meldeZiel;
+    const sollBlockieren = meldeUndBlockieren;
+    if (sollBlockieren) {
+      await blockieren(aktuellesZiel, { stilleMeldung: true });
+    }
+
+    setMeldeLaedt(false);
+    setMeldeZiel(null);
+    setMeldung(
+      sollBlockieren
+        ? `Meldung gesendet und ${aktuellesZiel.anzeigename} blockiert. Wir prüfen den Hinweis innerhalb von 24 Stunden.`
+        : `Meldung zu ${aktuellesZiel.anzeigename} gesendet. Wir prüfen den Hinweis innerhalb von 24 Stunden.`,
+    );
+  };
 
   const speichern = async () => {
     if (!meinsGeladen) {
@@ -153,8 +283,8 @@ const EVENTS_TABS = [
       </CockpitShell>
     );
 
-  const eingang = anfragen.filter((a) => a.an === user?.id);
-  const ausgang = anfragen.filter((a) => a.von === user?.id);
+  const eingang = anfragen.filter((a) => a.an === user?.id && !blockiertSet.has(a.von));
+  const ausgang = anfragen.filter((a) => a.von === user?.id && !blockiertSet.has(a.an));
   const neu = eingang.filter((a) => a.status === "offen").length;
 
   return (
@@ -167,7 +297,7 @@ const EVENTS_TABS = [
       <div role="tablist" aria-label="Bereiche" className="mb-6 inline-flex flex-wrap gap-1 rounded-xl border border-border bg-secondary/60 p-1">
         {(
           [
-            ["entdecken", Search, "Entdecken", profile.length ? String(profile.length) : ""],
+            ["entdecken", Search, "Entdecken", sichtbareProfile.length ? String(sichtbareProfile.length) : ""],
             ["profil", UserPlus, "Mein Profil", meins.sichtbar ? "sichtbar" : ""],
             ["anfragen", Inbox, "Anfragen", neu ? `${neu} neu` : ""],
           ] as const
@@ -178,7 +308,7 @@ const EVENTS_TABS = [
             role="tab"
             aria-selected={tab === id}
             onClick={() => setTab(id)}
-            className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors ${
+            className={`inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-3.5 py-2 text-sm font-medium transition-colors sm:min-h-0 ${
               tab === id ? "bg-card text-foreground shadow-card" : "text-muted-foreground hover:text-foreground"
             }`}
           >
@@ -210,6 +340,10 @@ const EVENTS_TABS = [
                 <Input aria-label="Profile durchsuchen" value={filter.suche} onChange={(e) => setFilter((f) => ({ ...f, suche: e.target.value }))} placeholder="Suche: SaaS, Python, E-Commerce …" className="pl-9" />
               </div>
             </div>
+            <p className="mt-3 flex items-center gap-1.5 text-xs text-muted-foreground">
+              <ShieldCheck className="h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" />
+              <span>Unangemessene Profile oder Nachrichten kannst du direkt melden oder blockieren — wir prüfen Meldungen innerhalb von 24 Stunden.</span>
+            </p>
           </ToolSection>
           {verfuegbar === null ? (
             <div className="grid grid-cols-1 gap-3 md:grid-cols-2" aria-busy="true">
@@ -226,6 +360,12 @@ const EVENTS_TABS = [
             <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
               {gefiltert.map((p) => {
                 const gesendet = ausgang.some((a) => a.an === p.user_id);
+                const ziel: ModerationsZiel = {
+                  userId: p.user_id,
+                  anzeigename: p.anzeigename,
+                  kontext: "profil",
+                  inhaltAuszug: p.pitch,
+                };
                 return (
                   <article key={p.user_id} className="flex flex-col rounded-2xl border border-border bg-card p-5 shadow-card">
                     <div className="flex items-start justify-between gap-3">
@@ -282,6 +422,26 @@ const EVENTS_TABS = [
                           </Button>
                         </div>
                       )}
+                      <div className="mt-2.5 flex flex-wrap items-center justify-end gap-1">
+                        <button
+                          type="button"
+                          onClick={() => oeffneMelden(ziel)}
+                          aria-label={`Profil von ${p.anzeigename} melden`}
+                          className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:min-h-8"
+                        >
+                          <Flag className="h-3.5 w-3.5" aria-hidden="true" />
+                          Melden
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => setBlockZiel(ziel)}
+                          aria-label={`${p.anzeigename} blockieren`}
+                          className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-danger-soft hover:text-destructive focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:min-h-8"
+                        >
+                          <CircleSlash className="h-3.5 w-3.5" aria-hidden="true" />
+                          Blockieren
+                        </button>
+                      </div>
                     </div>
                   </article>
                 );
@@ -290,8 +450,20 @@ const EVENTS_TABS = [
           ) : (
             <EmptyState
               icon={Users}
-              title={profile.length ? "Kein Profil passt zu deinen Filtern." : "Noch keine veröffentlichten Profile."}
-              description={profile.length ? "Nimm einen Filter heraus oder such nach einem anderen Stichwort." : "Leg dein Profil an und sei der Erste, den andere finden."}
+              title={
+                sichtbareProfile.length
+                  ? "Kein Profil passt zu deinen Filtern."
+                  : profile.length
+                    ? "Alle aktuell sichtbaren Profile sind blockiert."
+                    : "Noch keine veröffentlichten Profile."
+              }
+              description={
+                sichtbareProfile.length
+                  ? "Nimm einen Filter heraus oder such nach einem anderen Stichwort."
+                  : profile.length
+                    ? "Du kannst Blockierungen unten jederzeit wieder aufheben."
+                    : "Leg dein Profil an und sei der Erste, den andere finden."
+              }
               action={
                 !profile.length && (
                   <Button onClick={() => setTab("profil")}>
@@ -368,7 +540,9 @@ const EVENTS_TABS = [
             </Field>
             <label className="flex items-start gap-3 rounded-xl border border-border bg-secondary/40 p-4 text-sm leading-relaxed md:col-span-2">
               <input type="checkbox" className="mt-1 h-4 w-4 accent-[hsl(var(--primary))]" checked={meins.sichtbar} onChange={(e) => setMeins((m) => ({ ...m, sichtbar: e.target.checked }))} />
-              <span>Profil für andere GründerX-Mitglieder sichtbar machen. Sichtbar sind nur die Angaben oben, keine E-Mail, kein Nachname. Du kannst das Profil jederzeit verstecken oder löschen.</span>
+              <span>
+                Profil für andere GründerX-Mitglieder sichtbar machen. Sichtbar sind nur die Angaben oben, keine E-Mail, kein Nachname. Du kannst das Profil jederzeit verstecken oder löschen. Mit der Veröffentlichung stimmst du einem respektvollen Umgang ohne Spam oder Werbung zu.
+              </span>
             </label>
             <div className="flex flex-wrap gap-2 md:col-span-2">
               <Button onClick={speichern} disabled={meins.anzeigename.trim().length < 2 || meins.pitch.trim().length < 20 || !meins.ich_suche.length}>Profil speichern</Button>
@@ -382,7 +556,28 @@ const EVENTS_TABS = [
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
           <ToolSection title="Eingang" icon={Inbox}>
             {eingang.length ? (
-              <div className="space-y-3">{eingang.map((a) => <AnfrageKarte key={a.id} a={a} wer={name(a.von)} eingang beantworten={beantworten} />)}</div>
+              <div className="space-y-3">
+                {eingang.map((a) => {
+                  const absender = name(a.von);
+                  const ziel: ModerationsZiel = {
+                    userId: a.von,
+                    anzeigename: absender,
+                    kontext: "anfrage",
+                    inhaltAuszug: a.nachricht,
+                  };
+                  return (
+                    <AnfrageKarte
+                      key={a.id}
+                      a={a}
+                      wer={absender}
+                      eingang
+                      beantworten={beantworten}
+                      onMelden={() => oeffneMelden(ziel)}
+                      onBlockieren={() => setBlockZiel(ziel)}
+                    />
+                  );
+                })}
+              </div>
             ) : (
               <p className="text-sm text-muted-foreground">Noch keine Anfragen.</p>
             )}
@@ -396,13 +591,183 @@ const EVENTS_TABS = [
           </ToolSection>
         </div>
       )}
+
+      {blockierteIds.length > 0 && tab !== "profil" && (
+        <div className="mt-6">
+          <ToolSection
+            title={`Blockierte Mitglieder (${blockierteIds.length})`}
+            description="Profile und Anfragen dieser Mitglieder sind für dich ausgeblendet."
+            icon={CircleSlash}
+          >
+            <ul className="divide-y divide-border/70">
+              {blockierteIds.map((uid) => {
+                const label = name(uid);
+                return (
+                  <li key={uid} className="flex flex-wrap items-center justify-between gap-3 py-2.5 first:pt-0 last:pb-0">
+                    <span className="text-sm font-medium text-foreground">{label}</span>
+                    <Button
+                      type="button"
+                      size="sm"
+                      variant="outline"
+                      onClick={() => entblocken(uid, label)}
+                      className="min-h-[44px] sm:min-h-9"
+                    >
+                      Blockierung aufheben
+                    </Button>
+                  </li>
+                );
+              })}
+            </ul>
+          </ToolSection>
+        </div>
+      )}
+
+      {/* Melden-Dialog */}
+      <Dialog open={!!meldeZiel} onOpenChange={(open) => { if (!open && !meldeLaedt) setMeldeZiel(null); }}>
+        <DialogContent className="flex max-h-[85dvh] w-[calc(100%-2rem)] max-w-lg flex-col gap-0 overflow-hidden rounded-2xl p-0">
+          <form onSubmit={meldenAbsenden} className="flex min-h-0 flex-1 flex-col">
+            <DialogHeader className="shrink-0 border-b border-border/70 px-5 pb-3.5 pt-5 pr-12 text-left">
+              <DialogTitle className="flex items-center gap-2">
+                <Flag className="h-4 w-4 text-destructive" aria-hidden="true" />
+                {meldeZiel?.kontext === "anfrage" ? "Anfrage melden" : "Profil melden"}
+              </DialogTitle>
+              <DialogDescription>
+                Deine Meldung zu <strong className="font-medium text-foreground">{meldeZiel?.anzeigename}</strong> geht direkt an unser Team. Wir prüfen gemeldete Inhalte innerhalb von 24 Stunden.
+              </DialogDescription>
+            </DialogHeader>
+
+            <div className="min-h-0 flex-1 space-y-3.5 overflow-y-auto px-5 py-4">
+              <fieldset className="space-y-1.5">
+                <legend className="mb-1 text-sm font-medium text-foreground">Grund der Meldung</legend>
+                {MELDE_GRUENDE.map((opt) => {
+                  const aktiv = meldeGrund === opt.id;
+                  return (
+                    <label
+                      key={opt.id}
+                      className={`flex min-h-[44px] cursor-pointer items-start gap-3 rounded-xl border px-3 py-2.5 text-sm transition-colors ${
+                        aktiv ? "border-primary bg-secondary/60" : "border-border bg-card hover:border-foreground/25"
+                      }`}
+                    >
+                      <input
+                        type="radio"
+                        name="mg-melde-grund"
+                        value={opt.id}
+                        checked={aktiv}
+                        onChange={() => setMeldeGrund(opt.id)}
+                        className="mt-1 h-4 w-4 shrink-0 accent-[hsl(var(--primary))]"
+                      />
+                      <span className="min-w-0">
+                        <span className="block font-medium leading-snug text-foreground">{opt.label}</span>
+                        <span className="block text-xs leading-snug text-muted-foreground">{opt.hinweis}</span>
+                      </span>
+                    </label>
+                  );
+                })}
+              </fieldset>
+
+              <Field label="Details (optional)" htmlFor="mg-melde-details" hint="Hilft uns bei der schnellen Prüfung.">
+                <Textarea
+                  id="mg-melde-details"
+                  rows={2}
+                  maxLength={1000}
+                  value={meldeDetails}
+                  onChange={(e) => setMeldeDetails(e.target.value)}
+                  placeholder="Was ist vorgefallen?"
+                />
+              </Field>
+
+              <label className="flex min-h-[44px] cursor-pointer items-start gap-3 rounded-xl border border-border bg-secondary/40 p-3 text-sm leading-snug">
+                <input
+                  type="checkbox"
+                  checked={meldeUndBlockieren}
+                  onChange={(e) => setMeldeUndBlockieren(e.target.checked)}
+                  className="mt-0.5 h-4 w-4 shrink-0 accent-[hsl(var(--primary))]"
+                />
+                <span>
+                  <strong className="font-medium text-foreground">{meldeZiel?.anzeigename} gleichzeitig blockieren</strong>
+                  <span className="mt-0.5 block text-xs text-muted-foreground">
+                    Profil und Anfragen werden für dich sofort ausgeblendet.
+                  </span>
+                </span>
+              </label>
+
+              {meldeFehler && (
+                <Callout tone="danger">
+                  <span role="alert">{meldeFehler}</span>
+                </Callout>
+              )}
+            </div>
+
+            <DialogFooter className="shrink-0 gap-2 border-t border-border/70 bg-card px-5 py-3.5">
+              <Button type="button" variant="outline" onClick={() => setMeldeZiel(null)} disabled={meldeLaedt} className="min-h-[44px] sm:min-h-10">
+                Abbrechen
+              </Button>
+              <Button type="submit" variant="destructive" disabled={meldeLaedt} className="min-h-[44px] sm:min-h-10">
+                {meldeLaedt && <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />}
+                Meldung senden
+              </Button>
+            </DialogFooter>
+          </form>
+        </DialogContent>
+      </Dialog>
+
+      {/* Blockieren-Dialog */}
+      <Dialog open={!!blockZiel} onOpenChange={(open) => { if (!open) setBlockZiel(null); }}>
+        <DialogContent className="w-[calc(100%-2rem)] max-w-md rounded-2xl">
+          <DialogHeader className="text-left">
+            <DialogTitle className="flex items-center gap-2">
+              <CircleSlash className="h-4 w-4 text-destructive" aria-hidden="true" />
+              {blockZiel?.anzeigename} blockieren?
+            </DialogTitle>
+            <DialogDescription>
+              Profil und Anfragen von <strong className="font-medium text-foreground">{blockZiel?.anzeigename}</strong> werden dir ab sofort nicht mehr angezeigt. Offene Anfragen dieses Mitglieds werden abgelehnt. Du kannst die Blockierung jederzeit wieder aufheben.
+            </DialogDescription>
+          </DialogHeader>
+          <DialogFooter className="gap-2 pt-2 sm:flex-wrap">
+            <Button type="button" variant="outline" onClick={() => setBlockZiel(null)} className="min-h-[44px] sm:min-h-10">
+              Abbrechen
+            </Button>
+            <Button
+              type="button"
+              variant="outline"
+              onClick={() => { if (blockZiel) oeffneMelden(blockZiel); }}
+              className="min-h-[44px] sm:min-h-10"
+            >
+              <Flag className="h-3.5 w-3.5" aria-hidden="true" />
+              Melden &amp; blockieren
+            </Button>
+            <Button
+              type="button"
+              variant="destructive"
+              onClick={() => { if (blockZiel) void blockieren(blockZiel); }}
+              className="min-h-[44px] sm:min-h-10"
+            >
+              Jetzt blockieren
+            </Button>
+          </DialogFooter>
+        </DialogContent>
+      </Dialog>
     </CockpitShell>
   );
 };
 
 const STATUS_TON: Record<string, Tone> = { offen: "info", angenommen: "success", abgelehnt: "neutral" };
 
-const AnfrageKarte = ({ a, wer, eingang, beantworten }: { a: Anfrage; wer: string; eingang?: boolean; beantworten: (id: string, s: "angenommen" | "abgelehnt", antwort: string) => void }) => {
+const AnfrageKarte = ({
+  a,
+  wer,
+  eingang,
+  beantworten,
+  onMelden,
+  onBlockieren,
+}: {
+  a: Anfrage;
+  wer: string;
+  eingang?: boolean;
+  beantworten: (id: string, s: "angenommen" | "abgelehnt", antwort: string) => void;
+  onMelden?: () => void;
+  onBlockieren?: () => void;
+}) => {
   const [antwort, setAntwort] = useState("");
   return (
     <div className="rounded-xl border border-border bg-background/60 p-4 text-sm">
@@ -426,6 +791,28 @@ const AnfrageKarte = ({ a, wer, eingang, beantworten }: { a: Anfrage; wer: strin
             <Button size="sm" onClick={() => beantworten(a.id, "angenommen", antwort)}>Annehmen</Button>
             <Button size="sm" variant="outline" onClick={() => beantworten(a.id, "abgelehnt", antwort)}>Ablehnen</Button>
           </div>
+        </div>
+      )}
+      {eingang && onMelden && onBlockieren && (
+        <div className="mt-3 flex flex-wrap items-center justify-end gap-1 border-t border-border/60 pt-2">
+          <button
+            type="button"
+            onClick={onMelden}
+            aria-label={`Anfrage von ${wer} melden`}
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:min-h-8"
+          >
+            <Flag className="h-3.5 w-3.5" aria-hidden="true" />
+            Melden
+          </button>
+          <button
+            type="button"
+            onClick={onBlockieren}
+            aria-label={`${wer} blockieren`}
+            className="inline-flex min-h-[44px] items-center gap-1.5 rounded-lg px-2.5 text-xs font-medium text-muted-foreground transition-colors hover:bg-danger-soft hover:text-destructive focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 sm:min-h-8"
+          >
+            <CircleSlash className="h-3.5 w-3.5" aria-hidden="true" />
+            Blockieren
+          </button>
         </div>
       )}
     </div>
