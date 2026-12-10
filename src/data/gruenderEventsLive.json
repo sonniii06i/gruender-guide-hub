@@ -1,108 +1,108 @@
 {
- "stand": "2026-12-09T17:58:23.992Z",
+ "stand": "2026-12-10T19:45:58.250Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 242,
+   "roh": 227,
    "verworfen": {
-    "kommerzielle Online-Serie": 130
+    "kommerzielle Online-Serie": 124
    },
-   "letzterErfolg": "2026-12-09T17:57:29.746Z"
+   "letzterErfolg": "2026-12-10T19:44:59.757Z"
   },
   "luma": {
    "ok": true,
    "roh": 599,
    "verworfen": {
     "nicht in Deutschland": 161,
-    "kein Gründer-/Tech-Bezug": 226
+    "kein Gründer-/Tech-Bezug": 227
    },
-   "letzterErfolg": "2026-12-09T17:57:37.166Z"
+   "letzterErfolg": "2026-12-10T19:45:06.803Z"
   },
   "meetup": {
    "ok": true,
-   "roh": 42,
+   "roh": 39,
    "verworfen": {},
-   "letzterErfolg": "2026-12-09T17:57:46.583Z"
+   "letzterErfolg": "2026-12-10T19:45:17.088Z"
   },
   "hackathonhub": {
    "ok": true,
-   "roh": 17,
+   "roh": 16,
    "verworfen": {},
-   "letzterErfolg": "2026-12-09T17:57:46.800Z"
+   "letzterErfolg": "2026-12-10T19:45:17.971Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 606,
+   "roh": 585,
    "verworfen": {},
-   "letzterErfolg": "2026-12-09T17:57:53.047Z"
+   "letzterErfolg": "2026-12-10T19:45:23.427Z"
   },
   "munich-startup": {
    "ok": true,
-   "roh": 80,
+   "roh": 85,
    "verworfen": {},
-   "letzterErfolg": "2026-12-09T17:57:57.220Z"
+   "letzterErfolg": "2026-12-10T19:45:27.657Z"
   },
   "startplatz": {
    "ok": true,
-   "roh": 30,
+   "roh": 32,
    "verworfen": {},
-   "letzterErfolg": "2026-12-09T17:57:58.961Z"
+   "letzterErfolg": "2026-12-10T19:45:29.974Z"
   },
   "startupcity-hamburg": {
    "ok": true,
-   "roh": 30,
+   "roh": 28,
    "verworfen": {},
-   "letzterErfolg": "2026-12-09T17:57:59.757Z"
+   "letzterErfolg": "2026-12-10T19:45:30.792Z"
   },
   "startup-bw": {
    "ok": true,
-   "roh": 12,
+   "roh": 13,
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-09T17:58:00.654Z"
+   "letzterErfolg": "2026-12-10T19:45:31.723Z"
   },
   "starthub-hessen": {
    "ok": true,
-   "roh": 28,
+   "roh": 25,
    "verworfen": {},
-   "letzterErfolg": "2026-12-09T17:58:05.824Z"
+   "letzterErfolg": "2026-12-10T19:45:36.766Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 56,
    "verworfen": {},
-   "letzterErfolg": "2026-12-09T17:58:07.600Z"
+   "letzterErfolg": "2026-12-10T19:45:39.003Z"
   },
   "dev-events": {
    "ok": true,
    "roh": 96,
    "verworfen": {
-    "kein Gründer-/Tech-Bezug": 83
+    "kein Gründer-/Tech-Bezug": 81
    },
-   "letzterErfolg": "2026-12-09T17:58:10.775Z"
+   "letzterErfolg": "2026-12-10T19:45:42.693Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 61,
    "verworfen": {},
-   "letzterErfolg": "2026-12-09T17:58:23.978Z"
+   "letzterErfolg": "2026-12-10T19:45:58.238Z"
   }
  },
  "verworfen": {
-  "mehr als 9 Monate voraus": 20,
-  "vorbei": 48,
-  "Dauerangebot (ohne Termin geführt)": 8,
-  "Serientermin zusammengefasst": 123,
-  "Dublette über Quellen": 11
+  "mehr als 9 Monate voraus": 21,
+  "vorbei": 49,
+  "Dauerangebot (ohne Termin geführt)": 9,
+  "Serientermin zusammengefasst": 120,
+  "Dublette über Quellen": 12
  },
  "regionKorrektur": {
-  "umbenannt": 10,
+  "umbenannt": 12,
   "unbekannt": 0,
   "ueberStadt": 8,
   "blieb_bund": 17
  },
- "anzahl": 342,
+ "anzahl": 328,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -233,49 +233,6 @@
    "entdeckt": "2026-12-01"
   },
   {
-   "slug": "gruendungswoche-1jocj38",
-   "quelle": "gruendungswoche",
-   "name": "Wie junge Menschen das Gründungsgeschehen prägen",
-   "veranstalter": "RKW Kompetenzzentrum",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-09",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/wie-junge-menschen-das-gruendungsgeschehen-praegen/",
-   "kurz": "Gründungsangebot von RKW Kompetenzzentrum – online.",
-   "entdeckt": "2026-10-09"
-  },
-  {
-   "slug": "gruendungswoche-x7te92",
-   "quelle": "gruendungswoche",
-   "name": "Gründen als Studium - Info-Session des Studiengangs Gründung, Innovation, Entwicklung",
-   "veranstalter": "Hochschule Flensburg",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "Flensburg",
-   "region": "SH",
-   "datum": "2026-12-09",
-   "weitereTermine": 1,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruenden-als-studium-info-session-des-studiengangs-gruendung-innovation-entwicklung-1/",
-   "kurz": "Gründungsangebot von Hochschule Flensburg in Flensburg.",
-   "entdeckt": "2026-10-12"
-  },
-  {
-   "slug": "gruendungswoche-12hom96",
-   "quelle": "gruendungswoche",
-   "name": "GründungsRaum – Impulse",
-   "veranstalter": "Universität zu Lübeck - Projekt Land.Vorteil.Gründung",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-09",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendungsraum-impulse/",
-   "kurz": "Gründungsangebot von Universität zu Lübeck - Projekt Land.Vorteil.Gründung – online.",
-   "entdeckt": "2026-10-07"
-  },
-  {
    "slug": "gruendungswoche-1nd9zew",
    "quelle": "gruendungswoche",
    "name": "Boxenstopp für Start-ups und Unternehmer: Ihre Marschroute und das Rüstzeug – persönliches 1:1",
@@ -284,288 +241,11 @@
    "format": "vor-ort",
    "ort": "Düsseldorf",
    "region": "NW",
-   "datum": "2026-12-09",
-   "weitereTermine": 58,
+   "datum": "2026-12-10",
+   "weitereTermine": 50,
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/boxenstopp-fuer-start-ups-und-unternehmer-ihre-marschroute-und-das-ruestzeug-persoenliches-11/",
    "kurz": "Veranstaltung von Weiss Consulting Managementberatung & Executive Coaching in Düsseldorf.",
    "entdeckt": "2026-11-16"
-  },
-  {
-   "slug": "gruendungswoche-1jg5shc",
-   "quelle": "gruendungswoche",
-   "name": "Webinar: So gestaltest du tolle Printmedien",
-   "veranstalter": "Malajdesign Grafikbüro",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-09",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/webinar-so-gestaltest-du-tolle-printmedien-1/",
-   "kurz": "Veranstaltung von Malajdesign Grafikbüro – online.",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "gruendungswoche-12fqs6b",
-   "quelle": "gruendungswoche",
-   "name": "InfoAbend: Gut vorbereitet in die Selbständigkeit - Heidelberg",
-   "veranstalter": "gruenderberatungen.de",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "Bergheim",
-   "region": "BW",
-   "datum": "2026-12-09",
-   "weitereTermine": 2,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/infoabend-gut-vorbereitet-in-die-selbstaendigkeit-heidelberg/",
-   "kurz": "Veranstaltung von gruenderberatungen.de in Bergheim.",
-   "entdeckt": "2026-10-14"
-  },
-  {
-   "slug": "luma-wadl2i",
-   "quelle": "luma",
-   "name": "Moritz Holländer - Gründerszene x The Delta",
-   "veranstalter": "The Delta",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-09",
-   "kostenlos": true,
-   "url": "https://luma.com/13th",
-   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "slug": "luma-1bp0at9",
-   "quelle": "luma",
-   "name": "Mobile & AI meet-up",
-   "veranstalter": "Software Mansion events",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-09",
-   "kostenlos": true,
-   "url": "https://luma.com/qsev3dz9",
-   "kurz": "Event in Berlin, gelistet auf Luma (Software Mansion events).",
-   "entdeckt": "2026-11-29"
-  },
-  {
-   "slug": "luma-18im8et",
-   "quelle": "luma",
-   "name": "Young VC Drinks Christmas Ed. 🎄",
-   "veranstalter": "Elisabeth Ziv",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-09",
-   "kostenlos": true,
-   "url": "https://luma.com/10eures9",
-   "kurz": "Event in Berlin, gelistet auf Luma.",
-   "entdeckt": "2026-12-06"
-  },
-  {
-   "slug": "luma-rf2ghr",
-   "quelle": "luma",
-   "name": "AI Build Nights (for curious people) #1",
-   "veranstalter": "Nafisa Athiya",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Bonn",
-   "region": "NW",
-   "datum": "2026-12-09",
-   "kostenlos": true,
-   "url": "https://luma.com/lzbok2uh",
-   "kurz": "Event in Bonn, gelistet auf Luma.",
-   "entdeckt": "2026-12-03"
-  },
-  {
-   "slug": "luma-tjvo8j",
-   "quelle": "luma",
-   "name": "Co-Founder-Matchmaking",
-   "veranstalter": "Pankaj Kolhe",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Pforzheim",
-   "region": "BW",
-   "datum": "2026-12-09",
-   "kostenlos": true,
-   "url": "https://luma.com/kegusscc",
-   "kurz": "Event in Pforzheim, gelistet auf Luma.",
-   "entdeckt": "2026-11-19"
-  },
-  {
-   "slug": "luma-1rbv4qr",
-   "quelle": "luma",
-   "name": "Build a Drone Brain: AI-Assisted Embedded Systems Workshop",
-   "veranstalter": "OpenAI Student Collective at Technische Universität München",
-   "art": "build",
-   "format": "vor-ort",
-   "ort": "Heilbronn",
-   "region": "BW",
-   "datum": "2026-12-09",
-   "kostenlos": true,
-   "url": "https://luma.com/842142v1",
-   "kurz": "Event in Heilbronn, gelistet auf Luma (OpenAI Student Collective at Technische Universität München).",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "slug": "luma-1yoxcm6",
-   "quelle": "luma",
-   "name": "Prompts Are Not Controls: Governing Agentic QA | 7th Frankfurt Meetup",
-   "veranstalter": "The Test Tribe Meetups",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Frankfurt am Main",
-   "region": "HE",
-   "datum": "2026-12-09",
-   "kostenlos": true,
-   "url": "https://luma.com/ttt-7th-ff",
-   "kurz": "Event in Frankfurt am Main, gelistet auf Luma (The Test Tribe Meetups).",
-   "entdeckt": "2026-10-22"
-  },
-  {
-   "slug": "luma-1qz93ru",
-   "quelle": "luma",
-   "name": "Rocket Pitches",
-   "veranstalter": "ECM",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Mainz",
-   "region": "RP",
-   "datum": "2026-12-09",
-   "kostenlos": true,
-   "url": "https://luma.com/4l1nq32i",
-   "kurz": "Event in Mainz, gelistet auf Luma.",
-   "entdeckt": "2026-11-04"
-  },
-  {
-   "slug": "meetup-1yktq3d",
-   "quelle": "meetup",
-   "name": "Zum Wunschkunden im B2B-Vertrieb: Mit 30 Touchpoints zum Ziel",
-   "veranstalter": "CyberForum e.V. Karlsruhe Hightech.Unternehmer.Netzwerk.",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Karlsruhe",
-   "region": "BW",
-   "datum": "2026-12-09",
-   "url": "https://www.meetup.com/cyberforum-e-v-karlsruhe-hightech-unternehmer-netzwerk/events/316691386/",
-   "kurz": "Treffen der Meetup-Gruppe CyberForum e.V. Karlsruhe Hightech.Unternehmer.Netzwerk..",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "munich-startup-1mnrnbn",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Pitchen vor Investoren – deine Startup-Story",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2026-12-09",
-   "url": "https://www.munich-startup.de/events/tutorial-pitchen-vor-investoren-deine-startup-story",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "weitereTermine": 3,
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "startplatz-zg7np",
-   "quelle": "startplatz",
-   "name": "AI Automation Engineer – KI-Agenten & Automatisierung mit n8n",
-   "veranstalter": "STARTPLATZ",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-09",
-   "url": "https://www.startplatz.de/event/weiterbildung-ai-automation-engineer-vollzeit/2026-12-09",
-   "kurz": "Online-Event – gelistet bei STARTPLATZ.",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "startupcity-hamburg-gr84jl",
-   "quelle": "startupcity-hamburg",
-   "name": "Port of Entry: Building AI in Hamburg",
-   "veranstalter": "Startup City Hamburg",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-09",
-   "url": "https://startupcity.hamburg/news-events/events/port-of-entry-building-ai-in-hamburg",
-   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
-   "entdeckt": "2026-11-17"
-  },
-  {
-   "slug": "starthub-hessen-1ff7ya1",
-   "quelle": "starthub-hessen",
-   "name": "Online-Workshop: Wie gründe ich ein Sozialunternehmen?",
-   "veranstalter": "StartHub Hessen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-09",
-   "url": "https://www.starthub-hessen.de/de/events/wie-gr%C3%BCnde-ich-ein-sozialunternehmen-3/",
-   "kurz": "Online-Event – gelistet bei StartHub Hessen.",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "starthub-hessen-15nkkkw",
-   "quelle": "starthub-hessen",
-   "name": "140. Gründerfrühstück im Heimathafen Wiesbaden",
-   "veranstalter": "StartHub Hessen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hessen",
-   "region": "HE",
-   "datum": "2026-12-09",
-   "url": "https://www.starthub-hessen.de/de/events/gr%C3%BCnderfr%C3%BChst%C3%BCck-im-heimathafen-wiesbaden09122026/",
-   "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "starthub-hessen-1eyhdmy",
-   "quelle": "starthub-hessen",
-   "name": "Online-Förderberatung für Technologievorhaben",
-   "veranstalter": "StartHub Hessen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-09",
-   "url": "https://www.starthub-hessen.de/de/events/f%C3%B6rderberatung-f%C3%BCr-technologievorhaben-online-3/",
-   "kurz": "Online-Event – gelistet bei StartHub Hessen.",
-   "entdeckt": "2026-11-21"
-  },
-  {
-   "slug": "startupverband-ax5uov",
-   "quelle": "startupverband",
-   "name": "SV on Tour: Hannover",
-   "veranstalter": "Startup-Verband",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hannover",
-   "region": "NI",
-   "datum": "2026-12-09",
-   "url": "https://www.startupverband.de/events/svontourhannover-09-12-2026",
-   "kurz": "Event in Hannover – gelistet bei Startup-Verband.",
-   "entdeckt": "2026-10-14"
-  },
-  {
-   "slug": "luma-ea98zx",
-   "quelle": "luma",
-   "name": "Munich | Claude Impact Lab",
-   "veranstalter": "Claude Community Events",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2026-12-10",
-   "kostenlos": true,
-   "url": "https://luma.com/claude-yioz",
-   "kurz": "Event in München, gelistet auf Luma (Claude Community Events).",
-   "entdeckt": "2026-11-03"
   },
   {
    "slug": "luma-mb6tfn",
@@ -613,36 +293,6 @@
    "entdeckt": "2026-11-21"
   },
   {
-   "slug": "luma-qroyrk",
-   "quelle": "luma",
-   "name": "AI Safety Lunch + Coworking @ CIC",
-   "veranstalter": "AI Safety Berlin",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-10",
-   "kostenlos": true,
-   "url": "https://luma.com/6le6om39",
-   "kurz": "Event in Berlin, gelistet auf Luma (AI Safety Berlin).",
-   "entdeckt": "2026-10-09"
-  },
-  {
-   "slug": "luma-18yler4",
-   "quelle": "luma",
-   "name": "Agent Evals: Building Agents That Get Better Over Time",
-   "veranstalter": "Gradient Descending",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-10",
-   "kostenlos": true,
-   "url": "https://luma.com/i41lunp3",
-   "kurz": "Event in Berlin, gelistet auf Luma (Gradient Descending).",
-   "entdeckt": "2026-11-29"
-  },
-  {
    "slug": "luma-1qpuzap",
    "quelle": "luma",
    "name": "Founders Padel Stuttgart",
@@ -656,6 +306,21 @@
    "url": "https://luma.com/founders-1lpz",
    "kurz": "Event in Stuttgart, gelistet auf Luma (Founders Court).",
    "entdeckt": "2026-12-07"
+  },
+  {
+   "slug": "luma-uisdhh",
+   "quelle": "luma",
+   "name": "Workshop: Pitching Masterclass",
+   "veranstalter": "GROW",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Karlsruhe",
+   "region": "BW",
+   "datum": "2026-12-10",
+   "kostenlos": true,
+   "url": "https://luma.com/grow-me5s",
+   "kurz": "Event in Karlsruhe, gelistet auf Luma (GROW).",
+   "entdeckt": "2026-12-10"
   },
   {
    "slug": "luma-1kvepiz",
@@ -716,48 +381,6 @@
    "url": "https://luma.com/v3ywdq7h",
    "kurz": "Event in Aachen, gelistet auf Luma.",
    "entdeckt": "2026-11-23"
-  },
-  {
-   "slug": "meetup-px9cx3",
-   "quelle": "meetup",
-   "name": "Dec 10 - AI, ML and Computer Vision Meetup",
-   "veranstalter": "München AI, Machine Learning and Computer Vision Meetup",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2026-12-10",
-   "url": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/316757866/",
-   "kurz": "Treffen der Meetup-Gruppe München AI, Machine Learning and Computer Vision Meetup.",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "meetup-1893w5w",
-   "quelle": "meetup",
-   "name": "Venture Trailblazers featuring Harry Stebbings",
-   "veranstalter": "Berlin Startup Founder 101",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-10",
-   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317467904/",
-   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
-   "entdeckt": "2026-11-17"
-  },
-  {
-   "slug": "meetup-fbov0s",
-   "quelle": "meetup",
-   "name": "Transitioning from Founder-Led Sales to a Repeatable Revenue Engine",
-   "veranstalter": "Berlin Startup Founder 101",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-10",
-   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317468205/",
-   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
-   "entdeckt": "2026-11-17"
   },
   {
    "slug": "munich-startup-1s1v2a9",
@@ -828,20 +451,6 @@
    "url": "https://www.startplatz.de/event/startplatz-product-night-2-2026-12-10/",
    "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
    "entdeckt": "2026-11-29"
-  },
-  {
-   "slug": "startupcity-hamburg-173dl4x",
-   "quelle": "startupcity-hamburg",
-   "name": "Breakfast Session: The Future of Finance & Accounting",
-   "veranstalter": "Startup City Hamburg",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-10",
-   "url": "https://startupcity.hamburg/news-events/events/breakfast-session-the-future-of-finance-accounting",
-   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
-   "entdeckt": "2026-12-01"
   },
   {
    "slug": "startupcity-hamburg-ouc0ug",
@@ -942,20 +551,6 @@
    "entdeckt": "2026-11-21"
   },
   {
-   "slug": "ki-communities-xx7qbd",
-   "quelle": "ki-communities",
-   "name": "Learn@Lunch: Secure agent sandboxing with open-source tools",
-   "veranstalter": "appliedai.de / EN",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-10",
-   "url": "https://community.appliedai.de/networks/events/227763",
-   "kurz": "Online-Event – gelistet bei appliedAI / AI Tinkerers.",
-   "entdeckt": "2026-11-11"
-  },
-  {
    "slug": "gruendungswoche-ym6dhn",
    "quelle": "gruendungswoche",
    "name": "Mehr du. Mehr Mut. Mehr Möglichkeiten.",
@@ -1012,6 +607,21 @@
    "url": "https://luma.com/geqt6laj",
    "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
    "entdeckt": "2026-10-09"
+  },
+  {
+   "slug": "luma-nymszt",
+   "quelle": "luma",
+   "name": "HINTER DER TÜR by Unseen Perspective",
+   "veranstalter": "Marie Seider",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-11",
+   "kostenlos": true,
+   "url": "https://luma.com/chwv608r",
+   "kurz": "Event in Berlin, gelistet auf Luma.",
+   "entdeckt": "2026-12-10"
   },
   {
    "slug": "luma-1qgcwfp",
@@ -1505,20 +1115,6 @@
    "entdeckt": "2026-11-23"
   },
   {
-   "slug": "startupcity-hamburg-1m0ayds",
-   "quelle": "startupcity-hamburg",
-   "name": "robotics & physical ai CLUB",
-   "veranstalter": "Startup City Hamburg",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-14",
-   "url": "https://startupcity.hamburg/news-events/events/robotics-physical-ai-club-12-26",
-   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
-   "entdeckt": "2026-11-28"
-  },
-  {
    "slug": "startup-bw-mhy24y",
    "quelle": "startup-bw",
    "name": "Hybrid-Veranstaltung: Basiswissen im Datenschutz für Start-ups",
@@ -1634,6 +1230,21 @@
    "entdeckt": "2026-12-01"
   },
   {
+   "slug": "luma-qbdfou",
+   "quelle": "luma",
+   "name": "AI Governance: Understanding the Chinese AI Ecosystem",
+   "veranstalter": "AI Safety Tübingen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Tübingen",
+   "region": "BW",
+   "datum": "2026-12-15",
+   "kostenlos": true,
+   "url": "https://luma.com/84q3kx7l",
+   "kurz": "Event in Tübingen, gelistet auf Luma (AI Safety Tübingen).",
+   "entdeckt": "2026-12-10"
+  },
+  {
    "slug": "luma-tf8t2j",
    "quelle": "luma",
    "name": "Founders Night",
@@ -1703,7 +1314,7 @@
    "datum": "2026-12-15",
    "url": "https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-7",
    "kurz": "Online-Event – gelistet bei Munich Startup.",
-   "weitereTermine": 2,
+   "weitereTermine": 6,
    "entdeckt": "2026-10-22"
   },
   {
@@ -1898,6 +1509,21 @@
    "url": "https://luma.com/zku7r6bs",
    "kurz": "Event in Böblingen, gelistet auf Luma.",
    "entdeckt": "2026-12-05"
+  },
+  {
+   "slug": "luma-1uq6zwp",
+   "quelle": "luma",
+   "name": "AI safety Hannover",
+   "veranstalter": "Julius Grosserode",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hannover",
+   "region": "NI",
+   "datum": "2026-12-16",
+   "kostenlos": true,
+   "url": "https://luma.com/bm058je8",
+   "kurz": "Event in Hannover, gelistet auf Luma.",
+   "entdeckt": "2026-12-10"
   },
   {
    "slug": "gdg-n1pvpr",
@@ -2117,18 +1743,18 @@
    "entdeckt": "2026-12-03"
   },
   {
-   "slug": "gdg-1toz0pu",
+   "slug": "gdg-ys2zlk",
    "quelle": "gdg",
-   "name": "Dev Fest",
+   "name": "DevFest",
    "veranstalter": "GDG on Campus University of Duisburg-Essen - Essen, Germany",
    "art": "netzwerk",
    "format": "vor-ort",
    "ort": "Essen",
    "region": "NW",
    "datum": "2026-12-17",
-   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-duisburg-essen-essen-germany-presents-dev-fest/",
+   "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-duisburg-essen-essen-germany-presents-devfest/",
    "kurz": "Event in Essen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-14"
+   "entdeckt": "2026-12-10"
   },
   {
    "slug": "startplatz-gt91k0",
@@ -2248,6 +1874,20 @@
    "entdeckt": "2026-12-01"
   },
   {
+   "slug": "startplatz-1s86ekp",
+   "quelle": "startplatz",
+   "name": "LinkedIn 2027: Was wirklich funktioniert",
+   "veranstalter": "STARTPLATZ",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-18",
+   "url": "https://www.startplatz.de/event/linkedin-2027-daniela-aigner-seum-2026-12-18/",
+   "kurz": "Online-Event – gelistet bei STARTPLATZ.",
+   "entdeckt": "2026-12-10"
+  },
+  {
    "slug": "startplatz-15h6vpe",
    "quelle": "startplatz",
    "name": "Founders Anonymous – powered by cozama",
@@ -2321,20 +1961,6 @@
    "entdeckt": "2026-11-26"
   },
   {
-   "slug": "gdg-eo5220",
-   "quelle": "gdg",
-   "name": "Build with AI: TPU Learning Club | Week 1: Why TPU? (CPU vs. GPU vs. TPU)",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2026-12-19",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-1-why-tpu-cpu-vs-gpu-vs-tpu/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-20"
-  },
-  {
    "slug": "luma-n061vm",
    "quelle": "luma",
    "name": "OFF [RĒCORD] Hamburg – Female Founders Coffee Meetup",
@@ -2394,20 +2020,6 @@
    "entdeckt": "2026-11-26"
   },
   {
-   "slug": "gdg-zgfdqx",
-   "quelle": "gdg",
-   "name": "Build with AI: TPU Learning Club | Week 2: Inside TPU Architecture Fundamentals",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2026-12-26",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-2-inside-tpu-architecture-fundamentals/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-20"
-  },
-  {
    "slug": "gdg-1y0gmph",
    "quelle": "gdg",
    "name": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 3",
@@ -2420,20 +2032,6 @@
    "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-26"
-  },
-  {
-   "slug": "gdg-ehbcd1",
-   "quelle": "gdg",
-   "name": "Build with AI: TPU Learning Club | Week 3: Train Your First LLM on a Free TPU",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2027-01-02",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-3-train-your-first-llm-on-a-free-tpu/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-20"
   },
   {
    "slug": "startplatz-l6c91l",
@@ -2463,6 +2061,20 @@
    "url": "https://luma.com/ynexf0n3",
    "kurz": "Event in Frankfurt am Main, gelistet auf Luma (Agentic AI Community Frankfurt).",
    "entdeckt": "2026-12-03"
+  },
+  {
+   "slug": "gruendungswoche-x7te92",
+   "quelle": "gruendungswoche",
+   "name": "Gründen als Studium - Info-Session des Studiengangs Gründung, Innovation, Entwicklung",
+   "veranstalter": "Hochschule Flensburg",
+   "art": "gruenderabend",
+   "format": "vor-ort",
+   "ort": "Flensburg",
+   "region": "SH",
+   "datum": "2027-01-06",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruenden-als-studium-info-session-des-studiengangs-gruendung-innovation-entwicklung-1/",
+   "kurz": "Gründungsangebot von Hochschule Flensburg in Flensburg.",
+   "entdeckt": "2026-10-12"
   },
   {
    "slug": "gruendungswoche-1v0bkfu",
@@ -2550,20 +2162,6 @@
    "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-4/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-26"
-  },
-  {
-   "slug": "gdg-1sr3z1g",
-   "quelle": "gdg",
-   "name": "Build with AI: TPU Learning Club | Week 4: AI Frameworks & OpenXLA on Cloud TPU",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2027-01-09",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-4-ai-frameworks-amp-openxla-on-cloud-tpu/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-20"
   },
   {
    "slug": "gruendungswoche-w4lhkq",
@@ -2924,20 +2522,6 @@
    "entdeckt": "2026-11-22"
   },
   {
-   "slug": "gdg-dhhp1o",
-   "quelle": "gdg",
-   "name": "Build with AI: TPU Learning Club | Week 5: PyTorch & Keras 3 on Cloud TPUs",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2027-01-16",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-5-pytorch-amp-keras-3-on-cloud-tpus/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-20"
-  },
-  {
    "slug": "starthub-hessen-7s9048",
    "quelle": "starthub-hessen",
    "name": "Workshop: Startup Sustainable - Modul 3/7 Marktsegmentierung & -analyse",
@@ -2964,6 +2548,21 @@
    "url": "https://www.starthub-hessen.de/de/events/startup-sustainable-47-i-nutzen-wertversprechen/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-11-06"
+  },
+  {
+   "slug": "gruendungswoche-12fqs6b",
+   "quelle": "gruendungswoche",
+   "name": "InfoAbend: Gut vorbereitet in die Selbständigkeit - Heidelberg",
+   "veranstalter": "gruenderberatungen.de",
+   "art": "gruenderabend",
+   "format": "vor-ort",
+   "ort": "Bergheim",
+   "region": "BW",
+   "datum": "2027-01-19",
+   "weitereTermine": 1,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/infoabend-gut-vorbereitet-in-die-selbstaendigkeit-heidelberg/",
+   "kurz": "Veranstaltung von gruenderberatungen.de in Bergheim.",
+   "entdeckt": "2026-10-14"
   },
   {
    "slug": "munich-startup-v660t9",
@@ -3225,6 +2824,20 @@
    "entdeckt": "2026-12-03"
   },
   {
+   "slug": "startplatz-1yhqbg2",
+   "quelle": "startplatz",
+   "name": "AI Champions Bootcamp #1: Harness Engineering",
+   "veranstalter": "STARTPLATZ",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Köln",
+   "region": "NW",
+   "datum": "2027-01-22",
+   "url": "https://www.startplatz.de/event/ai-champions-bootcamp-harness-2027-01-22/",
+   "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
+   "entdeckt": "2026-12-10"
+  },
+  {
    "slug": "starthub-hessen-46kf7h",
    "quelle": "starthub-hessen",
    "name": "Workshop: Entrepreneurship for Internationals",
@@ -3252,20 +2865,6 @@
    "url": "https://hackathonhub.eu/events/the-mum-lab-build-night-sponsored-by-lovable-from-idea-to-shipped-in-2-hours-berlin-2027",
    "kurz": "The Mum Lab hosts a family-friendly mini-hackathon designed to help participants build and ship a working AI web app in just two hours. The session includes a guided two-hour build sprint with dedicated hands-on mentorin",
    "entdeckt": "2026-11-10"
-  },
-  {
-   "slug": "gdg-dpxlww",
-   "quelle": "gdg",
-   "name": "Build with AI: TPU Learning Club | Week 6: Intro to JAX on TPUs",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2027-01-23",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-6-intro-to-jax-on-tpus/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-20"
   },
   {
    "slug": "gruendungswoche-4dwirc",
@@ -3384,6 +2983,36 @@
    "entdeckt": "2026-11-17"
   },
   {
+   "slug": "luma-1ogq5np",
+   "quelle": "luma",
+   "name": "KI-Enablement-Programm",
+   "veranstalter": "AI Village",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hürth",
+   "region": "NW",
+   "kostenlos": true,
+   "url": "https://luma.com/frs9owor",
+   "kurz": "Event in Hürth, gelistet auf Luma.",
+   "rhythmus": "laufendes Angebot bis 19. Februar 2027",
+   "entdeckt": "2026-12-10"
+  },
+  {
+   "slug": "luma-1m1yg6q",
+   "quelle": "luma",
+   "name": "AI MEETUP HANNOVER #12 - Generative Apps",
+   "veranstalter": "AI MEETUP HANNOVER",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hannover",
+   "region": "NI",
+   "datum": "2027-01-27",
+   "kostenlos": true,
+   "url": "https://luma.com/272nv1ak",
+   "kurz": "Event in Hannover, gelistet auf Luma (AI MEETUP HANNOVER).",
+   "entdeckt": "2026-12-10"
+  },
+  {
    "slug": "meetup-1j9ew3m",
    "quelle": "meetup",
    "name": "Jan 27 - Physical AI, ML and Computer Vision Meetup: Purpose-Built Robots",
@@ -3456,10 +3085,10 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "luma-1l1e3xy",
+   "slug": "luma-tx3lzr",
    "quelle": "luma",
    "name": "9th YETI Demo Day Dresden",
-   "veranstalter": "YETI",
+   "veranstalter": "YETI fellowship",
    "art": "konferenz",
    "format": "vor-ort",
    "ort": "Dresden",
@@ -3468,7 +3097,7 @@
    "kostenlos": true,
    "url": "https://luma.com/w6xyjjte",
    "kurz": "Event in Dresden, gelistet auf Luma.",
-   "entdeckt": "2026-10-23"
+   "entdeckt": "2026-12-10"
   },
   {
    "slug": "meetup-no34o1",
@@ -3540,20 +3169,6 @@
    "url": "https://www.starthub-hessen.de/de/events/startup-sustainable-67-i-nachhaltigkeit-klima/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-11-11"
-  },
-  {
-   "slug": "gdg-6e89tv",
-   "quelle": "gdg",
-   "name": "Build with AI: TPU Learning Club | Week 7: Getting Started with Gemma on TPUs",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2027-01-30",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-7-getting-started-with-gemma-on-tpus/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-20"
   },
   {
    "slug": "starthub-hessen-fk843z",
@@ -3671,6 +3286,20 @@
    "entdeckt": "2026-10-07"
   },
   {
+   "slug": "gdg-eo5220",
+   "quelle": "gdg",
+   "name": "Build with AI: TPU Learning Club | Week 1: Why TPU? (CPU vs. GPU vs. TPU)",
+   "veranstalter": "GDG Ahlen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Ahlen",
+   "region": "bund",
+   "datum": "2027-02-06",
+   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-1-why-tpu-cpu-vs-gpu-vs-tpu/",
+   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
+   "entdeckt": "2026-11-20"
+  },
+  {
    "slug": "meetup-1cskfpe",
    "quelle": "meetup",
    "name": "Feb 9 - MCP, Agents and Skills Meetup",
@@ -3727,16 +3356,16 @@
    "entdeckt": "2026-11-23"
   },
   {
-   "slug": "gdg-1ofccld",
+   "slug": "gdg-zgfdqx",
    "quelle": "gdg",
-   "name": "Build with AI: TPU Learning Club | Week 8: TPU Performance Profiling & Showcase",
+   "name": "Build with AI: TPU Learning Club | Week 2: Inside TPU Architecture Fundamentals",
    "veranstalter": "GDG Ahlen",
    "art": "netzwerk",
    "format": "vor-ort",
    "ort": "Ahlen",
    "region": "bund",
    "datum": "2027-02-13",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-8-tpu-performance-profiling-amp-showcase/",
+   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-2-inside-tpu-architecture-fundamentals/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-20"
   },
@@ -3855,8 +3484,21 @@
    "kostenlos": true,
    "url": "https://luma.com/a4qca6ln",
    "kurz": "Event in Tübingen, gelistet auf Luma (Feyer).",
-   "weitereTermine": 1,
    "entdeckt": "2026-11-23"
+  },
+  {
+   "slug": "gdg-ehbcd1",
+   "quelle": "gdg",
+   "name": "Build with AI: TPU Learning Club | Week 3: Train Your First LLM on a Free TPU",
+   "veranstalter": "GDG Ahlen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Ahlen",
+   "region": "bund",
+   "datum": "2027-02-20",
+   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-3-train-your-first-llm-on-a-free-tpu/",
+   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
+   "entdeckt": "2026-11-20"
   },
   {
    "slug": "startplatz-1fhznn2",
@@ -3946,6 +3588,21 @@
    "entdeckt": "2026-12-01"
   },
   {
+   "slug": "munich-startup-1mnrnbn",
+   "quelle": "munich-startup",
+   "name": "Tutorial: Pitchen vor Investoren – deine Startup-Story",
+   "veranstalter": "BayStartUP",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-02-24",
+   "url": "https://www.munich-startup.de/events/tutorial-pitchen-vor-investoren-deine-startup-story-0227",
+   "kurz": "Event in München – gelistet bei Munich Startup.",
+   "weitereTermine": 2,
+   "entdeckt": "2026-10-07"
+  },
+  {
    "slug": "meetup-17ypi92",
    "quelle": "meetup",
    "name": "Feb 25 - MCP, Agents and Skills Meetup",
@@ -4031,6 +3688,20 @@
    "entdeckt": "2026-12-08"
   },
   {
+   "slug": "gdg-1sr3z1g",
+   "quelle": "gdg",
+   "name": "Build with AI: TPU Learning Club | Week 4: AI Frameworks & OpenXLA on Cloud TPU",
+   "veranstalter": "GDG Ahlen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Ahlen",
+   "region": "bund",
+   "datum": "2027-02-27",
+   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-4-ai-frameworks-amp-openxla-on-cloud-tpu/",
+   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
+   "entdeckt": "2026-11-20"
+  },
+  {
    "slug": "gruendungswoche-1tayah",
    "quelle": "gruendungswoche",
    "name": "Formvorschriften und Aufbewahrungspflichten in Zeiten der E-Rechnung",
@@ -4101,6 +3772,20 @@
    "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
    "weitereTermine": 2,
    "entdeckt": "2026-10-07"
+  },
+  {
+   "slug": "gdg-dhhp1o",
+   "quelle": "gdg",
+   "name": "Build with AI: TPU Learning Club | Week 5: PyTorch & Keras 3 on Cloud TPUs",
+   "veranstalter": "GDG Ahlen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Ahlen",
+   "region": "bund",
+   "datum": "2027-03-06",
+   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-5-pytorch-amp-keras-3-on-cloud-tpus/",
+   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
+   "entdeckt": "2026-11-20"
   },
   {
    "slug": "gruendungswoche-1wag0si",
@@ -4189,6 +3874,20 @@
    "entdeckt": "2026-10-07"
   },
   {
+   "slug": "meetup-hbwe83",
+   "quelle": "meetup",
+   "name": "March 11 - MCP, Agents and Skills Meetup",
+   "veranstalter": "München AI, Machine Learning and Computer Vision Meetup",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-03-11",
+   "url": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317661492/",
+   "kurz": "Treffen der Meetup-Gruppe München AI, Machine Learning and Computer Vision Meetup.",
+   "entdeckt": "2026-12-10"
+  },
+  {
    "slug": "meetup-qa26qv",
    "quelle": "meetup",
    "name": "AI Nights | INSPIRE ✨ #08 - Spring!",
@@ -4201,6 +3900,20 @@
    "url": "https://www.meetup.com/ai-nights-nurnberg/events/314827172/",
    "kurz": "Treffen der Meetup-Gruppe AI Nights | Nürnberg.",
    "entdeckt": "2026-10-07"
+  },
+  {
+   "slug": "ki-communities-1msfrd5",
+   "quelle": "ki-communities",
+   "name": "Ecosystem Meetup: Going Agent-Native: What works in practice",
+   "veranstalter": "appliedai.de / EN",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-03-11",
+   "url": "https://community.appliedai.de/networks/events/229657",
+   "kurz": "Event in München – gelistet bei appliedAI / AI Tinkerers.",
+   "entdeckt": "2026-12-10"
   },
   {
    "slug": "hackathonhub-19vknwg",
@@ -4247,6 +3960,20 @@
    "url": "https://hackathonhub.eu/events/ai-x-robotics-hackathon-3-hacklab-berlin-2027",
    "kurz": "The AI x Robotics Hackathon in Berlin gathers builders to work hands-on with real robotics hardware and artificial intelligence models. Across nearly two full days, participants tackle challenges provided by internationa",
    "entdeckt": "2026-12-07"
+  },
+  {
+   "slug": "gdg-dpxlww",
+   "quelle": "gdg",
+   "name": "Build with AI: TPU Learning Club | Week 6: Intro to JAX on TPUs",
+   "veranstalter": "GDG Ahlen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Ahlen",
+   "region": "bund",
+   "datum": "2027-03-13",
+   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-6-intro-to-jax-on-tpus/",
+   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
+   "entdeckt": "2026-11-20"
   },
   {
    "slug": "gruendungswoche-4t5sje",
@@ -4375,6 +4102,20 @@
    "entdeckt": "2026-12-01"
   },
   {
+   "slug": "gdg-6e89tv",
+   "quelle": "gdg",
+   "name": "Build with AI: TPU Learning Club | Week 7: Getting Started with Gemma on TPUs",
+   "veranstalter": "GDG Ahlen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Ahlen",
+   "region": "bund",
+   "datum": "2027-03-20",
+   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-7-getting-started-with-gemma-on-tpus/",
+   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
+   "entdeckt": "2026-11-20"
+  },
+  {
    "slug": "munich-startup-ctgcjk",
    "quelle": "munich-startup",
    "name": "MunichTech EXPO Conference",
@@ -4388,6 +4129,20 @@
    "url": "https://www.munich-startup.de/events/munichtech-expo-conference-2027",
    "kurz": "Event in München – gelistet bei Munich Startup.",
    "entdeckt": "2026-11-02"
+  },
+  {
+   "slug": "gdg-1ofccld",
+   "quelle": "gdg",
+   "name": "Build with AI: TPU Learning Club | Week 8: TPU Performance Profiling & Showcase",
+   "veranstalter": "GDG Ahlen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Ahlen",
+   "region": "bund",
+   "datum": "2027-03-27",
+   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-8-tpu-performance-profiling-amp-showcase/",
+   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
+   "entdeckt": "2026-11-20"
   },
   {
    "slug": "luma-7w7sv6",
@@ -4505,6 +4260,20 @@
    "url": "https://www.starthub-hessen.de/de/events/ad-astra-summit-2027/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-11-25"
+  },
+  {
+   "slug": "startup-bw-15hgjae",
+   "quelle": "startup-bw",
+   "name": "Save the date: Regional Cup Bodensee-Oberschwaben",
+   "veranstalter": "Start-up BW (Landeskalender)",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Baden-Württemberg",
+   "region": "BW",
+   "datum": "2027-04-20",
+   "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/save-the-date-preisverleihung-der-ai-champions-bw-2027-bei-der-fmx-film-media-exchange",
+   "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
+   "entdeckt": "2026-12-10"
   },
   {
    "slug": "munich-startup-1ihtj4w",
@@ -4731,6 +4500,21 @@
    "entdeckt": "2026-11-23"
   },
   {
+   "slug": "dev-events-1ictk8g",
+   "quelle": "dev-events",
+   "name": "Applied AI Conference 2027",
+   "veranstalter": "dev.events",
+   "art": "konferenz",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-05-25",
+   "url": "https://dev.events/conferences/applied-ai-conference-2027-zakhs5zi",
+   "kurz": "Event in Berlin – gelistet bei dev.events.",
+   "weitereTermine": 1,
+   "entdeckt": "2026-12-10"
+  },
+  {
    "slug": "munich-startup-1yumulr",
    "quelle": "munich-startup",
    "name": "Investorenkonferenz VentureCon Bioeconomy",
@@ -4935,6 +4719,20 @@
    "url": "https://dev.events/conferences/infinite-ai-conference-2027-dpgi90-9",
    "kurz": "Event in Mannheim – gelistet bei dev.events.",
    "entdeckt": "2026-11-28"
+  },
+  {
+   "slug": "munich-startup-ptquxf",
+   "quelle": "munich-startup",
+   "name": "Tutorial: Messen als Wachstumsmotor: Wie Startups Kunden, Partner und Sichtbarkeit gewinnen",
+   "veranstalter": "BayStartUP",
+   "art": "konferenz",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-06-29",
+   "url": "https://www.munich-startup.de/events/tutorial-messen-als-wachstumsmotor-wie-startups-kunden-partner-und-sichtbarkeit-gewinnen-2",
+   "kurz": "Event in München – gelistet bei Munich Startup.",
+   "entdeckt": "2026-12-10"
   },
   {
    "slug": "luma-106bpyw",

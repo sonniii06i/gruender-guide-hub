@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-09T17:59:48.717Z",
+ "stand": "2026-12-10T19:47:29.926Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-09T17:58:27.054Z"
+   "letzterErfolg": "2026-12-10T19:46:04.505Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1235,
+   "roh": 1234,
    "uebernommen": 29,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 621,
-    "kein KMU-/Startup-Bezug": 493,
+    "kein KMU-/Startup-Bezug": 492,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-09T17:58:44.063Z"
+   "letzterErfolg": "2026-12-10T19:46:20.999Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,12 +27,12 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-09T17:58:46.964Z"
+   "letzterErfolg": "2026-12-10T19:46:24.199Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 240,
+   "behaltenVomLetztenLauf": 226,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -40,27 +40,27 @@
    "roh": 500,
    "uebernommen": 4,
    "verworfen": {
-    "kein Gründer-Bezug": 50,
-    "älter als 45 Tage": 446
+    "kein Gründer-Bezug": 51,
+    "älter als 45 Tage": 445
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-09T17:59:31.621Z"
+   "letzterErfolg": "2026-12-10T19:47:11.661Z"
   },
   "messen": {
    "ok": true,
-   "roh": 226,
+   "roh": 227,
    "uebernommen": 2,
    "verworfen": {
-    "Karriere-/Bildungsmesse": 195,
+    "Karriere-/Bildungsmesse": 196,
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-09T17:59:48.702Z"
+   "letzterErfolg": "2026-12-10T19:47:29.912Z"
   }
  },
- "anzahl": 282,
+ "anzahl": 277,
  "eintraege": [
   {
    "id": "recht-he3yuu",
@@ -125,86 +125,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "ausschreibungen-o6z7j2",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Überlassung von Microsoft-Lizenzen an den Forschungsverbund Berlin e.V. über den BMI-Rahmenvertrag sowie damit verbundene Dienstleistungen",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 09.12.2026 10:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1874598dc-22bc4505e8a1c710.html#track=feed-callforbids",
-   "frist": "2026-12-09",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-04"
-  },
-  {
-   "id": "ausschreibungen-vou4bl",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Mounting-Device für die PANDA-Vorwärts-Endkappe",
-   "geber": "Rheinische Friedrich-Wilhelms-Universität Bonn",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/230167.html#track=feed-callforbids",
-   "frist": "2026-12-09",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "id": "ausschreibungen-10drzwv",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Nationaler Aktionsplan gegen Wohnungslosigkeit (NAP W) - Fachlicher und methodischer Aufbau, Betreuung und Entwicklung digitaler Fachnetzwerke auf der Wissensplattform",
-   "geber": "Bundesinstitut für Bau-",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/907007.html#track=feed-callforbids",
-   "frist": "2026-12-09",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-17"
-  },
-  {
-   "id": "ausschreibungen-iq712b",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Universität zu Köln -Wartung, Inspektion, Prüfbegleitung und Reinigung von Aufzugsanlagen vom Hersteller Schmitt&Sohn",
-   "geber": "Universität zu Köln",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/230103.html#track=feed-callforbids",
-   "frist": "2026-12-09",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "id": "ausschreibungen-19h1g13",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "GLUCOSE-D (U-13C6; 1,2,3,4, 5,6,6-D7) und Deuteriumoxid (D2O)",
-   "geber": "Technische Universität Dortmund Angebotsfrist: 09.12.2026 12:00 Veröffentlichung",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/230008.html#track=feed-callforbids",
-   "frist": "2026-12-09",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-11"
   },
   {
    "id": "ausschreibungen-92mdri",
