@@ -1,37 +1,21 @@
 {
- "stand": "2026-12-10T19:47:34.399Z",
+ "stand": "2026-12-11T20:59:39.891Z",
  "quelle": {
   "ok": true,
-  "roh": 155,
-  "uebernommen": 19,
+  "roh": 152,
+  "uebernommen": 18,
   "verworfen": {
-   "nur_einladung": 10,
+   "nur_einladung": 11,
    "vor_ort_fern": 52,
-   "frist_vorbei": 6,
-   "preis_unter_5000_usd": 61,
+   "frist_vorbei": 2,
+   "preis_unter_5000_usd": 62,
    "kein_usd_betrag": 7,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-10T19:47:34.398Z"
+  "letzterErfolg": "2026-12-11T20:59:39.890Z"
  },
- "anzahl": 19,
+ "anzahl": 18,
  "eintraege": [
-  {
-   "id": "devpost-31642",
-   "titel": "AWS MSP AI Hackathon",
-   "url": "https://aws-agentic-msp.devpost.com/",
-   "ende": "2026-12-11",
-   "preisUsd": 64000,
-   "geldpreise": 16,
-   "anmeldungen": 806,
-   "ort": "Online",
-   "veranstalter": "AWS",
-   "themen": [
-    "Machine Learning/AI",
-    "Productivity",
-    "Web"
-   ]
-  },
   {
    "id": "devpost-31083",
    "titel": "QNX Global Hackathon",
@@ -39,7 +23,7 @@
    "ende": "2026-12-15",
    "preisUsd": 50000,
    "geldpreise": 14,
-   "anmeldungen": 4494,
+   "anmeldungen": 4664,
    "ort": "Online",
    "veranstalter": "QNX",
    "themen": [
@@ -55,7 +39,7 @@
    "ende": "2026-12-16",
    "preisUsd": 46000,
    "geldpreise": 4,
-   "anmeldungen": 2851,
+   "anmeldungen": 2865,
    "ort": "Online",
    "veranstalter": "UGREEN",
    "themen": [
@@ -71,7 +55,7 @@
    "ende": "2026-12-21",
    "preisUsd": 7800,
    "geldpreise": 5,
-   "anmeldungen": 2150,
+   "anmeldungen": 2199,
    "ort": "Online",
    "veranstalter": "Arbiter ",
    "themen": [
@@ -86,8 +70,8 @@
    "url": "https://codegeist2026.devpost.com/",
    "ende": "2026-12-22",
    "preisUsd": 120000,
-   "geldpreise": 1,
-   "anmeldungen": 9362,
+   "geldpreise": 7,
+   "anmeldungen": 9641,
    "ort": "Online",
    "veranstalter": "Atlassian",
    "themen": [
@@ -103,7 +87,7 @@
    "ende": "2026-12-27",
    "preisUsd": 29961,
    "geldpreise": 3,
-   "anmeldungen": 340,
+   "anmeldungen": 417,
    "ort": "Online",
    "veranstalter": "ForgeHacks",
    "themen": [
@@ -118,8 +102,8 @@
    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
    "ende": "2026-12-31",
    "preisUsd": 15000,
-   "geldpreise": 1,
-   "anmeldungen": 737,
+   "geldpreise": 3,
+   "anmeldungen": 765,
    "ort": "Online",
    "veranstalter": "Zyrelyx",
    "themen": [
@@ -135,7 +119,7 @@
    "ende": "2026-12-31",
    "preisUsd": 5000,
    "geldpreise": 3,
-   "anmeldungen": 253,
+   "anmeldungen": 298,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -151,7 +135,7 @@
    "ende": "2027-01-10",
    "preisUsd": 15560,
    "geldpreise": 8,
-   "anmeldungen": 248,
+   "anmeldungen": 259,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -166,8 +150,8 @@
    "url": "https://cognizant-agenticweb.devpost.com/",
    "ende": "2027-01-11",
    "preisUsd": 10000,
-   "geldpreise": 3,
-   "anmeldungen": 5140,
+   "geldpreise": 1,
+   "anmeldungen": 5354,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -183,7 +167,7 @@
    "ende": "2027-01-12",
    "preisUsd": 25000,
    "geldpreise": 7,
-   "anmeldungen": 2861,
+   "anmeldungen": 2995,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -199,7 +183,7 @@
    "ende": "2027-01-17",
    "preisUsd": 64343,
    "geldpreise": 14,
-   "anmeldungen": 26,
+   "anmeldungen": 35,
    "ort": "Online",
    "veranstalter": "FrostByte",
    "themen": [
@@ -215,7 +199,7 @@
    "ende": "2027-01-18",
    "preisUsd": 147105,
    "geldpreise": 15,
-   "anmeldungen": 2614,
+   "anmeldungen": 2693,
    "ort": "Online",
    "veranstalter": "Cosmo Hacks",
    "themen": [
@@ -231,7 +215,7 @@
    "ende": "2027-01-25",
    "preisUsd": 30000,
    "geldpreise": 5,
-   "anmeldungen": 3046,
+   "anmeldungen": 3342,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -246,8 +230,8 @@
    "url": "https://pico-space-program.devpost.com/",
    "ende": "2027-02-01",
    "preisUsd": 51000,
-   "geldpreise": 1,
-   "anmeldungen": 928,
+   "geldpreise": 19,
+   "anmeldungen": 1008,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -263,7 +247,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 296,
+   "anmeldungen": 303,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -279,7 +263,7 @@
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 111,
+   "anmeldungen": 113,
    "ort": "Online",
    "veranstalter": "AI for Human Impact",
    "themen": [
@@ -295,7 +279,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 160,
+   "anmeldungen": 165,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -311,7 +295,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 138,
+   "anmeldungen": 151,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [

@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-10T19:47:29.926Z",
+ "stand": "2026-12-11T20:59:35.945Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-10T19:46:04.505Z"
+   "letzterErfolg": "2026-12-11T20:58:18.625Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1234,
+   "roh": 1230,
    "uebernommen": 29,
    "verworfen": {
-    "Frist vorbei (Status noch offen)": 621,
-    "kein KMU-/Startup-Bezug": 492,
+    "Frist vorbei (Status noch offen)": 622,
+    "kein KMU-/Startup-Bezug": 491,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-10T19:46:20.999Z"
+   "letzterErfolg": "2026-12-11T20:58:33.005Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,12 +27,12 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-10T19:46:24.199Z"
+   "letzterErfolg": "2026-12-11T20:58:35.743Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 226,
+   "behaltenVomLetztenLauf": 221,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -40,13 +40,13 @@
    "roh": 500,
    "uebernommen": 4,
    "verworfen": {
-    "kein Gründer-Bezug": 51,
-    "älter als 45 Tage": 445
+    "kein Gründer-Bezug": 55,
+    "älter als 45 Tage": 441
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-10T19:47:11.661Z"
+   "letzterErfolg": "2026-12-11T20:59:19.899Z"
   },
   "messen": {
    "ok": true,
@@ -57,10 +57,10 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-10T19:47:29.912Z"
+   "letzterErfolg": "2026-12-11T20:59:35.933Z"
   }
  },
- "anzahl": 277,
+ "anzahl": 274,
  "eintraege": [
   {
    "id": "recht-he3yuu",
@@ -125,54 +125,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "ausschreibungen-92mdri",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "High-Performance-Server",
-   "geber": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. Angebotsfri",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a21bfdfc0b-76eadd80bdd8ce7d.html#track=feed-callforbids",
-   "frist": "2026-12-10",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-28"
-  },
-  {
-   "id": "ausschreibungen-10vczll",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "RSA ID Plus E1 Subscription Renewal",
-   "geber": "Landesamt für Steuern Angebotsfrist: 10.12.2026 10:00 Veröffentlichungsende: 10.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-rlp-landrlp/2026/11/23672.html#track=feed-callforbids",
-   "frist": "2026-12-10",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-24"
-  },
-  {
-   "id": "ausschreibungen-1yubtzs",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Omnissa Sovereign Solution (OSS) der Firma GEMA",
-   "geber": "Robert Koch-Institut Angebotsfrist: 10.12.2026 10:00 Veröffentlichungsende: 10.1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/908072.html#track=feed-callforbids",
-   "frist": "2026-12-10",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-19"
   },
   {
    "id": "ausschreibungen-nxhs8m",
@@ -4037,6 +3989,20 @@
    "entdeckt": "2026-11-24"
   },
   {
+   "id": "foerderung-bund-l7r2gd",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Veranstaltungsreihen \"Zukunft eHealth\"",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-10-bekanntmachung-zukunft-e-health.html",
+   "frist": "2027-03-02",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Richtlinie zur Förderung von interdisziplinären Veranstaltungsreihen für Studierende und Promovierende im Förderschwerpunkt \"Zukunft eHealth\". BAnz vom 10.12.2026",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-11"
+  },
+  {
    "id": "eu-calls-1do7v3z",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -4171,22 +4137,6 @@
    "kurz": "Richtlinie zur Förderung von Forschungsprojekten mit Kanada unter Beteiligung von Wissenschaft und Wirtschaft (2 + 3-Projekte) zum Thema Advanced Materials und Enabling Technologies für nachhaltige E-Antriebsanwendungen. BAnz vom 21.10.2026",
    "_q": "foerderung-bund",
    "entdeckt": "2026-10-23"
-  },
-  {
-   "id": "foerderung-bund-e8lqbd",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Änderung: KMU-innovativ: Medizintechnik",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/10/2026-10-20-aenderungsbekanntmachung-medizintechnik.html",
-   "frist": "2027-04-15",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Änderung der Richtlinie im Rahmen der Hightech Agenda Deutschland zur Förderung von Projekten zum Thema KMU-innovativ: Medizintechnik: BAnz vom 20.10.2026.",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-10-21"
   },
   {
    "id": "eu-calls-28qgxk",
