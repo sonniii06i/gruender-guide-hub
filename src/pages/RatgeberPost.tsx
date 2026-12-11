@@ -19,6 +19,7 @@ import { oeffentlichesLinkziel } from "@/lib/ratgeberLinks";
 import { PartnerFussnote, TextLink } from "@/components/PartnerLink";
 import { linksAusMarkdown } from "@/config/partnerLinks";
 import { fremdKanonisch } from "@/data/ratgeberKanonisch";
+import { RATGEBER_ANSCHLUSS, zugangText, type Anschluss } from "@/data/anschluss";
 import { titelbildAbsolut, titelbildMasse, titelbildUrl } from "@/data/ratgeberBilder";
 import { prerenderDaten, prerenderDatenMerken } from "@/lib/prerender";
 import { LexikonVerweise } from "@/components/lexikon/LexikonVerweise";
@@ -186,6 +187,13 @@ const RatgeberPost = () => {
     .filter((g, i, alle) => guideHref(g.slug) !== selbst && alle.findIndex((x) => guideHref(x.slug) === guideHref(g.slug)) === i)
     .slice(0, 3);
   const tools = relatedToolsFor(matchCtx, 3);
+  // Neue Artikel ohne gepflegten Eintrag: erster passender Guide (Landing öffentlich, Inhalt im Abo).
+  const anschluss: Anschluss | undefined =
+    RATGEBER_ANSCHLUSS[post.slug] ??
+    (guides[0] && {
+      to: guideHref(guides[0].slug), titel: guides[0].title, text: `${guides[0].desc.replace(/\.$/, "")}.`,
+      frei: guideHref(guides[0].slug).startsWith("/ratgeber/"),
+    });
 
   // Nie eine data:-URI ausliefern (weder im <img> noch in og/JSON-LD):
   // base64-Titelbilder liegen als WebP unter /ratgeber-bilder/ (ratgeberBilder.ts).
@@ -361,12 +369,17 @@ const RatgeberPost = () => {
           </div>
           {/* Ratgeber hatten keinen Weg zum Konto, nur Navigation und /preise (Funnel 30.10.2026). Seit 12.11.2026 hinter dem ersten
               Antwortabschnitt statt vor der Antwort (Recherche „kleine Gewinner“: Antwort zuerst). */}
-          <p className="my-10 rounded-xl border border-border bg-secondary/40 px-4 py-3 text-sm leading-relaxed text-muted-foreground">
-            Gründest du gerade? Gratis-Tools und Rechner bekommst du mit dem kostenlosen Konto.{" "}
-            <Link to="/auth" data-cta="ratgeber-oben" className="whitespace-nowrap font-semibold text-accent-blue hover:underline">
-              Kostenlos starten
-            </Link>
-          </p>
+          {/* 11.12.2026: Der Kasten versprach Gratis-Tools „mit dem kostenlosen Konto“ (seit 25.11. ohne Konto frei) und führte
+              jeden Leser auf /auth. Jetzt je Ratgeber die Seite, die sachlich anschließt (data/anschluss.ts). */}
+          {anschluss && (
+            <p className="my-10 rounded-xl border border-border bg-secondary/40 px-4 py-3 text-sm leading-relaxed text-muted-foreground">
+              Passend dazu:{" "}
+              <Link to={anschluss.to} data-cta={`ratgeber-oben:${anschluss.to}`} className="font-semibold text-accent-blue hover:underline">
+                {anschluss.titel}
+              </Link>
+              . {anschluss.text} {zugangText(anschluss)}.
+            </p>
+          )}
           {teil2 && (
             <div className="prose prose-lg dark:prose-invert max-w-none
               prose-headings:font-semibold prose-headings:tracking-tight prose-headings:scroll-mt-24
