@@ -24,13 +24,10 @@ import {
 import {
   Briefcase,
   Buildings,
-  ChatCircleDots,
   Compass,
   EnvelopeSimple,
   GlobeHemisphereWest,
-  GraduationCap,
   ShoppingBag,
-  SquaresFour,
   Storefront,
   type Icon as PhosphorIcon,
 } from "@/components/icons/phosphor";
@@ -444,69 +441,73 @@ const Auth = () => {
   }
 
   // Native GründerX iOS-App (Apple Guideline 3.1.1 & 4.8):
-  // Value-first Welcome + Apple & Google Login + Progressive Email + freies 60-Sekunden-Quiz.
+  // Kompakter Ein-Screen-Einstieg ohne Scrollen — sowohl für Apple/Google als auch für die E-Mail-Registrierung.
   // Strikt ohne Preise, Testwoche oder Checkout-Wege.
   if (iosApp && !signupEmail) {
     return (
       <div
         className="flex min-h-[100dvh] flex-col bg-background px-4"
         style={{
-          paddingTop: "calc(14px + env(safe-area-inset-top, 0px))",
-          paddingBottom: "calc(24px + env(safe-area-inset-bottom, 0px))",
+          paddingTop: "max(16px, calc(10px + env(safe-area-inset-top, 0px)))",
+          paddingBottom: "max(28px, calc(16px + env(safe-area-inset-bottom, 0px)))",
         }}
       >
-        <div className="mx-auto flex w-full max-w-[420px] flex-1 flex-col justify-between gap-5 py-2">
-          {/* Brand + Value-First Hero für Neukunden & Bestandskunden */}
-          <header className="space-y-3 pt-1 text-center">
-            <div className="inline-flex items-center gap-2 rounded-full border border-border bg-white px-3 py-1.5 shadow-card">
-              <Logo asImage className="h-5 w-5" />
-              <span className="text-xs font-bold tracking-tight text-primary">GründerX</span>
-            </div>
+        <div className="mx-auto flex w-full max-w-[420px] flex-1 flex-col justify-between gap-4">
+          {/* Kompakte Kopfzeile: im E-Mail-Modus minimal, damit das ganze Formular ohne Scrollen passt */}
+          {emailOpen ? (
+            <header className="flex items-center justify-between gap-3 pt-0.5">
+              <button
+                type="button"
+                onClick={() => {
+                  hapticSelection();
+                  setErrorMsg(null);
+                  setEmailOpen(false);
+                }}
+                className="inline-flex min-h-11 items-center gap-1.5 rounded-xl px-2 text-xs font-semibold text-primary transition-colors hover:bg-secondary/70 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+              >
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+                Apple &amp; Google
+              </button>
+              <div className="inline-flex items-center gap-1.5 pr-1">
+                <Logo asImage className="h-5 w-5" />
+                <span className="text-xs font-bold tracking-tight text-primary">GründerX</span>
+              </div>
+            </header>
+          ) : (
+            <header className="space-y-2 pt-1 text-center">
+              <div className="flex flex-col items-center gap-1.5">
+                <Mascot
+                  name="felix-wave"
+                  alt="Felix, dein GründerX-Begleiter"
+                  className="h-[72px] w-[72px] object-contain drop-shadow-sm"
+                  priority
+                />
+                <div className="inline-flex items-center gap-1.5">
+                  <Logo asImage className="h-4 w-4" />
+                  <span className="text-xs font-bold tracking-tight text-primary">GründerX</span>
+                </div>
+              </div>
 
-            <div className="flex justify-center pt-1">
-              <Mascot
-                name="felix-wave"
-                alt="Felix, dein GründerX-Begleiter"
-                className="h-24 w-24 object-contain drop-shadow-sm"
-                priority
-              />
-            </div>
+              <div className="space-y-1">
+                <h1 className="text-balance text-[1.4rem] font-bold leading-[1.15] tracking-[-0.03em] text-primary">
+                  {mode === "signin"
+                    ? "Gründen in der richtigen Reihenfolge."
+                    : "Starte deinen Gründungs-Fahrplan."}
+                </h1>
+                <p className="mx-auto max-w-[36ch] text-[13px] leading-snug text-muted-foreground">
+                  {GUIDE_COUNT} Kurse · {TOOL_COUNT} Tools · KI-Begleiter Felix
+                </p>
+              </div>
+            </header>
+          )}
 
-            <div className="space-y-1.5">
-              <h1 className="text-balance text-[1.6rem] font-bold leading-[1.15] tracking-[-0.03em] text-primary">
-                {mode === "signin"
-                  ? "Gründen in der richtigen Reihenfolge."
-                  : "Dein persönlicher Gründungs-Fahrplan."}
-              </h1>
-              <p className="mx-auto max-w-[34ch] text-[13.5px] leading-relaxed text-muted-foreground">
-                Kurse, Rechner, Anbieter-Vergleich und dein KI-Begleiter Felix — alles an einem Ort.
-              </p>
-            </div>
-
-            {/* 3 klare, belegbare Leistungs-Pills ohne Hype */}
-            <div className="flex flex-wrap items-center justify-center gap-1.5 pt-0.5 text-[11.5px] font-semibold text-primary">
-              <span className="inline-flex items-center gap-1 rounded-lg border border-border bg-white px-2.5 py-1 shadow-card">
-                <GraduationCap size={14} weight="duotone" aria-hidden="true" />
-                {GUIDE_COUNT} Kurse
-              </span>
-              <span className="inline-flex items-center gap-1 rounded-lg border border-border bg-white px-2.5 py-1 shadow-card">
-                <SquaresFour size={14} weight="duotone" aria-hidden="true" />
-                {TOOL_COUNT} Tools
-              </span>
-              <span className="inline-flex items-center gap-1 rounded-lg border border-border bg-white px-2.5 py-1 shadow-card">
-                <ChatCircleDots size={14} weight="duotone" aria-hidden="true" />
-                Begleiter Felix
-              </span>
-            </div>
-          </header>
-
-          {/* Hauptkarte: Erst wählen (Apple / Google), dann tippen (E-Mail) */}
-          <main className="space-y-3.5">
-            <section className="rounded-2xl border border-border bg-white p-5 shadow-card">
+          {/* Hauptkarte: entweder kompakte SSO-Auswahl oder platzsparendes E-Mail-Formular */}
+          <main className="my-auto space-y-3">
+            <section className="rounded-2xl border border-border bg-white p-4 shadow-card">
               <div
                 role="tablist"
                 aria-label="Anmeldeart"
-                className="relative mb-4 grid h-11 grid-cols-2 rounded-xl bg-[#E9EDF4] p-[3px] shadow-[inset_0_1px_2px_rgba(18,43,100,0.06)] ring-1 ring-inset ring-primary/[0.06]"
+                className="relative mb-3.5 grid h-11 grid-cols-2 rounded-xl bg-[#E9EDF4] p-[3px] shadow-[inset_0_1px_2px_rgba(18,43,100,0.06)] ring-1 ring-inset ring-primary/[0.06]"
               >
                 <span
                   aria-hidden="true"
@@ -550,48 +551,50 @@ const Auth = () => {
                 </button>
               </div>
 
-              {/* Gleichrangige Apple + Google Buttons (Apple HIG 4.8) */}
-              <div className="space-y-2.5">
-                <AppleSignInButton
-                  disabled={anyBusy}
-                  loading={socialLoading === "apple"}
-                  label={mode === "signin" ? "Mit Apple fortfahren" : "Mit Apple starten"}
-                  onClick={() => void handleAppleAuth()}
-                />
-                <GoogleSignInButton
-                  disabled={anyBusy}
-                  loading={socialLoading === "google"}
-                  label={mode === "signin" ? "Mit Google fortfahren" : "Mit Google starten"}
-                  onClick={() => void handleGoogleAuth()}
-                />
-              </div>
-
-              <div className="relative my-4">
-                <div className="absolute inset-0 flex items-center">
-                  <span className="w-full border-t border-border" />
-                </div>
-                <div className="relative flex justify-center text-xs">
-                  <span className="bg-white px-2.5 text-muted-foreground">oder mit E-Mail</span>
-                </div>
-              </div>
-
               {!emailOpen ? (
-                <Button
-                  type="button"
-                  variant="outline"
-                  size="lg"
-                  disabled={anyBusy}
-                  onClick={() => {
-                    hapticSelection();
-                    setEmailOpen(true);
-                  }}
-                  className="press h-12 w-full gap-2 rounded-xl border-border bg-[#F7F8FB] text-sm font-semibold text-primary hover:bg-secondary/70"
-                >
-                  <EnvelopeSimple size={18} weight="duotone" aria-hidden="true" />
-                  {mode === "signin" ? "Mit E-Mail anmelden" : "Mit E-Mail registrieren"}
-                </Button>
+                <>
+                  {/* Gleichrangige Apple + Google Buttons (Apple HIG 4.8) */}
+                  <div className="space-y-2.5">
+                    <AppleSignInButton
+                      disabled={anyBusy}
+                      loading={socialLoading === "apple"}
+                      label={mode === "signin" ? "Mit Apple fortfahren" : "Mit Apple starten"}
+                      onClick={() => void handleAppleAuth()}
+                    />
+                    <GoogleSignInButton
+                      disabled={anyBusy}
+                      loading={socialLoading === "google"}
+                      label={mode === "signin" ? "Mit Google fortfahren" : "Mit Google starten"}
+                      onClick={() => void handleGoogleAuth()}
+                    />
+                  </div>
+
+                  <div className="relative my-3">
+                    <div className="absolute inset-0 flex items-center">
+                      <span className="w-full border-t border-border" />
+                    </div>
+                    <div className="relative flex justify-center text-xs">
+                      <span className="bg-white px-2.5 text-muted-foreground">oder mit E-Mail</span>
+                    </div>
+                  </div>
+
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="lg"
+                    disabled={anyBusy}
+                    onClick={() => {
+                      hapticSelection();
+                      setEmailOpen(true);
+                    }}
+                    className="press h-12 w-full gap-2 rounded-xl border-border bg-[#F7F8FB] text-sm font-semibold text-primary hover:bg-secondary/70"
+                  >
+                    <EnvelopeSimple size={18} weight="duotone" aria-hidden="true" />
+                    {mode === "signin" ? "Mit E-Mail anmelden" : "Mit E-Mail registrieren"}
+                  </Button>
+                </>
               ) : (
-                <form onSubmit={handleSubmit} className="space-y-3.5 animate-in fade-in duration-150">
+                <form onSubmit={handleSubmit} className="space-y-3 animate-in fade-in duration-150">
                   {mode === "signup" && (
                     <div className="grid grid-cols-2 gap-2.5">
                       <div className="space-y-1">
@@ -715,7 +718,7 @@ const Auth = () => {
               )}
 
               {errorMsg && (
-                <div className="mt-3.5">
+                <div className="mt-3">
                   <FormFehler>{errorMsg}</FormFehler>
                 </div>
               )}
@@ -725,14 +728,14 @@ const Auth = () => {
             <Link
               to="/quiz/gruendertyp"
               onClick={() => hapticSelection()}
-              className="press flex items-center gap-3 rounded-2xl border border-border bg-white p-4 shadow-card transition-colors hover:border-primary/35"
+              className="press flex items-center gap-3 rounded-2xl border border-border bg-white px-3.5 py-3 shadow-card transition-colors hover:border-primary/35"
             >
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
-                <Compass size={20} weight="duotone" aria-hidden="true" />
+              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                <Compass size={18} weight="duotone" aria-hidden="true" />
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block text-xs font-semibold text-muted-foreground">Noch kein Konto?</span>
-                <span className="block text-[13.5px] font-bold text-primary">
+                <span className="block text-[11px] font-semibold text-muted-foreground">Noch kein Konto?</span>
+                <span className="block text-[13px] font-bold leading-snug text-primary">
                   60-Sekunden-Gründer-Quiz ohne Konto testen
                 </span>
               </span>
@@ -740,7 +743,7 @@ const Auth = () => {
             </Link>
           </main>
 
-          <footer className="pb-1 text-center text-[11px] leading-relaxed text-muted-foreground">
+          <footer className="text-center text-[11px] leading-relaxed text-muted-foreground">
             EU-Server (Frankfurt) ·{" "}
             <Link to="/datenschutz" className="underline">
               Datenschutz

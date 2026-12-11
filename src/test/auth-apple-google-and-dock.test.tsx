@@ -57,6 +57,14 @@ describe("Upgraded Auth (Apple & Google + Nicht-Kunden) und Floating Dock", () =
     fireEvent.click(screen.getByRole("button", { name: /Mit E-Mail anmelden/i }));
     expect(document.querySelector("#ios-email")).not.toBeNull();
 
+    // Wechsel zu „Neu starten“ zeigt das vollständige Registrierungsformular + Zurück zu Apple & Google
+    fireEvent.click(screen.getByRole("tab", { name: /Neu starten/i }));
+    expect(document.querySelector("#ios-first-name")).not.toBeNull();
+    expect(document.querySelector("#ios-last-name")).not.toBeNull();
+    expect(screen.getByRole("button", { name: /Kostenloses Konto anlegen/i })).toBeTruthy();
+    fireEvent.click(screen.getByRole("button", { name: /Apple & Google/i }));
+    expect(screen.getByRole("button", { name: /Mit Apple starten/i })).toBeTruthy();
+
     // Apple 3.1.1: keine Preise, kein Checkout, aber freier Quiz-Einstieg
     expect(document.querySelector('a[href="/quiz/gruendertyp"]')).not.toBeNull();
     expect(document.body.textContent).not.toMatch(/1,00\s?€|Abonnieren|Kasse|Monatszugang/i);
