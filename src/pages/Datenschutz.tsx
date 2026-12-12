@@ -33,7 +33,7 @@ const Datenschutz = () => (
           </span>
         }
         title="Datenschutzerklärung"
-        lead={<p className="text-base tabular">Stand: November 2026 · Version 2.2 (GründerX-spezifisch)</p>}
+        lead={<p className="text-base tabular">Stand: Dezember 2026 · Version 2.3 (GründerX-spezifisch)</p>}
       />
       <div className="container max-w-3xl px-4 py-10 md:py-14">
       <div className="prose prose-slate max-w-none rounded-2xl border border-border bg-card p-5 shadow-card prose-headings:scroll-mt-24 prose-headings:tracking-tight prose-a:text-accent-blue sm:p-8 md:p-10">
@@ -63,7 +63,7 @@ const Datenschutz = () => (
       <ul>
         <li><strong>Playbooks</strong> – Schritt-für-Schritt-Guides für GmbH, UG, Holding, Einzelunternehmen, Kleinunternehmer-Regelung, US-LLC etc.</li>
         <li><strong>Felix-Chat</strong> – KI-Co-Founder (Anthropic Claude, ersatzweise Google Gemini bzw. OpenAI) für Fragen zu Gründung, Steuern, Compliance.</li>
-        <li><strong>Steuer-Cockpit</strong> – Frist-Kalender, IAB-Rechner, Quartals-Schätzung.</li>
+        <li><strong>Steuer-Dashboard</strong> – Frist-Kalender, IAB-Rechner, Quartals-Schätzung.</li>
         <li><strong>Rechtsform-Wizard</strong> – Empfehlung zu Einzel/UG/GmbH/PartG.</li>
         <li><strong>Anbieter-Vergleich</strong> – {ANBIETER_ANZAHL} Anbieter (Banking, Versand, Buchhaltung, Versicherungen etc.) mit Stärken/Schwächen.</li>
         <li><strong>Notar-Finder & Notar-Vorbereitung</strong> – PLZ-basierte Suche (OpenStreetMap) plus Datenerfassung für deinen Notartermin.</li>
@@ -96,8 +96,8 @@ const Datenschutz = () => (
       <p><strong>Speicherdauer:</strong> Bis zur Konto-Löschung oder bis du den Eintrag manuell löschst. Du kannst jederzeit unter „Meine Guides" Daten löschen oder den gesamten Run zurücksetzen.</p>
       <p><strong>Hinweis:</strong> Die Plattform ersetzt keinen Notar oder Steuerberater. Übermittlung der Daten an einen Notar erfolgt ausschließlich durch dich selbst (z. B. Copy/Paste oder Download als .txt) – wir senden Notar-Daten nicht automatisch an Dritte.</p>
 
-      <h3 className="font-semibold mt-6">3.2a Cockpit: Fahrplan und Rundgang</h3>
-      <p><strong>Daten:</strong> Die Schritte, die du im Fahrplan deines Cockpits von Hand abhakst, und der Zeitpunkt, zu dem du den Rundgang durch das Cockpit gesehen oder übersprungen hast.</p>
+      <h3 className="font-semibold mt-6">3.2a Dashboard: Fahrplan und Rundgang</h3>
+      <p><strong>Daten:</strong> Die Schritte, die du im Fahrplan deines Dashboards von Hand abhakst, und der Zeitpunkt, zu dem du den Rundgang durch das Dashboard gesehen oder übersprungen hast.</p>
       <p><strong>Zweck:</strong> Dein Fahrplan zeigt auf jedem Gerät denselben Stand, und der Rundgang startet nicht bei jeder Anmeldung neu.</p>
       <p><strong>Rechtsgrundlage:</strong> Art. 6 Abs. 1 lit. b DSGVO.</p>
       <p><strong>Speicherort:</strong> Supabase-Datenbank in der EU (Frankfurt am Main); zusätzlich als Kopie im LocalStorage deines Browsers (Abschnitt 6).</p>
@@ -271,7 +271,7 @@ const Datenschutz = () => (
       <h3 id="bestandskunden" className="font-semibold mt-6">3.9e Infos an Kunden zu ähnlichen Produkten (§ 7 Abs. 3 UWG)</h3>
       <p>
         Wenn du bei uns etwas kaufst (Abo oder Gründungspaket), nutzen wir die E-Mail-Adresse, die du im Checkout angibst, auch
-        für Infos zu ähnlichen Produkten von GründerX – etwa Aktionen, neue Funktionen oder wichtige Änderungen, höchstens zwei
+        für Infos zu ähnlichen Produkten von GründerX – etwa Aktionen, neue Funktionen oder wichtige Änderungen sowie einmalig nach einer abgeschlossenen Gründung die Bitte, GründerX auf einem Bewertungsportal zu bewerten, höchstens zwei
         Mails pro Woche. Darauf weisen wir dich im Checkout und in der Kaufbestätigung hin; Kunden, die vor dem 27.10.2026 gekauft
         haben, bekommen den Hinweis einmal per Mail, bevor wir ihnen solche Infos schicken. Du kannst dem jederzeit widersprechen –
         über den Abmeldelink in jeder Mail oder per Nachricht an uns –, ohne dass andere als die Übermittlungskosten nach den
@@ -527,7 +527,7 @@ const Datenschutz = () => (
 
       <h2 id="ki-hinweis" className="mt-10 mb-3 text-xl font-semibold md:text-2xl">7. Keine automatisierte Entscheidungsfindung mit Rechtswirkung</h2>
       <p>
-        Felix-Chat, Rechtsform-Wizard und Steuer-Cockpit liefern <strong>menschlich überprüfbare Vorschläge</strong>,
+        Felix-Chat, Rechtsform-Wizard und Steuer-Dashboard liefern <strong>menschlich überprüfbare Vorschläge</strong>,
         keine rechtlich verbindlichen Entscheidungen. Der Output enthält stets den Hinweis, dass eine zugelassene
         steuer- oder rechtsberatende Person die finale Entscheidung treffen sollte. Eine ausschließlich
         automatisierte Entscheidung i. S. d. Art. 22 Abs. 1 DSGVO – mit rechtlicher Wirkung oder ähnlich
@@ -573,7 +573,7 @@ const Datenschutz = () => (
         wir dich zusätzlich per E-Mail.
       </p>
 
-      <p className="mt-8 text-sm text-muted-foreground">Stand: November 2026 · Version 2.2</p>
+      <p className="mt-8 text-sm text-muted-foreground">Stand: Dezember 2026 · Version 2.3</p>
       </div>
       </div>
     </main>

@@ -17,7 +17,7 @@ import {
   ToolSection,
   selectCls,
 } from "@/components/cockpit/kit";
-import { Calculator, ArrowRight, Scale, ChevronDown, Plus, Minus } from "lucide-react";
+import { Calculator, ArrowRight, Scale, ChevronDown, Plus, Minus } from "@/components/icons/gx";
 import {
   kstGewstRate,
   holdingRate,

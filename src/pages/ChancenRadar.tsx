@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { CalendarPlus, ExternalLink, Search, Coins, Globe2, Trophy, ClipboardList, Scale, Tent, type LucideIcon } from "lucide-react";
+import { CalendarPlus, ExternalLink, Search, Coins, Globe2, Trophy, ClipboardList, Scale, Tent, type LucideIcon } from "@/components/icons/gx";
 import { EmptyState, ToneBadge, selectCls } from "@/components/cockpit/kit";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Input } from "@/components/ui/input";

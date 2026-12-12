@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Input } from "@/components/ui/input";
 import { Field, ToolLayout, ToolSection, ResultPanel, StatGrid, StatTile, Callout, selectCls, type Tone } from "@/components/cockpit/kit";
-import { CalendarCheck, Scale, Wallet } from "lucide-react";
+import { CalendarCheck, Scale, Wallet } from "@/components/icons/gx";
 import { KU_LAUFEND, KU_VORJAHR, pruefeKleinunternehmer, type KuEingabe } from "@/lib/kleinunternehmer";
 
 const SPEICHER = "gx-ku-waechter-v1";

@@ -28,7 +28,7 @@ import {
   Sparkles,
   MapPin,
   Lightbulb,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 /** Icons statt Emojis in Überschriften (Daten behalten ihr emoji-Feld). */
 const SPEZ_ICON: Record<string, ElementType> = {

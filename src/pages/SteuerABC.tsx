@@ -10,7 +10,7 @@ import { Link } from "react-router-dom";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { Input } from "@/components/ui/input";
-import { Search, BookOpen, ArrowRight, AlertTriangle } from "lucide-react";
+import { Search, BookOpen, ArrowRight, AlertTriangle } from "@/components/icons/gx";
 import { Callout, EmptyState, ToneBadge, ToolSection } from "@/components/cockpit/kit";
 import { type Kategorie, type GlossarBegriff, KATEGORIEN, GLOSSAR } from "@/data/steuerAbcGlossar";
 

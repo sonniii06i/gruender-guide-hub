@@ -5,7 +5,7 @@ import { Callout, ChoiceGroup, EmptyState, Field, StatGrid, StatTile, ToolSectio
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
-import { Plus, Trash2, Receipt, Plane, Utensils, BookOpen } from "lucide-react";
+import { Plus, Trash2, Receipt, Plane, Utensils, BookOpen } from "@/components/icons/gx";
 
 type Reise = {
   id: string;

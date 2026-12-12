@@ -2,7 +2,9 @@
 // Writes public/sitemap.xml with all public, INDEXABLE routes only:
 // static public pages + every öffentliche Tool-Landing (/tools/:slug) + every
 // published Blog-Post.
-// NICHT enthalten: /playbook/* und /anbieter/* — diese liegen hinter der
+// /anbieter und /anbieter/kategorie/* sind seit 08.12.2026 öffentlich (AEO-Konzept);
+// die Anbieter-Detailseiten /anbieter/<slug> (Testberichte) bleiben bezahlt.
+// NICHT enthalten: /playbook/* und /anbieter/<slug> — diese liegen hinter der
 // PaywallGate und zeigen Crawlern nur die Upsell-Wand (Thin/Duplicate Content),
 // daher in robots.txt blockiert und bewusst aus der Sitemap raus.
 
@@ -17,6 +19,8 @@ import { LEXIKON } from "../src/data/lexikon/katalog";
 import { BUERO } from "../src/data/buero/katalog";
 import { QUIZZES } from "../src/data/quizzes";
 import { LISTICLES } from "../src/data/listicles";
+import { INDEXIERBARE_KATEGORIEN, kategorieRoute } from "../src/lib/anbieterOeffentlich";
+import { GEWERBE_LAENDER } from "../src/data/gewerbeLaender";
 
 const BASE_URL = "https://gruenderx.de";
 const SUPABASE_URL = process.env.VITE_SUPABASE_URL || "https://rwrjuzemkfghlziretdj.supabase.co";
@@ -86,6 +90,7 @@ export const staticEntries: SitemapEntry[] = [
   { path: "/elster-zertifikat-beantragen", changefreq: "weekly", priority: "0.8" },
   { path: "/gewerbe-abmelden", changefreq: "weekly", priority: "0.8" },
   { path: "/steuertermine-2027", changefreq: "weekly", priority: "0.8" },
+  { path: "/kleinunternehmer-rechner", changefreq: "weekly", priority: "0.8" },
   { path: "/ratgeber", changefreq: "daily", priority: "0.9" },
   // Lexikon-Hub; die Begriffe folgen als lexikonEntries aus src/data/lexikon/katalog.ts
   { path: "/lexikon", changefreq: "weekly", priority: "0.8" },
@@ -180,8 +185,30 @@ export const listicleEntries: SitemapEntry[] = LISTICLES.map((l) => ({
 }));
 
 /** Alle Routen der Sitemap ausser den Ratgebern, in Sitemap-Reihenfolge. */
+/** Öffentlicher Anbieter-Vergleich: Übersicht + Kategorien mit mind. 3 Anbietern. */
+export const anbieterEntries: SitemapEntry[] = [
+  { path: "/anbieter", changefreq: "weekly", priority: "0.8" },
+  ...INDEXIERBARE_KATEGORIEN.map((k) => ({ path: kategorieRoute(k.name), changefreq: "weekly" as const, priority: "0.7" })),
+];
+
+/** AEO-Konzeptseiten (08.12.2026): sachliche Antwortseiten mit Quellen. */
+export const aeoEntries: SitemapEntry[] = [
+  { path: "/was-ist-gruenderx", changefreq: "monthly", priority: "0.8" },
+  { path: "/leistungen", changefreq: "monthly", priority: "0.8" },
+  { path: "/vergleich/gruenderx-vs-gruender-de", changefreq: "monthly", priority: "0.6" },
+  { path: "/vergleich/gruenderx-vs-excel", changefreq: "monthly", priority: "0.6" },
+  { path: "/vergleich/gruenderx-vs-steuerberater", changefreq: "monthly", priority: "0.6" },
+  { path: "/en", changefreq: "monthly", priority: "0.5" },
+  { path: "/en/what-is-gruenderx", changefreq: "monthly", priority: "0.5" },
+  { path: "/u18-gruenden/gewerbe-anmelden", changefreq: "monthly", priority: "0.7" },
+  { path: "/gewerbe-anmelden", changefreq: "monthly", priority: "0.8" },
+  ...GEWERBE_LAENDER.map((l) => ({ path: `/gewerbe-anmelden/${l.slug}`, changefreq: "monthly" as const, priority: "0.6" })),
+];
+
 export const festeRouten = (): SitemapEntry[] => [
   ...staticEntries,
+  ...anbieterEntries,
+  ...aeoEntries,
   ...quizEntries,
   ...listicleEntries,
   ...vorlagenEntries,
@@ -326,6 +353,8 @@ async function main() {
   if (hub && neuesterRatgeber) hub.lastmod = neuesterRatgeber;
   const entries = [
     ...statisch,
+    ...mitLastmod(anbieterEntries, manifest),
+    ...mitLastmod(aeoEntries, manifest),
     ...mitLastmod(quizEntries, manifest),
     ...mitLastmod(listicleEntries, manifest),
     ...mitLastmod(vorlagenEntries, manifest),
@@ -340,7 +369,7 @@ async function main() {
     `sitemap.xml lastmod: ${entries.filter((e) => e.lastmod).length} von ${entries.length} (Manifest: ${Object.keys(manifest).length} Routen)`,
   );
   console.log(
-    `sitemap.xml written: ${entries.length} entries (${staticEntries.length} static + ${vorlagenEntries.length} vorlagen + ${toolEntries.length} tools + ${guideEntries.length} guides + ${lexikonEntries.length} lexikon + ${bueroEntries.length} buero + ${blogEntries.length} ratgeber)`,
+    `sitemap.xml written: ${entries.length} entries (${staticEntries.length} static + ${anbieterEntries.length} anbieter + ${aeoEntries.length} aeo + ${vorlagenEntries.length} vorlagen + ${toolEntries.length} tools + ${guideEntries.length} guides + ${lexikonEntries.length} lexikon + ${bueroEntries.length} buero + ${blogEntries.length} ratgeber)`,
   );
 }
 

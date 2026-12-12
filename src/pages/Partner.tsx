@@ -4,7 +4,7 @@ import { Seo } from "@/components/Seo";
 import { PageHeader } from "@/components/landing/PageHeader";
 import { KitTable } from "@/components/cockpit/kit";
 import { PublicSection, InfoCard } from "@/components/public/PublicBlocks";
-import { Repeat, Zap, Receipt, CalendarClock, Link2, Mail } from "lucide-react";
+import { Repeat, Zap, Receipt, CalendarClock, Link2, Mail } from "@/components/icons/gx";
 
 const BENEFIT_ICONS = [Repeat, Zap, Receipt, CalendarClock];
 

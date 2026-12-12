@@ -4,7 +4,7 @@ import { render } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import VergleichWege from "@/pages/funnel/VergleichWege";
-import { EUER_HONORAR, STBVV, VERGLEICH_STAND } from "@/data/vergleichWege";
+import { EST_HONORAR, EUER_HONORAR, EUER_HONORAR_50K, STBVV, STBVV_EST, VERGLEICH_STAND } from "@/data/vergleichWege";
 import { formatEurCents } from "@/config/pricing";
 
 // Vergleichsseite (Überarbeitung growth-lp 14.11.2026): Die Honorarspanne des Steuerberaters ist gerechnet,
@@ -17,6 +17,16 @@ describe("/vergleich/gruendung-selbst-steuerberater-gruenderx", () => {
     expect(formatEurCents(EUER_HONORAR.nettoBis)).toBe("498,00 €");
     expect(formatEurCents(EUER_HONORAR.bruttoVon)).toBe("98,77 €");
     expect(formatEurCents(EUER_HONORAR.bruttoBis)).toBe("592,62 €");
+    // Tabelle B bis 50.000 € = 263 € (am 07.12.2026 gelesen)
+    expect(formatEurCents(EUER_HONORAR_50K.nettoVon)).toBe("131,50 €");
+    expect(formatEurCents(EUER_HONORAR_50K.nettoBis)).toBe("789,00 €");
+  });
+
+  it("rechnet das Beispiel Einkommensteuererklärung nach § 24 StBVV und Tabelle A", () => {
+    expect(STBVV_EST.mindestGegenstandswert).toBe(8000);
+    expect(STBVV_EST.volleGebuehrTabelleACents).toBe(112500);
+    expect(formatEurCents(EST_HONORAR.nettoVon)).toBe("112,50 €");
+    expect(formatEurCents(EST_HONORAR.nettoBis)).toBe("675,00 €");
   });
 
   it("zeigt Antwort zuerst, Stand, Kostentabelle, genau eine H1 und nur /start als Kauf-CTA", () => {
@@ -34,6 +44,8 @@ describe("/vergleich/gruendung-selbst-steuerberater-gruenderx", () => {
     expect(text).toContain("83,00 € bis 498,00 € netto");
     expect(text).toContain("98,77 € bis 592,62 €");
     expect(text).toContain("Eigenes Produkt im Vergleich");
+    expect(text).toContain("112,50 € bis 675,00 € netto");
+    expect(text).toContain("§ 4 Abs. 3 StBerG");
     expect(container.querySelectorAll("table").length).toBe(2);
     const ctas = Array.from(container.querySelectorAll("a[data-track]")).map((a) => a.getAttribute("href"));
     expect(ctas.length).toBe(2);

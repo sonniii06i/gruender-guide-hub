@@ -1,7 +1,7 @@
 import { useState, useMemo } from "react";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Link } from "react-router-dom";
-import { Globe, AlertCircle, ArrowRight, BookOpen, CheckCircle2, ExternalLink } from "lucide-react";
+import { Globe, AlertCircle, ArrowRight, BookOpen, CheckCircle2, ExternalLink } from "@/components/icons/gx";
 import { Callout, ResultPanel, ToneBadge, ToolSection, toneText, type Tone } from "@/components/cockpit/kit";
 
 type Marketplace = {

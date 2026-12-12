@@ -1,6 +1,6 @@
 import { Link, useNavigate } from "react-router-dom";
 import { PageHeader } from "@/components/landing/PageHeader";
-import { Check, Gift, ShoppingCart, Receipt, CalendarX, Info, Plus, Sparkles } from "lucide-react";
+import { Check, Gift, ShoppingCart, Receipt, CalendarX, Info, Plus, Sparkles } from "@/components/icons/gx";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { Seo } from "@/components/Seo";
@@ -294,7 +294,7 @@ const Preise = () => {
           <div>
             <h2 id="einblick" className="text-2xl font-semibold tracking-tight">Das schaltest du frei</h2>
             <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-              Nach der Zahlung legst du dein Konto an und landest im Cockpit. Alle {LANDING_TOOLS.length} Tools, die
+              Nach der Zahlung legst du dein Konto an und landest im Dashboard. Alle {LANDING_TOOLS.length} Tools, die
               Guides und Felix sind sofort freigeschaltet, ohne Abrechnung pro Tool oder pro Frage.
             </p>
             <Link to="/tools" className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-accent-blue hover:underline">

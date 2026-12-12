@@ -11,9 +11,9 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "GmbH in Deutschland gründen",
     "schritte": [
       "Firmenname, Marken- & Domain-Check",
-      "Notartermin vorbereiten – alle Daten sammeln",
-      "Notartermin – Mitbringliste",
-      "Notartermin – Beurkundung",
+      "Notartermin vorbereiten, alle Daten sammeln",
+      "Notartermin, Mitbringliste",
+      "Notartermin, Beurkundung",
       "Geschäftskonto eröffnen (GmbH i.G.)",
       "Stammkapital einzahlen & Bestätigung holen",
       "Handelsregister-Eintrag abwarten",
@@ -30,8 +30,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Firmenname, Marken- & Domain-Check",
       "Stammkapital festlegen",
       "Musterprotokoll oder Individuelle Satzung",
-      "Notartermin – Mitbringliste",
-      "Notartermin – Beurkundung",
+      "Notartermin, Mitbringliste",
+      "Notartermin, Beurkundung",
       "Geschäftskonto & 100 % Stammkapital einzahlen",
       "Handelsregister-Eintrag abwarten",
       "Gewerbeanmeldung",
@@ -87,7 +87,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Marken-Typ wählen (Wortmarke / Bildmarke / Wort-Bild / 3D)",
       "Nizza-Klassen wählen + Waren/Dienstleistungs-Liste",
       "Logo-Datei vorbereiten (Bild- / Wort-Bild-Marke)",
-      "DPMAdirekt-Anmeldung — Schritt-für-Schritt",
+      "DPMAdirekt-Anmeldung, Schritt-für-Schritt",
       "Beanstandung / Zwischenbescheid handhaben",
       "Widerspruchsfrist + Strategie bei Konflikt",
       "Internationalisierung via Madrid-System (WIPO)",
@@ -101,7 +101,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Domain & Brand sichern",
       "Shopify-Account erstellen (Free-Trial nutzen!)",
       "Plan wählen (ERST wenn Shop launch-ready ist)",
-      "Pflicht-Settings (DACH-konform) — inkl. Basic Tax",
+      "Pflicht-Settings (DACH-konform), inkl. Basic Tax",
       "Theme Phase 1: Theme wählen (30 min)",
       "Theme Phase 2: Theme installieren + Logo (30 min)",
       "Theme Phase 3: Hero-Section + Featured-Products (60 min)",
@@ -144,21 +144,21 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     ]
   },
   "kaufland-launch": {
-    "titel": "Kaufland Global Marketplace launchen (DE/AT/CZ/SK/PL)",
+    "titel": "Kaufland Global Marketplace launchen (DE + 8 EU-Länder)",
     "schritte": [
       "Voraussetzungen prüfen",
-      "Konditionen + Provisions-Tabelle 2026",
+      "Konditionen + Provisions-Tabelle",
       "Verkäuferkonto registrieren",
-      "Produktdaten + Listing-Felder (Mirakl-CSV)",
-      "Mirakl-Connector / Plentymarkets / Shopware-Anbindung",
+      "Produktdaten + Pflichtattribute (Portal, CSV/XML oder API)",
+      "Anbindung: Seller Portal, Datei-Import, API oder Software-Partner",
       "Buy-Box-Logik + Repricing-Strategie",
       "Compliance-Anmeldungen",
       "Versand-Setup",
       "Rechnungsstellung & Buchhaltung",
       "Kaufland Sponsored Products + SEO",
       "Tool-Stack: Reviews + Customer-Service + Multi-Marketplace-Sync",
-      "Kaufland Global Marketplace: AT/CZ/SK/PL Expansion",
-      "Performance-Score + Account-Suspension verhindern"
+      "Weitere Kaufland-Länder: AT, CZ, SK, PL, FR, IT, ES, NL",
+      "Service-Kennzahlen im Blick (Lieferung, Tickets, Stornos)"
     ]
   },
   "creator-setup": {
@@ -172,11 +172,26 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "TikTok Shop einrichten (Affiliate + Brand)",
       "Affiliate-Programme aktivieren (Amazon / Awin / TradeTracker / impact)",
       "Influencer-Plattformen anmelden (Brand-Deal-Marketplace)",
-      "Mediakit + Pricing-Tabelle (nach Follower-Range)",
+      "Mediakit + Preise aus deiner echten Reichweite",
       "Brand-Deal-Vertragsvorlage",
       "Werbekennzeichnung lernen",
-      "KSK prüfen (optional, sehr lukrativ!)",
+      "Künstlersozialkasse (KSK) prüfen",
       "Steuer-Rücklage einrichten"
+    ]
+  },
+  "tiktok-shop-starten": {
+    "titel": "TikTok Shop starten (Verkäufer & Affiliate)",
+    "schritte": [
+      "Rolle, Alter und Produkte klären",
+      "Gewerbe anmelden",
+      "Fragebogen zur steuerlichen Erfassung & Registrierungsweg",
+      "Kleinunternehmer ja oder nein",
+      "Geschäftskonto für Auszahlungen",
+      "Produktpflichten erledigen (LUCID, WEEE, GPSR)",
+      "Seller Center registrieren & verifizieren",
+      "Creator-Affiliates & eigene Provisionen",
+      "Plattform-Meldung, EU-Verkäufe & OSS",
+      "Verkäufe, Gebühren und Provisionen buchen"
     ]
   },
   "us-llc": {
@@ -188,7 +203,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Articles of Organization einreichen (Secretary of State Initial Filing)",
       "EIN beim IRS beantragen",
       "Operating Agreement aufsetzen",
-      "BOI-Report bei FinCEN (Pflicht!)",
+      "BOI-Status prüfen: für US-LLCs entfallen (Endregel 2026)",
       "US-Bankkonto eröffnen",
       "Bookkeeping-Setup (QuickBooks / Xero / Wave)",
       "Sales-Tax Nexus prüfen (US-Verkäufe)",
@@ -242,17 +257,18 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Impressum erstellen",
       "Datenschutzerklärung + Cookie-Banner",
       "AGB (Allgemeine Geschäftsbedingungen)",
-      "Widerrufsbelehrung + Muster-Widerrufsformular",
+      "Widerrufsbelehrung, Muster-Formular und Widerrufsbutton",
       "Auftragsverarbeitungs-Verträge (AVV) Art. 28 DSGVO",
-      "Abmahn-Vermeidung + Abmahn-Schutz"
+      "Abmahn-Vermeidung + Abmahn-Schutz",
+      "Barrierefreiheit nach BFSG prüfen"
     ]
   },
   "gpsr-compliance": {
-    "titel": "GPSR-Compliance (EU 2023/988) — Pflicht seit 13.12.2024",
+    "titel": "GPSR-Compliance (EU 2023/988), Pflicht seit 13.12.2024",
     "schritte": [
       "Scope-Check: Welche Produkte fallen drunter",
       "EU Responsible Person bestimmen (Art. 16)",
-      "Technische Dokumentation (Art. 9 + Anhang I)",
+      "Technische Dokumentation (Art. 9)",
       "Risk Assessment durchführen",
       "Recall + Krisen-Management aufsetzen",
       "Marketplace-Implikationen (Amazon / Kaufland / eBay / Etsy)"
@@ -264,21 +280,21 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Schwelle prüfen + Anwendbarkeit",
       "OSS-Antrag beim BZSt einreichen",
       "EU-USt-Sätze + korrekte Berechnung pro Land",
-      "Marketplace-Facilitator-Rule (kritisch!)",
+      "Marktplatz-Verkäufe richtig zuordnen",
       "Quartals-OSS-Meldung einreichen",
       "Retouren + Korrekturen via OSS",
       "Häufige Probleme + Lösungen"
     ]
   },
   "pan-eu-fba": {
-    "titel": "Pan-EU FBA Setup (Amazon DE → 7-Länder-Skalierung)",
+    "titel": "Pan-EU FBA Setup (Amazon DE → Lager in mehreren EU-Ländern)",
     "schritte": [
-      "Pan-EU vs. EFN vs. CEE — Welcher Modus?",
+      "Pan-EU, EFN oder Programm Mitteleuropa: welcher Weg?",
       "USt-Registrierungen in EU-Ländern (Pan-EU-Pflicht)",
       "Lager-Aktivierung + Inventory-Verteilung",
-      "Listing-Übersetzungen für 6 Sprachen",
+      "Listing-Übersetzungen je Marktplatz",
       "Compliance + Listing-Pflichten pro Land",
-      "USt-Filings konsolidieren (vermeide Country-by-Country)"
+      "USt-Meldungen: lokal, OSS, ZM und Intrastat richtig trennen"
     ]
   },
   "tiktok-shop-launch": {
@@ -300,9 +316,9 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Tool-Auswahl: Klaviyo vs. MailerLite vs. Brevo vs. AC",
       "Shop-Integration + Daten-Sync",
       "Welcome-Flow Phase 1: Trigger + Discount-Code-Setup (60 min)",
-      "Welcome-Flow Phase 2: Email 1 — Welcome + Discount (60 min)",
-      "Welcome-Flow Phase 3: Email 2-4 — Nurturing (90 min)",
-      "Welcome-Flow Phase 4: Email 5-7 — Edu + Lifestyle + Newsletter-Übergang (90 min)",
+      "Welcome-Flow Phase 2: Email 1, Welcome + Discount (60 min)",
+      "Welcome-Flow Phase 3: Email 2-4, Nurturing (90 min)",
+      "Welcome-Flow Phase 4: Email 5-7, Edu + Lifestyle + Newsletter-Übergang (90 min)",
       "Welcome-Flow Phase 5: Test + Go-Live (30 min)",
       "Cart-Abandonment-Flow",
       "Post-Purchase-Flow + Review-Anfrage",
@@ -316,20 +332,20 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Tool-Auswahl: Lexoffice vs. sevDesk vs. DATEV",
       "Bank-Konto-Sync einrichten",
-      "Rechnungs-Workflow + e-Rechnungs-Pflicht ab 2025",
+      "Rechnungs-Workflow + E-Rechnungspflicht",
       "Marketplace-Integration (Amazon / Shopify / eBay)",
       "StB-Schnittstelle + Hand-off",
       "GoBD-Compliance + Verfahrensdokumentation"
     ]
   },
   "wegzugsbesteuerung": {
-    "titel": "Wegzugsbesteuerung §6 AStG vermeiden — Strategien für DE-Auswanderer",
+    "titel": "Wegzugsbesteuerung § 6 AStG: Wegzug mit GmbH-Anteilen planen",
     "schritte": [
       "§6 AStG Scope-Check: Bin ich betroffen?",
       "Steuer-Berechnung: was kommt auf mich zu?",
       "Wegzugsteuer in 7 Jahresraten zahlen (§6 Abs. 4 AStG)",
       "Stundung Drittland (CH / UK / US): 7-Jahres-Raten",
-      "Holding-Restrukturierung VOR Wegzug",
+      "Holding und Umstrukturierung vor dem Wegzug prüfen",
       "Substanz im Zielland aufbauen",
       "Beliebte Wegzug-Routen + ihre Eigenheiten"
     ]
@@ -341,7 +357,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "ESOP/VSOP-Pool definieren",
       "Vesting-Schedule + Cliff",
       "Anteils-Bewertung (Strike Price / Hurdle)",
-      "Steuerliche Optimierung §19a EStG (Zukunftsfinanzierungsgesetz)",
+      "Steuer: § 19a EStG für echte Anteile, VSOP als Arbeitslohn",
       "Dokumentation + Templates",
       "Exit-Handling + Auszahlung"
     ]
@@ -359,23 +375,24 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     ]
   },
   "foerderung-stipendium": {
-    "titel": "Förderungs-Stack: KfW + EXIST + INVEST + Bundesländer",
+    "titel": "Förderung für Gründer: Gründungszuschuss, EXIST, Länderstipendien, KfW, INVEST, HTGF, EIC",
     "schritte": [
-      "Förder-Landschaft DE 2026 — Übersicht",
-      "EXIST-Gründerstipendium (Pre-Seed-Killer)",
-      "KfW-StartGeld (Wachstums-Kredit bis 125k €)",
-      "INVEST (BAFA): Business-Angel-Zuschuss 20-25 %",
-      "Regional: Bundesländer-Stipendien (Berlin / NRW / BY / HH / BW)",
-      "HTGF + EIC Accelerator (Premium-Funding)",
-      "Antrags-Strategie + häufige Fehler"
+      "Förderlandschaft 2026: Übersicht",
+      "EXIST-Gründungsstipendium (aus Hochschule und Forschung)",
+      "KfW-StartGeld (ERP-Gründerkredit bis 200.000 €)",
+      "INVEST (BAFA): Erwerbszuschuss 15 % + Exitzuschuss 25 % auf den Veräußerungsgewinn",
+      "Länderprogramme: Berlin, NRW, Hamburg, Bayern, Baden-Württemberg",
+      "HTGF und EIC Accelerator (Beteiligung und EU-Förderung)",
+      "Antrags-Strategie + häufige Fehler",
+      "Gründungszuschuss der Arbeitsagentur (aus ALG I)"
     ]
   },
   "vc-pitch-deck": {
     "titel": "VC-Runde vorbereiten: Pitch-Deck + Term-Sheet + Cap-Table + Datenraum",
     "schritte": [
       "Runden-Strategie: Pre-Seed / Seed / Series A?",
-      "Pitch-Deck (12 Standard-Slides)",
-      "Cap-Table sauber führen (Carta / Ledgy)",
+      "Pitch-Deck (10-15 Folien)",
+      "Cap Table sauber führen",
       "Datenraum vorbereiten",
       "Investoren-Liste + Outreach-Plan",
       "Term-Sheet: was zu verhandeln, was zu akzeptieren",
@@ -389,14 +406,14 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Meta-Pixel Phase 1: Pixel erstellen + Domain verifizieren (45 min)",
       "Meta-Pixel Phase 2: Pixel-Code installieren (30-60 min)",
       "Meta-Pixel Phase 3: Standard + Custom Events (60 min)",
-      "Meta-Pixel Phase 4: Conversions API (CAPI) — Server-Side (90 min)",
+      "Meta-Pixel Phase 4: Conversions API (CAPI), Server-Side (90 min)",
       "Meta-Pixel Phase 5: Event Match Quality optimieren (45 min)",
       "Meta-Pixel Phase 6: Test + Go-Live (30 min)",
       "TikTok Pixel + Events API",
       "GA4 Phase 1: Property + Data Stream anlegen (30 min)",
       "GA4 Phase 2: Google Tag Manager Setup (45 min)",
       "GA4 Phase 3: Enhanced Ecommerce-Events (60 min)",
-      "GA4 Phase 4: Server-Side-GTM (sGTM) — optional (120 min)",
+      "GA4 Phase 4: Server-Side-GTM (sGTM), optional (120 min)",
       "GA4 Phase 5: Audiences + Conversions definieren (45 min)",
       "GA4 Phase 6: Consent Mode v2 + Test (60 min)",
       "Attribution-Tool (Triple Whale / Northbeam / Polar)",
@@ -409,13 +426,13 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     ]
   },
   "hiring-erste-10": {
-    "titel": "Hiring der ersten 10 Mitarbeiter — Recruiting + Verträge + Onboarding",
+    "titel": "Hiring der ersten 10 Mitarbeiter, Recruiting + Verträge + Onboarding",
     "schritte": [
       "Rolle definieren + Job-Spec schreiben",
-      "Recruiting-Channels: wo finden ich Bewerber",
-      "ATS einrichten (Personio / Recruitee / Workable)",
+      "Recruiting-Kanäle: wo du Bewerber findest",
+      "Bewerbermanagement (ATS) einrichten",
       "Interview-Prozess + strukturierte Bewertung",
-      "Arbeitsvertrag rechtssicher aufsetzen",
+      "Arbeitsvertrag aufsetzen",
       "Probezeit + Kündigungsschutz-Recht",
       "Strukturiertes Onboarding (90 Tage Plan)"
     ]
@@ -428,7 +445,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Runway berechnen + Trigger-Werte",
       "Szenarien-Modellierung (Best/Base/Worst)",
       "Cost-Levers + Notfall-Plan",
-      "Investoren-Reporting + Transparenz"
+      "Investoren-Reporting + Transparenz",
+      "Krisenfrüherkennung: StaRUG und Insolvenzfristen"
     ]
   },
   "insurance-stack": {
@@ -437,8 +455,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Risiko-Analyse: was muss versichert werden?",
       "Produkthaftpflicht (Pflicht für physische Produkte)",
       "Cyber-Versicherung (Datenleck + Ransomware)",
-      "D&O (Directors & Officers) — Manager-Haftung",
-      "Berufsunfähigkeits-Versicherung (BU) — Privat-Pflicht",
+      "D&O (Directors & Officers), Manager-Haftung",
+      "Berufsunfähigkeits-Versicherung (BU), private Absicherung",
       "Berufshaftpflicht (für Beratungs-Tätigkeiten)",
       "Inhaltsversicherung + Geschäftsraum",
       "Versicherungs-Broker vs. DIY"
@@ -447,8 +465,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
   "logistik-3pl": {
     "titel": "Logistik-Skalierung: Self-Ship → 3PL → Multi-Warehouse",
     "schritte": [
-      "Phase 1: Self-Ship (0–500 Bestellungen/Mon)",
-      "Phase 2: 3PL-Partner wählen (500-5.000 Bestellungen/Mon)",
+      "Phase 1: Self-Ship (selbst packen und versenden)",
+      "Phase 2: 3PL-Partner wählen",
       "Internationaler Versand: EU + UK + USA",
       "Retoure-Management aufsetzen",
       "WMS / ERP-Integration für Skalierung",
@@ -472,7 +490,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Pricing-Strategie + Tier-Design",
       "Stripe Grundgerüst: Account + Products + Subscriptions + Webhooks",
-      "Stripe Rechnungserstellung: Tax + Invoicing + Dunning",
+      "Rechnungen: Umsatzsteuer, E-Rechnung und Mahnlauf",
       "MRR-Metrics + SaaS-KPIs",
       "Customer-Success-Process aufsetzen",
       "Enterprise-Sales: MEDDIC + Procurement + Verträge",
@@ -484,10 +502,10 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Patente + Gebrauchsmuster + Designs (gewerbliche Schutzrechte)",
     "schritte": [
       "Welches Schutzrecht für was?",
-      "Patent-Recherche (Stand der Technik)",
+      "Recherche zum Stand der Technik",
       "Patent-Anmeldung: DE / EP / WIPO",
       "Gebrauchsmuster: Schnell-Schutz für Tech",
-      "Design (Geschmacksmuster) anmelden",
+      "Design anmelden (früher Geschmacksmuster)",
       "Patent-Anwalt vs. DIY",
       "Verteidigung + Durchsetzung gegen Plagiate"
     ]
@@ -506,13 +524,13 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     ]
   },
   "crowdfunding-token": {
-    "titel": "Alternative Financing: Crowdfunding + Token-Launch (DACH/EU)",
+    "titel": "Crowdfunding oder Token-Launch: Finanzierung ohne VC (DACH/EU)",
     "schritte": [
       "Modell-Wahl: Equity-CF vs. Reward-CF vs. Token",
-      "Equity-Crowdfunding (Companisto / Seedmatch)",
+      "Equity-Crowdfunding (Companisto, ECSP-Plattformen)",
       "Reward-Crowdfunding: Kickstarter / Indiegogo",
-      "Token-Launch unter MiCAR (EU-Lizenz Pflicht)",
-      "Compliance: VermAnlG + WpHG + MiCAR",
+      "Token-Launch unter MiCAR (White-Paper-Pflicht, Lizenz je nach Token-Klasse)",
+      "Compliance: ECSP-VO / WpPG + WpHG + MiCAR",
       "Post-Funding-Management: Investor-Reporting + Community"
     ]
   },
@@ -554,8 +572,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Reseller vs. Brand-Owner: passt Reseller zu dir?",
       "Rechtsform-Wahl Reseller",
-      "Kleinunternehmer-Trap bei Reseller",
-      "Marketplace-Setup: Amazon, eBay, Kaufland, idealo",
+      "Kleinunternehmer-Regel im Handel: wo der Haken liegt",
+      "Marktplätze: Amazon, eBay, Kaufland, OTTO",
       "OSS-Anmeldung + EU-USt-Strategie",
       "Warenwirtschaft wählen (Tool-Entscheidung)",
       "Billbee Phase 1: Account + Firmendaten (30 min)",
@@ -580,7 +598,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
   "agency-services-setup": {
     "titel": "Agency / Service-Business: Founder-Setup",
     "schritte": [
-      "Solo-Freelance vs. Agency vs. Productized-Service",
+      "Freelancer, Agentur oder produktisierte Dienstleistung",
       "Rechtsform-Wahl Agency",
       "Service-Verträge + AGB",
       "Pricing-Modelle: Hour, Project, Retainer, Performance",
@@ -596,13 +614,13 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Creator / Influencer / Affiliate: Founder-Setup",
     "schritte": [
       "Hobby vs. Gewerbe vs. Freiberuf-Klassifikation",
-      "Rechtsform: NICHT voreilig anmelden",
+      "Rechtsform & Anmeldung mit Beginn der Tätigkeit",
       "Werbekennzeichnung Pflicht (MStV + UWG)",
-      "Kleinunternehmer-Trap bei Equipment-Investments",
+      "Kleinunternehmer oder Regelbesteuerung: Technik und Werbung gegenrechnen",
       "Sponsoring-Verträge mit Brands",
       "Plattform-Stack: TikTok, Instagram, YouTube, X, LinkedIn",
       "Affiliate-Setup: Awin, Amazon, Direct-Brands",
-      "Steuer-Pitfalls Creator (Geschenke + Sample-Tax)",
+      "Steuer-Fallen Creator: PR-Samples, Reisen, Pauschalsteuer, US-Steuer",
       "Skalierung: Eigenes Produkt + Media-Buying",
       "Creator-Stack: Brand-CRM + Content-Production + Email-Liste + Analytics + Community",
       "Top-Pitfalls Creator"
@@ -611,10 +629,10 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
   "coach-experte-setup": {
     "titel": "Coach / Experte / Online-Kurse: Founder-Setup",
     "schritte": [
-      "Coach vs. Consultant vs. Online-Kurs vs. Mastermind",
+      "1:1, Gruppe, Kurs oder Membership",
       "Rechtsform + Freiberufler-Check",
-      "FernUSG-Falle: Online-Kurse mit Lehrziel = ZFU-Pflicht",
-      "Kurs-Plattform-Wahl: Elopage, Kajabi, ablefy, Coachy",
+      "FernUSG-Falle: Wann brauchst du eine ZFU-Zulassung?",
+      "Kurs-Plattform: Reseller oder eigener Verkauf",
       "AGB + Widerruf (B2C vs B2B)",
       "Pricing-Modelle: 1:1, Group, Course, Membership",
       "Launch-Funnel: Webinar / Email-Sequenz / Live-Launch",
@@ -632,7 +650,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Kleinunternehmer-Regelung: ja oder nein?",
       "Künstlersozialkasse (KSK) prüfen",
       "Berufshaftpflicht abschließen",
-      "Erste Rechnung – Pflichtangaben",
+      "Erste Rechnung, Pflichtangaben",
       "EÜR-Buchhaltung aufsetzen"
     ]
   },
@@ -651,24 +669,24 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Restaurant / Gastronomie eröffnen",
     "schritte": [
       "Konzept, Standort & Businessplan",
-      "Rechtsform wählen (UG/GmbH dringend empfohlen)",
-      "Gaststättenkonzession beantragen (§ 2 GastG)",
-      "Hygiene-Schulung IfSG § 43 (Gesundheitsamt)",
+      "Rechtsform wählen",
+      "Gaststättenerlaubnis oder Anzeige (Landesrecht prüfen)",
+      "Hygiene: Belehrung, Registrierung, HACCP",
       "TSE-Kasse einrichten (Pflicht!)",
-      "GEMA & Künstlersozialabgabe anmelden",
-      "Personal anmelden + Allergen-Kennzeichnung"
+      "GEMA, Rundfunkbeitrag und Künstlersozialabgabe",
+      "Personal anmelden, Mindestlohn, Preise und Steuersätze"
     ]
   },
   "handwerk-gruenden": {
     "titel": "Handwerksbetrieb gründen (HWK)",
     "schritte": [
       "Anlage A oder B? (Meisterpflicht prüfen)",
-      "Falls kein Meister: Alternativen prüfen",
+      "Kein Meister? Alternativen prüfen",
       "Eintragung in die Handwerksrolle (HWK)",
-      "Gewerbeanmeldung (NACH HWK-Eintragung!)",
-      "Berufsgenossenschaft anmelden (BG BAU / BGHM)",
+      "Gewerbeanmeldung und Steuer",
+      "Berufsgenossenschaft anmelden (binnen einer Woche)",
       "Betriebshaftpflicht + Werkzeug-Versicherung",
-      "Einkaufs-Konditionen aufbauen"
+      "Einkauf und Liquidität"
     ]
   },
   "immobilien-gmbh": {
@@ -784,9 +802,9 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Niche + Format wählen (Pre-Posting)",
       "Account-Setup (Brand-Konsistenz)",
-      "Content-Routine: 4-Tage-Posting-Rhythmus",
-      "Algo-Mechanik 2026 (was wirklich pusht)",
-      "Monetarisierung: 5 Pfade (in dieser Reihenfolge)",
+      "Content-Routine: fester Posting-Rhythmus",
+      "Algorithmus: was du aus deinen Zahlen lernst",
+      "Einnahmewege nach Reichweite",
       "Skalierung: eigene Brand vs Multi-Channel"
     ]
   },
@@ -796,8 +814,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Niche + Series-Strategie",
       "Equipment + Production-Quality",
       "YouTube-SEO + Thumbnails (CTR-Hebel)",
-      "AdSense-Monetarisierung + Mid-Roll-Strategy",
-      "Sponsoring auf YouTube (höchste Pro-Sub-Revenue)",
+      "Partnerprogramm, AdSense und Mid-Rolls",
+      "Sponsoring auf YouTube",
       "YouTube Shorts als Funnel zu Long-Form"
     ]
   },
@@ -807,7 +825,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "X (Twitter) Strategy: Threads + Insights + Community",
       "Reddit Strategy: Subreddit-Authority statt Self-Promo",
       "Newsletter als Monetarisierungs-Backbone",
-      "X-Monetarisierung 2026: Subscriptions + Creator-Revenue-Share",
+      "Geld von X: Revenue Sharing und Abos",
       "Build-in-Public-Strategie (X-spezifisch)"
     ]
   },
@@ -815,8 +833,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Creator-Track: Pinterest (Search + Inspiration)",
     "schritte": [
       "Pinterest-Fit: Welche Brands/Topics passen?",
-      "Pinterest Business-Account + Rich Pins",
-      "Pin-Strategy: Standard + Idea + Video",
+      "Pinterest-Unternehmenskonto + Website beanspruchen",
+      "Pins erstellen: Format, Text, Rhythmus",
       "Pinterest-SEO: Keywords + Boards-Hierarchy",
       "Pinterest-Monetarisierung: Affiliate + Eigener Shop + Sponsoring"
     ]
@@ -826,8 +844,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Pricing + Klienten-Profil definieren",
       "Booking-System + Coaching-Vertrag",
-      "FernUSG-Falle: bei 1:1 meistens NICHT relevant",
-      "Rechtsform: Freiberufler-Status möglich",
+      "FernUSG: Wann auch 1:1 Fernunterricht wird",
+      "Freier Beruf oder Gewerbe, Kleinunternehmer?",
       "Skalierung: 1:1 → Group oder Course"
     ]
   },
@@ -835,7 +853,7 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Coach-Track: Group-Coaching / Mastermind",
     "schritte": [
       "Programm-Format + Pricing",
-      "FernUSG: bei Group-Programmen KRITISCH",
+      "FernUSG: Gruppenprogramme prüfen",
       "Community-Platform: Skool / Circle / Mighty Networks",
       "Launch + Sales-Pipeline",
       "Delivery-Cadence + Klienten-Erfolg"
@@ -844,8 +862,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
   "coach-online-course": {
     "titel": "Coach-Track: Online-Course-Creator (Self-Paced)",
     "schritte": [
-      "FernUSG: bei Online-Kursen FAST IMMER Pflicht",
-      "Kurs-Plattform: DACH vs International",
+      "FernUSG und ZFU-Zulassung für Selbstlernkurse",
+      "Kurs-Plattform: Reseller oder eigener Verkauf",
       "Kurs-Aufbau + Module-Struktur",
       "AGB + Widerruf + Datenschutz",
       "Launch-Funnel: Webinar / Live-Launch / Evergreen"
@@ -855,47 +873,47 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "titel": "Coach-Track: Membership / Community (Recurring)",
     "schritte": [
       "Membership-Modell: Content vs Community vs Hybrid",
-      "Plattform: Skool / Circle / Mighty Networks",
-      "FernUSG: bei Membership weniger streng (meist)",
+      "Plattform: Skool, Circle, Mighty Networks oder ablefy",
+      "FernUSG: Community oder Kurs im Abo?",
       "Content-Cadence + Member-Engagement",
       "Churn + Retention-Optimierung"
     ]
   },
   "crowdfunding-equity": {
-    "titel": "Crowdfunding-Track: Equity (Companisto / Seedmatch)",
+    "titel": "Crowdfunding-Track: Equity (Companisto, ECSP-Plattformen)",
     "schritte": [
-      "Plattform: Companisto vs Seedmatch",
-      "VIB/WIB-Pflicht-Dokumente",
-      "Kampagnen-Marketing + Pre-Launch-Audience",
-      "Pooling-Vehicle für VC-Compatibility (Pflicht-Schritt)",
+      "Plattform wählen: Companisto, ECSP-Plattformen und Alternativen",
+      "Informationsblatt: Anlagebasisinformationsblatt, VIB oder WIB",
+      "Kampagnen-Marketing und Interessentenliste",
+      "Crowd bündeln: Pool oder Darlehensmodell",
       "Post-Funding: Investor-Reporting + Cashflow"
     ]
   },
   "crowdfunding-reward": {
-    "titel": "Crowdfunding-Track: Reward (Kickstarter / Indiegogo)",
+    "titel": "Crowdfunding-Track: Reward (Startnext, Kickstarter, Indiegogo)",
     "schritte": [
-      "Plattform: Kickstarter vs Indiegogo vs Startnext",
-      "Pre-Launch-Audience: 5-50k Email-Subs aufbauen",
-      "Reward-Tier-Strategie + Stretch-Goals",
-      "Post-Campaign: Backerkit + Fulfillment-Strategie",
+      "Plattform: Startnext, Kickstarter oder Indiegogo",
+      "Interessentenliste vor dem Start aufbauen",
+      "Belohnungsstufen und Zusatzziele",
+      "Nach der Kampagne: Umfrage, Produktion, Versand",
       "Post-Launch: Brand-Shop launchen"
     ]
   },
   "crowdfunding-token-launch": {
     "titel": "Crowdfunding-Track: Token-Launch (MiCA-konform EU)",
     "schritte": [
-      "MiCAR-Applicability: Welche Token-Klasse?",
-      "White-Paper + BaFin-Notification",
-      "KYC/AML + Custody-Provider",
-      "Marketing in EU: streng reguliert",
-      "Alternative: Non-EU-Launch (Schweiz, Singapur)"
+      "Token einordnen: MiCA, Finanzinstrument oder Stablecoin?",
+      "Whitepaper erstellen und an die BaFin übermitteln",
+      "KYC, Widerruf und Verwahrung",
+      "Marketing nach Art. 7 MiCA",
+      "Launch außerhalb der EU: Was es bringt"
     ]
   },
   "hiring-festanstellung": {
     "titel": "Hiring-Track: Festanstellung (Vollzeit-Mitarbeiter)",
     "schritte": [
       "Recruiting + Stellenausschreibung",
-      "Arbeitsvertrag (KSchG-konform)",
+      "Arbeitsvertrag (Nachweisgesetz, Befristung, Probezeit)",
       "Sozialversicherungs-Anmeldung",
       "Probezeit + KSchG-Schutz",
       "Onboarding-Process (30/60/90)",
@@ -905,16 +923,16 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
   "hiring-freelancer": {
     "titel": "Hiring-Track: Freelancer (Werkvertrag / Dienstvertrag)",
     "schritte": [
-      "Werkvertrag (§631 BGB) — rechtssicher",
+      "Werkvertrag (§ 631 BGB) oder Dienstvertrag aufsetzen",
       "Scheinselbstständigkeit-Falle vermeiden",
-      "Rechnungsstellung + USt-Behandlung",
+      "Rechnung, Umsatzsteuer und Künstlersozialabgabe",
       "Pool-Aufbau: 3-5 pro Skill-Set"
     ]
   },
   "hiring-minijob-werkstudent": {
     "titel": "Hiring-Track: Minijob + Werkstudent (Flexible Beschäftigung)",
     "schritte": [
-      "Minijob: 603€/Mon (Stand 2026)",
+      "Minijob: 603 €/Mon (2026), ab 2027 633 €",
       "Werkstudent-Status (max 20h/Woche)",
       "Midijob-Zone (603,01-2.000 €/Mon)",
       "Wann Minijob/Werkstudent vs Festanstellung?"
@@ -942,7 +960,9 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     "schritte": [
       "Ist dein Produkt ein Elektrogerät?",
       "Bei der stiftung ear registrieren",
-      "WEEE-Nr. hinterlegen & laufende Pflichten"
+      "WEEE-Nr. hinterlegen & Kennzeichnung",
+      "Monats- und Jahresmeldungen an die stiftung ear",
+      "Andere EU-Länder und Batterien"
     ]
   },
   "amazon-produkt-anlegen": {
@@ -966,11 +986,12 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
     ]
   },
   "dac7": {
-    "titel": "DAC7 – Plattform-Meldepflicht meistern",
+    "titel": "DAC7, Plattform-Meldepflicht meistern",
     "schritte": [
       "Was DAC7 ist und wen es betrifft",
       "Schwellen & Ausnahmen kennen",
-      "Daten bereitstellen, wenn die Plattform fragt"
+      "Daten bereitstellen, wenn die Plattform fragt",
+      "Jahresmitteilung prüfen und mit der Buchhaltung abgleichen"
     ]
   },
   "amazon-verkaeuferkonto-setup": {
@@ -1013,7 +1034,8 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "On-Page-SEO (Inhalte, die ranken)",
       "Google Search Console & Sitemap",
       "Indexierung prüfen & überwachen",
-      "Local, Analytics & Tool-Stack"
+      "Local, Analytics & Tool-Stack",
+      "Pflichtseiten: Impressum, Datenschutz, Cookie-Banner, Barrierefreiheit"
     ]
   },
   "eigene-app-launchen": {
@@ -1036,6 +1058,20 @@ export const PLAYBOOK_TITEL: Record<string, PlaybookTitel> = {
       "Launch & ASO: organisch gefunden werden",
       "Post-Launch: Analytics, Crash-Monitoring & Update-Rhythmus",
       "Steuern & Buchhaltung: Apple/Google-Auszahlungen richtig buchen"
+    ]
+  },
+  "amex-us-beantragen": {
+    "titel": "Amex US beantragen: Privat (Global Transfer) & Business",
+    "schritte": [
+      "Privat vs. Business & Global-Transfer-Check",
+      "US-Wohnadresse & Utility-Rechnung beschaffen",
+      "US-Telefonnummer per Tello eSIM in Deutschland einrichten",
+      "US-Bankkonto: Wise-Risiko vs. Chase / Bank of America",
+      "Identitäts-, Adress- & Credit-Reporting-Nachweise (CRA) prüfen",
+      "Private US-Amex per Global Transfer beantragen",
+      "Amex-Verifizierungsanruf über Tello eSIM bestehen",
+      "Karte im Alltag nutzen: Restaurant-Punkte und Punkte-Fragen",
+      "Nächster Schritt: US-Business-Amex richtig vorbereiten"
     ]
   }
 };

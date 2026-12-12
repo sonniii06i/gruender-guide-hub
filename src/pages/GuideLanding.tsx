@@ -13,7 +13,7 @@ import { LexikonVerweise } from "@/components/lexikon/LexikonVerweise";
 import { guideHref, isMergedGuide } from "@/data/guideMerges";
 import { SCREENS } from "@/data/screenshots";
 import SchwesterTipp from "@/components/SchwesterTipp";
-import { ChevronDown, Clock, ListChecks, Lock, Wrench, Zap } from "lucide-react";
+import { ChevronDown, Clock, ListChecks, Lock, Wrench, Zap } from "@/components/icons/gx";
 import { cn } from "@/lib/utils";
 
 const SITE = "https://gruenderx.de";
@@ -203,7 +203,7 @@ const GuideLanding = () => {
                         <p className="mt-2 pl-8 text-xs leading-relaxed text-muted-foreground">
                           {isSample
                             ? st.description
-                            : "Checkliste, Eingabe-Arbeitsfenster und Praxishinweise stehen im GründerX-Cockpit bereit."}
+                            : "Checkliste, Eingabe-Arbeitsfenster und Praxishinweise stehen im GründerX-Dashboard bereit."}
                         </p>
                       )}
                     </button>

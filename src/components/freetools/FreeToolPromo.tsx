@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { BadgePercent, ArrowRight, Check } from "lucide-react";
+import { BadgePercent, ArrowRight, Check } from "@/components/icons/gx";
 import { FOUNDER_CODE, FOUNDER_KURZ } from "@/config/pricing";
 
 // Dezente Rabatt-Leiste für die Free-Tool-Landingpages (Code FOUNDER, Wortlaut aus config/pricing).

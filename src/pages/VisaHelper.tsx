@@ -15,7 +15,7 @@ import {
   UserRound,
   ListOrdered,
   XCircle,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   Callout,
   ChoiceGroup,

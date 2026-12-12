@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { Cookie } from "lucide-react";
+import { Cookie } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { changeMarketingConsent, hasDecidedConsent, OPEN_CONSENT_EVENT } from "@/utils/consent";
 import { isGruenderXIosApp } from "@/lib/iosApp";

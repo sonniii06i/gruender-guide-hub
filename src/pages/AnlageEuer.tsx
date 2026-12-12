@@ -4,7 +4,7 @@ import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { Input } from "@/components/ui/input";
 import { useTrackToolEvent } from "@/hooks/useTrackToolEvent";
-import { ArrowRight, Star, CalendarClock } from "lucide-react";
+import { ArrowRight, Star, CalendarClock } from "@/components/icons/gx";
 import { Callout, Field, ResultPanel, ToolLayout, ToolSection } from "@/components/cockpit/kit";
 
 /**
@@ -173,7 +173,7 @@ const AnlageEuer = () => {
       title="Anlage EÜR (Einnahmenüberschussrechnung) Schritt für Schritt"
       subtitle="Was gehört in welche Zeile? Walkthrough des echten ELSTER-Vordrucks (Anlage EÜR nach § 4 Abs. 3 EStG, Stand Vordruckmuster 2025) mit den Zeilen für Solo-Selbstständige und E-Commerce."
       tabs={[
-        { label: "Steuer-Cockpit", to: "/cockpit/steuer" },
+        { label: "Steuer-Dashboard", to: "/cockpit/steuer" },
         { label: "Steuerkalender", to: "/cockpit/steuerkalender" },
         { label: "USt-Voranmeldung", to: "/cockpit/ust-voranmeldung" },
         { label: "Anlage EÜR", to: "/cockpit/anlage-euer" },

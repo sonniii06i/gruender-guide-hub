@@ -41,7 +41,7 @@ import {
   Sparkles,
   Stethoscope,
   Store,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 type Taetigkeit =
   | "dienstleistung-handel"   // Klassisch Gewerblich

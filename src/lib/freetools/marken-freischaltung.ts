@@ -1,4 +1,4 @@
-import { BadgeCheck } from "lucide-react";
+import { BadgeCheck } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, DISCLAIMER } from "./types";
 
 // Widerspruch gegen abgelehnte Marken-/Kategorie-Freischaltung (Ungating) auf Amazon.
@@ -403,7 +403,7 @@ export const markenFreischaltungConfig: ToolConfig = {
       },
       {
         q: "Ist der Generator kostenlos?",
-        a: "Der Widerspruch ist kostenlos: Du bekommst die fertige Vorlage samt PDF – ohne Konto, ohne E-Mail-Adresse und ohne Zahlung, so oft du willst. Die übrigen Tools und Guides im Cockpit gibt es im GründerX-Abo.",
+        a: "Der Widerspruch ist kostenlos: Du bekommst die fertige Vorlage samt PDF – ohne Konto, ohne E-Mail-Adresse und ohne Zahlung, so oft du willst. Die übrigen Tools und Guides im Dashboard gibt es im GründerX-Abo.",
       },
     ],
   },

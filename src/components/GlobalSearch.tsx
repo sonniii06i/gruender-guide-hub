@@ -7,8 +7,9 @@ import {
 import { PLAYBOOKS } from "@/data/playbooks";
 import { CATEGORIES } from "@/data/features";
 import { Button } from "@/components/ui/button";
-import { Search, MessageSquare, ArrowRight, Clock, Wrench, GraduationCap } from "lucide-react";
+import { Search, MessageSquare, ArrowRight, Clock, Wrench, GraduationCap, Lock } from "@/components/icons/gx";
 import { useGuideStart } from "@/hooks/useGuideStart";
+import { useGuideFreischaltung } from "@/hooks/useGuideFreischaltung";
 
 type Hit = {
   kind: "guide" | "tool";
@@ -44,6 +45,7 @@ export const GlobalSearch = () => {
   const [q, setQ] = useState("");
   const navigate = useNavigate();
   const { start } = useGuideStart();
+  const { statusFuer } = useGuideFreischaltung();
   const listRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -113,25 +115,42 @@ export const GlobalSearch = () => {
     navigate(`/felix?q=${encodeURIComponent(q)}`);
   };
 
-  const renderHit = (h: Hit) => (
-    <CommandItem key={h.key} value={h.key} onSelect={() => select(h)} className="gap-3 rounded-lg py-2">
-      <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-border bg-secondary/60 text-base" aria-hidden="true">{h.emoji}</span>
-      <div className="flex-1 min-w-0">
-        <div className="truncate text-sm font-medium">{h.title}</div>
-        <div className="text-[11px] text-muted-foreground truncate">{h.sub}</div>
-      </div>
-      {h.kind === "guide" && h.meta && (
-        <span className="tabular hidden items-center gap-1 text-[11px] text-muted-foreground md:inline-flex">
-          <Clock className="h-3 w-3" aria-hidden="true" /> {h.meta}
+  const renderHit = (h: Hit) => {
+    const guideStatus = h.kind === "guide" ? statusFuer(h.slug) : null;
+    const locked = Boolean(guideStatus && !guideStatus.freigeschaltet);
+    return (
+      <CommandItem key={h.key} value={h.key} onSelect={() => select(h)} className="gap-3 rounded-lg py-2">
+        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-border bg-secondary/60 text-base" aria-hidden="true">
+          {locked ? <Lock className="h-3.5 w-3.5 text-muted-foreground" /> : h.emoji}
         </span>
-      )}
-      {h.kind === "guide" ? (
-        <GraduationCap className="h-3.5 w-3.5 shrink-0 text-accent-blue" aria-label="Guide" />
-      ) : (
-        <Wrench className="h-3.5 w-3.5 shrink-0 text-muted-foreground" aria-label="Tool" />
-      )}
-    </CommandItem>
-  );
+        <div className="flex-1 min-w-0">
+          <div className="truncate text-sm font-medium">{h.title}</div>
+          <div className="text-[11px] text-muted-foreground truncate">
+            {locked && guideStatus?.kurzGrund ? guideStatus.kurzGrund : h.sub}
+          </div>
+        </div>
+        {h.kind === "guide" && locked && guideStatus ? (
+          <span className="hidden shrink-0 items-center gap-1 rounded-md border border-border bg-secondary/70 px-1.5 py-0.5 text-[10px] font-semibold text-muted-foreground sm:inline-flex">
+            <Lock className="h-2.5 w-2.5" aria-hidden="true" />
+            {guideStatus.stufeKurz}
+          </span>
+        ) : h.kind === "guide" && h.meta ? (
+          <span className="tabular hidden items-center gap-1 text-[11px] text-muted-foreground md:inline-flex">
+            <Clock className="h-3 w-3" aria-hidden="true" /> {h.meta}
+          </span>
+        ) : null}
+        {h.kind === "guide" ? (
+          locked ? (
+            <Lock className="h-3.5 w-3.5 shrink-0 text-muted-foreground" aria-label="Gesperrter Guide" />
+          ) : (
+            <GraduationCap className="h-3.5 w-3.5 shrink-0 text-accent-blue" aria-label="Guide" />
+          )
+        ) : (
+          <Wrench className="h-3.5 w-3.5 shrink-0 text-muted-foreground" aria-label="Tool" />
+        )}
+      </CommandItem>
+    );
+  };
 
   return (
     <>

@@ -1,4 +1,4 @@
-import { ScanLine } from "lucide-react";
+import { ScanLine } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, DISCLAIMER } from "./types";
 
 // Widerspruch gegen abgelehnte Seriennummern- bzw. Transparency-Code-Uploads im
@@ -378,7 +378,7 @@ export const transparencySeriennummerConfig: ToolConfig = {
       },
       {
         q: "Ist der Generator kostenlos?",
-        a: "Der Widerspruch ist kostenlos: Du bekommst die fertige Vorlage samt PDF – ohne Konto, ohne E-Mail-Adresse und ohne Zahlung, so oft du willst. Die übrigen Tools und Guides im Cockpit gibt es im GründerX-Abo.",
+        a: "Der Widerspruch ist kostenlos: Du bekommst die fertige Vorlage samt PDF – ohne Konto, ohne E-Mail-Adresse und ohne Zahlung, so oft du willst. Die übrigen Tools und Guides im Dashboard gibt es im GründerX-Abo.",
       },
     ],
   },

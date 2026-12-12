@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { Download, ExternalLink, ListChecks, MessageSquareText } from "lucide-react";
+import { Download, ExternalLink, ListChecks, MessageSquareText } from "@/components/icons/gx";
 import jsPDF from "jspdf";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { eur } from "@/components/cockpit/AmpelCheck";

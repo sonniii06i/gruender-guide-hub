@@ -13,12 +13,15 @@ import {
   Trophy,
   XCircle,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { AdaptiveAppShell } from "@/components/AdaptiveAppShell";
 import { Button } from "@/components/ui/button";
 import { getQuiz, QUIZZES, type QuizOption, type QuizResultProfile } from "@/data/quizzes";
 import { awardQuizXp } from "@/lib/gamification";
+import { getCelebrationCopy, MOOD_ASSET, MOOD_FACE } from "@/lib/mascotMood";
+import { hapticSelection, hapticSuccess, hapticWarning } from "@/lib/haptics";
+import { Mascot } from "@/components/landing/Mascot";
 import { useAuth } from "@/hooks/useAuth";
 import { isPrerender } from "@/lib/prerender";
 import { supabase } from "@/integrations/supabase/client";
@@ -153,10 +156,13 @@ const QuizPlay = ({ forcedSlug }: { forcedSlug?: string }) => {
     setAnswers(nextAnswers);
 
     if (quiz.isKnowledgeQuiz) {
+      if (opt.correct) hapticSuccess();
+      else hapticWarning();
       setRevealed(true);
       return;
     }
 
+    hapticSelection();
     if (stepIndex < total - 1) {
       setTimeout(() => setStepIndex((i) => Math.min(total - 1, i + 1)), 180);
     } else {
@@ -255,11 +261,39 @@ const QuizPlay = ({ forcedSlug }: { forcedSlug?: string }) => {
         />
       }
     >
-      {/* Fortschrittsbalken */}
+      {/* Fortschrittsbalken mit Live-Reaktion von Felix */}
       <div className="mb-6 rounded-2xl border border-border bg-white p-4 shadow-card">
-        <div className="mb-2 flex items-center justify-between text-xs font-semibold text-muted-foreground tabular">
-          <span>{finished ? "Auswertung fertig" : `Frage ${stepIndex + 1} von ${total}`}</span>
-          <span className="text-primary">{progressPct} %</span>
+        <div className="mb-2.5 flex items-center gap-3">
+          <img
+            src={
+              finished
+                ? MOOD_FACE.cheer
+                : quiz.isKnowledgeQuiz && revealed
+                  ? answers[currentQuestion.id]?.correct
+                    ? MOOD_FACE.cheer
+                    : MOOD_FACE.nudge
+                  : MOOD_FACE.working
+            }
+            alt="Felix begleitet dein Quiz"
+            width={40}
+            height={40}
+            className="h-10 w-10 shrink-0 rounded-xl border border-border bg-[#F4F7FC] object-cover"
+          />
+          <div className="min-w-0 flex-1">
+            <div className="flex items-center justify-between gap-2 text-xs font-semibold text-muted-foreground tabular">
+              <span>{finished ? "Auswertung fertig" : `Frage ${stepIndex + 1} von ${total}`}</span>
+              <span className="text-primary">{progressPct} %</span>
+            </div>
+            <p className="mt-0.5 truncate text-xs font-medium text-foreground/80">
+              {finished
+                ? "Auswertung steht. Dein nächster Schritt ist direkt darunter."
+                : quiz.isKnowledgeQuiz && revealed
+                  ? answers[currentQuestion.id]?.correct
+                    ? "Sitzt. Genau so."
+                    : "Knapp daneben. Schau dir kurz die Regel unten an."
+                  : "Kurz antworten, direkt die passende Reihenfolge sehen."}
+            </p>
+          </div>
         </div>
         <div
           className="h-2.5 overflow-hidden rounded-full bg-secondary"
@@ -362,31 +396,53 @@ const QuizPlay = ({ forcedSlug }: { forcedSlug?: string }) => {
       ) : (
         result && (
           <div className="space-y-5">
-            {/* Ergebnis-Karte */}
+            {/* Ergebnis-Karte mit jubelndem Mini-Chef Felix */}
             <section className="relative overflow-hidden rounded-2xl border border-brand-green/40 bg-white p-5 pl-6 shadow-card sm:p-7 sm:pl-8">
               <span aria-hidden="true" className="absolute inset-y-0 left-0 w-1 bg-brand-green" />
-              <div className="flex flex-wrap items-center justify-between gap-3">
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-green-soft px-3 py-1 text-xs font-bold text-brand-green tabular">
-                  <Trophy className="h-3.5 w-3.5" aria-hidden="true" />
-                  {result.score !== null
-                    ? `${result.score} von ${total} richtig · +${quiz.xp} XP`
-                    : `Auswertung fertig · +${quiz.xp} XP`}
-                </span>
-                <button
-                  type="button"
-                  onClick={restart}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-muted-foreground hover:text-primary"
-                >
-                  <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" /> Nochmal spielen
-                </button>
-              </div>
+              <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
+                <div className="min-w-0 flex-1">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-green-soft px-3 py-1 text-xs font-bold text-brand-green tabular">
+                      <Trophy className="h-3.5 w-3.5" aria-hidden="true" />
+                      {result.score !== null
+                        ? `${result.score} von ${total} richtig · +${quiz.xp} XP`
+                        : `Auswertung fertig · +${quiz.xp} XP`}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={restart}
+                      className="inline-flex items-center gap-1 text-xs font-semibold text-muted-foreground hover:text-primary"
+                    >
+                      <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" /> Nochmal spielen
+                    </button>
+                  </div>
 
-              <h2 className="mt-3 text-xl font-bold tracking-tight text-primary sm:text-2xl">
-                {result.profile.titel}
-              </h2>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
-                {result.profile.kurz}
-              </p>
+                  <p className="mt-2.5 text-xs font-semibold text-brand-green">
+                    {getCelebrationCopy({
+                      kind: "quiz",
+                      earnedXp: quiz.xp,
+                      streak: 1,
+                      newBadges: [],
+                      score: result.score,
+                      total,
+                    }).headline}
+                  </p>
+                  <h2 className="mt-1 text-xl font-bold tracking-tight text-primary sm:text-2xl">
+                    {result.profile.titel}
+                  </h2>
+                  <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
+                    {result.profile.kurz}
+                  </p>
+                </div>
+
+                <div className="flex h-24 w-24 shrink-0 items-center justify-center self-center rounded-2xl border border-brand-green/25 bg-brand-green-soft/60 p-2 sm:h-28 sm:w-28 sm:self-start">
+                  <Mascot
+                    name={MOOD_ASSET.cheer}
+                    alt="Felix jubelt über dein Quiz-Ergebnis"
+                    className="h-full w-full object-contain"
+                  />
+                </div>
+              </div>
 
               <div className="mt-5 rounded-xl bg-secondary/50 p-4">
                 <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">

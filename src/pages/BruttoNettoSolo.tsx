@@ -40,7 +40,7 @@ import {
   ArrowRight,
   ChevronDown,
   Check,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   berechneBruttoNettoSolo,
   MINDEST_BEMESSUNG_GKV_MONAT_2026,

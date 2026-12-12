@@ -26,7 +26,7 @@ import {
   ChevronDown,
   Layers,
   Star,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { AnbieterLink } from "@/components/PartnerLink";
 
 const CATEGORY_META: Record<TestCategory, { label: string; emoji: string }> = {

@@ -22,7 +22,7 @@ import {
   ChevronDown,
   Gift,
   SlidersHorizontal,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { AnbieterLink, PartnerFussnote } from "@/components/PartnerLink";
 
 const cardTypeTone: Record<string, Tone> = {

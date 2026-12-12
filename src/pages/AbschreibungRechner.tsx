@@ -32,7 +32,7 @@ import {
   ShoppingCart,
   TrendingDown,
   FileText,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 // ============================================================
 // ABSCHREIBUNGS-RECHNER · Stand Mai 2026

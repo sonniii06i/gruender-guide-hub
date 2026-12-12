@@ -11,7 +11,7 @@ import {
   HeartHandshake,
   Sprout,
   type LucideIcon,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 export type FeatureStatus = "live" | "beta" | "soon" | "planned";
 
@@ -60,7 +60,7 @@ const _CATEGORIES_RAW: FeatureCategory[] = [
       { slug: "kleinunternehmer-waechter", title: "Kleinunternehmer-Wächter", desc: "Monatsumsätze eintragen und sehen, wie nah du an 25.000 € (Gründungsjahr/Vorjahr) bzw. 100.000 € bist, wann du die Grenze bei gleichem Tempo reißt und ob du nächstes Jahr noch Kleinunternehmer bist, nach § 19 UStG ab 2025.", status: "beta", route: "/cockpit/kleinunternehmer-waechter" },
       { slug: "gewerbeanmeldung-wizard", title: "Gewerbeanmeldung-Wizard", desc: "8-Step-Wizard, der das amtliche GewA1 (Mustervordruck Anlage 1 GewAnzV) mit deinen Daten füllt: Person · Anschrift · Rechtsform · Tätigkeit (Live-Qualitäts-Check) · WZ-2008-Branchenschlüssel · Beginn+§19 · Behörden-Status.", status: "beta", route: "/cockpit/gewerbeanmeldung-wizard" },
       { slug: "erste-schritte-roadmap", title: "Erste-Schritte-Roadmap (90 Tage)", desc: "Personalisierte 30/60/90-Tage-Timeline mit 15-25 Pflicht-/Soll-Aufgaben (FA-Anmeldung, KV-Wahl, Geschäftskonto, USt-ID, IHK, BU, USt-VA, RV-Pflicht-Check, etc). Status-Tracking lokal, MUSS/SOLL/KANN-Filter.", status: "beta", route: "/cockpit/erste-schritte-roadmap" },
-      { slug: "fse-wizard", title: "FsE Erklär-Begleiter (Fragebogen steuerliche Erfassung)", desc: "1:1 Walkthrough aller 22 Teilseiten + ~300 Felder des ELSTER-FsE (Stand 2026), nummeriert in ELSTER-Reihenfolge mit Erklärung was zu beantworten ist. Für die 4 binding-critical Entscheidungen (KU §19, EÜR/Bilanz, Soll/Ist, USt-IdNr) interaktive Empfehlungs-Widgets. Du füllst direkt in ELSTER aus, diese Seite liest parallel.", status: "beta", route: "/cockpit/fse-wizard" },
+      { slug: "fse-wizard", title: "FsE Erklär-Begleiter (Fragebogen steuerliche Erfassung)", desc: "1:1 Walkthrough aller 24 Teilseiten des ELSTER-FsE für Einzelunternehmen (Stand 2026), nummeriert in ELSTER-Reihenfolge mit Erklärung was zu beantworten ist. Für die 4 binding-critical Entscheidungen (KU §19, EÜR/Bilanz, Soll/Ist, USt-IdNr) interaktive Empfehlungs-Widgets. Du füllst direkt in ELSTER aus, diese Seite liest parallel.", status: "beta", route: "/cockpit/fse-wizard" },
       { slug: "fse-kapitalgesellschaft", title: "FsE Kapitalgesellschaft (GmbH/UG/AG/eG)", desc: "Walkthrough aller 23 Teilseiten des echten ELSTER-FsE für Kapitalgesellschaften (Stand 2026), in ELSTER-Reihenfolge mit Zeilennummern: Stammkapital, Anteilseigner, Sach-/Bargründung, Organschaft, Soll-/Istversteuerung, USt-IdNr, OSS. Du füllst in ELSTER aus, diese Seite erklärt parallel.", status: "beta", route: "/cockpit/fse-kapitalgesellschaft" },
       { slug: "fse-personengesellschaft", title: "FsE Personengesellschaft (GbR/OHG/KG)", desc: "Walkthrough aller 22 Teilseiten des echten ELSTER-FsE für Personengesellschaften (Stand 2026), in ELSTER-Reihenfolge mit Zeilennummern: Vertretung, Beteiligte + Gewinnanteile (gesonderte+einheitliche Feststellung), Gewinnermittlung, USt/KU §19, USt-IdNr, OSS. Du füllst in ELSTER aus, diese Seite erklärt parallel.", status: "beta", route: "/cockpit/fse-personengesellschaft" },
       { slug: "stb-cost-benefit", title: "Steuerberater Cost-Benefit-Check", desc: "Brauche ich überhaupt einen StB? 3-Szenarien-Vergleich (Voll-StB / DIY-lexoffice / Hybrid) mit StBVV-Mittelgebühren + Opportunitätskosten Eigenzeit. Empfehlung welche Option für deinen Umsatz/Gewinn am günstigsten ist.", status: "beta", route: "/cockpit/stb-cost-benefit" },
@@ -96,7 +96,7 @@ const _CATEGORIES_RAW: FeatureCategory[] = [
   },
   {
     slug: "steuer",
-    title: "DE-Steuer-Cockpit",
+    title: "DE-Steuer-Dashboard",
     emoji: "💰",
     icon: Calculator,
     tagline: "Fristen, IAB, Crypto, Pre-Year-End",
@@ -138,7 +138,7 @@ const _CATEGORIES_RAW: FeatureCategory[] = [
     tagline: "Brand-Gründung, CPNP, WEEE, LUCID, EXIST",
     features: [
       { slug: "ecom-roadmap", title: "ECom-Brand-Roadmap", desc: "8 Kategorien (Beauty, Supplement, Electronics, Toys, Apparel, Food, Pet, Hardware) mit DE/EU/US-Compliance-Stack 2026 + Stolperfallen.", status: "beta", route: "/cockpit/ecom-roadmap" },
-      { slug: "lucid-wizard", title: "Verpackungslizenz-Rechner (LUCID)", desc: "5-Step-Wizard mit Kosten-Rechner: Material-Mengen rein → Lizenz-Kostenrange + Anbieter-Empfehlung aus 9 dualen Systemen. Tarife 2026. Kein Verzeichnis.", status: "beta", route: "/cockpit/lucid-wizard" },
+      { slug: "lucid-wizard", title: "Verpackungslizenz-Rechner (LUCID)", desc: "5-Step-Wizard mit Kosten-Rechner: Material-Mengen rein → Lizenz-Kostenrange + Anbieter-Empfehlung aus 10 dualen Systemen. Tarife 2026. Kein Verzeichnis.", status: "beta", route: "/cockpit/lucid-wizard" },
       { slug: "ce-rohs", title: "CE/RoHS-Konformitätserklärung", desc: "PDF-Generator für 8 Produkt-Kategorien (Elektronik, Spielzeug, Maschine, Medizinprodukt, Kosmetik, PSA, Funk, Wearable) mit GPSR + Battery-Reg.", status: "beta", route: "/cockpit/ce-generator" },
       { slug: "weee-check", title: "WEEE / EAR-Register-Check", desc: "Marke eingeben → Live-Abfrage des offiziellen EAR-Verzeichnisses (stiftung ear): WEEE-Reg.-Nr., Hersteller/Bevollmächtigter, Kategorie + Geräteart, aktiv/ausgetreten. Offizielle Schnittstelle, kein Scraping.", status: "beta", route: "/cockpit/weee-check" },
       { slug: "labor-vergleich", title: "Labor-Anbieter-Vergleich", desc: "44 etablierte Labore DE/EU (ISO 17025) für 14 Kategorien, Kosmetik, Food, Electronics, Spielzeug, Textil, MDR, PSA. 8 Use-Case-Stacks mit Kosten-Ballparks.", status: "beta", route: "/cockpit/labor-vergleich" },

@@ -41,7 +41,7 @@ import {
   UserRound,
   Building2,
   Gift,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { AnbieterLink, PartnerFussnote } from "@/components/PartnerLink";
 
 // Deadline-Status dynamisch aus dem Datum berechnen (statt hartkodiertem status-Feld),

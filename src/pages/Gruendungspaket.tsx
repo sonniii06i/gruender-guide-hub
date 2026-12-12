@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { CheckCircle2, Download, FileSpreadsheet, FileText, ShieldCheck } from "lucide-react";
+import { CheckCircle2, Download, FileSpreadsheet, FileText, ShieldCheck } from "@/components/icons/gx";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageHeader } from "@/components/landing/PageHeader";

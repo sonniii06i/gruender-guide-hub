@@ -5,7 +5,7 @@ import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetHeader, SheetTitle } from "@/components/ui/sheet";
 import { Textarea } from "@/components/ui/textarea";
-import { MessageSquare, Plus, Inbox, Clock, CheckCircle2, Archive, Loader2, Send } from "lucide-react";
+import { MessageSquare, Plus, Inbox, Clock, CheckCircle2, Archive, Loader2, Send } from "@/components/icons/gx";
 import { toast } from "sonner";
 import { EmptyState, ToneBadge, type Tone } from "@/components/cockpit/kit";
 import { formatDistanceToNow } from "date-fns";

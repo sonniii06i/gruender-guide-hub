@@ -10,7 +10,7 @@ import { toolDaten } from "@/lib/landingDaten";
 import { RATGEBER_VORRANG, relatedGuidesFor } from "@/lib/internalLinks";
 import { RelatedArticles } from "@/components/landing/RelatedArticles";
 import { LexikonVerweise } from "@/components/lexikon/LexikonVerweise";
-import { Gift, ArrowRight } from "lucide-react";
+import { Gift, ArrowRight } from "@/components/icons/gx";
 import { TRIAL_TOOL_BY_SLUG, TRIAL_CLAIM } from "@/lib/freetools/trialTools";
 import { PRO_MONTH_GROSS_CENTS, formatEurCents, schemaPrice } from "@/config/pricing";
 import { guideHref } from "@/data/guideMerges";
@@ -88,7 +88,7 @@ const ToolLanding = () => {
   const faq: LandingFaq[] = tiefe ? [...tiefe.faq, kostenFaq] : [
     // Eigene Fragen der Seite zuerst (Suchanfrage vor Produktfrage), dann die drei allgemeinen.
     ...(TOOL_FAQ[slug] ?? []),
-    { q: `Was ist „${tool.title}"?`, a: `${tool.desc} Teil von ${cat} im GründerX-Cockpit.` },
+    { q: `Was ist „${tool.title}"?`, a: `${tool.desc} Teil von ${cat} im GründerX-Dashboard.` },
     {
       q: `Für wen ist „${tool.title}" gedacht?`,
       a: `${tool.categoryTagline}. Gebaut für Gründerinnen und Gründer von 12 bis 70: von der ersten Website oder App über Nebengewerbe bis zu E-Commerce, Creator und US-Setup.`,
@@ -188,7 +188,7 @@ const ToolLanding = () => {
           <ToolTiefe t={tiefe} />
         ) : undefined
       }
-      ctaTitle={trial?.frei ? "Alle weiteren Gründungs-Tools im GründerX-Cockpit" : `„${tool.title}" unbegrenzt im GründerX-Cockpit`}
+      ctaTitle={trial?.frei ? "Alle weiteren Gründungs-Tools im GründerX-Dashboard" : `„${tool.title}" unbegrenzt im GründerX-Dashboard`}
       ctaText={`Mit dem Abo ab ${formatEurCents(PRO_MONTH_GROSS_CENTS)} im Monat (inkl. USt.) nutzt du dieses Tool und alle anderen Rechner, Wizards und Schritt-für-Schritt-Guides aus der Tool-Übersicht.`}
       primaryHref={trial ? trial.trialPath : "/preise"}
       primaryLabel={trial ? (trial.frei ? "Kostenlos rechnen" : "Kostenlos prüfen") : "Preise & Leistungen"}

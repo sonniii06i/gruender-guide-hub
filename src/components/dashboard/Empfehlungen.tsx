@@ -1,6 +1,6 @@
 import { type ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, ChevronRight, Clock, Compass, GraduationCap, History, ListChecks, Lock, MessageSquare, Scale, Wrench, type LucideIcon } from "lucide-react";
+import { ArrowRight, ChevronRight, Clock, Compass, GraduationCap, History, ListChecks, Lock, MessageSquare, Scale, Wrench, type LucideIcon } from "@/components/icons/gx";
 import { CATEGORIES, type Feature } from "@/data/features";
 import type { Playbook } from "@/data/playbooks";
 import { empfohleneToolSlugs, empfohleneVergleiche, felixFragen, vergleichRoute, type PlanProfil } from "@/lib/startplan";
@@ -123,7 +123,7 @@ export const FelixFragen = ({ profil }: { profil: PlanProfil }) => (
 // ───────────────────────── Anbieter-Vergleiche ─────────────────────────
 
 export const VergleichTipps = ({ profil }: { profil: PlanProfil }) => (
-  <Karte titel="Anbieter vergleichen" icon={Scale} aktion={<KartenLink to="/anbieter"><span aria-hidden="true">Alle {ANBIETER_KATEGORIEN}</span><span className="sr-only">Alle {ANBIETER_KATEGORIEN} Kategorien im Anbieter-Vergleich</span></KartenLink>}>
+  <Karte titel="Anbieter vergleichen" icon={Scale} aktion={<KartenLink to="/cockpit/anbieter"><span aria-hidden="true">Alle {ANBIETER_KATEGORIEN}</span><span className="sr-only">Alle {ANBIETER_KATEGORIEN} Kategorien im Anbieter-Vergleich</span></KartenLink>}>
     <ul className="divide-y divide-border">
       {empfohleneVergleiche(profil).map((v) => (
         <li key={v.kategorie}>

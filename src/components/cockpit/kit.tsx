@@ -15,7 +15,7 @@
  */
 import type { ReactNode, ElementType } from "react";
 import { cn } from "@/lib/utils";
-import { AlertTriangle, CheckCircle2, Info, XCircle, CircleDashed } from "lucide-react";
+import { AlertTriangle, CheckCircle2, Info, XCircle, CircleDashed } from "@/components/icons/gx";
 
 export type Tone = "neutral" | "info" | "success" | "warning" | "danger" | "accent";
 

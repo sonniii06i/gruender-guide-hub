@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Check, X } from "lucide-react";
+import { ArrowRight, Check, X } from "@/components/icons/gx";
 import { SectionHead } from "@/components/marketing/Marketing";
 import { ANBIETER_ANZAHL, GUIDE_COUNT, TOOL_COUNT } from "@/data/kennzahlen";
 
@@ -65,7 +65,7 @@ export const Comparison = () => (
           <span className="inline-flex rounded-md bg-brand-green-soft px-2.5 py-0.5 text-xs font-semibold text-brand-green">
             Mit GründerX
           </span>
-          <h3 className="mt-2 text-xl font-bold text-primary">Strukturierte Kurse &amp; Gründungs-Cockpit</h3>
+          <h3 className="mt-2 text-xl font-bold text-primary">Strukturierte Kurse &amp; Gründungs-Dashboard</h3>
           <ul className="mt-6 space-y-4">
             {ROWS.map((r) => (
               <li key={r.thema} className="flex items-start gap-3">

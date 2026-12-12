@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { Check, ClipboardList, ExternalLink, Laptop, UserRound } from "lucide-react";
+import { Check, ClipboardList, ExternalLink, Laptop, UserRound } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { eur } from "@/components/cockpit/AmpelCheck";
 import { Input } from "@/components/ui/input";

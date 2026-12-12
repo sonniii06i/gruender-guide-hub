@@ -15,7 +15,7 @@ import {
   Wifi,
   Zap,
   type LucideIcon,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Seo } from "@/components/Seo";

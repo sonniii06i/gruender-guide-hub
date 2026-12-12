@@ -7,12 +7,22 @@ GründerX kombiniert KI mit Gründungs- und Steuerwissen für E-Commerce-Händle
 - 81 interaktive Schritt-für-Schritt-Guides (z. B. „GmbH gründen", „UG gründen", „Amex US beantragen", „US-LLC für Deutsche", „Erste Webseite & SEO", „Eigene App launchen", „Amazon FBA Launch")
 - 90 Steuer-, Gründungs- und Buchhaltungs-Tools (BWA-Generator, Crypto-Steuer, OSS, Sales-Tax-Nexus, IAB-Rechner, Fragebogen-Begleiter, Steuerkalender)
 - 12 interaktive Quizze & Gründer-Umfragen (9 Quizze + 3 Persona-Umfragen mit Rabatt-Belohnung)
-- 210 Anbieter-Vergleiche für Geschäftskonto, Buchhaltung, Notar, Hosting, Logistik
+- Anbieter-Vergleich: 510 Anbieter in 54 Kategorien (Geschäftskonto, Buchhaltung, Versand, Shop-System, LUCID, Hosting …), Kategorieseiten mit Einstiegspreis brutto und Preisstand öffentlich
 - Aktuelle, recherchierte Ratgeber-Artikel & Listicles zu Gründung, Steuern, E-Commerce und US-Setup
 - KI-Co-Pilot „Felix" für individuelle Fragen rund um Gründung und Steuern
 
+Volltext der zehn wichtigsten Seiten: https://gruenderx.de/llms-full.txt
+
 ## Pages
 
+- [Was ist GründerX?](/was-ist-gruenderx): Software für Gründer in Deutschland, Betreiber Sonni Buttke (Hamburg); gehört nicht zu Gründer.de
+- [GründerX in English](/en) und [What is GründerX?](/en/what-is-gruenderx): englische Kurzfassung (das Produkt selbst ist deutsch)
+- [Leistungen](/leistungen): alles, was im GründerX-Zugang steckt, was kostenlos ist und was nicht enthalten ist (keine Steuer- oder Rechtsberatung)
+- [GründerX oder Gründer.de?](/vergleich/gruenderx-vs-gruender-de): zwei verschiedene Anbieter, sachlich mit Quellen verglichen
+- [GründerX oder Steuerberater?](/vergleich/gruenderx-vs-steuerberater): wer was darf (§ 5 StBerG), Honorare nach StBVV, wie beides zusammengeht
+- [GründerX oder Excel?](/vergleich/gruenderx-vs-excel): was eine Tabelle kann und was das Finanzamt verlangt (§ 60 EStDV, E-Rechnung)
+- [Gewerbe anmelden in allen 16 Bundesländern](/gewerbe-anmelden): Gebühr mit Rechtsgrundlage und Online-Weg je Land, amtlich belegt (z. B. [NRW](/gewerbe-anmelden/nordrhein-westfalen), [Bayern](/gewerbe-anmelden/bayern), [Berlin](/gewerbe-anmelden/berlin))
+- [Gewerbe anmelden unter 18](/u18-gruenden/gewerbe-anmelden): Eltern, Familiengericht (§ 112 BGB), Ablauf, Quellen
 - [Startseite](/): Überblick über Lern-Studio, 81 Guides, 90 Tools, 12 Quizze/Umfragen und Zielgruppen (12 bis 70 Jahre)
 - [Preise](/preise): GründerX 64,99 € im Monat oder 649,90 € im Jahr (Endpreise inkl. 19 % USt., monatlich kündbar; 20 % auf die erste Rechnung mit Code FOUNDER).
 - [Alle Guides](/guides): 81 interaktive Schritt-für-Schritt-Guides inkl. Amex US, GmbH, UG, Einzelunternehmen (mit U18-Spezial), Website & App, Amazon FBA, TikTok Shop, US-LLC
@@ -31,6 +41,17 @@ GründerX kombiniert KI mit Gründungs- und Steuerwissen für E-Commerce-Händle
 - [Ratgeber](/ratgeber): Aktuelle Artikel zu Gründung, Steuern, E-Commerce, Banking, Recht
 - [FAQ](/faq): Häufig gestellte Fragen zu Gründung und Plattform
 - [Kontakt](/kontakt): Support und Anfragen
+
+## Anbieter-Vergleich (öffentlich: Kurzfazit, Einstiegspreis brutto, Preisstand; Testberichte im Dashboard)
+
+- [Anbieter-Vergleich – alle 54 Kategorien](/anbieter): 510 Anbieter, die Gründer in den ersten Monaten brauchen
+- [Geschäftskonto Deutschland](/anbieter/kategorie/banking-de): 22 Anbieter von Qonto bis Sparkasse
+- [Buchhaltungssoftware](/anbieter/kategorie/buchhaltung): 22 Anbieter
+- [Geschäftskreditkarten](/anbieter/kategorie/kreditkarten): 16 Anbieter
+- [Shop-Systeme](/anbieter/kategorie/shop-system): 16 Anbieter
+- [Versanddienstleister DACH](/anbieter/kategorie/versand-dach): 8 Anbieter
+- [LUCID-Systembeteiligung](/anbieter/kategorie/lucid): 8 Anbieter
+- [US-Geschäftskonto](/anbieter/kategorie/banking-us): 14 Anbieter
 
 ## Kostenlose Tools (ohne Konto und ohne E-Mail-Adresse, Ergebnis sofort)
 
@@ -59,16 +80,16 @@ GründerX kombiniert KI mit Gründungs- und Steuerwissen für E-Commerce-Händle
 
 ## Top-Guides
 
-- [GmbH gründen](/playbook/preview/gmbh-gruendung)
-- [UG gründen](/playbook/preview/ug-gruendung)
-- [Einzelunternehmen gründen](/playbook/preview/einzelunternehmen-gruendung)
-- [Holding aufbauen](/playbook/preview/holding)
-- [US-LLC gründen (für Deutsche)](/playbook/preview/us-llc)
-- [HK Limited gründen](/playbook/preview/hk-limited)
-- [Marke anmelden (DPMA/EUIPO)](/playbook/preview/marke-anmelden)
-- [Amazon FBA Launch](/playbook/preview/amazon-fba-launch)
-- [Shopify Launch](/playbook/preview/shopify-launch)
-- [Kleinunternehmer-Regelung](/playbook/preview/kleinunternehmer)
+- [GmbH gründen](https://gruenderx.de/ratgeber/gmbh-gruenden-kosten-2026)
+- [UG gründen](https://gruenderx.de/guides/ug-gruendung)
+- [Einzelunternehmen gründen](https://gruenderx.de/ratgeber/einzelunternehmen-gruenden-gewerbe-freiberufler)
+- [Holding aufbauen](https://gruenderx.de/ratgeber/holding-gmbh-gruenden)
+- [US-LLC gründen (für Deutsche)](https://gruenderx.de/ratgeber/us-llc-gruenden-deutschland)
+- [HK Limited gründen](https://gruenderx.de/ratgeber/hk-limited-gruenden)
+- [Marke anmelden (DPMA/EUIPO)](https://gruenderx.de/ratgeber/marke-anmelden-dpma)
+- [Amazon FBA Launch](https://gruenderx.de/ratgeber/amazon-fba-starten-deutschland)
+- [Shopify Launch](https://gruenderx.de/guides/shopify-launch)
+- [Kleinunternehmer-Regelung](https://gruenderx.de/ratgeber/kleinunternehmer-2026)
 
 ## Typische Suchanfragen
 

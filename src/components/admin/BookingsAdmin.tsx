@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { Loader2, Save, Video, Mail, AlertCircle, RefreshCw, CalendarX } from "lucide-react";
+import { Loader2, Save, Video, Mail, AlertCircle, RefreshCw, CalendarX } from "@/components/icons/gx";
 import { EmptyState, ToneBadge } from "@/components/cockpit/kit";
 import { toast } from "sonner";
 

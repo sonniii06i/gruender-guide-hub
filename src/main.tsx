@@ -4,11 +4,13 @@ import App from "./App.tsx";
 import "./index.css";
 import { captureAffiliateRef } from "./utils/affiliate";
 import { initIosApp } from "./lib/iosApp";
+import { captureIosOAuthReturn } from "./lib/iosBridge";
 import { ladeSupabase } from "./integrations/supabase/lazy";
 import { installiereUebersetzungSchutz } from "./lib/uebersetzungSchutz";
 
-// Affiliate-Reflink (?ref=CODE) & native iOS-App-Huelle frueh erfassen.
+// Affiliate-Reflink (?ref=CODE), iOS-OAuth-Ruecksprung & native iOS-App-Huelle frueh erfassen.
 captureAffiliateRef();
+captureIosOAuthReturn();
 initIosApp();
 // Browser-Übersetzung darf React nicht abstürzen lassen (Kasse, Registrierung, Onboarding; Funnel 04.12.2026).
 installiereUebersetzungSchutz((art) => {

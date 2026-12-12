@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { AlertTriangle, CalendarRange, CheckCircle2, Download, FileText, Home, Plus, Trash2, TrendingUp, Wallet, XCircle } from "lucide-react";
+import { AlertTriangle, CalendarRange, CheckCircle2, Download, FileText, Home, Plus, Trash2, TrendingUp, Wallet, XCircle } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { eur } from "@/components/cockpit/AmpelCheck";
 import { Button } from "@/components/ui/button";

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/icons/gx";
 import { Card, CardContent } from "@/components/ui/card";
 import type { Vorlage } from "@/data/vorlagen/types";
 import { KATEGORIE_BY_KEY } from "@/data/vorlagen";

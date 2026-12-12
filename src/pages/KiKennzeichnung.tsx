@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Copy, Check, Sparkles, UserRound, ListChecks } from "lucide-react";
+import { Copy, Check, Sparkles, UserRound, ListChecks } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { FrageZeile } from "@/components/cockpit/AmpelCheck";

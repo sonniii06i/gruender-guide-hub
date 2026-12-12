@@ -1,5 +1,5 @@
 import { Link, useParams } from "react-router-dom";
-import { ArrowLeft, ArrowRight, CheckCircle2, Clock, ExternalLink, Lightbulb, ShieldAlert, Sparkles } from "lucide-react";
+import { ArrowLeft, ArrowRight, CheckCircle2, Clock, ExternalLink, Lightbulb, ShieldAlert, Sparkles } from "@/components/icons/gx";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { Seo } from "@/components/Seo";
@@ -160,6 +160,15 @@ const ListicleDetail = () => {
                       <ShieldAlert className="mt-0.5 h-4 w-4 shrink-0 text-warning" aria-hidden="true" />
                       <span>{p.risikoHinweis}</span>
                     </div>
+                  )}
+
+                  {p.verweis && (
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                      {p.verweis.text}{" "}
+                      <Link to={p.verweis.to} className="font-medium text-primary underline underline-offset-2">
+                        {p.verweis.label}
+                      </Link>
+                    </p>
                   )}
                 </div>
               </div>

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Plus, Search, MessageSquare, MoreHorizontal, Pencil, Trash2 } from "lucide-react";
+import { Plus, Search, MessageSquare, MoreHorizontal, Pencil, Trash2 } from "@/components/icons/gx";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { EmptyState } from "@/components/cockpit/kit";

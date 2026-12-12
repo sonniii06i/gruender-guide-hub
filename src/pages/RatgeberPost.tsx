@@ -3,14 +3,15 @@ import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
-import { ohneTitelzeile } from "@/lib/ratgeberMarkdown";
+import { faqAlsUeberschriften, faqAusMarkdown, ohneTitelzeile, quellenAusMarkdown } from "@/lib/ratgeberMarkdown";
+import { GX_ORG_ID, SONNI_PERSON, SONNI_PERSON_ID } from "@/config/entitaet";
 import { supabase } from "@/integrations/supabase/client";
 import PublicShell from "@/layouts/PublicShell";
 import { Seo } from "@/components/Seo";
 import { Button } from "@/components/ui/button";
 import { PLANS, formatEurCents } from "@/config/pricing";
 import { NewsletterOptin } from "@/components/NewsletterOptin";
-import { Clock, ChevronLeft, BookOpen, Wrench, ListChecks, ArrowRight, Info } from "lucide-react";
+import { Clock, ChevronLeft, BookOpen, Wrench, ListChecks, ArrowRight, Info } from "@/components/icons/gx";
 import { relatedToolsFor, relatedGuidesFor, BLOG_CATEGORY_TOPIC, type LinkItem } from "@/lib/internalLinks";
 import { findGuideIndex } from "@/data/guideIndex";
 import { guideHref, guidesMergedInto } from "@/data/guideMerges";
@@ -18,6 +19,7 @@ import { oeffentlichesLinkziel } from "@/lib/ratgeberLinks";
 import { PartnerFussnote, TextLink } from "@/components/PartnerLink";
 import { linksAusMarkdown } from "@/config/partnerLinks";
 import { fremdKanonisch } from "@/data/ratgeberKanonisch";
+import { RATGEBER_ANSCHLUSS, zugangText, type Anschluss } from "@/data/anschluss";
 import { titelbildAbsolut, titelbildMasse, titelbildUrl } from "@/data/ratgeberBilder";
 import { prerenderDaten, prerenderDatenMerken } from "@/lib/prerender";
 import { LexikonVerweise } from "@/components/lexikon/LexikonVerweise";
@@ -185,6 +187,13 @@ const RatgeberPost = () => {
     .filter((g, i, alle) => guideHref(g.slug) !== selbst && alle.findIndex((x) => guideHref(x.slug) === guideHref(g.slug)) === i)
     .slice(0, 3);
   const tools = relatedToolsFor(matchCtx, 3);
+  // Neue Artikel ohne gepflegten Eintrag: erster passender Guide (Landing öffentlich, Inhalt im Abo).
+  const anschluss: Anschluss | undefined =
+    RATGEBER_ANSCHLUSS[post.slug] ??
+    (guides[0] && {
+      to: guideHref(guides[0].slug), titel: guides[0].title, text: `${guides[0].desc.replace(/\.$/, "")}.`,
+      frei: guideHref(guides[0].slug).startsWith("/ratgeber/"),
+    });
 
   // Nie eine data:-URI ausliefern (weder im <img> noch in og/JSON-LD):
   // base64-Titelbilder liegen als WebP unter /ratgeber-bilder/ (ratgeberBilder.ts).
@@ -192,7 +201,11 @@ const RatgeberPost = () => {
   const teilbaresBild = titelbildAbsolut(post.slug, post.hero_image_url);
   const bildMasse = titelbildMasse(post.slug, post.hero_image_url);
 
-  const [teil1, teil2] = nachErstemAbschnitt(ohneTitelzeile(post.body_md));
+  // AEO 08.12.2026: FAQ-Fragen als H3 + FAQPage-Schema (vorher fette Absätze ohne Schema).
+  const koerper = faqAlsUeberschriften(ohneTitelzeile(post.body_md));
+  const faq = faqAusMarkdown(ohneTitelzeile(post.body_md));
+  const quellen = quellenAusMarkdown(post.body_md);
+  const [teil1, teil2] = nachErstemAbschnitt(koerper);
 
   return (
     <PublicShell>
@@ -217,17 +230,33 @@ const RatgeberPost = () => {
             dateModified: post.updated_at,
             // 12.11.2026 (Betreiber: „Byline Sonni Buttke“): Autor ist die verantwortliche, echte Person; dass die Texte
             // KI-gestützt entstehen, steht sichtbar am Artikelende (vorher 25.10.: Organisation „GründerX-Redaktion“ als Autor).
-            author: { "@type": "Person", name: "Sonni Buttke", jobTitle: "Gründer von GründerX", url: "https://gruenderx.de/impressum" },
-            accountablePerson: { "@type": "Person", name: "Sonni Buttke", jobTitle: "Gründer von GründerX", url: "https://gruenderx.de/impressum" },
+            // 08.12.2026: dieselbe Person-@id wie auf arbitragex.de und sonnibuttke.com (Entitäts-Cluster).
+            author: SONNI_PERSON,
+            accountablePerson: { "@id": SONNI_PERSON_ID },
             publisher: {
               "@type": "Organization",
+              "@id": GX_ORG_ID,
               name: "GründerX",
               logo: { "@type": "ImageObject", url: "https://gruenderx.de/favicon.png" },
             },
             mainEntityOfPage: { "@type": "WebPage", "@id": url },
             keywords: post.keywords.join(", "),
+            ...(quellen.length
+              ? { citation: quellen.map((q) => ({ "@type": "CreativeWork", name: q.name, url: q.url })) }
+              : {}),
           },
           breadcrumbLd,
+          ...(faq.length >= 2
+            ? [{
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                mainEntity: faq.map((f) => ({
+                  "@type": "Question",
+                  name: f.frage,
+                  acceptedAnswer: { "@type": "Answer", text: f.antwort },
+                })),
+              }]
+            : []),
         ]}
       />
 
@@ -340,12 +369,17 @@ const RatgeberPost = () => {
           </div>
           {/* Ratgeber hatten keinen Weg zum Konto, nur Navigation und /preise (Funnel 30.10.2026). Seit 12.11.2026 hinter dem ersten
               Antwortabschnitt statt vor der Antwort (Recherche „kleine Gewinner“: Antwort zuerst). */}
-          <p className="my-10 rounded-xl border border-border bg-secondary/40 px-4 py-3 text-sm leading-relaxed text-muted-foreground">
-            Gründest du gerade? Gratis-Tools und Rechner bekommst du mit dem kostenlosen Konto.{" "}
-            <Link to="/auth" data-cta="ratgeber-oben" className="whitespace-nowrap font-semibold text-accent-blue hover:underline">
-              Kostenlos starten
-            </Link>
-          </p>
+          {/* 11.12.2026: Der Kasten versprach Gratis-Tools „mit dem kostenlosen Konto“ (seit 25.11. ohne Konto frei) und führte
+              jeden Leser auf /auth. Jetzt je Ratgeber die Seite, die sachlich anschließt (data/anschluss.ts). */}
+          {anschluss && (
+            <p className="my-10 rounded-xl border border-border bg-secondary/40 px-4 py-3 text-sm leading-relaxed text-muted-foreground">
+              Passend dazu:{" "}
+              <Link to={anschluss.to} data-cta={`ratgeber-oben:${anschluss.to}`} className="font-semibold text-accent-blue hover:underline">
+                {anschluss.titel}
+              </Link>
+              . {anschluss.text} {zugangText(anschluss)}.
+            </p>
+          )}
           {teil2 && (
             <div className="prose prose-lg dark:prose-invert max-w-none
               prose-headings:font-semibold prose-headings:tracking-tight prose-headings:scroll-mt-24
@@ -450,7 +484,7 @@ const RatgeberPost = () => {
               {tools.length > 0 && (
                 <div>
                   <h2 className="mb-4 flex items-center gap-2 text-lg font-semibold tracking-tight">
-                    <Wrench className="h-4 w-4 text-accent-blue" /> Passende Tools im GründerX-Cockpit
+                    <Wrench className="h-4 w-4 text-accent-blue" /> Passende Tools im GründerX-Dashboard
                   </h2>
                   <div className="grid sm:grid-cols-2 gap-3">
                     {tools.map((t) => (

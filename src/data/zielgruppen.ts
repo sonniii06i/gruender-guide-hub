@@ -8,7 +8,7 @@
 // Anbieters gelesen: § 14 GewO, § 138 Abs. 1b und 4 AO, §§ 3c Abs. 4, 18j, 19, 25e, 27a UStG,
 // §§ 6, 7, 13 VerpackDG (BGBl. 2026 I Nr. 207, in Kraft seit 12.08.2026), § 6 ElektroG, § 4 Abs. 5 PStTG,
 // sell.amazon.de (Registrierung, Verkaufstarife). Das Rechenbeispiel folgt den Tarifspannen in
-// src/pages/LucidWizard.tsx (MATERIAL_LABELS, Untergrenze 75 €) und ist im Test nachgerechnet.
+// src/pages/LucidWizard.tsx (MATERIAL_LABELS, Untergrenze 39 €) und ist im Test nachgerechnet.
 
 import type { ScreenKey } from "./screenshots";
 
@@ -372,7 +372,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
       { title: "Creator-Affiliates und Provisionen" },
       { title: "Plattform-Meldung, EU-Verkäufe und Buchhaltung" },
     ],
-    toolsTitel: "Drei Tools gratis. Der Rest im Cockpit.",
+    toolsTitel: "Drei Tools gratis. Der Rest im Dashboard.",
     toolsLead:
       "Den Verpackungslizenz-Rechner nutzt du frei und so oft du willst. Auch die TikTok-Shop-Checkliste und der WEEE-Check sind kostenlos, ohne Konto und ohne E-Mail-Adresse. Im Abo kommen die Wizards für Gewerbeanmeldung und Fragebogen dazu.",
     freeTools: [FT_TTS, FT_LUCID, FT_WEEE],
@@ -553,12 +553,12 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
       text:
         "Du verschickst 1.000 Pakete im Jahr aus dem eigenen Lager, je 200 g Karton und 15 g Folie. Das sind 200 kg Papier und Karton und 15 kg Kunststoff.",
       punkte: [
-        "1.000 Pakete: Der Rechner zeigt 75 bis rund 83 € im Jahr.",
+        "1.000 Pakete: Der Rechner zeigt 52 bis rund 83 € im Jahr.",
         "5.000 Pakete bei gleicher Verpackung (1.000 kg Karton, 75 kg Kunststoff): rund 259 bis 414 € im Jahr.",
         "Die Registrierung im Verpackungsregister kommt zuerst: Beim Vertrag mit dem dualen System gibst du Materialart, Masse und deine Registrierungsnummer an.",
       ],
       hinweis:
-        "Schätzung aus dem GründerX-Rechner mit Tarifspannen 2026 und einer Untergrenze von 75 €. Kein Angebot eines dualen Systems; den verbindlichen Preis nennt dir der Anbieter.",
+        "Schätzung aus dem GründerX-Rechner mit Tarifspannen 2026 und einer Untergrenze von 39 €. Kein Angebot eines dualen Systems; den verbindlichen Preis nennt dir der Anbieter.",
       link: { to: "/tools/lucid-wizard", label: "Mit deinen Mengen rechnen" },
     },
     wegHeading: "Dein Weg zum ersten Verkauf auf Amazon",
@@ -570,7 +570,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
       { title: "Listing, Marke und Freischaltung" },
       { title: "Umsatzsteuer, OSS und Marge" },
     ],
-    toolsTitel: "Drei Tools gratis. Der Rest im Cockpit.",
+    toolsTitel: "Drei Tools gratis. Der Rest im Dashboard.",
     toolsLead: "Den Rechner nutzt du frei und so oft du willst. WEEE-Check und USt-ID-Check sind ebenfalls kostenlos, ohne Konto und ohne E-Mail-Adresse. Im Abo kommen die Wizards für Gewerbeanmeldung und Fragebogen und die Amazon-Werkzeuge für die Buchhaltung dazu.",
     freeTools: [FT_LUCID, FT_WEEE, FT_USTID],
     tools: [
@@ -834,7 +834,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
     ],
     quellen: [Q_GEWO, Q_AO138, Q_USTG19, { label: "§ 11 GewStG: 24.500 € Freibetrag", url: `${GII}/gewstg/__11.html` }, PSTTG],
     ctaTitle: "Dein Nebengewerbe ohne Feierabend-Chaos",
-    ctaText: "In kurzen 10-Minuten-Schritten abends erledigen und jeden Fortschritt im Cockpit abhaken.",
+    ctaText: "In kurzen 10-Minuten-Schritten abends erledigen und jeden Fortschritt im Dashboard abhaken.",
   },
 
   // ── 7. Eigene Website oder App starten ─────────────────────────────────

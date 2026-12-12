@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { CalendarClock, Palette } from "lucide-react";
+import { CalendarClock, Palette } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { FrageZeile, eur } from "@/components/cockpit/AmpelCheck";

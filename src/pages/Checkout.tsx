@@ -28,7 +28,7 @@ import {
   Sparkles,
   Tag,
   Target,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { toast } from "sonner";
 import {
   FOUNDER_CODE,
@@ -455,7 +455,7 @@ const Checkout = () => {
               <div className="mt-4 rounded-xl border border-border bg-[#F8FAFC] p-4">
                 <p className="mb-2.5 flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-primary">
                   <PackageCheck className="h-4 w-4 text-brand-green" aria-hidden="true" />
-                  Für deine Auswahl direkt im Cockpit freigeschaltet
+                  Für deine Auswahl direkt im Dashboard freigeschaltet
                 </p>
                 <ul className="grid gap-2 sm:grid-cols-2">
                   {activeTracks.flatMap((t) =>
@@ -482,7 +482,7 @@ const Checkout = () => {
                   },
                   {
                     nr: "02",
-                    title: "Sofort im Cockpit",
+                    title: "Sofort im Dashboard",
                     text: "Du wirst automatisch zurückgeleitet. Alle 81 Kurse, 90 Tools und Felix sind sofort aktiv.",
                   },
                   {

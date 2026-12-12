@@ -42,7 +42,7 @@ import {
   Rows3,
   UserRound,
   X,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import jsPDF from "jspdf";
 import { baueXRechnung, xrFehlend, xrSummen, xrWarnungen, type XrDaten } from "@/lib/xrechnung";
 import autoTable from "jspdf-autotable";

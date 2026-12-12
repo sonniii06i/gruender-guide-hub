@@ -1,4 +1,4 @@
-import { Info, ExternalLink } from "lucide-react";
+import { Info, ExternalLink } from "@/components/icons/gx";
 
 type Source = {
   label: string;

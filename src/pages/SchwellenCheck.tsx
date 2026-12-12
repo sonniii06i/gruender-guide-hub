@@ -51,7 +51,7 @@ import {
   TrendingUp,
   Video,
   X,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 // ============================================================================
 // Stand 2026

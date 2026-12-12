@@ -1,5 +1,5 @@
-import type { LucideIcon } from "lucide-react";
-import { Building2, Users, Heart, Layers, TrendingUp, Lightbulb, PiggyBank } from "lucide-react";
+import type { LucideIcon } from "@/components/icons/gx";
+import { Building2, Users, Heart, Layers, TrendingUp, Lightbulb, PiggyBank } from "@/components/icons/gx";
 
 export type HoldingStructure = {
   slug: string;

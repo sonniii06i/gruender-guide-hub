@@ -9,7 +9,7 @@
 // Anzeigen-Conversions nicht abreissen.
 import { useEffect, useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Clock, Loader2, Receipt } from "lucide-react";
+import { ArrowRight, CheckCircle2, Clock, Loader2, Receipt } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { KontoRahmen, kontoCta } from "@/components/KontoRahmen";
 import { AffiliateSuccessBanner } from "@/components/AffiliateSuccessBanner";
@@ -157,7 +157,7 @@ const ZahlungErfolgreich = () => {
             <div className="grid gap-2">
               <Button asChild size="lg" className={kontoCta}>
                 <Link to="/dashboard">
-                  Weiter zum Cockpit <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
+                  Weiter zum Dashboard <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
                 </Link>
               </Button>
               <Button asChild variant="outline" size="lg" className="h-11 rounded-xl">

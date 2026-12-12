@@ -1,4 +1,4 @@
-import { CalendarDays } from "lucide-react";
+import { CalendarDays } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, b, DISCLAIMER } from "./types";
 import type { FristProfil, Rechtsform, UstRhythmus } from "@/lib/steuerFristen";
 import { drittletzterBankarbeitstag, verschiebe } from "@/lib/steuerFristen";
@@ -402,6 +402,7 @@ export const steuertermine2027Config: ToolConfig = {
     { to: "/tools/fse-wizard", label: "Fragebogen zur steuerlichen Erfassung ausfüllen" },
     { to: "/ratgeber/steuernummer-beantragen", label: "Steuernummer beantragen" },
     { to: "/ust-id-beantragen", label: "USt-IdNr. beantragen" },
+    { to: "/kleinunternehmer-rechner", label: "Kleinunternehmer-Rechner 2027: Status und Vorteil in Euro" },
     { to: "/ratgeber/kleinunternehmer-2026", label: "Kleinunternehmerregelung: Grenzen und Folgen" },
     { to: "/ratgeber/oss-anmeldung", label: "One-Stop-Shop: Anmeldung und Pflichten" },
     { to: "/tools/quartal-schaetzung", label: "Steuer-Rücklage pro Quartal schätzen" },

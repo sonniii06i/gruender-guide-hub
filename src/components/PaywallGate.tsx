@@ -5,13 +5,13 @@ import { Button } from "@/components/ui/button";
 import { stripEmoji } from "@/components/cockpit/kit";
 import { CANCEL_NOTE, PLANS, formatEurCents } from "@/config/pricing";
 import { StartAngebotButton } from "@/components/StartAngebotButton";
-import { ArrowRight, Check, Lock, WifiOff, MessageSquare, Scale, Calculator, Receipt, ShoppingCart, Globe2, BookOpen } from "lucide-react";
+import { ArrowRight, Check, Lock, WifiOff, MessageSquare, Scale, Calculator, Receipt, ShoppingCart, Globe2, BookOpen } from "@/components/icons/gx";
 
 // Nutzen aus dem echten Leistungsumfang (pricing.ts / SOLO_CONTENTS), hier nur kurz gefasst.
 const NUTZEN = [
   { icon: MessageSquare, titel: "Felix, dein KI-Co-Pilot", text: "Unbegrenzt im Chat zu Gründung, Steuern und Marketplaces" },
   { icon: Scale, titel: "Gründung", text: "Rechtsform-Wizard, Gewerbeanmeldung, Erste-Schritte-Roadmap" },
-  { icon: Calculator, titel: "Steuer-Cockpit", text: "USt-Voranmeldung, Anlage EÜR, Quartals-Steuerschätzung, Fristen" },
+  { icon: Calculator, titel: "Steuer-Dashboard", text: "USt-Voranmeldung, Anlage EÜR, Quartals-Steuerschätzung, Fristen" },
   { icon: Receipt, titel: "Belege & Buchhaltung", text: "Rechnungs-Generator, Reisekosten, Kfz-Optimizer" },
   { icon: ShoppingCart, titel: "E-Commerce", text: "Amazon-Erstattungen, Marge-Tracker, Shop-Profit-Rechner" },
   { icon: Globe2, titel: "International", text: "US-LLC- und HK-Wizard, Tax-Helper, DBA-Rechner" },

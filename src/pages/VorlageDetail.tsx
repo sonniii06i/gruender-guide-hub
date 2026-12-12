@@ -2,7 +2,7 @@ import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { Link, useLocation, useParams } from "react-router-dom";
 import {
   AlertTriangle, ArrowRight, CheckCircle2, ClipboardCopy, Download, FileText, FileType2, ListChecks, Lock, Sparkles, Unlock,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -12,7 +12,7 @@ import { Footer } from "@/components/landing/Footer";
 import { PageHeader } from "@/components/landing/PageHeader";
 import { FaqList } from "@/components/public/PublicBlocks";
 import { VorlagenGateDialog } from "@/components/vorlagen/VorlagenGateDialog";
-import { StartAngebotButton } from "@/components/StartAngebotButton";
+import { NachDemDownload } from "@/components/vorlagen/NachDemDownload";
 import { RatgeberText } from "@/components/vorlagen/RatgeberText";
 import { kategorieIcon } from "@/components/vorlagen/vorlagenIcons";
 import { faqSchema, breadcrumbSchema } from "@/lib/freetools/schema";
@@ -72,7 +72,9 @@ function VorlageSeite({ vorlage }: { vorlage: (typeof VORLAGE_BY_SLUG)[string] }
   // Seitenansicht. Vorher stand er direkt unter den Knöpfen und fing die Bestätigten ab: 14.–20.11. 21
   // Bestätigungen, beide Klicks auf „Erst mal kostenloses Konto“ kamen 12 bzw. 20 s nach der Landung und vor
   // jedem Download, einer davon hat die Vorlage nie geladen; 0 Konten aus dem Kasten.
-  const [geladen, setGeladen] = useState(false);
+  // 11.12.2026: merkt sich, wo geladen wurde. Rund jeder dritte Download kommt aus der Seitenleiste; auf dem
+  // Handy stand der Kasten dann 6.800 px über dem Bild.
+  const [geladen, setGeladen] = useState<"" | "oben" | "seite">("");
   const knoepfeRef = useRef<HTMLDivElement>(null);
   // Text und Ratgeber kommen aus einem eigenen Modul (inhalte/<slug>.ts), damit
   // der Hub nicht die ganze Bibliothek lädt. Der Render wartet per Suspense
@@ -123,13 +125,13 @@ function VorlageSeite({ vorlage }: { vorlage: (typeof VORLAGE_BY_SLUG)[string] }
     return `${monate[Number(m) - 1] ?? m} ${j}`;
   }, [vorlage.stand]);
 
-  const mitFreigabe = (aktion: () => void | Promise<void>) => async () => {
+  const mitFreigabe = (aktion: () => void | Promise<void>) => async (ort: "oben" | "seite") => {
     if (!offen) {
       setGateOffen(true);
       return;
     }
     await aktion();
-    setGeladen(true);
+    setGeladen(ort);
   };
 
   const word = mitFreigabe(async () => {
@@ -186,17 +188,17 @@ function VorlageSeite({ vorlage }: { vorlage: (typeof VORLAGE_BY_SLUG)[string] }
 
   const downloadKnoepfe = (
     <div className="flex flex-wrap gap-2">
-      <Button size="lg" onClick={word} disabled={wordLaedt} data-cta={messName("word")}>
+      <Button size="lg" onClick={() => word("oben")} disabled={wordLaedt} data-cta={messName("word")}>
         <FileType2 className="mr-2 h-4 w-4" aria-hidden="true" />
         {wordLaedt ? "Word wird erstellt …" : "Als Word (.docx)"}
       </Button>
-      <Button size="lg" variant="outline" onClick={pdf} data-cta={messName("pdf")}>
+      <Button size="lg" variant="outline" onClick={() => pdf("oben")} data-cta={messName("pdf")}>
         <Download className="mr-2 h-4 w-4" aria-hidden="true" /> Als PDF
       </Button>
-      <Button size="lg" variant="outline" onClick={txt} data-cta={messName("text")}>
+      <Button size="lg" variant="outline" onClick={() => txt("oben")} data-cta={messName("text")}>
         <FileText className="mr-2 h-4 w-4" aria-hidden="true" /> Als Text
       </Button>
-      <Button size="lg" variant="ghost" onClick={kopieren} data-cta={messName("kopieren")}>
+      <Button size="lg" variant="ghost" onClick={() => kopieren("oben")} data-cta={messName("kopieren")}>
         <ClipboardCopy className="mr-2 h-4 w-4" aria-hidden="true" /> Kopieren
       </Button>
     </div>
@@ -254,28 +256,10 @@ function VorlageSeite({ vorlage }: { vorlage: (typeof VORLAGE_BY_SLUG)[string] }
               Freigabe endete der Weg beim Download; der einzige Hinweis aufs Abo stand in der Seitenleiste und
               liegt auf dem Handy unter Ratgeber und FAQ. Deshalb direkt unter den Download-Knoepfen.
               Texte und Fakten wie Seitenleiste und /auth.
-              20.11.2026: erst nach dem ersten Download (siehe `geladen`). */}
-          {offen && !abonnent && geladen && (
-            <div className="mt-6 rounded-2xl border border-foreground/25 bg-accent/40 p-5" data-testid="vorlage-weiter">
-              <h2 className="text-lg font-semibold text-foreground">Nächster Schritt: die Vorlage an deinen Fall anpassen</h2>
-              <p className="mt-1 text-sm text-muted-foreground">
-                Felix, der KI-Assistent von GründerX, erklärt dir jede Klausel und hilft beim Anpassen – im Abo,
-                zusammen mit allen Guides und Tools.
-              </p>
-              <div className={`mt-4 grid gap-3 ${user ? "" : "sm:grid-cols-2"}`}>
-                <StartAngebotButton cta="vorlage-weiter:start1" />
-                {!user && (
-                  <div>
-                    <Button asChild size="lg" variant="outline" className="h-11 w-full rounded-xl font-semibold">
-                      <Link to="/auth" data-cta="vorlage-weiter:konto">Erst mal kostenloses Konto</Link>
-                    </Button>
-                    <p className="mt-1.5 text-center text-[11px] leading-snug text-muted-foreground">
-                      Kostenlos, keine Kreditkarte · Gratis-Tools, Rechner und Fristen-Erinnerungen
-                    </p>
-                  </div>
-                )}
-              </div>
-            </div>
+              20.11.2026: erst nach dem ersten Download (siehe `geladen`).
+              11.12.2026: themengenaue Anschlüsse statt nur Abo/Konto (NachDemDownload, data/anschluss.ts). */}
+          {offen && !abonnent && geladen === "oben" && (
+            <NachDemDownload slug={vorlage.slug} kategorie={vorlage.kategorie} eingeloggt={Boolean(user)} />
           )}
         </PageHeader>
 
@@ -367,14 +351,18 @@ function VorlageSeite({ vorlage }: { vorlage: (typeof VORLAGE_BY_SLUG)[string] }
                       : "E-Mail eingeben, Link klicken, Vorlage laden. Die Bestätigung gilt für alle Vorlagen."}
                   </p>
                   <div className="flex flex-col gap-2">
-                    <Button onClick={word} disabled={wordLaedt} data-cta={messName("word", "-seite")}>
+                    <Button onClick={() => word("seite")} disabled={wordLaedt} data-cta={messName("word", "-seite")}>
                       <FileType2 className="mr-2 h-4 w-4" aria-hidden="true" /> {wordLaedt ? "Word wird erstellt …" : "Word (.docx)"}
                     </Button>
-                    <Button variant="outline" onClick={pdf} data-cta={messName("pdf", "-seite")}><Download className="mr-2 h-4 w-4" aria-hidden="true" /> PDF</Button>
-                    <Button variant="outline" onClick={txt} data-cta={messName("text", "-seite")}><FileText className="mr-2 h-4 w-4" aria-hidden="true" /> Text (.txt)</Button>
+                    <Button variant="outline" onClick={() => pdf("seite")} data-cta={messName("pdf", "-seite")}><Download className="mr-2 h-4 w-4" aria-hidden="true" /> PDF</Button>
+                    <Button variant="outline" onClick={() => txt("seite")} data-cta={messName("text", "-seite")}><FileText className="mr-2 h-4 w-4" aria-hidden="true" /> Text (.txt)</Button>
                   </div>
                 </CardContent>
               </Card>
+
+              {offen && !abonnent && geladen === "seite" && (
+                <NachDemDownload slug={vorlage.slug} kategorie={vorlage.kategorie} eingeloggt={Boolean(user)} schmal />
+              )}
 
               {verwandte.length > 0 && (
                 <div>

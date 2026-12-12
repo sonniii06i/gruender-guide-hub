@@ -5,7 +5,7 @@ import PublicShell from "@/layouts/PublicShell";
 import { Seo } from "@/components/Seo";
 import { Badge } from "@/components/ui/badge";
 import { Input } from "@/components/ui/input";
-import { ArrowRight, Clock, BookOpen, Search } from "lucide-react";
+import { ArrowRight, Clock, BookOpen, Search } from "@/components/icons/gx";
 import { HubNav } from "@/components/landing/HubNav";
 import { PageHeader } from "@/components/landing/PageHeader";
 import { titelbildUrl } from "@/data/ratgeberBilder";

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Bot } from "lucide-react";
+import { ArrowRight, Bot } from "@/components/icons/gx";
 
 // Hinweis-Band unter dem Hero: GründerX als kostenloser MCP-Server in ChatGPT & Claude (/ki-assistent).
 export function KiAssistentBand() {

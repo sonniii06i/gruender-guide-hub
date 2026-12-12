@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Download, FileUp, ShieldCheck, XCircle } from "lucide-react";
+import { ArrowRight, CheckCircle2, Download, FileUp, ShieldCheck, XCircle } from "@/components/icons/gx";
 import jsPDF from "jspdf";
 import autoTable from "jspdf-autotable";
 import { Button } from "@/components/ui/button";
@@ -281,7 +281,7 @@ export default function ERechnungLesen() {
               </Button>
             }
           >
-            Ab 2027/2028 musst du an Unternehmen E-Rechnungen ausstellen. Der Rechnungs-Generator im GründerX-Cockpit erzeugt geprüfte XRechnungen.
+            Ab 2027/2028 musst du an Unternehmen E-Rechnungen ausstellen. Der Rechnungs-Generator im GründerX-Dashboard erzeugt geprüfte XRechnungen.
           </CtaBand>
 
           <PublicSection title="Häufige Fragen">

@@ -127,7 +127,7 @@ const S = {
   buchhaltung: tool("buchhaltung", "buchhaltungssoftware-guide", "/cockpit/buchhaltungssoftware-guide", "Buchhaltung einrichten",
     "Welche Software zu deinem Modell passt und was sie kostet, bevor die ersten Belege liegen bleiben."),
   steuerkalender: tool("steuerkalender", "steuerkalender", "/cockpit/steuerkalender", "Steuerkalender einrichten",
-    "Alle Abgabe- und Zahlungstermine der nächsten zwölf Monate für deine Situation. Sie stehen danach in deinem Cockpit."),
+    "Alle Abgabe- und Zahlungstermine der nächsten zwölf Monate für deine Situation. Sie stehen danach in deinem Dashboard."),
   ustVoranmeldung: tool("ust-voranmeldung", "ust-voranmeldung", "/cockpit/ust-voranmeldung", "USt-Voranmeldung sicher abgeben",
     "Der ELSTER-Vordruck Kennzahl für Kennzahl, mit Fristen und Dauerfristverlängerung."),
   stbCheck: tool("stb-check", "stb-cost-benefit", "/cockpit/stb-cost-benefit", "Steuerberater oder selbst machen",
@@ -360,7 +360,7 @@ export function empfohleneVergleiche(profil: PlanProfil, anzahl = 4): VergleichT
   return liste.filter((v) => (gesehen.has(v.kategorie) ? false : (gesehen.add(v.kategorie), true))).slice(0, anzahl);
 }
 
-export const vergleichRoute = (kategorie: string) => `/anbieter?cat=${encodeURIComponent(kategorie).replace(/%20/g, "+")}`;
+export const vergleichRoute = (kategorie: string) => `/cockpit/anbieter?cat=${encodeURIComponent(kategorie).replace(/%20/g, "+")}`;
 
 // ───────────────────────── Fragen an Felix ─────────────────────────
 

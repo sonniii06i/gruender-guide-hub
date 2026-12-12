@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { toast } from "sonner";
-import { Loader2, Eye, EyeOff, Check, X, KeyRound, Link2Off } from "lucide-react";
+import { Loader2, Eye, EyeOff, Check, X, KeyRound, Link2Off } from "@/components/icons/gx";
 import { KontoRahmen, FormFehler, kontoCta } from "@/components/KontoRahmen";
 
 // Ziel des Passwort-Reset-Links aus der E-Mail. Supabase verarbeitet den Recovery-Token

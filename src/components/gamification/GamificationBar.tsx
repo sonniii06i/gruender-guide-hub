@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Award, Flame, Trophy, Zap } from "lucide-react";
+import { Award, Flame, Trophy, Zap } from "@/components/icons/gx";
 import {
   ALL_BADGES,
   GAMIFICATION_EVENT,
@@ -7,6 +7,7 @@ import {
   readGamification,
   type GamificationState,
 } from "@/lib/gamification";
+import { getMascotMood } from "@/lib/mascotMood";
 import { useAuth } from "@/hooks/useAuth";
 import { cn } from "@/lib/utils";
 
@@ -27,11 +28,23 @@ export function GamificationBar({ compact = false, className }: { compact?: bool
 
   const lvl = getLevelInfo(state.xp);
   const badgeCount = state.badges.length;
+  const felixMood = getMascotMood({
+    gam: state,
+    erledigt: state.completedSteps.length,
+    gesamt: Math.max(6, state.completedSteps.length),
+  });
 
   if (compact) {
     return (
       <div className={cn("flex flex-wrap items-center gap-2 text-xs font-semibold tabular", className)}>
-        <span className="inline-flex items-center gap-1 rounded-full border border-brand-green/30 bg-brand-green-soft px-2.5 py-1 text-brand-green">
+        <span className="inline-flex items-center gap-1.5 rounded-full border border-brand-green/30 bg-brand-green-soft py-0.5 pl-1 pr-2.5 text-brand-green">
+          <img
+            src={felixMood.faceSrc}
+            alt=""
+            width={20}
+            height={20}
+            className="h-5 w-5 rounded-full border border-brand-green/25 bg-white object-cover"
+          />
           <Trophy className="h-3.5 w-3.5" aria-hidden="true" />
           Lvl {lvl.level} · {lvl.titel}
         </span>
@@ -54,9 +67,13 @@ export function GamificationBar({ compact = false, className }: { compact?: bool
     >
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div className="flex items-center gap-3">
-          <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary text-sm font-bold text-primary-foreground tabular">
-            L{lvl.level}
-          </span>
+          <img
+            src={felixMood.faceSrc}
+            alt={`Felix (${felixMood.badge})`}
+            width={44}
+            height={44}
+            className="h-11 w-11 shrink-0 rounded-xl border border-border bg-[#F4F7FC] object-cover"
+          />
           <div>
             <p className="text-xs font-medium text-muted-foreground">Dein Gründer-Level</p>
             <p className="text-base font-semibold leading-tight text-foreground">

@@ -4,6 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { useAccess } from "@/hooks/useAccess";
 import { useStartplan } from "@/hooks/useStartplan";
+import { useGuideFreischaltung } from "@/hooks/useGuideFreischaltung";
 import { readProfileCache, writeProfileCache, PROFILE_UPDATE_EVENT, type CachedProfile } from "@/lib/profileCache";
 import { Input } from "@/components/ui/input";
 import { CATEGORIES, STATUS_LABEL, type Feature, type FeatureCategory } from "@/data/features";
@@ -16,13 +17,17 @@ import { EventRadarKachel } from "@/components/dashboard/EventRadarKachel";
 import { DeineWoche } from "@/components/dashboard/DeineWoche";
 import { JahreswechselKachel } from "@/components/dashboard/JahreswechselKachel";
 import { Startplan } from "@/components/dashboard/Startplan";
+import { FelixCoachCard } from "@/components/mascot/FelixCoachCard";
+import { DailyQuickCheckCard } from "@/components/mascot/DailyQuickCheckCard";
+import { fristenFuer, type FristProfil } from "@/lib/steuerFristen";
+import { stichtageZwischen } from "@/data/stichtage";
 import {
   FelixFragen,
   ToolEmpfehlungen,
   VergleichTipps,
   ZuletztGeoeffnet,
 } from "@/components/dashboard/Empfehlungen";
-import { GRUENDUNGS_GUIDE, profilMerkmale, rechtsformVon } from "@/lib/startplan";
+import { GRUENDUNGS_GUIDE, phaseVon, profilMerkmale, rechtsformVon } from "@/lib/startplan";
 import { zuletztGenutzt } from "@/lib/zuletztGenutzt";
 import { AffiliateSuccessBanner } from "@/components/AffiliateSuccessBanner";
 import { EmptyState, ToneBadge, stripEmoji, type Tone } from "@/components/cockpit/kit";
@@ -30,37 +35,39 @@ import { ALL_BADGES, GAMIFICATION_EVENT, getLevelInfo, readGamification } from "
 import {
   ArrowRight,
   ArrowUpRight,
-  Award,
-  Building2,
-  Calculator,
-  CalendarDays,
-  CheckCircle2,
-  FileText,
   Flame,
-  GraduationCap,
-  Landmark,
   Lock,
-  MessageSquare,
-  Route,
-  Scale,
   Search,
   Settings2,
-  Sparkles,
-  Store,
-  Trophy,
-  Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
+import {
+  Bank,
+  Buildings,
+  Calculator as PhCalculator,
+  CalendarDots,
+  ChatCircleDots,
+  CheckCircle,
+  Coins,
+  GraduationCap as PhGraduationCap,
+  Lightning,
+  Medal,
+  Path,
+  Receipt,
+  Scales,
+  Storefront,
+  Trophy as PhTrophy,
+} from "@/components/icons/phosphor";
 import { hapticSelection } from "@/lib/haptics";
 import { ANBIETER_ANZAHL, ANBIETER_KATEGORIEN } from "@/data/kennzahlen";
 import { cn } from "@/lib/utils";
 
 const MOBILE_QUICK_ACTIONS = [
-  { to: "/cockpit/steuer", label: "Steuern", icon: Calculator, bg: "bg-[#EDF4FF]", fg: "text-[#1E40AF]" },
-  { to: "/anbieter", label: "Anbieter", icon: Building2, bg: "bg-[#ECF8F3]", fg: "text-brand-green" },
-  { to: "/cockpit/chancen-radar", label: "Förderung", icon: Sparkles, bg: "bg-[#FDF6E7]", fg: "text-[#B45309]" },
-  { to: "/quiz", label: "Quizze", icon: Trophy, bg: "bg-[#F3EEFF]", fg: "text-[#6D28D9]" },
-  { to: "/gruender-events", label: "Events", icon: CalendarDays, bg: "bg-[#FFF1F2]", fg: "text-[#BE123C]" },
-  { to: "/cockpit/rechnungs-generator", label: "Rechnung", icon: FileText, bg: "bg-[#ECFDF5]", fg: "text-[#047857]" },
+  { to: "/cockpit/steuer", label: "Steuern", icon: PhCalculator },
+  { to: "/cockpit/anbieter", label: "Anbieter", icon: Buildings },
+  { to: "/cockpit/chancen-radar", label: "Förderung", icon: Coins },
+  { to: "/quiz", label: "Quizze", icon: PhTrophy },
+  { to: "/gruender-events", label: "Events", icon: CalendarDots },
+  { to: "/cockpit/rechnungs-generator", label: "Rechnung", icon: Receipt },
 ] as const;
 
 const TOP_QUICK_TOOLS = [
@@ -68,49 +75,37 @@ const TOP_QUICK_TOOLS = [
     to: "/cockpit/gewerbe-check",
     title: "Gewerbe-Check",
     sub: "Freiberuf oder Gewerbe klären",
-    icon: CheckCircle2,
-    bg: "bg-[#EDF4FF]",
-    fg: "text-[#1E40AF]",
+    icon: CheckCircle,
   },
   {
     to: "/wizard/rechtsform",
     title: "Rechtsform-Finder",
     sub: "Einzelunternehmen, UG oder GmbH",
-    icon: Scale,
-    bg: "bg-[#ECF8F3]",
-    fg: "text-brand-green",
+    icon: Scales,
   },
   {
     to: "/cockpit/steuer",
-    title: "Steuer-Cockpit",
+    title: "Steuer-Dashboard",
     sub: "Rücklage, USt und Fristen",
-    icon: Calculator,
-    bg: "bg-[#FDF6E7]",
-    fg: "text-[#B45309]",
+    icon: PhCalculator,
   },
   {
     to: "/cockpit/brutto-netto-solo",
     title: "Brutto-Netto Solo",
     sub: "Was am Monatsende bleibt",
-    icon: Landmark,
-    bg: "bg-[#F3EEFF]",
-    fg: "text-[#6D28D9]",
+    icon: Bank,
   },
   {
     to: "/cockpit/shop-profit-rechner",
     title: "Shop-Profit",
     sub: "Marge und RoAS kalkulieren",
-    icon: Store,
-    bg: "bg-[#FFF1F2]",
-    fg: "text-[#BE123C]",
+    icon: Storefront,
   },
   {
-    to: "/anbieter",
+    to: "/cockpit/anbieter",
     title: "Anbieter-Vergleich",
     sub: `${ANBIETER_ANZAHL} Anbieter in ${ANBIETER_KATEGORIEN} Kategorien`,
-    icon: Building2,
-    bg: "bg-[#ECFDF5]",
-    fg: "text-[#047857]",
+    icon: Buildings,
   },
 ] as const;
 
@@ -194,13 +189,29 @@ const Dashboard = () => {
     [profile?.business_model, profile?.founder_stage, profile?.legal_form],
   );
   const startplanState = useStartplan(planProfil);
+  const { statusFuer: guideStatusFuer, uebersicht: guideUebersicht } = useGuideFreischaltung();
   const planPct = Math.round((startplanState.erledigt / Math.max(1, startplanState.schritte.length)) * 100);
   const activeRunsCount = Object.keys(startplanState.laufend).length;
 
   const featuredGuides = useMemo(() => {
+    const phase = phaseVon(planProfil.founder_stage);
     const form = rechtsformVon(planProfil.legal_form);
-    return empfohleneGuides(planProfil.business_model, 4, form ? GRUENDUNGS_GUIDE[form] : null);
+    const startGuide = phase === "running" ? null : form ? GRUENDUNGS_GUIDE[form] : "einzelunternehmen-gruendung";
+    return empfohleneGuides(planProfil.business_model, 4, startGuide);
   }, [planProfil]);
+  const sortedPlaybooks = useMemo(
+    () =>
+      [...PLAYBOOKS].sort((a, b) => {
+        const sa = guideStatusFuer(a.slug);
+        const sb = guideStatusFuer(b.slug);
+        const bucket = (st: typeof sa) => (st.freigeschaltet && !st.erledigt ? 0 : st.erledigt ? 1 : 2);
+        const ba = bucket(sa);
+        const bb = bucket(sb);
+        if (ba !== bb) return ba - bb;
+        return sa.stufe - sb.stufe;
+      }),
+    [guideStatusFuer],
+  );
   const merkmale = useMemo(() => profilMerkmale(planProfil), [planProfil]);
   const zuletzt = useMemo(() => zuletztGenutzt(user?.id), [user?.id]);
 
@@ -232,8 +243,24 @@ const Dashboard = () => {
       : startplanState.naechster.ziel
     : "/playbooks";
 
+  const offeneFristen = useMemo(() => {
+    const heute = new Date().toISOString().slice(0, 10);
+    const plus14 = new Date(Date.parse(`${heute}T12:00:00Z`) + 14 * 864e5).toISOString().slice(0, 10);
+    let count = stichtageZwischen(heute, plus14).length;
+    try {
+      const roh = localStorage.getItem("gx-steuerkalender-v1");
+      if (roh) {
+        const p = JSON.parse(roh) as FristProfil;
+        count += fristenFuer(p, heute, 1).fristen.filter((f) => f.datum <= plus14).length;
+      }
+    } catch {
+      /* kein Profil */
+    }
+    return count;
+  }, []);
+
   return (
-    <div className="container max-w-6xl px-4 pb-24 pt-5 md:px-6 md:pb-16 md:pt-7">
+    <div className="container max-w-6xl px-4 pb-28 pt-5 md:px-6 md:pb-16 md:pt-7">
       {params.get("checkout") === "success" && <AffiliateSuccessBanner />}
 
       {/* Ruhiger Revolut × Lexoffice Begrüßungskopf direkt auf der hellen Fläche */}
@@ -255,7 +282,7 @@ const Dashboard = () => {
                     </span>
                   ))
                 ) : (
-                  <span className="text-muted-foreground">Dein persönliches Gründer-Cockpit</span>
+                  <span className="text-muted-foreground">Dein persönliches Gründer-Dashboard</span>
                 )}
                 <Link
                   to="/onboarding?bearbeiten=1"
@@ -272,29 +299,29 @@ const Dashboard = () => {
                 to="/playbooks"
                 className="press inline-flex h-10 items-center gap-1.5 rounded-[10px] bg-primary px-4 text-xs font-semibold text-white hover:bg-primary/90"
               >
-                <GraduationCap className="h-4 w-4" aria-hidden="true" />
+                <PhGraduationCap size={16} weight="duotone" aria-hidden="true" />
                 Alle {PLAYBOOKS.length} Kurse
               </Link>
               <Link
                 to="/felix"
                 className="press inline-flex h-10 items-center gap-1.5 rounded-[10px] border border-border bg-white px-3.5 text-xs font-semibold text-foreground hover:border-primary/40 hover:text-primary"
               >
-                <MessageSquare className="h-3.5 w-3.5 text-brand-green" aria-hidden="true" />
+                <ChatCircleDots size={16} weight="duotone" className="text-primary" aria-hidden="true" />
                 Felix fragen
               </Link>
             </div>
           </header>
 
-          {/* 4 kompakte Revolut Status-Kacheln: in 2 Sekunden Orientierung */}
+          {/* 4 kompakte Status-Kacheln — monochrome Phosphor-Icons ohne bunte KI-Pastellboxen */}
           <section aria-label="Dein aktueller Stand" className="mb-6 grid grid-cols-2 gap-3 lg:grid-cols-4">
             <Link
               to={nextStepTarget}
-              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-md"
+              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/35 hover:shadow-md"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-semibold text-muted-foreground">Fahrplan</span>
-                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#EDF4FF] text-[#1E40AF]">
-                  <Route className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                  <Path size={15} weight="duotone" aria-hidden="true" />
                 </span>
               </div>
               <p className="mt-2 text-lg font-bold tracking-tight text-primary tabular">
@@ -307,32 +334,32 @@ const Dashboard = () => {
 
             <Link
               to="/playbooks"
-              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-md"
+              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/35 hover:shadow-md"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-semibold text-muted-foreground">Kurse</span>
-                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#ECF8F3] text-brand-green">
-                  <GraduationCap className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                  <PhGraduationCap size={15} weight="duotone" aria-hidden="true" />
                 </span>
               </div>
               <p className="mt-2 text-lg font-bold tracking-tight text-primary tabular">
-                {activeRunsCount > 0 ? `${activeRunsCount} aktiv` : `${PLAYBOOKS.length} Kurse`}
+                {activeRunsCount > 0 ? `${activeRunsCount} aktiv` : `${guideUebersicht.freigeschaltet} / ${PLAYBOOKS.length} frei`}
               </p>
               <p className="mt-1 truncate text-[11px] font-medium text-muted-foreground tabular">
                 {gam.completedSteps.length > 0
                   ? `${gam.completedSteps.length} Lektionen erledigt`
-                  : `${PLAYBOOKS.length} Kurse verfügbar`}
+                  : `${guideUebersicht.freigeschaltet} von ${PLAYBOOKS.length} freigeschaltet`}
               </p>
             </Link>
 
             <Link
               to="/quiz"
-              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-md"
+              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/35 hover:shadow-md"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-semibold text-muted-foreground">Level {lvl.level}</span>
-                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-brand-green-soft text-brand-green">
-                  <Zap className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-brand-green-soft text-brand-green ring-1 ring-brand-green/15">
+                  <Lightning size={15} weight="duotone" aria-hidden="true" />
                 </span>
               </div>
               <p className="mt-2 text-lg font-bold tracking-tight text-primary tabular">{gam.xp} XP</p>
@@ -354,12 +381,12 @@ const Dashboard = () => {
 
             <Link
               to="/quiz"
-              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-md"
+              className="press group rounded-2xl border border-border bg-white p-4 shadow-card transition-[border-color,box-shadow] hover:border-primary/35 hover:shadow-md"
             >
               <div className="flex items-center justify-between gap-2">
                 <span className="text-[11px] font-semibold text-muted-foreground">Abzeichen</span>
-                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#FDF6E7] text-[#B45309]">
-                  <Award className="h-3.5 w-3.5" aria-hidden="true" />
+                <span className="flex h-7 w-7 items-center justify-center rounded-[8px] bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                  <Medal size={15} weight="duotone" aria-hidden="true" />
                 </span>
               </div>
               <p className="mt-2 text-lg font-bold tracking-tight text-primary tabular">
@@ -371,7 +398,7 @@ const Dashboard = () => {
             </Link>
           </section>
 
-          {/* Revolut Mobile Quick-Action Rail: direkter 1-Tap-Zugang zu den wichtigsten Bereichen */}
+          {/* Ruhige Mobile Quick-Action Rail: Phosphor Duotone Icons in einheitlichem Tinte-auf-Kiesel-Stil */}
           <section aria-label="Schnellzugriff" className="mb-5 grid grid-cols-3 gap-2 sm:grid-cols-6 md:hidden">
             {MOBILE_QUICK_ACTIONS.map((item) => {
               const Icon = item.icon;
@@ -382,8 +409,8 @@ const Dashboard = () => {
                   onClick={() => hapticSelection()}
                   className="press flex min-h-[72px] flex-col items-center justify-center gap-1.5 rounded-2xl border border-border bg-white px-2 py-2.5 shadow-card"
                 >
-                  <span className={cn("flex h-9 w-9 items-center justify-center rounded-xl", item.bg, item.fg)}>
-                    <Icon className="h-4 w-4" aria-hidden="true" />
+                  <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06]">
+                    <Icon size={19} weight="duotone" aria-hidden="true" />
                   </span>
                   <span className="truncate text-[11px] font-semibold text-foreground">{item.label}</span>
                 </Link>
@@ -442,8 +469,19 @@ const Dashboard = () => {
         <>
           <ZuletztGeoeffnet pfade={zuletzt} />
           <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
-            {/* LINKE HAUPTSPALT: Weiterlernen, Fahrplan, Kurse, Quizze, Tools */}
+            {/* LINKE HAUPTSPALT: Felix-Status, Weiterlernen, Fahrplan, Kurse, Quizze, Tools */}
             <div className="min-w-0 space-y-6">
+              <FelixCoachCard
+                gam={gam}
+                erledigt={startplanState.erledigt}
+                gesamt={startplanState.schritte.length}
+                naechsterTitel={startplanState.naechster?.titel}
+                nextStepTarget={nextStepTarget}
+                offeneFristen={offeneFristen}
+              />
+
+              <DailyQuickCheckCard userId={user?.id} gam={gam} />
+
               <ContinueLearning />
 
               <Startplan
@@ -456,7 +494,7 @@ const Dashboard = () => {
               <section>
                 <SectionHead
                   title="Kurse für dein Vorhaben"
-                  lead="Schritt für Schritt mit Checklisten, Tipps und Arbeitsfenstern."
+                  lead="In der richtigen Reihenfolge: Abschluss schaltet die nächste Stufe automatisch frei."
                   action={
                     <Link
                       to="/playbooks"
@@ -497,7 +535,7 @@ const Dashboard = () => {
                       <div className="mb-2 flex items-center justify-between gap-2 text-[11px] font-bold">
                         <span className="rounded-[6px] bg-secondary px-2 py-0.5 text-primary">{qz.kategorie}</span>
                         <span className="inline-flex items-center gap-0.5 text-brand-green tabular">
-                          <Trophy className="h-3 w-3" aria-hidden="true" /> +{qz.xp} XP
+                          <PhTrophy size={13} weight="duotone" aria-hidden="true" /> +{qz.xp} XP
                         </span>
                       </div>
                       <p className="text-sm font-bold leading-snug text-foreground group-hover:text-primary">{qz.titel}</p>
@@ -532,10 +570,18 @@ const Dashboard = () => {
           <section>
             <SectionHead
               title={`Alle ${PLAYBOOKS.length} Kurse`}
-              lead="Mit Fortschrittsanzeige, Checklisten, Kurz-Checks und Arbeitsfenstern."
+              lead={`${guideUebersicht.freigeschaltet} von ${PLAYBOOKS.length} freigeschaltet · Abschluss schaltet die nächste Stufe frei.`}
+              action={
+                <Link
+                  to="/playbooks"
+                  className="inline-flex items-center gap-1 text-xs font-bold text-accent-blue hover:underline"
+                >
+                  Nach Pfad filtern <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                </Link>
+              }
             />
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {PLAYBOOKS.map((p) => (
+              {sortedPlaybooks.map((p) => (
                 <GuideCard key={p.slug} pb={p} />
               ))}
             </div>
@@ -608,8 +654,8 @@ const Dashboard = () => {
                       onClick={() => hapticSelection()}
                       className="press group flex flex-col gap-2.5 rounded-2xl border border-border bg-white p-3.5 shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-md sm:flex-row sm:items-start sm:gap-3 sm:p-4"
                     >
-                      <span className={cn("flex h-9 w-9 shrink-0 items-center justify-center rounded-xl sm:h-10 sm:w-10", tool.bg, tool.fg)}>
-                        <Icon className="h-[18px] w-[18px] sm:h-5 sm:w-5" aria-hidden="true" />
+                      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-[#F2F4F8] text-primary ring-1 ring-primary/[0.06] sm:h-10 sm:w-10">
+                        <Icon size={20} weight="duotone" aria-hidden="true" />
                       </span>
                       <div className="min-w-0 flex-1">
                         <p className="text-[13px] font-bold leading-snug text-primary group-hover:text-accent-blue sm:text-sm">

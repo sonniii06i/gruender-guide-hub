@@ -4,6 +4,13 @@
   "outputDirectory": "dist",
   "redirects": [
     { "source": "/index.html", "destination": "/", "statusCode": 301 },
+    { "source": "/anbieter/gorgias-helpdesk", "destination": "/anbieter/gorgias", "statusCode": 301 },
+    { "source": "/anbieter/tidio-helpdesk", "destination": "/anbieter/tidio", "statusCode": 301 },
+    { "source": "/anbieter/leaseplan", "destination": "/anbieter/ald-automotive", "statusCode": 301 },
+    { "source": "/anbieter/fulfillment-box", "destination": "/anbieter/warehousing1", "statusCode": 301 },
+    { "source": "/anbieter/alaiko", "destination": "/anbieter/zenfulfillment", "statusCode": 301 },
+    { "source": "/anbieter/logward", "destination": "/anbieter", "statusCode": 301 },
+    { "source": "/anbieter/trademarkvault", "destination": "/anbieter", "statusCode": 301 },
     {
       "source": "/pricing",
       "destination": "/preise",
@@ -245,7 +252,7 @@
     { "source": "/playbooks", "destination": "/app-shell.html" },
     { "source": "/playbook/preview/:slug", "destination": "/app-shell.html" },
     { "source": "/playbook/:runId", "destination": "/app-shell.html" },
-    { "source": "/anbieter", "destination": "/app-shell.html" },
+    { "source": "/cockpit/anbieter", "destination": "/app-shell.html" },
     { "source": "/anbieter/:slug", "destination": "/app-shell.html" },
     { "source": "/felix", "destination": "/app-shell.html" },
     { "source": "/felix/chats", "destination": "/app-shell.html" },

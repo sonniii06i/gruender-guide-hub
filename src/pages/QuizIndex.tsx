@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, CheckCircle2, Clock, Gift, Sparkles, Trophy, Zap, ClipboardList } from "lucide-react";
+import { ArrowRight, CheckCircle2, Clock, Gift, Sparkles, Trophy, Zap, ClipboardList } from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { HubNav } from "@/components/landing/HubNav";
 import { AdaptiveAppShell } from "@/components/AdaptiveAppShell";
@@ -91,7 +91,7 @@ const QuizIndex = () => {
       }
       seo={
         <Seo
-          title={`${QUIZZES.length} Interaktive Gründer-Quizze & Umfragen (mit Rabatt) | GründerX`}
+          title={`${QUIZZES.length} Gründer-Quizze & Umfragen (mit Rabatt) | GründerX`}
           description="Gründertyp, Rechtsform, Steuer-Quiz, US-Amex-Check, U18-Check, Website- & App-Quiz, Shop-Check, Förderung und 3 Gründer-Umfragen mit Aktions-Rabatt."
           path="/quiz"
           jsonLd={jsonLd}
@@ -105,7 +105,7 @@ const QuizIndex = () => {
           <div className="flex flex-wrap items-center justify-between gap-2 text-xs font-semibold text-foreground tabular">
             <span className="inline-flex items-center gap-1.5 text-primary">
               <Zap className="h-4 w-4 text-brand-green" aria-hidden="true" />
-              Dein Quiz-Fortschritt im Cockpit
+              Dein Quiz-Fortschritt im Dashboard
             </span>
             <span className="text-brand-green">
               {doneCount} von {QUIZZES.length} abgeschlossen

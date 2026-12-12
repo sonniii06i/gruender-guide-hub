@@ -15,7 +15,7 @@ import {
   Paperclip,
   ArrowUpRight,
   Lightbulb,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { EmptyState, Field, ResultPanel, ToneBadge, ToolLayout, ToolSection, selectCls } from "@/components/cockpit/kit";
 
 type Anhang = { id: string; name: string; typ: string; bemerkung: string };
@@ -81,7 +81,7 @@ const CHECKLIST_GROUPS: { gruppe: string; items: { key: string; label: string; t
       { key: "reisekosten", label: "Reisekosten + Bewirtungs-Logger (Pauschalen + 70% BA)", tool: "Reisekosten-Logger", route: "/cockpit/reisekosten-logger" },
       { key: "kfz", label: "Kfz-Methodenwahl (1%-Regel oder Fahrtenbuch)", tool: "Kfz-Optimizer", route: "/cockpit/kfz-optimizer" },
       { key: "crypto", label: "Crypto-Trades mit FIFO-Veräußerungsgewinn", tool: "Crypto-Steuer", route: "/cockpit/crypto-steuer" },
-      { key: "iab", label: "IAB-Anträge / Auflösungen", tool: "Steuer-Cockpit", route: "/cockpit/steuer" },
+      { key: "iab", label: "IAB-Anträge / Auflösungen", tool: "Steuer-Dashboard", route: "/cockpit/steuer" },
       { key: "marge", label: "Multi-Channel-Margen-Übersicht (für KPIs)", tool: "Marge-Tracker", route: "/cockpit/marge-tracker" },
     ],
   },

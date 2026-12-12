@@ -1,4 +1,4 @@
-import { BadgeCheck } from "lucide-react";
+import { BadgeCheck } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, b, DISCLAIMER } from "./types";
 
 // USt-IdNr beantragen (29.10.2026): Bedarfs-Check, richtiger Antragsweg und
@@ -340,6 +340,7 @@ export const ustIdNrConfig: ToolConfig = {
     { to: "/elster-zertifikat-beantragen", label: "ELSTER-Zertifikat beantragen: Zugang für den Fragebogen" },
     { to: "/steuertermine-2027", label: "Steuertermine 2027: Voranmeldung, ZM und OSS-Fristen" },
     { to: "/ratgeber/steuernummer-beantragen", label: "Steuernummer beantragen" },
+    { to: "/kleinunternehmer-rechner", label: "Kleinunternehmer-Rechner: Lohnt sich die Umsatzsteuer?" },
     { to: "/tools/kleinunternehmer-waechter", label: "Kleinunternehmer-Grenze 2026 im Blick" },
     { to: "/tools/ust-rechner", label: "USt-Rechner: § 19, § 13b und OSS" },
     { to: "/tools/rechnungs-generator", label: "Rechnung mit USt-IdNr erstellen" },

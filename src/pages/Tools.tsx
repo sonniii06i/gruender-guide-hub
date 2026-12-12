@@ -4,7 +4,7 @@ import { Footer } from "@/components/landing/Footer";
 import { Seo } from "@/components/Seo";
 import { HubNav } from "@/components/landing/HubNav";
 import { PageHeader } from "@/components/landing/PageHeader";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/icons/gx";
 import { CATEGORIES, LANDING_TOOLS } from "@/data/features";
 
 const SITE = "https://gruenderx.de";

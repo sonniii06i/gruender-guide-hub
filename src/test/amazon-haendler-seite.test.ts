@@ -57,18 +57,18 @@ describe("/amazon-haendler", () => {
     };
     const papier = satz("papier");
     const kunststoff = satz("kunststoff");
-    expect(src).toContain("Math.max(75, low)");
+    expect(src).toContain("Math.max(KLEINMENGEN_AB, low)");
     const spanne = (kgPapier: number, kgKunststoff: number) => ({
-      low: Math.max(75, kgPapier * papier.low + kgKunststoff * kunststoff.low),
-      high: Math.max(75, kgPapier * papier.high + kgKunststoff * kunststoff.high),
+      low: Math.max(39, kgPapier * papier.low + kgKunststoff * kunststoff.low),
+      high: Math.max(39, kgPapier * papier.high + kgKunststoff * kunststoff.high),
     });
     const klein = spanne(200, 15); // 1.000 Pakete × (200 g Karton + 15 g Folie)
     const gross = spanne(1000, 75); // 5.000 Pakete
-    expect(Math.round(klein.low)).toBe(75);
+    expect(Math.round(klein.low)).toBe(52);
     expect(Math.round(klein.high)).toBe(83);
     expect(Math.round(gross.low)).toBe(259);
     expect(Math.round(gross.high)).toBe(414);
-    expect(z.beispiel!.punkte[0]).toContain("75 bis rund 83 €");
+    expect(z.beispiel!.punkte[0]).toContain("52 bis rund 83 €");
     expect(z.beispiel!.punkte[1]).toContain("259 bis 414 €");
     expect(z.beispiel!.text).toContain("200 kg");
     expect(z.beispiel!.text).toContain("15 kg");

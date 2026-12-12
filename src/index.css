@@ -352,3 +352,84 @@
     border-color: hsl(var(--primary) / 0.35);
   }
 }
+
+/* Interaktive Duolingo-Mikro-Animationen (GPU-only transform/opacity, respektiert prefers-reduced-motion) */
+@keyframes gx-enter-modal {
+  from {
+    opacity: 0;
+    transform: scale(0.95) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes gx-enter-toast {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes gx-xp-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.92);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.96);
+  }
+}
+
+@keyframes gx-felix-nudge {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  35% {
+    transform: scale(0.95) rotate(-2.5deg);
+  }
+  70% {
+    transform: scale(1.03) rotate(1.5deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .gx-animate-modal {
+    animation: gx-enter-modal 240ms var(--ease-out) both;
+  }
+  .gx-animate-toast {
+    animation: gx-enter-toast 240ms var(--ease-out) both;
+  }
+  .gx-animate-xp-pop {
+    animation: gx-xp-pop 1250ms var(--ease-out) both;
+  }
+  .gx-animate-felix-tap {
+    animation: gx-felix-nudge 260ms var(--ease-out) both;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gx-animate-modal,
+  .gx-animate-toast,
+  .gx-animate-xp-pop,
+  .gx-animate-felix-tap {
+    animation: none;
+  }
+}

@@ -40,7 +40,7 @@ const AGB = () => (
         <strong>Wichtiger Hinweis:</strong> GründerX ist <em>keine Rechts- oder Steuerberatung</em>.
         Die Plattform liefert Orientierung, Strukturhilfe und KI-gestützte Erstanalysen –
         verbindliche Beratung übernehmen weiter Steuerberater:innen und Rechtsanwält:innen.
-        Beachte das insbesondere bei den Funktionen Felix-Chat, Steuer-Cockpit und Rechtsform-Wizard.
+        Beachte das insbesondere bei den Funktionen Felix-Chat, Steuer-Dashboard und Rechtsform-Wizard.
       </div>
 
       <h2 className="mt-10 mb-3 text-xl font-semibold md:text-2xl">§ 1 Geltungsbereich, Vertragspartner, Begriffe</h2>
@@ -58,7 +58,7 @@ const AGB = () => (
       <ul>
         <li><strong>Playbooks</strong> für GmbH-, UG-, Holding-, Einzelunternehmen-, Kleinunternehmer- und internationale Gründungen (US-LLC etc.)</li>
         <li><strong>Felix-Chat</strong> (KI-Assistent auf Basis von Google Gemini via Lovable AI Gateway)</li>
-        <li><strong>Steuer-Cockpit</strong> (Frist-Kalender, IAB-Rechner, Quartals-Schätzung, Brutto/Netto)</li>
+        <li><strong>Steuer-Dashboard</strong> (Frist-Kalender, IAB-Rechner, Quartals-Schätzung, Brutto/Netto)</li>
         <li><strong>Rechtsform-Wizard</strong></li>
         <li><strong>Anbieter-Vergleich</strong> mit Stärken/Schwächen-Analyse aus Reddit + DTC-Communities ({ANBIETER_ANZAHL} Anbieter in {ANBIETER_KATEGORIEN} Kategorien, monatliches Audit)</li>
         <li><strong>Notar-Finder</strong> (OpenStreetMap) inkl. Notar-Vorbereitungs-Fragebogen</li>
@@ -66,7 +66,7 @@ const AGB = () => (
       </ul>
       <p>(2) Inhalte werden laufend aktualisiert. Wir behalten uns vor, Funktionen zu ergänzen, anzupassen oder einzustellen, sofern der Kernumfang erhalten bleibt.</p>
       <p>
-        (3) <strong>Keine Rechts- oder Steuerberatung:</strong> Felix-Chat, Wizard, Cockpit und alle weiteren Funktionen erbringen keine Rechtsdienstleistung
+        (3) <strong>Keine Rechts- oder Steuerberatung:</strong> Felix-Chat, Wizard, Dashboard und alle weiteren Funktionen erbringen keine Rechtsdienstleistung
         i. S. d. RDG und keine geschäftsmäßige Hilfeleistung in Steuersachen i. S. d. StBerG. Konkrete Beratung übernehmen
         zugelassene Steuerberater:innen und Rechtsanwält:innen.
       </p>
@@ -194,7 +194,7 @@ const AGB = () => (
       </p>
       <ul>
         <li>fehlerhaften, unvollständigen oder veralteten KI-Antworten von Felix</li>
-        <li>Steuer- oder Rechtsentscheidungen, die du auf Basis von Cockpit, Wizard, Playbooks oder Felix-Chat triffst</li>
+        <li>Steuer- oder Rechtsentscheidungen, die du auf Basis von Dashboard, Wizard, Playbooks oder Felix-Chat triffst</li>
         <li>Daten im Anbieter-Vergleich (Preise, Konditionen, Rabatt-Codes) – diese stammen teilweise aus automatisierten Audit-Routinen und sind vor verbindlichem Abschluss selbst zu prüfen</li>
       </ul>
       <p>

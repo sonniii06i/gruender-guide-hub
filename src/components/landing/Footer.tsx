@@ -52,6 +52,7 @@ const COLUMNS: { title: string; links: { to: string; label: string; native?: boo
       { to: "/ust-id-beantragen", label: "USt-ID beantragen" },
       { to: "/elster-zertifikat-beantragen", label: "ELSTER-Zertifikat beantragen" },
       { to: "/gewerbe-abmelden", label: "Gewerbe abmelden (GewA 3)" },
+      { to: "/kleinunternehmer-rechner", label: "Kleinunternehmer-Rechner" },
       { to: "/steuertermine-2027", label: "Steuertermine 2027" },
       { to: "/influencer-steuer-check", label: "Influencer-Steuer-Check" },
       { to: "/tiktok-shop-checkliste", label: "TikTok-Shop-Checkliste" },
@@ -85,7 +86,7 @@ export const Footer = () => (
             <span className="text-lg font-bold tracking-tight text-primary">GründerX</span>
           </Link>
           <p className="max-w-xs text-sm leading-relaxed text-muted-foreground">
-            Das Lern- &amp; Gründungs-Cockpit für Website, App, Gewerbe, Steuern und US-Setup. In der richtigen Reihenfolge.
+            Das Lern- &amp; Gründungs-Dashboard für Website, App, Gewerbe, Steuern und US-Setup. In der richtigen Reihenfolge.
           </p>
         </div>
 
@@ -124,7 +125,12 @@ export const Footer = () => (
 
       <div className="mt-10 flex flex-col justify-between gap-2 border-t border-border pt-6 text-xs text-muted-foreground md:flex-row">
         <span>© {new Date().getFullYear()} GründerX. Alle Rechte vorbehalten.</span>
-        <span>Gebaut in Deutschland · Software, keine Steuer- oder Rechtsberatung</span>
+        <span>
+          Gebaut in Deutschland · Software, keine Steuer- oder Rechtsberatung ·{" "}
+          <Link to="/en" hrefLang="en" lang="en" className="underline hover:text-primary">
+            English
+          </Link>
+        </span>
       </div>
       <p className="mt-3 max-w-4xl text-[11px] leading-relaxed text-muted-foreground">
         <strong className="font-semibold text-foreground">*Affiliate-Hinweis:</strong> Manche Links auf dieser Seite sind Partner-Links. Bei einem

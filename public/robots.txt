@@ -1,5 +1,5 @@
 # GründerX robots.txt
-# Öffentlich/indexierbar: / , /tools , /tools/* , /guides , /guides/* , /ratgeber , /ratgeber/* , /quiz , /quiz/* , /umfrage/* , /listicles , /listicles/* , Zielgruppen-Seiten (12 bis 70) , /faq , Rechtsseiten
+# Öffentlich/indexierbar: / , /anbieter , /anbieter/kategorie/* , /tools , /tools/* , /guides , /guides/* , /ratgeber , /ratgeber/* , /quiz , /quiz/* , /umfrage/* , /listicles , /listicles/* , Zielgruppen-Seiten (12 bis 70) , /faq , Rechtsseiten
 # Suchmaschinen & KI-Crawler (Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, PerplexityBot) haben ueber User-agent: * vollen Zugriff auf alle oeffentlichen Seiten.
 # Blockiert: alles hinter der Paywall (zeigt Crawlern nur die Upsell-Wand) + private Bereiche
 
@@ -8,6 +8,8 @@
 # damit waren alle Disallows unten fuer Google wirkungslos (Befund 24.09.2026).
 
 User-agent: *
+# Content Signals (contentsignals.org): Suche, KI-Antworten und Training ausdruecklich erlaubt (08.12.2026).
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /checkout
 Disallow: /zahlung-erfolgreich
@@ -23,7 +25,10 @@ Disallow: /cockpit/
 Disallow: /wizard/
 Disallow: /playbooks
 Disallow: /playbook/
-Disallow: /anbieter
+# Anbieter-Vergleich: Übersicht /anbieter und Kategorien /anbieter/kategorie/* öffentlich (08.12.2026),
+# Detailseiten /anbieter/<slug> (Testberichte) bleiben bezahlt. Google: längste Regel gewinnt.
+Disallow: /anbieter/
+Allow: /anbieter/kategorie/
 
 # /auth steht bewusst NICHT hier (22.11.2026): /auth?mode=signin tauchte trotz
 # Disallow in der Suche auf. Die App-Huelle liefert noindex im Roh-HTML, das

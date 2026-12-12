@@ -1,6 +1,6 @@
 import { useMemo, useState, type FormEvent } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, BellRing, CalendarClock, CheckCircle2, ExternalLink, MapPin, Search, Sparkles, Trophy } from "lucide-react";
+import { ArrowRight, BellRing, CalendarClock, CheckCircle2, ExternalLink, MapPin, Search, Sparkles, Trophy } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Seo } from "@/components/Seo";
@@ -336,7 +336,7 @@ export default function GruenderChancen() {
                   </>
                 }
               >
-                Pitch-Deck, Finanzplan und Businessplan baust du im GründerX-Cockpit Schritt für Schritt mit Felix.
+                Pitch-Deck, Finanzplan und Businessplan baust du im GründerX-Dashboard Schritt für Schritt mit Felix.
               </CtaBand>
 
               <PublicSection title="Häufige Fragen">

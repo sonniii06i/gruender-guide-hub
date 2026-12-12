@@ -28,7 +28,7 @@ import {
   ToolSection,
   selectCls,
 } from "@/components/cockpit/kit";
-import { Lightbulb, Clock, Calculator, HelpCircle, TrendingUp, Wallet, ArrowRight, ChevronDown } from "lucide-react";
+import { Lightbulb, Clock, Calculator, HelpCircle, TrendingUp, Wallet, ArrowRight, ChevronDown } from "@/components/icons/gx";
 import { progressionESt, solZ as solZAuf, GEWST_MESSZAHL, GEWST_FREIBETRAG_NATUERLICH, GEWST_ANRECHNUNG_FAKTOR } from "@/lib/germanTax";
 
 const MINDEST_BEMESSUNG_GKV_MONAT_2026 = 1318.33;

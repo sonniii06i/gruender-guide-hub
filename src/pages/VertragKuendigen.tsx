@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
-import { CheckCircle2, FileX, ShieldCheck } from "lucide-react";
+import { CheckCircle2, FileX, ShieldCheck } from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { AdaptiveAppShell } from "@/components/AdaptiveAppShell";
 import { Button } from "@/components/ui/button";

@@ -47,7 +47,7 @@ import {
   ArrowLeft,
   ArrowRight,
   HardDrive,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { PDFDocument } from "pdf-lib";
 import { WZ_2008, WZ_GRUPPEN, type WzEntry, type WzGruppe } from "@/data/wz2008";
 

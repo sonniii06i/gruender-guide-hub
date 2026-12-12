@@ -1,5 +1,5 @@
 import { Link, Navigate } from "react-router-dom";
-import { ArrowRight, ArrowUpRight, BadgeCheck, CalendarDays, Calculator, FileSpreadsheet, FileText, Gift, Info, Package, PlugZap, Receipt, ShoppingBag, Sparkles, Store, TrendingUp, type LucideIcon } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BadgeCheck, CalendarDays, Calculator, FileSpreadsheet, FileText, Gift, Info, Package, PlugZap, Receipt, ShoppingBag, Sparkles, Store, TrendingUp, type LucideIcon } from "@/components/icons/gx";
 import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { Seo } from "@/components/Seo";
@@ -126,7 +126,7 @@ const ZielgruppeLanding = ({ slug }: { slug: string }) => {
           secondary={{ to: "/preise", label: "Preise ansehen" }}
           trust={["Monatlich kündbar", "Server in Frankfurt am Main", `${TOOL_COUNT} Tools & Wizards`]}
         >
-          <ScreenshotFrame shot={SCREENS[z.screen]} priority caption="Echte Ansicht aus dem GründerX-Cockpit" />
+          <ScreenshotFrame shot={SCREENS[z.screen]} priority caption="Echte Ansicht aus dem GründerX-Dashboard" />
         </HeroCentered>
 
         {z.antwort && (
@@ -281,7 +281,7 @@ const ZielgruppeLanding = ({ slug }: { slug: string }) => {
           <div className="container max-w-6xl px-4">
             <SectionHead
               eyebrow="Tools"
-              title={z.toolsTitel ?? <>Drei Tools gratis.<br className="hidden md:block" /> Der Rest im Cockpit.</>}
+              title={z.toolsTitel ?? <>Drei Tools gratis.<br className="hidden md:block" /> Der Rest im Dashboard.</>}
               lead={z.toolsLead ?? "Starte ohne Konto mit einem der Gratis-Tools. Im Abo kommen die Wizards dazu, die dich durch die Formulare führen."}
             />
             <BentoGrid items={bento} />
@@ -292,7 +292,7 @@ const ZielgruppeLanding = ({ slug }: { slug: string }) => {
           <SectionHead eyebrow="Ablauf" title={z.wegHeading} />
           <StepsPath
             steps={z.weg}
-            note="Die vollständigen Schritte mit Checklisten, ausfüllbaren Formularen und Direkt-Links zu den Ämtern findest du im GründerX-Cockpit."
+            note="Die vollständigen Schritte mit Checklisten, ausfüllbaren Formularen und Direkt-Links zu den Ämtern findest du im GründerX-Dashboard."
           />
         </section>
 

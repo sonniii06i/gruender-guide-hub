@@ -181,7 +181,7 @@ const zahl = (a: Record<string, unknown>, k: string, min: number, max: number) =
 
 const fuss = (pfad: string) =>
   `\n\nAngaben ohne Gewähr, bitte beim Veranstalter bzw. Anbieter prüfen. Mehr auf GründerX: ${utm(pfad)}\n` +
-  `Alle Gründer-Tools (Gründungszuschuss, Finanzplan, Rechtsform, Steuern) im GründerX-Cockpit: ${utm("/preise")}`;
+  `Alle Gründer-Tools (Gründungszuschuss, Finanzplan, Rechtsform, Steuern) im GründerX-Dashboard: ${utm("/preise")}`;
 
 type Ergebnis = [string, Record<string, unknown>];
 

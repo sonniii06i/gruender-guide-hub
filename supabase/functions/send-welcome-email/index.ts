@@ -80,7 +80,7 @@ Deno.serve(async (req) => {
         ["Lass die Pflichten einmal durchprüfen",
          "Brauche ich ein Gewerbe? Bin ich über der Schwelle? Fehlt mir LUCID, " +
          "WEEE oder eine CE-Erklärung? Drei Minuten je Check, und du weißt es."],
-        ["Richte das Steuer-Cockpit ein",
+        ["Richte das Steuer-Dashboard ein",
          "USt-Voranmeldung, EÜR, BWA und Fristen an einer Stelle. Wer das einmal " +
          "eingerichtet hat, sucht am Quartalsende nichts mehr zusammen."],
       ]),
@@ -101,7 +101,7 @@ Deno.serve(async (req) => {
       "Die ersten drei Schritte:",
       "1. Frag Felix, was dich gerade blockiert — unbegrenzt im Chat.",
       "2. Lass die Pflichten pruefen: Gewerbe, Schwellen, LUCID, WEEE, CE.",
-      "3. Richte das Steuer-Cockpit ein: USt, EUER, BWA, Fristen.",
+      "3. Richte das Steuer-Dashboard ein: USt, EUER, BWA, Fristen.",
       "",
       "Rechnungen und Kuendigung findest du im Kundenportal unter",
       "„Abo verwalten“. Jederzeit zum Ende der Abrechnungsperiode kuendbar.",

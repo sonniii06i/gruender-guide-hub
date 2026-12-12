@@ -45,7 +45,7 @@ export function setHapticsEnabled(enabled: boolean): void {
 export function hapticSelection(): void {
   if (!isHapticsEnabled()) return;
   try {
-    void getHaptics()?.selectionChanged?.();
+    void Promise.resolve(getHaptics()?.selectionChanged?.()).catch(() => undefined);
   } catch {
     /* ignore */
   }
@@ -55,7 +55,27 @@ export function hapticSelection(): void {
 export function hapticLight(): void {
   if (!isHapticsEnabled()) return;
   try {
-    void getHaptics()?.impact?.({ style: "LIGHT" });
+    void Promise.resolve(getHaptics()?.impact?.({ style: "LIGHT" })).catch(() => undefined);
+  } catch {
+    /* ignore */
+  }
+}
+
+/** Spürbarer Impuls für Meilensteine und wichtige Aktionen. */
+export function hapticMedium(): void {
+  if (!isHapticsEnabled()) return;
+  try {
+    void Promise.resolve(getHaptics()?.impact?.({ style: "MEDIUM" })).catch(() => undefined);
+  } catch {
+    /* ignore */
+  }
+}
+
+/** Sanfter Hinweis-Impuls bei einer falschen Quiz-Antwort. */
+export function hapticWarning(): void {
+  if (!isHapticsEnabled()) return;
+  try {
+    void Promise.resolve(getHaptics()?.notification?.({ type: "WARNING" })).catch(() => undefined);
   } catch {
     /* ignore */
   }
@@ -65,7 +85,7 @@ export function hapticLight(): void {
 export function hapticSuccess(): void {
   if (!isHapticsEnabled()) return;
   try {
-    void getHaptics()?.notification?.({ type: "SUCCESS" });
+    void Promise.resolve(getHaptics()?.notification?.({ type: "SUCCESS" })).catch(() => undefined);
   } catch {
     /* ignore */
   }

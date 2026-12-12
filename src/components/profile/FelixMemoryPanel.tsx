@@ -3,7 +3,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { Button } from "@/components/ui/button";
 import { EmptyState, ToneBadge, ToolSection, type Tone } from "@/components/cockpit/kit";
-import { Brain, Trash2, Loader2, RefreshCw, Info } from "lucide-react";
+import { Brain, Trash2, Loader2, RefreshCw, Info } from "@/components/icons/gx";
 import { toast } from "sonner";
 
 interface MemoryRow {

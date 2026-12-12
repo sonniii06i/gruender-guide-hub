@@ -32,7 +32,7 @@ import {
   Wrench,
   FileX,
   Sparkles,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { useRole } from "@/hooks/useRole";
 import { useRadarZaehler } from "@/lib/eventRadar";
 import { LANDING_TOOLS } from "@/data/features";
@@ -157,7 +157,7 @@ export function AppSidebar() {
           {!collapsed && (
             <div className="flex flex-col leading-tight">
               <span className="text-[15px] font-bold tracking-tight text-primary">GründerX</span>
-              <span className="text-[11px] font-medium text-muted-foreground">Cockpit</span>
+              <span className="text-[11px] font-medium text-muted-foreground">Dashboard</span>
             </div>
           )}
         </Link>
@@ -173,8 +173,8 @@ export function AppSidebar() {
               <Item to="/dashboard" icon={LayoutDashboard} label="Übersicht" active={pathname === "/dashboard" && !search} />
               <Item to="/playbooks" icon={GraduationCap} label="Kurse & Guides" hint="Alle 81 Kurse" active={isKurse} dataTour="gruppe-lernen" />
               <Item to="/dashboard?view=tools" icon={Wrench} label="Tools & Rechner" hint="90 Rechner & Wizards" active={isTools} dataTour="gruppe-werkzeuge" />
-              <Item to="/cockpit/steuer" icon={Calculator} label="Steuern & Fristen" hint="Steuer-Cockpit & Kalender" active={isSteuer} />
-              <Item to="/anbieter" icon={Trophy} label="Anbieter-Vergleich" hint={`${ANBIETER_ANZAHL} Anbieter`} active={pathname === "/anbieter" || pathname.startsWith("/anbieter/")} />
+              <Item to="/cockpit/steuer" icon={Calculator} label="Steuern & Fristen" hint="Steuer-Dashboard & Kalender" active={isSteuer} />
+              <Item to="/cockpit/anbieter" icon={Trophy} label="Anbieter-Vergleich" hint={`${ANBIETER_ANZAHL} Anbieter`} active={pathname === "/cockpit/anbieter" || pathname.startsWith("/anbieter/")} />
               <Item to="/felix" icon={MessageSquare} label="Felix fragen" hint="KI-Co-Pilot & Chats" active={pathname === "/felix" || pathname.startsWith("/felix/")} />
               {isAdmin && <Item to="/admin" icon={Shield} label="Admin" active={pathname === "/admin"} />}
             </SidebarMenu>

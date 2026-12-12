@@ -200,7 +200,7 @@ export const TOOL_COPY: Record<string, LandingCopy> = {
   "fse-wizard": {
     "seoTitle": "FsE-Begleiter: Fragebogen steuerliche Erfassung",
     "seoDescription": "Den ELSTER-Fragebogen zur steuerlichen Erfassung Feld für Feld erklärt, inkl. Empfehlungen zu Kleinunternehmer, EÜR & Ist-Versteuerung.",
-    "lead": "Ein Walkthrough durch alle 22 Teilseiten und rund 300 Felder des ELSTER-Fragebogens zur steuerlichen Erfassung, du füllst direkt in ELSTER aus, diese Seite erklärt parallel jedes Feld.",
+    "lead": "Ein Walkthrough durch alle 24 Teilseiten des ELSTER-Fragebogens zur steuerlichen Erfassung für Einzelunternehmen, mit den Zeilennummern aus ELSTER. Du füllst direkt in ELSTER aus, diese Seite erklärt parallel jedes Feld.",
     "urgency": "Der Fragebogen zur steuerlichen Erfassung entscheidet über Weichen, die du jahrelang spürst: Kleinunternehmer nach §19, EÜR oder Bilanz, Soll- oder Ist-Versteuerung. Ein falsches Kreuz hier kostet dich später Liquidität oder unnötigen Aufwand. Der FsE-Begleiter von GründerX führt dich Feld für Feld durch und gibt dir bei den vier bindenden Entscheidungen eine klare Empfehlung.",
     "outcomes": [
       "Verständnis jedes einzelnen FsE-Felds in ELSTER-Reihenfolge",
@@ -914,12 +914,12 @@ export const TOOL_COPY: Record<string, LandingCopy> = {
   },
   "lucid-wizard": {
     "seoTitle": "Verpackungslizenz-Rechner 2026: Kosten & duale Systeme",
-    "seoDescription": "LUCID-Verpackungslizenz schnell berechnen: Material-Mengen eingeben, Kostenspanne & Anbieter-Empfehlung aus 9 dualen Systemen erhalten. Tarife 2026.",
-    "lead": "Was eine Verpackungslizenz kostet, hängt von Material und Jahresmenge ab. Der Rechner schätzt in 5 Schritten die Kostenspanne für deine Mengen und vergleicht 9 duale Systeme, mit Tarifen 2026.",
+    "seoDescription": "LUCID-Verpackungslizenz schnell berechnen: Material-Mengen eingeben, Kostenspanne & Anbieter-Empfehlung aus 10 dualen Systemen erhalten. Tarife 2026.",
+    "lead": "Was eine Verpackungslizenz kostet, hängt von Material und Jahresmenge ab. Der Rechner schätzt in 5 Schritten die Kostenspanne für deine Mengen und vergleicht die 10 dualen Systeme, mit Tarifen 2026. Wer seinen Vertrag vor dem 12. August 2026 geschlossen hat, sollte ihn für 2027 prüfen: Alte Systembeteiligungen gelten längstens bis 31. Dezember 2026 (§ 68 Abs. 1 VerpackDG).",
     "urgency": "Ohne LUCID-Registrierung und Lizenzierung drohen Verkaufsverbote und Bußgelder, und Marktplätze sperren nicht registrierte Händler. Je länger du Mengen ohne Lizenz verschickst, desto höher das Risiko. Berechne deine Verpackungslizenz jetzt mit GründerX und werde sauber compliant.",
     "outcomes": [
       "Konkrete Kostenspanne für deine Verpackungslizenz nach Material-Mengen",
-      "Empfehlung des passenden dualen Systems aus 9 Anbietern",
+      "Empfehlung des passenden dualen Systems aus 10 Anbietern",
       "Aktuelle Tarife 2026 als Kalkulationsgrundlage",
       "Klarheit über deine LUCID-Pflichten vor dem Verkaufsstart"
     ],

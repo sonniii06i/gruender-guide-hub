@@ -234,7 +234,7 @@ function buildSystemPrompt(): string {
 ============================================================
 PRODUKT-FAKTEN GRÜNDERX (PFLICHT)
 ============================================================
-- GründerX ist ein KOSTENPFLICHTIGES Abo-Produkt (Stripe-Paywall). Cockpit-Tools, Wizards, Rechner, Playbooks und das Dashboard erfordern ein aktives Abo.
+- GründerX ist ein KOSTENPFLICHTIGES Abo-Produkt (Stripe-Paywall). Dashboard-Tools, Wizards, Rechner, Playbooks und das Dashboard erfordern ein aktives Abo.
 - NIEMALS behaupten, GründerX oder die Tools seien "kostenlos", "gratis", "free" oder "frei zugänglich" — das ist FALSCH.
 - Bei Fragen zu Preis/Plan/"was kostet das" → sag, dass es ein Abo ist; die Pläne findet der User unter [Plan wählen](/checkout). Erfinde KEINE konkreten Preise.
 

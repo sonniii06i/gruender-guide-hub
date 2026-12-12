@@ -1,4 +1,4 @@
-import { ShoppingBag } from "lucide-react";
+import { ShoppingBag } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, b, DISCLAIMER } from "./types";
 
 // TikTok-Shop-Checkliste (25.10.2026): persönliche Reihenfolge der Pflichten vor dem

@@ -9,7 +9,7 @@ import {
   Trophy,
   Wrench,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { SectionHead } from "@/components/marketing/Marketing";
 import { ANBIETER_ANZAHL, GUIDE_COUNT, TOOL_COUNT } from "@/data/kennzahlen";
 
@@ -21,7 +21,7 @@ export const Features = () => (
   <section id="features" className="border-t border-border bg-white py-16 md:py-24">
     <div className="container max-w-6xl px-4">
       <SectionHead
-        eyebrow="Wie das Cockpit funktioniert"
+        eyebrow="Wie das Dashboard funktioniert"
         title="Kein PDF-Friedhof. Ein echtes Arbeits-System."
         lead="Kurse, direkte Eingabe-Fenster, Rechner, Quizze, Anbieter-Vergleich und Felix greifen ineinander, damit du am Ende umgesetzt hast."
       />
@@ -143,7 +143,7 @@ export const Features = () => (
           </div>
         </Link>
 
-        {/* Kachel 5: 210 Anbieter-Vergleich */}
+        {/* Kachel 5: Anbieter-Vergleich */}
         <Link
           to="/anbieter"
           className="gx-card gx-card-hover press flex flex-col justify-between gap-4 p-6 lg:col-span-4"

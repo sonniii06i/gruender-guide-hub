@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, Wrench, ListChecks, BookOpen, FileText, BookA } from "lucide-react";
+import { ArrowRight, Wrench, ListChecks, BookOpen, FileText, BookA } from "@/components/icons/gx";
 
 const ALL = {
   tools: { to: "/tools", icon: Wrench, title: "Alle Tools", desc: "Rechner, Wizards & Checks fürs Gründen" },

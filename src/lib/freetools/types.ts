@@ -1,4 +1,4 @@
-import type { LucideIcon } from "lucide-react";
+import type { LucideIcon } from "@/components/icons/gx";
 
 // Free-Tools-Funnel für GründerX: kostenlose Gründer-Tools als Lead-Magnet.
 // Multi-Step-Wizard → finales Dokument gegen E-Mail-Adresse (kein Konto,

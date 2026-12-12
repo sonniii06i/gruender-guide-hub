@@ -1,4 +1,4 @@
-import { FileText } from "lucide-react";
+import { FileText } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, DISCLAIMER } from "./types";
 
 const BRANCHE_LABEL: Record<string, string> = {
@@ -230,7 +230,7 @@ export const businessplanConfig: ToolConfig = {
     faqs: [
       {
         q: "Ist der Businessplan-Generator kostenlos?",
-        a: "Der Businessplan ist kostenlos: Du bekommst das Ergebnis samt PDF – ohne Konto, ohne E-Mail-Adresse und ohne Zahlung, so oft du willst. Die übrigen Tools und Guides im Cockpit gibt es im GründerX-Abo.",
+        a: "Der Businessplan ist kostenlos: Du bekommst das Ergebnis samt PDF – ohne Konto, ohne E-Mail-Adresse und ohne Zahlung, so oft du willst. Die übrigen Tools und Guides im Dashboard gibt es im GründerX-Abo.",
       },
       {
         q: "Reicht der Businessplan für den Gründungszuschuss oder die Bank?",

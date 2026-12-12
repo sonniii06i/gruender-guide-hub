@@ -24,7 +24,7 @@ import {
   Building2,
   FileCheck,
   Target,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   VERSICHERUNGEN,
   BERUFSBILD_LABELS,

@@ -11,43 +11,50 @@ import {
   FileText,
   Download,
   ArrowUpRight,
-  Building2,
-  Calculator,
-  Globe2,
-  ShoppingBag,
   History,
   Plus,
   Copy,
   Check,
-} from "lucide-react";
+} from "@/components/icons/gx";
+import { MOOD_FACE } from "@/lib/mascotMood";
+import {
+  Buildings,
+  Calculator as PhCalculator,
+  GlobeHemisphereWest,
+  ShoppingBag as PhShoppingBag,
+} from "@/components/icons/phosphor";
+import type { Icon as PhosphorIcon } from "@/components/icons/phosphor";
 import ReactMarkdown from "react-markdown";
 import type { Components } from "react-markdown";
 import { toast } from "sonner";
 import { notifyConversationsChanged } from "@/hooks/useFelixConversations";
 import { readProfileCache } from "@/lib/profileCache";
 import { markValueEvent } from "@/utils/valueEvent";
+import { readGamification } from "@/lib/gamification";
+import { getChatEmptyLine, MOOD_ASSET } from "@/lib/mascotMood";
+import { Mascot } from "@/components/landing/Mascot";
 
 type Msg = { role: "user" | "assistant"; content: string };
 
-const SUGGESTIONS: { tag: string; icon: typeof Building2; text: string }[] = [
+const SUGGESTIONS: { tag: string; icon: PhosphorIcon; text: string }[] = [
   {
     tag: "Rechtsform",
-    icon: Building2,
+    icon: Buildings,
     text: "Soll ich UG oder GmbH gründen bei 80k € Gewinn?",
   },
   {
     tag: "Holding & Steuern",
-    icon: Calculator,
+    icon: PhCalculator,
     text: "Wie funktioniert der § 8b KStG bei Holdings?",
   },
   {
     tag: "E-Commerce",
-    icon: ShoppingBag,
+    icon: PhShoppingBag,
     text: "Was muss ich für Amazon FBA in DE anmelden?",
   },
   {
     tag: "US-Setup",
-    icon: Globe2,
+    icon: GlobeHemisphereWest,
     text: "Lohnt sich eine US-LLC für mein SaaS?",
   },
 ];
@@ -120,6 +127,12 @@ const FelixChat = () => {
   const [firstName, setFirstName] = useState<string | null>(
     () => readProfileCache(user?.id)?.first_name ?? null,
   );
+  const emptyMood = getChatEmptyLine(readGamification(user?.id));
+  const headerFace = streaming
+    ? MOOD_FACE.working
+    : fehler
+      ? MOOD_FACE.overwhelmed
+      : MOOD_FACE[emptyMood.mood];
   const scrollRef = useRef<HTMLDivElement>(null);
   const loadedConvRef = useRef<string | null>(null);
   const liveConvRef = useRef<string | null>(convId);
@@ -339,11 +352,11 @@ const FelixChat = () => {
           <div className="flex min-w-0 items-center gap-2.5">
             <div className="relative">
               <img
-                src="/mascots/felix-face-192.webp"
+                src={headerFace}
                 alt="Felix"
                 width={34}
                 height={34}
-                className="h-8 w-8 rounded-xl border border-border bg-secondary/50 object-contain p-0.5"
+                className="h-8 w-8 rounded-xl border border-border bg-secondary/50 object-cover"
               />
               <span
                 className="absolute -bottom-0.5 -right-0.5 h-2.5 w-2.5 rounded-full border-2 border-white bg-brand-green"
@@ -393,24 +406,26 @@ const FelixChat = () => {
             ))}
           </div>
         ) : messages.length === 0 ? (
-          <div className="mx-auto flex min-h-full max-w-3xl flex-col items-center justify-center px-4 py-10 text-center md:px-6">
-            <div className="mb-4 flex h-16 w-16 items-center justify-center rounded-2xl border border-border bg-white p-2 shadow-card">
-              <img
-                src="/mascots/felix-face-192.webp"
+          <div className="mx-auto flex min-h-full max-w-3xl flex-col items-center justify-start px-4 pb-8 pt-6 text-center sm:justify-center sm:py-8 md:px-6">
+            <div className="mb-3 flex h-24 w-24 items-center justify-center rounded-2xl border border-border bg-[#F4F7FC] p-2 shadow-card">
+              <Mascot
+                name={MOOD_ASSET[emptyMood.mood]}
                 alt="Felix, dein KI-Gründungs-Copilot"
-                width={56}
-                height={56}
                 className="h-full w-full object-contain"
+                priority
               />
             </div>
-            <h1 className="text-2xl font-bold tracking-[-0.025em] text-primary sm:text-3xl">
-              {firstName ? `Willkommen zurück, ${firstName}` : "Willkommen zurück"}
+            <span className="mb-2 inline-flex items-center rounded-full border border-border bg-white px-2.5 py-0.5 text-[11px] font-semibold text-primary">
+              {emptyMood.badge}
+            </span>
+            <h1 className="text-2xl font-bold tracking-[-0.025em] text-primary text-balance sm:text-3xl">
+              {firstName ? `Woran arbeitest du heute, ${firstName}?` : "Woran arbeitest du heute?"}
             </h1>
-            <p className="mt-1.5 max-w-md text-sm text-muted-foreground sm:text-base">
-              Wobei kann ich dir heute helfen?
+            <p className="mt-1.5 max-w-md text-sm text-muted-foreground text-pretty sm:text-[15px]">
+              {emptyMood.line}
             </p>
 
-            <div className="mt-7 grid w-full gap-2.5 sm:grid-cols-2">
+            <div className="mt-6 grid w-full gap-2.5 sm:grid-cols-2">
               {SUGGESTIONS.map((s) => {
                 const Icon = s.icon;
                 return (
@@ -418,19 +433,19 @@ const FelixChat = () => {
                     key={s.text}
                     type="button"
                     onClick={() => setInput(s.text)}
-                    className="press group flex flex-col justify-between gap-2 rounded-2xl border border-border bg-white p-4 text-left shadow-card transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-soft"
+                    className="press group flex flex-col justify-between gap-2.5 rounded-2xl border border-border bg-white p-4 text-left shadow-card transition-[border-color,box-shadow] hover:border-primary/35 hover:shadow-soft"
                   >
                     <div className="flex w-full items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 rounded-md bg-accent px-2 py-0.5 text-[11px] font-semibold text-primary">
-                        <Icon className="h-3 w-3" aria-hidden="true" />
+                      <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold text-muted-foreground">
+                        <Icon size={15} weight="duotone" className="text-primary" aria-hidden="true" />
                         {s.tag}
                       </span>
                       <ArrowUpRight
-                        className="h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary"
+                        className="h-4 w-4 shrink-0 text-muted-foreground/70 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-primary"
                         aria-hidden="true"
                       />
                     </div>
-                    <span className="text-sm font-medium leading-snug text-foreground">{s.text}</span>
+                    <span className="text-sm font-semibold leading-snug text-foreground">{s.text}</span>
                   </button>
                 );
               })}
@@ -492,26 +507,35 @@ const FelixChat = () => {
             {streaming && messages[messages.length - 1]?.role === "user" && (
               <div className="flex items-start justify-start gap-2.5">
                 <img
-                  src="/mascots/felix-face-192.webp"
-                  alt="Felix"
-                  width={32}
-                  height={32}
-                  className="mt-0.5 h-8 w-8 shrink-0 rounded-xl border border-border bg-white object-contain p-0.5 shadow-sm"
+                  src={MOOD_FACE.working}
+                  alt="Felix tippt am Laptop"
+                  width={34}
+                  height={34}
+                  className="mt-0.5 h-8 w-8 shrink-0 rounded-xl border border-border bg-[#F4F7FC] object-cover shadow-sm"
                 />
                 <div
                   className="inline-flex items-center gap-2 rounded-2xl rounded-tl-md border border-border bg-white px-4 py-3 text-sm text-muted-foreground shadow-card"
                   role="status"
                 >
-                  <Loader2 className="h-3.5 w-3.5 animate-spin text-primary" aria-hidden="true" /> Felix denkt nach…
+                  <Loader2 className="h-3.5 w-3.5 animate-spin text-primary" aria-hidden="true" /> Felix tippt am Laptop...
                 </div>
               </div>
             )}
             {fehler && !streaming && (
               <div
                 role="alert"
-                className="ml-10 rounded-2xl rounded-tl-md border border-warning/35 bg-warning-soft px-4 py-3 text-sm leading-relaxed text-foreground"
+                className="flex items-start gap-2.5"
               >
-                {fehler}
+                <img
+                  src={MOOD_FACE.overwhelmed}
+                  alt="Felix im Papierberg"
+                  width={34}
+                  height={34}
+                  className="mt-0.5 h-8 w-8 shrink-0 rounded-xl border border-warning/35 bg-warning-soft object-cover shadow-sm"
+                />
+                <div className="rounded-2xl rounded-tl-md border border-warning/35 bg-warning-soft px-4 py-3 text-sm leading-relaxed text-foreground">
+                  {fehler}
+                </div>
               </div>
             )}
           </div>

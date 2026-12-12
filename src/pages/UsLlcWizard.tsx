@@ -29,7 +29,7 @@ import {
   Stamp,
   Tag,
   Target,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 // ============================================================
 // US-LLC-WIZARD · Stand Mai 2026 (Total-Refactor)

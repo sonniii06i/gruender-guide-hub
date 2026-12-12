@@ -11,11 +11,23 @@ const AppLayout = lazy(() => import("./layouts/AppLayout.tsx"));
 import { PaywallGate } from "./components/PaywallGate.tsx";
 import { AdminGate } from "./components/AdminGate.tsx";
 import { useTrackPageview } from "./hooks/useTrackPageview";
-import { isGruenderXIosApp } from "./lib/iosApp";
+import { isGruenderXIosApp, hideIosSplashScreen } from "./lib/iosApp";
 import { attachIosDeepLinks } from "./lib/iosBridge";
 
 // Alle großen Routen lazy laden, damit eingeloggte Nutzer auf /dashboard nie die Marketing-Startseite mitladen müssen.
 const Index = lazy(() => import("./pages/Index.tsx"));
+const AnbieterUebersicht = lazy(() => import("./pages/anbieter/AnbieterUebersicht.tsx"));
+const AnbieterKategorie = lazy(() => import("./pages/anbieter/AnbieterKategorie.tsx"));
+const WasIstGruenderx = lazy(() => import("./pages/aeo/WasIstGruenderx.tsx"));
+const Leistungen = lazy(() => import("./pages/aeo/Leistungen.tsx"));
+const VergleichGruenderDe = lazy(() => import("./pages/aeo/VergleichGruenderDe.tsx"));
+const VergleichExcel = lazy(() => import("./pages/aeo/VergleichExcel.tsx"));
+const VergleichSteuerberater = lazy(() => import("./pages/aeo/VergleichSteuerberater.tsx"));
+const EnStart = lazy(() => import("./pages/en/EnStart.tsx"));
+const EnWasIst = lazy(() => import("./pages/en/EnWasIst.tsx"));
+const U18GewerbeAnmelden = lazy(() => import("./pages/aeo/U18GewerbeAnmelden.tsx"));
+const GewerbeAnmeldenUebersicht = lazy(() => import("./pages/aeo/GewerbeAnmeldenUebersicht.tsx"));
+const GewerbeAnmeldenLand = lazy(() => import("./pages/aeo/GewerbeAnmeldenLand.tsx"));
 const Auth = lazy(() => import("./pages/Auth.tsx"));
 const Willkommen = lazy(() => import("./pages/Willkommen.tsx"));
 const ZahlungErfolgreich = lazy(() => import("./pages/ZahlungErfolgreich.tsx"));
@@ -210,7 +222,14 @@ const RouteTracker = () => { useTrackPageview(); return null; };
 
 const IosDeepLinkBridge = () => {
   const navigate = useNavigate();
-  useEffect(() => attachIosDeepLinks((target) => navigate(target)), [navigate]);
+  useEffect(() => {
+    hideIosSplashScreen();
+    try {
+      return attachIosDeepLinks((target) => navigate(target));
+    } catch {
+      return undefined;
+    }
+  }, [navigate]);
   return null;
 };
 
@@ -231,12 +250,14 @@ const ScrollToTop = () => {
 };
 
 const PageFallback = () => (
-  <div className="container max-w-6xl py-12 px-4">
-    <div className="animate-pulse space-y-4">
-      <div className="h-4 w-32 bg-secondary rounded" />
-      <div className="h-8 w-2/3 bg-secondary rounded" />
-      <div className="h-4 w-1/2 bg-secondary rounded" />
-      <div className="h-32 w-full bg-secondary rounded mt-6" />
+  <div className="min-h-[100dvh] bg-background">
+    <div className="container max-w-5xl px-4 py-10">
+      <div className="animate-pulse space-y-4">
+        <div className="h-4 w-28 rounded-md bg-secondary" />
+        <div className="h-8 w-2/3 rounded-lg bg-secondary" />
+        <div className="h-4 w-1/2 rounded-md bg-secondary" />
+        <div className="mt-6 h-36 w-full rounded-2xl border border-border/60 bg-white/80" />
+      </div>
     </div>
   </div>
 );
@@ -271,7 +292,6 @@ const App = () => (
       <BrowserRouter>
         <AuthProvider>
           <ScrollToTop />
-          <IosDeepLinkBridge />
           {EINBETTUNG && <EinbettungsWache />}
           {!EINBETTUNG && <RouteTracker />}
           {!EINBETTUNG && <AnalyticsCapture />}
@@ -280,6 +300,7 @@ const App = () => (
           {!EINBETTUNG && <MailBestaetigenHinweis />}
           {!EINBETTUNG && <AuthLinkFehler />}
           <AppErrorBoundary>
+          <IosDeepLinkBridge />
           <TwoFactorGate>
           <Suspense fallback={<PageFallback />}>
             <Routes>
@@ -304,8 +325,8 @@ const App = () => (
               <Route element={<AppLayout />}>
                 <Route path="/dashboard" element={<PaywallGate title="Dashboard"><Dashboard /></PaywallGate>} />
                 <Route path="/affiliate" element={<Affiliate />} />
-                <Route path="/cockpit/steuer" element={<PaywallGate title="Steuer-Cockpit"><SteuerCockpit /></PaywallGate>} />
-                <Route path="/cockpit/amazon-buchungen" element={<PaywallGate title="Steuer-Cockpit"><AmazonBuchungen /></PaywallGate>} />
+                <Route path="/cockpit/steuer" element={<PaywallGate title="Steuer-Dashboard"><SteuerCockpit /></PaywallGate>} />
+                <Route path="/cockpit/amazon-buchungen" element={<PaywallGate title="Steuer-Dashboard"><AmazonBuchungen /></PaywallGate>} />
                 <Route path="/cockpit/check" element={<PaywallGate title="Brand-Check"><BrandCheck /></PaywallGate>} />
                 <Route path="/cockpit/marken-wizard" element={<PaywallGate title="Marken-Wizard"><MarkenWizard /></PaywallGate>} />
                 <Route path="/cockpit/marken-monitor" element={<PaywallGate title="Marken-Monitor"><MarkenMonitor /></PaywallGate>} />
@@ -393,7 +414,7 @@ const App = () => (
                 <Route path="/playbooks" element={<PaywallGate title="Alle Guides"><Playbooks /></PaywallGate>} />
                 <Route path="/playbook/preview/:slug" element={<PaywallGate title="Guide"><PlaybookPreview /></PaywallGate>} />
                 <Route path="/playbook/:runId" element={<PaywallGate title="Guide"><PlaybookRun /></PaywallGate>} />
-                <Route path="/anbieter" element={<PaywallGate title="Anbieter-Vergleich"><Anbieter /></PaywallGate>} />
+                <Route path="/cockpit/anbieter" element={<PaywallGate title="Anbieter-Vergleich"><Anbieter /></PaywallGate>} />
                 <Route path="/anbieter/:slug" element={<PaywallGate title="Anbieter-Vergleich"><AnbieterDetail /></PaywallGate>} />
                 <Route path="/felix" element={<PaywallGate title="Felix-Chat"><FelixChat /></PaywallGate>} />
                 <Route path="/felix/chats" element={<PaywallGate title="Chatverlauf"><FelixChatsOverview /></PaywallGate>} />
@@ -449,6 +470,20 @@ const App = () => (
               <Route path="/tiktok-shop" element={<ZielgruppeLanding slug="tiktok-shop" />} />
               <Route path="/amazon-haendler" element={<ZielgruppeLanding slug="amazon-haendler" />} />
               <Route path="/u18-gruenden" element={<ZielgruppeLanding slug="u18-gruenden" />} />
+              {/* Öffentlicher Anbieter-Vergleich (AEO 08.12.2026): Übersicht + Kategorieseiten, Mitglieder → /cockpit/anbieter */}
+              <Route path="/anbieter" element={<AnbieterUebersicht />} />
+              <Route path="/anbieter/kategorie/:slug" element={<AnbieterKategorie />} />
+              {/* AEO-Konzeptseiten (Betreiber-Freigabe 08.12.2026) */}
+              <Route path="/was-ist-gruenderx" element={<WasIstGruenderx />} />
+              <Route path="/leistungen" element={<Leistungen />} />
+              <Route path="/vergleich/gruenderx-vs-gruender-de" element={<VergleichGruenderDe />} />
+              <Route path="/vergleich/gruenderx-vs-excel" element={<VergleichExcel />} />
+              <Route path="/vergleich/gruenderx-vs-steuerberater" element={<VergleichSteuerberater />} />
+              <Route path="/en" element={<EnStart />} />
+              <Route path="/en/what-is-gruenderx" element={<EnWasIst />} />
+              <Route path="/u18-gruenden/gewerbe-anmelden" element={<U18GewerbeAnmelden />} />
+              <Route path="/gewerbe-anmelden" element={<GewerbeAnmeldenUebersicht />} />
+              <Route path="/gewerbe-anmelden/:land" element={<GewerbeAnmeldenLand />} />
               <Route path="/studenten-azubis" element={<ZielgruppeLanding slug="studenten-azubis" />} />
               <Route path="/nebengewerbe" element={<ZielgruppeLanding slug="nebengewerbe" />} />
               <Route path="/webseite-und-app" element={<ZielgruppeLanding slug="webseite-und-app" />} />
@@ -487,6 +522,7 @@ const App = () => (
               <Route path="/elster-zertifikat-beantragen" element={<FreeToolRoute slug="elster-zertifikat-beantragen" />} />
               <Route path="/gewerbe-abmelden" element={<FreeToolRoute slug="gewerbe-abmelden" />} />
               <Route path="/steuertermine-2027" element={<FreeToolRoute slug="steuertermine-2027" />} />
+              <Route path="/kleinunternehmer-rechner" element={<FreeToolRoute slug="kleinunternehmer-rechner" />} />
               <Route path="/amazon-marken-freischaltung-widerspruch-generator" element={<FreeToolRoute slug="amazon-marken-freischaltung-widerspruch-generator" />} />
               <Route path="/amazon-transparency-seriennummer-widerspruch-generator" element={<FreeToolRoute slug="amazon-transparency-seriennummer-widerspruch-generator" />} />
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}

@@ -9,6 +9,7 @@ import {
   CreditCard,
   ListChecks,
   Loader2,
+  Lock,
   ShoppingBag,
   Smartphone,
   Sparkles,
@@ -16,7 +17,7 @@ import {
   Wrench,
   Zap,
   type LucideIcon,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -124,6 +125,12 @@ export interface CourseCoverCardProps {
   completed?: boolean;
   compact?: boolean;
   badgeText?: string;
+  /** Sequenzielle Freischaltung (nur im eingeloggten Bereich). */
+  locked?: boolean;
+  stageLabel?: string;
+  lockReason?: string;
+  unlockActionTo?: string;
+  unlockActionLabel?: string;
 }
 
 /**
@@ -145,6 +152,11 @@ export const CourseCoverCard = ({
   completed = false,
   compact = false,
   badgeText,
+  locked = false,
+  stageLabel,
+  lockReason,
+  unlockActionTo,
+  unlockActionLabel,
 }: CourseCoverCardProps) => {
   const theme = getCourseTheme(slug, title);
   const Icon = theme.icon;
@@ -152,28 +164,48 @@ export const CourseCoverCard = ({
   const pct = stepsCount > 0 ? Math.min(100, Math.round((doneSteps / stepsCount) * 100)) : 0;
 
   const header = (
-    <div className={cn("flex items-center justify-between gap-2 border-b border-border/70 px-4 py-3", theme.bandBg)}>
+    <div
+      className={cn(
+        "flex items-center justify-between gap-2 border-b border-border/70 px-4 py-3",
+        locked ? "bg-[#F4F6FA]" : theme.bandBg,
+      )}
+    >
       <span className="inline-flex min-w-0 items-center gap-2">
-        <span className={cn("flex h-7 w-7 shrink-0 items-center justify-center rounded-lg", theme.iconBg, theme.iconText)}>
+        <span
+          className={cn(
+            "flex h-7 w-7 shrink-0 items-center justify-center rounded-lg",
+            locked ? "bg-slate-600/90 text-white" : cn(theme.iconBg, theme.iconText),
+          )}
+        >
           <Icon className="h-3.5 w-3.5" aria-hidden="true" />
         </span>
-        <span className={cn("truncate text-xs font-semibold", theme.pillText)}>
+        <span className={cn("truncate text-xs font-semibold", locked ? "text-slate-700" : theme.pillText)}>
           {badgeText ?? theme.label}
         </span>
       </span>
-      <span className="inline-flex shrink-0 items-center gap-1 rounded-md bg-white px-2 py-0.5 text-[11px] font-semibold text-brand-green shadow-sm ring-1 ring-border tabular">
-        {completed ? (
-          <>
-            <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
-            Fertig
-          </>
-        ) : (
-          <>
-            <Zap className="h-3 w-3" aria-hidden="true" />
-            +{xp} XP
-          </>
-        )}
-      </span>
+      {locked ? (
+        <span
+          aria-label={stageLabel ? `${stageLabel}, noch gesperrt` : "Noch gesperrt"}
+          className="inline-flex shrink-0 items-center gap-1 rounded-md bg-white px-2 py-0.5 text-[11px] font-semibold text-slate-700 shadow-sm ring-1 ring-border tabular"
+        >
+          <Lock className="h-3 w-3 text-slate-600" aria-hidden="true" />
+          {stageLabel ?? "Gesperrt"}
+        </span>
+      ) : (
+        <span className="inline-flex shrink-0 items-center gap-1 rounded-md bg-white px-2 py-0.5 text-[11px] font-semibold text-brand-green shadow-sm ring-1 ring-border tabular">
+          {completed ? (
+            <>
+              <CheckCircle2 className="h-3 w-3" aria-hidden="true" />
+              Fertig
+            </>
+          ) : (
+            <>
+              <Zap className="h-3 w-3" aria-hidden="true" />
+              +{xp} XP
+            </>
+          )}
+        </span>
+      )}
     </div>
   );
 
@@ -198,13 +230,22 @@ export const CourseCoverCard = ({
           <Clock className="h-3.5 w-3.5 text-primary" aria-hidden="true" />
           {duration}
         </span>
-        <span className="inline-flex items-center gap-1 rounded-md bg-brand-green-soft px-2 py-1 font-semibold text-brand-green">
-          <Wrench className="h-3 w-3" aria-hidden="true" />
-          Arbeitsfenster
-        </span>
+        {!locked && (
+          <span className="inline-flex items-center gap-1 rounded-md bg-brand-green-soft px-2 py-1 font-semibold text-brand-green">
+            <Wrench className="h-3 w-3" aria-hidden="true" />
+            Arbeitsfenster
+          </span>
+        )}
       </div>
 
-      {doneSteps > 0 && (
+      {locked && lockReason && (
+        <div className="mb-3.5 flex items-start gap-2 rounded-xl border border-border bg-[#F7F9FC] px-3 py-2 text-xs leading-snug text-foreground">
+          <Lock className="mt-0.5 h-3.5 w-3.5 shrink-0 text-primary" aria-hidden="true" />
+          <span className="line-clamp-2 font-medium">{lockReason}</span>
+        </div>
+      )}
+
+      {!locked && doneSteps > 0 && (
         <div className="mb-3.5">
           <div className="mb-1 flex items-center justify-between text-[11px] font-semibold text-muted-foreground tabular">
             <span>Kurs-Fortschritt</span>
@@ -217,7 +258,34 @@ export const CourseCoverCard = ({
       )}
 
       <div className="flex items-center justify-between gap-2 border-t border-border/70 pt-3">
-        {onStart ? (
+        {locked ? (
+          <>
+            <Button
+              asChild
+              size="sm"
+              variant="outline"
+              className="press h-9 gap-1.5 rounded-lg border-primary/25 bg-white px-3 text-xs font-semibold text-primary hover:border-primary/50 hover:bg-[#F4F7FC]"
+            >
+              <Link
+                to={unlockActionTo ?? to}
+                aria-label={
+                  unlockActionLabel
+                    ? `Freischalten: zuerst ${unlockActionLabel} öffnen`
+                    : `Voraussetzungen für ${title} ansehen`
+                }
+              >
+                Freischalten <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </Button>
+            <Link
+              to={to}
+              className="inline-flex min-h-9 items-center gap-1 text-xs font-semibold text-accent-blue hover:underline"
+            >
+              <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
+              Lehrplan
+            </Link>
+          </>
+        ) : onStart ? (
           <>
             <Button
               type="button"
@@ -246,7 +314,7 @@ export const CourseCoverCard = ({
             </Button>
             <Link
               to={to}
-              className="inline-flex items-center gap-1 text-xs font-semibold text-accent-blue hover:underline"
+              className="inline-flex min-h-9 items-center gap-1 text-xs font-semibold text-accent-blue hover:underline"
             >
               <BookOpen className="h-3.5 w-3.5" aria-hidden="true" />
               Lehrplan
@@ -265,12 +333,13 @@ export const CourseCoverCard = ({
     </div>
   );
 
-  if (onStart) {
+  if (onStart || locked) {
     return (
       <article
         className={cn(
           "gx-card gx-card-hover group flex min-w-0 flex-col overflow-hidden",
           completed && "ring-1 ring-brand-green/50",
+          locked && "border-border/90 bg-[#FCFDFE]",
         )}
       >
         <Link to={to} className="block focus-visible:outline-none">

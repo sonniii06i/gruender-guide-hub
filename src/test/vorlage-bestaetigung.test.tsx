@@ -86,7 +86,7 @@ describe("Vorlage nach der Bestätigung: erst Download, dann nächster Schritt",
       fireEvent.click(laden);
     });
     expect(kasten()).not.toBeNull();
-    expect(kasten()).toHaveTextContent("Nächster Schritt: die Vorlage an deinen Fall anpassen");
+    expect(kasten()).toHaveTextContent("Geladen. Das steht danach an:");
     expect(document.querySelector('[data-cta="vorlage-weiter:konto"]')).toHaveAttribute("href", "/auth");
     expect(document.querySelector('[data-cta="vorlage-weiter:start1"]')).not.toBeNull();
     expect(knoepfe).not.toHaveTextContent("Bestätigt – wähle jetzt");

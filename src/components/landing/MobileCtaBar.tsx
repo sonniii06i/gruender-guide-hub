@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight } from "@/components/icons/gx";
 
 /**
  * Persistenter CTA am unteren Rand — nur mobil (md:hidden). Bleibt beim Scrollen

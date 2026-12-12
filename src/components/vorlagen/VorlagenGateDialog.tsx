@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { toast } from "sonner";
-import { CheckCircle2, Loader2, Mail, MailCheck } from "lucide-react";
+import { CheckCircle2, Loader2, Mail, MailCheck } from "@/components/icons/gx";
 import {
   Dialog,
   DialogContent,

@@ -30,7 +30,7 @@ import {
   Landmark,
   HelpCircle,
   ChevronDown,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 const UST_SATZ = 0.19;
 const APPLE_JAHR_USD = 99;

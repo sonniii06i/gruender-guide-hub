@@ -23,7 +23,7 @@ import {
   Building2,
   Users,
   MapPin,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 // ============================================================
 // DBA-CFC-RECHNER · Stand Mai 2026

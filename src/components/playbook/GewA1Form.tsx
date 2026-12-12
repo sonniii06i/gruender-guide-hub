@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
-import { Download, ExternalLink, FileText, Info } from "lucide-react";
+import { Download, ExternalLink, FileText, Info } from "@/components/icons/gx";
 
 interface Props {
   answers: Record<string, string>;

@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { ArrowRight, Bell, CalendarPlus, CalendarSearch, ExternalLink, Hourglass, MapPin, Settings2, Sparkles, Star, Timer, Wifi } from "lucide-react";
+import { ArrowRight, Bell, CalendarPlus, CalendarSearch, ExternalLink, Hourglass, MapPin, Settings2, Sparkles, Star, Timer, Wifi } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";

@@ -8,8 +8,9 @@ import {
   Smartphone,
   Wrench,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { cn } from "@/lib/utils";
+import { getDemoMood, MOOD_FACE } from "@/lib/mascotMood";
 
 interface DemoTrack {
   id: string;
@@ -97,6 +98,7 @@ export const InteractiveHeroDemo = () => {
   const totalDone = Object.values(doneMap).filter(Boolean).length;
   const xp = 100 + totalDone * 50;
   const pct = Math.round((doneInTrack / track.steps.length) * 100);
+  const demoMood = getDemoMood(doneInTrack, track.steps.length);
 
   const toggleStep = (id: string) => {
     setDoneMap((prev) => ({ ...prev, [id]: !prev[id] }));
@@ -240,6 +242,24 @@ export const InteractiveHeroDemo = () => {
               ))}
             </ul>
           )}
+        </div>
+
+        {/* Live-Reaktion von Felix (Mini-Chef) wie bei Duolingo */}
+        <div
+          className="mt-3.5 flex items-center gap-3 rounded-xl border border-border bg-[#F4F7FC] px-3 py-2.5"
+          aria-live="polite"
+        >
+          <img
+            src={MOOD_FACE[demoMood.mood]}
+            alt={`Felix (${demoMood.badge})`}
+            width={40}
+            height={40}
+            className="h-10 w-10 shrink-0 rounded-xl border border-border bg-white object-cover"
+          />
+          <div className="min-w-0 flex-1">
+            <p className="text-[11px] font-bold text-brand-green">{demoMood.badge}</p>
+            <p className="text-xs font-medium leading-snug text-foreground">{demoMood.line}</p>
+          </div>
         </div>
 
         {/* Direkt-Link */}

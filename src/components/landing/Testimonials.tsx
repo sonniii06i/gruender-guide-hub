@@ -1,4 +1,4 @@
-import { Compass, Lightbulb, Heart } from "lucide-react";
+import { Compass, Lightbulb, Heart } from "@/components/icons/gx";
 
 const points = [
   {

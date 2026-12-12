@@ -71,7 +71,7 @@ import {
   GraduationCap,
   LayoutGrid,
   ChevronDown,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Seo } from "@/components/Seo";
 import { AnbieterLink } from "@/components/PartnerLink";
 import {
@@ -370,7 +370,8 @@ const Anbieter = () => {
       <Seo
         title="Anbieter-Vergleich 2026: Geschäftskonto, Buchhaltung, Hosting | GründerX"
         description={`Über ${PROVIDERS.length} Anbieter in ${categoryCount} Kategorien im direkten Vergleich: Geschäftskonto, Kreditkarten, Buchhaltung, CRM, Cloud, AI, Gründung, Versand und Tools.`}
-        path="/anbieter"
+        path="/cockpit/anbieter"
+        noindex
       />
 
       {/* Ruhige Revolut × Lexoffice Filterleiste */}

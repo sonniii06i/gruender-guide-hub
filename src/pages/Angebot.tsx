@@ -1,4 +1,4 @@
-import { ArrowRight, Briefcase, Building2, Calculator, Check, Megaphone, MessageSquare, ShoppingBag } from "lucide-react";
+import { ArrowRight, Briefcase, Building2, Calculator, Check, Megaphone, MessageSquare, ShoppingBag } from "@/components/icons/gx";
 import Logo from "@/components/Logo";
 import { Button } from "@/components/ui/button";
 import { Seo } from "@/components/Seo";
@@ -45,7 +45,7 @@ const BEREICHE = [
   },
   {
     icon: MessageSquare,
-    title: "Felix, dein KI-Begleiter im Cockpit",
+    title: "Felix, dein KI-Begleiter im Dashboard",
     desc: "Stell deine Frage direkt im Chat: Felix antwortet mit Quellen, nächsten Schritten und konkreten Anbieter-Empfehlungen für dein Setup.",
   },
 ];

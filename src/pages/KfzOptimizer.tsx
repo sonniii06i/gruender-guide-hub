@@ -3,7 +3,7 @@ import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { Input } from "@/components/ui/input";
 import { Callout, ChoiceGroup, Field, ResultPanel, ResultRow, ToneBadge, ToolLayout, ToolSection, selectCls } from "@/components/cockpit/kit";
-import { Car, AlertTriangle, BookOpen, Percent } from "lucide-react";
+import { Car, AlertTriangle, BookOpen, Percent } from "@/components/icons/gx";
 
 const KSt_GEWST = 0.30;
 

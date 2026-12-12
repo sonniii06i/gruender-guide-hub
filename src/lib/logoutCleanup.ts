@@ -19,6 +19,7 @@ const BEHALTEN: RegExp[] = [
   /^gx-sidebar-zu-v1$/,
   /^ggh-tour-done-v1$/,
   /^gx-startplan-(offen-|abgleich-)?v1-/, // abgehakte Fahrplan-Schritte je Konto (nur Schritt-Kennungen) samt Abgleich-Marken
+  /^gx-mg-blockiert-v1-/, // blockierte Mitglieds-IDs der Mitgruender-Boerse je Konto (nur IDs, keine Klardaten)
   /^theme/i,
 ];
 

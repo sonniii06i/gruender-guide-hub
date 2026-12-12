@@ -3,7 +3,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ToolSection } from "@/components/cockpit/kit";
-import { Loader2, Ticket } from "lucide-react";
+import { Loader2, Ticket } from "@/components/icons/gx";
 import { toast } from "sonner";
 
 /**

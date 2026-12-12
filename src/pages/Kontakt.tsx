@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { Loader2, Mail, MessageSquare, CheckCircle2, BookOpen, HelpCircle } from "lucide-react";
+import { Loader2, Mail, MessageSquare, CheckCircle2, BookOpen, HelpCircle } from "@/components/icons/gx";
 import { toast } from "sonner";
 import { Seo } from "@/components/Seo";
 import { Navbar } from "@/components/landing/Navbar";

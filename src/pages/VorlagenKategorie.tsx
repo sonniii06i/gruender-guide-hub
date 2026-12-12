@@ -1,5 +1,5 @@
 import { Link, useParams } from "react-router-dom";
-import { ArrowRight, Sparkles } from "lucide-react";
+import { ArrowRight, Sparkles } from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { Seo } from "@/components/Seo";
 import { Navbar } from "@/components/landing/Navbar";

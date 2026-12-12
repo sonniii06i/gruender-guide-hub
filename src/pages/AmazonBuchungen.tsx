@@ -15,7 +15,7 @@ import {
   Star,
   ListTree,
   BookOpen,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   ALL_AMAZON_CODES,
   PREFIX_CODES,
@@ -136,7 +136,7 @@ const AmazonBuchungen = () => {
 
   return (
     <CockpitShell
-      eyebrow="Steuer-Cockpit"
+      eyebrow="Steuer-Dashboard"
       title="Amazon-Buchungstexte: die komplette Liste"
       subtitle="Wenn du als Amazon-Verkäufer (FBA / FBM) Buchungen wie AMA-SG-DE-MZNFS, AMA-BG-IT, AUSZ-DE oder MZNFS auf deiner Bank oder in PayJoe siehst: hier ist die Konto-Empfehlung pro Code (SKR03/04, USt-Behandlung, Soll/Haben). Stand Mai 2026."
     >

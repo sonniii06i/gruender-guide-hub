@@ -50,7 +50,7 @@ describe("Fahrplan", () => {
           expect(GUIDES.has(s.guideSlug), `Guide ${s.guideSlug}`).toBe(true);
           expect(s.ziel).toBe(`/playbook/preview/${s.guideSlug}`);
         }
-        if (s.art === "vergleich") expect(s.ziel.startsWith("/anbieter")).toBe(true);
+        if (s.art === "vergleich") expect(s.ziel.includes("/anbieter")).toBe(true);
         expect(s.featureSlug || s.guideSlug || s.art === "vergleich", s.id).toBeTruthy();
       }
     }
@@ -140,7 +140,7 @@ describe("Empfehlungen", () => {
       expect(new Set(tipps.map((t) => t.kategorie)).size).toBe(tipps.length);
       for (const t of tipps) expect(KATEGORIEN.has(t.kategorie), t.kategorie).toBe(true);
     }
-    expect(vergleichRoute("Banking DE")).toBe("/anbieter?cat=Banking+DE");
+    expect(vergleichRoute("Banking DE")).toBe("/cockpit/anbieter?cat=Banking+DE");
   });
 
   it("Felix-Fragen: drei bis vier, ohne Dubletten", () => {

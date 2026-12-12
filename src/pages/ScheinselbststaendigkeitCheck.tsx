@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Briefcase, ExternalLink, Landmark, ShieldCheck } from "lucide-react";
+import { Briefcase, ExternalLink, Landmark, ShieldCheck } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { FrageZeile, eur } from "@/components/cockpit/AmpelCheck";
 import { Input } from "@/components/ui/input";

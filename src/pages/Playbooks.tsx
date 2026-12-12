@@ -6,22 +6,27 @@ import { GuideCard } from "@/components/dashboard/GuideCard";
 import { ContinueLearning } from "@/components/dashboard/ContinueLearning";
 import { PLAYBOOKS } from "@/data/playbooks";
 import { useGuideStart } from "@/hooks/useGuideStart";
+import { useGuideFreischaltung } from "@/hooks/useGuideFreischaltung";
 import {
   ArrowRight,
   BookOpen,
   Building2,
+  CheckCircle2,
   Clock,
   CreditCard,
   ListChecks,
   Loader2,
+  Lock,
   Search,
+  Settings2,
   ShoppingBag,
   Smartphone,
   Sparkles,
+  Unlock,
   Users,
   Wrench,
   Zap,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { EmptyState } from "@/components/cockpit/kit";
 import { Seo } from "@/components/Seo";
 import { cn } from "@/lib/utils";
@@ -32,6 +37,8 @@ const FILTERS = [
   { id: "Mittel", label: "Mittel" },
   { id: "Komplex", label: "Komplex" },
 ];
+
+type FreischaltFilter = "all" | "open" | "locked" | "done";
 
 interface LernPfad {
   id: string;
@@ -50,14 +57,15 @@ const LERNPFADE: LernPfad[] = [
     icon: Building2,
     slugs: [
       "einzelunternehmen-gruendung",
-      "kleinunternehmer",
-      "elster-fse-fillout",
       "freiberufler-anmelden",
+      "gbr-gruenden",
       "ug-gruendung",
       "gmbh-gruendung",
-      "gbr-gruenden",
-      "holding",
+      "kleinunternehmer",
+      "elster-fse-fillout",
       "buchhaltung-setup",
+      "holding",
+      "immobilien-gmbh",
     ],
   },
   {
@@ -69,9 +77,12 @@ const LERNPFADE: LernPfad[] = [
       "erste-webseite-seo",
       "eigene-app-launchen",
       "b2b-saas-spezifika",
-      "seo-step-by-step",
       "marke-anmelden",
       "dsgvo-shop",
+      "seo-step-by-step",
+      "meta-ads-setup",
+      "google-ads-merchant-console-setup",
+      "performance-marketing-stack",
     ],
   },
   {
@@ -80,18 +91,27 @@ const LERNPFADE: LernPfad[] = [
     kurz: "Amazon, Shopify, TikTok",
     icon: ShoppingBag,
     slugs: [
-      "amazon-fba-launch",
       "amazon-verkaeuferkonto-setup",
       "shopify-launch",
       "tiktok-shop-starten",
-      "tiktok-shop-launch",
       "kaufland-launch",
+      "otto-produkt-anlegen",
+      "marke-anmelden",
+      "amazon-produkt-anlegen",
+      "amazon-fba-launch",
       "reseller-marketplace-setup",
-      "brand-owner-d2c-setup",
+      "kaufland-produkt-anlegen",
+      "tiktok-shop-launch",
       "gpsr-compliance",
       "weee-registrierung",
       "oss-anmeldung",
       "dac7",
+      "logistik-3pl",
+      "amazon-brand-registry",
+      "reseller-freischaltung",
+      "brand-owner-d2c-setup",
+      "amazon-transparency",
+      "pan-eu-fba",
     ],
   },
   {
@@ -99,7 +119,7 @@ const LERNPFADE: LernPfad[] = [
     label: "US & Amex US",
     kurz: "Global Transfer, LLC, HK",
     icon: CreditCard,
-    slugs: ["amex-us-beantragen", "us-llc", "us-accounts-deutscher", "hk-limited", "wegzugsbesteuerung"],
+    slugs: ["amex-us-beantragen", "us-llc", "hk-limited", "us-accounts-deutscher", "wegzugsbesteuerung"],
   },
   {
     id: "creator",
@@ -111,9 +131,14 @@ const LERNPFADE: LernPfad[] = [
       "creator-influencer-setup",
       "creator-tiktok-instagram",
       "creator-youtube-longform",
+      "creator-twitter-reddit",
+      "creator-pinterest",
       "agency-services-setup",
       "coach-experte-setup",
+      "coach-1-on-1",
+      "coach-group-mastermind",
       "coach-online-course",
+      "coach-membership",
     ],
   },
   {
@@ -123,13 +148,18 @@ const LERNPFADE: LernPfad[] = [
     icon: Users,
     slugs: [
       "foerderung-stipendium",
-      "hiring-erste-10",
-      "hiring-minijob-werkstudent",
-      "hiring-freelancer",
-      "cashflow-forecasting",
+      "co-founder-agreement",
+      "buchhaltung-setup",
       "insurance-stack",
+      "cashflow-forecasting",
+      "hiring-freelancer",
+      "hiring-minijob-werkstudent",
+      "hiring-festanstellung",
+      "hiring-erste-10",
+      "mitarbeiter-beteiligung",
       "vc-pitch-deck",
       "unternehmenskauf",
+      "ma-sell-side",
     ],
   },
 ];
@@ -139,18 +169,25 @@ const SPOTLIGHT_SLUGS = ["amex-us-beantragen", "eigene-app-launchen", "gmbh-grue
 const Playbooks = () => {
   const [q, setQ] = useState("");
   const [filter, setFilter] = useState<string>("all");
+  const [statusFilter, setStatusFilter] = useState<FreischaltFilter>("all");
   const [pfad, setPfad] = useState<string>("all");
   const [spotIdx, setSpotIdx] = useState(0);
   const { start, starting } = useGuideStart();
+  const { statusFuer, uebersicht } = useGuideFreischaltung();
 
   const activePfad = LERNPFADE.find((p) => p.id === pfad) ?? LERNPFADE[0];
   const spotlight = PLAYBOOKS.find((p) => p.slug === SPOTLIGHT_SLUGS[spotIdx]) ?? PLAYBOOKS[0];
+  const spotlightStatus = statusFuer(spotlight.slug);
 
   const list = useMemo(() => {
     const ql = q.trim().toLowerCase();
-    return PLAYBOOKS.filter((p) => {
+    const filtered = PLAYBOOKS.filter((p) => {
       if (activePfad.slugs && !activePfad.slugs.includes(p.slug)) return false;
       if (filter !== "all" && p.difficulty !== filter) return false;
+      const st = statusFuer(p.slug);
+      if (statusFilter === "open" && (!st.freigeschaltet || st.erledigt)) return false;
+      if (statusFilter === "locked" && st.freigeschaltet) return false;
+      if (statusFilter === "done" && !st.erledigt) return false;
       if (!ql) return true;
       return (
         p.title.toLowerCase().includes(ql) ||
@@ -158,7 +195,31 @@ const Playbooks = () => {
         p.outcome.toLowerCase().includes(ql)
       );
     });
-  }, [q, filter, activePfad]);
+
+    const pfadOrder = activePfad.slugs
+      ? new Map(activePfad.slugs.map((s, idx) => [s, idx]))
+      : null;
+
+    // Freigeschaltete Kurse zuerst (nach Stufe), danach fertige, dann gesperrte (Stufe 2 → 5).
+    return [...filtered].sort((a, b) => {
+      const sa = statusFuer(a.slug);
+      const sb = statusFuer(b.slug);
+      const bucket = (st: typeof sa) => (st.freigeschaltet && !st.erledigt ? 0 : st.erledigt ? 1 : 2);
+      const ba = bucket(sa);
+      const bb = bucket(sb);
+      if (ba !== bb) return ba - bb;
+      if (sa.stufe !== sb.stufe) return sa.stufe - sb.stufe;
+      if (pfadOrder) return (pfadOrder.get(a.slug) ?? 999) - (pfadOrder.get(b.slug) ?? 999);
+      return 0;
+    });
+  }, [q, filter, statusFilter, activePfad, statusFuer]);
+
+  const STATUS_TABS: { id: FreischaltFilter; label: string; count: number; icon?: typeof Unlock }[] = [
+    { id: "all", label: "Alle", count: uebersicht.gesamt },
+    { id: "open", label: "Frei", count: Math.max(0, uebersicht.freigeschaltet - uebersicht.erledigt), icon: Unlock },
+    { id: "locked", label: "Gesperrt", count: uebersicht.gesperrt, icon: Lock },
+    { id: "done", label: "Fertig", count: uebersicht.erledigt, icon: CheckCircle2 },
+  ];
 
   return (
     <div className="container max-w-6xl px-4 pb-24 pt-5 md:px-6 md:pb-16 md:pt-7">
@@ -181,10 +242,20 @@ const Playbooks = () => {
       {/* Heller Udemy × Studyflix Kurs-Empfehlungskopf */}
       <section className="gx-card mb-7 overflow-hidden">
         <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border bg-[#F4F7FC] px-6 py-3.5 md:px-7">
-          <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-primary">
-            <Sparkles className="h-3.5 w-3.5 text-brand-green" aria-hidden="true" />
-            Kursbibliothek · {PLAYBOOKS.length} Kurse mit Arbeitsfenster
-          </span>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs">
+            <span className="inline-flex items-center gap-1.5 font-semibold text-primary tabular">
+              <Sparkles className="h-3.5 w-3.5 text-brand-green" aria-hidden="true" />
+              {uebersicht.freigeschaltet} von {PLAYBOOKS.length} Kursen freigeschaltet
+              {uebersicht.erledigt > 0 && ` · ${uebersicht.erledigt} fertig`}
+            </span>
+            <Link
+              to="/onboarding?bearbeiten=1"
+              className="inline-flex items-center gap-1 font-semibold text-accent-blue hover:underline"
+            >
+              <Settings2 className="h-3 w-3" aria-hidden="true" />
+              Status anpassen
+            </Link>
+          </div>
 
           <div className="flex flex-wrap gap-1.5" role="tablist" aria-label="Empfohlene Kurse">
             {SPOTLIGHT_SLUGS.map((slug, idx) => {
@@ -238,22 +309,42 @@ const Playbooks = () => {
           </div>
 
           <div className="flex flex-wrap gap-2.5">
-            <Button
-              size="lg"
-              disabled={starting === spotlight.slug}
-              onClick={() => start(spotlight.slug)}
-              className="press h-11 rounded-xl bg-primary px-6 font-semibold text-white hover:bg-primary/90"
-            >
-              {starting === spotlight.slug ? (
-                <>
-                  <Loader2 className="mr-1.5 h-4 w-4 animate-spin" aria-hidden="true" /> Startet…
-                </>
-              ) : (
-                <>
-                  Kurs starten <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
-                </>
-              )}
-            </Button>
+            {spotlightStatus.freigeschaltet ? (
+              <Button
+                size="lg"
+                disabled={starting === spotlight.slug}
+                onClick={() => start(spotlight.slug)}
+                className="press h-11 rounded-xl bg-primary px-6 font-semibold text-white hover:bg-primary/90"
+              >
+                {starting === spotlight.slug ? (
+                  <>
+                    <Loader2 className="mr-1.5 h-4 w-4 animate-spin" aria-hidden="true" /> Startet…
+                  </>
+                ) : (
+                  <>
+                    Kurs starten <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden="true" />
+                  </>
+                )}
+              </Button>
+            ) : (
+              <Button
+                asChild
+                size="lg"
+                variant="outline"
+                className="press h-11 rounded-xl px-5 font-semibold text-primary"
+              >
+                <Link
+                  to={
+                    spotlightStatus.naechsterFreierGuide
+                      ? `/playbook/preview/${spotlightStatus.naechsterFreierGuide.slug}`
+                      : `/playbook/preview/${spotlight.slug}`
+                  }
+                >
+                  <Lock className="mr-1.5 h-4 w-4" aria-hidden="true" />
+                  Erst freischalten
+                </Link>
+              </Button>
+            )}
             <Button
               asChild
               size="lg"
@@ -304,8 +395,56 @@ const Playbooks = () => {
           </div>
         </div>
 
+        {/* Status-Filter (Reihenfolge & Freischaltung) */}
+        <div className="mt-3 flex flex-wrap items-center justify-between gap-2 border-t border-border/70 pt-3">
+          <div className="flex flex-wrap gap-1.5" role="group" aria-label="Freischalt-Status">
+            {STATUS_TABS.map((t) => {
+              const Icon = t.icon;
+              const active = statusFilter === t.id;
+              return (
+                <button
+                  key={t.id}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() => setStatusFilter(t.id)}
+                  className={cn(
+                    "press inline-flex min-h-9 items-center gap-1.5 rounded-xl border px-3 text-xs font-semibold tabular transition-colors",
+                    active
+                      ? "border-primary bg-primary text-white shadow-sm"
+                      : "border-border bg-white text-foreground/85 hover:border-primary/40 hover:bg-secondary/40",
+                  )}
+                >
+                  {Icon && (
+                    <Icon
+                      className={cn(
+                        "h-3.5 w-3.5",
+                        !active && t.id === "open" && "text-brand-green",
+                        !active && t.id === "done" && "text-brand-green",
+                        !active && t.id === "locked" && "text-slate-600",
+                      )}
+                      aria-hidden="true"
+                    />
+                  )}
+                  <span>{t.label}</span>
+                  <span
+                    className={cn(
+                      "rounded-md px-1.5 py-0.5 text-[11px] font-bold",
+                      active ? "bg-white/20 text-white" : "bg-secondary text-muted-foreground",
+                    )}
+                  >
+                    {t.count}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+          <p className="text-xs text-muted-foreground">
+            Schließe einen Kurs ab, um die nächste Stufe freizuschalten.
+          </p>
+        </div>
+
         {/* Lernpfad-Cluster */}
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="mt-3.5 flex flex-wrap gap-2">
           {LERNPFADE.map((lp) => {
             const Icon = lp.icon;
             const active = pfad === lp.id;
@@ -349,6 +488,7 @@ const Playbooks = () => {
               onClick={() => {
                 setQ("");
                 setFilter("all");
+                setStatusFilter("all");
                 setPfad("all");
               }}
             >

@@ -28,7 +28,7 @@ import {
   Package,
   PenLine,
   ShieldCheck,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 type ProductCategory =
   | "elektrogeraet"

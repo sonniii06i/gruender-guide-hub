@@ -1,84 +1,21 @@
 {
- "stand": "2026-12-04T05:18:21.549Z",
+ "stand": "2026-12-11T20:59:39.891Z",
  "quelle": {
   "ok": true,
-  "roh": 155,
+  "roh": 152,
   "uebernommen": 18,
   "verworfen": {
-   "nur_einladung": 15,
+   "nur_einladung": 11,
    "vor_ort_fern": 52,
-   "frist_vorbei": 8,
-   "preis_unter_5000_usd": 56,
-   "kein_usd_betrag": 6,
+   "frist_vorbei": 2,
+   "preis_unter_5000_usd": 62,
+   "kein_usd_betrag": 7,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-04T05:18:21.548Z"
+  "letzterErfolg": "2026-12-11T20:59:39.890Z"
  },
  "anzahl": 18,
  "eintraege": [
-  {
-   "id": "devpost-31973",
-   "titel": "Deck the Pixels",
-   "url": "https://deckthepixels.devpost.com/",
-   "ende": "2026-12-07",
-   "preisUsd": 25000,
-   "geldpreise": 1,
-   "anmeldungen": 3268,
-   "ort": "Online",
-   "veranstalter": "Google",
-   "themen": [
-    "Design",
-    "Machine Learning/AI",
-    "Low/No Code"
-   ]
-  },
-  {
-   "id": "devpost-32231",
-   "titel": "Zyrelyx Global AI Hackathon",
-   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-   "ende": "2026-12-07",
-   "preisUsd": 15000,
-   "geldpreise": 1,
-   "anmeldungen": 425,
-   "ort": "Online",
-   "veranstalter": "Zyrelyx",
-   "themen": [
-    "Machine Learning/AI",
-    "Open Ended",
-    "Web"
-   ]
-  },
-  {
-   "id": "devpost-31644",
-   "titel": "Reddit’s Game of the Day Hackathon",
-   "url": "https://redditgameofday2026.devpost.com/",
-   "ende": "2026-12-08",
-   "preisUsd": 35000,
-   "geldpreise": 1,
-   "anmeldungen": 4116,
-   "ort": "Online",
-   "veranstalter": "reddit",
-   "themen": [
-    "Beginner Friendly",
-    "Gaming"
-   ]
-  },
-  {
-   "id": "devpost-31642",
-   "titel": "AWS MSP AI Hackathon",
-   "url": "https://aws-agentic-msp.devpost.com/",
-   "ende": "2026-12-11",
-   "preisUsd": 64000,
-   "geldpreise": 16,
-   "anmeldungen": 694,
-   "ort": "Online",
-   "veranstalter": "AWS",
-   "themen": [
-    "Machine Learning/AI",
-    "Productivity",
-    "Web"
-   ]
-  },
   {
    "id": "devpost-31083",
    "titel": "QNX Global Hackathon",
@@ -86,7 +23,7 @@
    "ende": "2026-12-15",
    "preisUsd": 50000,
    "geldpreise": 14,
-   "anmeldungen": 3532,
+   "anmeldungen": 4664,
    "ort": "Online",
    "veranstalter": "QNX",
    "themen": [
@@ -96,13 +33,29 @@
    ]
   },
   {
+   "id": "devpost-31552",
+   "titel": "UGREEN Hackathon 2026 on AI NAS",
+   "url": "https://ugreenhackathon.devpost.com/",
+   "ende": "2026-12-16",
+   "preisUsd": 46000,
+   "geldpreise": 4,
+   "anmeldungen": 2865,
+   "ort": "Online",
+   "veranstalter": "UGREEN",
+   "themen": [
+    "Lifehacks",
+    "Machine Learning/AI",
+    "Productivity"
+   ]
+  },
+  {
    "id": "devpost-30789",
    "titel": "Arbiter Hacks V1",
    "url": "https://arbiter-hacks-v1.devpost.com/",
    "ende": "2026-12-21",
    "preisUsd": 7800,
    "geldpreise": 5,
-   "anmeldungen": 1819,
+   "anmeldungen": 2199,
    "ort": "Online",
    "veranstalter": "Arbiter ",
    "themen": [
@@ -118,7 +71,7 @@
    "ende": "2026-12-22",
    "preisUsd": 120000,
    "geldpreise": 7,
-   "anmeldungen": 7316,
+   "anmeldungen": 9641,
    "ort": "Online",
    "veranstalter": "Atlassian",
    "themen": [
@@ -128,13 +81,45 @@
    ]
   },
   {
+   "id": "devpost-32319",
+   "titel": "ForgeHacks December 2026",
+   "url": "https://forgehacks-december-2026.devpost.com/",
+   "ende": "2026-12-27",
+   "preisUsd": 29961,
+   "geldpreise": 3,
+   "anmeldungen": 417,
+   "ort": "Online",
+   "veranstalter": "ForgeHacks",
+   "themen": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Social Good"
+   ]
+  },
+  {
+   "id": "devpost-32231",
+   "titel": "Zyrelyx Global AI Hackathon",
+   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
+   "ende": "2026-12-31",
+   "preisUsd": 15000,
+   "geldpreise": 3,
+   "anmeldungen": 765,
+   "ort": "Online",
+   "veranstalter": "Zyrelyx",
+   "themen": [
+    "Machine Learning/AI",
+    "Open Ended",
+    "Web"
+   ]
+  },
+  {
    "id": "devpost-32230",
    "titel": "HackTheFashion Global'26",
    "url": "https://hackthefashion-global-26.devpost.com/",
    "ende": "2026-12-31",
-   "preisUsd": 10000,
+   "preisUsd": 5000,
    "geldpreise": 3,
-   "anmeldungen": 90,
+   "anmeldungen": 298,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -150,7 +135,7 @@
    "ende": "2027-01-10",
    "preisUsd": 15560,
    "geldpreise": 8,
-   "anmeldungen": 195,
+   "anmeldungen": 259,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -165,8 +150,8 @@
    "url": "https://cognizant-agenticweb.devpost.com/",
    "ende": "2027-01-11",
    "preisUsd": 10000,
-   "geldpreise": 3,
-   "anmeldungen": 3192,
+   "geldpreise": 1,
+   "anmeldungen": 5354,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -181,8 +166,8 @@
    "url": "https://cloud9.devpost.com/",
    "ende": "2027-01-12",
    "preisUsd": 25000,
-   "geldpreise": 1,
-   "anmeldungen": 2070,
+   "geldpreise": 7,
+   "anmeldungen": 2995,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -192,13 +177,29 @@
    ]
   },
   {
+   "id": "devpost-32308",
+   "titel": "FrostByte",
+   "url": "https://frost-byte.devpost.com/",
+   "ende": "2027-01-17",
+   "preisUsd": 64343,
+   "geldpreise": 14,
+   "anmeldungen": 35,
+   "ort": "Online",
+   "veranstalter": "FrostByte",
+   "themen": [
+    "Health",
+    "Machine Learning/AI",
+    "Beginner Friendly"
+   ]
+  },
+  {
    "id": "devpost-30455",
    "titel": "Cosmo Hacks 2026",
    "url": "https://cosmohacks.devpost.com/",
    "ende": "2027-01-18",
    "preisUsd": 147105,
    "geldpreise": 15,
-   "anmeldungen": 2079,
+   "anmeldungen": 2693,
    "ort": "Online",
    "veranstalter": "Cosmo Hacks",
    "themen": [
@@ -214,7 +215,7 @@
    "ende": "2027-01-25",
    "preisUsd": 30000,
    "geldpreise": 5,
-   "anmeldungen": 700,
+   "anmeldungen": 3342,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -230,7 +231,7 @@
    "ende": "2027-02-01",
    "preisUsd": 51000,
    "geldpreise": 19,
-   "anmeldungen": 661,
+   "anmeldungen": 1008,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -246,7 +247,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 277,
+   "anmeldungen": 303,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -257,14 +258,14 @@
   },
   {
    "id": "devpost-31827",
-   "titel": "AI for Human Impact: A Global BASIS Hackathon",
-   "url": "https://basisglobalhackathon.devpost.com/",
+   "titel": "AI for Human Impact",
+   "url": "https://aiforhumanimpact.devpost.com/",
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 89,
+   "anmeldungen": 113,
    "ort": "Online",
-   "veranstalter": "BASIS Independent Silicon Valley",
+   "veranstalter": "AI for Human Impact",
    "themen": [
     "Beginner Friendly",
     "Machine Learning/AI",
@@ -278,7 +279,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 131,
+   "anmeldungen": 165,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -294,7 +295,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 79,
+   "anmeldungen": 151,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [

@@ -12,7 +12,7 @@ import {
   ExternalLink,
   Info,
   ArrowRight,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import { Button } from "@/components/ui/button";
 import { Callout, Field, ResultPanel, ToneBadge, ToolLayout, ToolSection, selectCls } from "@/components/cockpit/kit";
 

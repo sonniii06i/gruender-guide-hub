@@ -54,7 +54,7 @@ import {
   Copy,
   Scale,
   type LucideIcon,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 const RECHTSFORM_OPTIONS = [
   "Einzelunternehmen (EÜR)",

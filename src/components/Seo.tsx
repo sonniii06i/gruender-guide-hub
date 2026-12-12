@@ -1,4 +1,5 @@
 import { Helmet } from "react-helmet-async";
+import { hreflangFuer, spracheVon } from "@/config/sprachen";
 
 const SITE = "https://gruenderx.de";
 // Brand-OG-Default (self-hosted). Wird genutzt, wenn eine Seite kein eigenes Bild übergibt.
@@ -57,12 +58,19 @@ export const Seo = ({
         : null;
   const bildAlt = imageAlt || fullTitle;
   const blocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+  // Sprachfassungen (08.12.2026): Sprache und hreflang ergeben sich aus dem Pfad (src/config/sprachen.ts).
+  const sprache = spracheVon(path);
+  const alternates = canonicalUrl ? [] : hreflangFuer(path);
 
   return (
     <Helmet>
+      <html lang={sprache} />
       <title>{fullTitle}</title>
       <meta name="description" content={desc} />
       <link rel="canonical" href={url} />
+      {alternates.map((a) => (
+        <link key={a.hreflang} rel="alternate" hrefLang={a.hreflang} href={a.href} />
+      ))}
       {noindex ? (
         <meta name="robots" content="noindex, nofollow" />
       ) : (
@@ -76,7 +84,7 @@ export const Seo = ({
       {masse && <meta property="og:image:width" content={String(masse.width)} />}
       {masse && <meta property="og:image:height" content={String(masse.height)} />}
       <meta property="og:image:alt" content={bildAlt} />
-      <meta property="og:locale" content="de_DE" />
+      <meta property="og:locale" content={sprache === "en" ? "en_US" : "de_DE"} />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content={fullTitle} />
       <meta name="twitter:description" content={desc} />

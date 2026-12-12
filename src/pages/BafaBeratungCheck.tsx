@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { BookOpen, Calculator, CalendarClock, ClipboardCheck, ExternalLink, ListOrdered } from "lucide-react";
+import { BookOpen, Calculator, CalendarClock, ClipboardCheck, ExternalLink, ListOrdered } from "@/components/icons/gx";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { AmpelErgebnis, FrageZeile, eur } from "@/components/cockpit/AmpelCheck";
 import { Input } from "@/components/ui/input";

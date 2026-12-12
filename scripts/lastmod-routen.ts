@@ -9,6 +9,7 @@
 //
 // WAS IN DEN HASH EINGEHT.
 //  - /tools/:slug      Eintrag aus features.ts (LANDING_TOOLS) + Text aus landingCopy.tools.ts
+//                      + eigene FAQ aus toolFaq.ts, wenn die Seite eine hat
 //  - /guides/:slug     Eintrag aus guides.ts (aus playbooks.ts abgeleitet) + Text aus landingCopy.guides.ts
 //  - /vorlagen/:slug   Metadaten aus src/data/vorlagen/<kategorie>.ts + Datei inhalte/<slug>.ts
 //  - /lexikon/:slug    Katalog-Eintrag aus src/data/lexikon/katalog.ts + Datei inhalte/<slug>.ts
@@ -30,6 +31,7 @@ import { fileURLToPath } from "url";
 import { LANDING_TOOLS } from "../src/data/features";
 import { GUIDE_LANDINGS } from "../src/data/guides";
 import { GUIDE_COPY, TOOL_COPY } from "../src/data/landingCopy";
+import { TOOL_FAQ } from "../src/data/toolFaq";
 import { VORLAGEN, VORLAGEN_KATEGORIEN } from "../src/data/vorlagen";
 import { ZIELGRUPPEN } from "../src/data/zielgruppen";
 import { LEXIKON } from "../src/data/lexikon/katalog";
@@ -37,6 +39,8 @@ import { BUERO } from "../src/data/buero/katalog";
 import { QUIZZES } from "../src/data/quizzes";
 import { LISTICLES } from "../src/data/listicles";
 import { EIGENE_DATUMSLOGIK, festeRouten } from "./generate-sitemap";
+import { kategorieAusSlug } from "../src/lib/anbieterOeffentlich";
+import { GEWERBE_LAENDER } from "../src/data/gewerbeLaender";
 
 export const WURZEL = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const MANIFEST_DATEI = "scripts/lastmod-manifest.json";
@@ -92,6 +96,16 @@ export interface Manifest {
 /** Eigene Seitenkomponenten: Route → Dateien, deren Inhalt die Seite ausmacht. */
 const SEITEN: Record<string, string[]> = {
   "/": ["src/pages/Index.tsx"],
+  "/anbieter": ["src/pages/anbieter/AnbieterUebersicht.tsx", "src/lib/anbieterOeffentlich.ts"],
+  "/was-ist-gruenderx": ["src/pages/aeo/WasIstGruenderx.tsx"],
+  "/leistungen": ["src/pages/aeo/Leistungen.tsx", "src/config/pricing.ts"],
+  "/vergleich/gruenderx-vs-gruender-de": ["src/pages/aeo/VergleichGruenderDe.tsx"],
+  "/vergleich/gruenderx-vs-excel": ["src/pages/aeo/VergleichExcel.tsx", "src/config/pricing.ts"],
+  "/en": ["src/pages/en/EnStart.tsx", "src/components/public/EnSeite.tsx", "src/config/pricing.ts"],
+  "/en/what-is-gruenderx": ["src/pages/en/EnWasIst.tsx", "src/components/public/EnSeite.tsx", "src/config/pricing.ts"],
+  "/vergleich/gruenderx-vs-steuerberater": ["src/pages/aeo/VergleichSteuerberater.tsx", "src/config/pricing.ts", "src/data/vergleichWege.ts"],
+  "/u18-gruenden/gewerbe-anmelden": ["src/pages/aeo/U18GewerbeAnmelden.tsx"],
+  "/gewerbe-anmelden": ["src/pages/aeo/GewerbeAnmeldenUebersicht.tsx", "src/data/gewerbeLaender.ts"],
   "/preise": ["src/pages/Preise.tsx"],
   "/tools": ["src/pages/Tools.tsx"],
   "/guides": ["src/pages/GuidesIndex.tsx"],
@@ -187,8 +201,13 @@ function standEinerRoute(path: string): RoutenStand | null {
     const tool = LANDING_TOOLS.find((t) => t.slug === m![1]);
     if (!tool) return null;
     return {
-      hash: sha(["tool", json(tool), json(TOOL_COPY[tool.slug] ?? null)]),
-      quellen: [toolZeile(tool.slug), ...(TOOL_COPY[tool.slug] ? [copyBlock("src/data/landingCopy.tools.ts", tool.slug)] : [])],
+      // Eigene FAQ der Seite (toolFaq.ts) nur mitzaehlen, wenn es eine gibt: so behalten alle anderen Tools ihren Hash.
+      hash: sha(["tool", json(tool), json(TOOL_COPY[tool.slug] ?? null), ...(TOOL_FAQ[tool.slug] ? [json(TOOL_FAQ[tool.slug])] : [])]),
+      quellen: [
+        toolZeile(tool.slug),
+        ...(TOOL_COPY[tool.slug] ? [copyBlock("src/data/landingCopy.tools.ts", tool.slug)] : []),
+        ...(TOOL_FAQ[tool.slug] ? [copyBlock("src/data/toolFaq.ts", tool.slug)] : []),
+      ],
     };
   }
 
@@ -268,6 +287,21 @@ function standEinerRoute(path: string): RoutenStand | null {
       hash: sha(["listicle", json(l)]),
       quellen: ["src/data/listicles.ts"],
     };
+  }
+
+  // Gewerbeanmeldung je Bundesland: der Datensatz des Landes + die Seitenkomponente.
+  if ((m = path.match(/^\/gewerbe-anmelden\/([^/]+)$/))) {
+    const l = GEWERBE_LAENDER.find((x) => x.slug === m![1]);
+    if (!l) return null;
+    return { hash: sha(["gewerbe-land", json(l), lies("src/pages/aeo/GewerbeAnmeldenLand.tsx")]), quellen: ["src/data/gewerbeLaender.ts", "src/pages/aeo/GewerbeAnmeldenLand.tsx"] };
+  }
+
+  // Öffentliche Anbieter-Kategorie: nur die Daten, die die Seite zeigt (Preise, Taglines, Einschätzung).
+  if ((m = path.match(/^\/anbieter\/kategorie\/([^/]+)$/))) {
+    const k = kategorieAusSlug(m[1]);
+    if (!k) return null;
+    const zeilen = k.anbieter.map((p) => [p.slug, p.name, p.tagline, p.starting, p.region, p.rating]);
+    return { hash: sha(["anbieter-kategorie", k.name, json(zeilen)]), quellen: ["src/data/anbieter.ts"] };
   }
 
   const dateien = SEITEN[path];

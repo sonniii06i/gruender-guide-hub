@@ -1,4 +1,4 @@
-import { Scale } from "lucide-react";
+import { Scale } from "@/components/icons/gx";
 import { type ToolConfig, type ToolData, s, DISCLAIMER } from "./types";
 import {
   RECHTSFORM_RABATT,
@@ -279,6 +279,7 @@ export const baueRechtsformConfig = (rabattAktiv: boolean): ToolConfig => ({
   links: [
     { to: "/gruendungskosten-rechner", label: "Gründungskosten-Rechner: Notar und Handelsregister für UG und GmbH" },
     { to: "/ratgeber/ug-oder-gmbh", label: "Ratgeber: UG oder GmbH" },
+    { to: "/kleinunternehmer-rechner", label: "Kleinunternehmer-Rechner: mit oder ohne Umsatzsteuer starten?" },
     { to: "/gewerbe-abmelden", label: "Rechtsform wechseln: altes Gewerbe mit dem GewA 3 abmelden" },
   ],
   seo: {
@@ -290,7 +291,7 @@ export const baueRechtsformConfig = (rabattAktiv: boolean): ToolConfig => ({
     faqs: [
       {
         q: "Ist der Rechtsform-Finder kostenlos?",
-        a: "Die Empfehlung ist kostenlos: Du bekommst das Ergebnis samt PDF – ohne Konto, ohne E-Mail-Adresse und ohne Zahlung, so oft du willst. Die übrigen Tools und Guides im Cockpit gibt es im GründerX-Abo.",
+        a: "Die Empfehlung ist kostenlos: Du bekommst das Ergebnis samt PDF – ohne Konto, ohne E-Mail-Adresse und ohne Zahlung, so oft du willst. Die übrigen Tools und Guides im Dashboard gibt es im GründerX-Abo.",
       },
       {
         q: "Welche Rechtsform ist die beste?",

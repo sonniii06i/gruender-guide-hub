@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Check, Loader2, ShoppingCart, PackageCheck, ClipboardList } from "lucide-react";
+import { Check, Loader2, ShoppingCart, PackageCheck, ClipboardList } from "@/components/icons/gx";
 import { useEffect, useState } from "react";
 import { cn } from "@/lib/utils";
 import { Link, useNavigate } from "react-router-dom";
@@ -36,8 +36,8 @@ const CHECKOUT: Record<string, { priceId: string; interval: "month" | "year" }> 
 const SOLO_GALLERY: GalleryImage[] = [
   {
     src: galerieBild("uebersicht"),
-    alt: "GründerX-Cockpit mit persönlichem Fahrplan, nächstem Schritt und den Terminen der nächsten 14 Tage",
-    caption: "Dein Cockpit: der nächste Schritt aus deinem Fahrplan, dein Level und die nächsten Termine (Ansicht mit Beispieldaten)",
+    alt: "GründerX-Dashboard mit persönlichem Fahrplan, nächstem Schritt und den Terminen der nächsten 14 Tage",
+    caption: "Dein Dashboard: der nächste Schritt aus deinem Fahrplan, dein Level und die nächsten Termine (Ansicht mit Beispieldaten)",
   },
   {
     src: galerieBild("rechtsform"),
@@ -101,7 +101,7 @@ const BASE_SPECS: Spec[] = [
 const PRODUCTS: Record<string, { title: string; subtitle: string; contents: string[]; specs: Spec[] }> = {
   gruenderx: {
     title: "GründerX",
-    subtitle: `Dein Lern-Studio und Cockpit für Gründung, Webseite, App, Steuern und US-Setup: ${GUIDE_COUNT} interaktive Guides, ${TOOL_COUNT} Tools und Felix in einem Zugang.`,
+    subtitle: `Dein Lern-Studio und Dashboard für Gründung, Webseite, App, Steuern und US-Setup: ${GUIDE_COUNT} interaktive Guides, ${TOOL_COUNT} Tools und Felix in einem Zugang.`,
     contents: SOLO_CONTENTS,
     specs: [
       { label: "Artikelnummer", value: "GX-PRO-M" },

@@ -1,5 +1,5 @@
 import type { ReactNode, ElementType } from "react";
-import { Plus } from "lucide-react";
+import { Plus } from "@/components/icons/gx";
 import { cn } from "@/lib/utils";
 
 /**

@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { AlertTriangle, Info } from "lucide-react";
+import { AlertTriangle, Info } from "@/components/icons/gx";
 import { useTokenBudget } from "@/hooks/useTokenBudget";
 
 // Hinweis auf das Token-Kontingent.

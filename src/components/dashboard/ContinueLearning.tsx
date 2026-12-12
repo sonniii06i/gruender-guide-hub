@@ -4,7 +4,7 @@ import { supabase } from "@/integrations/supabase/client";
 import { useAuth } from "@/hooks/useAuth";
 import { getPlaybook } from "@/data/playbooks";
 import { getCourseTheme } from "@/components/CourseCoverCard";
-import { ArrowRight, Play } from "lucide-react";
+import { ArrowRight, Play } from "@/components/icons/gx";
 import { cn } from "@/lib/utils";
 
 interface Run {

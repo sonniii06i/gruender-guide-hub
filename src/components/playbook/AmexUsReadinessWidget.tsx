@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { AlertTriangle, CheckCircle2, CreditCard, ShieldCheck } from "lucide-react";
+import { AlertTriangle, CheckCircle2, CreditCard, ShieldCheck } from "@/components/icons/gx";
 import { cn } from "@/lib/utils";
 
 interface CheckItem {

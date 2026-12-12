@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { useNavigate, useLocation, useSearchParams } from "react-router-dom";
-import { Plus, Search, MessageSquare, MoreHorizontal, Pencil, Trash2, ChevronRight } from "lucide-react";
+import { Plus, Search, MessageSquare, MoreHorizontal, Pencil, Trash2, ChevronRight } from "@/components/icons/gx";
 import {
   SidebarGroup,
   SidebarGroupContent,

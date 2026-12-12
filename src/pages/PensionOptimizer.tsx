@@ -3,7 +3,7 @@ import CockpitShell from "@/components/cockpit/CockpitShell";
 import Stand2026Footer from "@/components/cockpit/Stand2026Footer";
 import { Input } from "@/components/ui/input";
 import { Callout, Field, ResultPanel, ToneBadge, ToolLayout, ToolSection, selectCls } from "@/components/cockpit/kit";
-import { Calculator, AlertTriangle, TrendingUp, SlidersHorizontal, ChevronDown, Plus, Minus } from "lucide-react";
+import { Calculator, AlertTriangle, TrendingUp, SlidersHorizontal, ChevronDown, Plus, Minus } from "@/components/icons/gx";
 import {
   annuityFV as annuity_fv,
   barwertAnnuitaet,

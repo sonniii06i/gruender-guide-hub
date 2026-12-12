@@ -2,7 +2,7 @@ import { useMemo, useState } from "react";
 import CockpitShell from "@/components/cockpit/CockpitShell";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { Search, ExternalLink, Filter, Landmark, Gift, GraduationCap, ShieldCheck, TrendingUp, Receipt, Rocket, Lightbulb, ChevronDown, type LucideIcon } from "lucide-react";
+import { Search, ExternalLink, Filter, Landmark, Gift, GraduationCap, ShieldCheck, TrendingUp, Receipt, Rocket, Lightbulb, ChevronDown, type LucideIcon } from "@/components/icons/gx";
 import { Callout, EmptyState, Field, ToneBadge, ToolSection, selectCls, toneSoft, toneText, type Tone } from "@/components/cockpit/kit";
 import { FOERDERPROGRAMME, BUNDESLAND_NAMES, type Foerderung } from "@/data/foerderprogramme";
 

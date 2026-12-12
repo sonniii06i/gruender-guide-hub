@@ -1,6 +1,6 @@
 import {
   Briefcase, Building2, Coins, FileText, Handshake, Lock, ShoppingCart, Store, Users, type LucideIcon,
-} from "lucide-react";
+} from "@/components/icons/gx";
 
 // Die Datendateien unter src/data/vorlagen/ nennen Icons nur beim Namen,
 // damit sie ohne React/lucide in die Edge Function kopiert werden können.

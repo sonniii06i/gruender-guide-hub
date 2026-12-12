@@ -1,6 +1,6 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { Building2, ClipboardCheck, ExternalLink, ListChecks, Route, Signpost } from "lucide-react";
+import { Building2, ClipboardCheck, ExternalLink, ListChecks, Route, Signpost } from "@/components/icons/gx";
 import { AmpelErgebnis, FrageZeile } from "@/components/cockpit/AmpelCheck";
 import { Callout, Field, ResultPanel, ToneBadge, ToolLayout, ToolSection } from "@/components/cockpit/kit";
 import CockpitShell from "@/components/cockpit/CockpitShell";

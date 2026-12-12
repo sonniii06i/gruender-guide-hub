@@ -21,7 +21,7 @@ import {
   Gauge,
   Lightbulb,
   XCircle,
-} from "lucide-react";
+} from "@/components/icons/gx";
 import {
   Callout,
   Field,

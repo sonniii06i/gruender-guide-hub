@@ -3,7 +3,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { Seo } from "@/components/Seo";
 import { FaqList } from "@/components/public/PublicBlocks";
-import { ArrowRight, ArrowUpRight, Check, Lock, Sparkles } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Check, Lock, Sparkles } from "@/components/icons/gx";
 import { FinalCta, HeroCentered, ScreenshotFrame, SectionHead, StepsPath } from "@/components/marketing/Marketing";
 import type { Screenshot } from "@/data/screenshots";
 import { GUIDE_COUNT, TOOL_COUNT } from "@/data/kennzahlen";
@@ -85,7 +85,7 @@ export const LandingPage = (p: LandingPageProps) => {
           secondary={p.secondaryHref ? { to: p.secondaryHref, label: p.secondaryLabel ?? "Mehr erfahren" } : undefined}
           trust={["Monatlich kündbar", `${GUIDE_COUNT} interaktive Guides`, `${TOOL_COUNT} Tools & Wizards`]}
         >
-          {p.heroRight ?? (p.screenshot && <ScreenshotFrame shot={p.screenshot} priority caption="Echte Ansicht aus dem GründerX-Cockpit" />)}
+          {p.heroRight ?? (p.screenshot && <ScreenshotFrame shot={p.screenshot} priority caption="Echte Ansicht aus dem GründerX-Dashboard" />)}
         </HeroCentered>
 
         {p.topSlot && <div className="container max-w-4xl px-4 pt-8">{p.topSlot}</div>}
