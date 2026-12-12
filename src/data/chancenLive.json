@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-11T20:59:35.945Z",
+ "stand": "2026-12-12T19:45:23.112Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-11T20:58:18.625Z"
+   "letzterErfolg": "2026-12-12T19:43:56.777Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1230,
+   "roh": 1227,
    "uebernommen": 29,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 622,
-    "kein KMU-/Startup-Bezug": 491,
+    "kein KMU-/Startup-Bezug": 490,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-11T20:58:33.005Z"
+   "letzterErfolg": "2026-12-12T19:44:13.488Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,12 +27,12 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-11T20:58:35.743Z"
+   "letzterErfolg": "2026-12-12T19:44:16.305Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 221,
+   "behaltenVomLetztenLauf": 218,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -40,27 +40,27 @@
    "roh": 500,
    "uebernommen": 4,
    "verworfen": {
-    "kein Gründer-Bezug": 55,
-    "älter als 45 Tage": 441
+    "kein Gründer-Bezug": 50,
+    "älter als 45 Tage": 446
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-11T20:59:19.899Z"
+   "letzterErfolg": "2026-12-12T19:45:05.219Z"
   },
   "messen": {
    "ok": true,
-   "roh": 227,
+   "roh": 229,
    "uebernommen": 2,
    "verworfen": {
-    "Karriere-/Bildungsmesse": 196,
+    "Karriere-/Bildungsmesse": 198,
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-11T20:59:35.933Z"
+   "letzterErfolg": "2026-12-12T19:45:23.100Z"
   }
  },
- "anzahl": 274,
+ "anzahl": 265,
  "eintraege": [
   {
    "id": "recht-he3yuu",
@@ -125,150 +125,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "ausschreibungen-nxhs8m",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Weiterentwicklung und technische Betreuung der Fachanwendung MelBA-online als Standardverfahren für das Melde- und Bescheinigungswesen im Artenschutz 2027-2029",
-   "geber": "MLWUF Angebotsfrist: 11.12.2026 12:00 Veröffentlichungsende: 11.12.2026 12:00",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-rlp-landrlp/2026/11/23393.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "id": "ausschreibungen-ymyik8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "IT-Verbrauchsmaterial 2026-2030",
-   "geber": "OLG Köln Angebotsfrist: 11.12.2026 23:59 Veröffentlichungsende: 11.12.2026 23:59",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/230442.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-25"
-  },
-  {
-   "id": "ausschreibungen-1rdu2dd",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Mobilfunk",
-   "geber": "LVR-InfoKom Angebotsfrist: 11.12.2026 12:00 Veröffentlichungsende: 11.12.2026 23",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-lvr/2026/11/54321-Tender-19eba828648-6a08d33cdc640207.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-11"
-  },
-  {
-   "id": "ausschreibungen-12hws8v",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvereinbarung für Unterstützungsleistungen CRM",
-   "geber": "gematik GmbH Angebotsfrist: 11.12.2026 10:00 Veröffentlichungsende: 11.12.2026 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/10/348234.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "id": "ausschreibungen-rrs8al",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "A72 km 142.5-151.5, beide RF, planungsbegleitende Vermessung inkl. Mobiles Laserscanning",
-   "geber": "Die Autobahn GmbH des Bundes - NL Ost Angebotsfrist: 11.12.2026 10:00 Veröffentl",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a162a80c7e-62d18efb1acf05a2.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-06"
-  },
-  {
-   "id": "ausschreibungen-1mv100s",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "9311-2026-3_Studiengangsakkreditierungen: Gesundheitsbündel & Soziale Arbeit & Business Data Science",
-   "geber": "Brandenburgische Technische Universität Cottbus-Senftenberg Angebotsfrist: 11.12",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/12/264302.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-eq9am2",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvereinbarung operativer Betrieb des Schulverwaltungsnetzes",
-   "geber": "Landeshauptstadt Stuttgart",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a186a4ef0a-36ee2a754a63290.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-1j1b1gd",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Universität zu Köln - Ersatzteile und Service für Medien- und Veranstaltungstechnik",
-   "geber": "Universität zu Köln",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/230359.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-21"
-  },
-  {
-   "id": "ausschreibungen-z3ux4k",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Hochauflösendes LC-HRMS-System",
-   "geber": "Ruhr-Universität Bochum Angebotsfrist: 11.12.2026 12:00 Veröffentlichungsende: 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/229833.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-10"
   },
   {
    "id": "foerderung-bund-11nox7w",
