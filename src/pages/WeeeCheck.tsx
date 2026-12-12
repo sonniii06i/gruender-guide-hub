@@ -100,7 +100,8 @@ function fmtDate(d: string): string {
   return day ? `${day}.${m}.${y}` : d;
 }
 
-const WeeeCheck = () => {
+// rahmen=false (12.12.2026): ohne CockpitShell – für /tools/weee-check (Werkzeug direkt auf der Landing, wie LUCID).
+const WeeeCheck = ({ rahmen = true }: { rahmen?: boolean } = {}) => {
   const [query, setQuery] = useState("");
   const [kategorie, setKategorie] = useState<number>(0); // 0 = alle
   const [loading, setLoading] = useState(false);
@@ -129,8 +130,8 @@ const WeeeCheck = () => {
       if (fnError) throw fnError;
       if (data?.error) throw new Error(data.error);
       setResult(data as WeeeResult);
-    } catch (e: any) {
-      setError(e?.message || "Abfrage fehlgeschlagen. Bitte später nochmal versuchen.");
+    } catch (e: unknown) {
+      setError((e instanceof Error && e.message) || "Abfrage fehlgeschlagen. Bitte später nochmal versuchen.");
     } finally {
       setLoading(false);
     }
@@ -146,12 +147,8 @@ const WeeeCheck = () => {
     [groups, onlyActive],
   );
 
-  return (
-    <CockpitShell
-      eyebrow="WEEE / EAR-Register-Check"
-      title="WEEE-Registrierung prüfen"
-      subtitle="Gib eine Marke ein und sieh, welche Einträge im offiziellen EAR-Verzeichnis der stiftung ear dazu registriert sind: mit WEEE-Reg.-Nr., Hersteller bzw. Bevollmächtigtem, Kategorie und Geräteart."
-    >
+  const inhalt = (
+    <>
       <ToolSection title="Marke im EAR-Verzeichnis suchen" icon={Recycle} description="Live aus der offiziellen Schnittstelle der stiftung ear.">
         <div className="grid grid-cols-1 gap-4 md:grid-cols-[minmax(0,1fr)_16rem]">
           <Field label="Marke" htmlFor="weee-marke" error={error ?? undefined}>
@@ -314,6 +311,16 @@ const WeeeCheck = () => {
         </div>
         </TrialResult>
       )}
+    </>
+  );
+  if (!rahmen) return inhalt;
+  return (
+    <CockpitShell
+      eyebrow="WEEE / EAR-Register-Check"
+      title="WEEE-Registrierung prüfen"
+      subtitle="Gib eine Marke ein und sieh, welche Einträge im offiziellen EAR-Verzeichnis der stiftung ear dazu registriert sind: mit WEEE-Reg.-Nr., Hersteller bzw. Bevollmächtigtem, Kategorie und Geräteart."
+    >
+      {inhalt}
     </CockpitShell>
   );
 };

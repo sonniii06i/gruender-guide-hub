@@ -27,6 +27,8 @@ export const TOOL_FAQ: Record<string, LandingFaq[]> = {
   // (stiftung-ear.de/anleitungen/weee-registrierung-beantragen/: ear-Portal, je Marke und Geräteart,
   // Verfahrensdauer in der Regel 2 bis 4 Wochen, Nummer „WEEE-Reg.-Nr. DE", Verzeichnis), § 6 Abs. 1 und 3
   // und § 8 Abs. 1 und 5 ElektroG (gesetze-im-internet.de/elektrog_2015). Keine Zahl ohne diese Quellen ändern.
+  // Seit 12.12.2026 hat /tools/weee-check einen Textteil (data/toolTiefe.ts); dessen Fragen ersetzen diese hier
+  // auf der Seite. Inhalt beider Listen ist abgeglichen (Beantragen, Nummer finden, andere EU-Länder).
   "weee-check": [
     {
       q: "Wie beantrage ich eine WEEE-Nummer?",

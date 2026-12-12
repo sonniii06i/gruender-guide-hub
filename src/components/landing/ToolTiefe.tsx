@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { ArrowRight, FileDown } from "lucide-react";
+import { ArrowRight, FileDown } from "@/components/icons/gx";
 import { SectionHead } from "@/components/marketing/Marketing";
 import type { ToolTiefe as ToolTiefeDaten } from "@/data/toolTiefe";
 

@@ -25,6 +25,20 @@ import { ToolTiefe } from "@/components/landing/ToolTiefe";
 // Rechner-Suchen Seiten, auf denen man sofort rechnen kann. Dazu der Einbettcode (Linkköder, Top-1-Programm).
 const FREIE_TOOLS: Record<string, LazyExoticComponent<ComponentType<{ rahmen?: boolean }>>> = {
   "lucid-wizard": lazy(() => import("./LucidWizard.tsx")),
+  "weee-check": lazy(() => import("./WeeeCheck.tsx")),
+};
+// Überschrift, Satz und Knopf je freiem Tool: Der WEEE-Check fragt ein Verzeichnis ab, er rechnet nicht im Browser.
+const FREI_TEXT: Record<string, { titel: string; text: string; knopf: string }> = {
+  "lucid-wizard": {
+    titel: "Jetzt rechnen: kostenlos und ohne Anmeldung",
+    text: "Kein Konto, keine E-Mail, so oft du willst. Die Rechnung läuft komplett in deinem Browser.",
+    knopf: "Kostenlos rechnen",
+  },
+  "weee-check": {
+    titel: "Marke jetzt prüfen: kostenlos und ohne Anmeldung",
+    text: "Kein Konto, keine E-Mail, so oft du willst. Der Check fragt live das öffentliche Verzeichnis der stiftung ear ab.",
+    knopf: "Kostenlos prüfen",
+  },
 };
 const EINBETTCODE: Record<string, string> = {
   "lucid-wizard":
@@ -163,7 +177,15 @@ const ToolLanding = () => {
       screenshot={trial?.frei ? undefined : screenFuerTool(tool.slug, tool.categorySlug)}  // freie Tools: echter Rechner statt Bild
       topSlot={
         trial && trial.frei && FREIE_TOOLS[trial.slug] ? (
-          <FreiesTool slug={trial.slug} tool={trial} />
+          tiefe ? (
+            // Freies Tool mit Textteil: erst das Werkzeug (Suchabsicht „prüfen“), darunter Antwort, Tabelle, Quellen.
+            <div className="space-y-14 md:space-y-20">
+              <FreiesTool slug={trial.slug} tool={trial} />
+              <ToolTiefe t={tiefe} />
+            </div>
+          ) : (
+            <FreiesTool slug={trial.slug} tool={trial} />
+          )
         ) : trial ? (
           <section className="flex flex-col gap-4 rounded-2xl border border-brand-green/25 bg-brand-green-soft p-5 sm:flex-row sm:items-center sm:justify-between md:p-6">
             <div className="flex items-start gap-3.5">
@@ -191,7 +213,7 @@ const ToolLanding = () => {
       ctaTitle={trial?.frei ? "Alle weiteren Gründungs-Tools im GründerX-Dashboard" : `„${tool.title}" unbegrenzt im GründerX-Dashboard`}
       ctaText={`Mit dem Abo ab ${formatEurCents(PRO_MONTH_GROSS_CENTS)} im Monat (inkl. USt.) nutzt du dieses Tool und alle anderen Rechner, Wizards und Schritt-für-Schritt-Guides aus der Tool-Übersicht.`}
       primaryHref={trial ? trial.trialPath : "/preise"}
-      primaryLabel={trial ? (trial.frei ? "Kostenlos rechnen" : "Kostenlos prüfen") : "Preise & Leistungen"}
+      primaryLabel={trial ? (trial.frei ? (FREI_TEXT[slug]?.knopf ?? "Kostenlos rechnen") : "Kostenlos prüfen") : "Preise & Leistungen"}
       secondaryHref={trial ? "/preise" : tool.route!}
       secondaryLabel={trial ? "Preise & Leistungen" : "Tool öffnen"}
       relatedTitle="Passende Tools"
@@ -227,10 +249,8 @@ function FreiesTool({ slug, tool }: { slug: string; tool: NonNullable<(typeof TR
           <Gift className="h-4 w-4" aria-hidden="true" />
         </span>
         <div>
-          <h2 className="text-xl font-semibold">Jetzt rechnen: kostenlos und ohne Anmeldung</h2>
-          <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-            Kein Konto, keine E-Mail, so oft du willst. Die Rechnung läuft komplett in deinem Browser.
-          </p>
+          <h2 className="text-xl font-semibold">{FREI_TEXT[slug]?.titel ?? FREI_TEXT["lucid-wizard"].titel}</h2>
+          <p className="mt-1 text-sm leading-relaxed text-muted-foreground">{FREI_TEXT[slug]?.text ?? FREI_TEXT["lucid-wizard"].text}</p>
         </div>
       </div>
       <ToolTrialProvider tool={tool} ohneHinweis>

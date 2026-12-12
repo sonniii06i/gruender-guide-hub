@@ -939,17 +939,17 @@ export const TOOL_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Das generierte Dokument ersetzt keine Rechtsprüfung; die inhaltliche Richtigkeit für dein Produkt verantwortest du selbst."
   },
   "weee-check": {
-    "seoTitle": "WEEE-Nummer suchen: EAR-Register live prüfen",
-    "seoDescription": "WEEE-Nummer einer Marke suchen: Der Check fragt das EAR-Register der stiftung ear live ab und zeigt Reg.-Nr., Hersteller, Kategorie und Status.",
-    "lead": "Der WEEE/EAR-Check fragt das offizielle Verzeichnis der stiftung ear live ab und zeigt dir WEEE-Nummer, Hersteller, Kategorie und ob eine Marke aktiv registriert ist.",
-    "urgency": "Wer Elektrogeräte ohne WEEE-Registrierung verkauft, riskiert Abmahnungen und gesperrte Listings, und auch Lieferanten-Marken sind nicht immer sauber registriert. Jeder ungeprüfte Artikel ist ein Risiko. Prüfe Marken jetzt live mit GründerX, bevor du listest oder einkaufst.",
+    "seoTitle": "WEEE-Nummer prüfen im EAR-Register: Brauchst du eine?",
+    "seoDescription": "WEEE-Nummer einer Marke kostenlos im EAR-Register suchen und klären, ob du als Händler eine eigene brauchst: acht Fälle mit Paragraf, Gebühren, Dauer.",
+    "lead": "Gib eine Marke ein und sieh live im Verzeichnis der stiftung ear, unter welcher WEEE-Nummer, für welche Geräteart und ob sie aktiv registriert ist. Darunter steht, wann du als Händler eine eigene Nummer brauchst und wann die deines Lieferanten reicht.",
+    "urgency": "Marktplätze dürfen Elektrogeräte nicht registrierter Hersteller nicht anbieten lassen, und wer sie trotzdem verkauft, gilt selbst als Hersteller (§ 6 Abs. 2, § 3 Nr. 9 ElektroG). Prüf die Marke, bevor du einkaufst oder listest.",
     "outcomes": [
-      "Live-Auskunft, ob eine Marke im EAR-Verzeichnis registriert ist",
-      "WEEE-Reg.-Nr., Hersteller bzw. Bevollmächtigter direkt sichtbar",
-      "Kategorie, Geräteart und Status (aktiv/ausgetreten) auf einen Blick",
-      "Sicherheit vor dem Einkauf oder Listing risikobehafteter Marken"
+      "WEEE-Reg.-Nr., Hersteller oder Bevollmächtigter zur Marke, live aus dem EAR-Verzeichnis",
+      "Geräteart und Status (aktiv oder ausgetreten) je Registrierung",
+      "Acht typische Händler-Fälle: eigene Nummer ja oder nein, jeweils mit Paragraf",
+      "Schritte, Dauer und Gebühren, falls du dich selbst registrieren musst"
     ],
-    "disclaimer": "Die Daten stammen aus dem offiziellen EAR-Verzeichnis; für rechtliche Schritte gilt allein der Stand bei der stiftung ear."
+    "disclaimer": "Die Daten stammen aus dem öffentlichen EAR-Verzeichnis; maßgeblich ist allein der Stand bei der stiftung ear. GründerX ist eine Software und ersetzt keine Rechtsberatung im Einzelfall."
   },
   "labor-vergleich": {
     "seoTitle": "Labor-Vergleich: 44 ISO-17025-Labore DE/EU",

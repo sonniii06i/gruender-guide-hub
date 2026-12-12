@@ -346,4 +346,172 @@ export const TOOL_TIEFE: Record<string, ToolTiefe> = {
       },
     ],
   },
+
+  "weee-check": {
+    h1: "WEEE-Nummer prüfen: Brauchst du als Händler eine eigene?",
+    stand: { iso: "2026-12-12", text: "12. Dezember 2026" },
+    eyebrows: { tabelle: "Händler und Marktplatz", danach: "Bei der stiftung ear" },
+    antwort: {
+      frage: "Brauchst du als Händler eine eigene WEEE-Nummer?",
+      text:
+        "Eine eigene WEEE-Nummer brauchst du, wenn das Elektrogesetz dich als Hersteller ansieht: Du verkaufst Elektrogeräte unter deiner eigenen Marke, bringst sie als Erster aus dem Ausland nach Deutschland oder bietest Geräte von Herstellern an, die nicht registriert sind (§ 3 Nr. 9 ElektroG). Dann registrierst du dich bei der stiftung ear, bevor du das erste Gerät in Verkehr bringst (§ 6 Abs. 1 ElektroG). Verkaufst du nur Markenware registrierter Hersteller unter deren Marke weiter, brauchst du keine eigene Nummer. Dem Marktplatz nennst du dann die Nummer deines Lieferanten.",
+    },
+    tabelle: {
+      titel: "Acht Fälle: eigene WEEE-Nummer ja oder nein?",
+      lead: "Die häufigsten Lagen, wenn du Elektrogeräte online verkaufst. Unter „Im Check“ steht, was dir der Check oben in diesem Fall zeigt.",
+      kopf: ["Deine Lage", "Eigene Nummer", "Warum", "Im Check"],
+      zeilen: [
+        {
+          feld: "Markenware bei einem deutschen Großhändler gekauft und unter der Herstellermarke weiterverkauft",
+          gefragt: "Nein, wenn die Marke registriert ist.",
+          achten:
+            "Wer Geräte anderer Hersteller weiterverkauft, gilt nicht als Hersteller, wenn Name oder Marke des Herstellers auf dem Gerät steht (§ 3 Nr. 9 Buchst. b ElektroG). Verlangt der Marktplatz trotzdem eine Nummer, nennst du die Nummer deines Lieferanten; doppelte Registrierungen will die stiftung ear ausdrücklich vermeiden.",
+          wizard: "Marke eingeben: Du siehst die WEEE-Reg.-Nr., den Hersteller und die Geräteart, für die registriert ist.",
+        },
+        {
+          feld: "Eigene Marke: Geräte mit deinem Logo herstellen lassen (Private Label)",
+          gefragt: "Ja.",
+          achten:
+            "Wer Geräte konzipieren oder herstellen lässt und unter eigenem Namen oder eigener Marke anbietet, ist Hersteller (§ 3 Nr. 9 Buchst. a ElektroG). Registriert wird je Marke und Geräteart. Als Marke darf auch dein Firmenname stehen, nicht aber „no name“ oder eine bloße Gerätebeschreibung.",
+          wizard: "Gib deine Marke ein. Ohne aktiven Treffer ist für diese Wortmarke niemand registriert, auch nicht dein Produzent.",
+        },
+        {
+          feld: "Markenware selbst im Ausland einkaufen (China, USA oder EU) und als Erster in Deutschland anbieten",
+          gefragt: "Ja, außer die Marke ist hier schon registriert.",
+          achten:
+            "Wer Geräte aus einem anderen EU-Land oder einem Drittland erstmals in Deutschland anbietet, ist Hersteller (§ 3 Nr. 9 Buchst. c ElektroG). Hat der ausländische Hersteller einen Bevollmächtigten in Deutschland registriert, ist die Marke abgedeckt.",
+          wizard: "Steht beim Treffer „X für Y“, ist das ein Bevollmächtigter. Achte darauf, dass die Geräteart zu deinem Gerät passt.",
+        },
+        {
+          feld: "Der Lieferant ist nicht registriert, die Marke steht nicht im Verzeichnis",
+          gefragt: "Ja, sobald du anbietest.",
+          achten:
+            "Händler dürfen Geräte nicht registrierter Hersteller nicht zum Verkauf anbieten, Marktplätze dürfen das Angebot nicht ermöglichen (§ 6 Abs. 2 Satz 2 ElektroG). Wer neue Geräte trotzdem anbietet, gilt selbst als Hersteller (§ 3 Nr. 9 ElektroG, letzter Halbsatz). Die Geldbuße kann bis 100.000 € betragen (§ 45 Abs. 1 Nr. 4 und Abs. 2 ElektroG).",
+          wizard: "Kein Treffer oder nur „ausgetreten“: erst den Lieferanten nach seiner Nummer fragen, dann listen.",
+        },
+        {
+          feld: "Du sitzt im Ausland und verkaufst direkt an Endkunden in Deutschland",
+          gefragt: "Ja, über einen Bevollmächtigten.",
+          achten:
+            "Ohne Niederlassung in Deutschland beauftragst du schriftlich und auf Deutsch einen Bevollmächtigten mit Sitz hier, für mindestens drei Monate (§ 3 Nr. 9 Buchst. d, § 8 Abs. 1 und 2 ElektroG). Er wird für dich registriert.",
+          wizard: "Der Check zeigt, unter welchem Bevollmächtigten eine Marke schon geführt wird.",
+        },
+        {
+          feld: "Du verkaufst aus Deutschland direkt an Endkunden in Frankreich, Italien, den Niederlanden oder Österreich",
+          gefragt: "Ja, im jeweiligen Land.",
+          achten:
+            "Die deutsche Registrierung gilt nur in Deutschland. Wer von hier aus per Fernabsatz direkt an Endnutzer in einem anderen EU-Land liefert, beauftragt dort vor dem ersten Verkauf einen Bevollmächtigten (§ 8 Abs. 5 ElektroG).",
+          wizard: "Der Check fragt nur das deutsche Verzeichnis ab. Nummern aus anderen Ländern stehen in deren nationalen Registern.",
+        },
+        {
+          feld: "Gebrauchte Elektrogeräte weiterverkaufen",
+          gefragt: "Kommt auf die Herkunft an.",
+          achten:
+            "Stammen die Geräte aus Deutschland und verkaufst du sie nicht unter deinem eigenen Namen, brauchst du keine eigene Nummer. Bringst du gebrauchte Geräte aus dem Ausland erstmals nach Deutschland, registrierst du dich als Hersteller (stiftung ear, Fragen von Marktplatzverkäufern, Nr. 8).",
+          wizard: "Für die Herkunft hilft der Check nicht, er zeigt nur, ob die Marke registriert ist.",
+        },
+        {
+          feld: "Listing wegen WEEE gesperrt, obwohl das Produkt keinen Strom braucht",
+          gefragt: "Nein.",
+          achten:
+            "Das Gesetz gilt nur für Geräte, die zum Betrieb von elektrischen Strömen oder elektromagnetischen Feldern abhängen oder sie erzeugen, übertragen oder messen (§ 3 Nr. 1 ElektroG). Bastelfarbe oder ein Holzspielzeug ohne Elektronik gehören nicht dazu. Widersprich der Sperre beim Marktplatz mit dieser Begründung.",
+          wizard: "Hier brauchst du den Check nicht.",
+        },
+      ],
+      fuss:
+        "Die Tabelle ordnet nach dem Gesetz ein und entscheidet keinen Einzelfall. Ob du Hersteller bist, musst du laut stiftung ear selbst ermitteln. Verbindlich klärt es die stiftung ear auf Antrag mit einer Bescheinigung über die Registrierungspflicht (Gebühr je Gerät 38,50 bis 1.118,00 € netto, Nr. 1.3 des Gebührenverzeichnisses).",
+    },
+    danach: {
+      titel: "So bekommst du eine eigene WEEE-Nummer",
+      lead: "Die Registrierung läuft nur online im ear-Portal der stiftung ear, in dieser Reihenfolge.",
+      punkte: [
+        {
+          titel: "Konto im ear-Portal anlegen",
+          text: "Du legst ein Benutzerkonto als Hersteller an oder meldest dich mit „Mein Unternehmenskonto“ an. Die Bestätigungs-E-Mail musst du innerhalb von sieben Tagen bestätigen. Danach hinterlegst du einen Vertretungsberechtigten und deine Zahlungsdaten.",
+        },
+        {
+          titel: "Antrag je Marke und Geräteart stellen",
+          text: "Registriert wird nicht jedes Produkt, sondern jede Kombination aus Marke und Geräteart, zum Beispiel „Kleingeräte, die in privaten Haushalten genutzt werden können“ (§ 6 Abs. 1 ElektroG). Verkaufst du später Geräte einer anderen Geräteart oder Marke, stellst du dafür einen weiteren Antrag.",
+        },
+        {
+          titel: "Garantie oder Rücknahmekonzept beifügen",
+          text: "Können deine Geräte in privaten Haushalten genutzt werden, weist du jedes Kalenderjahr eine insolvenzsichere Garantie nach, etwa eine Bankbürgschaft oder die Teilnahme an einem anerkannten Garantiesystem (§ 7 Abs. 1 und 2 ElektroG). Nutzen nur Firmen deine Geräte, machst du das glaubhaft und legst ein Rücknahmekonzept vor (§ 7 Abs. 3, § 7a ElektroG).",
+        },
+        {
+          titel: "Bescheid abwarten, erst dann verkaufen",
+          text: "Bei einem vollständigen Antrag rechnet die stiftung ear in der Regel mit zwei bis vier Wochen. Anträge werden in der Reihenfolge des Eingangs geprüft, vorziehen geht nicht. Erst mit dem Registrierungsbescheid darfst du Geräte in Verkehr bringen. Plane die Wartezeit vor dem Launch ein.",
+        },
+        {
+          titel: "Nummer angeben und Geräte kennzeichnen",
+          text: "Deine Registrierungsnummer gehört in jedes Angebot und auf jede Rechnung (§ 6 Abs. 3 ElektroG). Jedes Gerät trägt dauerhaft das Symbol der durchgestrichenen Abfalltonne auf Rädern und eine Kennzeichnung, an der man dich als Hersteller erkennt (§ 9 ElektroG, Anlage 3).",
+        },
+      ],
+    },
+    kosten: {
+      titel: "Was die WEEE-Registrierung kostet",
+      text: [
+        "Die stiftung ear erhebt Gebühren nach der Gebührenverordnung zum ElektroG (Stand: Änderung vom 2. Dezember 2026). Die Registrierung kostet einmalig 9,50 € je Marke und Geräteart. Dazu kommt eine Quartalsgebühr von 32,80 € je Registrierungsnummer und angefangenem Quartal. Bei privat nutzbaren Geräten prüft die stiftung ear außerdem jedes Jahr den Garantiebetrag, 3,80 € je Geräteart. Legst du statt eines Garantiesystems eine eigene Garantie vor, etwa eine Bankbürgschaft, kostet deren Prüfung einmalig 156,90 €.",
+        "Beispiel mit einer Marke und einer Geräteart für Privatkunden, Garantie über ein Garantiesystem: 9,50 € einmalig und 135,00 € im Jahr (4 × 32,80 € plus 3,80 €). Die stiftung ear nennt diese Beträge netto, die Umsatzsteuer kommt hinzu. Mit 19 % sind das 11,31 € einmalig und 160,65 € im Jahr. Was das Garantiesystem selbst verlangt, legt dessen Anbieter fest; das steht nicht in der Verordnung.",
+        "Diese Gebühren zahlst du an die stiftung ear, sie sind nicht im GründerX-Zugang enthalten. Der Check oben ist kostenlos.",
+      ],
+    },
+    einwaende: {
+      titel: "Brauche ich dafür den Check?",
+      punkte: [
+        {
+          q: "Geht das nicht direkt bei der stiftung ear?",
+          a: "Ja. Das amtliche Verzeichnis ist öffentlich, und nur dort suchst du auch nach einer Nummer (Feld „WEEE-Reg.-Nr. DE“). Es zeigt aber nur Treffer, die genau deinem Suchbegriff entsprechen, außer du setzt selbst ein Sternchen. Der Check oben sucht automatisch nach allem, was den Begriff enthält, fasst die Treffer je Registrierung zusammen und zeigt aktiv oder ausgetreten auf einen Blick.",
+        },
+        {
+          q: "Was kostet der Check?",
+          a: `Nichts. Kein Konto, keine E-Mail-Adresse, so oft du willst. Die übrigen Werkzeuge, etwa den Gewerbeanmeldung-Wizard oder den Steuerkalender, nutzt du mit dem GründerX-Zugang für ${MONAT} im Monat inklusive Umsatzsteuer, jederzeit zum Ende der laufenden Abrechnungsperiode kündbar. Neukunden starten mit ${START_ANGEBOT.tage} Tagen für ${START_ANGEBOT.preisText}.`,
+        },
+        {
+          q: "Ist das Ergebnis verbindlich?",
+          a: "Nein. Die Daten kommen live aus der öffentlichen Schnittstelle der stiftung ear, maßgeblich ist aber allein der Stand dort. Ob du selbst Hersteller bist, sagt dir der Check nicht. Dafür ist die Tabelle oben da, und im Zweifel die stiftung ear.",
+        },
+      ],
+    },
+    faq: [
+      {
+        q: "Was ist eine WEEE-Nummer?",
+        a: "Die WEEE-Registrierungsnummer ist eine achtstellige Nummer, die die stiftung ear registrierten Herstellern und Bevollmächtigten erteilt, geschrieben zum Beispiel „WEEE-Reg.-Nr. DE 12345678“. Ein Hersteller hat eine Nummer, darunter aber oft mehrere Registrierungen für verschiedene Marken und Gerätearten.",
+      },
+      {
+        q: "Wie prüfe ich eine WEEE-Nummer?",
+        a: "Kennst du die Marke, gib sie oben in den Check ein. Hast du nur die Nummer, suche sie im amtlichen Verzeichnis der stiftung ear im Feld „WEEE-Reg.-Nr. DE“. Prüfe in beiden Fällen, ob die Registrierung aktiv ist und ob die Geräteart zu deinem Gerät passt. Eine Nummer für Großgeräte deckt zum Beispiel keine Kleingeräte ab.",
+      },
+      {
+        q: "Wie lange dauert die WEEE-Registrierung?",
+        a: "Bei einem vollständigen und richtigen Antrag in der Regel zwei bis vier Wochen, sagt die stiftung ear. Bei vielen Anträgen oder schwierigen Fällen kann es länger dauern.",
+      },
+      {
+        q: "Wie beantrage ich eine WEEE-Nummer?",
+        a: "Bei der stiftung ear, nur online im ear-Portal: Benutzerkonto anlegen, Vertretungsberechtigten und Zahlungsdaten hinterlegen, dann den Antrag je Marke und Geräteart stellen und Garantie oder Rücknahmekonzept beifügen. Die Registrierung muss stehen, bevor du das erste Gerät in Deutschland in Verkehr bringst (§ 6 Abs. 1 ElektroG).",
+      },
+      {
+        q: "Gilt eine WEEE-Nummer in anderen EU-Ländern?",
+        a: "Nein, in keine Richtung. Jedes EU-Land führt sein eigenes Register. Ein Hersteller ohne Niederlassung in Deutschland beauftragt für Deutschland einen Bevollmächtigten (§ 8 Abs. 1 ElektroG). Lieferst du von Deutschland aus direkt an Endkunden in ein anderes EU-Land, beauftragst du dort vorher einen Bevollmächtigten (§ 8 Abs. 5 ElektroG).",
+      },
+      {
+        q: "Was passiert, wenn ich ohne WEEE-Nummer verkaufe?",
+        a: "Wer sich als Hersteller nicht registrieren lässt oder Geräte nicht registrierter Hersteller anbietet, handelt ordnungswidrig. Die Geldbuße kann bis 100.000 € betragen (§ 45 Abs. 1 Nr. 1 bis 4 und Abs. 2 ElektroG). Marktplätze dürfen solche Angebote nicht ermöglichen (§ 6 Abs. 2 Satz 2 Nr. 2 ElektroG).",
+      },
+    ],
+    quellen: [
+      { label: "§ 3 ElektroG: Begriffsbestimmungen (Nr. 1 Geräte, Nr. 9 Hersteller)", href: `${GII}/elektrog_2015/__3.html` },
+      { label: "§ 6 ElektroG: Registrierung", href: `${GII}/elektrog_2015/__6.html` },
+      { label: "§ 7 ElektroG: Garantie", href: `${GII}/elektrog_2015/__7.html` },
+      { label: "§ 8 ElektroG: Bevollmächtigter (Abs. 5: andere EU-Länder)", href: `${GII}/elektrog_2015/__8.html` },
+      { label: "§ 9 ElektroG: Kennzeichnung", href: `${GII}/elektrog_2015/__9.html` },
+      { label: "§ 45 ElektroG: Bußgeldvorschriften", href: `${GII}/elektrog_2015/__45.html` },
+      { label: "Anlage 3 ElektroG: Symbol durchgestrichene Abfalltonne", href: `${GII}/elektrog_2015/anlage_3.html` },
+      { label: "ElektroGBattDGGebV, Anlage: Gebührenverzeichnis (Nr. 1.1 bis 1.5)", href: `${GII}/elektroggebv/anlage.html` },
+      { label: "stiftung ear: WEEE-Registrierung beantragen (Schritte, Dauer)", href: "https://www.stiftung-ear.de/anleitungen/weee-registrierung-beantragen/" },
+      { label: "stiftung ear: Kosten und Gebühren (Beispiele, netto)", href: "https://www.stiftung-ear.de/anleitungen/kosten-und-gebuehren/" },
+      { label: "stiftung ear: Pflichten als Hersteller (Registrierung gilt nur in Deutschland)", href: "https://www.stiftung-ear.de/themenwelten/pflichten-hersteller/" },
+      { label: "stiftung ear: Die 10 wichtigsten Fragen von Marktplatzverkäufern (Stand 06/2023, PDF)", href: "https://www.stiftung-ear.de/fileadmin/redakteur/downloads/Marktplatzverkaeufer230615.pdf" },
+      { label: "Amtliches Verzeichnis der registrierten Hersteller (ElektroG)", href: "https://www.ear-system.de/ear-verzeichnis/hersteller" },
+    ],
+  },
 };
