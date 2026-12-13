@@ -1,58 +1,58 @@
 {
- "stand": "2026-12-12T19:43:53.141Z",
+ "stand": "2026-12-13T19:09:30.683Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 210,
+   "roh": 208,
    "verworfen": {
-    "kommerzielle Online-Serie": 117
+    "kommerzielle Online-Serie": 115
    },
-   "letzterErfolg": "2026-12-12T19:42:57.574Z"
+   "letzterErfolg": "2026-12-13T19:08:40.238Z"
   },
   "luma": {
    "ok": true,
-   "roh": 488,
+   "roh": 443,
    "verworfen": {
-    "nicht in Deutschland": 126,
-    "kein Gründer-/Tech-Bezug": 191
+    "nicht in Deutschland": 108,
+    "kein Gründer-/Tech-Bezug": 177
    },
-   "letzterErfolg": "2026-12-12T19:43:03.704Z"
+   "letzterErfolg": "2026-12-13T19:08:46.281Z"
   },
   "meetup": {
    "ok": true,
    "roh": 39,
    "verworfen": {},
-   "letzterErfolg": "2026-12-12T19:43:13.210Z"
+   "letzterErfolg": "2026-12-13T19:08:56.060Z"
   },
   "hackathonhub": {
    "ok": true,
-   "roh": 19,
+   "roh": 17,
    "verworfen": {},
-   "letzterErfolg": "2026-12-12T19:43:13.691Z"
+   "letzterErfolg": "2026-12-13T19:08:56.714Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 504,
+   "roh": 476,
    "verworfen": {},
-   "letzterErfolg": "2026-12-12T19:43:18.718Z"
+   "letzterErfolg": "2026-12-13T19:08:59.479Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 72,
    "verworfen": {},
-   "letzterErfolg": "2026-12-12T19:43:22.808Z"
+   "letzterErfolg": "2026-12-13T19:09:03.665Z"
   },
   "startplatz": {
    "ok": true,
-   "roh": 28,
+   "roh": 31,
    "verworfen": {},
-   "letzterErfolg": "2026-12-12T19:43:25.172Z"
+   "letzterErfolg": "2026-12-13T19:09:05.857Z"
   },
   "startupcity-hamburg": {
    "ok": true,
-   "roh": 24,
+   "roh": 21,
    "verworfen": {},
-   "letzterErfolg": "2026-12-12T19:43:26.150Z"
+   "letzterErfolg": "2026-12-13T19:09:06.747Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-12T19:43:27.158Z"
+   "letzterErfolg": "2026-12-13T19:09:07.793Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 19,
    "verworfen": {},
-   "letzterErfolg": "2026-12-12T19:43:31.530Z"
+   "letzterErfolg": "2026-12-13T19:09:12.329Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 56,
    "verworfen": {},
-   "letzterErfolg": "2026-12-12T19:43:33.696Z"
+   "letzterErfolg": "2026-12-13T19:09:14.486Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,29 +80,29 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 78
    },
-   "letzterErfolg": "2026-12-12T19:43:36.966Z"
+   "letzterErfolg": "2026-12-13T19:09:18.155Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 61,
    "verworfen": {},
-   "letzterErfolg": "2026-12-12T19:43:53.132Z"
+   "letzterErfolg": "2026-12-13T19:09:30.672Z"
   }
  },
  "verworfen": {
   "mehr als 9 Monate voraus": 21,
   "vorbei": 48,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 100,
-  "Dublette über Quellen": 9
+  "Serientermin zusammengefasst": 101,
+  "Dublette über Quellen": 7
  },
  "regionKorrektur": {
   "umbenannt": 11,
   "unbekannt": 0,
   "ueberStadt": 5,
-  "blieb_bund": 18
+  "blieb_bund": 17
  },
- "anzahl": 298,
+ "anzahl": 295,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -215,111 +215,6 @@
    "kurz": "Veranstaltung von Thomas Liller Coaching & Consulting LLC – online.",
    "rhythmus": "laufendes Angebot bis 31. Dezember 2027",
    "entdeckt": "2026-11-19"
-  },
-  {
-   "slug": "startupcity-hamburg-1x2zg2y",
-   "quelle": "startupcity-hamburg",
-   "name": "iF Sprint Winter ‘26",
-   "veranstalter": "Startup City Hamburg",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-11",
-   "datumBis": "2026-12-13",
-   "url": "https://startupcity.hamburg/news-events/events/if-sprint-winter-26",
-   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
-   "entdeckt": "2026-11-02"
-  },
-  {
-   "slug": "luma-1r1btro",
-   "quelle": "luma",
-   "name": "AI BEAVERS christmas party",
-   "veranstalter": "AI BEAVERS",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-12",
-   "datumBis": "2026-12-13",
-   "kostenlos": false,
-   "url": "https://luma.com/m7f9qg3k",
-   "kurz": "Event in Hamburg, gelistet auf Luma (AI BEAVERS).",
-   "entdeckt": "2026-11-29"
-  },
-  {
-   "slug": "hackathonhub-1xucra5",
-   "quelle": "hackathonhub",
-   "name": "Winter Hackathon (supported by Lovable)",
-   "veranstalter": "Kiez & Kin",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-12",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/winter-hackathon-supported-by-lovable-berlin-2026",
-   "kurz": "This winter hackathon invites participants to complete their unfinished projects or develop a year-in-review application. It takes place in Berlin and is organized by Kiez & Kin, supported by Lovable. No coding experienc",
-   "entdeckt": "2026-12-12"
-  },
-  {
-   "slug": "hackathonhub-aiqh9z",
-   "quelle": "hackathonhub",
-   "name": "TU Berlin Hackathon: Cloud Classification with Sky Images",
-   "veranstalter": "Sarib & Annette Rudolph (TU Berlin)",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-12",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/tu-berlin-hackathon-cloud-classification-with-sky-images-berlin-2026",
-   "kurz": "At this TU Berlin hackathon, participants work with real sky photos captured by a 180-degree camera from the Chair of Lighting Technology. The challenge involves preparing the image data, classifying cloud types using ma",
-   "entdeckt": "2026-11-22"
-  },
-  {
-   "slug": "gdg-1qppq9l",
-   "quelle": "gdg",
-   "name": "DevFest Ahlen 2026 | The AI Agentic Era 🚀",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2026-12-12",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-devfest-ahlen-2026-the-ai-agentic-era/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-04"
-  },
-  {
-   "slug": "startupcity-hamburg-tz84qf",
-   "quelle": "startupcity-hamburg",
-   "name": "Founders Running Club Hamburg",
-   "veranstalter": "Startup City Hamburg",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-12",
-   "url": "https://startupcity.hamburg/news-events/events/founders-running-club-hamburg-12-12-26",
-   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
-   "weitereTermine": 3,
-   "entdeckt": "2026-10-11"
-  },
-  {
-   "slug": "luma-1eds1d3",
-   "quelle": "luma",
-   "name": "agentic coding studio",
-   "veranstalter": "AI BEAVERS",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-13",
-   "kostenlos": true,
-   "url": "https://luma.com/0e3wm6bm",
-   "kurz": "Event in Hamburg, gelistet auf Luma (AI BEAVERS).",
-   "entdeckt": "2026-10-07"
   },
   {
    "slug": "gruendungswoche-13l1001",
@@ -799,8 +694,22 @@
    "kostenlos": true,
    "url": "https://luma.com/j7dkf1qq",
    "kurz": "Event in Berlin, gelistet auf Luma (Sync Night).",
-   "weitereTermine": 1,
    "entdeckt": "2026-11-29"
+  },
+  {
+   "slug": "luma-z93mcz",
+   "quelle": "luma",
+   "name": "Agentic Data Night, Vol. 2",
+   "veranstalter": "Elena Gonzalo",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-16",
+   "kostenlos": true,
+   "url": "https://luma.com/n2eesryj",
+   "kurz": "Event in München, gelistet auf Luma.",
+   "entdeckt": "2026-12-13"
   },
   {
    "slug": "luma-knnxpa",
@@ -1257,6 +1166,22 @@
    "entdeckt": "2026-10-10"
   },
   {
+   "slug": "hackathonhub-3fupwn",
+   "quelle": "hackathonhub",
+   "name": "BTÜ Evredot Game Jam",
+   "veranstalter": "Bursa Teknik Üniversitesi Dijital Oyun Tasarım Topluluğu",
+   "art": "hackathon",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-18",
+   "datumBis": "2026-12-20",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/btu-evredot-game-jam-2026",
+   "kurz": "This virtual game jam brings together creative minds from game design, programming, art, and audio engineering. Participants test new concepts, learn from one another, and build innovative games together. The collaborati",
+   "entdeckt": "2026-12-13"
+  },
+  {
    "slug": "startplatz-155zbd0",
    "quelle": "startplatz",
    "name": "Open Coworking – powered by cozama",
@@ -1354,7 +1279,7 @@
    "datum": "2026-12-19",
    "url": "https://www.meetup.com/ai-beavers/events/316398207/",
    "kurz": "Treffen der Meetup-Gruppe AI BEAVERS | HAMBURG.",
-   "weitereTermine": 7,
+   "weitereTermine": 8,
    "entdeckt": "2026-11-08"
   },
   {
@@ -1385,6 +1310,21 @@
    "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-1/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-26"
+  },
+  {
+   "slug": "startupcity-hamburg-tz84qf",
+   "quelle": "startupcity-hamburg",
+   "name": "Founders Running Club Hamburg",
+   "veranstalter": "Startup City Hamburg",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2026-12-19",
+   "url": "https://startupcity.hamburg/news-events/events/founders-running-club-hamburg-19-12-26",
+   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
+   "weitereTermine": 2,
+   "entdeckt": "2026-10-11"
   },
   {
    "slug": "luma-n061vm",
@@ -1471,6 +1411,7 @@
    "datum": "2027-01-04",
    "url": "https://www.startplatz.de/event/weiterbildung-ki-manager-vollzeit/2027-01-04",
    "kurz": "Online-Event – gelistet bei STARTPLATZ.",
+   "weitereTermine": 1,
    "entdeckt": "2026-12-01"
   },
   {
@@ -1804,6 +1745,21 @@
    "url": "https://www.munich-startup.de/events/how-to-start-a-business-in-munich-in-english",
    "kurz": "Event in München – gelistet bei Munich Startup.",
    "entdeckt": "2026-11-24"
+  },
+  {
+   "slug": "startplatz-zg7np",
+   "quelle": "startplatz",
+   "name": "AI Automation Engineer – KI-Agenten & Automatisierung mit n8n",
+   "veranstalter": "STARTPLATZ",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-01-13",
+   "url": "https://www.startplatz.de/event/weiterbildung-ai-automation-engineer-vollzeit/2027-01-13",
+   "kurz": "Online-Event – gelistet bei STARTPLATZ.",
+   "weitereTermine": 1,
+   "entdeckt": "2026-12-13"
   },
   {
    "slug": "startplatz-cnz81a",

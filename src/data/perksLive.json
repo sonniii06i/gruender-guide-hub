@@ -1,101 +1,101 @@
 {
- "stand": "2026-12-12T19:46:09.082Z",
+ "stand": "2026-12-13T19:12:37.674Z",
  "zaehler": {
-  "ok": 30,
+  "ok": 29,
   "geaendert": 1,
-  "fehler": 0,
+  "fehler": 1,
   "browser": 2
  },
  "perks": {
   "claude-for-startups": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "elevenlabs-startup-grants": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "nvidia-inception": {
    "status": "ok",
    "detail": "1 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "google-for-startups-cloud": {
    "status": "ok",
    "detail": "1 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "aws-activate-founders": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "aws-activate-portfolio": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "microsoft-for-startups": {
    "status": "ok",
    "detail": "1 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "cloudflare-for-startups": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "digitalocean-startups": {
    "status": "ok",
    "detail": "1 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "vercel-for-startups": {
    "status": "ok",
    "detail": "1 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "mongodb-for-startups": {
-   "status": "ok",
-   "detail": "2 Prüfwörter gefunden",
+   "status": "fehler",
+   "detail": "Abruf fehlgeschlagen: The operation was aborted due to timeout",
    "letzterErfolg": "2026-12-12"
   },
   "ionos-cloud-startup": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "hetzner-startguthaben": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "github-for-startups": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "posthog-for-startups": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "sentry-for-startups": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "retool-for-startups": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "linear-startups": {
    "status": "ok",
    "detail": "1 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "webflow-for-startups": {
    "status": "browser",
@@ -105,32 +105,32 @@
   "notion-for-startups": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "atlassian-for-startups": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "intercom-early-stage": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "zendesk-for-startups": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "mixpanel-for-startups": {
    "status": "ok",
    "detail": "1 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "amplitude-scholarship": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "miro-startups": {
    "status": "geaendert",
@@ -143,27 +143,27 @@
   "hubspot-for-startups": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "salesforce-launchpad": {
    "status": "ok",
    "detail": "1 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "lexware-gruenderedition": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "stripe-atlas": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "amazon-neue-verkaeufer": {
    "status": "ok",
    "detail": "1 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   },
   "shopify-1-euro": {
    "status": "browser",
@@ -176,7 +176,7 @@
   "startup-verband": {
    "status": "ok",
    "detail": "2 Prüfwörter gefunden",
-   "letzterErfolg": "2026-12-12"
+   "letzterErfolg": "2026-12-13"
   }
  }
 }
