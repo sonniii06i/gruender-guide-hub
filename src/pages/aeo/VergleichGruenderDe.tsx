@@ -46,7 +46,7 @@ export default function VergleichGruenderDe() {
   return (
     <KonzeptSeite
       pfad="/vergleich/gruenderx-vs-gruender-de"
-      seoTitel="GründerX oder Gründer.de? Zwei verschiedene Anbieter im Vergleich | GründerX"
+      seoTitel="GründerX oder Gründer.de? Zwei Anbieter im Vergleich"
       beschreibung="GründerX und Gründer.de sind zwei verschiedene Unternehmen: Betreiber, Angebot, Preise und Geschäftsmodell im sachlichen Vergleich, mit Quellen. Stand 8.12.2026."
       h1="GründerX oder Gründer.de: zwei verschiedene Anbieter"
       antwort={

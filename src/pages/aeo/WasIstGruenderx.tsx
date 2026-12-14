@@ -62,7 +62,7 @@ export default function WasIstGruenderx() {
     <KonzeptSeite
       typ="AboutPage"
       pfad="/was-ist-gruenderx"
-      seoTitel="Was ist GründerX? Software für Gründung, Steuern und die ersten Monate | GründerX"
+      seoTitel="Was ist GründerX? Software für Gründung und Steuern"
       beschreibung={`GründerX ist eine Software für Gründer in Deutschland: ${GUIDE_COUNT} Guides, ${TOOL_COUNT} Tools, Anbieter-Vergleich und KI-Assistent. Betreiber, Preise, was kostenlos ist und was nicht.`}
       h1="Was ist GründerX?"
       antwort={

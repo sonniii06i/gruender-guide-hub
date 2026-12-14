@@ -3,6 +3,7 @@ import { Navbar } from "@/components/landing/Navbar";
 import { Footer } from "@/components/landing/Footer";
 import { PageHeader } from "@/components/landing/PageHeader";
 import { Seo } from "@/components/Seo";
+import { anbieterUebersichtTitel } from "@/lib/seoTitel";
 import { FaqH3, type FaqEintrag } from "@/components/public/FaqH3";
 import { breadcrumbSchema, faqSchema } from "@/lib/freetools/schema";
 import { PARTNER_HINWEIS } from "@/config/partnerLinks";
@@ -72,7 +73,7 @@ export default function AnbieterUebersicht() {
   return (
     <div className="min-h-screen bg-background">
       <Seo
-        title={`Anbieter-Vergleich für Gründer: ${ANZAHL} Anbieter, ${KATS} Kategorien | GründerX`}
+        title={anbieterUebersichtTitel(ANZAHL, KATS)}
         description={`Geschäftskonto, Buchhaltung, Versand, Shop-System, LUCID und mehr: ${ANZAHL} Anbieter in ${KATS} Kategorien mit Einstiegspreisen (brutto), Preisstand und Kurzfazit.`}
         path="/anbieter"
         jsonLd={jsonLd}

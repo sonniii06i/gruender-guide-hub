@@ -2,6 +2,7 @@ import { Link, Navigate, useParams } from "react-router-dom";
 import { KonzeptSeite, Tabelle } from "@/components/public/KonzeptSeite";
 import type { FaqEintrag, Quelle } from "@/components/public/FaqH3";
 import { GEWERBE_BUNDESRECHT, GEWERBE_LAENDER, GEWERBE_STAND, gewerbeLand, type GewerbeLand } from "@/data/gewerbeLaender";
+import { gewerbeLandTitel } from "@/lib/seoTitel";
 
 /** /gewerbe-anmelden/<land> – je Bundesland nur amtlich Belegtes (AEO-Konzept 08.12.2026). */
 
@@ -37,7 +38,7 @@ export default function GewerbeAnmeldenLand() {
   return (
     <KonzeptSeite
       pfad={`/gewerbe-anmelden/${l.slug}`}
-      seoTitel={`Gewerbe anmelden in ${l.land}: Kosten, online, zuständig | GründerX`}
+      seoTitel={gewerbeLandTitel(l.land)}
       beschreibung={`Gewerbeanmeldung ${l.land}: Gebühr ${l.gebuehrKurz}, ${l.online.art === "landesweit" ? "landesweit online möglich" : "online je nach Gemeinde"}, Zuständigkeit und Rechtsgrundlage. Amtlich belegt, Stand ${GEWERBE_STAND.text}.`}
       h1={`Gewerbe anmelden in ${l.land}`}
       antwort={
@@ -61,7 +62,8 @@ export default function GewerbeAnmeldenLand() {
         { label: "Brauche ich ein Gewerbe?", to: "/tools/gewerbe-check", text: "Hobby, Freiberuf oder Gewerbe" },
         { label: "Gewerbe anmelden unter 18", to: "/u18-gruenden/gewerbe-anmelden", text: "Eltern, Familiengericht, Ablauf" },
         { label: "Gewerbe abmelden", to: "/gewerbe-abmelden", text: "Kostenloser Generator für die Abmeldung" },
-        { label: "Einzelunternehmen gründen", to: "/guides/einzelunternehmen-gruendung", text: "Schritt für Schritt bis zur ersten Rechnung" },
+        { label: "Kleingewerbe anmelden", to: "/ratgeber/kleingewerbe-anmelden", text: "Ablauf, Unterlagen und Fristen im Ratgeber" },
+        { label: "Einzelunternehmen gründen", to: "/ratgeber/einzelunternehmen-gruenden-gewerbe-freiberufler", text: "Schritt für Schritt bis zur ersten Rechnung" },
       ]}
     >
       <section>

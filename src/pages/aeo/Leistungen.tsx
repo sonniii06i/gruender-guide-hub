@@ -49,7 +49,7 @@ export default function Leistungen() {
     <KonzeptSeite
       typ="WebPage"
       pfad="/leistungen"
-      seoTitel="Leistungen von GründerX: alles, was im Zugang steckt | GründerX"
+      seoTitel="Leistungen von GründerX: alles, was im Zugang steckt"
       beschreibung={`Alle Leistungen von GründerX: ${GUIDE_COUNT} Guides, ${TOOL_COUNT} Tools, Steuer-Dashboard, Anbieter-Vergleich, KI-Assistent. ${MONAT} im Monat; was kostenlos ist und was nicht enthalten ist.`}
       h1="Leistungen von GründerX"
       antwort={

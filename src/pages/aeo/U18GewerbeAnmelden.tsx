@@ -54,7 +54,7 @@ export default function U18GewerbeAnmelden() {
   return (
     <KonzeptSeite
       pfad="/u18-gruenden/gewerbe-anmelden"
-      seoTitel="Gewerbe anmelden unter 18: Eltern, Familiengericht, Ablauf | GründerX"
+      seoTitel="Gewerbe anmelden unter 18: Eltern, Familiengericht, Ablauf"
       beschreibung="Gewerbe anmelden als Minderjähriger: Eltern ermächtigen, das Familiengericht genehmigt (§ 112 BGB), dann Gewerbeanmeldung nach § 14 GewO. Ablauf, Unterlagen, Ausnahmen, Quellen."
       h1="Gewerbe anmelden unter 18: So geht es mit Eltern und Familiengericht"
       antwort={
@@ -75,7 +75,7 @@ export default function U18GewerbeAnmelden() {
         { label: "Unter 18 gründen: der Überblick", to: "/u18-gruenden", text: "Was ohne Amt geht und wann die Eltern dazukommen" },
         { label: "Brauche ich überhaupt ein Gewerbe?", to: "/tools/gewerbe-check", text: "Hobby, Freiberuf oder Gewerbe" },
         { label: "Gewerbeanmeldung-Wizard", to: "/tools/gewerbeanmeldung-wizard", text: "Füllt das amtliche Formular GewA1 mit deinen Daten" },
-        { label: "Einzelunternehmen gründen", to: "/guides/einzelunternehmen-gruendung", text: "Schritt für Schritt bis zur ersten Rechnung" },
+        { label: "Einzelunternehmen gründen", to: "/ratgeber/einzelunternehmen-gruenden-gewerbe-freiberufler", text: "Schritt für Schritt bis zur ersten Rechnung" },
         { label: "Gewerbe anmelden nach Bundesland", to: "/gewerbe-anmelden", text: "Online-Portal, Gebühr und Zuständigkeit je Land" },
         { label: "Gewerbe abmelden", to: "/gewerbe-abmelden", text: "Kostenloser Generator für die Abmeldung" },
       ]}
