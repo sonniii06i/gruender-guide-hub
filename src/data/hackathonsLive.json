@@ -1,20 +1,20 @@
 {
- "stand": "2026-12-13T19:11:03.502Z",
+ "stand": "2026-12-14T20:59:45.492Z",
  "quelle": {
   "ok": true,
-  "roh": 149,
-  "uebernommen": 16,
+  "roh": 147,
+  "uebernommen": 17,
   "verworfen": {
    "nur_einladung": 9,
    "vor_ort_fern": 53,
    "frist_vorbei": 4,
-   "preis_unter_5000_usd": 60,
-   "kein_usd_betrag": 7,
+   "preis_unter_5000_usd": 58,
+   "kein_usd_betrag": 6,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-13T19:11:03.501Z"
+  "letzterErfolg": "2026-12-14T20:59:45.491Z"
  },
- "anzahl": 16,
+ "anzahl": 17,
  "eintraege": [
   {
    "id": "devpost-31083",
@@ -23,7 +23,7 @@
    "ende": "2026-12-15",
    "preisUsd": 50000,
    "geldpreise": 14,
-   "anmeldungen": 4926,
+   "anmeldungen": 5151,
    "ort": "Online",
    "veranstalter": "QNX",
    "themen": [
@@ -39,7 +39,7 @@
    "ende": "2026-12-21",
    "preisUsd": 7800,
    "geldpreise": 5,
-   "anmeldungen": 2301,
+   "anmeldungen": 2370,
    "ort": "Online",
    "veranstalter": "Arbiter ",
    "themen": [
@@ -54,8 +54,8 @@
    "url": "https://codegeist2026.devpost.com/",
    "ende": "2026-12-22",
    "preisUsd": 120000,
-   "geldpreise": 7,
-   "anmeldungen": 10206,
+   "geldpreise": 1,
+   "anmeldungen": 10538,
    "ort": "Online",
    "veranstalter": "Atlassian",
    "themen": [
@@ -71,7 +71,7 @@
    "ende": "2026-12-27",
    "preisUsd": 29961,
    "geldpreise": 3,
-   "anmeldungen": 629,
+   "anmeldungen": 753,
    "ort": "Online",
    "veranstalter": "ForgeHacks",
    "themen": [
@@ -87,7 +87,7 @@
    "ende": "2026-12-31",
    "preisUsd": 15000,
    "geldpreise": 3,
-   "anmeldungen": 828,
+   "anmeldungen": 911,
    "ort": "Online",
    "veranstalter": "Zyrelyx",
    "themen": [
@@ -103,7 +103,7 @@
    "ende": "2026-12-31",
    "preisUsd": 5000,
    "geldpreise": 3,
-   "anmeldungen": 362,
+   "anmeldungen": 409,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -119,7 +119,7 @@
    "ende": "2027-01-10",
    "preisUsd": 15560,
    "geldpreise": 8,
-   "anmeldungen": 272,
+   "anmeldungen": 279,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -135,7 +135,7 @@
    "ende": "2027-01-11",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 5700,
+   "anmeldungen": 6206,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -151,7 +151,7 @@
    "ende": "2027-01-12",
    "preisUsd": 25000,
    "geldpreise": 7,
-   "anmeldungen": 3210,
+   "anmeldungen": 3373,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -167,7 +167,7 @@
    "ende": "2027-01-17",
    "preisUsd": 73343,
    "geldpreise": 15,
-   "anmeldungen": 47,
+   "anmeldungen": 55,
    "ort": "Online",
    "veranstalter": "FrostByte",
    "themen": [
@@ -177,13 +177,27 @@
    ]
   },
   {
+   "id": "devpost-32103",
+   "titel": "Syntax Hacks 2026",
+   "url": "https://syntax-hacks-2026.devpost.com/",
+   "ende": "2027-01-17",
+   "preisUsd": 9420,
+   "geldpreise": 1,
+   "anmeldungen": 437,
+   "ort": "Online",
+   "veranstalter": "Syntax Hacks Team",
+   "themen": [
+    "Open Ended"
+   ]
+  },
+  {
    "id": "devpost-31893",
    "titel": "Twilio Voice AI Hackathon",
    "url": "https://twilio.devpost.com/",
    "ende": "2027-01-25",
    "preisUsd": 30000,
-   "geldpreise": 1,
-   "anmeldungen": 3767,
+   "geldpreise": 5,
+   "anmeldungen": 4033,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -198,8 +212,8 @@
    "url": "https://pico-space-program.devpost.com/",
    "ende": "2027-02-01",
    "preisUsd": 51000,
-   "geldpreise": 1,
-   "anmeldungen": 1082,
+   "geldpreise": 19,
+   "anmeldungen": 1157,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -215,7 +229,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 307,
+   "anmeldungen": 310,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -231,7 +245,7 @@
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 117,
+   "anmeldungen": 118,
    "ort": "Online",
    "veranstalter": "AI for Human Impact",
    "themen": [
@@ -247,7 +261,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 173,
+   "anmeldungen": 176,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -263,7 +277,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 178,
+   "anmeldungen": 193,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [

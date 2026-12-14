@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-12T19:45:23.112Z",
+ "stand": "2026-12-14T20:59:41.549Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-12T19:43:56.777Z"
+   "letzterErfolg": "2026-12-14T20:58:23.564Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1227,
+   "roh": 1228,
    "uebernommen": 29,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 622,
-    "kein KMU-/Startup-Bezug": 490,
+    "kein KMU-/Startup-Bezug": 491,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-12T19:44:13.488Z"
+   "letzterErfolg": "2026-12-14T20:58:38.409Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,12 +27,12 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-12T19:44:16.305Z"
+   "letzterErfolg": "2026-12-14T20:58:41.931Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 218,
+   "behaltenVomLetztenLauf": 209,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -40,44 +40,28 @@
    "roh": 500,
    "uebernommen": 4,
    "verworfen": {
-    "kein Gründer-Bezug": 50,
-    "älter als 45 Tage": 446
+    "kein Gründer-Bezug": 49,
+    "älter als 45 Tage": 447
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-12T19:45:05.219Z"
+   "letzterErfolg": "2026-12-14T20:59:25.423Z"
   },
   "messen": {
    "ok": true,
-   "roh": 229,
-   "uebernommen": 2,
+   "roh": 234,
+   "uebernommen": 3,
    "verworfen": {
-    "Karriere-/Bildungsmesse": 198,
+    "Karriere-/Bildungsmesse": 202,
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-12T19:45:23.100Z"
+   "letzterErfolg": "2026-12-14T20:59:41.540Z"
   }
  },
- "anzahl": 265,
+ "anzahl": 266,
  "eintraege": [
-  {
-   "id": "recht-he3yuu",
-   "kategorie": "recht",
-   "quelle": "Bundesgesetzblatt",
-   "titel": "Siebzehnte Verordnung zur Änderung der Sozialversicherungsentgeltverordnung",
-   "geber": "BGBl. 2026 I Nr. 324 vom 29.10.2026",
-   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/324",
-   "datum": "2026-10-29",
-   "region": "bund",
-   "tags": [
-    "Gesetz/Verordnung"
-   ],
-   "kurz": "",
-   "_q": "recht",
-   "entdeckt": "2026-10-29"
-  },
   {
    "id": "recht-11nfyb7",
    "kategorie": "recht",
@@ -345,6 +329,22 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-19"
+  },
+  {
+   "id": "recht-1xdnujw",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2027",
+   "geber": "BGBl. 2026 I Nr. 375 vom 14.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/375",
+   "datum": "2026-12-14",
+   "region": "bund",
+   "tags": [
+    "Gesetz/Verordnung"
+   ],
+   "kurz": "",
+   "_q": "recht",
+   "entdeckt": "2026-12-14"
   },
   {
    "id": "ausschreibungen-1gspjdy",
@@ -2071,6 +2071,20 @@
    "entdeckt": "2026-12-05"
   },
   {
+   "id": "foerderung-bund-1ump9e6",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "1. Joint Transnational Call der Europäischen Partnerschaft Resilient Cultural Heritage",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-11-bekanntmachung-resilient-cultural-heritage.html",
+   "frist": "2027-01-11",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"Grundlagen für klimaresilientes Kulturerbe: Folgenabschätzung und Risikomanagement, Umgang mit Schäden und Verlust\" im Rahmen des ersten Joint Transnational Calls der Europäischen Partnersch",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-14"
+  },
+  {
    "id": "wettbewerbe-104tky",
    "kategorie": "wettbewerb",
    "quelle": "fuer-gruender.de",
@@ -3599,22 +3613,6 @@
    "entdeckt": "2026-12-03"
   },
   {
-   "id": "foerderung-bund-8e3e8f",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Soziale Innovationen und Künstliche Intelligenz zusammen denken. Wirkung entfalten.",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/10/2026-10-30-bekanntmachung-wirkungsstark.html",
-   "frist": "2027-01-29",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie im Rahmen der Hightech Agenda Deutschland zur Förderung von Projekten zum Thema Wirkungsstark – Soziale Innovationen und Künstliche Intelligenz zusammen denken. Wirkung entfalten. BAnz vom 30.10.2026.",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-02"
-  },
-  {
    "id": "eu-calls-1dg0dlc",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -3903,6 +3901,20 @@
    "entdeckt": "2026-12-05"
   },
   {
+   "id": "foerderung-bund-1mxyb9l",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Dritte Änderung - BattFutur - Nachwuchsgruppen Batterieforschung",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-11-aenderungsbekanntmachung-battfutur.html?templateQueryString=BattFutur",
+   "frist": "2027-03-15",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Änderung der Bekanntmachung Richtlinie zur Förderung von Projekten zum Thema wissenschaftlicher Nachwuchs in der Batterieforschung: \"BattFutur – Nachwuchsgruppen Batterieforschung\" im Rahmen des Dachkonzepts \"Batterieforschung\" und des Rahm",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-14"
+  },
+  {
    "id": "foerderung-bund-ij93b0",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
@@ -3979,22 +3991,6 @@
    "entdeckt": "2026-12-07"
   },
   {
-   "id": "foerderung-bund-1ufp3mx",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "WTZ Deutschland + Kanada (2+3-Projekte) zu Advanced Materials und Enabling Technologies für nachhaltige E-Antriebe",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/10/2026-10-21-bekanntmachung-e-antriebsanwendungen.html",
-   "frist": "2027-03-31",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie zur Förderung von Forschungsprojekten mit Kanada unter Beteiligung von Wissenschaft und Wirtschaft (2 + 3-Projekte) zum Thema Advanced Materials und Enabling Technologies für nachhaltige E-Antriebsanwendungen. BAnz vom 21.10.2026",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-10-23"
-  },
-  {
    "id": "eu-calls-28qgxk",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -4021,6 +4017,23 @@
    "kurz": "HORIZON-EIT-2025-MOC-IBA",
    "_q": "eu-calls",
    "entdeckt": "2026-10-21"
+  },
+  {
+   "id": "messen-t42k5r",
+   "kategorie": "messe",
+   "quelle": "messen.de",
+   "titel": "konaktiva Darmstadt",
+   "geber": "Messe",
+   "url": "https://www.messen.de/de/12979/darmstadt/konaktiva-darmstadt/info",
+   "datum": "2027-05-11",
+   "datumBis": "2027-05-13",
+   "region": "bund",
+   "tags": [
+    "Darmstadt"
+   ],
+   "kurz": "in Darmstadt",
+   "_q": "messen",
+   "entdeckt": "2026-12-14"
   },
   {
    "id": "eu-calls-1gsxce",
