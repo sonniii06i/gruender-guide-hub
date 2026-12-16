@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T00:26:35.880Z",
+ "stand": "2026-12-16T15:26:38.731Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
@@ -7,52 +7,52 @@
    "verworfen": {
     "kommerzielle Online-Serie": 96
    },
-   "letzterErfolg": "2026-12-16T00:25:40.057Z"
+   "letzterErfolg": "2026-12-16T15:25:52.579Z"
   },
   "luma": {
    "ok": true,
-   "roh": 481,
+   "roh": 490,
    "verworfen": {
-    "nicht in Deutschland": 131,
-    "kein Gründer-/Tech-Bezug": 180
+    "nicht in Deutschland": 129,
+    "kein Gründer-/Tech-Bezug": 185
    },
-   "letzterErfolg": "2026-12-16T00:25:52.206Z"
+   "letzterErfolg": "2026-12-16T15:26:00.437Z"
   },
   "meetup": {
    "ok": true,
-   "roh": 35,
+   "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T00:26:01.302Z"
+   "letzterErfolg": "2026-12-16T15:26:09.377Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 16,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T00:26:01.808Z"
+   "letzterErfolg": "2026-12-16T15:26:09.633Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 497,
+   "roh": 485,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T00:26:03.720Z"
+   "letzterErfolg": "2026-12-16T15:26:11.149Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 72,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T00:26:07.835Z"
+   "letzterErfolg": "2026-12-16T15:26:14.959Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 31,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T00:26:09.925Z"
+   "letzterErfolg": "2026-12-16T15:26:16.563Z"
   },
   "startupcity-hamburg": {
    "ok": true,
-   "roh": 20,
+   "roh": 18,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T00:26:10.656Z"
+   "letzterErfolg": "2026-12-16T15:26:17.244Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-16T00:26:11.643Z"
+   "letzterErfolg": "2026-12-16T15:26:18.062Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 16,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T00:26:14.755Z"
+   "letzterErfolg": "2026-12-16T15:26:20.902Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 56,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T00:26:16.716Z"
+   "letzterErfolg": "2026-12-16T15:26:22.960Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,29 +80,29 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 78
    },
-   "letzterErfolg": "2026-12-16T00:26:20.064Z"
+   "letzterErfolg": "2026-12-16T15:26:25.915Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T00:26:35.871Z"
+   "letzterErfolg": "2026-12-16T15:26:38.720Z"
   }
  },
  "verworfen": {
   "mehr als 9 Monate voraus": 21,
-  "vorbei": 45,
+  "vorbei": 43,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 90,
+  "Serientermin zusammengefasst": 96,
   "Dublette über Quellen": 7
  },
  "regionKorrektur": {
-  "umbenannt": 10,
+  "umbenannt": 13,
   "unbekannt": 0,
-  "ueberStadt": 5,
+  "ueberStadt": 6,
   "blieb_bund": 18
  },
- "anzahl": 287,
+ "anzahl": 291,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -320,21 +320,6 @@
    "url": "https://luma.com/j7dkf1qq",
    "kurz": "Event in Berlin, gelistet auf Luma (Sync Night).",
    "entdeckt": "2026-11-29"
-  },
-  {
-   "slug": "luma-12o0y9n",
-   "quelle": "luma",
-   "name": "Female VC Club x Slide Studio: Reformer Pilates & Networking",
-   "veranstalter": "Gülce Horataci",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2026-12-16",
-   "kostenlos": true,
-   "url": "https://luma.com/gw9o7k9b",
-   "kurz": "Event in München, gelistet auf Luma.",
-   "entdeckt": "2026-12-16"
   },
   {
    "slug": "luma-z93mcz",
@@ -806,6 +791,21 @@
    "entdeckt": "2026-12-16"
   },
   {
+   "slug": "luma-1iddeft",
+   "quelle": "luma",
+   "name": "CREATORS Friday: Learn AI together | STUTTGART",
+   "veranstalter": "CREATORS",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Stuttgart",
+   "region": "BW",
+   "datum": "2026-12-18",
+   "kostenlos": true,
+   "url": "https://luma.com/cik9pad5",
+   "kurz": "Event in Stuttgart, gelistet auf Luma (CREATORS).",
+   "entdeckt": "2026-12-16"
+  },
+  {
    "slug": "luma-dy54l4",
    "quelle": "luma",
    "name": "n8n Workshop Karlsruhe | Agentic AI Introduction",
@@ -1067,7 +1067,7 @@
    "datum": "2026-12-21",
    "url": "https://www.meetup.com/berlinstartups/events/316400900/",
    "kurz": "Treffen der Meetup-Gruppe Startups.Berlin.",
-   "weitereTermine": 1,
+   "weitereTermine": 4,
    "entdeckt": "2026-10-07"
   },
   {
@@ -1313,8 +1313,9 @@
    "ort": "Berlin",
    "region": "BE",
    "datum": "2027-01-11",
-   "url": "https://www.meetup.com/berlinstartups/events/wqlxxtykccbpb/",
+   "url": "https://www.meetup.com/berlinstartups/events/317847713/",
    "kurz": "Treffen der Meetup-Gruppe Startups.Berlin.",
+   "weitereTermine": 3,
    "entdeckt": "2026-10-13"
   },
   {
@@ -1443,6 +1444,21 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/infoabend-gut-vorbereitet-in-die-selbstaendigkeit-michelstadt/",
    "kurz": "Veranstaltung von gruenderberatungen.de in Michelstadt.",
    "entdeckt": "2026-10-14"
+  },
+  {
+   "slug": "luma-kmtszq",
+   "quelle": "luma",
+   "name": "cDinner - Beyond Venture Capital - Wie finanziere ich mein Startup?",
+   "veranstalter": "🇩🇪 Industrie 5.0",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hannover",
+   "region": "NI",
+   "datum": "2027-01-13",
+   "kostenlos": true,
+   "url": "https://luma.com/r2x0g0bx",
+   "kurz": "Event in Hannover, gelistet auf Luma (🇩🇪 Industrie 5.0).",
+   "entdeckt": "2026-12-16"
   },
   {
    "slug": "meetup-189betw",
@@ -2240,10 +2256,10 @@
    "entdeckt": "2026-12-10"
   },
   {
-   "slug": "luma-1m1yg6q",
+   "slug": "luma-ei08fl",
    "quelle": "luma",
    "name": "AI MEETUP HANNOVER #12 - Generative Apps",
-   "veranstalter": "AI MEETUP HANNOVER",
+   "veranstalter": "🇩🇪 Industrie 5.0",
    "art": "netzwerk",
    "format": "vor-ort",
    "ort": "Hannover",
@@ -2251,8 +2267,8 @@
    "datum": "2027-01-27",
    "kostenlos": true,
    "url": "https://luma.com/272nv1ak",
-   "kurz": "Event in Hannover, gelistet auf Luma (AI MEETUP HANNOVER).",
-   "entdeckt": "2026-12-10"
+   "kurz": "Event in Hannover, gelistet auf Luma (🇩🇪 Industrie 5.0).",
+   "entdeckt": "2026-12-16"
   },
   {
    "slug": "meetup-1j9ew3m",
@@ -2338,6 +2354,36 @@
    "url": "https://community.appliedai.de/networks/events/226262",
    "kurz": "Online-Event – gelistet bei appliedAI / AI Tinkerers.",
    "entdeckt": "2026-11-04"
+  },
+  {
+   "slug": "luma-1q545vb",
+   "quelle": "luma",
+   "name": "TUM.ai E-Lab Final Pitch",
+   "veranstalter": "TUM.ai Luma",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-01-28",
+   "kostenlos": true,
+   "url": "https://luma.com/jdw17gyg",
+   "kurz": "Event in München, gelistet auf Luma.",
+   "entdeckt": "2026-12-16"
+  },
+  {
+   "slug": "luma-qfxpcv",
+   "quelle": "luma",
+   "name": "SaaS am Rhing Vol. 4",
+   "veranstalter": "Maren Kaspers",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Köln",
+   "region": "NW",
+   "datum": "2027-01-28",
+   "kostenlos": true,
+   "url": "https://luma.com/zpnm9pkm",
+   "kurz": "Event in Köln, gelistet auf Luma.",
+   "entdeckt": "2026-12-16"
   },
   {
    "slug": "luma-jx1o5q",
@@ -2800,6 +2846,22 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendungsforum-gruendung-im-nebenerwerb/",
    "kurz": "Veranstaltung von gruenderberatungen.de – online.",
    "entdeckt": "2026-10-14"
+  },
+  {
+   "slug": "luma-1spksdd",
+   "quelle": "luma",
+   "name": "Bike Industry Drinks Köln by Laka x eurorad x IoT Venture",
+   "veranstalter": "Marielle from Laka",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Köln",
+   "region": "NW",
+   "datum": "2027-02-17",
+   "datumBis": "2027-02-18",
+   "kostenlos": true,
+   "url": "https://luma.com/eu1i29po",
+   "kurz": "Event in Köln, gelistet auf Luma.",
+   "entdeckt": "2026-12-16"
   },
   {
    "slug": "munich-startup-crr5fx",

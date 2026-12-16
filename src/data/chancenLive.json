@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-16T00:28:05.451Z",
+ "stand": "2026-12-16T15:28:02.564Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T00:26:43.158Z"
+   "letzterErfolg": "2026-12-16T15:26:43.527Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1222,
+   "roh": 1227,
    "uebernommen": 28,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 623,
-    "kein KMU-/Startup-Bezug": 488,
+    "kein KMU-/Startup-Bezug": 493,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-16T00:26:58.312Z"
+   "letzterErfolg": "2026-12-16T15:26:59.926Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,12 +27,12 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-16T00:27:01.042Z"
+   "letzterErfolg": "2026-12-16T15:27:02.458Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 209,
+   "behaltenVomLetztenLauf": 185,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -40,13 +40,13 @@
    "roh": 500,
    "uebernommen": 4,
    "verworfen": {
-    "kein Gründer-Bezug": 52,
-    "älter als 45 Tage": 444
+    "kein Gründer-Bezug": 54,
+    "älter als 45 Tage": 442
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-16T00:27:48.286Z"
+   "letzterErfolg": "2026-12-16T15:27:46.112Z"
   },
   "messen": {
    "ok": true,
@@ -57,10 +57,10 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-16T00:28:05.440Z"
+   "letzterErfolg": "2026-12-16T15:28:02.551Z"
   }
  },
- "anzahl": 241,
+ "anzahl": 242,
  "eintraege": [
   {
    "id": "recht-11nfyb7",
@@ -3289,18 +3289,18 @@
    "entdeckt": "2026-12-03"
   },
   {
-   "id": "eu-calls-139lp57",
+   "id": "eu-calls-1w9n3m3",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
    "titel": "Breaking Barriers, Building Futures: Enhancing Economic and Social Inclusion of Women and Girls in Uganda",
    "geber": "Europäische Kommission",
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=188166",
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=188166",
    "frist": "2027-02-09",
    "region": "EU",
    "tags": [],
    "kurz": "EuropeAid/188166/DD/ACT/UG",
    "_q": "eu-calls",
-   "entdeckt": "2026-12-03"
+   "entdeckt": "2026-12-16"
   },
   {
    "id": "foerderung-bund-1juulo8",
@@ -3851,6 +3851,20 @@
    "kurz": "Änderung der Förderrichtlinie Industrielle Gemeinschaftsforschung. BAnz vom 23.09.2026. Die Änderungen treten am 01.01.2027 in Kraft.",
    "_q": "foerderung-bund",
    "entdeckt": "2026-10-08"
+  },
+  {
+   "id": "foerderung-bund-1j2y4g2",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Maßnahmen zur Anpassung an die Folgen des Klimawandels",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bundesanzeiger.de/ebanzwww/wexsservlet?page.navid=to_bookmark_official&bookmark_id=werpGSqRxEadlqzqyYa",
+   "frist": "2029-12-31",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Förderrichtlinie – Maßnahmen zur Anpassung an die Folgen des Klimawandels. BAnz vom 15.12.2026. Die Maßnahme wirkt im Rahmen der Deutschen Anpassungsstrategie an den Klimawandel (DAS) des Bundesministeriums für Umwelt, Klimaschutz, Natursch",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-16"
   },
   {
    "id": "foerderung-bund-j4a8q5",
