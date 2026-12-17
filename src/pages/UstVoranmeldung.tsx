@@ -98,8 +98,10 @@ const BLOCKS: Block[] = [
 ];
 
 const UstVoranmeldung = () => {
-  const [vorjahr, setVorjahr] = useState(0); // Summe verbleibender USt-Vorauszahlungen Vorjahr
-  const sonder = useMemo(() => Math.round((vorjahr / 11) * 100) / 100, [vorjahr]);
+  const [vorjahr, setVorjahr] = useState(0); // Summe verbleibender USt-Vorauszahlungen Vorjahr (Kz 83)
+  const [svzAlt, setSvzAlt] = useState(0); // im Dezember des Vorjahres angerechnete Sondervorauszahlung (Kz 39)
+  // Anleitung USt 5 E (BMF 29.12.2025): Kz 83 + Kz 39 des Vorjahres, davon 1/11; Überschuss → 0 €.
+  const sonder = useMemo(() => Math.max(0, Math.round(((vorjahr + svzAlt) / 11) * 100) / 100), [vorjahr, svzAlt]);
   const track = useTrackToolEvent("ust-voranmeldung");
 
   return (
@@ -123,7 +125,7 @@ const UstVoranmeldung = () => {
             <li><strong className="text-foreground">Vierteljährlich</strong> bei Vorjahres-Zahllast 2.000 bis 9.000 €.</li>
             <li><strong className="text-foreground">Keine</strong> Voranmeldung (nur Jahreserklärung) bei höchstens 2.000 € (Werte seit BEG IV, 2025 angehoben).</li>
             <li><strong className="text-foreground">Kleinunternehmer § 19:</strong> gar keine Voranmeldung, solange der KU-Status besteht.</li>
-            <li><strong className="text-foreground">Neugründer:</strong> Die frühere Pflicht zur monatlichen Abgabe in den ersten 2 Jahren ist bis 2026 ausgesetzt; es gilt die geschätzte Zahllast.</li>
+            <li><strong className="text-foreground">Neugründer:</strong> monatlich im Gründungsjahr und im Folgejahr (§ 18 Abs. 2 Satz 4 UStG). Die Ausnahme mit geschätzter Zahllast galt nur 2021 bis 2026; wer 2026 oder 2027 gründet, gibt 2027 monatlich ab.</li>
           </ul>
           <Callout tone="info" icon={CalendarClock} className="mt-4" title="Frist">
             10. Tag nach Ablauf des Zeitraums (z. B. 10.02. für Januar). Mit <strong>Dauerfristverlängerung</strong> ein Monat
@@ -138,12 +140,12 @@ const UstVoranmeldung = () => {
           description={
             <>
               Wer <strong>monatlich</strong> abgibt und Dauerfristverlängerung will, leistet eine Sondervorauszahlung:
-              <strong> 1/11 der Summe der USt-Vorauszahlungen des Vorjahres</strong>. Vierteljährliche Abgeber zahlen keine
+              <strong> 1/11 der Summe der USt-Vorauszahlungen des Vorjahres</strong>, zuzüglich der im Dezember abgezogenen Sondervorauszahlung (Kz 39). Vierteljährliche Abgeber zahlen keine
               (Antrag trotzdem einmal stellen). Über Kz 39 in der letzten Voranmeldung wird sie wieder angerechnet.
             </>
           }
         >
-          <Field label="Summe deiner USt-Vorauszahlungen 2025 (€)" htmlFor="ust-vorjahr">
+          <Field label="Summe der Kz 83 deiner Voranmeldungen 2025 (€)" htmlFor="ust-vorjahr">
             <Input
               id="ust-vorjahr"
               type="number"
@@ -157,12 +159,23 @@ const UstVoranmeldung = () => {
               placeholder="z. B. 12000"
             />
           </Field>
+          <Field label="Sondervorauszahlung 2025, abgezogen im Dezember (Kz 39, €)" htmlFor="ust-svz-alt" className="mt-3">
+            <Input
+              id="ust-svz-alt"
+              type="number"
+              inputMode="decimal"
+              min={0}
+              value={svzAlt || ""}
+              onChange={(e) => setSvzAlt(Math.max(0, Number(e.target.value) || 0))}
+              placeholder="0, falls keine"
+            />
+          </Field>
           <ResultPanel
             className="mt-5"
             variant="ink"
             title="Sondervorauszahlung 2026 (Kz 38)"
             value={`${sonder.toLocaleString("de-DE", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} €`}
-            valueHint={vorjahr ? "1/11 der Vorjahressumme" : "Trag die Vorjahressumme ein"}
+            valueHint={vorjahr ? "1/11 von Kz 83 + Kz 39 des Vorjahres" : "Trag die Vorjahressumme ein"}
           />
         </ToolSection>
       </div>
@@ -250,6 +263,7 @@ const UstVoranmeldung = () => {
           { to: "/cockpit/ust-rechner", t: "USt-Rechner", d: "Alle Fälle: §19, §13b, OSS, IGL" },
           { to: "/cockpit/fse-wizard", t: "FsE-Wizard", d: "Hier legst du den USt-Status überhaupt erst fest" },
           { to: "/cockpit/schwellen-check", t: "Schwellen-Check", d: "KU-Grenzen, DAC7" },
+          { to: "/dauerfristverlaengerung", t: "Dauerfristverlängerung 2027", d: "Sondervorauszahlung mit Teiljahr und Gründung" },
         ].map((l) => (
           <Link key={l.to} to={l.to} className="press group rounded-xl border border-border bg-background/60 p-3.5 hover:border-foreground/30 hover:bg-card">
             <span className="flex items-center justify-between gap-2 text-sm font-semibold">

@@ -12,6 +12,7 @@ import { elsterZugangConfig } from "./elster-zugang";
 import { gewerbeAbmeldenConfig } from "./gewerbe-abmelden";
 import { steuertermine2027Config } from "./steuertermine-2027";
 import { kleinunternehmerRechnerConfig } from "./kleinunternehmer-rechner";
+import { dauerfristverlaengerungConfig } from "./dauerfristverlaengerung";
 
 // Reihenfolge = Anzeige-Reihenfolge auf der Hub-Seite.
 export const FREE_TOOLS: ToolConfig[] = [
@@ -26,6 +27,7 @@ export const FREE_TOOLS: ToolConfig[] = [
   elsterZugangConfig,
   gewerbeAbmeldenConfig,
   steuertermine2027Config,
+  dauerfristverlaengerungConfig,
   markenFreischaltungConfig,
   transparencySeriennummerConfig,
 ];

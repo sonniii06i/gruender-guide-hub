@@ -403,6 +403,7 @@ export const steuertermine2027Config: ToolConfig = {
     { to: "/ratgeber/steuernummer-beantragen", label: "Steuernummer beantragen" },
     { to: "/ust-id-beantragen", label: "USt-IdNr. beantragen" },
     { to: "/kleinunternehmer-rechner", label: "Kleinunternehmer-Rechner 2027: Status und Vorteil in Euro" },
+    { to: "/dauerfristverlaengerung", label: "Dauerfristverlängerung 2027: Sondervorauszahlung berechnen" },
     { to: "/ratgeber/kleinunternehmer-2026", label: "Kleinunternehmerregelung: Grenzen und Folgen" },
     { to: "/ratgeber/oss-anmeldung", label: "One-Stop-Shop: Anmeldung und Pflichten" },
     { to: "/tools/quartal-schaetzung", label: "Steuer-Rücklage pro Quartal schätzen" },
