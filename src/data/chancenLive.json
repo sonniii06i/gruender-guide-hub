@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-16T15:28:02.564Z",
+ "stand": "2026-12-17T11:01:44.578Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-16T15:26:43.527Z"
+   "letzterErfolg": "2026-12-17T11:00:21.207Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1227,
+   "roh": 1233,
    "uebernommen": 28,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 623,
-    "kein KMU-/Startup-Bezug": 493,
+    "kein KMU-/Startup-Bezug": 498,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-16T15:26:59.926Z"
+   "letzterErfolg": "2026-12-17T11:00:36.729Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,7 +27,7 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-16T15:27:02.458Z"
+   "letzterErfolg": "2026-12-17T11:00:39.720Z"
   },
   "ausschreibungen": {
    "ok": false,
@@ -40,13 +40,13 @@
    "roh": 500,
    "uebernommen": 4,
    "verworfen": {
-    "kein Gründer-Bezug": 54,
-    "älter als 45 Tage": 442
+    "kein Gründer-Bezug": 56,
+    "älter als 45 Tage": 440
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-16T15:27:46.112Z"
+   "letzterErfolg": "2026-12-17T11:01:27.165Z"
   },
   "messen": {
    "ok": true,
@@ -57,10 +57,10 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-16T15:28:02.551Z"
+   "letzterErfolg": "2026-12-17T11:01:44.568Z"
   }
  },
- "anzahl": 242,
+ "anzahl": 235,
  "eintraege": [
   {
    "id": "recht-11nfyb7",
@@ -125,118 +125,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-14"
-  },
-  {
-   "id": "ausschreibungen-8swm6h",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvertrag für den Bezug von Softwareprodukten im Bereich Flexera",
-   "geber": "Informationstechnikzentrum Bund (ITZBund) Angebotsfrist: 16.12.2026 12:00 Veröff",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/907412.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-17"
-  },
-  {
-   "id": "ausschreibungen-1hzi5l8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Business Notebooks (215), Mobile Workstations (20) und Zubehör (235) in 3 Losen",
-   "geber": "Saarland / Bedarfsstelle Finanzamt Saarbrücken II Angebotsfrist: 16.12.2026 12:0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/351356.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-16"
-  },
-  {
-   "id": "ausschreibungen-1qrogmp",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Requirements Engineering für Fachanwendungen VIA, WISIA und WISIA Online",
-   "geber": "Bundesamt für Naturschutz Angebotsfrist: 16.12.2026 10:00 Veröffentlichungsende:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/906716.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-16"
-  },
-  {
-   "id": "ausschreibungen-pe4slc",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Beschaffung des Softwarelizenz-Produktes \"JFrog Enterprise X Subscription\" für die zeitlich befristete Überlassung von 2 Jahren mit einer optionalen Verlängerung auf ein weiteres 3. Jahr (29.03.2027 bis 28.03.2030)",
-   "geber": "Bundesinstitut für Arzneimittel und Medizinprodukte Angebotsfrist: 16.12.2026 09",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/906380.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "id": "ausschreibungen-1c0l7uv",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "A98 Bürgerwaldtunnel und Heidenäckertunnel - BOL und BÜ",
-   "geber": "Die Autobahn GmbH des Bundes - NL Südwest Angebotsfrist: 16.12.2026 10:00 Veröff",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a162d489d9-46b9c67f0c97e72b.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-oavft8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Wirtschaftsprüfungsleistungen der Wirtschaftsjahre 2027-2030 (GSI)",
-   "geber": "GSI Helmholtzzentrum für Schwerionenforschung GmbH Angebotsfrist: 16.12.2026 10:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/12/353821.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "id": "ausschreibungen-qhyxsc",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Erweiterung der Storage-, Backup- und Netzwerkinfrastruktur",
-   "geber": "Zentrum für BrennstoffzellenTechnik GmbH Angebotsfrist: 16.12.2026 11:00 Veröffe",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/353237.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-26"
   },
   {
    "id": "ausschreibungen-fqntdz",
@@ -1305,22 +1193,6 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "foerderung-bund-18pqfpq",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "FUTURO:ocean – eine ganzjährige multidisziplinäre Ozeanbeobachtungskampagne zur Zukunft des westafrikanischen Meeresökosystems",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/11/2026-11-20-bekanntmachung-futuro-ocean.html",
-   "frist": "2027-01-06",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"FUTURO:ocean – eine ganzjährige multidisziplinäre Ozeanbeobachtungskampagne zur Zukunft des westafrikanischen Meeresökosystems\". BAnz vom 20.11.2026",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-23"
   },
   {
    "id": "ausschreibungen-1t1nlse",
@@ -2581,6 +2453,22 @@
    "entdeckt": "2026-11-30"
   },
   {
+   "id": "foerderung-bund-74h9yb",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Interessenbekundungsverfahren zur geplanten Förderung im Bereich Biotechnologien im Rahmen von IPCEI",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bundesanzeiger.de/pub/publication/hTe74BdTWqfedYPOQdb/content/hTe74BdTWqfedYPOQdb/BAnz%20AT%2016.12.2026%20B1.pdf",
+   "frist": "2027-01-17",
+   "region": "bund",
+   "tags": [
+    "KMU"
+   ],
+   "kurz": "Bekanntmachung zum Interessenbekundungsverfahren zur geplanten Förderung von Projekten im Rahmen von drei wichtigen Vorhaben von gemeinsamem europäischem Interesse der Biotechnologie (IPCEI Biotech); den IPCEI Biobasierte Chemikalien (IPCEI",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-17"
+  },
+  {
    "id": "foerderung-bund-vhxpoo",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
@@ -3622,6 +3510,22 @@
    "entdeckt": "2026-12-14"
   },
   {
+   "id": "foerderung-bund-12s4wj9",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "ZIM: 1. Deutsch-Italienische Ausschreibung",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.zim.de/ZIM/Redaktion/DE/Meldungen/2026/4/2026-12-15-1-gemeinsame-Ausschreibung-mit-Italien.html",
+   "frist": "2027-05-31",
+   "region": "bund",
+   "tags": [
+    "KMU"
+   ],
+   "kurz": "Gefördert werden können FuE-Projekte, in denen neue Produkte, technische Dienstleistungen oder Verfahren mit großem Marktpotenzial entwickelt und im Anschluss an das Projekt in vermarktungsfähige Produkte überführt werden.. Die Antragstellu",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-17"
+  },
+  {
    "id": "eu-calls-1gsxce",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -3669,20 +3573,6 @@
    "kurz": "in Bielefeld",
    "_q": "messen",
    "entdeckt": "2026-10-31"
-  },
-  {
-   "id": "foerderung-bund-ewdb8k",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "2. Änderung: Ideenwettbewerb \"Neue Produkte für die Bioökonomie\"",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/11/2026-11-20-aenderungsbekanntmachung-biooekonomie.html",
-   "frist": "2027-06-30",
-   "region": "bund",
-   "tags": [],
-   "kurz": "Zweite Änderung der Förderrichtlinie Ideenwettbewerb „Neue Produkte für die Bioökonomie“ im Rahmen der „Nationalen Bioökonomiestrategie“. BAnz vom 20.11.2026. Eine Einreichung von Projektskizzen ist nicht mehr möglich.",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-23"
   },
   {
    "id": "eu-calls-1aoj07k",
