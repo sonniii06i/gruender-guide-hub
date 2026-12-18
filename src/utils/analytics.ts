@@ -233,9 +233,29 @@ export const trackTraffic = {
 
 // Funnel 04.12.2026: Abstürze waren unsichtbar (ein Kauf-Start mit Browser-Übersetzung lud
 // fünfmal neu, ohne dass es ein Ereignis gab). Nur Fehlerart und -name, keine Eingaben.
+// Funnel 18.12.2026: drei Render-Fehler (TypeError, zweimal auf /auth) ließen sich ohne Meldung nicht zuordnen
+// und live nicht nachstellen. Dazu jetzt eine bereinigte Kurzmeldung und die auslösende Komponente.
+// fehlerText entfernt Adressen, Links und Ziffernfolgen, damit keine Eingaben mitlaufen.
+export const fehlerText = (s: string, max = 100) =>
+  s
+    .replace(/[^\s@]+@[^\s@]+/g, "<mail>")
+    .replace(/https?:\/\/\S+/g, "<url>")
+    .replace(/\d{3,}/g, "#")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, max);
+
+/** Name der innersten Komponente aus dem React-Stack („at Auth (…)“ → „Auth“), sonst leer. */
+export function ersteKomponente(stack?: string | null): string {
+  const m = /\bat ([A-Z][\w$.]*)/.exec(stack || "") || /^\s*([A-Z][\w$.]*)@/m.exec(stack || "");
+  return m ? m[1] : "";
+}
+
 export const trackFehler = {
-  appFehler: (art: "chunk" | "render", name: string, uebersetzt: boolean) =>
-    track("traffic", "app_fehler", { art, name: name.slice(0, 60), uebersetzt }),
+  appFehler: (art: "chunk" | "render", name: string, uebersetzt: boolean, meldung = "", ort = "") =>
+    track("traffic", "app_fehler", {
+      art, name: name.slice(0, 60), uebersetzt, meldung: fehlerText(meldung), ort: fehlerText(ort, 60),
+    }),
   uebersetzungSchutz: (art: string, sprache: string) =>
     track("traffic", "uebersetzung_schutz", { art: art.slice(0, 20), sprache: sprache.slice(0, 12) }),
 };

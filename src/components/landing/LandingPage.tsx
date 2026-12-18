@@ -57,6 +57,8 @@ export interface LandingPageProps {
   bottomSlot?: React.ReactNode;
   topSlot?: React.ReactNode;
   screenshot?: Screenshot;
+  /** Präfix der Klick-Messnamen der Kopf- und Schluss-Knöpfe, z. B. „tool“ → „tool-oben:/preise“ (Funnel 18.12.2026). */
+  ctaName?: string;
   /** Optionale interaktive Produkt-/Kurs-Vorschau rechts im Hero (ersetzt statischen Screenshot). */
   heroRight?: React.ReactNode;
 }
@@ -71,6 +73,14 @@ export const LandingPage = (p: LandingPageProps) => {
     ...(p.relatedGroups ?? []).filter((g) => g.items.length > 0),
   ];
 
+  const mess = (ort: "oben" | "unten", to: string) => (p.ctaName ? `${p.ctaName}-${ort}:${to}`.slice(0, 120) : undefined);
+  const knoepfe = (ort: "oben" | "unten") => ({
+    primary: { to: p.primaryHref, label: p.primaryLabel, cta: mess(ort, p.primaryHref) },
+    secondary: p.secondaryHref
+      ? { to: p.secondaryHref, label: p.secondaryLabel ?? "Mehr erfahren", cta: mess(ort, p.secondaryHref) }
+      : undefined,
+  });
+
   return (
     <div className="min-h-screen bg-background">
       <Seo title={p.seoTitle} description={p.seoDescription} path={p.path} type="website" jsonLd={p.jsonLd} />
@@ -81,8 +91,7 @@ export const LandingPage = (p: LandingPageProps) => {
           eyebrow={p.eyebrow}
           title={p.heading}
           lead={p.lead}
-          primary={{ to: p.primaryHref, label: p.primaryLabel }}
-          secondary={p.secondaryHref ? { to: p.secondaryHref, label: p.secondaryLabel ?? "Mehr erfahren" } : undefined}
+          {...knoepfe("oben")}
           trust={["Monatlich kündbar", `${GUIDE_COUNT} interaktive Guides`, `${TOOL_COUNT} Tools & Wizards`]}
         >
           {p.heroRight ?? (p.screenshot && <ScreenshotFrame shot={p.screenshot} priority caption="Echte Ansicht aus dem GründerX-Dashboard" />)}
@@ -198,8 +207,7 @@ export const LandingPage = (p: LandingPageProps) => {
         <FinalCta
           title={p.ctaTitle}
           text={p.ctaText}
-          primary={{ to: p.primaryHref, label: p.primaryLabel }}
-          secondary={p.secondaryHref ? { to: p.secondaryHref, label: p.secondaryLabel ?? "Mehr erfahren" } : undefined}
+          {...knoepfe("unten")}
         />
       </main>
       <Footer />

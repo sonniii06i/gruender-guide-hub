@@ -28,10 +28,12 @@ class ErrorBoundaryInner extends Component<{ children: ReactNode; resetKey: stri
   componentDidCatch(error: Error, info: ErrorInfo) {
     console.error("AppErrorBoundary:", error, info.componentStack);
     const chunk = istChunkFehler(error);
-    // Fehlerseiten zählen (nur Art und Name), damit kaputte Wege im Funnel sichtbar werden.
+    // Fehlerseiten zählen (Art, Name, bereinigte Kurzmeldung, Komponente), damit kaputte Wege im Funnel sichtbar werden.
     const uebersetzt = seiteIstUebersetzt();
     void import("@/utils/analytics")
-      .then((m) => m.trackFehler.appFehler(chunk ? "chunk" : "render", error?.name || "Error", uebersetzt))
+      .then((m) =>
+        m.trackFehler.appFehler(chunk ? "chunk" : "render", error?.name || "Error", uebersetzt, String(error?.message || ""), m.ersteKomponente(info.componentStack)),
+      )
       .catch(() => {});
     if (chunk) einmalNeuLaden();
   }
