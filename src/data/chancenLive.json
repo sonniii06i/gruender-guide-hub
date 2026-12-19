@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-11T20:59:35.945Z",
+ "stand": "2026-12-18T10:38:20.117Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-11T20:58:18.625Z"
+   "letzterErfolg": "2026-12-18T10:36:57.602Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1230,
-   "uebernommen": 29,
+   "roh": 1253,
+   "uebernommen": 28,
    "verworfen": {
-    "Frist vorbei (Status noch offen)": 622,
-    "kein KMU-/Startup-Bezug": 491,
+    "Frist vorbei (Status noch offen)": 623,
+    "kein KMU-/Startup-Bezug": 519,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-11T20:58:33.005Z"
+   "letzterErfolg": "2026-12-18T10:37:12.085Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,57 +27,41 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-11T20:58:35.743Z"
+   "letzterErfolg": "2026-12-18T10:37:14.381Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 221,
+   "behaltenVomLetztenLauf": 178,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
    "ok": true,
    "roh": 500,
-   "uebernommen": 4,
+   "uebernommen": 5,
    "verworfen": {
-    "kein Gründer-Bezug": 55,
-    "älter als 45 Tage": 441
+    "kein Gründer-Bezug": 59,
+    "älter als 45 Tage": 436
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-11T20:59:19.899Z"
+   "letzterErfolg": "2026-12-18T10:38:04.170Z"
   },
   "messen": {
    "ok": true,
-   "roh": 227,
-   "uebernommen": 2,
+   "roh": 234,
+   "uebernommen": 3,
    "verworfen": {
-    "Karriere-/Bildungsmesse": 196,
+    "Karriere-/Bildungsmesse": 202,
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-11T20:59:35.933Z"
+   "letzterErfolg": "2026-12-18T10:38:20.104Z"
   }
  },
- "anzahl": 274,
+ "anzahl": 228,
  "eintraege": [
-  {
-   "id": "recht-he3yuu",
-   "kategorie": "recht",
-   "quelle": "Bundesgesetzblatt",
-   "titel": "Siebzehnte Verordnung zur Änderung der Sozialversicherungsentgeltverordnung",
-   "geber": "BGBl. 2026 I Nr. 324 vom 29.10.2026",
-   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/324",
-   "datum": "2026-10-29",
-   "region": "bund",
-   "tags": [
-    "Gesetz/Verordnung"
-   ],
-   "kurz": "",
-   "_q": "recht",
-   "entdeckt": "2026-10-29"
-  },
   {
    "id": "recht-11nfyb7",
    "kategorie": "recht",
@@ -127,800 +111,20 @@
    "entdeckt": "2026-12-03"
   },
   {
-   "id": "ausschreibungen-nxhs8m",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Weiterentwicklung und technische Betreuung der Fachanwendung MelBA-online als Standardverfahren für das Melde- und Bescheinigungswesen im Artenschutz 2027-2029",
-   "geber": "MLWUF Angebotsfrist: 11.12.2026 12:00 Veröffentlichungsende: 11.12.2026 12:00",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-rlp-landrlp/2026/11/23393.html#track=feed-callforbids",
-   "frist": "2026-12-11",
+   "id": "recht-1xdnujw",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Bekanntmachung der Beitragssätze in der allgemeinen Rentenversicherung und der knappschaftlichen Rentenversicherung für das Jahr 2027",
+   "geber": "BGBl. 2026 I Nr. 375 vom 14.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/375",
+   "datum": "2026-12-14",
    "region": "bund",
    "tags": [
-    "IT"
+    "Gesetz/Verordnung"
    ],
    "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "id": "ausschreibungen-ymyik8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "IT-Verbrauchsmaterial 2026-2030",
-   "geber": "OLG Köln Angebotsfrist: 11.12.2026 23:59 Veröffentlichungsende: 11.12.2026 23:59",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/230442.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-25"
-  },
-  {
-   "id": "ausschreibungen-1rdu2dd",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Mobilfunk",
-   "geber": "LVR-InfoKom Angebotsfrist: 11.12.2026 12:00 Veröffentlichungsende: 11.12.2026 23",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-lvr/2026/11/54321-Tender-19eba828648-6a08d33cdc640207.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-11"
-  },
-  {
-   "id": "ausschreibungen-12hws8v",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvereinbarung für Unterstützungsleistungen CRM",
-   "geber": "gematik GmbH Angebotsfrist: 11.12.2026 10:00 Veröffentlichungsende: 11.12.2026 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/10/348234.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "id": "ausschreibungen-rrs8al",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "A72 km 142.5-151.5, beide RF, planungsbegleitende Vermessung inkl. Mobiles Laserscanning",
-   "geber": "Die Autobahn GmbH des Bundes - NL Ost Angebotsfrist: 11.12.2026 10:00 Veröffentl",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a162a80c7e-62d18efb1acf05a2.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-06"
-  },
-  {
-   "id": "ausschreibungen-1mv100s",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "9311-2026-3_Studiengangsakkreditierungen: Gesundheitsbündel & Soziale Arbeit & Business Data Science",
-   "geber": "Brandenburgische Technische Universität Cottbus-Senftenberg Angebotsfrist: 11.12",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/12/264302.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-eq9am2",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvereinbarung operativer Betrieb des Schulverwaltungsnetzes",
-   "geber": "Landeshauptstadt Stuttgart",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a186a4ef0a-36ee2a754a63290.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-1j1b1gd",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Universität zu Köln - Ersatzteile und Service für Medien- und Veranstaltungstechnik",
-   "geber": "Universität zu Köln",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/230359.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-21"
-  },
-  {
-   "id": "ausschreibungen-z3ux4k",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Hochauflösendes LC-HRMS-System",
-   "geber": "Ruhr-Universität Bochum Angebotsfrist: 11.12.2026 12:00 Veröffentlichungsende: 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/229833.html#track=feed-callforbids",
-   "frist": "2026-12-11",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-10"
-  },
-  {
-   "id": "foerderung-bund-11nox7w",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Deutsches Zentrum für Kinder- und Jugendgesundheit – Ausbauphase",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/11/2026-11-16-bekanntmachung-dzkj.html",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [],
-   "kurz": "Richtlinie zur Förderung einer Ausbauphase für das künftige Deutsche Zentrum für Kinder- und Jugendgesundheit (DZKJ). BAnz vom 16.11.2026. Das BMFTR beabsichtigt im Rahmenprogramm Gesundheitsforschung, aufbauend auf der Richtlinie zur Förde",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-17"
-  },
-  {
-   "id": "eu-calls-i7uef1",
-   "kategorie": "eu",
-   "quelle": "EU Funding & Tenders",
-   "titel": "Cross-KIC EIT Entrepreneurial Education & Skills Business Plan 2026",
-   "geber": "EIT STEM Tech Talent Induction Call: Building Future-Ready STEM Talent",
-   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/48939712",
-   "frist": "2026-12-14",
-   "region": "EU",
-   "tags": [],
-   "kurz": "HORIZON-EIT-2025-KIC-IBA-EntrEduSkills",
-   "_q": "eu-calls",
-   "entdeckt": "2026-10-26"
-  },
-  {
-   "id": "ausschreibungen-1ahqny6",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "LOGINventory Software Assurance",
-   "geber": "Fraunhofer-Gesellschaft - Einkauf B12 Angebotsfrist: 14.12.2026 11:00 Veröffentl",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/12/54321-Tender-1a23b5a1b07-77d641061611fb6.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-04"
-  },
-  {
-   "id": "ausschreibungen-1gyqwi0",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Verlängerung Softwarepflege MindManager",
-   "geber": "Nord Ost West Informationstechnik GmbH Angebotsfrist: 14.12.2026 15:00 Veröffent",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a2086cbda3-2b70acb1b90f0a34.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-16uluw2",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rückbau von Kreidetafeln und Lieferung / Installation interaktiver Tafeln und Anzeigebildschirme",
-   "geber": "DUALE HOCHSCHULE SACHSEN Angebotsfrist: 14.12.2026 10:00 Veröffentlichungsende:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-sachsen/2026/11/54321-Tender-1a1629f4ce7-2403732cd8f0e618.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-14"
-  },
-  {
-   "id": "ausschreibungen-5yvexj",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvertrag über Apple-Hardware, Software und Zubehör",
-   "geber": "DRV Bund Einkaufsmanagement Angebotsfrist: 14.12.2026 12:00 Veröffentlichungsend",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/drv/2026/11/54321-Tender-1a09f8261c8-7a5f5ea2bb145ace.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "id": "ausschreibungen-e77gmd",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Storage-Produkte des Herstellers FAST LTA und produktnahe Dienstleistungen",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 14.12.2026 11:30 Veröffentlichungsende: 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/906178.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-12"
-  },
-  {
-   "id": "ausschreibungen-cwmsac",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Service- und Wartungsvertrag für Datenübertragungsanlagen an den BAB des Rheinlandes",
-   "geber": "Die Autobahn GmbH des Bundes - NL Rheinland Angebotsfrist: 14.12.2026 10:00 Verö",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1bf874288-cc6482bf65d7688.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-11"
-  },
-  {
-   "id": "ausschreibungen-pere82",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rastermikroskop",
-   "geber": "Fraunhofer-Gesellschaft zur Förderung der angewandten Forschung e.V. Angebotsfri",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/353372.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "id": "ausschreibungen-14tcr5u",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Microsoft Intune Support 2027-2030",
-   "geber": "Helmholtz-Zentrum hereon GmbH Angebotsfrist: 14.12.2026 12:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263996.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "id": "ausschreibungen-r8tgn4",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "4-Kanal-Mixed-Signal-Oszilloskop (8 GHz)",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 14.12.2026 09:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a218474103-68a573aac055e15.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "id": "ausschreibungen-1h2xnfu",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Prozesskühlwasser (PKW) - Rohrleitungen, Schläuche, Armaturen etc. sowie Medienhalterungen",
-   "geber": "Fraunhofer-Gesellschaft - Einkauf B12 Angebotsfrist: 14.12.2026 12:00 Veröffentl",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1f872d65c-3294c8d822d0abd2.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-24"
-  },
-  {
-   "id": "ausschreibungen-17op9f0",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Erfassung von Fledermäusen mittels statischer akustischer Erfassung im Rahmen des landesweiten Fledermausmonitorings im Wald von Baden-Württemberg",
-   "geber": "Forstliche Versuchs- und Forschungsanstalt Baden-Württemberg Angebotsfrist: 14.1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bw/2026/11/19666.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-24"
-  },
-  {
-   "id": "ausschreibungen-gf6sbr",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "LED-Lichtsystem",
-   "geber": "Fraunhofer-Gesellschaft - Einkauf B12 Angebotsfrist: 14.12.2026 13:30 Veröffentl",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1b16b33ea-27e0c8ba082a90a4.html#track=feed-callforbids",
-   "frist": "2026-12-14",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-19"
-  },
-  {
-   "id": "ausschreibungen-1gspjdy",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Atlassian Lizenzen für P20",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 15.12.2026 11:30 Veröffentlichungsende: 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/906497.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "id": "ausschreibungen-6c6e18",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "StandSomeX - LosA",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 15.12.2026 11:30 Veröffentlichungsende: 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/906503.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "id": "ausschreibungen-1kpt01k",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Erstellung Winterdienstkonzept für NL-West und Pilotanwendung an AM Heiligenroth und Reiskirchen",
-   "geber": "Die Autobahn GmbH des Bundes - NL West Angebotsfrist: 15.12.2026 12:00 Veröffent",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/12/54321-Tender-1a2413df2e2-48b78b1f7ddeab31.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-fafi1e",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "91-2026-40 Verkehrsrechtliche Anordnungen 2027-2030",
-   "geber": "Landestalsperrenverwaltung des Freistaates Sachsen Angebotsfrist: 15.12.2026 10:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/12/7112879.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-v2d8ie",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Lieferung eines EIS-fähigen Potentiostat-/Galvanostat-Systems, einer Wärmepumpenanlage mit Mess-, Steuer-und Regeltechnik sowie einer Reinstwasseranlage",
-   "geber": "Technische Hochschule Wildau Angebotsfrist: 15.12.2026 10:00 Veröffentlichungsen",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/12/264061.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "ausschreibungen-1dfjuvt",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Tunable laser source 2 (IMS-5.4)",
-   "geber": "Fraunhofer-Gesellschaft - Einkauf B12 Angebotsfrist: 15.12.2026 10:00 Veröffentl",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a22c3bbc50-45e7e81010ec6e7b.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "id": "ausschreibungen-o7bj0i",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Bipedal humanoider Roboter",
-   "geber": "Fraunhofer-Gesellschaft",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1873ec362-179d44838f1866bf.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-27"
-  },
-  {
-   "id": "ausschreibungen-3qzfn6",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "CNC-Industrierobotersystem",
-   "geber": "Fraunhofer-Gesellschaft",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1d03a4484-526c880c1eb95517.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-17"
-  },
-  {
-   "id": "ausschreibungen-jtkm3s",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Safety Valves Local Cryo SIS100",
-   "geber": "FAIR - Facility for Antiproton and Ion Research in Europe GmbH Angebotsfrist: 15",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/351342.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-14"
-  },
-  {
-   "id": "ausschreibungen-15qysbt",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "FE 07.0332/2026/BRB - Entwurf eines chemisch-rheologischen Anforderungsprofils für Bitumen mit eigenschaftsverändernden Additiven",
-   "geber": "Bundesanstalt für Straßen- und Verkehrswesen Angebotsfrist: 15.12.2026 06:00 Ver",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903882.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-03"
-  },
-  {
-   "id": "ausschreibungen-b8lbgv",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "FKZ 3727 36 301 0 - Nachhaltiger Lebensmitteleinzelhandel - Monitoringbericht 2027",
-   "geber": "Umweltbundesamt Angebotsfrist: 15.12.2026 10:00 Veröffentlichungsende: 15.12.202",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/903756.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-03"
-  },
-  {
-   "id": "ausschreibungen-266mh6",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "FKZ 3727 11 101 0 - Resiliente Umweltpolitik und Politikberatung",
-   "geber": "Umweltbundesamt Angebotsfrist: 15.12.2026 10:00 Veröffentlichungsende: 15.12.202",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/902684.html#track=feed-callforbids",
-   "frist": "2026-12-15",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-10-29"
-  },
-  {
-   "id": "ausschreibungen-8swm6h",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvertrag für den Bezug von Softwareprodukten im Bereich Flexera",
-   "geber": "Informationstechnikzentrum Bund (ITZBund) Angebotsfrist: 16.12.2026 12:00 Veröff",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/907412.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-17"
-  },
-  {
-   "id": "ausschreibungen-1hzi5l8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Business Notebooks (215), Mobile Workstations (20) und Zubehör (235) in 3 Losen",
-   "geber": "Saarland / Bedarfsstelle Finanzamt Saarbrücken II Angebotsfrist: 16.12.2026 12:0",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/351356.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-16"
-  },
-  {
-   "id": "ausschreibungen-1qrogmp",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Requirements Engineering für Fachanwendungen VIA, WISIA und WISIA Online",
-   "geber": "Bundesamt für Naturschutz Angebotsfrist: 16.12.2026 10:00 Veröffentlichungsende:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/906716.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-16"
-  },
-  {
-   "id": "ausschreibungen-pe4slc",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Beschaffung des Softwarelizenz-Produktes \"JFrog Enterprise X Subscription\" für die zeitlich befristete Überlassung von 2 Jahren mit einer optionalen Verlängerung auf ein weiteres 3. Jahr (29.03.2027 bis 28.03.2030)",
-   "geber": "Bundesinstitut für Arzneimittel und Medizinprodukte Angebotsfrist: 16.12.2026 09",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/906380.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-13"
-  },
-  {
-   "id": "ausschreibungen-1c0l7uv",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "A98 Bürgerwaldtunnel und Heidenäckertunnel - BOL und BÜ",
-   "geber": "Die Autobahn GmbH des Bundes - NL Südwest Angebotsfrist: 16.12.2026 10:00 Veröff",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a162d489d9-46b9c67f0c97e72b.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-oavft8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Wirtschaftsprüfungsleistungen der Wirtschaftsjahre 2027-2030 (GSI)",
-   "geber": "GSI Helmholtzzentrum für Schwerionenforschung GmbH Angebotsfrist: 16.12.2026 10:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/12/353821.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "id": "ausschreibungen-qhyxsc",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Erweiterung der Storage-, Backup- und Netzwerkinfrastruktur",
-   "geber": "Zentrum für BrennstoffzellenTechnik GmbH Angebotsfrist: 16.12.2026 11:00 Veröffe",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/353237.html#track=feed-callforbids",
-   "frist": "2026-12-16",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "id": "ausschreibungen-fqntdz",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Herstellung einer Primäranbindung als Dark Fiber und anschließende Überlassung für eine WAN-Verbindung",
-   "geber": "CISPA - Helmholtz-Zentrum für Informationssicherheit gGmbH Angebotsfrist: 17.12.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/12/354134.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-04"
-  },
-  {
-   "id": "ausschreibungen-19ivj62",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Verlängerung Confluence-Lizenzen",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 17.12.2026 11:30 Veröffentlichungsende: 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/907577.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-18"
-  },
-  {
-   "id": "ausschreibungen-1bfg7lw",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "IT-Werkleistungen und IT-Dienstleistungen für das Serviceportal Migration Deutschland (SMD) für das Bundesministerium des Innern",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 17.12.2026 11:30 Veröffentlichungsende: 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/906020.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-12"
-  },
-  {
-   "id": "ausschreibungen-1pk54pe",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Zellzähler für Phytoplankton",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 17.12.2026 10:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/12/54321-Tender-1a21cd428eb-1491b84cfd9d252a.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-jdlkw8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Relaunch WZB-Website: Konzeption, CMS-Umsetzung und Betrieb",
-   "geber": "Wissenschaftszentrum Berlin für Sozialforschung gGmbH Angebotsfrist: 17.12.2026",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/12/354278.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-pjdxwc",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "ÖA_LK_08-26-1223 Inverter für Magnetfeld-Heizung",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 17.12.2026 09:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a17c33e868-1398e5980b057c8f.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-25"
-  },
-  {
-   "id": "ausschreibungen-g12spt",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "3rd party eFPGA IP",
-   "geber": "Fraunhofer-Gesellschaft - Einkauf B12 Angebotsfrist: 17.12.2026 08:00 Veröffentl",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1e8ad6281-50c1501e1a6aca98.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-19"
-  },
-  {
-   "id": "ausschreibungen-1h17zzz",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "VE462 Aufzug A10 Südflügel",
-   "geber": "Deutsches Institut für Ernährungsforschung Potsdam-Rehbrücke Angebotsfrist: 17.1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263110.html#track=feed-callforbids",
-   "frist": "2026-12-17",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-14"
+   "_q": "recht",
+   "entdeckt": "2026-12-14"
   },
   {
    "id": "ausschreibungen-11gzuxn",
@@ -1081,6 +285,22 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-25"
+  },
+  {
+   "id": "recht-c2sqc1",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Verordnung über maßgebende Rechengrößen der Sozialversicherung für 2027",
+   "geber": "BGBl. 2026 I Nr. 387 vom 18.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/387",
+   "datum": "2026-12-18",
+   "region": "bund",
+   "tags": [
+    "Gesetz/Verordnung"
+   ],
+   "kurz": "",
+   "_q": "recht",
+   "entdeckt": "2026-12-18"
   },
   {
    "id": "ausschreibungen-dk4nj3",
@@ -1863,22 +1083,6 @@
    "entdeckt": "2026-11-27"
   },
   {
-   "id": "foerderung-bund-18pqfpq",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "FUTURO:ocean – eine ganzjährige multidisziplinäre Ozeanbeobachtungskampagne zur Zukunft des westafrikanischen Meeresökosystems",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/11/2026-11-20-bekanntmachung-futuro-ocean.html",
-   "frist": "2027-01-06",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"FUTURO:ocean – eine ganzjährige multidisziplinäre Ozeanbeobachtungskampagne zur Zukunft des westafrikanischen Meeresökosystems\". BAnz vom 20.11.2026",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-23"
-  },
-  {
    "id": "ausschreibungen-1t1nlse",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -2213,6 +1417,20 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-12-05"
+  },
+  {
+   "id": "foerderung-bund-1ump9e6",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "1. Joint Transnational Call der Europäischen Partnerschaft Resilient Cultural Heritage",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-11-bekanntmachung-resilient-cultural-heritage.html",
+   "frist": "2027-01-11",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"Grundlagen für klimaresilientes Kulturerbe: Folgenabschätzung und Risikomanagement, Umgang mit Schäden und Verlust\" im Rahmen des ersten Joint Transnational Calls der Europäischen Partnersch",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-14"
   },
   {
    "id": "wettbewerbe-104tky",
@@ -2871,6 +2089,20 @@
    "entdeckt": "2026-11-27"
   },
   {
+   "id": "foerderung-bund-i7rwpy",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "ERA4Health – Klinische Studien zu Herz-Kreislauf-, Autoimmun-, Stoffwechsel- und nicht übertragbaren Atemwegserkrankungen mit unterrepräsentierten Bevölkerungsgruppen (IICS4all 2027)",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-14-bekanntmachung-iics4all2027.html",
+   "frist": "2027-01-14",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Richtlinie im Rahmen der Europäischen Partnerschaft ERA4Health (IICS4all 2027) zur Förderung von länderübergreifenden, wissenschaftsinitiierten klinischen Studien zu Herz-Kreislauf-, Autoimmun-, Stoffwechsel- und nicht übertragbaren Atemweg",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-16"
+  },
+  {
    "id": "eu-calls-1ykvc2t",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -3013,22 +2245,6 @@
    "entdeckt": "2026-11-23"
   },
   {
-   "id": "foerderung-bund-yu6j0z",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Förderoffensive Biotechnologie",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/11/2026-11-09-bekanntmachung-foerderoffensive-biotechnologie.html",
-   "frist": "2027-01-15",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie zur Förderung von Projekten im Rahmen der \"Förderoffensive Biotechnologie\". BAnz vom 09.11.2026. Die Förderoffensive ergänzt als eine der in der Hightech Agenda Deutschland (HTAD) adressierten Schlüsseltechnologien die bestehende",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-10"
-  },
-  {
    "id": "ausschreibungen-1dbvenv",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -3123,6 +2339,22 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-11-30"
+  },
+  {
+   "id": "foerderung-bund-74h9yb",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Interessenbekundungsverfahren zur geplanten Förderung im Bereich Biotechnologien im Rahmen von IPCEI",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bundesanzeiger.de/pub/publication/hTe74BdTWqfedYPOQdb/content/hTe74BdTWqfedYPOQdb/BAnz%20AT%2016.12.2026%20B1.pdf",
+   "frist": "2027-01-17",
+   "region": "bund",
+   "tags": [
+    "KMU"
+   ],
+   "kurz": "Bekanntmachung zum Interessenbekundungsverfahren zur geplanten Förderung von Projekten im Rahmen von drei wichtigen Vorhaben von gemeinsamem europäischem Interesse der Biotechnologie (IPCEI Biotech); den IPCEI Biobasierte Chemikalien (IPCEI",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-17"
   },
   {
    "id": "foerderung-bund-vhxpoo",
@@ -3743,22 +2975,6 @@
    "entdeckt": "2026-12-03"
   },
   {
-   "id": "foerderung-bund-8e3e8f",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Soziale Innovationen und Künstliche Intelligenz zusammen denken. Wirkung entfalten.",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/10/2026-10-30-bekanntmachung-wirkungsstark.html",
-   "frist": "2027-01-29",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie im Rahmen der Hightech Agenda Deutschland zur Förderung von Projekten zum Thema Wirkungsstark – Soziale Innovationen und Künstliche Intelligenz zusammen denken. Wirkung entfalten. BAnz vom 30.10.2026.",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-02"
-  },
-  {
    "id": "eu-calls-1dg0dlc",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -3808,7 +3024,7 @@
    "id": "foerderung-bund-cxnr46",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
-   "titel": "Design for Circularity - Zirkuläres Design für eine resiliente Kreislaufwirtschaft",
+   "titel": "Design for Circularity – Zirkuläres Design für eine resiliente Kreislaufwirtschaft",
    "geber": "Bundesregierung (Förderberatung des Bundes)",
    "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-02-bekanntmachung-design-for-circularity.html",
    "frist": "2027-01-31",
@@ -3849,24 +3065,24 @@
    "entdeckt": "2026-12-03"
   },
   {
-   "id": "eu-calls-139lp57",
+   "id": "eu-calls-1w9n3m3",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
    "titel": "Breaking Barriers, Building Futures: Enhancing Economic and Social Inclusion of Women and Girls in Uganda",
    "geber": "Europäische Kommission",
-   "url": "https://webgate.ec.europa.eu/prospect/external/publishedcalls.htm?callId=188166",
+   "url": "https://webgate.ec.europa.eu/prospect/publishedcalls.htm?callId=188166",
    "frist": "2027-02-09",
    "region": "EU",
    "tags": [],
    "kurz": "EuropeAid/188166/DD/ACT/UG",
    "_q": "eu-calls",
-   "entdeckt": "2026-12-03"
+   "entdeckt": "2026-12-16"
   },
   {
    "id": "foerderung-bund-1juulo8",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
-   "titel": "10. Förderaufruf für 2027 - Exportinitiative Umweltschutz (EXI)",
+   "titel": "10. Förderaufruf für 2027 – Exportinitiative Umweltschutz (EXI)",
    "geber": "Bundesregierung (Förderberatung des Bundes)",
    "url": "https://www.exportinitiative-umweltschutz.de/foerderung/antragstellende/",
    "frist": "2027-02-12",
@@ -3874,25 +3090,9 @@
    "tags": [
     "KMU"
    ],
-   "kurz": "Die zehnte Förderrunde der \"Exportinitiative Umwelttechnologien\" (EXI) ist gestartet. Förderbekanntmachung \"Förderung von Maßnahmen im Bereich des Exports von grüner und nachhaltiger (Umwelt-)Infrastruktur\". Stand vom 04.12.2026. Mehr Infor",
+   "kurz": "Förderbekanntmachung \"Förderung von Maßnahmen im Bereich des Exports von grüner und nachhaltiger (Umwelt-)Infrastruktur\". Stand vom 04.12.2026. Mehr Informationen zum Förderaufruf: https://www.exportinitiative-umweltschutz.de/aktuelles/news",
    "_q": "foerderung-bund",
    "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "foerderung-bund-18b82lx",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Quantencomputer Testzentren für industrielle Anwendungen (Quantum Hubs)",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/11/2026-11-24-bekanntmachung-quantum-hubs.html",
-   "frist": "2027-02-15",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie zur Förderung von Projekten zum Thema HTAD Flaggschiff-Maßnahme Quantencomputer Testzentren für industrielle Anwendungen (Quantum Hubs). BAnz vom 24.11.2026. Fördermaßnahme im Rahmen des BMFTR \"Forschungsprogramms Quantensysteme\"",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-25"
   },
   {
    "id": "ausschreibungen-1x4cbhf",
@@ -3957,6 +3157,20 @@
    "kurz": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
    "_q": "eu-calls",
    "entdeckt": "2026-11-27"
+  },
+  {
+   "id": "foerderung-bund-1kf79bo",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Förderung von außerschulischen Projekten der kulturellen Bildung für Kinder und Jugendliche",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.buendnisse-fuer-bildung.de/buendnissefuerbildung/de/programm/foerderrichtlinie-2028-2032/foerderrichtlinie-2028-2032.html",
+   "frist": "2027-02-26",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Richtlinie zur Förderung von außerschulischen Projekten der kulturellen Bildung für Kinder und Jugendliche im Rahmen von Bündnissen für Bildung. BAnz vom 16.12.2026. Die Richtlinie agiert im Rahmen des Programmes \"Kultur macht stark. Gemein",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-18"
   },
   {
    "id": "wettbewerbe-su5y1u",
@@ -4047,6 +3261,20 @@
    "entdeckt": "2026-12-05"
   },
   {
+   "id": "foerderung-bund-1mxyb9l",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Dritte Änderung: BattFutur – Nachwuchsgruppen Batterieforschung",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-11-aenderungsbekanntmachung-battfutur.html?templateQueryString=BattFutur",
+   "frist": "2027-03-15",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Änderung der Bekanntmachung Richtlinie zur Förderung von Projekten zum Thema wissenschaftlicher Nachwuchs in der Batterieforschung: \"BattFutur – Nachwuchsgruppen Batterieforschung\" im Rahmen des Dachkonzepts \"Batterieforschung\" und des Rahm",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-14"
+  },
+  {
    "id": "foerderung-bund-ij93b0",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
@@ -4058,23 +3286,9 @@
    "tags": [
     "KMU"
    ],
-   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"Transfermaßnahme Agrarsysteme der Zukunft – Transfer wissenschaftlicher Ergebnisse in wettbewerbsfähige Innovationen\". BAnz vom 04.12.2026. Die Maßnahme „Agrarsysteme der Zukunft (AdZ)“3 des",
+   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"Transfermaßnahme Agrarsysteme der Zukunft – Transfer wissenschaftlicher Ergebnisse in wettbewerbsfähige Innovationen\". BAnz vom 04.12.2026. Die Maßnahme „Agrarsysteme der Zukunft (AdZ)“ des ",
    "_q": "foerderung-bund",
    "entdeckt": "2026-12-07"
-  },
-  {
-   "id": "foerderung-bund-15wx0uh",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Qualifizierungsphase in der empirischen Bildungsforschung",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bundesanzeiger.de/pub/publication/FjcOA9SYHG01D6vnD9h/content/FjcOA9SYHG01D6vnD9h/BAnz%20AT%2026.11.2026%20B1.pdf",
-   "frist": "2027-03-15",
-   "region": "bund",
-   "tags": [],
-   "kurz": "Richtlinie zur Förderung von Forschungsgruppen für Wissenschaftlerinnen und Wissenschaftler in der Qualifizierungsphase in der empirischen Bildungsforschung mit dem Themenschwerpunkt Vermittlung von Schlüssel- und Zukunftskompetenzen in der",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-27"
   },
   {
    "id": "foerderung-bund-bcqms1",
@@ -4123,22 +3337,6 @@
    "entdeckt": "2026-12-07"
   },
   {
-   "id": "foerderung-bund-1ufp3mx",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "WTZ Deutschland + Kanada (2+3-Projekte) zu Advanced Materials und Enabling Technologies für nachhaltige E-Antriebe",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/10/2026-10-21-bekanntmachung-e-antriebsanwendungen.html",
-   "frist": "2027-03-31",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie zur Förderung von Forschungsprojekten mit Kanada unter Beteiligung von Wissenschaft und Wirtschaft (2 + 3-Projekte) zum Thema Advanced Materials und Enabling Technologies für nachhaltige E-Antriebsanwendungen. BAnz vom 21.10.2026",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-10-23"
-  },
-  {
    "id": "eu-calls-28qgxk",
    "kategorie": "eu",
    "quelle": "EU Funding & Tenders",
@@ -4165,6 +3363,39 @@
    "kurz": "HORIZON-EIT-2025-MOC-IBA",
    "_q": "eu-calls",
    "entdeckt": "2026-10-21"
+  },
+  {
+   "id": "messen-t42k5r",
+   "kategorie": "messe",
+   "quelle": "messen.de",
+   "titel": "konaktiva Darmstadt",
+   "geber": "Messe",
+   "url": "https://www.messen.de/de/12979/darmstadt/konaktiva-darmstadt/info",
+   "datum": "2027-05-11",
+   "datumBis": "2027-05-13",
+   "region": "bund",
+   "tags": [
+    "Darmstadt"
+   ],
+   "kurz": "in Darmstadt",
+   "_q": "messen",
+   "entdeckt": "2026-12-14"
+  },
+  {
+   "id": "foerderung-bund-12s4wj9",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "ZIM: 1. Deutsch-Italienische Ausschreibung",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.zim.de/ZIM/Redaktion/DE/Meldungen/2026/4/2026-12-15-1-gemeinsame-Ausschreibung-mit-Italien.html",
+   "frist": "2027-05-31",
+   "region": "bund",
+   "tags": [
+    "KMU"
+   ],
+   "kurz": "Gefördert werden können FuE-Projekte, in denen neue Produkte, technische Dienstleistungen oder Verfahren mit großem Marktpotenzial entwickelt und im Anschluss an das Projekt in vermarktungsfähige Produkte überführt werden.. Die Antragstellu",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-17"
   },
   {
    "id": "eu-calls-1gsxce",
@@ -4214,20 +3445,6 @@
    "kurz": "in Bielefeld",
    "_q": "messen",
    "entdeckt": "2026-10-31"
-  },
-  {
-   "id": "foerderung-bund-ewdb8k",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "2. Änderung: Ideenwettbewerb \"Neue Produkte für die Bioökonomie\"",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/11/2026-11-20-aenderungsbekanntmachung-biooekonomie.html",
-   "frist": "2027-06-30",
-   "region": "bund",
-   "tags": [],
-   "kurz": "Zweite Änderung der Förderrichtlinie Ideenwettbewerb „Neue Produkte für die Bioökonomie“ im Rahmen der „Nationalen Bioökonomiestrategie“. BAnz vom 20.11.2026. Eine Einreichung von Projektskizzen ist nicht mehr möglich.",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-23"
   },
   {
    "id": "eu-calls-1aoj07k",
@@ -4307,7 +3524,7 @@
    "id": "foerderung-bund-w8pthi",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
-   "titel": "Dritte Änderung der Richtlinie: Europäische EUREKA-Cluster (Schlüsseltechnologien - ITEA 4)",
+   "titel": "Dritte Änderung der Richtlinie: Europäische EUREKA-Cluster (Schlüsseltechnologien – ITEA 4)",
    "geber": "Bundesregierung (Förderberatung des Bundes)",
    "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-08-aenderungsbekanntmachung-eureka.html",
    "frist": "2027-09-30",
@@ -4396,6 +3613,48 @@
    "kurz": "Änderung der Förderrichtlinie Industrielle Gemeinschaftsforschung. BAnz vom 23.09.2026. Die Änderungen treten am 01.01.2027 in Kraft.",
    "_q": "foerderung-bund",
    "entdeckt": "2026-10-08"
+  },
+  {
+   "id": "foerderung-bund-mqnn1w",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Fünfte Änderung der Bekanntmachung Maßnahmen zur Entwicklung regenerativer Kraftstoffe",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bundesanzeiger.de/pub/publication/T4L8dFz8oK1k894lPlI/content/T4L8dFz8oK1k894lPlI/BAnz%20AT%2017.12.2026%20B2.pdf",
+   "frist": "2028-12-31",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Fünfte Änderung der Bekanntmachung – Richtlinie zur Förderung von Maßnahmen zur Entwicklung regenerativer Kraftstoffe. BAnz vom 17.12.2026.",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-18"
+  },
+  {
+   "id": "foerderung-bund-1j2y4g2",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Maßnahmen zur Anpassung an die Folgen des Klimawandels",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bundesanzeiger.de/ebanzwww/wexsservlet?page.navid=to_bookmark_official&bookmark_id=werpGSqRxEadlqzqyYa",
+   "frist": "2029-12-31",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Förderrichtlinie – Maßnahmen zur Anpassung an die Folgen des Klimawandels. BAnz vom 15.12.2026. Die Maßnahme wirkt im Rahmen der Deutschen Anpassungsstrategie an den Klimawandel (DAS) des Bundesministeriums für Umwelt, Klimaschutz, Natursch",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-16"
+  },
+  {
+   "id": "foerderung-bund-j4a8q5",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Klimaanpassung in sozialen Einrichtungen",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bundesanzeiger.de/ebanzwww/wexsservlet?page.navid=to_bookmark_official&bookmark_id=asyw3q2ZNMzt8uq0QNO",
+   "frist": "2029-12-31",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Förderrichtlinie Klimaanpassung in sozialen Einrichtungen im Rahmen des Programms \"Nationale Klimaanpassung\".BAnz vom 14.12.2026. Anträge nur in gesonderten Förderfenstern.",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-16"
   }
  ]
 }

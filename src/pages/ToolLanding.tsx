@@ -10,7 +10,11 @@ import { toolDaten } from "@/lib/landingDaten";
 import { RATGEBER_VORRANG, relatedGuidesFor } from "@/lib/internalLinks";
 import { RelatedArticles } from "@/components/landing/RelatedArticles";
 import { LexikonVerweise } from "@/components/lexikon/LexikonVerweise";
-import { Gift, ArrowRight } from "@/components/icons/gx";
+import { Gift, ArrowRight, Lock } from "@/components/icons/gx";
+import { StartAngebotButton } from "@/components/StartAngebotButton";
+import { useAuth } from "@/hooks/useAuth";
+import { isGruenderXIosApp } from "@/lib/iosApp";
+import { GUIDE_COUNT, TOOL_COUNT } from "@/data/kennzahlen";
 import { TRIAL_TOOL_BY_SLUG, TRIAL_CLAIM } from "@/lib/freetools/trialTools";
 import { PRO_MONTH_GROSS_CENTS, formatEurCents, schemaPrice } from "@/config/pricing";
 import { guideHref } from "@/data/guideMerges";
@@ -162,6 +166,7 @@ const ToolLanding = () => {
 
   return (
     <LandingPage
+      ctaName="tool"
       seoTitle={copy.seoTitle}
       seoDescription={copy.seoDescription}
       path={`/tools/${tool.slug}`}
@@ -207,8 +212,14 @@ const ToolLanding = () => {
             </Button>
           </section>
         ) : tiefe ? (
-          <ToolTiefe t={tiefe} />
-        ) : undefined
+          // Abo-Tool mit Textteil (growth-lp, Zusammenführung 19.12.): erst das Startangebot (Funnel 18.12.), darunter Antwort, Tabelle, Quellen.
+          <div className="space-y-14 md:space-y-20">
+            <AboStart titel={tool.title} slug={tool.slug} />
+            <ToolTiefe t={tiefe} />
+          </div>
+        ) : (
+          <AboStart titel={tool.title} slug={tool.slug} />
+        )
       }
       ctaTitle={trial?.frei ? "Alle weiteren Gründungs-Tools im GründerX-Dashboard" : `„${tool.title}" unbegrenzt im GründerX-Dashboard`}
       ctaText={`Mit dem Abo ab ${formatEurCents(PRO_MONTH_GROSS_CENTS)} im Monat (inkl. USt.) nutzt du dieses Tool und alle anderen Rechner, Wizards und Schritt-für-Schritt-Guides aus der Tool-Übersicht.`}
@@ -238,6 +249,38 @@ const ToolLanding = () => {
     />
   );
 };
+
+// Funnel 18.12.2026: Auf Abo-Tool-Seiten führte „Tool öffnen“ ausgeloggt nur zur Mitglieder-Wand (/auth);
+// 5 von 5 Personen seit 26.10. gingen von dort zurück, 0 Klicks an der Wand. Der erste Käufer (09.12.) kam über
+// eine Tool-Seite und kaufte das Startangebot. Deshalb steht es hier direkt, mit Gratis-Tools als Ausweg.
+// Eingeloggt ausgeblendet (user ist im Prerender und beim ersten Client-Render null → kein Hydration-Bruch).
+function AboStart({ titel, slug }: { titel: string; slug: string }) {
+  const { user } = useAuth();
+  if (user || isGruenderXIosApp()) return null;
+  return (
+    <section
+      data-testid="tool-abo-start"
+      className="flex flex-col gap-4 rounded-2xl border border-brand-green/25 bg-brand-green-soft p-5 sm:flex-row sm:items-center sm:justify-between md:p-6"
+    >
+      <div className="flex items-start gap-3.5">
+        <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-card text-brand-green shadow-card">
+          <Lock className="h-4 w-4" aria-hidden="true" />
+        </span>
+        <div>
+          <p className="font-semibold">„{titel}" gehört zum GründerX-Abo</p>
+          <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+            Teste es mit allen {TOOL_COUNT} Tools und {GUIDE_COUNT} Guides. Ohne Abo kannst du die{" "}
+            <Link to="/gratis-tools" data-cta={`tool-start:${slug}:gratis-tools`} className="font-medium text-primary underline-offset-2 hover:underline">
+              Gratis-Tools
+            </Link>{" "}
+            nutzen, ohne Konto.
+          </p>
+        </div>
+      </div>
+      <StartAngebotButton cta={`tool-start:${slug}:start1`} className="shrink-0 sm:w-64" />
+    </section>
+  );
+}
 
 function FreiesTool({ slug, tool }: { slug: string; tool: NonNullable<(typeof TRIAL_TOOL_BY_SLUG)[string]> }) {
   const Werkzeug = FREIE_TOOLS[slug];

@@ -10,6 +10,8 @@ export const GridBackground = (_: { className?: string }) => null;
 export interface HeroCta {
   to: string;
   label: string;
+  /** Messname für den Klick-Lauscher (AnalyticsCapture, data-cta). Funnel 18.12.2026. */
+  cta?: string;
 }
 
 /**
@@ -72,7 +74,7 @@ export const HeroCentered = (p: {
             size="lg"
             className="press h-12 w-full gap-2 rounded-xl bg-primary px-6 text-[15px] font-semibold text-primary-foreground hover:bg-primary/90 sm:w-auto"
           >
-            <Link to={p.primary.to}>
+            <Link to={p.primary.to} data-cta={p.primary.cta}>
               {p.primary.label} <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </Button>
@@ -83,7 +85,7 @@ export const HeroCentered = (p: {
               variant="outline"
               className="press h-12 w-full rounded-xl border-border bg-white px-6 text-[15px] font-semibold text-foreground hover:bg-secondary sm:w-auto"
             >
-              <Link to={p.secondary.to}>{p.secondary.label}</Link>
+              <Link to={p.secondary.to} data-cta={p.secondary.cta}>{p.secondary.label}</Link>
             </Button>
           )}
         </div>
@@ -372,13 +374,14 @@ export const FinalCta = ({
             size="lg"
             className="press h-12 gap-2 rounded-xl bg-white px-6 font-semibold text-primary hover:bg-white/90"
           >
-            <Link to={primary.to}>
+            <Link to={primary.to} data-cta={primary.cta}>
               {primary.label} <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </Button>
           {secondary && (
             <Link
               to={secondary.to}
+              data-cta={secondary.cta}
               className="inline-flex min-h-12 items-center justify-center rounded-xl border border-white/25 px-5 text-[15px] font-semibold text-white transition-colors hover:bg-white/10"
             >
               {secondary.label}

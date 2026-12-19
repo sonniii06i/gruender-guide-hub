@@ -36,7 +36,7 @@ export default function GewerbeAnmeldenUebersicht() {
   return (
     <KonzeptSeite
       pfad="/gewerbe-anmelden"
-      seoTitel="Gewerbe anmelden: Kosten und Online-Weg in allen 16 Bundesländern | GründerX"
+      seoTitel="Gewerbe anmelden: Kosten und Online-Weg je Bundesland"
       beschreibung="Gewerbeanmeldung in allen 16 Bundesländern: Gebühr mit Rechtsgrundlage, landesweit online oder je Gemeinde, Zuständigkeit. Amtlich belegt am 8.12.2026."
       h1="Gewerbe anmelden: Kosten und Online-Weg in allen 16 Bundesländern"
       antwort={
@@ -72,7 +72,8 @@ export default function GewerbeAnmeldenUebersicht() {
         { label: "Gewerbe anmelden unter 18", to: "/u18-gruenden/gewerbe-anmelden", text: "Eltern, Familiengericht, Ablauf" },
         { label: "Gewerbe abmelden", to: "/gewerbe-abmelden", text: "Kostenloser Generator für die Abmeldung" },
         { label: "Nebengewerbe neben dem Job", to: "/nebengewerbe", text: "Arbeitgeber, Krankenkasse, ELSTER" },
-        { label: "Einzelunternehmen gründen", to: "/guides/einzelunternehmen-gruendung", text: "Schritt für Schritt bis zur ersten Rechnung" },
+        { label: "Kleingewerbe anmelden", to: "/ratgeber/kleingewerbe-anmelden", text: "Ablauf, Unterlagen und Fristen im Ratgeber" },
+        { label: "Einzelunternehmen gründen", to: "/ratgeber/einzelunternehmen-gruenden-gewerbe-freiberufler", text: "Schritt für Schritt bis zur ersten Rechnung" },
       ]}
     >
       <section>

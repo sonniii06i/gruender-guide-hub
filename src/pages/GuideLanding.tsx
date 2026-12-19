@@ -113,6 +113,7 @@ const GuideLanding = () => {
 
   return (
     <LandingPage
+      ctaName="guide"
       seoTitle={copy.seoTitle}
       seoDescription={copy.seoDescription}
       path={`/guides/${guide.slug}`}

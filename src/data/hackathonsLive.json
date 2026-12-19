@@ -1,53 +1,21 @@
 {
- "stand": "2026-12-11T20:59:39.891Z",
+ "stand": "2026-12-18T10:38:24.122Z",
  "quelle": {
   "ok": true,
-  "roh": 152,
-  "uebernommen": 18,
+  "roh": 148,
+  "uebernommen": 17,
   "verworfen": {
-   "nur_einladung": 11,
-   "vor_ort_fern": 52,
-   "frist_vorbei": 2,
-   "preis_unter_5000_usd": 62,
-   "kein_usd_betrag": 7,
+   "nur_einladung": 13,
+   "vor_ort_fern": 55,
+   "frist_vorbei": 6,
+   "preis_unter_5000_usd": 52,
+   "kein_usd_betrag": 5,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-11T20:59:39.890Z"
+  "letzterErfolg": "2026-12-18T10:38:24.121Z"
  },
- "anzahl": 18,
+ "anzahl": 17,
  "eintraege": [
-  {
-   "id": "devpost-31083",
-   "titel": "QNX Global Hackathon",
-   "url": "https://qnx.devpost.com/",
-   "ende": "2026-12-15",
-   "preisUsd": 50000,
-   "geldpreise": 14,
-   "anmeldungen": 4664,
-   "ort": "Online",
-   "veranstalter": "QNX",
-   "themen": [
-    "IoT",
-    "Machine Learning/AI",
-    "Open Ended"
-   ]
-  },
-  {
-   "id": "devpost-31552",
-   "titel": "UGREEN Hackathon 2026 on AI NAS",
-   "url": "https://ugreenhackathon.devpost.com/",
-   "ende": "2026-12-16",
-   "preisUsd": 46000,
-   "geldpreise": 4,
-   "anmeldungen": 2865,
-   "ort": "Online",
-   "veranstalter": "UGREEN",
-   "themen": [
-    "Lifehacks",
-    "Machine Learning/AI",
-    "Productivity"
-   ]
-  },
   {
    "id": "devpost-30789",
    "titel": "Arbiter Hacks V1",
@@ -55,7 +23,7 @@
    "ende": "2026-12-21",
    "preisUsd": 7800,
    "geldpreise": 5,
-   "anmeldungen": 2199,
+   "anmeldungen": 2581,
    "ort": "Online",
    "veranstalter": "Arbiter ",
    "themen": [
@@ -71,7 +39,7 @@
    "ende": "2026-12-22",
    "preisUsd": 120000,
    "geldpreise": 7,
-   "anmeldungen": 9641,
+   "anmeldungen": 11519,
    "ort": "Online",
    "veranstalter": "Atlassian",
    "themen": [
@@ -87,7 +55,7 @@
    "ende": "2026-12-27",
    "preisUsd": 29961,
    "geldpreise": 3,
-   "anmeldungen": 417,
+   "anmeldungen": 1184,
    "ort": "Online",
    "veranstalter": "ForgeHacks",
    "themen": [
@@ -97,13 +65,29 @@
    ]
   },
   {
+   "id": "devpost-32395",
+   "titel": "checkpoint x lineage — unfinished business",
+   "url": "https://checkpoint-x-lineage.devpost.com/",
+   "ende": "2026-12-27",
+   "preisUsd": 25563,
+   "geldpreise": 7,
+   "anmeldungen": 21,
+   "ort": "Online",
+   "veranstalter": "Checkpoint",
+   "themen": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Open Ended"
+   ]
+  },
+  {
    "id": "devpost-32231",
    "titel": "Zyrelyx Global AI Hackathon",
    "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
    "ende": "2026-12-31",
    "preisUsd": 15000,
    "geldpreise": 3,
-   "anmeldungen": 765,
+   "anmeldungen": 1077,
    "ort": "Online",
    "veranstalter": "Zyrelyx",
    "themen": [
@@ -119,7 +103,7 @@
    "ende": "2026-12-31",
    "preisUsd": 5000,
    "geldpreise": 3,
-   "anmeldungen": 298,
+   "anmeldungen": 522,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -133,9 +117,9 @@
    "titel": "checkpoint 1 — games for good",
    "url": "https://checkpoint-1.devpost.com/",
    "ende": "2027-01-10",
-   "preisUsd": 15560,
+   "preisUsd": 16393,
    "geldpreise": 8,
-   "anmeldungen": 259,
+   "anmeldungen": 309,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -151,7 +135,7 @@
    "ende": "2027-01-11",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 5354,
+   "anmeldungen": 7091,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -167,7 +151,7 @@
    "ende": "2027-01-12",
    "preisUsd": 25000,
    "geldpreise": 7,
-   "anmeldungen": 2995,
+   "anmeldungen": 4068,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -181,9 +165,9 @@
    "titel": "FrostByte",
    "url": "https://frost-byte.devpost.com/",
    "ende": "2027-01-17",
-   "preisUsd": 64343,
-   "geldpreise": 14,
-   "anmeldungen": 35,
+   "preisUsd": 73343,
+   "geldpreise": 15,
+   "anmeldungen": 75,
    "ort": "Online",
    "veranstalter": "FrostByte",
    "themen": [
@@ -193,19 +177,17 @@
    ]
   },
   {
-   "id": "devpost-30455",
-   "titel": "Cosmo Hacks 2026",
-   "url": "https://cosmohacks.devpost.com/",
-   "ende": "2027-01-18",
-   "preisUsd": 147105,
-   "geldpreise": 15,
-   "anmeldungen": 2693,
+   "id": "devpost-32103",
+   "titel": "Syntax Hacks 2026",
+   "url": "https://syntax-hacks-2026.devpost.com/",
+   "ende": "2027-01-17",
+   "preisUsd": 9420,
+   "geldpreise": 1,
+   "anmeldungen": 646,
    "ort": "Online",
-   "veranstalter": "Cosmo Hacks",
+   "veranstalter": "Syntax Hacks Team",
    "themen": [
-    "Beginner Friendly",
-    "Open Ended",
-    "Education"
+    "Open Ended"
    ]
   },
   {
@@ -214,8 +196,8 @@
    "url": "https://twilio.devpost.com/",
    "ende": "2027-01-25",
    "preisUsd": 30000,
-   "geldpreise": 5,
-   "anmeldungen": 3342,
+   "geldpreise": 1,
+   "anmeldungen": 5254,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -229,9 +211,9 @@
    "titel": "Build with AI - PICO Space Program",
    "url": "https://pico-space-program.devpost.com/",
    "ende": "2027-02-01",
-   "preisUsd": 51000,
-   "geldpreise": 19,
-   "anmeldungen": 1008,
+   "preisUsd": 65000,
+   "geldpreise": 24,
+   "anmeldungen": 1359,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -247,7 +229,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 303,
+   "anmeldungen": 323,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -263,7 +245,7 @@
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 113,
+   "anmeldungen": 131,
    "ort": "Online",
    "veranstalter": "AI for Human Impact",
    "themen": [
@@ -279,7 +261,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 165,
+   "anmeldungen": 182,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -295,7 +277,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 151,
+   "anmeldungen": 218,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [

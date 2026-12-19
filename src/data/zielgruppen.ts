@@ -698,7 +698,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
       { to: "/ratgeber/kleinunternehmer-2026", title: "Kleinunternehmerregelung 2026", desc: "Die Grenzen 25.000 € und 100.000 € im Überblick." },
     ],
     guides: [
-      { to: "/guides/einzelunternehmen-gruendung", title: "Guide: Einzelunternehmen (mit U18-Spezial)", desc: "Inklusive ausfüllbarer Vorlage für das Familiengericht." },
+      { to: "/u18-gruenden/gewerbe-anmelden", title: "Gewerbe anmelden unter 18", desc: "Eltern, Familiengericht und Ablauf Schritt für Schritt." },
       { to: "/guides/erste-webseite-seo", title: "Guide: Erste Webseite erstellen", desc: "Schritt für Schritt online gehen." },
       { to: "/guides/eigene-app-launchen", title: "Guide: Eigene App launchen", desc: "Von der ersten Idee bis zum Store-Review." },
     ],
@@ -763,7 +763,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
       { to: "/ratgeber/kleinunternehmer-2026", title: "Kleinunternehmer 2026", desc: "Wann sich die 25.000-€-Regel lohnt." },
     ],
     guides: [
-      { to: "/guides/einzelunternehmen-gruendung", title: "Guide: Einzelunternehmen gründen", desc: "Der Standardweg für den Start allein." },
+      { to: "/gewerbe-anmelden", title: "Gewerbe anmelden je Bundesland", desc: "Gebühr und Online-Weg für dein Land, amtlich belegt." },
       { to: "/guides/freiberufler-anmelden", title: "Guide: Freiberufler anmelden", desc: "Ohne Gewerbeamt für Design, IT, Text und Beratung." },
       { to: "/guides/eigene-app-launchen", title: "Guide: Eigene App launchen", desc: "Vom ersten Code bis in die Stores." },
     ],
@@ -824,7 +824,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
       { to: "/ratgeber/kleinunternehmer-2026", title: "Kleinunternehmer 2026", desc: "25.000 € / 100.000 € und 5-Jahres-Bindung." },
     ],
     guides: [
-      { to: "/guides/einzelunternehmen-gruendung", title: "Guide: Einzelunternehmen gründen", desc: "Vom ersten Schritt bis zum fertigen Setup." },
+      { to: "/gewerbe-anmelden", title: "Gewerbe anmelden je Bundesland", desc: "Gebühr und Online-Weg für dein Land, amtlich belegt." },
       { to: "/guides/elster-fse-fillout", title: "Guide: ELSTER-Fragebogen ausfüllen", desc: "Ohne Behörden-Deutsch durch alle Zeilen." },
       { to: "/guides/buchhaltung-setup", title: "Guide: Buchhaltung einrichten", desc: "In einer Stunde für das ganze Jahr aufgestellt." },
     ],

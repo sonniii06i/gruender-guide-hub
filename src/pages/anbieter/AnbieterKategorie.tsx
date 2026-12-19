@@ -10,6 +10,7 @@ import { FaqH3, type FaqEintrag } from "@/components/public/FaqH3";
 import { breadcrumbSchema, faqSchema } from "@/lib/freetools/schema";
 import { partnerZiel, PARTNER_HINWEIS } from "@/config/partnerLinks";
 import { GX_ORG_ID, SITE } from "@/config/entitaet";
+import { anbieterKategorieTitel } from "@/lib/seoTitel";
 import { useAccess } from "@/hooks/useAccess";
 import {
   OEFFENTLICHE_KATEGORIEN,
@@ -117,7 +118,7 @@ export default function AnbieterKategorie() {
   return (
     <div className="min-h-screen bg-background">
       <Seo
-        title={`${k.titel}: ${k.anbieter.length} Anbieter im Vergleich | GründerX`}
+        title={anbieterKategorieTitel(k.titel, k.anbieter.length)}
         description={fazit}
         path={pfad}
         noindex={!indexierbar}

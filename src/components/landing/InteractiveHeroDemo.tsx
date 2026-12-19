@@ -68,7 +68,7 @@ const TRACKS: DemoTrack[] = [
     tab: "GmbH & Gewerbe",
     title: "Gründung & ELSTER in Reihenfolge",
     subtitle: "Gewerbe, Fragebogen, Steuernummer ohne Behördenchaos",
-    href: "/guides/einzelunternehmen-gruendung",
+    href: "/ratgeber/einzelunternehmen-gruenden-gewerbe-freiberufler",
     icon: Building2,
     steps: [
       { id: "g1", title: "Rechtsform & U18-Sonderfall (§ 112 BGB) klären", meta: "ca. 15 Min.", defaultDone: true },

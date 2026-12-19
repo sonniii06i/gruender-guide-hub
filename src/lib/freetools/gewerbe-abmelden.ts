@@ -637,6 +637,7 @@ export const gewerbeAbmeldenConfig: ToolConfig = {
   ],
   links: [
     { to: "/tools/gewerbeanmeldung-wizard", label: "Gewerbeanmeldung (GewA 1) richtig ausfüllen" },
+    { to: "/gewerbe-anmelden", label: "Gewerbe anmelden: Gebühr und Online-Weg je Bundesland" },
     { to: "/rechtsform-finden", label: "Rechtsform finden: Einzelunternehmen, UG oder GmbH?" },
     { to: "/gruendungskosten-rechner", label: "Gründungskosten-Rechner für UG und GmbH" },
     { to: "/ratgeber/ug-oder-gmbh", label: "UG oder GmbH: der Vergleich" },
