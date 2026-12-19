@@ -1,20 +1,20 @@
 {
- "stand": "2026-12-18T10:38:24.122Z",
+ "stand": "2026-12-19T10:07:36.180Z",
  "quelle": {
   "ok": true,
-  "roh": 148,
-  "uebernommen": 17,
+  "roh": 146,
+  "uebernommen": 18,
   "verworfen": {
    "nur_einladung": 13,
    "vor_ort_fern": 55,
-   "frist_vorbei": 6,
-   "preis_unter_5000_usd": 52,
+   "frist_vorbei": 2,
+   "preis_unter_5000_usd": 53,
    "kein_usd_betrag": 5,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-18T10:38:24.121Z"
+  "letzterErfolg": "2026-12-19T10:07:36.180Z"
  },
- "anzahl": 17,
+ "anzahl": 18,
  "eintraege": [
   {
    "id": "devpost-30789",
@@ -23,7 +23,7 @@
    "ende": "2026-12-21",
    "preisUsd": 7800,
    "geldpreise": 5,
-   "anmeldungen": 2581,
+   "anmeldungen": 2633,
    "ort": "Online",
    "veranstalter": "Arbiter ",
    "themen": [
@@ -39,7 +39,7 @@
    "ende": "2026-12-22",
    "preisUsd": 120000,
    "geldpreise": 7,
-   "anmeldungen": 11519,
+   "anmeldungen": 11734,
    "ort": "Online",
    "veranstalter": "Atlassian",
    "themen": [
@@ -55,7 +55,7 @@
    "ende": "2026-12-27",
    "preisUsd": 29961,
    "geldpreise": 3,
-   "anmeldungen": 1184,
+   "anmeldungen": 1386,
    "ort": "Online",
    "veranstalter": "ForgeHacks",
    "themen": [
@@ -71,7 +71,7 @@
    "ende": "2026-12-27",
    "preisUsd": 25563,
    "geldpreise": 7,
-   "anmeldungen": 21,
+   "anmeldungen": 32,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -87,7 +87,7 @@
    "ende": "2026-12-31",
    "preisUsd": 15000,
    "geldpreise": 3,
-   "anmeldungen": 1077,
+   "anmeldungen": 1122,
    "ort": "Online",
    "veranstalter": "Zyrelyx",
    "themen": [
@@ -103,7 +103,7 @@
    "ende": "2026-12-31",
    "preisUsd": 5000,
    "geldpreise": 3,
-   "anmeldungen": 522,
+   "anmeldungen": 558,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -117,9 +117,9 @@
    "titel": "checkpoint 1 — games for good",
    "url": "https://checkpoint-1.devpost.com/",
    "ende": "2027-01-10",
-   "preisUsd": 16393,
+   "preisUsd": 18221,
    "geldpreise": 8,
-   "anmeldungen": 309,
+   "anmeldungen": 322,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -134,8 +134,8 @@
    "url": "https://cognizant-agenticweb.devpost.com/",
    "ende": "2027-01-11",
    "preisUsd": 10000,
-   "geldpreise": 1,
-   "anmeldungen": 7091,
+   "geldpreise": 3,
+   "anmeldungen": 7265,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -150,8 +150,8 @@
    "url": "https://cloud9.devpost.com/",
    "ende": "2027-01-12",
    "preisUsd": 25000,
-   "geldpreise": 7,
-   "anmeldungen": 4068,
+   "geldpreise": 1,
+   "anmeldungen": 4252,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -167,7 +167,7 @@
    "ende": "2027-01-17",
    "preisUsd": 73343,
    "geldpreise": 15,
-   "anmeldungen": 75,
+   "anmeldungen": 85,
    "ort": "Online",
    "veranstalter": "FrostByte",
    "themen": [
@@ -183,7 +183,7 @@
    "ende": "2027-01-17",
    "preisUsd": 9420,
    "geldpreise": 1,
-   "anmeldungen": 646,
+   "anmeldungen": 696,
    "ort": "Online",
    "veranstalter": "Syntax Hacks Team",
    "themen": [
@@ -196,8 +196,8 @@
    "url": "https://twilio.devpost.com/",
    "ende": "2027-01-25",
    "preisUsd": 30000,
-   "geldpreise": 1,
-   "anmeldungen": 5254,
+   "geldpreise": 5,
+   "anmeldungen": 5600,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -213,7 +213,7 @@
    "ende": "2027-02-01",
    "preisUsd": 65000,
    "geldpreise": 24,
-   "anmeldungen": 1359,
+   "anmeldungen": 1414,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -229,7 +229,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 323,
+   "anmeldungen": 327,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -245,7 +245,7 @@
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 131,
+   "anmeldungen": 136,
    "ort": "Online",
    "veranstalter": "AI for Human Impact",
    "themen": [
@@ -255,13 +255,29 @@
    ]
   },
   {
+   "id": "devpost-32197",
+   "titel": "Nebius AI Builder Hackathon",
+   "url": "https://nebiusaibuilderhackathon.devpost.com/",
+   "ende": "2027-03-11",
+   "preisUsd": 50000,
+   "geldpreise": 4,
+   "anmeldungen": 238,
+   "ort": "Online",
+   "veranstalter": "nebius",
+   "themen": [
+    "Machine Learning/AI",
+    "Beginner Friendly",
+    "Robotic Process Automation"
+   ]
+  },
+  {
    "id": "devpost-31535",
    "titel": "Build Beyond Hackathon",
    "url": "https://build-beyond.devpost.com/",
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 182,
+   "anmeldungen": 189,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -277,7 +293,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 218,
+   "anmeldungen": 231,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [

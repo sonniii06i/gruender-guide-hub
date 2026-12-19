@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-18T10:38:20.117Z",
+ "stand": "2026-12-19T10:07:32.272Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-18T10:36:57.602Z"
+   "letzterErfolg": "2026-12-19T10:06:02.525Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1253,
+   "roh": 1255,
    "uebernommen": 28,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 623,
-    "kein KMU-/Startup-Bezug": 519,
+    "kein KMU-/Startup-Bezug": 520,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-18T10:37:12.085Z"
+   "letzterErfolg": "2026-12-19T10:06:16.920Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,12 +27,12 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-18T10:37:14.381Z"
+   "letzterErfolg": "2026-12-19T10:06:19.275Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 178,
+   "behaltenVomLetztenLauf": 170,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -46,7 +46,7 @@
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-18T10:38:04.170Z"
+   "letzterErfolg": "2026-12-19T10:07:16.146Z"
   },
   "messen": {
    "ok": true,
@@ -57,10 +57,10 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-18T10:38:20.104Z"
+   "letzterErfolg": "2026-12-19T10:07:32.260Z"
   }
  },
- "anzahl": 228,
+ "anzahl": 218,
  "eintraege": [
   {
    "id": "recht-11nfyb7",
@@ -125,166 +125,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-14"
-  },
-  {
-   "id": "ausschreibungen-11gzuxn",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Wartungsvertrag für die Webanwendung PREPARE zur Evaluation von Innovationsprojekten",
-   "geber": "Fraunhofer-Gesellschaft - Einkauf B12 Angebotsfrist: 18.12.2026 11:00 Veröffentl",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1e8f250b9-67c717196d3a540a.html#track=feed-callforbids",
-   "frist": "2026-12-18",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-20"
-  },
-  {
-   "id": "ausschreibungen-1ny6vl8",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Bereitstellung einer Software als Dienstleistung (Software-as-a-Service) zur Durchführung eines dynamischen Gebotsverfahrens nach § 21 WindSeeG",
-   "geber": "Beschaffungsreferat der Bundesnetzagentur für Elektrizität",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/907886.html#track=feed-callforbids",
-   "frist": "2026-12-18",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-18"
-  },
-  {
-   "id": "ausschreibungen-1kx22nv",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "IAM-Tool",
-   "geber": "Stadt Bochum",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/10/115808.html#track=feed-callforbids",
-   "frist": "2026-12-18",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "ausschreibungen-1vyalrx",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvertrag Kletterleistungen inkl. Vogelschutzmaßnahmen",
-   "geber": "Berliner Wasserbetriebe Angebotsfrist: 18.12.2026 12:00 Veröffentlichungsende: 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-bwb/2026/12/54321-Tender-1a1a6b56a6b-47039a37c1fc498e.html#track=feed-callforbids",
-   "frist": "2026-12-18",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-r7cjz6",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Durchführung einer dreiwelligen Wiederholungsbefragung zur Akzeptanz von Tiefengeothermie im Rheinischen Revier (Projekt ZuDE)",
-   "geber": "Ruhr-Universität Bochum Angebotsfrist: 18.12.2026 12:00 Veröffentlichungsende: 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/12/230688.html#track=feed-callforbids",
-   "frist": "2026-12-18",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-hqtrku",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "10067239 - Project development services and private sector cooperation in existing municipal partnerships",
-   "geber": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH Angebotsfrist",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-giz/2026/12/54090.html#track=feed-callforbids",
-   "frist": "2026-12-18",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-47d305",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Grünlandflächen der Gemeinde Ganderkesee - Durchführung einer Biotoptypenkartierung",
-   "geber": "Gemeinde Ganderkesee Angebotsfrist: 18.12.2026 12:00 Veröffentlichungsende: 18.1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nds/2026/12/138549.html#track=feed-callforbids",
-   "frist": "2026-12-18",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-4ijx6",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "ÖA 242-2026 Einrichtung und Betrieb einer qualifizierten Beratungs- und Anlaufstelle",
-   "geber": "Stadtverwaltung Cottbus Angebotsfrist: 18.12.2026 10:00 Veröffentlichungsende: 1",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/12/264282.html#track=feed-callforbids",
-   "frist": "2026-12-18",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-1v9ser4",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Generalplanungsleistungen inkl. Objektüberwachung",
-   "geber": "Universitätsklinikum Ulm Bereich IV 2 Vergabemanagement und Projekteinkauf Verga",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bw/2026/12/19742.html#track=feed-callforbids",
-   "frist": "2026-12-18",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-km8wob",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Gestelle für InterLAC System",
-   "geber": "GSI Helmholtzzentrum für Schwerionenforschung GmbH Angebotsfrist: 18.12.2026 10:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/352871.html#track=feed-callforbids",
-   "frist": "2026-12-18",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-25"
   },
   {
    "id": "recht-c2sqc1",
