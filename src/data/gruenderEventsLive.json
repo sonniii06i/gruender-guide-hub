@@ -1,58 +1,58 @@
 {
- "stand": "2026-12-19T10:06:00.960Z",
+ "stand": "2026-12-20T10:11:56.150Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 158,
+   "roh": 156,
    "verworfen": {
-    "kommerzielle Online-Serie": 76
+    "kommerzielle Online-Serie": 71
    },
-   "letzterErfolg": "2026-12-19T10:05:12.132Z"
+   "letzterErfolg": "2026-12-20T10:11:01.978Z"
   },
   "luma": {
    "ok": true,
-   "roh": 433,
+   "roh": 410,
    "verworfen": {
-    "nicht in Deutschland": 130,
-    "kein Gründer-/Tech-Bezug": 149
+    "nicht in Deutschland": 122,
+    "kein Gründer-/Tech-Bezug": 132
    },
-   "letzterErfolg": "2026-12-19T10:05:21.740Z"
+   "letzterErfolg": "2026-12-20T10:11:08.990Z"
   },
   "meetup": {
    "ok": true,
    "roh": 39,
    "verworfen": {},
-   "letzterErfolg": "2026-12-19T10:05:30.201Z"
+   "letzterErfolg": "2026-12-20T10:11:17.350Z"
   },
   "hackathonhub": {
    "ok": true,
-   "roh": 24,
+   "roh": 25,
    "verworfen": {},
-   "letzterErfolg": "2026-12-19T10:05:30.612Z"
+   "letzterErfolg": "2026-12-20T10:11:18.029Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 421,
+   "roh": 357,
    "verworfen": {},
-   "letzterErfolg": "2026-12-19T10:05:32.192Z"
+   "letzterErfolg": "2026-12-20T10:11:19.593Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 82,
    "verworfen": {},
-   "letzterErfolg": "2026-12-19T10:05:35.897Z"
+   "letzterErfolg": "2026-12-20T10:11:23.586Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 25,
    "verworfen": {},
-   "letzterErfolg": "2026-12-19T10:05:37.384Z"
+   "letzterErfolg": "2026-12-20T10:11:25.949Z"
   },
   "startupcity-hamburg": {
    "ok": true,
-   "roh": 15,
+   "roh": 14,
    "verworfen": {},
-   "letzterErfolg": "2026-12-19T10:05:38.061Z"
+   "letzterErfolg": "2026-12-20T10:11:26.704Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-19T10:05:38.875Z"
+   "letzterErfolg": "2026-12-20T10:11:27.402Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 30,
    "verworfen": {},
-   "letzterErfolg": "2026-12-19T10:05:42.878Z"
+   "letzterErfolg": "2026-12-20T10:11:31.899Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 56,
    "verworfen": {},
-   "letzterErfolg": "2026-12-19T10:05:44.853Z"
+   "letzterErfolg": "2026-12-20T10:11:33.634Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,29 +80,29 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 76
    },
-   "letzterErfolg": "2026-12-19T10:05:47.452Z"
+   "letzterErfolg": "2026-12-20T10:11:36.310Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-19T10:06:00.948Z"
+   "letzterErfolg": "2026-12-20T10:11:56.141Z"
   }
  },
  "verworfen": {
-  "mehr als 9 Monate voraus": 18,
+  "mehr als 9 Monate voraus": 17,
   "vorbei": 53,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 100,
-  "Dublette über Quellen": 8
+  "Serientermin zusammengefasst": 105,
+  "Dublette über Quellen": 9
  },
  "regionKorrektur": {
   "umbenannt": 13,
   "unbekannt": 0,
   "ueberStadt": 2,
-  "blieb_bund": 18
+  "blieb_bund": 17
  },
- "anzahl": 294,
+ "anzahl": 298,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -217,125 +217,6 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "luma-1f7feyn",
-   "quelle": "luma",
-   "name": "SPECIAL: Founders Court x Founders Running Club | Run + Networking",
-   "veranstalter": "Founders Running Club",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-19",
-   "kostenlos": true,
-   "url": "https://luma.com/wg3kdkae",
-   "kurz": "Event in Hamburg, gelistet auf Luma (Founders Running Club).",
-   "entdeckt": "2026-10-10"
-  },
-  {
-   "slug": "luma-1q7dmwo",
-   "quelle": "luma",
-   "name": "Founders Running Club :: Berlin 🏃‍♀️🏃‍♂️",
-   "veranstalter": "Founders Running Club",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-19",
-   "kostenlos": true,
-   "url": "https://luma.com/founders-34xx",
-   "kurz": "Event in Berlin, gelistet auf Luma (Founders Running Club).",
-   "entdeckt": "2026-12-16"
-  },
-  {
-   "slug": "luma-wo77hw",
-   "quelle": "luma",
-   "name": "Founders Running Club :: Munich",
-   "veranstalter": "Founders Running Club",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2026-12-19",
-   "kostenlos": true,
-   "url": "https://luma.com/founders-6tne",
-   "kurz": "Event in München, gelistet auf Luma (Founders Running Club).",
-   "entdeckt": "2026-12-16"
-  },
-  {
-   "slug": "meetup-1gu53c3",
-   "quelle": "meetup",
-   "name": "agentic coding studio",
-   "veranstalter": "AI BEAVERS | HAMBURG",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-19",
-   "url": "https://www.meetup.com/ai-beavers/events/316398207/",
-   "kurz": "Treffen der Meetup-Gruppe AI BEAVERS | HAMBURG.",
-   "weitereTermine": 9,
-   "entdeckt": "2026-11-08"
-  },
-  {
-   "slug": "hackathonhub-1z0xi5k",
-   "quelle": "hackathonhub",
-   "name": "AI Natives December Hackathon",
-   "veranstalter": "AI Natives",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Leipzig",
-   "region": "SN",
-   "datum": "2026-12-19",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/ai-natives-december-hackathon-leipzig-2026",
-   "kurz": "The AI Natives December Hackathon explores how artificial intelligence can connect with the physical world of materials and machines. Participants can bring their own ideas or form teams on site to develop innovative pro",
-   "entdeckt": "2026-12-07"
-  },
-  {
-   "slug": "gdg-p90dtf",
-   "quelle": "gdg",
-   "name": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 1",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2026-12-19",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-1/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "slug": "startupcity-hamburg-tz84qf",
-   "quelle": "startupcity-hamburg",
-   "name": "Founders Running Club Hamburg",
-   "veranstalter": "Startup City Hamburg",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-19",
-   "url": "https://startupcity.hamburg/news-events/events/founders-running-club-hamburg-19-12-26",
-   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
-   "weitereTermine": 2,
-   "entdeckt": "2026-10-11"
-  },
-  {
-   "slug": "gruendungswoche-qqm6f5",
-   "quelle": "gruendungswoche",
-   "name": "24 zuckersüße Marketing-Minis: Kund:innen gewinnen – so gehts",
-   "veranstalter": "Susanne Jestel | Marketing einfach machen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-20",
-   "weitereTermine": 8,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/24-zuckersuesse-marketing-minis-kundinnen-gewinnen-so-gehts/",
-   "kurz": "Veranstaltung von Susanne Jestel | Marketing einfach machen – online.",
-   "entdeckt": "2026-12-19"
-  },
-  {
    "slug": "luma-n061vm",
    "quelle": "luma",
    "name": "OFF [RĒCORD] Hamburg – Female Founders Coffee Meetup",
@@ -394,6 +275,36 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/versicherungen-fuer-gruender-im-handwerk-individuelle-kurzberatung-1/",
    "kurz": "Veranstaltung von Einfach nur Versicherungen – online.",
    "entdeckt": "2026-12-17"
+  },
+  {
+   "slug": "gruendungswoche-qqm6f5",
+   "quelle": "gruendungswoche",
+   "name": "24 zuckersüße Marketing-Minis: Kund:innen gewinnen – so gehts",
+   "veranstalter": "Susanne Jestel | Marketing einfach machen",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-21",
+   "weitereTermine": 6,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/24-zuckersuesse-marketing-minis-kundinnen-gewinnen-so-gehts/",
+   "kurz": "Veranstaltung von Susanne Jestel | Marketing einfach machen – online.",
+   "entdeckt": "2026-12-19"
+  },
+  {
+   "slug": "gruendungswoche-e5rn0h",
+   "quelle": "gruendungswoche",
+   "name": "HAPPY WEBVENT – 24 Websiteimpulse für selbstständige Frauen & Gründerinnen",
+   "veranstalter": "bj | Britta Just",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-21",
+   "weitereTermine": 7,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/happy-webvent-24-websiteimpulse-fuer-selbststaendige-frauen-gruenderinnen-1/",
+   "kurz": "Veranstaltung von bj | Britta Just – online.",
+   "entdeckt": "2026-12-20"
   },
   {
    "slug": "gruendungswoche-umzkn8",
@@ -472,6 +383,52 @@
    "entdeckt": "2026-12-17"
   },
   {
+   "slug": "luma-1f7feyn",
+   "quelle": "luma",
+   "name": "SPECIAL: Founders Court x Founders Running Club | Run + Networking",
+   "veranstalter": "Founders Running Club",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2026-12-26",
+   "kostenlos": true,
+   "url": "https://luma.com/founders-a6w6",
+   "kurz": "Event in Hamburg, gelistet auf Luma (Founders Running Club).",
+   "entdeckt": "2026-10-10"
+  },
+  {
+   "slug": "luma-1q7dmwo",
+   "quelle": "luma",
+   "name": "Founders Running Club :: Berlin 🏃‍♀️🏃‍♂️",
+   "veranstalter": "Founders Running Club",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-26",
+   "kostenlos": true,
+   "url": "https://luma.com/founders-8ro1",
+   "kurz": "Event in Berlin, gelistet auf Luma (Founders Running Club).",
+   "entdeckt": "2026-12-16"
+  },
+  {
+   "slug": "luma-wo77hw",
+   "quelle": "luma",
+   "name": "Founders Running Club :: Munich",
+   "veranstalter": "Founders Running Club",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2026-12-26",
+   "kostenlos": true,
+   "url": "https://luma.com/founders-53ik",
+   "kurz": "Event in München, gelistet auf Luma (Founders Running Club).",
+   "weitereTermine": 1,
+   "entdeckt": "2026-12-16"
+  },
+  {
    "slug": "gdg-1bmqi9g",
    "quelle": "gdg",
    "name": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2",
@@ -484,6 +441,36 @@
    "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-2/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-26"
+  },
+  {
+   "slug": "startupcity-hamburg-tz84qf",
+   "quelle": "startupcity-hamburg",
+   "name": "Founders Running Club Hamburg",
+   "veranstalter": "Startup City Hamburg",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2026-12-26",
+   "url": "https://startupcity.hamburg/news-events/events/founders-running-club-hamburg-26-12-26",
+   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
+   "weitereTermine": 1,
+   "entdeckt": "2026-10-11"
+  },
+  {
+   "slug": "meetup-1gu53c3",
+   "quelle": "meetup",
+   "name": "agentic coding studio",
+   "veranstalter": "AI BEAVERS | HAMBURG",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2027-01-02",
+   "url": "https://www.meetup.com/ai-beavers/events/317668828/",
+   "kurz": "Treffen der Meetup-Gruppe AI BEAVERS | HAMBURG.",
+   "weitereTermine": 9,
+   "entdeckt": "2026-11-08"
   },
   {
    "slug": "gdg-1y0gmph",
@@ -600,6 +587,7 @@
    "kostenlos": true,
    "url": "https://luma.com/6k0fqqna",
    "kurz": "Event in Berlin, gelistet auf Luma (AI Safety Berlin).",
+   "weitereTermine": 1,
    "entdeckt": "2026-12-19"
   },
   {
@@ -615,6 +603,7 @@
    "kostenlos": true,
    "url": "https://luma.com/j5b7l52n",
    "kurz": "Event in Berlin, gelistet auf Luma (AI Safety Berlin).",
+   "weitereTermine": 1,
    "entdeckt": "2026-12-19"
   },
   {
@@ -966,6 +955,21 @@
    "entdeckt": "2026-10-14"
   },
   {
+   "slug": "luma-1g45q0a",
+   "quelle": "luma",
+   "name": "Hamburg Legal AI Buildathon",
+   "veranstalter": "Nils Kohler",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2027-01-13",
+   "kostenlos": true,
+   "url": "https://luma.com/vppi1co1",
+   "kurz": "Event in Hamburg, gelistet auf Luma.",
+   "entdeckt": "2026-12-20"
+  },
+  {
    "slug": "luma-kmtszq",
    "quelle": "luma",
    "name": "cDinner - Beyond Venture Capital - Wie finanziere ich mein Startup?",
@@ -1230,6 +1234,21 @@
    "entdeckt": "2026-12-16"
   },
   {
+   "slug": "luma-1vujlm7",
+   "quelle": "luma",
+   "name": "Female Business Dinner: Founders Court x Berlin Capital Club; powered by Michelle Calios",
+   "veranstalter": "Founders Court",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-15",
+   "kostenlos": true,
+   "url": "https://luma.com/founders-zs65",
+   "kurz": "Event in Berlin, gelistet auf Luma (Founders Court).",
+   "entdeckt": "2026-12-20"
+  },
+  {
    "slug": "munich-startup-csz5ku",
    "quelle": "munich-startup",
    "name": "gate-Network: Female Founders Breakfast",
@@ -1357,6 +1376,21 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/infoabend-gut-vorbereitet-in-die-selbstaendigkeit-heidelberg/",
    "kurz": "Veranstaltung von gruenderberatungen.de in Bergheim.",
    "entdeckt": "2026-10-14"
+  },
+  {
+   "slug": "luma-1ampi6i",
+   "quelle": "luma",
+   "name": "Bergtreffen: Generative KI für den Mittelstand",
+   "veranstalter": "Generative KI für den Mittelstand",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-19",
+   "kostenlos": true,
+   "url": "https://luma.com/eqnr98lc",
+   "kurz": "Event in Berlin, gelistet auf Luma (Generative KI für den Mittelstand).",
+   "entdeckt": "2026-12-20"
   },
   {
    "slug": "luma-1djo0st",
@@ -2659,6 +2693,21 @@
    "entdeckt": "2026-11-20"
   },
   {
+   "slug": "luma-1rcspia",
+   "quelle": "luma",
+   "name": "KIBV Gründungsgala der Regionalgruppe Hessen",
+   "veranstalter": "Laura Bauer",
+   "art": "gruenderabend",
+   "format": "vor-ort",
+   "ort": "Oberursel (Taunus)",
+   "region": "HE",
+   "datum": "2027-02-15",
+   "kostenlos": true,
+   "url": "https://luma.com/zodzw9y6",
+   "kurz": "Event in Oberursel (Taunus), gelistet auf Luma.",
+   "entdeckt": "2026-12-20"
+  },
+  {
    "slug": "munich-startup-qngasv",
    "quelle": "munich-startup",
    "name": "Tutorial: Marken, Firmennamen und Domains",
@@ -3021,6 +3070,22 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-einer-gmbh-oder-ug-was-gruender-ueber-die-rechtsform-gmbh-oder-ug-wissen-sollten-onlinevortrag/",
    "kurz": "Veranstaltung von SiBa Wirtschaftskanzlei GmbH – online.",
    "entdeckt": "2026-11-24"
+  },
+  {
+   "slug": "hackathonhub-kzpc48",
+   "quelle": "hackathonhub",
+   "name": "Vibe Hackathon Cologne",
+   "veranstalter": "STARTPLATZ & Pirate Skills",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Köln",
+   "region": "NW",
+   "datum": "2027-02-26",
+   "datumBis": "2027-02-28",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/vibe-hackathon-cologne-cologne-2027",
+   "kurz": "This quarterly AI hackathon brings developers and founders together for a 48-hour weekend at Cologne’s Mediapark. Participants can form teams, tackle themed tracks, and receive guidance from on-site mentors. The event co",
+   "entdeckt": "2026-12-20"
   },
   {
    "slug": "startplatz-18dsi4w",
@@ -4297,6 +4362,7 @@
    "datum": "2027-07-14",
    "url": "https://www.munich-startup.de/events/tutorial-wenn-dein-startup-mehr-zebra-als-unicorn-ist-wann-macht-eine-bankfinanzierung-sinn-0727",
    "kurz": "Event in München – gelistet bei Munich Startup.",
+   "weitereTermine": 1,
    "entdeckt": "2026-10-29"
   },
   {
