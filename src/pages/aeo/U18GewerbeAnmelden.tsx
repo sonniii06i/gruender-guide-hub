@@ -54,12 +54,12 @@ export default function U18GewerbeAnmelden() {
   return (
     <KonzeptSeite
       pfad="/u18-gruenden/gewerbe-anmelden"
-      seoTitel="Gewerbe anmelden unter 18: Eltern, Familiengericht, Ablauf"
-      beschreibung="Gewerbe anmelden als Minderjähriger: Eltern ermächtigen, das Familiengericht genehmigt (§ 112 BGB), dann Gewerbeanmeldung nach § 14 GewO. Ablauf, Unterlagen, Ausnahmen, Quellen."
+      seoTitel="Gewerbe anmelden unter 18: Alter, Eltern, Familiengericht"
+      beschreibung="Ab welchem Alter? Ein festes Mindestalter gibt es nicht. Mit 16 oder 17 brauchst du die Ermächtigung der Eltern und die Genehmigung des Familiengerichts."
       h1="Gewerbe anmelden unter 18: So geht es mit Eltern und Familiengericht"
       antwort={
         <p>
-          Unter 18 kannst du ein Gewerbe anmelden, wenn deine Eltern dich zum selbständigen Betrieb ermächtigen und das
+          Ein festes Mindestalter gibt es nicht. Unter 18 kannst du ein Gewerbe anmelden, wenn deine Eltern dich zum selbständigen Betrieb ermächtigen und das
           Familiengericht diese Ermächtigung genehmigt (§ 112 BGB). Mit dem Beschluss gehst du zum Gewerbeamt und meldest das
           Gewerbe wie jeder andere an (§ 14 GewO). Danach darfst du alle Geschäfte, die dein Betrieb mit sich bringt, allein
           abschließen.
@@ -81,9 +81,10 @@ export default function U18GewerbeAnmelden() {
       ]}
     >
       <section>
-        <h2>Warum du unter 18 eine Genehmigung brauchst</h2>
+        <h2>Ab welchem Alter kann man ein Gewerbe anmelden?</h2>
         <p className="mt-3">
-          Volljährig bist du mit 18 (§ 2 BGB). Zwischen 7 und 18 bist du beschränkt geschäftsfähig (§ 106 BGB): Für jeden
+          Allein ab 18, denn dann bist du volljährig (§ 2 BGB). Mit 16 oder 17 geht es auch, aber nur mit Ermächtigung der Eltern
+          und Genehmigung des Familiengerichts. Der Grund: Zwischen 7 und 18 bist du beschränkt geschäftsfähig (§ 106 BGB): Für jeden
           Vertrag, der dir nicht nur einen rechtlichen Vorteil bringt, brauchst du die Einwilligung deiner Eltern (§ 107 BGB).
           Ein Gewerbe besteht aus genau solchen Verträgen, vom Wareneinkauf bis zum Kundenauftrag. Damit du nicht für jeden
           einzelnen deine Eltern fragen musst, gibt es § 112 BGB: Die Eltern ermächtigen dich zum selbständigen Betrieb, das

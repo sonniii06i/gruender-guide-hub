@@ -388,6 +388,13 @@ export const elsterZugangConfig: ToolConfig = {
       ],
     },
     {
+      heading: "ElsterAuthenticator herunterladen: Wann du das Programm brauchst",
+      body: [
+        "Den ElsterAuthenticator brauchst du nur, wenn du dich mit einem Sicherheitsstick oder einer Signaturkarte anmeldest. Für ElsterSecure, die Zertifikatsdatei und den Online-Ausweis ist er nicht nötig. Das Programm verbindet den Stick oder die Karte mit Mein ELSTER und muss beim Login nebenher laufen, ebenso beim Absenden eines Formulars und beim Öffnen von Nachrichten im Postfach.",
+        "Herunterladen kannst du es auf der Infoseite „ElsterAuthenticator“ von ELSTER, der Link steht unten bei den Quellen. Laut ELSTER läuft es unter Windows, macOS und Linux und belegt rund 250 MB. Unter macOS 27 braucht es derzeit zusätzlich Apples Rosetta; eine Version für Apple-Chips hat ELSTER angekündigt (abgerufen am 21.12.2026). Startet das Programm hinter einer Firewall nicht, verweist ELSTER auf die eigenen FAQ. Nicht verwechseln: ElsterSecure ist die App fürs Handy, der ElsterAuthenticator das Programm für den Computer.",
+      ],
+    },
+    {
       heading: "Zeitplan: Wie lange dauert der ELSTER-Zugang?",
       body: [
         "Mit Online-Identitätsprüfung steht dein Konto noch am selben Tag: Du nimmst mit der Nect Wallet-App Personalausweis und ein kurzes Selfie-Video auf, in dem du zwei Wörter vorliest, oder du nutzt die AusweisApp mit NFC-Handy oder Kartenleser und deiner 6-stelligen Ausweis-PIN. Laut ELSTER-FAQ entfällt der Postversand komplett und das Konto ist in wenigen Minuten da. Voraussetzung ist die Registrierung mit IdNr.",
@@ -436,6 +443,7 @@ export const elsterZugangConfig: ToolConfig = {
     { label: "ELSTER-Hilfe: Registrierung (Kontotypen, Identitätsprüfung, Login-Optionen, Zugangserneuerung)", url: ELSTER_HILFE_REG },
     { label: "ELSTER-FAQ: Kosten, Gültigkeit 3 Jahre, Verlängerung, Privatperson/Organisation", url: ELSTER_FAQ },
     { label: "ELSTER: Infoseite ElsterSecure", url: ELSTER_SECURE },
+    { label: "ELSTER: Infoseite ElsterAuthenticator mit Download und Systemanforderungen", url: "https://www.elster.de/eportal/infoseite/elsterauthenticator" },
     { label: "ELSTER: Benutzerkonto erstellen", url: ELSTER_REGISTRIERUNG },
     { label: "Landesamt für Steuern Rheinland-Pfalz: Klickanleitung Registrierung mit Zertifikatsdatei, Stand 09/2025 (PDF)", url: RLP_LEITFADEN },
     { label: "Mein Unternehmenskonto: Leitfaden ELSTER-Organisationszertifikate, Stand 12/2024 (PDF)", url: MUK_LEITFADEN },

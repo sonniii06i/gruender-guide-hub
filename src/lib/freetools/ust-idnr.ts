@@ -293,8 +293,9 @@ export const ustIdNrConfig: ToolConfig = {
   generate,
   seoSections: [
     {
-      heading: "USt-ID beantragen: die drei Wege im Überblick",
+      heading: "Wie beantrage ich eine Umsatzsteuer-Identifikationsnummer?",
       body: [
+        "Du beantragst die Umsatzsteuer-Identifikationsnummer kostenlos beim Bundeszentralamt für Steuern (BZSt). Gründest du gerade, kreuzt du sie im Fragebogen zur steuerlichen Erfassung in ELSTER an. Hast du schon eine Steuernummer, nutzt du das Online-Formular des BZSt oder schreibst einen Brief. Die Nummer kommt in jedem Fall per Post.",
         "Die Umsatzsteuer-Identifikationsnummer (USt-IdNr, oft kurz USt-ID) vergibt ausschließlich das Bundeszentralamt für Steuern (BZSt) – nicht dein Finanzamt und schon gar keine private Firma. Die Vergabe ist kostenlos. Das BZSt kann die Nummer aber erst erteilen, wenn dich dein Finanzamt umsatzsteuerlich erfasst und die Daten übermittelt hat. Deshalb hängt der richtige Weg davon ab, ob du schon eine Steuernummer hast.",
         "Weg 1 – Neugründung: Im Fragebogen zur steuerlichen Erfassung, den du über ELSTER abgibst, kreuzt du das Feld zur USt-IdNr an. Das Finanzamt leitet den Antrag automatisch ans BZSt weiter. Einen zweiten Antrag brauchst du nicht. Weg 2 – du hast schon eine Steuernummer: Dann beantragst du online über das Formular „Umsatzsteuer-Identifikationsnummer“ im Formular-Management-System des Bundes. Weg 3 – schriftlich per Brief an das Bundeszentralamt für Steuern, Dienstsitz Saarlouis, 66738 Saarlouis.",
         "Egal welcher Weg: Die Nummer kommt ausschließlich per Post. Telefonisch, per E-Mail oder per Chatbot teilt das BZSt sie aus rechtlichen Gründen nicht mit. Plane einige Wochen ein, denn zwischen dem Eingang beim Finanzamt und der Übermittlung ans BZSt vergeht Zeit. Wer im Januar an EU-Kunden liefern will, sollte den Fragebogen also nicht erst im Dezember abgeben.",

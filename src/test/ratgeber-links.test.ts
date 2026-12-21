@@ -2,6 +2,8 @@ import { describe, expect, it } from "vitest";
 import { oeffentlichesLinkziel, VORSCHAU_ERSATZ } from "@/lib/ratgeberLinks";
 import { GUIDE_MERGED_INTO } from "@/data/guideMerges";
 import { LANDING_TOOLS } from "@/data/features";
+import anbieterKategorien from "@/data/landing/anbieterKategorien.json";
+import { INDEXIERBARE_KATEGORIEN } from "@/lib/anbieterOeffentlich";
 
 describe("oeffentlichesLinkziel (Links im Ratgeber-Text)", () => {
   it("zusammengelegter Guide → Ratgeber", () => {
@@ -27,10 +29,19 @@ describe("oeffentlichesLinkziel (Links im Ratgeber-Text)", () => {
   });
   it("unbekannter Slug und alle anderen Links bleiben unverändert", () => {
     expect(oeffentlichesLinkziel("/playbook/preview/gibt-es-nicht")).toBe("/playbook/preview/gibt-es-nicht");
-    for (const h of ["/tools/lucid-wizard", "/ratgeber/oss-anmeldung", "https://www.bzst.de/", "/anbieter/qonto", "#quellen", "/playbooks"]) {
+    for (const h of ["/tools/lucid-wizard", "/ratgeber/oss-anmeldung", "https://www.bzst.de/", "/anbieter", "/anbieter/kategorie/banking-de", "/anbieter/gibt-es-nicht", "#quellen", "/playbooks"]) {
       expect(oeffentlichesLinkziel(h)).toBe(h);
     }
     expect(oeffentlichesLinkziel(undefined)).toBeUndefined();
+  });
+  it("Anbieter-Testbericht (Paywall) → Zeile auf der öffentlichen Kategorieseite", () => {
+    expect(oeffentlichesLinkziel("/anbieter/qonto")).toBe("/anbieter/kategorie/banking-de#qonto");
+    expect(oeffentlichesLinkziel("/anbieter/sevdesk?x=1")).toBe("/anbieter/kategorie/buchhaltung#sevdesk");
+  });
+  it("anbieterKategorien.json passt zu anbieter.ts (sonst: node scripts/generate-landing-data.mjs)", () => {
+    expect(anbieterKategorien).toEqual(
+      Object.fromEntries(INDEXIERBARE_KATEGORIEN.map((k) => [k.slug, k.anbieter.map((p) => p.slug).sort()])),
+    );
   });
   it("jedes Ersatz-Ziel ist eine öffentliche Seite", () => {
     const ratgeber = new Set(Object.values(GUIDE_MERGED_INTO).map((s) => `/ratgeber/${s}`));

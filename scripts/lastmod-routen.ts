@@ -40,6 +40,7 @@ import { QUIZZES } from "../src/data/quizzes";
 import { LISTICLES } from "../src/data/listicles";
 import { EIGENE_DATUMSLOGIK, festeRouten } from "./generate-sitemap";
 import { kategorieAusSlug } from "../src/lib/anbieterOeffentlich";
+import { KATEGORIE_ANLEITUNGEN } from "../src/data/kategorieAnleitungen";
 import { GEWERBE_LAENDER } from "../src/data/gewerbeLaender";
 
 export const WURZEL = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -301,7 +302,8 @@ function standEinerRoute(path: string): RoutenStand | null {
     const k = kategorieAusSlug(m[1]);
     if (!k) return null;
     const zeilen = k.anbieter.map((p) => [p.slug, p.name, p.tagline, p.starting, p.region, p.rating]);
-    return { hash: sha(["anbieter-kategorie", k.name, json(zeilen)]), quellen: ["src/data/anbieter.ts"] };
+    const anleitungen = KATEGORIE_ANLEITUNGEN[k.slug];
+    return { hash: sha(["anbieter-kategorie", k.name, json(zeilen), ...(anleitungen ? [json(anleitungen)] : [])]), quellen: ["src/data/anbieter.ts"] };
   }
 
   const dateien = SEITEN[path];

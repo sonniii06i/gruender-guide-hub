@@ -40,10 +40,11 @@ export { GUIDE_LANDINGS, relatedGuides } from "${process.cwd()}/src/data/guides.
 export { LANDING_TOOLS } from "${process.cwd()}/src/data/features.ts";
 export { getGuideCopy, getToolCopy } from "${process.cwd()}/src/data/landingCopy.ts";
 export { GUIDE_MERGED_INTO } from "${process.cwd()}/src/data/guideMerges.ts";
+export { INDEXIERBARE_KATEGORIEN } from "${process.cwd()}/src/lib/anbieterOeffentlich.ts";
 `);
 const out = join(tmp, "daten.mjs");
 await build({ entryPoints: [eintrag], bundle: true, format: "esm", outfile: out, plugins: [stub], logLevel: "error" });
-const { GUIDE_LANDINGS, relatedGuides, LANDING_TOOLS, getGuideCopy, getToolCopy, GUIDE_MERGED_INTO } = await import(pathToFileURL(out).href);
+const { GUIDE_LANDINGS, relatedGuides, LANDING_TOOLS, getGuideCopy, getToolCopy, GUIDE_MERGED_INTO, INDEXIERBARE_KATEGORIEN } = await import(pathToFileURL(out).href);
 rmSync(tmp, { recursive: true, force: true });
 
 const ZIEL = "src/data/landing";
@@ -68,5 +69,10 @@ const index = GUIDE_LANDINGS.map((g) => ({
   ...(g.slug in GUIDE_MERGED_INTO ? { duration: g.duration, schritte: g.outline.map((s) => s.title) } : {}),
 }));
 writeFileSync(join(ZIEL, "guideIndex.json"), JSON.stringify(index) + "\n");
+
+// Kategorie-Slug → Anbieter-Slugs. RatgeberPost legt damit Links auf die Testberichte hinter der Paywall
+// auf die öffentliche Kategorieseite (lib/ratgeberLinks.ts), ohne anbieter.ts (330 KB) zu laden.
+const kategorien = Object.fromEntries(INDEXIERBARE_KATEGORIEN.map((k) => [k.slug, k.anbieter.map((p) => p.slug).sort()]));
+writeFileSync(join(ZIEL, "anbieterKategorien.json"), JSON.stringify(kategorien) + "\n");
 
 console.log(`Landing-Daten: ${GUIDE_LANDINGS.length} Guides, ${LANDING_TOOLS.length} Tool-Texte, Index ${index.length}`);
