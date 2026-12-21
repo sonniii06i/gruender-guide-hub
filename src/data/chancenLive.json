@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-19T10:07:32.272Z",
+ "stand": "2026-12-21T11:55:11.980Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-19T10:06:02.525Z"
+   "letzterErfolg": "2026-12-21T11:53:39.884Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1255,
+   "roh": 1258,
    "uebernommen": 28,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 623,
-    "kein KMU-/Startup-Bezug": 520,
+    "kein KMU-/Startup-Bezug": 521,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-19T10:06:16.920Z"
+   "letzterErfolg": "2026-12-21T11:54:04.988Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,12 +27,12 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-19T10:06:19.275Z"
+   "letzterErfolg": "2026-12-21T11:54:07.750Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 170,
+   "behaltenVomLetztenLauf": 160,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -40,13 +40,13 @@
    "roh": 500,
    "uebernommen": 5,
    "verworfen": {
-    "kein Gründer-Bezug": 59,
-    "älter als 45 Tage": 436
+    "kein Gründer-Bezug": 71,
+    "älter als 45 Tage": 424
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-19T10:07:16.146Z"
+   "letzterErfolg": "2026-12-21T11:54:55.067Z"
   },
   "messen": {
    "ok": true,
@@ -57,7 +57,7 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-19T10:07:32.260Z"
+   "letzterErfolg": "2026-12-21T11:55:11.966Z"
   }
  },
  "anzahl": 218,
@@ -2197,22 +2197,6 @@
    "entdeckt": "2026-12-17"
   },
   {
-   "id": "foerderung-bund-vhxpoo",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "KI-Cybersecurity-Competition",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/11/2026-11-27-bekanntmachung-aisi.html",
-   "frist": "2027-01-18",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"KI-Cybersecurity-Competition\" in Kooperation mit dem AI Safety and Security Institute (AISI) Deutschland. BAnz vom 27.11.2026. Zur Förderbekanntmachung „KI-Cybersecurity-Competition“ findet ",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-11-30"
-  },
-  {
    "id": "ausschreibungen-nyfngt",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -2875,6 +2859,20 @@
    "kurz": "Richtlinie zur Förderung von Projekten zum Thema ressourceneffiziente Kreislaufwirtschaft \"Design for Circularity: Zirkuläres Design für eine resiliente Kreislaufwirtschaft\". BAnz vom 02.12.2026. Die Richtlinie wirkt im Rahmen der Hightech ",
    "_q": "foerderung-bund",
    "entdeckt": "2026-12-04"
+  },
+  {
+   "id": "foerderung-bund-1np12o3",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Europäische Partnerschaft One Health Antimicrobial Resistance zur Transmission von antimikrobiellen Resistenzen",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-18-bekanntmachung-antimikrobielle-Resistenzen.html",
+   "frist": "2027-02-01",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Richtlinie zur Förderung von Projekten zum Thema Transnationale Forschungsprojekte innerhalb der Europäischen Partnerschaft One Health Antimicrobial Resistance zur Transmission von antimikrobiellen Resistenzen. BAnz vom 18.12.2026",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-21"
   },
   {
    "id": "eu-calls-1wyaykc",
