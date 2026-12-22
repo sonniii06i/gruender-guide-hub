@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-21T11:55:11.980Z",
+ "stand": "2026-12-22T11:42:47.987Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-21T11:53:39.884Z"
+   "letzterErfolg": "2026-12-22T11:41:21.422Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1258,
-   "uebernommen": 28,
+   "roh": 1260,
+   "uebernommen": 29,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 623,
-    "kein KMU-/Startup-Bezug": 521,
+    "kein KMU-/Startup-Bezug": 520,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-21T11:54:04.988Z"
+   "letzterErfolg": "2026-12-22T11:41:36.876Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,7 +27,7 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-21T11:54:07.750Z"
+   "letzterErfolg": "2026-12-22T11:41:39.471Z"
   },
   "ausschreibungen": {
    "ok": false,
@@ -38,15 +38,15 @@
   "recht": {
    "ok": true,
    "roh": 500,
-   "uebernommen": 5,
+   "uebernommen": 10,
    "verworfen": {
-    "kein Gründer-Bezug": 71,
-    "älter als 45 Tage": 424
+    "kein Gründer-Bezug": 78,
+    "älter als 45 Tage": 412
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-21T11:54:55.067Z"
+   "letzterErfolg": "2026-12-22T11:42:30.556Z"
   },
   "messen": {
    "ok": true,
@@ -57,10 +57,10 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-21T11:55:11.966Z"
+   "letzterErfolg": "2026-12-22T11:42:47.976Z"
   }
  },
- "anzahl": 218,
+ "anzahl": 212,
  "eintraege": [
   {
    "id": "recht-11nfyb7",
@@ -141,198 +141,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-18"
-  },
-  {
-   "id": "ausschreibungen-dk4nj3",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "10072396 - MindManager Enterpreise MSA",
-   "geber": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH Angebotsfrist",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-giz/2026/12/54088.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-kx9tvl",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Vergabemanagementsystem im Stabsbereich Einkauf und Vergabe bei der DAK-Gesundheit",
-   "geber": "DAK-Gesundheit Angebotsfrist: 21.12.2026 12:00 Veröffentlichungsende: 21.12.2026",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/12/353893.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "id": "ausschreibungen-gyb7vx",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Steuerberatung",
-   "geber": "HafenCity Hamburg GmbH Angebotsfrist: 21.12.2026 10:00 Veröffentlichungsende: 21",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/healyhudson/2026/12/da743242-360c-4978-bf79-0bd328574771.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-1putq8w",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Trägerleistungen zur Hilfe bei Erdbeisetzungen 2027- 2031",
-   "geber": "Landeshauptstadt Potsdam",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/12/261744.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-2icivb",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Konzession zur Bereitstellung von Schließfachanlagen",
-   "geber": "Stadt Halle (Saale)",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/stadt-halle/2026/11/54321-Tender-1a1edb176d2-7871bf936d886141.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-sx2jwu",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Arbeitnehmerüberlassung für die Oberbürgermeisterwahl 2027",
-   "geber": "Stadt Chemnitz Angebotsfrist: 21.12.2026 08:00 Veröffentlichungsende: 21.12.2026",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/evergabede/2026/12/7111659.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-8b9jbx",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Lieferung frei Verwendungsstelle, Aufstellung, Inbetriebnahme und Einweisung von zwei Gelenkteleskoparbeitsbühnen",
-   "geber": "Leibniz Universität Hannover Angebotsfrist: 21.12.2026 10:00 Veröffentlichungsen",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/12/354153.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-04"
-  },
-  {
-   "id": "ausschreibungen-5qx09o",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Lieferung frei Verwendungsstelle, Aufstellung, Inbetriebnahme und Einweisung eines Front-Gegengewichtsstaplers (Nenntragfähigkeit 8.000 kg, Dieselantrieb)",
-   "geber": "Leibniz Universität Hannover Angebotsfrist: 21.12.2026 10:00 Veröffentlichungsen",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/12/354130.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-04"
-  },
-  {
-   "id": "ausschreibungen-uo1n97",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Refractive Index Profiler",
-   "geber": "Fraunhofer-Gesellschaft",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a1ee810e4a-1f1db6c5c67b133f.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-24"
-  },
-  {
-   "id": "ausschreibungen-11dpqfs",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Betreiber eines GCT-Inkubators",
-   "geber": "Charité - Universitätsmedizin Berlin Angebotsfrist: 21.12.2026 11:00 Veröffentli",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vizson/2026/11/1532EF84463A420097879AA39167E0D3.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-21"
-  },
-  {
-   "id": "ausschreibungen-bw0a2q",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "VR Erneuerung Niederspannung mit Trafo 2",
-   "geber": "GSI Helmholtzzentrum für Schwerionenforschung GmbH Angebotsfrist: 21.12.2026 12:",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/11/352210.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-21"
-  },
-  {
-   "id": "ausschreibungen-hi31lk",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Raummodulanlage",
-   "geber": "RWTH Aachen University Angebotsfrist: 21.12.2026 12:00 Veröffentlichungsende: 21",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-nrw/2026/11/230289.html#track=feed-callforbids",
-   "frist": "2026-12-21",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-21"
   },
   {
    "id": "ausschreibungen-19abfyg",
@@ -493,6 +301,86 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-12-01"
+  },
+  {
+   "id": "recht-1xubpu5",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Gesetz zur Fortentwicklung von Kassenaufzeichnungen, zur Bekämpfung von Steuerhinterziehung, zur weiteren Digitalisierung handels- und steuerrechtlicher Aufzeichnungen sowie zur Änderung weiterer Gesetze",
+   "geber": "BGBl. 2026 I Nr. 412 vom 22.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/412",
+   "datum": "2026-12-22",
+   "region": "bund",
+   "tags": [
+    "Gesetz/Verordnung"
+   ],
+   "kurz": "",
+   "_q": "recht",
+   "entdeckt": "2026-12-22"
+  },
+  {
+   "id": "recht-1qot4l",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Erstes Unternehmensstatistikreformgesetz",
+   "geber": "BGBl. 2026 I Nr. 409 vom 22.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/409",
+   "datum": "2026-12-22",
+   "region": "bund",
+   "tags": [
+    "Gesetz/Verordnung"
+   ],
+   "kurz": "",
+   "_q": "recht",
+   "entdeckt": "2026-12-22"
+  },
+  {
+   "id": "recht-vgjpo4",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Jahressteuergesetz 2026",
+   "geber": "BGBl. 2026 I Nr. 408 vom 22.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/408",
+   "datum": "2026-12-22",
+   "region": "bund",
+   "tags": [
+    "Gesetz/Verordnung"
+   ],
+   "kurz": "",
+   "_q": "recht",
+   "entdeckt": "2026-12-22"
+  },
+  {
+   "id": "recht-1p6em7n",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Bekanntmachung der Umrechnungsfaktoren für den Versorgungsausgleich in der Rentenversicherung im Jahr 2027",
+   "geber": "BGBl. 2026 I Nr. 407 vom 22.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/407",
+   "datum": "2026-12-22",
+   "region": "bund",
+   "tags": [
+    "Gesetz/Verordnung"
+   ],
+   "kurz": "",
+   "_q": "recht",
+   "entdeckt": "2026-12-22"
+  },
+  {
+   "id": "recht-1vph0z2",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Verordnung über die besondere Lehrverpflichtung des hauptberuflichen wissenschaftlichen Personals am Fachbereich Sozialversicherung der Hochschule des Bundes für öffentliche Verwaltung",
+   "geber": "BGBl. 2026 I Nr. 402 vom 22.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/402",
+   "datum": "2026-12-22",
+   "region": "bund",
+   "tags": [
+    "Gesetz/Verordnung"
+   ],
+   "kurz": "",
+   "_q": "recht",
+   "entdeckt": "2026-12-22"
   },
   {
    "id": "ausschreibungen-102jjtm",
@@ -1271,6 +1159,22 @@
    "kurz": "Richtlinie zur Förderung von Projekten zum Thema \"Grundlagen für klimaresilientes Kulturerbe: Folgenabschätzung und Risikomanagement, Umgang mit Schäden und Verlust\" im Rahmen des ersten Joint Transnational Calls der Europäischen Partnersch",
    "_q": "foerderung-bund",
    "entdeckt": "2026-12-14"
+  },
+  {
+   "id": "eu-calls-10abipv",
+   "kategorie": "eu",
+   "quelle": "EU Funding & Tenders",
+   "titel": "Financial Support under the EIC Booster Grant Scheme",
+   "geber": "BOOST Call for Proposals",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/46664623",
+   "frist": "2027-01-11",
+   "region": "EU",
+   "tags": [
+    "EIC"
+   ],
+   "kurz": "HORIZON-EIC-2024-BOOSTER",
+   "_q": "eu-calls",
+   "entdeckt": "2026-12-22"
   },
   {
    "id": "wettbewerbe-104tky",
@@ -3159,20 +3063,18 @@
    "entdeckt": "2026-12-07"
   },
   {
-   "id": "foerderung-bund-8caw6n",
+   "id": "foerderung-bund-1tio8dt",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
-   "titel": "IraSME: 39. transnationale Ausschreibung",
+   "titel": "Entwicklung und Erprobung von arbeitsorientierten Grundbildungspfaden",
    "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.zim.de/ZIM/Redaktion/DE/Meldungen/2026-Internationale-Ausschreibungen/2026-12-01-39-ausschreibung-irasme.html",
-   "frist": "2027-03-31",
+   "url": "https://www.xn--alphabndnis-yhb.de/de/home/Foerderrichtline/Foerderrichtline.html",
+   "frist": "2027-03-30",
    "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Gefördert werden FuE-Kooperationsprojekte zur Entwicklung innovativer Produkte, Verfahren oder technischer Dienstleistungen ohne Einschränkung auf bestimmte Technologien und Branchen. Partnerländer: Belgien (Regionen Flandern und Wallonien)",
+   "tags": [],
+   "kurz": "Bekanntmachung der Richtlinie zur Förderung von Verbundvorhaben zur Entwicklung und Erprobung von arbeitsorientierten Grundbildungspfaden. BAnz vom 21.12.2026. Allgemeine Informationsveranstaltungen: 14. Januar 2027 und 11. Februar 2027. Wo",
    "_q": "foerderung-bund",
-   "entdeckt": "2026-12-07"
+   "entdeckt": "2026-12-22"
   },
   {
    "id": "eu-calls-28qgxk",

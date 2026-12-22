@@ -1,78 +1,78 @@
 {
- "stand": "2026-12-21T11:53:38.562Z",
+ "stand": "2026-12-22T11:41:18.705Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 151,
+   "roh": 142,
    "verworfen": {
-    "kommerzielle Online-Serie": 70
+    "kommerzielle Online-Serie": 67
    },
-   "letzterErfolg": "2026-12-21T11:52:51.301Z"
+   "letzterErfolg": "2026-12-22T11:40:28.829Z"
   },
   "luma": {
    "ok": true,
-   "roh": 406,
+   "roh": 407,
    "verworfen": {
-    "nicht in Deutschland": 121,
-    "kein Gründer-/Tech-Bezug": 132
+    "nicht in Deutschland": 122,
+    "kein Gründer-/Tech-Bezug": 130
    },
-   "letzterErfolg": "2026-12-21T11:52:57.247Z"
+   "letzterErfolg": "2026-12-22T11:40:35.096Z"
   },
   "meetup": {
    "ok": true,
-   "roh": 39,
+   "roh": 40,
    "verworfen": {},
-   "letzterErfolg": "2026-12-21T11:53:05.808Z"
+   "letzterErfolg": "2026-12-22T11:40:44.076Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 25,
    "verworfen": {},
-   "letzterErfolg": "2026-12-21T11:53:06.165Z"
+   "letzterErfolg": "2026-12-22T11:40:44.352Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 342,
+   "roh": 339,
    "verworfen": {},
-   "letzterErfolg": "2026-12-21T11:53:07.817Z"
+   "letzterErfolg": "2026-12-22T11:40:46.037Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 82,
    "verworfen": {},
-   "letzterErfolg": "2026-12-21T11:53:11.745Z"
+   "letzterErfolg": "2026-12-22T11:40:50.367Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-21T11:53:13.426Z"
+   "letzterErfolg": "2026-12-22T11:40:52.121Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 13,
    "verworfen": {},
-   "letzterErfolg": "2026-12-21T11:53:14.222Z"
+   "letzterErfolg": "2026-12-22T11:40:53.002Z"
   },
   "startup-bw": {
    "ok": true,
-   "roh": 12,
+   "roh": 13,
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-21T11:53:14.936Z"
+   "letzterErfolg": "2026-12-22T11:40:53.919Z"
   },
   "starthub-hessen": {
    "ok": true,
-   "roh": 39,
+   "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-21T11:53:20.817Z"
+   "letzterErfolg": "2026-12-22T11:40:59.887Z"
   },
   "startupverband": {
    "ok": true,
-   "roh": 56,
+   "roh": 57,
    "verworfen": {},
-   "letzterErfolg": "2026-12-21T11:53:22.722Z"
+   "letzterErfolg": "2026-12-22T11:41:01.663Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,29 +80,29 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 76
    },
-   "letzterErfolg": "2026-12-21T11:53:25.849Z"
+   "letzterErfolg": "2026-12-22T11:41:04.890Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-21T11:53:38.550Z"
+   "letzterErfolg": "2026-12-22T11:41:18.696Z"
   }
  },
  "verworfen": {
   "mehr als 9 Monate voraus": 17,
   "vorbei": 53,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 101,
+  "Serientermin zusammengefasst": 95,
   "Dublette über Quellen": 8
  },
  "regionKorrektur": {
   "umbenannt": 13,
   "unbekannt": 0,
-  "ueberStadt": 2,
+  "ueberStadt": 3,
   "blieb_bund": 17
  },
- "anzahl": 307,
+ "anzahl": 314,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -217,21 +217,6 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "gruendungswoche-umzkn8",
-   "quelle": "gruendungswoche",
-   "name": "Start in Gesundheits- und Fitness-Berufen (InfoAbend)",
-   "veranstalter": "gruendlich gruenden",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-21",
-   "weitereTermine": 8,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/start-in-gesundheits-und-fitness-berufen-infoabend-1/",
-   "kurz": "Veranstaltung von gruendlich gruenden – online.",
-   "entdeckt": "2026-11-10"
-  },
-  {
    "slug": "gruendungswoche-lh61rw",
    "quelle": "gruendungswoche",
    "name": "✨ KI-Business-Starter-Challenge: In 5 Tagen vom Herzensthema zum eigenen Angebot",
@@ -242,100 +227,10 @@
    "region": "online",
    "datum": "2026-12-21",
    "datumBis": "2026-12-25",
-   "weitereTermine": 4,
+   "weitereTermine": 2,
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ki-business-starter-challenge-in-5-tagen-vom-herzensthema-zum-eigenen-angebot/",
    "kurz": "Veranstaltung von Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com – online.",
    "entdeckt": "2026-12-01"
-  },
-  {
-   "slug": "meetup-83wtwc",
-   "quelle": "meetup",
-   "name": "Investor Readiness Session (Online Workshop for Startup Founders)",
-   "veranstalter": "Startups.Berlin",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-21",
-   "url": "https://www.meetup.com/berlinstartups/events/316400900/",
-   "kurz": "Treffen der Meetup-Gruppe Startups.Berlin.",
-   "weitereTermine": 4,
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "gruendungswoche-5e9sq4",
-   "quelle": "gruendungswoche",
-   "name": "Versicherungen für IT- und Digital-Gründer: Individuelle Kurzberatung",
-   "veranstalter": "Einfach nur Versicherungen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-22",
-   "weitereTermine": 3,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/versicherungen-fuer-it-und-digital-gruender-individuelle-kurzberatung-1/",
-   "kurz": "Veranstaltung von Einfach nur Versicherungen – online.",
-   "entdeckt": "2026-12-17"
-  },
-  {
-   "slug": "gruendungswoche-1g1k12c",
-   "quelle": "gruendungswoche",
-   "name": "Versicherungen für E-Commerce-Gründer: Individuelle Kurzberatung",
-   "veranstalter": "Einfach nur Versicherungen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-22",
-   "weitereTermine": 3,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/versicherungen-fuer-e-commerce-gruender-individuelle-kurzberatung-1/",
-   "kurz": "Veranstaltung von Einfach nur Versicherungen – online.",
-   "entdeckt": "2026-12-17"
-  },
-  {
-   "slug": "gruendungswoche-8o48n6",
-   "quelle": "gruendungswoche",
-   "name": "Versicherungen für Gründer im Handwerk: Individuelle Kurzberatung",
-   "veranstalter": "Einfach nur Versicherungen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-22",
-   "weitereTermine": 3,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/versicherungen-fuer-gruender-im-handwerk-individuelle-kurzberatung-1/",
-   "kurz": "Veranstaltung von Einfach nur Versicherungen – online.",
-   "entdeckt": "2026-12-17"
-  },
-  {
-   "slug": "gruendungswoche-qqm6f5",
-   "quelle": "gruendungswoche",
-   "name": "24 zuckersüße Marketing-Minis: Kund:innen gewinnen – so gehts",
-   "veranstalter": "Susanne Jestel | Marketing einfach machen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-22",
-   "weitereTermine": 4,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/24-zuckersuesse-marketing-minis-kundinnen-gewinnen-so-gehts/",
-   "kurz": "Veranstaltung von Susanne Jestel | Marketing einfach machen – online.",
-   "entdeckt": "2026-12-19"
-  },
-  {
-   "slug": "gruendungswoche-e5rn0h",
-   "quelle": "gruendungswoche",
-   "name": "HAPPY WEBVENT – 24 Websiteimpulse für selbstständige Frauen & Gründerinnen",
-   "veranstalter": "bj | Britta Just",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-22",
-   "weitereTermine": 4,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/happy-webvent-24-websiteimpulse-fuer-selbststaendige-frauen-gruenderinnen-1/",
-   "kurz": "Veranstaltung von bj | Britta Just – online.",
-   "entdeckt": "2026-12-20"
   },
   {
    "slug": "luma-ns1lhf",
@@ -366,6 +261,78 @@
    "kurz": "Online-Event – gelistet bei Munich Startup.",
    "weitereTermine": 5,
    "entdeckt": "2026-12-17"
+  },
+  {
+   "slug": "gruendungswoche-5e9sq4",
+   "quelle": "gruendungswoche",
+   "name": "Versicherungen für IT- und Digital-Gründer: Individuelle Kurzberatung",
+   "veranstalter": "Einfach nur Versicherungen",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-23",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/versicherungen-fuer-it-und-digital-gruender-individuelle-kurzberatung-1/",
+   "kurz": "Veranstaltung von Einfach nur Versicherungen – online.",
+   "entdeckt": "2026-12-17"
+  },
+  {
+   "slug": "gruendungswoche-1g1k12c",
+   "quelle": "gruendungswoche",
+   "name": "Versicherungen für E-Commerce-Gründer: Individuelle Kurzberatung",
+   "veranstalter": "Einfach nur Versicherungen",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-23",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/versicherungen-fuer-e-commerce-gruender-individuelle-kurzberatung-1/",
+   "kurz": "Veranstaltung von Einfach nur Versicherungen – online.",
+   "entdeckt": "2026-12-17"
+  },
+  {
+   "slug": "gruendungswoche-8o48n6",
+   "quelle": "gruendungswoche",
+   "name": "Versicherungen für Gründer im Handwerk: Individuelle Kurzberatung",
+   "veranstalter": "Einfach nur Versicherungen",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-23",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/versicherungen-fuer-gruender-im-handwerk-individuelle-kurzberatung-1/",
+   "kurz": "Veranstaltung von Einfach nur Versicherungen – online.",
+   "entdeckt": "2026-12-17"
+  },
+  {
+   "slug": "gruendungswoche-qqm6f5",
+   "quelle": "gruendungswoche",
+   "name": "24 zuckersüße Marketing-Minis: Kund:innen gewinnen – so gehts",
+   "veranstalter": "Susanne Jestel | Marketing einfach machen",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-23",
+   "weitereTermine": 1,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/24-zuckersuesse-marketing-minis-kundinnen-gewinnen-so-gehts/",
+   "kurz": "Veranstaltung von Susanne Jestel | Marketing einfach machen – online.",
+   "entdeckt": "2026-12-19"
+  },
+  {
+   "slug": "gruendungswoche-e5rn0h",
+   "quelle": "gruendungswoche",
+   "name": "HAPPY WEBVENT – 24 Websiteimpulse für selbstständige Frauen & Gründerinnen",
+   "veranstalter": "bj | Britta Just",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-23",
+   "weitereTermine": 1,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/happy-webvent-24-websiteimpulse-fuer-selbststaendige-frauen-gruenderinnen-1/",
+   "kurz": "Veranstaltung von bj | Britta Just – online.",
+   "entdeckt": "2026-12-20"
   },
   {
    "slug": "luma-1f7feyn",
@@ -441,6 +408,20 @@
    "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
    "weitereTermine": 1,
    "entdeckt": "2026-10-11"
+  },
+  {
+   "slug": "meetup-1wkynyh",
+   "quelle": "meetup",
+   "name": "Build Your AI Startup in 2027: Ask Founder Institute Anything",
+   "veranstalter": "Berlin Startup Founder 101",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2026-12-29",
+   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317907641/",
+   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
+   "entdeckt": "2026-12-22"
   },
   {
    "slug": "luma-1v1ehra",
@@ -781,6 +762,21 @@
    "url": "https://www.starthub-hessen.de/de/events/smart-marketing-for-your-startup/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-10-31"
+  },
+  {
+   "slug": "luma-15djkgs",
+   "quelle": "luma",
+   "name": "Founders Co-working Day",
+   "veranstalter": "The Delta",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-12",
+   "kostenlos": false,
+   "url": "https://luma.com/founderscowork",
+   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
+   "entdeckt": "2026-12-22"
   },
   {
    "slug": "luma-7n4su",
@@ -1362,6 +1358,21 @@
    "entdeckt": "2026-11-06"
   },
   {
+   "slug": "meetup-83wtwc",
+   "quelle": "meetup",
+   "name": "Investor Readiness Session (Online Workshop for Startup Founders)",
+   "veranstalter": "Startups.Berlin",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-18",
+   "url": "https://www.meetup.com/berlinstartups/events/316400902/",
+   "kurz": "Treffen der Meetup-Gruppe Startups.Berlin.",
+   "weitereTermine": 3,
+   "entdeckt": "2026-10-07"
+  },
+  {
    "slug": "starthub-hessen-vzrg41",
    "quelle": "starthub-hessen",
    "name": "Gründungs- und Unternehmenssprechstunde",
@@ -1919,6 +1930,7 @@
    "datum": "2027-01-25",
    "url": "https://www.meetup.com/berlinstartups/events/316401081/",
    "kurz": "Treffen der Meetup-Gruppe Startups.Berlin.",
+   "weitereTermine": 1,
    "entdeckt": "2026-10-07"
   },
   {
@@ -1962,6 +1974,20 @@
    "url": "https://www.starthub-hessen.de/de/events/10-start-up-story-im-heimathafen-wiesbaden/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-12-21"
+  },
+  {
+   "slug": "starthub-hessen-1j7e8zb",
+   "quelle": "starthub-hessen",
+   "name": "The Intelligence Event: Pädagogische KI aus Hessen",
+   "veranstalter": "StartHub Hessen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hessen",
+   "region": "HE",
+   "datum": "2027-01-25",
+   "url": "https://www.starthub-hessen.de/de/events/the-intelligence-event-p%C3%A4dagogische-ki-aus-hessen/",
+   "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
+   "entdeckt": "2026-12-22"
   },
   {
    "slug": "luma-53haxg",
@@ -2195,6 +2221,20 @@
    "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/web-summit-qatar-2027-in-doha",
    "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
    "entdeckt": "2026-12-16"
+  },
+  {
+   "slug": "starthub-hessen-6apyxx",
+   "quelle": "starthub-hessen",
+   "name": "MAFEX Launch: Eröffnung der neuen MAFEX-Räumlichkeiten",
+   "veranstalter": "StartHub Hessen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hessen",
+   "region": "HE",
+   "datum": "2027-01-27",
+   "url": "https://www.starthub-hessen.de/de/events/mafex-launch-er%C3%B6ffnung-der-neuen-mafex-r%C3%A4umlichkeiten/",
+   "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
+   "entdeckt": "2026-12-22"
   },
   {
    "slug": "ki-communities-n26xiw",
@@ -2517,6 +2557,21 @@
    "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/greentech-bw-techtalk-marketing-spezial-iii",
    "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
    "entdeckt": "2026-11-14"
+  },
+  {
+   "slug": "gruendungswoche-umzkn8",
+   "quelle": "gruendungswoche",
+   "name": "Start in Gesundheits- und Fitness-Berufen (InfoAbend)",
+   "veranstalter": "gruendlich gruenden",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-02-01",
+   "weitereTermine": 6,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/start-in-gesundheits-und-fitness-berufen-infoabend-1/",
+   "kurz": "Veranstaltung von gruendlich gruenden – online.",
+   "entdeckt": "2026-11-10"
   },
   {
    "slug": "luma-f044a9",
@@ -2860,6 +2915,21 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendungsforum-gruendung-im-nebenerwerb/",
    "kurz": "Veranstaltung von gruenderberatungen.de – online.",
    "entdeckt": "2026-10-14"
+  },
+  {
+   "slug": "luma-1x7a09r",
+   "quelle": "luma",
+   "name": "Infrastructure to keep AI running #6 - From Weights to Watts",
+   "veranstalter": "KI Park",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-02-17",
+   "kostenlos": true,
+   "url": "https://luma.com/ucpkys2u",
+   "kurz": "Event in Berlin, gelistet auf Luma (KI Park).",
+   "entdeckt": "2026-12-22"
   },
   {
    "slug": "luma-1spksdd",
@@ -3340,6 +3410,20 @@
    "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
    "weitereTermine": 2,
    "entdeckt": "2026-10-07"
+  },
+  {
+   "slug": "startupverband-t5eomj",
+   "quelle": "startupverband",
+   "name": "Trade Secrets safe: Verträge, die dein Know-how schützen",
+   "veranstalter": "Startup-Verband",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-03-05",
+   "url": "https://www.startupverband.de/events/tradesecretssafevertraege,diedeinknowhowschuetzen-09-09-2026",
+   "kurz": "Online-Event – gelistet bei Startup-Verband.",
+   "entdeckt": "2026-12-22"
   },
   {
    "slug": "gdg-dhhp1o",
@@ -3989,6 +4073,20 @@
    "url": "https://luma.com/bemy017r",
    "kurz": "Event in Stuttgart, gelistet auf Luma (Startup Stuttgart e.V.).",
    "entdeckt": "2026-11-23"
+  },
+  {
+   "slug": "startup-bw-1izxu3p",
+   "quelle": "startup-bw",
+   "name": "Save the date: Preisverleihung der “AI Champions BW 2027” bei der FMX – Film & Media Exchange",
+   "veranstalter": "Start-up BW (Landeskalender)",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Baden-Württemberg",
+   "region": "BW",
+   "datum": "2027-04-28",
+   "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/save-the-date-preisverleihung-20-lea-mittelstandspreis",
+   "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
+   "entdeckt": "2026-12-22"
   },
   {
    "slug": "dev-events-oky71o",
