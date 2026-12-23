@@ -1,18 +1,18 @@
 {
- "stand": "2026-12-22T11:42:52.153Z",
+ "stand": "2026-12-23T11:33:30.056Z",
  "quelle": {
   "ok": true,
-  "roh": 153,
+  "roh": 154,
   "uebernommen": 16,
   "verworfen": {
    "nur_einladung": 11,
-   "vor_ort_fern": 58,
-   "frist_vorbei": 5,
-   "preis_unter_5000_usd": 58,
+   "vor_ort_fern": 60,
+   "frist_vorbei": 3,
+   "preis_unter_5000_usd": 59,
    "kein_usd_betrag": 5,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-22T11:42:52.152Z"
+  "letzterErfolg": "2026-12-23T11:33:30.055Z"
  },
  "anzahl": 16,
  "eintraege": [
@@ -23,7 +23,7 @@
    "ende": "2026-12-27",
    "preisUsd": 33001,
    "geldpreise": 7,
-   "anmeldungen": 1900,
+   "anmeldungen": 2065,
    "ort": "Online",
    "veranstalter": "ForgeHacks",
    "themen": [
@@ -39,7 +39,7 @@
    "ende": "2026-12-27",
    "preisUsd": 25563,
    "geldpreise": 7,
-   "anmeldungen": 88,
+   "anmeldungen": 113,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -55,7 +55,7 @@
    "ende": "2026-12-31",
    "preisUsd": 15000,
    "geldpreise": 3,
-   "anmeldungen": 1255,
+   "anmeldungen": 1318,
    "ort": "Online",
    "veranstalter": "Zyrelyx",
    "themen": [
@@ -71,7 +71,7 @@
    "ende": "2026-12-31",
    "preisUsd": 5000,
    "geldpreise": 3,
-   "anmeldungen": 697,
+   "anmeldungen": 744,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -87,7 +87,7 @@
    "ende": "2027-01-10",
    "preisUsd": 18221,
    "geldpreise": 8,
-   "anmeldungen": 370,
+   "anmeldungen": 392,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -103,7 +103,7 @@
    "ende": "2027-01-11",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 7993,
+   "anmeldungen": 8335,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -119,7 +119,7 @@
    "ende": "2027-01-12",
    "preisUsd": 25000,
    "geldpreise": 7,
-   "anmeldungen": 5005,
+   "anmeldungen": 5323,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -135,7 +135,7 @@
    "ende": "2027-01-14",
    "preisUsd": 86680,
    "geldpreise": 11,
-   "anmeldungen": 59,
+   "anmeldungen": 80,
    "ort": "Online",
    "veranstalter": "Westwood AI Club",
    "themen": [
@@ -151,7 +151,7 @@
    "ende": "2027-01-17",
    "preisUsd": 97922,
    "geldpreise": 20,
-   "anmeldungen": 120,
+   "anmeldungen": 127,
    "ort": "Online",
    "veranstalter": "FrostByte",
    "themen": [
@@ -167,7 +167,7 @@
    "ende": "2027-01-25",
    "preisUsd": 30000,
    "geldpreise": 5,
-   "anmeldungen": 6733,
+   "anmeldungen": 7272,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -181,9 +181,9 @@
    "titel": "Build with AI - PICO Space Program",
    "url": "https://pico-space-program.devpost.com/",
    "ende": "2027-02-01",
-   "preisUsd": 65000,
-   "geldpreise": 28,
-   "anmeldungen": 1654,
+   "preisUsd": 66000,
+   "geldpreise": 31,
+   "anmeldungen": 1868,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -199,7 +199,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 340,
+   "anmeldungen": 346,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -215,7 +215,7 @@
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 159,
+   "anmeldungen": 165,
    "ort": "Online",
    "veranstalter": "AI for Human Impact",
    "themen": [
@@ -231,7 +231,7 @@
    "ende": "2027-03-11",
    "preisUsd": 50000,
    "geldpreise": 4,
-   "anmeldungen": 849,
+   "anmeldungen": 1064,
    "ort": "Online",
    "veranstalter": "nebius",
    "themen": [
@@ -247,7 +247,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 203,
+   "anmeldungen": 208,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -263,7 +263,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 294,
+   "anmeldungen": 318,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [

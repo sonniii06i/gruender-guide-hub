@@ -1,58 +1,58 @@
 {
- "stand": "2026-12-22T11:41:18.705Z",
+ "stand": "2026-12-23T11:31:58.010Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 142,
+   "roh": 136,
    "verworfen": {
-    "kommerzielle Online-Serie": 67
+    "kommerzielle Online-Serie": 62
    },
-   "letzterErfolg": "2026-12-22T11:40:28.829Z"
+   "letzterErfolg": "2026-12-23T11:31:09.110Z"
   },
   "luma": {
    "ok": true,
-   "roh": 407,
+   "roh": 403,
    "verworfen": {
-    "nicht in Deutschland": 122,
-    "kein Gründer-/Tech-Bezug": 130
+    "nicht in Deutschland": 119,
+    "kein Gründer-/Tech-Bezug": 134
    },
-   "letzterErfolg": "2026-12-22T11:40:35.096Z"
+   "letzterErfolg": "2026-12-23T11:31:15.771Z"
   },
   "meetup": {
    "ok": true,
    "roh": 40,
    "verworfen": {},
-   "letzterErfolg": "2026-12-22T11:40:44.076Z"
+   "letzterErfolg": "2026-12-23T11:31:24.925Z"
   },
   "hackathonhub": {
    "ok": true,
-   "roh": 25,
+   "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-22T11:40:44.352Z"
+   "letzterErfolg": "2026-12-23T11:31:25.215Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 339,
+   "roh": 343,
    "verworfen": {},
-   "letzterErfolg": "2026-12-22T11:40:46.037Z"
+   "letzterErfolg": "2026-12-23T11:31:26.811Z"
   },
   "munich-startup": {
    "ok": true,
-   "roh": 82,
+   "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-22T11:40:50.367Z"
+   "letzterErfolg": "2026-12-23T11:31:30.944Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-22T11:40:52.121Z"
+   "letzterErfolg": "2026-12-23T11:31:32.858Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 13,
    "verworfen": {},
-   "letzterErfolg": "2026-12-22T11:40:53.002Z"
+   "letzterErfolg": "2026-12-23T11:31:33.584Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-22T11:40:53.919Z"
+   "letzterErfolg": "2026-12-23T11:31:34.308Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-22T11:40:59.887Z"
+   "letzterErfolg": "2026-12-23T11:31:40.782Z"
   },
   "startupverband": {
    "ok": true,
-   "roh": 57,
+   "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-22T11:41:01.663Z"
+   "letzterErfolg": "2026-12-23T11:31:42.688Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,13 +80,13 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 76
    },
-   "letzterErfolg": "2026-12-22T11:41:04.890Z"
+   "letzterErfolg": "2026-12-23T11:31:45.998Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-22T11:41:18.696Z"
+   "letzterErfolg": "2026-12-23T11:31:58.002Z"
   }
  },
  "verworfen": {
@@ -100,9 +100,9 @@
   "umbenannt": 13,
   "unbekannt": 0,
   "ueberStadt": 3,
-  "blieb_bund": 17
+  "blieb_bund": 18
  },
- "anzahl": 314,
+ "anzahl": 313,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -233,78 +233,6 @@
    "entdeckt": "2026-12-01"
   },
   {
-   "slug": "luma-ns1lhf",
-   "quelle": "luma",
-   "name": "Founders, Lights & Glühwein: SG Berlin Christmas Edition",
-   "veranstalter": "Startup Grind Berlin",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-22",
-   "kostenlos": true,
-   "url": "https://luma.com/mt3oz8ln",
-   "kurz": "Event in Berlin, gelistet auf Luma.",
-   "entdeckt": "2026-12-18"
-  },
-  {
-   "slug": "munich-startup-1obrazq",
-   "quelle": "munich-startup",
-   "name": "Webinar: Erfolgreich gründen",
-   "veranstalter": "IHK München und Oberbayern",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-22",
-   "url": "https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-8",
-   "kurz": "Online-Event – gelistet bei Munich Startup.",
-   "weitereTermine": 5,
-   "entdeckt": "2026-12-17"
-  },
-  {
-   "slug": "gruendungswoche-5e9sq4",
-   "quelle": "gruendungswoche",
-   "name": "Versicherungen für IT- und Digital-Gründer: Individuelle Kurzberatung",
-   "veranstalter": "Einfach nur Versicherungen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-23",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/versicherungen-fuer-it-und-digital-gruender-individuelle-kurzberatung-1/",
-   "kurz": "Veranstaltung von Einfach nur Versicherungen – online.",
-   "entdeckt": "2026-12-17"
-  },
-  {
-   "slug": "gruendungswoche-1g1k12c",
-   "quelle": "gruendungswoche",
-   "name": "Versicherungen für E-Commerce-Gründer: Individuelle Kurzberatung",
-   "veranstalter": "Einfach nur Versicherungen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-23",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/versicherungen-fuer-e-commerce-gruender-individuelle-kurzberatung-1/",
-   "kurz": "Veranstaltung von Einfach nur Versicherungen – online.",
-   "entdeckt": "2026-12-17"
-  },
-  {
-   "slug": "gruendungswoche-8o48n6",
-   "quelle": "gruendungswoche",
-   "name": "Versicherungen für Gründer im Handwerk: Individuelle Kurzberatung",
-   "veranstalter": "Einfach nur Versicherungen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-23",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/versicherungen-fuer-gruender-im-handwerk-individuelle-kurzberatung-1/",
-   "kurz": "Veranstaltung von Einfach nur Versicherungen – online.",
-   "entdeckt": "2026-12-17"
-  },
-  {
    "slug": "gruendungswoche-qqm6f5",
    "quelle": "gruendungswoche",
    "name": "24 zuckersüße Marketing-Minis: Kund:innen gewinnen – so gehts",
@@ -313,8 +241,7 @@
    "format": "online",
    "ort": "online",
    "region": "online",
-   "datum": "2026-12-23",
-   "weitereTermine": 1,
+   "datum": "2026-12-24",
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/24-zuckersuesse-marketing-minis-kundinnen-gewinnen-so-gehts/",
    "kurz": "Veranstaltung von Susanne Jestel | Marketing einfach machen – online.",
    "entdeckt": "2026-12-19"
@@ -328,8 +255,7 @@
    "format": "online",
    "ort": "online",
    "region": "online",
-   "datum": "2026-12-23",
-   "weitereTermine": 1,
+   "datum": "2026-12-24",
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/happy-webvent-24-websiteimpulse-fuer-selbststaendige-frauen-gruenderinnen-1/",
    "kurz": "Veranstaltung von bj | Britta Just – online.",
    "entdeckt": "2026-12-20"
@@ -410,6 +336,21 @@
    "entdeckt": "2026-10-11"
   },
   {
+   "slug": "gruendungswoche-r7d2v4",
+   "quelle": "gruendungswoche",
+   "name": "Gründung aus der Arbeitslosigkeit",
+   "veranstalter": "k&k Consulting",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-28",
+   "weitereTermine": 7,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-aus-der-arbeitslosigkeit-6/",
+   "kurz": "Veranstaltung von k&k Consulting – online.",
+   "entdeckt": "2026-12-23"
+  },
+  {
    "slug": "meetup-1wkynyh",
    "quelle": "meetup",
    "name": "Build Your AI Startup in 2027: Ask Founder Institute Anything",
@@ -422,6 +363,21 @@
    "url": "https://www.meetup.com/berlin-startup-founder-101/events/317907641/",
    "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
    "entdeckt": "2026-12-22"
+  },
+  {
+   "slug": "munich-startup-1obrazq",
+   "quelle": "munich-startup",
+   "name": "Webinar: Erfolgreich gründen",
+   "veranstalter": "IHK München und Oberbayern",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-29",
+   "url": "https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-9",
+   "kurz": "Online-Event – gelistet bei Munich Startup.",
+   "weitereTermine": 4,
+   "entdeckt": "2026-12-17"
   },
   {
    "slug": "luma-1v1ehra",
@@ -2514,6 +2470,20 @@
    "entdeckt": "2026-11-11"
   },
   {
+   "slug": "startupverband-1eum75q",
+   "quelle": "startupverband",
+   "name": "Nice Product, aber wer solls kaufen? Sales-Session mit Robert Schlesiger",
+   "veranstalter": "Startup-Verband",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-01-29",
+   "url": "https://www.startupverband.de/events/niceproduct,aberwersollskaufensalessessionmitrobertschlesiger-29-01-2027",
+   "kurz": "Online-Event – gelistet bei Startup-Verband.",
+   "entdeckt": "2026-12-23"
+  },
+  {
    "slug": "luma-2m5zw8",
    "quelle": "luma",
    "name": "Hack Your Context",
@@ -3998,6 +3968,22 @@
    "url": "https://www.starthub-hessen.de/de/events/ad-astra-summit-2027/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-11-25"
+  },
+  {
+   "slug": "hackathonhub-1ot3dx",
+   "quelle": "hackathonhub",
+   "name": "#Werkstatt KI - A Hackathon for Crafts and SMEs",
+   "veranstalter": "ServusZUKUNFT / Regionalentwicklung Oberland KU",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Benediktbeuern",
+   "region": "bund",
+   "datum": "2027-04-16",
+   "datumBis": "2027-04-17",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/werkstatt-ki-the-hackathon-for-skilled-crafts-and-smes-benediktbeuern-2027",
+   "kurz": "ServusZUKUNFT #Werkstatt KI is a hackathon especially for crafts and SMEs. It focuses on exploring and applying the potential of artificial intelligence in practical scenarios. Across an intensive 30-hour sprint, partici",
+   "entdeckt": "2026-12-23"
   },
   {
    "slug": "startup-bw-15hgjae",

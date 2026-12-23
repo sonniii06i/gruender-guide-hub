@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-22T11:42:47.987Z",
+ "stand": "2026-12-23T11:33:25.963Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-22T11:41:21.422Z"
+   "letzterErfolg": "2026-12-23T11:31:59.661Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1260,
+   "roh": 1259,
    "uebernommen": 29,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 623,
-    "kein KMU-/Startup-Bezug": 520,
+    "kein KMU-/Startup-Bezug": 519,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-22T11:41:36.876Z"
+   "letzterErfolg": "2026-12-23T11:32:15.664Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,12 +27,12 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-22T11:41:39.471Z"
+   "letzterErfolg": "2026-12-23T11:32:18.408Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 160,
+   "behaltenVomLetztenLauf": 148,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -40,13 +40,13 @@
    "roh": 500,
    "uebernommen": 10,
    "verworfen": {
-    "kein Gründer-Bezug": 78,
-    "älter als 45 Tage": 412
+    "kein Gründer-Bezug": 92,
+    "älter als 45 Tage": 398
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-22T11:42:30.556Z"
+   "letzterErfolg": "2026-12-23T11:33:08.546Z"
   },
   "messen": {
    "ok": true,
@@ -57,10 +57,10 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-22T11:42:47.976Z"
+   "letzterErfolg": "2026-12-23T11:33:25.953Z"
   }
  },
- "anzahl": 212,
+ "anzahl": 202,
  "eintraege": [
   {
    "id": "recht-11nfyb7",
@@ -141,166 +141,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-18"
-  },
-  {
-   "id": "ausschreibungen-19abfyg",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Digitalisierung temporäre Verkehrsanordnungen (TempVAO)",
-   "geber": "Landeshauptstadt München",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a167dbf3a5-7531803c2e5f4d8.html#track=feed-callforbids",
-   "frist": "2026-12-22",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-21"
-  },
-  {
-   "id": "ausschreibungen-hfvb4h",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Adobe VIP Select Abschluss eines 3 Year Commit",
-   "geber": "LVR-InfoKom Angebotsfrist: 22.12.2026 12:00 Veröffentlichungsende: 22.12.2026 23",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-lvr/2026/11/54321-Tender-1a1e85c9c95-8792a6248640357.html#track=feed-callforbids",
-   "frist": "2026-12-22",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-20"
-  },
-  {
-   "id": "ausschreibungen-1br1hoe",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "IT-Dienstleistungen und IT-Werkleistungen im Bereich IBM WebSphere Application Server (Konzeptionierung, Installation, Administration, Konfiguration und Betrieb)",
-   "geber": "Beschaffungsamt des BMI Angebotsfrist: 22.12.2026 11:30 Veröffentlichungsende: 2",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/eVergabe/908055.html#track=feed-callforbids",
-   "frist": "2026-12-22",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-19"
-  },
-  {
-   "id": "ausschreibungen-17k94e1",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Straßenreinigung und Winterdienst - Polizeistandort Wurzen, Lüptitzer Str. 39",
-   "geber": "Staatsbetrieb Sächsisches Immobilien- und Baumanagement",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/sib/2026/12/54321-Tender-1a2377cc23a-711f003466b00f0a.html#track=feed-callforbids",
-   "frist": "2026-12-22",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-1t49bcw",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "2026-0484, Rahmenvertrag zur Publikation von Stellenausschreibungen auf Jobportalen",
-   "geber": "Stadt Leverkusen - Fachbereich Recht und Vergabe Angebotsfrist: 22.12.2026 10:00",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-mebit/2026/12/96001.html#track=feed-callforbids",
-   "frist": "2026-12-22",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-fsiz6x",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Lieferung, Montage und Funktionsüberprüfung Rauchwarnmelder",
-   "geber": "Stadt Bochum",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-gkd/2026/12/116668.html#track=feed-callforbids",
-   "frist": "2026-12-22",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-ezm9nh",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Familienservice",
-   "geber": "IHP GmbH - Leibniz-Institut für innovative Mikroelektronik Angebotsfrist: 22.12.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/12/264116.html#track=feed-callforbids",
-   "frist": "2026-12-22",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "ausschreibungen-2p18jt",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Lieferung frei Verwendungsstelle, Aufstellung, Installation und Inbetriebnahme der Wirbelstromabscheideanlage",
-   "geber": "Leibniz Universität Hannover Angebotsfrist: 22.12.2026 10:00 Veröffentlichungsen",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/12/353834.html#track=feed-callforbids",
-   "frist": "2026-12-22",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "id": "ausschreibungen-1237rjw",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Beschaffung von Calibre-Softwarelizenzen",
-   "geber": "IHP GmbH - Leibniz-Institut für innovative Mikroelektronik Angebotsfrist: 22.12.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/12/264005.html#track=feed-callforbids",
-   "frist": "2026-12-22",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-03"
-  },
-  {
-   "id": "ausschreibungen-1k2p2e6",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Rahmenvertrag über Sachverständigenprüfungen für den Zeitraum 2027-2030",
-   "geber": "IHP GmbH - Leibniz-Institut für innovative Mikroelektronik Angebotsfrist: 22.12.",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-bb/2026/11/263995.html#track=feed-callforbids",
-   "frist": "2026-12-22",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
   },
   {
    "id": "recht-1xubpu5",
@@ -2749,22 +2589,6 @@
    "entdeckt": "2026-12-05"
   },
   {
-   "id": "foerderung-bund-cxnr46",
-   "kategorie": "foerderung",
-   "quelle": "foerderinfo.bund.de",
-   "titel": "Design for Circularity – Zirkuläres Design für eine resiliente Kreislaufwirtschaft",
-   "geber": "Bundesregierung (Förderberatung des Bundes)",
-   "url": "https://www.bmftr.bund.de/SharedDocs/Bekanntmachungen/DE/2026/12/2026-12-02-bekanntmachung-design-for-circularity.html",
-   "frist": "2027-01-31",
-   "region": "bund",
-   "tags": [
-    "KMU"
-   ],
-   "kurz": "Richtlinie zur Förderung von Projekten zum Thema ressourceneffiziente Kreislaufwirtschaft \"Design for Circularity: Zirkuläres Design für eine resiliente Kreislaufwirtschaft\". BAnz vom 02.12.2026. Die Richtlinie wirkt im Rahmen der Hightech ",
-   "_q": "foerderung-bund",
-   "entdeckt": "2026-12-04"
-  },
-  {
    "id": "foerderung-bund-1np12o3",
    "kategorie": "foerderung",
    "quelle": "foerderinfo.bund.de",
@@ -3395,6 +3219,20 @@
    "kurz": "Förderrichtlinie Klimaanpassung in sozialen Einrichtungen im Rahmen des Programms \"Nationale Klimaanpassung\".BAnz vom 14.12.2026. Anträge nur in gesonderten Förderfenstern.",
    "_q": "foerderung-bund",
    "entdeckt": "2026-12-16"
+  },
+  {
+   "id": "foerderung-bund-1sz51bg",
+   "kategorie": "foerderung",
+   "quelle": "foerderinfo.bund.de",
+   "titel": "Änderung der Bekanntmachung Einbau und Erprobung der Digitalen Automatischen Kupplung in Pionierzügen des Schienengüterverkehrs (PioDAK)",
+   "geber": "Bundesregierung (Förderberatung des Bundes)",
+   "url": "https://www.bundesanzeiger.de/pub/publication/hw1NgPMxnuTlbkSvL2I?0",
+   "frist": "2030-12-31",
+   "region": "bund",
+   "tags": [],
+   "kurz": "Änderung der Bekanntmachung der Richtlinie über Zuwendungen zur Förderung des Einbaus und der Erprobung der Digitalen Automatischen Kupplung in Pionierzügen des Schienengüterverkehrs (PioDAK). BAnz vom 22.12.2026",
+   "_q": "foerderung-bund",
+   "entdeckt": "2026-12-23"
   }
  ]
 }
