@@ -137,6 +137,11 @@ const SEITEN: Record<string, string[]> = {
 
 const lies = (datei: string): string => readFileSync(join(WURZEL, datei), "utf8");
 
+/** Tool-Landings mit eigenem Erklärtext oder Rechner auf der Seite: Slug → Dateien, die mitzaehlen. */
+const TOOL_EIGENE_DATEIEN: Record<string, string[]> = {
+  "ust-rechner": ["src/components/freetools/UstRechnerErklaerung.tsx", "src/components/freetools/UstKurzrechner.tsx", "src/lib/ustRechnung.ts"],
+};
+
 /** Funktionen (Icons, Lazy-Loader) fallen bei JSON.stringify weg – gewollt. */
 const json = (wert: unknown): string => JSON.stringify(wert) ?? "null";
 
@@ -201,13 +206,15 @@ function standEinerRoute(path: string): RoutenStand | null {
   if ((m = path.match(/^\/tools\/([^/]+)$/))) {
     const tool = LANDING_TOOLS.find((t) => t.slug === m![1]);
     if (!tool) return null;
+    const eigene = TOOL_EIGENE_DATEIEN[tool.slug] ?? [];
     return {
       // Eigene FAQ der Seite (toolFaq.ts) nur mitzaehlen, wenn es eine gibt: so behalten alle anderen Tools ihren Hash.
-      hash: sha(["tool", json(tool), json(TOOL_COPY[tool.slug] ?? null), ...(TOOL_FAQ[tool.slug] ? [json(TOOL_FAQ[tool.slug])] : [])]),
+      hash: sha(["tool", json(tool), json(TOOL_COPY[tool.slug] ?? null), ...(TOOL_FAQ[tool.slug] ? [json(TOOL_FAQ[tool.slug])] : []), ...eigene.map(lies)]),
       quellen: [
         toolZeile(tool.slug),
         ...(TOOL_COPY[tool.slug] ? [copyBlock("src/data/landingCopy.tools.ts", tool.slug)] : []),
         ...(TOOL_FAQ[tool.slug] ? [copyBlock("src/data/toolFaq.ts", tool.slug)] : []),
+        ...eigene,
       ],
     };
   }

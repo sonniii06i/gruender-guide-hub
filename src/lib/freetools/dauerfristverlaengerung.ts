@@ -433,7 +433,7 @@ export const dauerfristverlaengerungConfig: ToolConfig = {
     { to: "/tools/fse-wizard", label: "Fragebogen zur steuerlichen Erfassung ausfüllen" },
     { to: "/ratgeber/steuernummer-beantragen", label: "Steuernummer beantragen: Ablauf für Gründer" },
     { to: "/ust-id-beantragen", label: "USt-IdNr. beantragen" },
-    { to: "/tools/ust-rechner", label: "USt-Rechner: Brutto, Netto und § 13b" },
+    { to: "/tools/ust-rechner", label: "Umsatzsteuer-Rechner: netto und brutto umrechnen" },
     { to: "/vorlagen/antrag-stundung-finanzamt", label: "Vorlage: Stundungsantrag ans Finanzamt" },
   ],
   quellen: [

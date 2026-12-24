@@ -28,6 +28,18 @@ import { TOOL_FAQ } from "@/data/toolFaq";
 const FREIE_TOOLS: Record<string, LazyExoticComponent<ComponentType<{ rahmen?: boolean }>>> = {
   "lucid-wizard": lazy(() => import("./LucidWizard.tsx")),
 };
+// Abo-Tools mit freiem Teil (25.12.2026): „umsatzsteuer rechner“ sucht einen Rechner, die Seite hatte nur Text und war
+// nicht indexiert. Netto/Brutto rechnet jetzt jeder direkt hier, die übrigen Fälle bleiben im Abo (AboStart darunter).
+const UstRechnerFrei = lazy(() => import("@/components/freetools/UstRechnerFrei"));
+const UstRechnerErklaerung = lazy(() => import("@/components/freetools/UstRechnerErklaerung"));
+const TEILFREI: Record<string, { bereich: string; name: string; kosten: string; aboSatz: string }> = {
+  "ust-rechner": {
+    bereich: "Steuern",
+    name: "Umsatzsteuer-Rechner netto und brutto",
+    kosten: "Die Umrechnung von netto und brutto mit 19 %, 7 % und den Normalsätzen für Frankreich, Italien und Spanien ist kostenlos, ohne Konto. Die Prüfungen zu § 19, § 13b, OSS und innergemeinschaftlicher Lieferung gehören zum GründerX-Abo",
+    aboSatz: "§ 19, § 13b, OSS und EU-Lieferungen prüfst du im GründerX-Abo",
+  },
+};
 const EINBETTCODE: Record<string, string> = {
   "lucid-wizard":
     '<iframe src="https://gruenderx.de/einbetten/verpackungslizenz-rechner" title="Verpackungslizenz-Rechner" width="100%" height="900" style="border:0;max-width:900px" loading="lazy"></iframe>\n' +
@@ -67,7 +79,7 @@ const ToolLanding = () => {
     );
   }
 
-  const cat = tool.categoryTitle.replace(/^[^\wÄÖÜäöü]+/, "").trim();
+  const cat = TEILFREI[slug]?.bereich ?? tool.categoryTitle.replace(/^[^\wÄÖÜäöü]+/, "").trim();
   const { copy } = daten;
   const related = relatedLandingTools(slug);
   const topic = TOOL_CAT_TOPIC[tool.categorySlug];
@@ -75,6 +87,7 @@ const ToolLanding = () => {
   const relatedGuides = relatedGuidesFor(matchCtx, 4);
   // WEEE-Check, Brand-Check, LUCID-Wizard, Gründungskosten: frei ohne Konto und ohne E-Mail (trialTools.frei).
   const trial = TRIAL_TOOL_BY_SLUG[slug];
+  const teilfrei = TEILFREI[slug];
 
   const faq: LandingFaq[] = [
     // Eigene Fragen der Seite zuerst (Suchanfrage vor Produktfrage), dann die drei allgemeinen.
@@ -88,6 +101,8 @@ const ToolLanding = () => {
       q: `Was kostet die Nutzung?`,
       a: trial
         ? `„${tool.title}" ist kostenlos: kein Konto, keine E-Mail-Adresse, so oft du willst. Alle anderen Rechner, Wizards und Guides nutzt du mit dem GründerX-Abo ab ${formatEurCents(PRO_MONTH_GROSS_CENTS)} im Monat inkl. USt.`
+        : teilfrei
+        ? `${teilfrei.kosten} ab ${formatEurCents(PRO_MONTH_GROSS_CENTS)} im Monat inkl. USt.`
         : `Das Tool ist Teil des GründerX-Abos ab ${formatEurCents(PRO_MONTH_GROSS_CENTS)} im Monat inkl. USt., mit Zugriff auf alle Rechner, Wizards und Schritt-für-Schritt-Guides. Alle Preise stehen auf gruenderx.de/preise.`,
     },
   ];
@@ -110,6 +125,21 @@ const ToolLanding = () => {
       },
       provider: { "@type": "Organization", name: "GründerX", url: SITE },
     },
+    ...(teilfrei
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            name: teilfrei.name,
+            applicationCategory: "FinanceApplication",
+            operatingSystem: "Web",
+            url: `${SITE}/tools/${tool.slug}`,
+            isAccessibleForFree: true,
+            offers: { "@type": "Offer", price: "0", priceCurrency: "EUR" },
+            provider: { "@type": "Organization", name: "GründerX", url: SITE },
+          },
+        ]
+      : []),
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -141,7 +171,7 @@ const ToolLanding = () => {
       outcomes={copy.outcomes}
       disclaimer={copy.disclaimer}
       faq={faq}
-      screenshot={trial?.frei ? undefined : screenFuerTool(tool.slug, tool.categorySlug)}  // freie Tools: echter Rechner statt Bild
+      screenshot={trial?.frei || teilfrei ? undefined : screenFuerTool(tool.slug, tool.categorySlug)}  // freie Tools: echter Rechner statt Bild
       topSlot={
         trial && trial.frei && FREIE_TOOLS[trial.slug] ? (
           <FreiesTool slug={trial.slug} tool={trial} />
@@ -165,6 +195,18 @@ const ToolLanding = () => {
               </Link>
             </Button>
           </section>
+        ) : teilfrei ? (
+          <>
+            <Suspense fallback={<div className="h-96 animate-pulse rounded-2xl bg-secondary" aria-hidden="true" />}>
+              <UstRechnerFrei />
+            </Suspense>
+            <div className="mt-6">
+              <AboStart titel={tool.title} slug={tool.slug} satz={teilfrei.aboSatz} />
+            </div>
+            <Suspense fallback={null}>
+              <UstRechnerErklaerung />
+            </Suspense>
+          </>
         ) : (
           <AboStart titel={tool.title} slug={tool.slug} />
         )
@@ -202,7 +244,7 @@ const ToolLanding = () => {
 // 5 von 5 Personen seit 26.10. gingen von dort zurück, 0 Klicks an der Wand. Der erste Käufer (09.12.) kam über
 // eine Tool-Seite und kaufte das Startangebot. Deshalb steht es hier direkt, mit Gratis-Tools als Ausweg.
 // Eingeloggt ausgeblendet (user ist im Prerender und beim ersten Client-Render null → kein Hydration-Bruch).
-function AboStart({ titel, slug }: { titel: string; slug: string }) {
+function AboStart({ titel, slug, satz }: { titel: string; slug: string; satz?: string }) {
   const { user } = useAuth();
   if (user || isGruenderXIosApp()) return null;
   return (
@@ -215,7 +257,7 @@ function AboStart({ titel, slug }: { titel: string; slug: string }) {
           <Lock className="h-4 w-4" aria-hidden="true" />
         </span>
         <div>
-          <p className="font-semibold">„{titel}" gehört zum GründerX-Abo</p>
+          <p className="font-semibold">{satz ?? `„${titel}" gehört zum GründerX-Abo`}</p>
           <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
             Teste es mit allen {TOOL_COUNT} Tools und {GUIDE_COUNT} Guides. Ohne Abo kannst du die{" "}
             <Link to="/gratis-tools" data-cta={`tool-start:${slug}:gratis-tools`} className="font-medium text-primary underline-offset-2 hover:underline">

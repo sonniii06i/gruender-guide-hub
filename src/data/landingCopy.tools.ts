@@ -1114,16 +1114,16 @@ export const TOOL_COPY: Record<string, LandingCopy> = {
     "disclaimer": "Karten-Konditionen und Bonusse ändern sich häufig; dieses Tool ist keine Finanzberatung, prüfe Angebote stets direkt beim Anbieter."
   },
   "ust-rechner": {
-    "seoTitle": "USt-Rechner DE: Brutto-Netto, Paragraf 19, 13b & OSS",
-    "seoDescription": "Umsatzsteuer für alle Fälle: Brutto-Netto, Kleinunternehmer Paragraf 19, Reverse-Charge, OSS und IGL mit USt-IdNr-Check. Jetzt rechnen.",
-    "lead": "Der USt-Rechner deckt in fünf Tabs die häufigsten Umsatzsteuer-Fälle ab, von Brutto-Netto bis OSS und innergemeinschaftlicher Lieferung. Für Selbstständige und E-Commerce-Gründer in Deutschland.",
-    "urgency": "Ein falscher Umsatzsteuer-Satz oder ein vergessener Reverse-Charge-Hinweis führt schnell zu Rechnungs-Korrekturen und Ärger mit dem Finanzamt. Mit der Kleinunternehmer-Reform 2025 haben sich Grenzen verschoben. Rechne deine Fälle jetzt mit GründerX sauber durch, statt zu schätzen.",
+    "seoTitle": "Umsatzsteuer-Rechner: netto und brutto, 19 % und 7 %",
+    "seoDescription": "Umsatzsteuer kostenlos berechnen: netto zu brutto und zurück, 19 % und 7 %, auch mehrere Positionen. Mit Formel, Tabelle und Beispielrechnung.",
+    "lead": "Netto mal 1,19 ergibt brutto, brutto geteilt durch 1,19 ergibt netto. Bei 7 % rechnest du mit 1,07. Der Rechner unten macht das für einzelne Beträge und für ganze Rechnungen mit beiden Steuersätzen, kostenlos und ohne Konto.",
+    "urgency": "Netto und brutto rechnest du oben kostenlos um. Schwieriger wird es, wenn du Kleinunternehmer bist, an Firmen im Ausland verkaufst oder Ware an Privatkunden in der EU schickst. Diese Fälle prüfst du mit dem vollständigen Rechner im GründerX-Dashboard.",
     "outcomes": [
-      "Schnelle Brutto-Netto-Umrechnung in beide Richtungen",
+      "Netto und brutto in beide Richtungen, hier kostenlos",
       "Kleinunternehmer-Prüfung nach Paragraf 19 inkl. Reform 2025",
       "Korrekte Behandlung von Reverse-Charge nach Paragraf 13b",
       "OSS-Berechnung für B2C-Verkäufe in der EU",
-      "IGL nach Paragraf 6a mit USt-IdNr-Validierung"
+      "Innergemeinschaftliche Lieferung nach Paragraf 6a mit Prüfung der Voraussetzungen"
     ],
     "disclaimer": "Die Ergebnisse dienen der Orientierung und ersetzen keine steuerliche Beratung durch einen Steuerberater."
   },
