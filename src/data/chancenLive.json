@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-23T11:33:25.963Z",
+ "stand": "2026-12-24T11:34:56.580Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-23T11:31:59.661Z"
+   "letzterErfolg": "2026-12-24T11:33:22.267Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1259,
-   "uebernommen": 29,
+   "roh": 1260,
+   "uebernommen": 30,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 623,
     "kein KMU-/Startup-Bezug": 519,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-23T11:32:15.664Z"
+   "letzterErfolg": "2026-12-24T11:33:37.867Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,12 +27,12 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-23T11:32:18.408Z"
+   "letzterErfolg": "2026-12-24T11:33:40.598Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 148,
+   "behaltenVomLetztenLauf": 138,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -46,7 +46,7 @@
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-23T11:33:08.546Z"
+   "letzterErfolg": "2026-12-24T11:34:39.204Z"
   },
   "messen": {
    "ok": true,
@@ -57,10 +57,10 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-23T11:33:25.953Z"
+   "letzterErfolg": "2026-12-24T11:34:56.566Z"
   }
  },
- "anzahl": 202,
+ "anzahl": 199,
  "eintraege": [
   {
    "id": "recht-11nfyb7",
@@ -221,70 +221,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-22"
-  },
-  {
-   "id": "ausschreibungen-102jjtm",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Einführung und Betrieb einer Software (SaaS) zur Erstellung und Verwaltung von Zeugnissen",
-   "geber": "Berliner Stadtreinigungsbetriebe AöR (BSR) Angebotsfrist: 23.12.2026 10:00 Veröf",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/editor/Berliner-Stadtreinigungsbetriebe/2026/12/6741937.html#track=feed-callforbids",
-   "frist": "2026-12-23",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-04"
-  },
-  {
-   "id": "ausschreibungen-1klcqzp",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Einsatzleitsystem für den technischen Netzbetrieb",
-   "geber": "RheinEnergie AG -L- Angebotsfrist: 23.12.2026 12:00 Veröffentlichungsende: 28.02",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport15/2026/11/E21651572.html#track=feed-callforbids",
-   "frist": "2026-12-23",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-30"
-  },
-  {
-   "id": "ausschreibungen-1pz2w75",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Einsatzleitsystem für den technischen Netzbetrieb",
-   "geber": "RheinEnergie AG -L- Angebotsfrist: 23.12.2026 12:00 Veröffentlichungsende: 28.02",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/subreport/2026/11/E21651572.html#track=feed-callforbids",
-   "frist": "2026-12-23",
-   "region": "bund",
-   "tags": [
-    "IT"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-11-30"
-  },
-  {
-   "id": "ausschreibungen-aw7r6q",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "ÖA_LK_08-26-1423 Austausch Batteriesatz USV Anlage",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 23.12.2026 09:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/12/54321-Tender-1a235d3e6c8-3cab8a359c635499.html#track=feed-callforbids",
-   "frist": "2026-12-23",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-04"
   },
   {
    "id": "ausschreibungen-v0nwjq",
@@ -2795,6 +2731,20 @@
    "kurz": "HORIZON-BRIDGING-2027-05-01",
    "_q": "eu-calls",
    "entdeckt": "2026-11-01"
+  },
+  {
+   "id": "eu-calls-v44tbv",
+   "kategorie": "eu",
+   "quelle": "EU Funding & Tenders",
+   "titel": "A services and business incubator for geospatial open-source developments",
+   "geber": "GeoCommons open call (2027-03G)",
+   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/competitive-calls-cs/50134652",
+   "frist": "2027-03-03",
+   "region": "EU",
+   "tags": [],
+   "kurz": "HORIZON-CL6-2026-03-GOVERNANCE-06",
+   "_q": "eu-calls",
+   "entdeckt": "2026-12-24"
   },
   {
    "id": "eu-calls-3qti75",

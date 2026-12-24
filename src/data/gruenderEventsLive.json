@@ -1,58 +1,58 @@
 {
- "stand": "2026-12-23T11:31:58.010Z",
+ "stand": "2026-12-24T11:33:19.138Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 136,
+   "roh": 134,
    "verworfen": {
     "kommerzielle Online-Serie": 62
    },
-   "letzterErfolg": "2026-12-23T11:31:09.110Z"
+   "letzterErfolg": "2026-12-24T11:32:23.753Z"
   },
   "luma": {
    "ok": true,
-   "roh": 403,
+   "roh": 407,
    "verworfen": {
-    "nicht in Deutschland": 119,
-    "kein Gründer-/Tech-Bezug": 134
+    "nicht in Deutschland": 122,
+    "kein Gründer-/Tech-Bezug": 136
    },
-   "letzterErfolg": "2026-12-23T11:31:15.771Z"
+   "letzterErfolg": "2026-12-24T11:32:29.384Z"
   },
   "meetup": {
    "ok": true,
-   "roh": 40,
+   "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-23T11:31:24.925Z"
+   "letzterErfolg": "2026-12-24T11:32:38.884Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-23T11:31:25.215Z"
+   "letzterErfolg": "2026-12-24T11:32:39.228Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 343,
+   "roh": 338,
    "verworfen": {},
-   "letzterErfolg": "2026-12-23T11:31:26.811Z"
+   "letzterErfolg": "2026-12-24T11:32:40.731Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-23T11:31:30.944Z"
+   "letzterErfolg": "2026-12-24T11:32:45.151Z"
   },
   "startplatz": {
    "ok": true,
-   "roh": 26,
+   "roh": 25,
    "verworfen": {},
-   "letzterErfolg": "2026-12-23T11:31:32.858Z"
+   "letzterErfolg": "2026-12-24T11:32:47.005Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 13,
    "verworfen": {},
-   "letzterErfolg": "2026-12-23T11:31:33.584Z"
+   "letzterErfolg": "2026-12-24T11:32:47.816Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-23T11:31:34.308Z"
+   "letzterErfolg": "2026-12-24T11:32:49.054Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-23T11:31:40.782Z"
+   "letzterErfolg": "2026-12-24T11:32:54.766Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-23T11:31:42.688Z"
+   "letzterErfolg": "2026-12-24T11:32:57.111Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,13 +80,13 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 76
    },
-   "letzterErfolg": "2026-12-23T11:31:45.998Z"
+   "letzterErfolg": "2026-12-24T11:33:00.104Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-23T11:31:58.002Z"
+   "letzterErfolg": "2026-12-24T11:33:19.126Z"
   }
  },
  "verworfen": {
@@ -97,12 +97,12 @@
   "Dublette über Quellen": 8
  },
  "regionKorrektur": {
-  "umbenannt": 13,
+  "umbenannt": 14,
   "unbekannt": 0,
   "ueberStadt": 3,
   "blieb_bund": 18
  },
- "anzahl": 313,
+ "anzahl": 311,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -233,49 +233,6 @@
    "entdeckt": "2026-12-01"
   },
   {
-   "slug": "gruendungswoche-qqm6f5",
-   "quelle": "gruendungswoche",
-   "name": "24 zuckersüße Marketing-Minis: Kund:innen gewinnen – so gehts",
-   "veranstalter": "Susanne Jestel | Marketing einfach machen",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-24",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/24-zuckersuesse-marketing-minis-kundinnen-gewinnen-so-gehts/",
-   "kurz": "Veranstaltung von Susanne Jestel | Marketing einfach machen – online.",
-   "entdeckt": "2026-12-19"
-  },
-  {
-   "slug": "gruendungswoche-e5rn0h",
-   "quelle": "gruendungswoche",
-   "name": "HAPPY WEBVENT – 24 Websiteimpulse für selbstständige Frauen & Gründerinnen",
-   "veranstalter": "bj | Britta Just",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-24",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/happy-webvent-24-websiteimpulse-fuer-selbststaendige-frauen-gruenderinnen-1/",
-   "kurz": "Veranstaltung von bj | Britta Just – online.",
-   "entdeckt": "2026-12-20"
-  },
-  {
-   "slug": "luma-1f7feyn",
-   "quelle": "luma",
-   "name": "SPECIAL: Founders Court x Founders Running Club | Run + Networking",
-   "veranstalter": "Founders Running Club",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-26",
-   "kostenlos": true,
-   "url": "https://luma.com/founders-nau9",
-   "kurz": "Event in Hamburg, gelistet auf Luma (Founders Running Club).",
-   "entdeckt": "2026-10-10"
-  },
-  {
    "slug": "luma-1q7dmwo",
    "quelle": "luma",
    "name": "Founders Running Club :: Berlin 🏃‍♀️🏃‍♂️",
@@ -345,7 +302,7 @@
    "ort": "online",
    "region": "online",
    "datum": "2026-12-28",
-   "weitereTermine": 7,
+   "weitereTermine": 6,
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-aus-der-arbeitslosigkeit-6/",
    "kurz": "Veranstaltung von k&k Consulting – online.",
    "entdeckt": "2026-12-23"
@@ -378,21 +335,6 @@
    "kurz": "Online-Event – gelistet bei Munich Startup.",
    "weitereTermine": 4,
    "entdeckt": "2026-12-17"
-  },
-  {
-   "slug": "luma-1v1ehra",
-   "quelle": "luma",
-   "name": "Founders Court x Founders Running Club | Run + Networking",
-   "veranstalter": "Founders Running Club",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2027-01-02",
-   "kostenlos": true,
-   "url": "https://luma.com/founders-a6w6",
-   "kurz": "Event in Hamburg, gelistet auf Luma (Founders Running Club).",
-   "entdeckt": "2026-12-21"
   },
   {
    "slug": "meetup-1gu53c3",
@@ -452,6 +394,20 @@
    "url": "https://luma.com/ynexf0n3",
    "kurz": "Event in Frankfurt am Main, gelistet auf Luma (Agentic AI Community Frankfurt).",
    "entdeckt": "2026-12-03"
+  },
+  {
+   "slug": "meetup-m77bbh",
+   "quelle": "meetup",
+   "name": "Is 2027 Your Year to Start? Ask Founder Institute Anything",
+   "veranstalter": "Berlin Startup Founder 101",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-05",
+   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317931925/",
+   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
+   "entdeckt": "2026-12-24"
   },
   {
    "slug": "gruendungswoche-x7te92",
@@ -1023,20 +979,6 @@
    "url": "https://www.startplatz.de/event/usp-positionierung-workshop-vrej-2027-01-13/",
    "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
    "entdeckt": "2026-10-15"
-  },
-  {
-   "slug": "startplatz-1ojovqd",
-   "quelle": "startplatz",
-   "name": "TEST – Masterclass Ablauf-Test (nicht veröffentlichen)",
-   "veranstalter": "STARTPLATZ",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2027-01-13",
-   "url": "https://www.startplatz.de/event/test-masterclass-ablauf-2027-01-13/",
-   "kurz": "Online-Event – gelistet bei STARTPLATZ.",
-   "entdeckt": "2026-12-21"
   },
   {
    "slug": "starthub-hessen-11kx86p",
@@ -1829,6 +1771,21 @@
    "url": "https://www.starthub-hessen.de/de/events/entrepreneurship-for-internationals-3/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-11-06"
+  },
+  {
+   "slug": "luma-1f7feyn",
+   "quelle": "luma",
+   "name": "SPECIAL: Founders Court x Founders Running Club | Run + Networking",
+   "veranstalter": "Founders Running Club",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2027-01-23",
+   "kostenlos": true,
+   "url": "https://luma.com/founders-nau9",
+   "kurz": "Event in Hamburg, gelistet auf Luma (Founders Running Club).",
+   "entdeckt": "2026-10-10"
   },
   {
    "slug": "hackathonhub-u207g0",
@@ -2757,6 +2714,21 @@
    "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/25-baden-wuerttembergischer-hausaerztinnen-und-hausaerztetag-mit-startup-pitch-in-stuttgart",
    "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
    "entdeckt": "2026-12-18"
+  },
+  {
+   "slug": "luma-10w7ux1",
+   "quelle": "luma",
+   "name": "A!-Day for Agentic Commerce",
+   "veranstalter": "Agmentic",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hannover",
+   "region": "NI",
+   "datum": "2027-02-10",
+   "kostenlos": false,
+   "url": "https://luma.com/ny8du90a",
+   "kurz": "Event in Hannover, gelistet auf Luma.",
+   "entdeckt": "2026-12-24"
   },
   {
    "slug": "meetup-1qdbxb0",
