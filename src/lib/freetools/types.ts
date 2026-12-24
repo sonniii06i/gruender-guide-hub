@@ -69,6 +69,8 @@ export interface ToolConfig {
   slug: string;
   shortTitle: string;
   documentName: string;
+  /** Beschriftung des letzten Knopfs, wenn „<documentName> erstellen“ nicht passt (Umrechner). */
+  knopf?: string;
   icon: LucideIcon;
   accent: string;
   badge?: string;

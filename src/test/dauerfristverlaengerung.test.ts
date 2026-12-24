@@ -23,7 +23,7 @@ import {
   sondervorauszahlungGruender,
 } from "@/lib/dauerfristRechner";
 
-// Dauerfristverlängerung 2027 (17.12.2026). Sollwerte: Beispiel der Anleitung USt 5 E zum Vordruck USt 1 H 2026
+// Dauerfristverlängerung 2027 (17.12.2026, Quellen erneut gelesen 24.12.2026). Sollwerte: Beispiel der Anleitung USt 5 E zum Vordruck USt 1 H 2026
 // (BMF-Schreiben vom 29.12.2025, gleiche Zahlen schon in der Anleitung 2022), §§ 46–48 UStDV, § 18 Abs. 2 UStG,
 // § 108 Abs. 3 AO; Kalenderdaten 2027/2028 von Hand geprüft.
 

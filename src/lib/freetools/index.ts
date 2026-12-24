@@ -13,6 +13,7 @@ import { gewerbeAbmeldenConfig } from "./gewerbe-abmelden";
 import { steuertermine2027Config } from "./steuertermine-2027";
 import { kleinunternehmerRechnerConfig } from "./kleinunternehmer-rechner";
 import { dauerfristverlaengerungConfig } from "./dauerfristverlaengerung";
+import { steuernummerUmrechnerConfig } from "./steuernummer-umrechner";
 
 // Reihenfolge = Anzeige-Reihenfolge auf der Hub-Seite.
 export const FREE_TOOLS: ToolConfig[] = [
@@ -23,6 +24,7 @@ export const FREE_TOOLS: ToolConfig[] = [
   influencerSteuerCheckConfig,
   tiktokShopChecklisteConfig,
   prPaketRechnerConfig,
+  steuernummerUmrechnerConfig,
   ustIdNrConfig,
   elsterZugangConfig,
   gewerbeAbmeldenConfig,
