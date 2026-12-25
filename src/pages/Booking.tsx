@@ -403,7 +403,7 @@ const Booking = () => {
       {!user && (
         <Callout tone="warning" title="Bitte einloggen, um einen Termin zu buchen." className="mb-6">
           Die Slots siehst du auch ohne Konto.{" "}
-          <a href="/auth" className="font-medium text-accent-blue underline underline-offset-4">
+          <a href="/auth?mode=signin" className="font-medium text-accent-blue underline underline-offset-4">
             Zum Login
           </a>
         </Callout>

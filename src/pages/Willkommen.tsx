@@ -176,7 +176,7 @@ const Willkommen = () => {
       });
       if (signInError) {
         toast({ title: "Konto steht bereit", description: "Bitte melde dich einmal an." });
-        navigate("/auth");
+        navigate("/auth?mode=signin");
         return;
       }
       navigate("/onboarding?willkommen=1");
@@ -281,7 +281,7 @@ const Willkommen = () => {
           </>
         }
       >
-        <Button size="lg" className={kontoCta} onClick={() => navigate("/auth")}>
+        <Button size="lg" className={kontoCta} onClick={() => navigate("/auth?mode=signin")}>
           Zur Anmeldung
         </Button>
       </KontoRahmen>
