@@ -26,6 +26,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const DIST = join(__dirname, "..", "dist");
 const PORT = 4757;
 const PER_ROUTE_TIMEOUT = 25_000;
+const MIN_SEITENTEXT = 120; // Zeichen ohne Navigation/Formulare; darunter gilt die Seite als nicht gerendert
 // Muss zu PRERENDER_DATA_ID in src/lib/prerender.ts passen.
 const PRERENDER_DATA_ID = "__prerender_data";
 
@@ -438,6 +439,31 @@ async function run() {
             .then(() => true)
             .catch(() => false);
           if (!ok) console.warn(`[prerender] ⚠ ${route} – Daten wurden nicht rechtzeitig geladen, Liste bleibt leer`);
+        }
+        // Echter Seitentext muss da sein, nicht nur der Kopf: Am 23.12. und 25.12.2026 wurde
+        // /tools/lucid-wizard im Vercel-Build als leere Hülle gespeichert (0 Zeichen Text), galt
+        // hier aber als ✓ – erst llms-full.mjs brach danach den ganzen Build ab. Formulare,
+        // Knöpfe, Navigation und Footer zählen nicht mit, genau wie dort.
+        const hatText = (ms) =>
+          page
+            .waitForFunction(
+              (min) => {
+                const quelle = document.querySelector("main") ?? document.getElementById("root");
+                if (!quelle) return false;
+                const kopie = quelle.cloneNode(true);
+                kopie.querySelectorAll("script,style,noscript,svg,nav,footer,form,button").forEach((e) => e.remove());
+                return kopie.textContent.replace(/\s+/g, " ").trim().length >= min;
+              },
+              { timeout: ms, polling: 100 },
+              MIN_SEITENTEXT,
+            )
+            .then(() => true)
+            .catch(() => false);
+        if (!(await hatText(10_000))) {
+          // Erster Durchgang: ans Ende der Warteschlange (catch unten). Danach wie bisher
+          // speichern und nur warnen – kurze Seiten dürfen nicht aus dem Prerender fallen.
+          if (!zweiterVersuch.has(route)) throw new Error("kein Seitentext gerendert");
+          console.warn(`[prerender] ⚠ ${route} – auch im zweiten Versuch unter ${MIN_SEITENTEXT} Zeichen Text`);
         }
         // react-helmet ERSETZT nur den <title>; Meta-Tags hängt es zusätzlich an.
         // Die statischen Defaults aus index.html bleiben also stehen, und im
