@@ -89,23 +89,25 @@ export default function AnbieterKategorie() {
         "@type": "ListItem",
         position: i + 1,
         item: {
-          "@type": "Product",
+          // Google verlangt bei Product einen Preis; ohne belegten Preis ist es ein Service.
+          "@type": betrag !== null ? "Product" : "Service",
           name: p.name,
           description: p.tagline,
           category: k.titel,
           brand: { "@type": "Brand", name: p.name },
           ...(web ? { url: web } : {}),
-          additionalProperty: [
-            { "@type": "PropertyValue", name: "Einstiegspreis laut Anbieter", value: preis.text },
-            ...(standVon(p) ? [{ "@type": "PropertyValue", name: "Preisstand", value: standVon(p) }] : []),
-            ...(partner ? [{ "@type": "PropertyValue", name: "Partnerlink", value: "ja – GründerX erhält ggf. eine Provision" }] : []),
-          ],
           ...(betrag !== null
             ? {
+                additionalProperty: [
+                  { "@type": "PropertyValue", name: "Einstiegspreis laut Anbieter", value: preis.text },
+                  ...(standVon(p) ? [{ "@type": "PropertyValue", name: "Preisstand", value: standVon(p) }] : []),
+                  ...(partner ? [{ "@type": "PropertyValue", name: "Partnerlink", value: "ja – GründerX erhält ggf. eine Provision" }] : []),
+                ],
                 offers: {
                   "@type": "Offer",
                   price: betrag,
                   priceCurrency: "EUR",
+                  availability: "https://schema.org/InStock",
                   valueAddedTaxIncluded: true,
                   description: preis.text,
                   ...(web ? { url: web } : {}),
