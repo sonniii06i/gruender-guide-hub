@@ -131,6 +131,8 @@ describe("/tools/ust-rechner", () => {
     expect(t).toContain("Keine Rechts- oder Steuerberatung");
     for (const z of ["/kleinunternehmer-rechner", "/ratgeber/oss-anmeldung", "/tools/ust-voranmeldung", "/ust-id-beantragen", "/tools/rechnungs-generator"])
       expect(c.querySelector(`a[href="${z}"]`), z).not.toBeNull();
+    // Funnel-Link mit Herkunft (Tool-Gate), intern ohne utm
+    expect(c.querySelector('a[href="/preise"][data-quelle="tool:ust-rechner"]')).not.toBeNull();
     // Zahlen im Fließtext gegen die Rechnung
     expect(b(10000, "de19").steuer).toBe(1597);
     expect(t).toContain("in 100 € brutto stecken 15,97 € Umsatzsteuer");

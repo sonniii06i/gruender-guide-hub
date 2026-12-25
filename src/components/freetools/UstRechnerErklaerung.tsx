@@ -214,6 +214,17 @@ export default function UstRechnerErklaerung() {
         </ul>
       </PublicSection>
 
+      <PublicSection title="Und die schwierigeren Fälle?">
+        <p className={text}>
+          Netto und brutto rechnest du hier kostenlos. Kleinunternehmer, Reverse Charge nach § 13b UStG und Verkäufe an Privatkunden im
+          EU-Ausland (OSS) gehören zum vollständigen Umsatzsteuer-Rechner im GründerX-Abo.{" "}
+          <Link to="/preise" data-quelle="tool:ust-rechner" className="font-medium text-accent-blue hover:underline">
+            Preise und Umfang ansehen
+          </Link>
+          .
+        </p>
+      </PublicSection>
+
       <PublicSection title={`Quellen (Stand ${UST_STAND})`}>
         <ul className="space-y-1.5 text-sm text-muted-foreground">
           {QUELLEN.map((q) => (
