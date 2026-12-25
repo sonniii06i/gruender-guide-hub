@@ -1,22 +1,17 @@
 {
- "stand": "2026-12-24T11:34:56.580Z",
+ "stand": "2026-12-25T11:39:13.172Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-24T11:33:22.267Z"
+   "letzterErfolg": "2026-12-25T11:35:23.660Z"
   },
   "eu-calls": {
-   "ok": true,
-   "roh": 1260,
-   "uebernommen": 30,
-   "verworfen": {
-    "Frist vorbei (Status noch offen)": 623,
-    "kein KMU-/Startup-Bezug": 519,
-    "abgesagt": 1
-   },
+   "ok": false,
+   "fehler": "The operation was aborted due to timeout",
+   "behaltenVomLetztenLauf": 30,
    "letzterErfolg": "2026-12-24T11:33:37.867Z"
   },
   "wettbewerbe": {
@@ -27,26 +22,26 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-24T11:33:40.598Z"
+   "letzterErfolg": "2026-12-25T11:37:56.417Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 138,
+   "behaltenVomLetztenLauf": 134,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
    "ok": true,
    "roh": 500,
-   "uebernommen": 10,
+   "uebernommen": 9,
    "verworfen": {
-    "kein Gründer-Bezug": 92,
-    "älter als 45 Tage": 398
+    "kein Gründer-Bezug": 89,
+    "älter als 45 Tage": 402
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-24T11:34:39.204Z"
+   "letzterErfolg": "2026-12-25T11:38:54.333Z"
   },
   "messen": {
    "ok": true,
@@ -57,27 +52,11 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-24T11:34:56.566Z"
+   "letzterErfolg": "2026-12-25T11:39:13.161Z"
   }
  },
- "anzahl": 199,
+ "anzahl": 198,
  "eintraege": [
-  {
-   "id": "recht-11nfyb7",
-   "kategorie": "recht",
-   "quelle": "Bundesgesetzblatt",
-   "titel": "Verordnung über die Festsetzung der Länderschlüsselzahlen und die Ermittlung der Schlüsselzahlen für die Aufteilung des Gemeindeanteils an der Umsatzsteuer nach § 5a des Gemeindefinanzreformgesetzes für die Jahre 2027, 2028 und 2029",
-   "geber": "BGBl. 2026 I Nr. 331 vom 09.11.2026",
-   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/331",
-   "datum": "2026-11-09",
-   "region": "bund",
-   "tags": [
-    "Gesetz/Verordnung"
-   ],
-   "kurz": "",
-   "_q": "recht",
-   "entdeckt": "2026-11-09"
-  },
   {
    "id": "recht-nsoofi",
    "kategorie": "recht",

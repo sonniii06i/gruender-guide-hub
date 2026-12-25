@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T11:33:19.138Z",
+ "stand": "2026-12-25T11:35:22.050Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
@@ -7,52 +7,52 @@
    "verworfen": {
     "kommerzielle Online-Serie": 62
    },
-   "letzterErfolg": "2026-12-24T11:32:23.753Z"
+   "letzterErfolg": "2026-12-25T11:34:28.852Z"
   },
   "luma": {
    "ok": true,
-   "roh": 407,
+   "roh": 415,
    "verworfen": {
-    "nicht in Deutschland": 122,
-    "kein Gründer-/Tech-Bezug": 136
+    "nicht in Deutschland": 123,
+    "kein Gründer-/Tech-Bezug": 142
    },
-   "letzterErfolg": "2026-12-24T11:32:29.384Z"
+   "letzterErfolg": "2026-12-25T11:34:33.195Z"
   },
   "meetup": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-24T11:32:38.884Z"
+   "letzterErfolg": "2026-12-25T11:34:42.813Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-24T11:32:39.228Z"
+   "letzterErfolg": "2026-12-25T11:34:43.228Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 338,
+   "roh": 354,
    "verworfen": {},
-   "letzterErfolg": "2026-12-24T11:32:40.731Z"
+   "letzterErfolg": "2026-12-25T11:34:44.720Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-24T11:32:45.151Z"
+   "letzterErfolg": "2026-12-25T11:34:49.120Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 25,
    "verworfen": {},
-   "letzterErfolg": "2026-12-24T11:32:47.005Z"
+   "letzterErfolg": "2026-12-25T11:34:51.595Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 13,
    "verworfen": {},
-   "letzterErfolg": "2026-12-24T11:32:47.816Z"
+   "letzterErfolg": "2026-12-25T11:34:52.576Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-24T11:32:49.054Z"
+   "letzterErfolg": "2026-12-25T11:34:53.466Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-24T11:32:54.766Z"
+   "letzterErfolg": "2026-12-25T11:35:00.590Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-24T11:32:57.111Z"
+   "letzterErfolg": "2026-12-25T11:35:02.951Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,20 +80,20 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 76
    },
-   "letzterErfolg": "2026-12-24T11:33:00.104Z"
+   "letzterErfolg": "2026-12-25T11:35:06.530Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-24T11:33:19.126Z"
+   "letzterErfolg": "2026-12-25T11:35:22.041Z"
   }
  },
  "verworfen": {
-  "mehr als 9 Monate voraus": 17,
+  "mehr als 9 Monate voraus": 15,
   "vorbei": 53,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 95,
+  "Serientermin zusammengefasst": 97,
   "Dublette über Quellen": 8
  },
  "regionKorrektur": {
@@ -3653,6 +3653,7 @@
    "datum": "2027-03-17",
    "url": "https://www.munich-startup.de/events/tutorial-absicherung-startup-geschaeftsfuehrer-teil-1-0327",
    "kurz": "Event in München – gelistet bei Munich Startup.",
+   "weitereTermine": 1,
    "entdeckt": "2026-11-18"
   },
   {
@@ -4102,6 +4103,7 @@
    "datum": "2027-05-05",
    "url": "https://www.munich-startup.de/events/tutorial-typische-klauseln-in-beteiligungsvertraegen-0527",
    "kurz": "Event in München – gelistet bei Munich Startup.",
+   "weitereTermine": 1,
    "entdeckt": "2026-10-29"
   },
   {
