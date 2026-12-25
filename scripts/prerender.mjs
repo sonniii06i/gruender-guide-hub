@@ -27,6 +27,7 @@ const DIST = join(__dirname, "..", "dist");
 const PORT = 4757;
 const PER_ROUTE_TIMEOUT = 25_000;
 const MIN_SEITENTEXT = 120; // Zeichen ohne Navigation/Formulare; darunter gilt die Seite als nicht gerendert
+const MAX_BROWSER_NEUSTARTS = 5;
 // Muss zu PRERENDER_DATA_ID in src/lib/prerender.ts passen.
 const PRERENDER_DATA_ID = "__prerender_data";
 
@@ -370,7 +371,19 @@ async function run() {
     const puppeteer = await loadPuppeteer();
     browser = await launchBrowser(puppeteer);
 
+    let neustarts = 0;
     for (const route of warteschlange) {
+      // Stürzt Chromium mitten im Lauf ab, warf newPage() bisher „Connection closed“ und
+      // alle übrigen Routen blieben leere App-Hüllen (25.12.2026: lokal nach 253 von 479
+      // Seiten, llms-full.mjs brach den Build daraufhin ab). Deshalb neu starten und
+      // weitermachen; die Route des Absturzes steht schon für den zweiten Versuch an.
+      if (!browser.connected) {
+        if (neustarts >= MAX_BROWSER_NEUSTARTS) throw new Error(`Browser ${neustarts + 1}-mal abgestürzt, zuletzt vor ${route}`);
+        neustarts++;
+        console.warn(`[prerender] ⚠ Browser abgestürzt vor ${route} – Neustart ${neustarts}/${MAX_BROWSER_NEUSTARTS}`);
+        await browser.close().catch(() => {});
+        browser = await launchBrowser(puppeteer);
+      }
       const page = await browser.newPage();
       try {
         // Signal an die App (src/lib/prerender.ts): Zustand aus dem Browser
