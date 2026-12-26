@@ -1,58 +1,58 @@
 {
- "stand": "2026-12-25T11:35:22.050Z",
+ "stand": "2026-12-26T11:01:08.756Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 134,
+   "roh": 133,
    "verworfen": {
     "kommerzielle Online-Serie": 62
    },
-   "letzterErfolg": "2026-12-25T11:34:28.852Z"
+   "letzterErfolg": "2026-12-26T11:00:17.260Z"
   },
   "luma": {
    "ok": true,
-   "roh": 415,
+   "roh": 410,
    "verworfen": {
-    "nicht in Deutschland": 123,
-    "kein Gründer-/Tech-Bezug": 142
+    "nicht in Deutschland": 111,
+    "kein Gründer-/Tech-Bezug": 147
    },
-   "letzterErfolg": "2026-12-25T11:34:33.195Z"
+   "letzterErfolg": "2026-12-26T11:00:21.375Z"
   },
   "meetup": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-25T11:34:42.813Z"
+   "letzterErfolg": "2026-12-26T11:00:30.698Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-25T11:34:43.228Z"
+   "letzterErfolg": "2026-12-26T11:00:31.245Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 354,
+   "roh": 337,
    "verworfen": {},
-   "letzterErfolg": "2026-12-25T11:34:44.720Z"
+   "letzterErfolg": "2026-12-26T11:00:32.832Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-25T11:34:49.120Z"
+   "letzterErfolg": "2026-12-26T11:00:37.353Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 25,
    "verworfen": {},
-   "letzterErfolg": "2026-12-25T11:34:51.595Z"
+   "letzterErfolg": "2026-12-26T11:00:39.328Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 13,
    "verworfen": {},
-   "letzterErfolg": "2026-12-25T11:34:52.576Z"
+   "letzterErfolg": "2026-12-26T11:00:40.341Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-25T11:34:53.466Z"
+   "letzterErfolg": "2026-12-26T11:00:41.263Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-25T11:35:00.590Z"
+   "letzterErfolg": "2026-12-26T11:00:47.672Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-25T11:35:02.951Z"
+   "letzterErfolg": "2026-12-26T11:00:50.272Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,20 +80,20 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 76
    },
-   "letzterErfolg": "2026-12-25T11:35:06.530Z"
+   "letzterErfolg": "2026-12-26T11:00:53.723Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-25T11:35:22.041Z"
+   "letzterErfolg": "2026-12-26T11:01:08.746Z"
   }
  },
  "verworfen": {
   "mehr als 9 Monate voraus": 15,
   "vorbei": 53,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 97,
+  "Serientermin zusammengefasst": 96,
   "Dublette über Quellen": 8
  },
  "regionKorrektur": {
@@ -217,22 +217,6 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "gruendungswoche-lh61rw",
-   "quelle": "gruendungswoche",
-   "name": "✨ KI-Business-Starter-Challenge: In 5 Tagen vom Herzensthema zum eigenen Angebot",
-   "veranstalter": "Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-21",
-   "datumBis": "2026-12-25",
-   "weitereTermine": 2,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ki-business-starter-challenge-in-5-tagen-vom-herzensthema-zum-eigenen-angebot/",
-   "kurz": "Veranstaltung von Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com – online.",
-   "entdeckt": "2026-12-01"
-  },
-  {
    "slug": "luma-1q7dmwo",
    "quelle": "luma",
    "name": "Founders Running Club :: Berlin 🏃‍♀️🏃‍♂️",
@@ -245,22 +229,6 @@
    "kostenlos": true,
    "url": "https://luma.com/founders-8ro1",
    "kurz": "Event in Berlin, gelistet auf Luma (Founders Running Club).",
-   "entdeckt": "2026-12-16"
-  },
-  {
-   "slug": "luma-wo77hw",
-   "quelle": "luma",
-   "name": "Founders Running Club :: Munich",
-   "veranstalter": "Founders Running Club",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2026-12-26",
-   "kostenlos": true,
-   "url": "https://luma.com/founders-53ik",
-   "kurz": "Event in München, gelistet auf Luma (Founders Running Club).",
-   "weitereTermine": 1,
    "entdeckt": "2026-12-16"
   },
   {
@@ -306,6 +274,21 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-aus-der-arbeitslosigkeit-6/",
    "kurz": "Veranstaltung von k&k Consulting – online.",
    "entdeckt": "2026-12-23"
+  },
+  {
+   "slug": "gruendungswoche-lh61rw",
+   "quelle": "gruendungswoche",
+   "name": "✨ KI-Business-Starter-Challenge: In 5 Tagen vom Herzensthema zum eigenen Angebot",
+   "veranstalter": "Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-28",
+   "weitereTermine": 1,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ki-business-starter-challenge-in-5-tagen-vom-herzensthema-zum-eigenen-angebot/",
+   "kurz": "Veranstaltung von Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com – online.",
+   "entdeckt": "2026-12-01"
   },
   {
    "slug": "meetup-1wkynyh",
@@ -1211,6 +1194,22 @@
    "url": "https://www.starthub-hessen.de/de/events/startup-sustainable-27-i-gesch%C3%A4ftsmodell/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-11-06"
+  },
+  {
+   "slug": "luma-wo77hw",
+   "quelle": "luma",
+   "name": "Founders Running Club :: Munich",
+   "veranstalter": "Founders Running Club",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-01-16",
+   "kostenlos": true,
+   "url": "https://luma.com/founders-53ik",
+   "kurz": "Event in München, gelistet auf Luma (Founders Running Club).",
+   "weitereTermine": 1,
+   "entdeckt": "2026-12-16"
   },
   {
    "slug": "hackathonhub-1ym6otu",
