@@ -11,6 +11,9 @@ export const PAKET_STAND = "26.10.2026";
  */
 export const PAKET_VERKAUF_AKTIV = import.meta.env.VITE_GRUENDUNGSPAKET_VERKAUF === "1";
 
+/** Stand der Produktseite (Texte, Tabellen), unabhängig vom Stand der Dateien im Paket. */
+export const SEITE_STAND = { text: "26.12.2026", iso: "2026-12-26" };
+
 export interface PaketDokument {
   datei: string;
   titel: string;
@@ -47,7 +50,29 @@ export const PAKET_QUELLEN: Array<{ titel: string; url: string }> = [
   { titel: "BZSt: Vergabe der USt-IdNr.", url: "https://www.bzst.de/DE/Unternehmen/Identifikationsnummern/Umsatzsteuer-Identifikationsnummer/Vergabe_USt_IdNr/vergabe_ust_idnr_node.html" },
 ];
 
+/** Schritt → Frist → Datei. Fristen am 26.12.2026 in § 14 GewO, § 138 AO und § 27 Abs. 38 UStG nachgelesen. */
+export const PAKET_SCHRITTE: Array<{ schritt: string; frist: string; datei: string }> = [
+  { schritt: "Gewerbe anmelden", frist: "Gleichzeitig mit dem Start (§ 14 Abs. 1 GewO). Freiberufler überspringen das und melden sich beim Finanzamt.", datei: "Checkliste Gewerbeanmeldung" },
+  { schritt: "ELSTER-Zugang einrichten", frist: "Früh genug für den Fragebogen: Der Aktivierungs-Code kommt je nach Registrierung per Brief.", datei: "Checkliste ELSTER-Zugang" },
+  { schritt: "Fragebogen zur steuerlichen Erfassung abgeben", frist: "Innerhalb eines Monats nach dem Start, elektronisch (§ 138 Abs. 1b und 4 AO).", datei: "Checkliste Fragebogen" },
+  { schritt: "USt-IdNr. beantragen, falls du sie brauchst", frist: "Am einfachsten gleich im Fragebogen mit ankreuzen.", datei: "Checkliste USt-IdNr." },
+  { schritt: "Erste Rechnung schreiben", frist: "Je nachdem, ob du Umsatzsteuer berechnest, mit anderen Pflichtangaben.", datei: "3 Rechnungsvorlagen und Gründer-Tracker" },
+  { schritt: "E-Rechnungen an Firmen", frist: "Empfangen seit 2025. Ausstellen je nach Vorjahresumsatz ab 2027 oder 2028, Kleinunternehmer sind ausgenommen.", datei: "Leitfaden E-Rechnung 2025–2028" },
+];
+
 export const PAKET_FAQ: Array<{ q: string; a: string }> = [
+  {
+    q: "Gilt das Gründungspaket auch für eine UG oder GmbH?",
+    a: "Nein. Eine UG oder GmbH braucht einen Gesellschaftsvertrag in notarieller Form (§ 2 GmbHG) und den Eintrag ins Handelsregister. Beides ist nicht enthalten. Das Paket ist für Einzelunternehmen, Kleingewerbe und Freiberufler gemacht.",
+  },
+  {
+    q: "Meldet ihr mein Gewerbe für mich an?",
+    a: "Nein. Du füllst alles selbst aus und reichst es selbst ein. Das Paket zeigt dir vorher, welche Angaben du brauchst und in welcher Reihenfolge es weitergeht.",
+  },
+  {
+    q: "Ist das Paket ein Abo?",
+    a: "Nein, du zahlst einmal. Die Dateien speicherst du bei dir ab und behältst sie.",
+  },
   {
     q: "Brauche ich als Kleinunternehmer eine E-Rechnung?",
     a: "Ausstellen musst du keine: Rechnungen von Kleinunternehmern dürfen immer auf Papier oder – mit Zustimmung des Empfängers – als PDF gehen (§ 34a UStDV). Empfangen können musst du E-Rechnungen aber seit 2025; ein normales E-Mail-Postfach reicht laut BMF-Schreiben vom 15.10.2025.",

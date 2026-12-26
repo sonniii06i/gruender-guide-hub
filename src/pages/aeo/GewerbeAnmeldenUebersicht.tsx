@@ -73,6 +73,7 @@ export default function GewerbeAnmeldenUebersicht() {
         { label: "Gewerbe abmelden", to: "/gewerbe-abmelden", text: "Kostenloser Generator für die Abmeldung" },
         { label: "Nebengewerbe neben dem Job", to: "/nebengewerbe", text: "Arbeitgeber, Krankenkasse, ELSTER" },
         { label: "Kleingewerbe anmelden", to: "/ratgeber/kleingewerbe-anmelden", text: "Ablauf, Unterlagen und Fristen im Ratgeber" },
+        { label: "Gründungspaket fürs Kleingewerbe", to: "/gruendungspaket", text: "Checklisten und Rechnungsvorlagen als Dateien, einmalig" },
         { label: "Einzelunternehmen gründen", to: "/ratgeber/einzelunternehmen-gruenden-gewerbe-freiberufler", text: "Schritt für Schritt bis zur ersten Rechnung" },
       ]}
     >

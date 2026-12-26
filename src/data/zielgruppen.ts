@@ -821,6 +821,7 @@ export const ZIELGRUPPEN: Zielgruppe[] = [
     ratgeber: [
       { to: "/ratgeber/einzelunternehmen-gruenden-gewerbe-freiberufler", title: "Einzelunternehmen gründen", desc: "Gewerbe vs. Freiberuf und alle Anmeldungen." },
       { to: "/ratgeber/kleinunternehmer-2026", title: "Kleinunternehmer 2026", desc: "25.000 € / 100.000 € und 5-Jahres-Bindung." },
+      { to: "/gruendungspaket", title: "Gründungspaket fürs Kleingewerbe", desc: "Checklisten und Rechnungsvorlagen als Dateien, einmalig statt Abo." },
     ],
     guides: [
       { to: "/gewerbe-anmelden", title: "Gewerbe anmelden je Bundesland", desc: "Gebühr und Online-Weg für dein Land, amtlich belegt." },
