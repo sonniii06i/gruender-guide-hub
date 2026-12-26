@@ -90,7 +90,7 @@ const _CATEGORIES_RAW: FeatureCategory[] = [
       { slug: "substance-checker", title: "Substance-Requirements-Checker", desc: "Mailbox-Risiko-Score (0-100) für §50d EStG + §AStG + §10 AO (ATAD III withdrawn Jun 2025). 12 EU-/CH-Länder. GF-Wohnsitz, lokale MA, Büro, Aktivität, Umsatz, PPT-Grund.", status: "beta", route: "/cockpit/substance-checker" },
       { slug: "dba-cfc", title: "DBA-CFC-Rechner", desc: "§AStG Hinzurechnungsbesteuerung + DBA-Quellensteuer-Reduktion + Mutter-Tochter-RL für 14 Länder. Step-by-Step Berechnung Ausland → DE.", status: "beta", route: "/cockpit/dba-cfc" },
       { slug: "us-kreditkarten", title: "US-Kreditkarten + Miles-Strategien", desc: "22 Karten + 15 Miles-Sweet-Spots + DE→US Amex-MR-Transfer-Strategie (~17% FX-Bonus) + Velocity-Strategie (€8-12k SUB/Jahr).", status: "beta", route: "/cockpit/us-kreditkarten" },
-      { slug: "ust-rechner", title: "USt-Rechner DE (alle Fälle)", desc: "5 Tabs: Brutto↔Netto, Kleinunternehmer §19 (Reform 2025), Reverse-Charge §13b, OSS B2C-EU, IGL §6a mit USt-IdNr.-Validierung.", status: "beta", route: "/cockpit/ust-rechner" },
+      { slug: "ust-rechner", title: "Umsatzsteuer-Rechner: netto und brutto", desc: "Netto und brutto kostenlos umrechnen. Im Abo dazu: Kleinunternehmer §19 (Reform 2025), Reverse-Charge §13b, OSS B2C-EU, IGL §6a mit Voraussetzungen.", status: "beta", route: "/cockpit/ust-rechner" },
       { slug: "abschreibung", title: "Abschreibungs-Rechner + Steuer-Ersparnis", desc: "Asset-Cart-Rechner für 18 Asset-Types (Sofortabschreibung Computer, GWG, Sammelposten, Lineare AfA). Steuer-Ersparnis GmbH vs ESt + Liquiditäts-Effekt.", status: "beta", route: "/cockpit/abschreibung" },
     ],
   },

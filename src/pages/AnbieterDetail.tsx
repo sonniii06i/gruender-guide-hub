@@ -139,7 +139,8 @@ const AnbieterDetail = () => {
         jsonLd={[
           {
             "@context": "https://schema.org",
-            "@type": "Product",
+            // Kein eigener Preis auf der Seite: als Product meldet Google einen kritischen Fehler.
+            "@type": "Service",
             name: p.name,
             description: description ?? p.tagline,
             category: p.category,

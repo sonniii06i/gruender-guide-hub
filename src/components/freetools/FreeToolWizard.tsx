@@ -412,7 +412,7 @@ export function FreeToolWizard({ config }: FreeToolWizardProps) {
         <Button onClick={next} className="ml-auto rounded-xl bg-gradient-primary font-semibold hover:opacity-95" size="lg">
           {isLastStep ? (
             <>
-              {config.documentName} erstellen
+              {config.knopf ?? `${config.documentName} erstellen`}
               <Sparkles className="ml-2 h-4 w-4" />
             </>
           ) : (

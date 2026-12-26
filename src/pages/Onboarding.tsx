@@ -166,7 +166,8 @@ const Onboarding = () => {
   const nachnameRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
-    if (!authLoading && !user) navigate("/auth", { replace: true });
+    // Hierher führen nur Registrierung, Bestätigungslink und Kauf: Wer ohne Sitzung ankommt, hat meist schon ein Konto.
+    if (!authLoading && !user) navigate("/auth?mode=signin", { replace: true });
   }, [user, authLoading, navigate]);
 
   // Profil genau einmal je Konto laden. Ein erneuter Lauf (Token-Erneuerung tauscht

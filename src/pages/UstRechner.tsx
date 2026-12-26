@@ -195,7 +195,8 @@ const BruttoNetto = () => {
               <div>
                 <dt className="font-medium">Reduzierter Satz 7 %</dt>
                 <dd className="mt-0.5 text-muted-foreground">
-                  Lebensmittel, Bücher, Zeitungen, Personenbeförderung, Beherbergung (§12 Abs. 2 UStG, Anlage 2)
+                  Viele Lebensmittel, Bücher, Zeitungen, Speisen im Restaurant (ohne Getränke), Nahverkehr und Taxi, Bahn,
+                  kurzfristige Beherbergung (§ 12 Abs. 2 UStG, Anlage 2)
                 </dd>
               </div>
             </dl>

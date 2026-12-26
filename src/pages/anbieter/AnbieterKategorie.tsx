@@ -12,6 +12,7 @@ import { partnerZiel, PARTNER_HINWEIS } from "@/config/partnerLinks";
 import { GX_ORG_ID, SITE } from "@/config/entitaet";
 import { anbieterKategorieTitel } from "@/lib/seoTitel";
 import { useAccess } from "@/hooks/useAccess";
+import { KATEGORIE_ANLEITUNGEN } from "@/data/kategorieAnleitungen";
 import {
   OEFFENTLICHE_KATEGORIEN,
   MIN_ANBIETER_JE_SEITE,
@@ -67,6 +68,7 @@ export default function AnbieterKategorie() {
   const faq = faqFuer(k, stand);
   const indexierbar = k.anbieter.length >= MIN_ANBIETER_JE_SEITE;
   const nachbarn = OEFFENTLICHE_KATEGORIEN.filter((x) => x.gruppe === k.gruppe && x.slug !== k.slug);
+  const anleitungen = KATEGORIE_ANLEITUNGEN[k.slug] ?? [];
   const mitglied = hasActiveSub || isAdmin;
 
   const itemList = {
@@ -87,23 +89,25 @@ export default function AnbieterKategorie() {
         "@type": "ListItem",
         position: i + 1,
         item: {
-          "@type": "Product",
+          // Google verlangt bei Product einen Preis; ohne belegten Preis ist es ein Service.
+          "@type": betrag !== null ? "Product" : "Service",
           name: p.name,
           description: p.tagline,
           category: k.titel,
           brand: { "@type": "Brand", name: p.name },
           ...(web ? { url: web } : {}),
-          additionalProperty: [
-            { "@type": "PropertyValue", name: "Einstiegspreis laut Anbieter", value: preis.text },
-            ...(standVon(p) ? [{ "@type": "PropertyValue", name: "Preisstand", value: standVon(p) }] : []),
-            ...(partner ? [{ "@type": "PropertyValue", name: "Partnerlink", value: "ja – GründerX erhält ggf. eine Provision" }] : []),
-          ],
           ...(betrag !== null
             ? {
+                additionalProperty: [
+                  { "@type": "PropertyValue", name: "Einstiegspreis laut Anbieter", value: preis.text },
+                  ...(standVon(p) ? [{ "@type": "PropertyValue", name: "Preisstand", value: standVon(p) }] : []),
+                  ...(partner ? [{ "@type": "PropertyValue", name: "Partnerlink", value: "ja – GründerX erhält ggf. eine Provision" }] : []),
+                ],
                 offers: {
                   "@type": "Offer",
                   price: betrag,
                   priceCurrency: "EUR",
+                  availability: "https://schema.org/InStock",
                   valueAddedTaxIncluded: true,
                   description: preis.text,
                   ...(web ? { url: web } : {}),
@@ -171,7 +175,7 @@ export default function AnbieterKategorie() {
                   {k.anbieter.map((p) => {
                     const preis = preisangabe(p.starting, p.category);
                     return (
-                      <tr key={p.slug} className="align-top">
+                      <tr key={p.slug} id={p.slug} className="scroll-mt-24 align-top">
                         <td className="px-4 py-3">
                           <AnbieterLink url={p.url} ort={ORT} slug={p.slug} className="font-semibold text-accent-blue hover:underline">
                             {p.name}
@@ -233,6 +237,24 @@ export default function AnbieterKategorie() {
         </section>
 
         <div className="container max-w-5xl px-4">
+          {anleitungen.length ? (
+            <section className="pt-4" aria-labelledby="anleitungen-titel">
+              <h2 id="anleitungen-titel" className="text-xl font-semibold text-foreground">
+                Passende Anleitungen und Tools
+              </h2>
+              <ul className="mt-4 space-y-2">
+                {anleitungen.map((a) => (
+                  <li key={a.to}>
+                    <Link to={a.to} className="text-accent-blue hover:underline">
+                      {a.titel}
+                    </Link>
+                    <span className="text-sm text-muted-foreground"> · {a.text}</span>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ) : null}
+
           <FaqH3 items={faq} />
 
           {nachbarn.length ? (

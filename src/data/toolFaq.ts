@@ -23,6 +23,22 @@ export const TOOL_FAQ: Record<string, LandingFaq[]> = {
       a: "Die Registrierung im Verpackungsregister LUCID erledigst du selbst bei der Zentralen Stelle Verpackungsregister. Die Verpackungslizenz, im Gesetz Systembeteiligung genannt, schließt du zusätzlich mit einem dualen System ab und bezahlst sie nach Menge. Der Rechner schätzt die Lizenzkosten und vergleicht die 10 dualen Systeme aus der Übersicht der Zentralen Stelle. Die Registrierung nimmt er dir nicht ab.",
     },
   ],
+  // Quellen (abgerufen 25.12.2026): Abschn. 14.5 Abs. 20 und 15.4 Abs. 2 und 3 UStAE (BMF, Fassung 13.11.2026),
+  // § 12 Abs. 2 Nr. 15 UStG, Abschn. 10.1 Abs. 12 UStAE. Rechenwerte prüft src/test/ust-rechner.test.tsx.
+  "ust-rechner": [
+    {
+      q: "Wie rechne ich 19 % Mehrwertsteuer heraus?",
+      a: "Teile den Bruttobetrag durch 1,19, dann hast du den Nettobetrag. Die Differenz ist die Mehrwertsteuer. Beispiel: 100 € ÷ 1,19 = 84,03 € netto, die Steuer beträgt 15,97 €. Bei 7 % teilst du durch 1,07. Zieh nie einfach 19 % vom Bruttobetrag ab, das Ergebnis ist zu niedrig.",
+    },
+    {
+      q: "Wie viel Umsatzsteuer steckt in 119 €?",
+      a: "Bei 19 % stecken in 119 € genau 19 € Umsatzsteuer, netto sind es 100 €. Gilt für den Kauf der ermäßigte Satz von 7 %, sind es 7,79 € Steuer und 111,21 € netto.",
+    },
+    {
+      q: "Gelten für Speisen im Restaurant 7 % oder 19 %?",
+      a: "Für Speisen gelten 7 %, für Getränke 19 % (§ 12 Abs. 2 Nr. 15 UStG). Kostet beides zusammen einen Pauschalpreis, darfst du 30 % davon den Getränken zuordnen (Abschnitt 10.1 Abs. 12 UStAE). Stand: 25.12.2026.",
+    },
+  ],
   // Quellen (abgerufen 07.12.2026): stiftung ear „WEEE-Registrierung beantragen"
   // (stiftung-ear.de/anleitungen/weee-registrierung-beantragen/: ear-Portal, je Marke und Geräteart,
   // Verfahrensdauer in der Regel 2 bis 4 Wochen, Nummer „WEEE-Reg.-Nr. DE", Verzeichnis), § 6 Abs. 1 und 3

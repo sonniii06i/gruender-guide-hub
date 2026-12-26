@@ -54,7 +54,7 @@ export default function FreeToolPage({ config }: FreeToolPageProps) {
   const jsonLd = [
     serviceSchema(config.seo.title, config.seo.description),
     howToSchema(
-      `${config.documentName} kostenlos erstellen`,
+      config.knopf ?? `${config.documentName} kostenlos erstellen`,
       config.seo.description,
       config.steps.map((st) => ({ name: st.title, text: st.subtitle || `Schritt: ${st.title}` }))
     ),
@@ -142,7 +142,7 @@ export default function FreeToolPage({ config }: FreeToolPageProps) {
         )}
 
         {/* Wizard */}
-        <section className="pb-16 pt-10 md:pb-20 md:pt-12" aria-label={`${config.documentName} erstellen`}>
+        <section className="pb-16 pt-10 md:pb-20 md:pt-12" aria-label={config.knopf ?? `${config.documentName} erstellen`}>
           {/* 20%-Rabatt-Promo (Code FOUNDER) */}
           <FreeToolPromo />
           <FreeToolWizard config={config} />

@@ -1,5 +1,5 @@
-// Dauerfristverlängerung und Sondervorauszahlung (Gratis-Tool /dauerfristverlaengerung, Rechtsstand 17.12.2026).
-// Quellen (am 17.12.2026 gelesen):
+// Dauerfristverlängerung und Sondervorauszahlung (Gratis-Tool /dauerfristverlaengerung, Rechtsstand 24.12.2026).
+// Quellen (am 24.12.2026 gelesen):
 // - § 46 UStDV: Fristen für Voranmeldung und Vorauszahlung auf Antrag um einen Monat verlängert; Ablehnung oder
 //   Widerruf nur, wenn der Steueranspruch gefährdet erscheint.
 // - § 47 UStDV: Monatszahler entrichten je Kalenderjahr eine Sondervorauszahlung von einem Elftel der Summe der
@@ -12,7 +12,7 @@
 // - § 18 Abs. 1, 2, 2a UStG: 10. Tag nach Ablauf des Zeitraums; Quartal als Regel, Monat über 9.000 € Vorjahressteuer,
 //   Befreiung möglich bis 2.000 €; Gründer monatlich im Gründungs- und Folgejahr (Satz 4), die Ausnahme in Satz 6 gilt
 //   nur „für die Besteuerungszeiträume 2021 bis 2026“.
-// - BMF-Vordruck USt 1 H 2026 und Anleitung USt 5 E (Dezember 2025): Bemessungsgrundlage = Summe der verbleibenden
+// - BMF-Vordruck USt 1 H 2027 und Anleitung USt 5 E (BMF-Schreiben vom 18.12.2026, gelesen am 24.12.2026): Bemessungsgrundlage = Summe der verbleibenden
 //   Vorauszahlungen (Kz 83) zuzüglich der im Vorjahr angerechneten Sondervorauszahlung (Kz 39); Überschuss → 0 €;
 //   Beispiel 39.000 € + 5.000 € = 44.000 € → 4.000 €. Bei Beginn im laufenden Jahr „soll“ die Sondervorauszahlung der
 //   durchschnittlichen Vorauszahlung eines Kalendermonats entsprechen, mit kurzer Erläuterung auf gesondertem Blatt.
@@ -21,7 +21,7 @@
 import { verschiebe } from "@/lib/steuerFristen";
 
 export const DFV_JAHR = 2027;
-export const DFV_STAND = "17.12.2026";
+export const DFV_STAND = "24.12.2026";
 /** § 18 Abs. 2 Satz 2 UStG: über diesem Betrag Vorjahressteuer ist der Monat Voranmeldungszeitraum. */
 export const MONAT_GRENZE = 9000;
 /** § 18 Abs. 2 Satz 3 UStG: bis zu diesem Betrag kann das Finanzamt von den Voranmeldungen befreien. */

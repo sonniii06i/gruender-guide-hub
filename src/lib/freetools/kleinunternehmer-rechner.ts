@@ -459,7 +459,7 @@ export const kleinunternehmerRechnerConfig: ToolConfig = {
     { to: "/tools/rechnungs-generator", label: "Rechnung mit Umsatzsteuer erstellen" },
     { to: "/tools/ust-voranmeldung", label: "USt-Voranmeldung in ELSTER Schritt für Schritt" },
     { to: "/dauerfristverlaengerung", label: "Dauerfristverlängerung 2027: einen Monat mehr Zeit für die Voranmeldung" },
-    { to: "/tools/ust-rechner", label: "USt-Rechner: Brutto, Netto und § 13b" },
+    { to: "/tools/ust-rechner", label: "Umsatzsteuer-Rechner: netto und brutto umrechnen" },
     { to: "/ust-id-beantragen", label: "USt-IdNr. beantragen" },
     { to: "/tools/stundensatz-rechner", label: "Stundensatz-Rechner für Selbstständige" },
     { to: "/ratgeber/kleingewerbe-anmelden", label: "Kleingewerbe anmelden: Ablauf und Kosten" },

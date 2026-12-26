@@ -140,6 +140,11 @@ const Auth = () => {
   const [mode, setMode] = useState<"signin" | "signup">(
     iosApp || params.get("mode") === "signin" ? "signin" : "signup",
   );
+  // Ein Link auf ?mode=signin muss auch wirken, wenn /auth schon offen ist (z. B. aus der Link-Fehler-Leiste).
+  const modeParam = params.get("mode");
+  useEffect(() => {
+    if (modeParam === "signin") setMode("signin");
+  }, [modeParam]);
   const [goal, setGoal] = useState<GoalKey>("gewerbe");
   const [kaufPlan, setKaufPlan] = useState<"trial" | CartVariant>(() => {
     const chosen = readCartVariant();

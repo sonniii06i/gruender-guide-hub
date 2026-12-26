@@ -55,6 +55,7 @@ const COLUMNS: { title: string; links: { to: string; label: string; native?: boo
       { to: "/kleinunternehmer-rechner", label: "Kleinunternehmer-Rechner" },
       { to: "/steuertermine-2027", label: "Steuertermine 2027" },
       { to: "/dauerfristverlaengerung", label: "Dauerfristverlängerung 2027" },
+      { to: "/steuernummer-umrechner", label: "Steuernummer-Umrechner" },
       { to: "/influencer-steuer-check", label: "Influencer-Steuer-Check" },
       { to: "/tiktok-shop-checkliste", label: "TikTok-Shop-Checkliste" },
       { to: "/pr-paket-rechner", label: "PR-Paket-Rechner" },

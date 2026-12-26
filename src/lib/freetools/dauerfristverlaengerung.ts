@@ -32,7 +32,7 @@ export const Q = {
   ustg18j: "https://www.gesetze-im-internet.de/ustg_1980/__18j.html",
   ao108: "https://www.gesetze-im-internet.de/ao_1977/__108.html",
   ao240: "https://www.gesetze-im-internet.de/ao_1977/__240.html",
-  bmfVordrucke: "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2025-12-29-vordruckmuster-USt-voranmeldung-2026.html",
+  bmfVordrucke: "https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/2026-12-22-vordruckmuster-USt-voranmeldung-2027.html",
   elster: "https://www.elster.de/eportal/formulare-leistungen/alleformulare/ustsveru",
 };
 
@@ -401,7 +401,7 @@ export const dauerfristverlaengerungConfig: ToolConfig = {
       heading: "Antrag in ELSTER: Schritt für Schritt",
       body: [
         `Den Antrag übermittelst du elektronisch (§ 48 Abs. 1 UStDV). In Mein ELSTER heißt das Formular „Dauerfristverlängerung/Sondervorauszahlung (monatlich)“. Du wählst Kalenderjahr und Finanzamt, trägst in Zeile 8 die Bemessungsgrundlage und in Zeile 9 (Kennzahl 38) die Sondervorauszahlung ein und sendest den Antrag mit deinem Zertifikat. Gezahlt wird gleichzeitig, per Überweisung oder über ein SEPA-Mandat.`,
-        `Am ${DFV_STAND} bot ELSTER für dieses Formular die Jahre 2022 bis ${V} an. Das Jahr ${J} fehlte dort noch, ebenso das BMF-Schreiben mit den Vordrucken für ${J}. Wer noch kein ELSTER-Zertifikat hat, sollte jetzt eins beantragen: Der Aktivierungsbrief kommt per Post.`,
+        `Am ${DFV_STAND} bot ELSTER für dieses Formular die Jahre 2022 bis ${V} an. Das Jahr ${J} fehlte dort noch. Die Vordrucke für ${J} hat das Bundesfinanzministerium am 22.12.${V} veröffentlicht, an der Berechnung ändert sich nichts. Wer noch kein ELSTER-Zertifikat hat, sollte jetzt eins beantragen: Der Aktivierungsbrief kommt per Post.`,
         `Läuft deine Verlängerung schon, stellst du keinen neuen Antrag. Monatszahler melden nur die neue Sondervorauszahlung an, bis zum ${datumDe(F.antragBis)}. Vierteljahreszahler tun gar nichts.`,
         `Zurücknehmen kannst du die Verlängerung jederzeit: Du erklärst dem Finanzamt, dass du sie nicht mehr in Anspruch nimmst (Anleitung USt 5 E). Eine schon gezahlte Sondervorauszahlung ziehst du dann in der letzten Voranmeldung ab, für die die Verlängerung noch gilt (§ 48 Abs. 4 UStDV).`,
       ],
@@ -433,7 +433,7 @@ export const dauerfristverlaengerungConfig: ToolConfig = {
     { to: "/tools/fse-wizard", label: "Fragebogen zur steuerlichen Erfassung ausfüllen" },
     { to: "/ratgeber/steuernummer-beantragen", label: "Steuernummer beantragen: Ablauf für Gründer" },
     { to: "/ust-id-beantragen", label: "USt-IdNr. beantragen" },
-    { to: "/tools/ust-rechner", label: "USt-Rechner: Brutto, Netto und § 13b" },
+    { to: "/tools/ust-rechner", label: "Umsatzsteuer-Rechner: netto und brutto umrechnen" },
     { to: "/vorlagen/antrag-stundung-finanzamt", label: "Vorlage: Stundungsantrag ans Finanzamt" },
   ],
   quellen: [
@@ -441,7 +441,7 @@ export const dauerfristverlaengerungConfig: ToolConfig = {
     { label: "§ 47 UStDV – Sondervorauszahlung: ein Elftel, Teiljahr, Gründung", url: Q.ustdv47 },
     { label: "§ 48 UStDV – Antrag, Frist, Anrechnung im letzten Voranmeldungszeitraum", url: Q.ustdv48 },
     { label: "§ 18 UStG – Voranmeldungszeitraum, 9.000-€-Grenze, Gründer (Satz 4 und 6)", url: Q.ustg18 },
-    { label: "BMF: Vordruckmuster USt 1 H und Anleitung USt 5 E für 2026 (Schreiben vom 29.12.2025, GZ III C 3 - S 7344/00039/007/036, mit amtlichem Beispiel)", url: Q.bmfVordrucke },
+    { label: "BMF: Vordruckmuster USt 1 H und Anleitung USt 5 E für 2027 (Schreiben vom 18.12.2026, GZ III C 3 - S 7344/00039/008/033, mit amtlichem Beispiel)", url: Q.bmfVordrucke },
     { label: "ELSTER: Formular Dauerfristverlängerung/Sondervorauszahlung (monatlich)", url: Q.elster },
     { label: "§ 18a UStG – Zusammenfassende Meldung", url: Q.ustg18a },
     { label: "§ 18j UStG – OSS-Erklärung", url: Q.ustg18j },
