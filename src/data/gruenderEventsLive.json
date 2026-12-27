@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T11:01:08.756Z",
+ "stand": "2026-12-27T11:12:33.398Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
@@ -7,52 +7,52 @@
    "verworfen": {
     "kommerzielle Online-Serie": 62
    },
-   "letzterErfolg": "2026-12-26T11:00:17.260Z"
+   "letzterErfolg": "2026-12-27T11:11:45.969Z"
   },
   "luma": {
    "ok": true,
-   "roh": 410,
+   "roh": 423,
    "verworfen": {
-    "nicht in Deutschland": 111,
-    "kein Gründer-/Tech-Bezug": 147
+    "nicht in Deutschland": 117,
+    "kein Gründer-/Tech-Bezug": 154
    },
-   "letzterErfolg": "2026-12-26T11:00:21.375Z"
+   "letzterErfolg": "2026-12-27T11:11:52.909Z"
   },
   "meetup": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-26T11:00:30.698Z"
+   "letzterErfolg": "2026-12-27T11:12:01.269Z"
   },
   "hackathonhub": {
    "ok": true,
-   "roh": 26,
+   "roh": 30,
    "verworfen": {},
-   "letzterErfolg": "2026-12-26T11:00:31.245Z"
+   "letzterErfolg": "2026-12-27T11:12:01.498Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 337,
+   "roh": 325,
    "verworfen": {},
-   "letzterErfolg": "2026-12-26T11:00:32.832Z"
+   "letzterErfolg": "2026-12-27T11:12:02.936Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-26T11:00:37.353Z"
+   "letzterErfolg": "2026-12-27T11:12:06.553Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 25,
    "verworfen": {},
-   "letzterErfolg": "2026-12-26T11:00:39.328Z"
+   "letzterErfolg": "2026-12-27T11:12:08.216Z"
   },
   "startupcity-hamburg": {
    "ok": true,
-   "roh": 13,
+   "roh": 12,
    "verworfen": {},
-   "letzterErfolg": "2026-12-26T11:00:40.341Z"
+   "letzterErfolg": "2026-12-27T11:12:08.932Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,49 +60,49 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-26T11:00:41.263Z"
+   "letzterErfolg": "2026-12-27T11:12:09.582Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-26T11:00:47.672Z"
+   "letzterErfolg": "2026-12-27T11:12:15.798Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-26T11:00:50.272Z"
+   "letzterErfolg": "2026-12-27T11:12:17.771Z"
   },
   "dev-events": {
    "ok": true,
    "roh": 93,
    "verworfen": {
-    "kein Gründer-/Tech-Bezug": 76
+    "kein Gründer-/Tech-Bezug": 77
    },
-   "letzterErfolg": "2026-12-26T11:00:53.723Z"
+   "letzterErfolg": "2026-12-27T11:12:20.388Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-26T11:01:08.746Z"
+   "letzterErfolg": "2026-12-27T11:12:33.386Z"
   }
  },
  "verworfen": {
-  "mehr als 9 Monate voraus": 15,
+  "mehr als 9 Monate voraus": 14,
   "vorbei": 53,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 96,
+  "Serientermin zusammengefasst": 95,
   "Dublette über Quellen": 8
  },
  "regionKorrektur": {
   "umbenannt": 14,
   "unbekannt": 0,
   "ueberStadt": 3,
-  "blieb_bund": 18
+  "blieb_bund": 17
  },
- "anzahl": 311,
+ "anzahl": 314,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -217,50 +217,6 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "luma-1q7dmwo",
-   "quelle": "luma",
-   "name": "Founders Running Club :: Berlin 🏃‍♀️🏃‍♂️",
-   "veranstalter": "Founders Running Club",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-26",
-   "kostenlos": true,
-   "url": "https://luma.com/founders-8ro1",
-   "kurz": "Event in Berlin, gelistet auf Luma (Founders Running Club).",
-   "entdeckt": "2026-12-16"
-  },
-  {
-   "slug": "gdg-1bmqi9g",
-   "quelle": "gdg",
-   "name": "AI Agentic Club: From Concept to Deployment - Scaling Multi-Agent Apps | Week 2",
-   "veranstalter": "GDG Ahlen",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Ahlen",
-   "region": "bund",
-   "datum": "2026-12-26",
-   "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-2/",
-   "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
-   "entdeckt": "2026-11-26"
-  },
-  {
-   "slug": "startupcity-hamburg-tz84qf",
-   "quelle": "startupcity-hamburg",
-   "name": "Founders Running Club Hamburg",
-   "veranstalter": "Startup City Hamburg",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2026-12-26",
-   "url": "https://startupcity.hamburg/news-events/events/founders-running-club-hamburg-26-12-26",
-   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
-   "weitereTermine": 1,
-   "entdeckt": "2026-10-11"
-  },
-  {
    "slug": "gruendungswoche-r7d2v4",
    "quelle": "gruendungswoche",
    "name": "Gründung aus der Arbeitslosigkeit",
@@ -320,6 +276,21 @@
    "entdeckt": "2026-12-17"
   },
   {
+   "slug": "luma-1q7dmwo",
+   "quelle": "luma",
+   "name": "Founders Running Club :: Berlin 🏃‍♀️🏃‍♂️",
+   "veranstalter": "Founders Running Club",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-02",
+   "kostenlos": true,
+   "url": "https://luma.com/founders-6wvr",
+   "kurz": "Event in Berlin, gelistet auf Luma (Founders Running Club).",
+   "entdeckt": "2026-12-16"
+  },
+  {
    "slug": "meetup-1gu53c3",
    "quelle": "meetup",
    "name": "agentic coding studio",
@@ -347,6 +318,20 @@
    "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-ai-agentic-club-from-concept-to-deployment-scaling-multi-agent-apps-week-3/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-26"
+  },
+  {
+   "slug": "startupcity-hamburg-tz84qf",
+   "quelle": "startupcity-hamburg",
+   "name": "Founders Running Club Hamburg",
+   "veranstalter": "Startup City Hamburg",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2027-01-02",
+   "url": "https://startupcity.hamburg/news-events/events/founders-running-club-hamburg-2-1-27",
+   "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
+   "entdeckt": "2026-10-11"
   },
   {
    "slug": "startplatz-l6c91l",
@@ -2786,6 +2771,22 @@
    "entdeckt": "2026-10-14"
   },
   {
+   "slug": "hackathonhub-1g6yuwd",
+   "quelle": "hackathonhub",
+   "name": "EDTH MSC 2027",
+   "veranstalter": "EuroDefenseTech (EDTH)",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-02-12",
+   "datumBis": "2027-02-14",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/edth-msc-2027-munich-2027",
+   "kurz": "EDTH MSC 2027 is a European defense and dual-use technology hackathon taking place in Munich in February 2027. More than 200 participants will develop innovative solutions for predefined or self-directed projects, suppor",
+   "entdeckt": "2026-12-27"
+  },
+  {
    "slug": "gdg-zgfdqx",
    "quelle": "gdg",
    "name": "Build with AI: TPU Learning Club | Week 2: Inside TPU Architecture Fundamentals",
@@ -2887,6 +2888,21 @@
    "url": "https://luma.com/eu1i29po",
    "kurz": "Event in Köln, gelistet auf Luma.",
    "entdeckt": "2026-12-16"
+  },
+  {
+   "slug": "hackathonhub-zl8vph",
+   "quelle": "hackathonhub",
+   "name": "Builders & Brews: Hack Edition Berlin",
+   "veranstalter": "Builders & Brews",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-02-17",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/builders-brews-hack-edition-berlin-berlin-2027",
+   "kurz": "Builders & Brews hosts a hands-on AI mini-hackathon in Berlin in partnership with Nebius and Tavily. Attendees receive cloud credits, form teams, and spend the afternoon building working AI prototypes over coffee. The ev",
+   "entdeckt": "2026-12-27"
   },
   {
    "slug": "munich-startup-crr5fx",
@@ -4240,6 +4256,22 @@
    "entdeckt": "2026-12-10"
   },
   {
+   "slug": "hackathonhub-h91qgz",
+   "quelle": "hackathonhub",
+   "name": "European Defense Tech Hackathon — Hamburg",
+   "veranstalter": "European Defense Tech (hosted by EY)",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2027-05-28",
+   "datumBis": "2027-05-30",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/european-defense-tech-hackathon-hamburg-hamburg-2027",
+   "kurz": "The European Defense Tech Hackathon brings together technologists, public sector representatives, investors, and operators to accelerate dual-use and defense innovation. Across 10 to 15 challenges, participants tackle mi",
+   "entdeckt": "2026-12-27"
+  },
+  {
    "slug": "munich-startup-1yumulr",
    "quelle": "munich-startup",
    "name": "Investorenkonferenz VentureCon Bioeconomy",
@@ -4444,6 +4476,22 @@
    "url": "https://www.munich-startup.de/events/tutorial-vielversprechende-geschaeftsidee-keine-zahlenden-kunden",
    "kurz": "Event in München – gelistet bei Munich Startup.",
    "entdeckt": "2026-11-03"
+  },
+  {
+   "slug": "hackathonhub-rklva3",
+   "quelle": "hackathonhub",
+   "name": "European Defense Tech Hackathon – Munich",
+   "veranstalter": "European Defense Tech Hub (EDTH)",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-06-25",
+   "datumBis": "2027-06-27",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/european-defense-tech-hackathon-munich-munich-2027",
+   "kurz": "The European Defense Tech Hackathon in Munich unites technologists, investors, and public sector operators to accelerate innovation in dual-use and defense technology. Participants can tackle curated challenges or develo",
+   "entdeckt": "2026-12-27"
   },
   {
    "slug": "dev-events-17qqudo",

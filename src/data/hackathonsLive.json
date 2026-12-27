@@ -1,53 +1,21 @@
 {
- "stand": "2026-12-26T11:05:01.221Z",
+ "stand": "2026-12-27T11:16:21.464Z",
  "quelle": {
   "ok": true,
-  "roh": 150,
-  "uebernommen": 16,
+  "roh": 146,
+  "uebernommen": 14,
   "verworfen": {
    "nur_einladung": 9,
    "vor_ort_fern": 63,
-   "frist_vorbei": 5,
-   "preis_unter_5000_usd": 53,
-   "kein_usd_betrag": 4,
+   "frist_vorbei": 6,
+   "preis_unter_5000_usd": 49,
+   "kein_usd_betrag": 5,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-26T11:05:01.220Z"
+  "letzterErfolg": "2026-12-27T11:16:21.463Z"
  },
- "anzahl": 16,
+ "anzahl": 14,
  "eintraege": [
-  {
-   "id": "devpost-32319",
-   "titel": "ForgeHacks December 2026",
-   "url": "https://forgehacks-december-2026.devpost.com/",
-   "ende": "2026-12-27",
-   "preisUsd": 33001,
-   "geldpreise": 7,
-   "anmeldungen": 2453,
-   "ort": "Online",
-   "veranstalter": "ForgeHacks",
-   "themen": [
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "Social Good"
-   ]
-  },
-  {
-   "id": "devpost-32395",
-   "titel": "checkpoint x lineage — unfinished business",
-   "url": "https://checkpoint-x-lineage.devpost.com/",
-   "ende": "2026-12-27",
-   "preisUsd": 25563,
-   "geldpreise": 7,
-   "anmeldungen": 173,
-   "ort": "Online",
-   "veranstalter": "Checkpoint",
-   "themen": [
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "Open Ended"
-   ]
-  },
   {
    "id": "devpost-32231",
    "titel": "Zyrelyx Global AI Hackathon",
@@ -55,7 +23,7 @@
    "ende": "2026-12-31",
    "preisUsd": 15000,
    "geldpreise": 3,
-   "anmeldungen": 1474,
+   "anmeldungen": 1529,
    "ort": "Online",
    "veranstalter": "Zyrelyx",
    "themen": [
@@ -71,7 +39,7 @@
    "ende": "2027-01-10",
    "preisUsd": 18221,
    "geldpreise": 8,
-   "anmeldungen": 429,
+   "anmeldungen": 442,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -87,7 +55,7 @@
    "ende": "2027-01-11",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 9399,
+   "anmeldungen": 9739,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -103,7 +71,7 @@
    "ende": "2027-01-12",
    "preisUsd": 25000,
    "geldpreise": 7,
-   "anmeldungen": 5985,
+   "anmeldungen": 6162,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -119,7 +87,7 @@
    "ende": "2027-01-17",
    "preisUsd": 98382,
    "geldpreise": 22,
-   "anmeldungen": 169,
+   "anmeldungen": 191,
    "ort": "Online",
    "veranstalter": "FrostByte",
    "themen": [
@@ -135,7 +103,7 @@
    "ende": "2027-01-19",
    "preisUsd": 67391,
    "geldpreise": 9,
-   "anmeldungen": 42,
+   "anmeldungen": 52,
    "ort": "Online",
    "veranstalter": "Neighborhood Hacks",
    "themen": [
@@ -150,8 +118,8 @@
    "url": "https://hackthefashion-global-26.devpost.com/",
    "ende": "2027-01-21",
    "preisUsd": 5000,
-   "geldpreise": 3,
-   "anmeldungen": 851,
+   "geldpreise": 1,
+   "anmeldungen": 872,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -167,7 +135,7 @@
    "ende": "2027-01-25",
    "preisUsd": 30000,
    "geldpreise": 5,
-   "anmeldungen": 8395,
+   "anmeldungen": 8730,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -183,7 +151,7 @@
    "ende": "2027-02-01",
    "preisUsd": 66000,
    "geldpreise": 31,
-   "anmeldungen": 2114,
+   "anmeldungen": 2176,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -199,7 +167,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 356,
+   "anmeldungen": 360,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -215,7 +183,7 @@
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 183,
+   "anmeldungen": 195,
    "ort": "Online",
    "veranstalter": "AI for Human Impact",
    "themen": [
@@ -231,7 +199,7 @@
    "ende": "2027-03-11",
    "preisUsd": 50000,
    "geldpreise": 4,
-   "anmeldungen": 2444,
+   "anmeldungen": 2644,
    "ort": "Online",
    "veranstalter": "nebius",
    "themen": [
@@ -247,7 +215,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 225,
+   "anmeldungen": 234,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -263,7 +231,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 394,
+   "anmeldungen": 434,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [
