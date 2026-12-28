@@ -32,6 +32,7 @@ const FREIE_TOOLS: Record<string, LazyExoticComponent<ComponentType<{ rahmen?: b
 // nicht indexiert. Netto/Brutto rechnet jetzt jeder direkt hier, die übrigen Fälle bleiben im Abo (AboStart darunter).
 const UstRechnerFrei = lazy(() => import("@/components/freetools/UstRechnerFrei"));
 const UstRechnerErklaerung = lazy(() => import("@/components/freetools/UstRechnerErklaerung"));
+const WeeeErklaerung = lazy(() => import("@/components/freetools/WeeeErklaerung"));
 const TEILFREI: Record<string, { bereich: string; name: string; kosten: string; aboSatz: string }> = {
   "ust-rechner": {
     bereich: "Steuern",
@@ -176,25 +177,32 @@ const ToolLanding = () => {
         trial && trial.frei && FREIE_TOOLS[trial.slug] ? (
           <FreiesTool slug={trial.slug} tool={trial} />
         ) : trial ? (
-          <section className="flex flex-col gap-4 rounded-2xl border border-brand-green/25 bg-brand-green-soft p-5 sm:flex-row sm:items-center sm:justify-between md:p-6">
-            <div className="flex items-start gap-3.5">
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-card text-brand-green shadow-card">
-                <Gift className="h-4 w-4" aria-hidden="true" />
-              </span>
-              <div>
-                <p className="font-semibold">{TRIAL_CLAIM}</p>
-                <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
-                  Kein Konto, keine E-Mail-Adresse, keine Zahlung: Du nutzt „{tool.title}" kostenlos und so oft du
-                  willst. Das Ergebnis siehst du sofort.
-                </p>
+          <>
+            <section className="flex flex-col gap-4 rounded-2xl border border-brand-green/25 bg-brand-green-soft p-5 sm:flex-row sm:items-center sm:justify-between md:p-6">
+              <div className="flex items-start gap-3.5">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-card text-brand-green shadow-card">
+                  <Gift className="h-4 w-4" aria-hidden="true" />
+                </span>
+                <div>
+                  <p className="font-semibold">{TRIAL_CLAIM}</p>
+                  <p className="mt-1 text-sm leading-relaxed text-muted-foreground">
+                    Kein Konto, keine E-Mail-Adresse, keine Zahlung: Du nutzt „{tool.title}" kostenlos und so oft du
+                    willst. Das Ergebnis siehst du sofort.
+                  </p>
+                </div>
               </div>
-            </div>
-            <Button asChild size="lg" className="h-11 shrink-0 gap-2 rounded-xl bg-gradient-primary font-semibold hover:opacity-95">
-              <Link to={trial.trialPath}>
-                Kostenlos prüfen <ArrowRight className="h-4 w-4" aria-hidden="true" />
-              </Link>
-            </Button>
-          </section>
+              <Button asChild size="lg" className="h-11 shrink-0 gap-2 rounded-xl bg-gradient-primary font-semibold hover:opacity-95">
+                <Link to={trial.trialPath}>
+                  Kostenlos prüfen <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                </Link>
+              </Button>
+            </section>
+            {trial.slug === "weee-check" && (
+              <Suspense fallback={null}>
+                <WeeeErklaerung />
+              </Suspense>
+            )}
+          </>
         ) : teilfrei ? (
           <>
             <Suspense fallback={<div className="h-96 animate-pulse rounded-2xl bg-secondary" aria-hidden="true" />}>

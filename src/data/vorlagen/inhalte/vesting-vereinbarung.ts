@@ -62,6 +62,7 @@ Nach jeder Abtretung oder Einziehung muss die Geschäftsführung eine neue Gesel
       },
       {
         titel: "Wann die Vesting-Vorlage nicht ausreicht",
+        verweis: { vor: "Ob sich eine Holding für deine Anteile lohnt, zeigt der Ratgeber", anker: "Holding-GmbH: Ablauf, Kosten, Steuern", pfad: "/ratgeber/holding-gmbh-gruenden" },
         text: `Die Vorlage bildet das marktübliche Gründer-Vesting ab. Sie reicht nicht, wenn
 
 - die Gesellschaft schon einen Investor hat; dann gehört Vesting in die Gesellschaftervereinbarung der Finanzierungsrunde mit abgestimmten Leaver-Definitionen,

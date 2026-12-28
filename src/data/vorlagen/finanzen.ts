@@ -315,7 +315,7 @@ export const VORLAGEN_FINANZEN: Vorlage[] = [
     seo: {
       title: "Quittung Vorlage kostenlos (Word & PDF) | GründerX",
       description:
-        "Quittung als kostenlose Vorlage nach § 368 BGB: Zahlungseingang, Teilzahlung oder Übergabe einer Sache. Mit Hinweisen zu Kassenbuch und Bargeldgrenze.",
+        "Quittung als Vorlage für Word und als PDF, kostenlos: für Barzahlung, Teilzahlung oder Übergabe einer Sache, mit allen Pflichtangaben bis 250 € brutto.",
     },
     stand: "2026-10",
     inhalt: () => import("./inhalte/quittung"),

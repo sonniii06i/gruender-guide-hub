@@ -62,6 +62,7 @@ Steuerlich prüft das Finanzamt den Fremdvergleich. Zinsen beim Gesellschafter m
       },
       {
         titel: "Wann die Vorlage nicht ausreicht",
+        verweis: { vor: "Wie Mutter- und Tochtergesellschaft aufgebaut sind und ab wann sich das rechnet, zeigt der Ratgeber", anker: "Holding-GmbH gründen", pfad: "/ratgeber/holding-gmbh-gruenden" },
         text: `Für den Normalfall, also ein Gründer leiht seiner UG oder GmbH einen fünfstelligen Betrag zu marktüblichen Konditionen, reicht das Muster. Hol dir Beratung, wenn
 
 - die Gesellschaft bereits in der Krise ist oder die Hälfte des Stammkapitals verloren hat; dann geht es um Insolvenzantragspflicht, und der Rangrücktritt muss mit Steuerberater oder Anwalt abgestimmt werden,
