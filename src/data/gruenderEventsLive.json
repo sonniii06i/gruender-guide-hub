@@ -1,78 +1,78 @@
 {
- "stand": "2026-12-27T11:12:33.398Z",
+ "stand": "2026-12-28T13:13:33.765Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 133,
+   "roh": 131,
    "verworfen": {
-    "kommerzielle Online-Serie": 62
+    "kommerzielle Online-Serie": 61
    },
-   "letzterErfolg": "2026-12-27T11:11:45.969Z"
+   "letzterErfolg": "2026-12-28T13:12:45.832Z"
   },
   "luma": {
    "ok": true,
-   "roh": 423,
+   "roh": 444,
    "verworfen": {
-    "nicht in Deutschland": 117,
-    "kein Gründer-/Tech-Bezug": 154
+    "nicht in Deutschland": 129,
+    "kein Gründer-/Tech-Bezug": 157
    },
-   "letzterErfolg": "2026-12-27T11:11:52.909Z"
+   "letzterErfolg": "2026-12-28T13:12:50.244Z"
   },
   "meetup": {
    "ok": true,
-   "roh": 41,
+   "roh": 42,
    "verworfen": {},
-   "letzterErfolg": "2026-12-27T11:12:01.269Z"
+   "letzterErfolg": "2026-12-28T13:12:59.782Z"
   },
   "hackathonhub": {
    "ok": true,
-   "roh": 30,
+   "roh": 40,
    "verworfen": {},
-   "letzterErfolg": "2026-12-27T11:12:01.498Z"
+   "letzterErfolg": "2026-12-28T13:13:00.267Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 325,
+   "roh": 316,
    "verworfen": {},
-   "letzterErfolg": "2026-12-27T11:12:02.936Z"
+   "letzterErfolg": "2026-12-28T13:13:02.147Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-27T11:12:06.553Z"
+   "letzterErfolg": "2026-12-28T13:13:06.392Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 25,
    "verworfen": {},
-   "letzterErfolg": "2026-12-27T11:12:08.216Z"
+   "letzterErfolg": "2026-12-28T13:13:08.546Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 12,
    "verworfen": {},
-   "letzterErfolg": "2026-12-27T11:12:08.932Z"
+   "letzterErfolg": "2026-12-28T13:13:09.318Z"
   },
   "startup-bw": {
    "ok": true,
-   "roh": 13,
+   "roh": 14,
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-27T11:12:09.582Z"
+   "letzterErfolg": "2026-12-28T13:13:10.297Z"
   },
   "starthub-hessen": {
    "ok": true,
-   "roh": 41,
+   "roh": 42,
    "verworfen": {},
-   "letzterErfolg": "2026-12-27T11:12:15.798Z"
+   "letzterErfolg": "2026-12-28T13:13:16.026Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-27T11:12:17.771Z"
+   "letzterErfolg": "2026-12-28T13:13:18.030Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,29 +80,29 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 77
    },
-   "letzterErfolg": "2026-12-27T11:12:20.388Z"
+   "letzterErfolg": "2026-12-28T13:13:21.165Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-27T11:12:33.386Z"
+   "letzterErfolg": "2026-12-28T13:13:33.755Z"
   }
  },
  "verworfen": {
   "mehr als 9 Monate voraus": 14,
   "vorbei": 53,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 95,
+  "Serientermin zusammengefasst": 94,
   "Dublette über Quellen": 8
  },
  "regionKorrektur": {
   "umbenannt": 14,
   "unbekannt": 0,
   "ueberStadt": 3,
-  "blieb_bund": 17
+  "blieb_bund": 20
  },
- "anzahl": 314,
+ "anzahl": 328,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -217,21 +217,6 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "gruendungswoche-r7d2v4",
-   "quelle": "gruendungswoche",
-   "name": "Gründung aus der Arbeitslosigkeit",
-   "veranstalter": "k&k Consulting",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-28",
-   "weitereTermine": 6,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-aus-der-arbeitslosigkeit-6/",
-   "kurz": "Veranstaltung von k&k Consulting – online.",
-   "entdeckt": "2026-12-23"
-  },
-  {
    "slug": "gruendungswoche-lh61rw",
    "quelle": "gruendungswoche",
    "name": "✨ KI-Business-Starter-Challenge: In 5 Tagen vom Herzensthema zum eigenen Angebot",
@@ -245,6 +230,21 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ki-business-starter-challenge-in-5-tagen-vom-herzensthema-zum-eigenen-angebot/",
    "kurz": "Veranstaltung von Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com – online.",
    "entdeckt": "2026-12-01"
+  },
+  {
+   "slug": "gruendungswoche-r7d2v4",
+   "quelle": "gruendungswoche",
+   "name": "Gründung aus der Arbeitslosigkeit",
+   "veranstalter": "k&k Consulting",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-29",
+   "weitereTermine": 5,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-aus-der-arbeitslosigkeit-6/",
+   "kurz": "Veranstaltung von k&k Consulting – online.",
+   "entdeckt": "2026-12-23"
   },
   {
    "slug": "meetup-1wkynyh",
@@ -556,6 +556,20 @@
    "kurz": "Event in Hamburg – gelistet bei Startup City Hamburg.",
    "weitereTermine": 3,
    "entdeckt": "2026-10-10"
+  },
+  {
+   "slug": "startup-bw-5mohdf",
+   "quelle": "startup-bw",
+   "name": "YFN Day One 2027",
+   "veranstalter": "Start-up BW (Landeskalender)",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Baden-Württemberg",
+   "region": "BW",
+   "datum": "2027-01-08",
+   "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/greentech-bw-techtalk-marketing-spezial-i",
+   "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
+   "entdeckt": "2026-12-28"
   },
   {
    "slug": "luma-e79yxn",
@@ -1757,6 +1771,21 @@
    "entdeckt": "2026-11-06"
   },
   {
+   "slug": "luma-1nqdq2q",
+   "quelle": "luma",
+   "name": "Female Founders Breakfast: Berlin",
+   "veranstalter": "Female Founders Breakfast — Europe",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-23",
+   "kostenlos": false,
+   "url": "https://luma.com/7pw4fput",
+   "kurz": "Event in Berlin, gelistet auf Luma (Female Founders Breakfast — Europe).",
+   "entdeckt": "2026-12-28"
+  },
+  {
    "slug": "luma-1f7feyn",
    "quelle": "luma",
    "name": "SPECIAL: Founders Court x Founders Running Club | Run + Networking",
@@ -2323,6 +2352,20 @@
    "entdeckt": "2026-12-21"
   },
   {
+   "slug": "starthub-hessen-1lroy58",
+   "quelle": "starthub-hessen",
+   "name": "AppliedIdea-Preisverleihung 2027",
+   "veranstalter": "StartHub Hessen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hessen",
+   "region": "HE",
+   "datum": "2027-01-28",
+   "url": "https://www.starthub-hessen.de/de/events/applied-ideas-preisverleihung-2027/",
+   "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
+   "entdeckt": "2026-12-28"
+  },
+  {
    "slug": "luma-1i6wk3q",
    "quelle": "luma",
    "name": "Grok Build x Build Days Frankfurt - Jan. 29",
@@ -2368,6 +2411,100 @@
    "entdeckt": "2026-12-11"
   },
   {
+   "slug": "meetup-1gtwgrc",
+   "quelle": "meetup",
+   "name": "Graphtron: Physical AI Hackathon Berlin",
+   "veranstalter": "Global AI Berlin",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-29",
+   "url": "https://www.meetup.com/global-ai-berlin/events/317989599/",
+   "kurz": "Treffen der Meetup-Gruppe Global AI Berlin.",
+   "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "hackathonhub-1dtlpcq",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 goes THE LÄND: Toolbox Bodensee",
+   "veranstalter": "Toolbox Bodensee e.V. / Spieleentwicklung Bodensee",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Markdorf",
+   "region": "bund",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-toolbox-bodensee-markdorf-2027",
+   "kurz": "This local Global Game Jam 2027 event is hosted by Toolbox Bodensee in collaboration with the regional game development community. Over the course of a weekend, participants can create video games or board games on-site ",
+   "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "hackathonhub-1k4cuyw",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 goes THE LÄND: HHN TechCampus",
+   "veranstalter": "Hochschule Heilbronn / MFG Baden-Württemberg",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Heilbronn",
+   "region": "BW",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-hhn-techcampus-heilbronn-2027",
+   "kurz": "GGJ27 goes THE LÄND at HHN TechCampus is a 48-hour event held as part of the worldwide Global Game Jam. Over the course of one weekend, participants of all experience levels team up to create their own video games and pr",
+   "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "hackathonhub-1pax3cv",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 Goes THE LÄND: Southern Baden",
+   "veranstalter": "Hochschule Furtwangen & Hochschule Offenburg",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Furtwangen",
+   "region": "bund",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-sudbaden-furtwangen-2027",
+   "kurz": "This game jam brings together up to 150 participants to create imaginative games in just 48 hours. Teams receive support from experienced mentors, with meals, drinks, and separate sleeping areas provided. Organized by Fu",
+   "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "hackathonhub-mvjqyp",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 goes THE LÄND: Ludwigsburg",
+   "veranstalter": "Kokolores Creative Collective e.V. & Tinkertank",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Ludwigsburg",
+   "region": "BW",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-ludwigsburg-ludwigsburg-2027",
+   "kurz": "Game enthusiasts will gather in Ludwigsburg for a 48-hour Global Game Jam organized by Kokolores Creative Collective and Tinkertank. Participants can create digital or fully analog games and prototypes in the makerspace ",
+   "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "hackathonhub-16v4kd4",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 Goes THE LÄND: RWU University of Applied Sciences Weingarten",
+   "veranstalter": "Hochschule Ravensburg-Weingarten (RWU) & Phantompetal Studio",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Weingarten",
+   "region": "bund",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-rwu-hochschule-weingarten-weingarten-2027",
+   "kurz": "As part of Global Game Jam 2027, RWU University of Applied Sciences Weingarten is hosting a creative 48-hour game development weekend. After the secret theme is revealed, participants of all experience levels will form t",
+   "entdeckt": "2026-12-28"
+  },
+  {
    "slug": "hackathonhub-dukm6a",
    "quelle": "hackathonhub",
    "name": "MongoDB Virtual Developer Day: AI in Practice with Anthropic",
@@ -2381,6 +2518,38 @@
    "url": "https://hackathonhub.eu/events/mongodb-virtual-developer-day-ai-in-practice-with-anthropic-2027",
    "kurz": "The MongoDB Virtual Developer Day is a half-day online event hosted in collaboration with Anthropic, exploring the end-to-end lifecycle of an AI support application from initial prompting to runtime monitoring. Core tech",
    "entdeckt": "2026-12-11"
+  },
+  {
+   "slug": "hackathonhub-15jkrp7",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 goes THE LÄND: KIT GameJam Karlsruhe",
+   "veranstalter": "KIT GameJam",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Karlsruhe",
+   "region": "BW",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-kit-gamejam-karlsruhe-karlsruhe-2027",
+   "kurz": "As part of the worldwide Global Game Jam, the KIT GameJam invites creators to build a playable video game from scratch over the course of a weekend. Participants collaborate on game mechanics, visual assets, storytelling",
+   "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "hackathonhub-46pk3y",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 goes THE LÄND: Stadtbibliothek Stuttgart",
+   "veranstalter": "Chasing Carrots, Stadtbibliothek Stuttgart",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Stuttgart",
+   "region": "BW",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": false,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-stadtbibliothek-stuttgart-stuttgart-2027",
+   "kurz": "The Stuttgart City Library hosts the in-person Global Game Jam 2027 in cooperation with Chasing Carrots. Over the course of 48 hours, participants collaborate to create innovative games based on a shared global theme. Th",
+   "entdeckt": "2026-12-28"
   },
   {
    "slug": "starthub-hessen-1dtuvo",
@@ -2600,6 +2769,21 @@
    "entdeckt": "2026-10-14"
   },
   {
+   "slug": "hackathonhub-1ksfq1n",
+   "quelle": "hackathonhub",
+   "name": "DPRG AI Hackathon 2027",
+   "veranstalter": "Deutsche Public Relations Gesellschaft e.V. (DPRG)",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Darmstadt",
+   "region": "HE",
+   "datum": "2027-02-04",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/dprg-ki-hackathon-2027-darmstadt-2027",
+   "kurz": "The DPRG AI Hackathon 2027 brings communications professionals and students together at Merck in Darmstadt to develop practical AI solutions. No prior experience is required, and participants will work in teams to create",
+   "entdeckt": "2026-12-28"
+  },
+  {
    "slug": "munich-startup-mi5k2j",
    "quelle": "munich-startup",
    "name": "Tutorial: Wandeldarlehen und SAFE für Startups – Überblick der Anwendungsfälle in der Praxis",
@@ -2814,6 +2998,22 @@
    "url": "https://luma.com/zodzw9y6",
    "kurz": "Event in Oberursel (Taunus), gelistet auf Luma.",
    "entdeckt": "2026-12-20"
+  },
+  {
+   "slug": "hackathonhub-1g6milh",
+   "quelle": "hackathonhub",
+   "name": "Industrial AI Hackathon",
+   "veranstalter": "AI Factory Austria AI:AT & Austrian Scientific Computing (ASC) & OI4",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-02-16",
+   "datumBis": "2027-02-17",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/industrial-ai-hackathon-munich-2027",
+   "kurz": "The Industrial AI Hackathon invites participants to develop practical industrial AI solutions across three dedicated tracks. Developers gain access to cutting-edge hardware, from supercomputer GPU nodes to edge devices, ",
+   "entdeckt": "2026-12-28"
   },
   {
    "slug": "munich-startup-qngasv",
@@ -3395,6 +3595,22 @@
    "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-5-pytorch-amp-keras-3-on-cloud-tpus/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-20"
+  },
+  {
+   "slug": "hackathonhub-1us2fxk",
+   "quelle": "hackathonhub",
+   "name": "Quantum Ideas Factory 2027",
+   "veranstalter": "Abbe Center of Photonics (ACP Jena) / University of Jena",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Jena",
+   "region": "TH",
+   "datum": "2027-03-07",
+   "datumBis": "2027-03-10",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/quantum-ideas-factory-2027-jena-2027",
+   "kurz": "Quantum Ideas Factory 2027 is a four-day scientific hackathon in Jena, Germany, bringing together 40 participants to tackle real-world challenges in quantum science and technology. Working in small interdisciplinary team",
+   "entdeckt": "2026-12-28"
   },
   {
    "slug": "gruendungswoche-1wag0si",
@@ -4131,7 +4347,7 @@
    "ort": "Frankfurt am Main",
    "region": "HE",
    "datum": "2027-05-06",
-   "kostenlos": true,
+   "kostenlos": false,
    "url": "https://luma.com/spfuz7mf",
    "kurz": "Event in Frankfurt am Main, gelistet auf Luma (Venture Capital World Summit).",
    "entdeckt": "2026-11-22"
