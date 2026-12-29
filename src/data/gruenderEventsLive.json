@@ -1,58 +1,58 @@
 {
- "stand": "2026-12-28T13:13:33.765Z",
+ "stand": "2026-12-29T12:38:24.982Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 131,
+   "roh": 129,
    "verworfen": {
-    "kommerzielle Online-Serie": 61
+    "kommerzielle Online-Serie": 55
    },
-   "letzterErfolg": "2026-12-28T13:12:45.832Z"
+   "letzterErfolg": "2026-12-29T12:37:34.718Z"
   },
   "luma": {
    "ok": true,
-   "roh": 444,
+   "roh": 459,
    "verworfen": {
     "nicht in Deutschland": 129,
-    "kein Gründer-/Tech-Bezug": 157
+    "kein Gründer-/Tech-Bezug": 164
    },
-   "letzterErfolg": "2026-12-28T13:12:50.244Z"
+   "letzterErfolg": "2026-12-29T12:37:37.371Z"
   },
   "meetup": {
    "ok": true,
    "roh": 42,
    "verworfen": {},
-   "letzterErfolg": "2026-12-28T13:12:59.782Z"
+   "letzterErfolg": "2026-12-29T12:37:46.786Z"
   },
   "hackathonhub": {
    "ok": true,
-   "roh": 40,
+   "roh": 39,
    "verworfen": {},
-   "letzterErfolg": "2026-12-28T13:13:00.267Z"
+   "letzterErfolg": "2026-12-29T12:37:47.046Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 316,
+   "roh": 323,
    "verworfen": {},
-   "letzterErfolg": "2026-12-28T13:13:02.147Z"
+   "letzterErfolg": "2026-12-29T12:37:48.664Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-28T13:13:06.392Z"
+   "letzterErfolg": "2026-12-29T12:37:53.218Z"
   },
   "startplatz": {
    "ok": true,
-   "roh": 25,
+   "roh": 27,
    "verworfen": {},
-   "letzterErfolg": "2026-12-28T13:13:08.546Z"
+   "letzterErfolg": "2026-12-29T12:37:55.250Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 12,
    "verworfen": {},
-   "letzterErfolg": "2026-12-28T13:13:09.318Z"
+   "letzterErfolg": "2026-12-29T12:37:56.337Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-28T13:13:10.297Z"
+   "letzterErfolg": "2026-12-29T12:37:57.486Z"
   },
   "starthub-hessen": {
    "ok": true,
-   "roh": 42,
+   "roh": 44,
    "verworfen": {},
-   "letzterErfolg": "2026-12-28T13:13:16.026Z"
+   "letzterErfolg": "2026-12-29T12:38:04.487Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-28T13:13:18.030Z"
+   "letzterErfolg": "2026-12-29T12:38:06.860Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,20 +80,20 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 77
    },
-   "letzterErfolg": "2026-12-28T13:13:21.165Z"
+   "letzterErfolg": "2026-12-29T12:38:10.232Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-28T13:13:33.755Z"
+   "letzterErfolg": "2026-12-29T12:38:24.969Z"
   }
  },
  "verworfen": {
+  "vorbei": 54,
   "mehr als 9 Monate voraus": 14,
-  "vorbei": 53,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 94,
+  "Serientermin zusammengefasst": 98,
   "Dublette über Quellen": 8
  },
  "regionKorrektur": {
@@ -102,7 +102,7 @@
   "ueberStadt": 3,
   "blieb_bund": 20
  },
- "anzahl": 328,
+ "anzahl": 331,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -217,36 +217,6 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "gruendungswoche-lh61rw",
-   "quelle": "gruendungswoche",
-   "name": "✨ KI-Business-Starter-Challenge: In 5 Tagen vom Herzensthema zum eigenen Angebot",
-   "veranstalter": "Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-28",
-   "weitereTermine": 1,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ki-business-starter-challenge-in-5-tagen-vom-herzensthema-zum-eigenen-angebot/",
-   "kurz": "Veranstaltung von Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com – online.",
-   "entdeckt": "2026-12-01"
-  },
-  {
-   "slug": "gruendungswoche-r7d2v4",
-   "quelle": "gruendungswoche",
-   "name": "Gründung aus der Arbeitslosigkeit",
-   "veranstalter": "k&k Consulting",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-29",
-   "weitereTermine": 5,
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-aus-der-arbeitslosigkeit-6/",
-   "kurz": "Veranstaltung von k&k Consulting – online.",
-   "entdeckt": "2026-12-23"
-  },
-  {
    "slug": "meetup-1wkynyh",
    "quelle": "meetup",
    "name": "Build Your AI Startup in 2027: Ask Founder Institute Anything",
@@ -274,6 +244,21 @@
    "kurz": "Online-Event – gelistet bei Munich Startup.",
    "weitereTermine": 4,
    "entdeckt": "2026-12-17"
+  },
+  {
+   "slug": "gruendungswoche-r7d2v4",
+   "quelle": "gruendungswoche",
+   "name": "Gründung aus der Arbeitslosigkeit",
+   "veranstalter": "k&k Consulting",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2026-12-30",
+   "weitereTermine": 3,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-aus-der-arbeitslosigkeit-6/",
+   "kurz": "Veranstaltung von k&k Consulting – online.",
+   "entdeckt": "2026-12-23"
   },
   {
    "slug": "luma-1q7dmwo",
@@ -334,6 +319,21 @@
    "entdeckt": "2026-10-11"
   },
   {
+   "slug": "gruendungswoche-lh61rw",
+   "quelle": "gruendungswoche",
+   "name": "✨ KI-Business-Starter-Challenge: In 5 Tagen vom Herzensthema zum eigenen Angebot",
+   "veranstalter": "Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-01-04",
+   "datumBis": "2027-01-08",
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/ki-business-starter-challenge-in-5-tagen-vom-herzensthema-zum-eigenen-angebot/",
+   "kurz": "Veranstaltung von Mentoring-Marktplatz für persönliche und berufliche Ziele HelloPassion.com – online.",
+   "entdeckt": "2026-12-01"
+  },
+  {
    "slug": "startplatz-l6c91l",
    "quelle": "startplatz",
    "name": "Weiterbildung zum KI Manager - Vollzeit",
@@ -345,13 +345,28 @@
    "datum": "2027-01-04",
    "url": "https://www.startplatz.de/event/weiterbildung-ki-manager-vollzeit/2027-01-04",
    "kurz": "Online-Event – gelistet bei STARTPLATZ.",
-   "weitereTermine": 1,
+   "weitereTermine": 2,
    "entdeckt": "2026-12-01"
   },
   {
-   "slug": "luma-1iva5ru",
+   "slug": "gruendungswoche-v0sa2p",
+   "quelle": "gruendungswoche",
+   "name": "Strategiegespräch um Ihr Unternehmen zukunftsfähig aufzustellen",
+   "veranstalter": "Peter Haas - Coach für Unternehmen in Bewegung",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-01-05",
+   "weitereTermine": 8,
+   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/strategiegespraech-um-ihr-unternehmen-zukunftsfaehig-aufzustellen-1/",
+   "kurz": "Veranstaltung von Peter Haas - Coach für Unternehmen in Bewegung – online.",
+   "entdeckt": "2026-12-29"
+  },
+  {
+   "slug": "luma-1e3kh6r",
    "quelle": "luma",
-   "name": "Claude Meetup Januar",
+   "name": "Vom Prompt zum Projekt: So arbeiten wir 2027 mit Claude",
    "veranstalter": "Agentic AI Community Frankfurt",
    "art": "netzwerk",
    "format": "vor-ort",
@@ -361,7 +376,7 @@
    "kostenlos": true,
    "url": "https://luma.com/ynexf0n3",
    "kurz": "Event in Frankfurt am Main, gelistet auf Luma (Agentic AI Community Frankfurt).",
-   "entdeckt": "2026-12-03"
+   "entdeckt": "2026-12-29"
   },
   {
    "slug": "meetup-m77bbh",
@@ -874,22 +889,6 @@
    "entdeckt": "2026-12-09"
   },
   {
-   "slug": "hackathonhub-ubl4c5",
-   "quelle": "hackathonhub",
-   "name": "AI4Life Hackathon - Season One",
-   "veranstalter": "AI4Life",
-   "art": "hackathon",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2027-01-13",
-   "datumBis": "2027-01-14",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/ai4life-hackathon-season-one-2027",
-   "kurz": "The AI4Life Hackathon is an open online competition focusing on AI-driven drug discovery. In its inaugural season, participants tackle a real-world medicinal chemistry problem: scaffold optimization for the KRAS oncogene",
-   "entdeckt": "2026-12-11"
-  },
-  {
    "slug": "hackathonhub-1sbktyi",
    "quelle": "hackathonhub",
    "name": "Legal AI Buildathon",
@@ -945,7 +944,7 @@
    "datum": "2027-01-13",
    "url": "https://www.startplatz.de/event/weiterbildung-ai-automation-engineer-vollzeit/2027-01-13",
    "kurz": "Online-Event – gelistet bei STARTPLATZ.",
-   "weitereTermine": 1,
+   "weitereTermine": 2,
    "entdeckt": "2026-12-13"
   },
   {
@@ -1514,6 +1513,20 @@
    "entdeckt": "2026-12-21"
   },
   {
+   "slug": "starthub-hessen-1gnuwvg",
+   "quelle": "starthub-hessen",
+   "name": "KI-Trends 2027: Vom Silicon Valley nach Hessen",
+   "veranstalter": "StartHub Hessen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hessen",
+   "region": "HE",
+   "datum": "2027-01-20",
+   "url": "https://www.starthub-hessen.de/de/events/ki-trends-2027-vom-silicon-valley-nach-hessen/",
+   "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
+   "entdeckt": "2026-12-29"
+  },
+  {
    "slug": "gruendungswoche-wr9p5v",
    "quelle": "gruendungswoche",
    "name": "GründerForum: Gründen in Hotellerie & Gastronomie 21. Januar 2027",
@@ -1725,6 +1738,21 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/existenzgruendungsseminar-kompakt-sicher-mit-gutem-gefuehl-starten-2/",
    "kurz": "Veranstaltung von gruenderberatungen.de in Weiterstadt Gräfenhausen.",
    "entdeckt": "2026-10-22"
+  },
+  {
+   "slug": "luma-12hq24q",
+   "quelle": "luma",
+   "name": "Female Founders Breakfast: Munich",
+   "veranstalter": "Female Founders Breakfast — Europe",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-01-22",
+   "kostenlos": false,
+   "url": "https://luma.com/badv550g",
+   "kurz": "Event in München, gelistet auf Luma (Female Founders Breakfast — Europe).",
+   "entdeckt": "2026-12-29"
   },
   {
    "slug": "hackathonhub-12mwmzj",
@@ -2425,6 +2453,22 @@
    "entdeckt": "2026-12-28"
   },
   {
+   "slug": "hackathonhub-mvjqyp",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 goes THE LÄND: Ludwigsburg",
+   "veranstalter": "Kokolores Creative Collective e.V. & Tinkertank",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Ludwigsburg",
+   "region": "BW",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-ludwigsburg-ludwigsburg-2027",
+   "kurz": "Game enthusiasts will gather in Ludwigsburg for a 48-hour Global Game Jam organized by Kokolores Creative Collective and Tinkertank. Participants can create digital or fully analog games and prototypes in the makerspace ",
+   "entdeckt": "2026-12-28"
+  },
+  {
    "slug": "hackathonhub-1dtlpcq",
    "quelle": "hackathonhub",
    "name": "GGJ27 goes THE LÄND: Toolbox Bodensee",
@@ -2441,19 +2485,19 @@
    "entdeckt": "2026-12-28"
   },
   {
-   "slug": "hackathonhub-1k4cuyw",
+   "slug": "hackathonhub-16v4kd4",
    "quelle": "hackathonhub",
-   "name": "GGJ27 goes THE LÄND: HHN TechCampus",
-   "veranstalter": "Hochschule Heilbronn / MFG Baden-Württemberg",
+   "name": "GGJ27 Goes THE LÄND: RWU University of Applied Sciences Weingarten",
+   "veranstalter": "Hochschule Ravensburg-Weingarten (RWU) & Phantompetal Studio",
    "art": "hackathon",
    "format": "vor-ort",
-   "ort": "Heilbronn",
-   "region": "BW",
+   "ort": "Weingarten",
+   "region": "bund",
    "datum": "2027-01-29",
    "datumBis": "2027-01-31",
    "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-hhn-techcampus-heilbronn-2027",
-   "kurz": "GGJ27 goes THE LÄND at HHN TechCampus is a 48-hour event held as part of the worldwide Global Game Jam. Over the course of one weekend, participants of all experience levels team up to create their own video games and pr",
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-rwu-hochschule-weingarten-weingarten-2027",
+   "kurz": "As part of Global Game Jam 2027, RWU University of Applied Sciences Weingarten is hosting a creative 48-hour game development weekend. After the secret theme is revealed, participants of all experience levels will form t",
    "entdeckt": "2026-12-28"
   },
   {
@@ -2473,35 +2517,19 @@
    "entdeckt": "2026-12-28"
   },
   {
-   "slug": "hackathonhub-mvjqyp",
+   "slug": "hackathonhub-1k4cuyw",
    "quelle": "hackathonhub",
-   "name": "GGJ27 goes THE LÄND: Ludwigsburg",
-   "veranstalter": "Kokolores Creative Collective e.V. & Tinkertank",
+   "name": "GGJ27 goes THE LÄND: HHN TechCampus",
+   "veranstalter": "Hochschule Heilbronn / MFG Baden-Württemberg",
    "art": "hackathon",
    "format": "vor-ort",
-   "ort": "Ludwigsburg",
+   "ort": "Heilbronn",
    "region": "BW",
    "datum": "2027-01-29",
    "datumBis": "2027-01-31",
    "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-ludwigsburg-ludwigsburg-2027",
-   "kurz": "Game enthusiasts will gather in Ludwigsburg for a 48-hour Global Game Jam organized by Kokolores Creative Collective and Tinkertank. Participants can create digital or fully analog games and prototypes in the makerspace ",
-   "entdeckt": "2026-12-28"
-  },
-  {
-   "slug": "hackathonhub-16v4kd4",
-   "quelle": "hackathonhub",
-   "name": "GGJ27 Goes THE LÄND: RWU University of Applied Sciences Weingarten",
-   "veranstalter": "Hochschule Ravensburg-Weingarten (RWU) & Phantompetal Studio",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Weingarten",
-   "region": "bund",
-   "datum": "2027-01-29",
-   "datumBis": "2027-01-31",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-rwu-hochschule-weingarten-weingarten-2027",
-   "kurz": "As part of Global Game Jam 2027, RWU University of Applied Sciences Weingarten is hosting a creative 48-hour game development weekend. After the secret theme is revealed, participants of all experience levels will form t",
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-hhn-techcampus-heilbronn-2027",
+   "kurz": "GGJ27 goes THE LÄND at HHN TechCampus is a 48-hour event held as part of the worldwide Global Game Jam. Over the course of one weekend, participants of all experience levels team up to create their own video games and pr",
    "entdeckt": "2026-12-28"
   },
   {
@@ -3495,6 +3523,20 @@
    "url": "https://gdg.community.dev/events/details/google-gdg-ahlen-presents-build-with-ai-tpu-learning-club-week-4-ai-frameworks-amp-openxla-on-cloud-tpu/",
    "kurz": "Event in Ahlen – gelistet bei Google Developer Groups.",
    "entdeckt": "2026-11-20"
+  },
+  {
+   "slug": "starthub-hessen-1yu6lcb",
+   "quelle": "starthub-hessen",
+   "name": "groundr Pitch Night 2027",
+   "veranstalter": "StartHub Hessen",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hessen",
+   "region": "HE",
+   "datum": "2027-03-01",
+   "url": "https://www.starthub-hessen.de/de/events/groundr-pitch-night-2027/",
+   "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
+   "entdeckt": "2026-12-29"
   },
   {
    "slug": "gruendungswoche-1tayah",

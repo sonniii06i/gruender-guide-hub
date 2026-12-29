@@ -1,23 +1,23 @@
 {
- "stand": "2026-12-28T13:15:09.937Z",
+ "stand": "2026-12-29T12:40:46.829Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-28T13:13:36.071Z"
+   "letzterErfolg": "2026-12-29T12:38:28.007Z"
   },
   "eu-calls": {
    "ok": true,
-   "roh": 1260,
+   "roh": 1258,
    "uebernommen": 30,
    "verworfen": {
     "Frist vorbei (Status noch offen)": 623,
-    "kein KMU-/Startup-Bezug": 519,
+    "kein KMU-/Startup-Bezug": 518,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-28T13:13:51.527Z"
+   "letzterErfolg": "2026-12-29T12:38:45.832Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,7 +27,7 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 25
    },
-   "letzterErfolg": "2026-12-28T13:13:54.131Z"
+   "letzterErfolg": "2026-12-29T12:38:48.846Z"
   },
   "ausschreibungen": {
    "ok": false,
@@ -38,26 +38,26 @@
   "recht": {
    "ok": true,
    "roh": 500,
-   "uebernommen": 9,
+   "uebernommen": 11,
    "verworfen": {
-    "kein Gründer-Bezug": 93,
-    "älter als 45 Tage": 398
+    "kein Gründer-Bezug": 94,
+    "älter als 45 Tage": 395
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-28T13:14:52.415Z"
+   "letzterErfolg": "2026-12-29T12:40:27.636Z"
   },
   "messen": {
    "ok": true,
-   "roh": 234,
+   "roh": 236,
    "uebernommen": 3,
    "verworfen": {
-    "Karriere-/Bildungsmesse": 202,
+    "Karriere-/Bildungsmesse": 204,
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-28T13:15:09.926Z"
+   "letzterErfolg": "2026-12-29T12:40:46.815Z"
   }
  },
  "anzahl": 198,
@@ -207,38 +207,6 @@
    "entdeckt": "2026-12-22"
   },
   {
-   "id": "ausschreibungen-v0nwjq",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Cateringdienstleistungen für die Wiedereröffnung des Museums für Antike Schifffahrt (MufAS)",
-   "geber": "Leibniz-Zentrum für Archäologie Angebotsfrist: 28.12.2026 10:00 Veröffentlichung",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-rlp-landrlp/2026/12/23743.html#track=feed-callforbids",
-   "frist": "2026-12-28",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-06"
-  },
-  {
-   "id": "ausschreibungen-1xltcy2",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Pflegekammer NRW - Externer Datenschutzbeauftragt*r",
-   "geber": "Pflegekammer Nordrhein-Westfalen Angebotsfrist: 28.12.2026 10:30 Veröffentlichun",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/12/354324.html#track=feed-callforbids",
-   "frist": "2026-12-28",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
    "id": "ausschreibungen-lsguy2",
    "kategorie": "ausschreibung",
    "quelle": "service.bund.de",
@@ -253,6 +221,38 @@
    "kurz": "",
    "_q": "ausschreibungen",
    "entdeckt": "2026-12-05"
+  },
+  {
+   "id": "recht-eobahg",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Vierte Verordnung zur Änderung der Steueroasen-Abwehrverordnung",
+   "geber": "BGBl. 2026 I Nr. 434 vom 29.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/434",
+   "datum": "2026-12-29",
+   "region": "bund",
+   "tags": [
+    "Gesetz/Verordnung"
+   ],
+   "kurz": "",
+   "_q": "recht",
+   "entdeckt": "2026-12-29"
+  },
+  {
+   "id": "recht-18e670z",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Gesetz für Bürokratierückbau im Bereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat sowie in weiteren Bereichen",
+   "geber": "BGBl. 2026 I Nr. 433 vom 29.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/433",
+   "datum": "2026-12-29",
+   "region": "bund",
+   "tags": [
+    "Gesetz/Verordnung"
+   ],
+   "kurz": "",
+   "_q": "recht",
+   "entdeckt": "2026-12-29"
   },
   {
    "id": "ausschreibungen-18m1hks",
