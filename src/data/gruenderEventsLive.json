@@ -1,78 +1,76 @@
 {
- "stand": "2026-12-29T12:38:24.982Z",
+ "stand": "2026-12-30T11:56:48.629Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 129,
+   "roh": 128,
    "verworfen": {
     "kommerzielle Online-Serie": 55
    },
-   "letzterErfolg": "2026-12-29T12:37:34.718Z"
+   "letzterErfolg": "2026-12-30T11:55:40.661Z"
   },
   "luma": {
    "ok": true,
-   "roh": 459,
+   "roh": 482,
    "verworfen": {
-    "nicht in Deutschland": 129,
-    "kein Gründer-/Tech-Bezug": 164
+    "nicht in Deutschland": 131,
+    "kein Gründer-/Tech-Bezug": 169
    },
-   "letzterErfolg": "2026-12-29T12:37:37.371Z"
+   "letzterErfolg": "2026-12-30T11:55:45.643Z"
   },
   "meetup": {
    "ok": true,
-   "roh": 42,
+   "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-29T12:37:46.786Z"
+   "letzterErfolg": "2026-12-30T11:55:53.798Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 39,
    "verworfen": {},
-   "letzterErfolg": "2026-12-29T12:37:47.046Z"
+   "letzterErfolg": "2026-12-30T11:55:53.998Z"
   },
   "gdg": {
    "ok": true,
    "roh": 323,
    "verworfen": {},
-   "letzterErfolg": "2026-12-29T12:37:48.664Z"
+   "letzterErfolg": "2026-12-30T11:55:55.269Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-29T12:37:53.218Z"
+   "letzterErfolg": "2026-12-30T11:55:59.486Z"
   },
   "startplatz": {
    "ok": true,
-   "roh": 27,
+   "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-29T12:37:55.250Z"
+   "letzterErfolg": "2026-12-30T11:56:00.876Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 12,
    "verworfen": {},
-   "letzterErfolg": "2026-12-29T12:37:56.337Z"
+   "letzterErfolg": "2026-12-30T11:56:01.611Z"
   },
   "startup-bw": {
-   "ok": true,
-   "roh": 14,
-   "verworfen": {
-    "unlesbar": 1
-   },
+   "ok": false,
+   "fehler": "fetch failed",
+   "behaltenVomLetztenLauf": 13,
    "letzterErfolg": "2026-12-29T12:37:57.486Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 44,
    "verworfen": {},
-   "letzterErfolg": "2026-12-29T12:38:04.487Z"
+   "letzterErfolg": "2026-12-30T11:56:31.569Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-29T12:38:06.860Z"
+   "letzterErfolg": "2026-12-30T11:56:33.111Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,29 +78,29 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 77
    },
-   "letzterErfolg": "2026-12-29T12:38:10.232Z"
+   "letzterErfolg": "2026-12-30T11:56:35.731Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-29T12:38:24.969Z"
+   "letzterErfolg": "2026-12-30T11:56:48.619Z"
   }
  },
  "verworfen": {
   "vorbei": 54,
   "mehr als 9 Monate voraus": 14,
   "Dauerangebot (ohne Termin geführt)": 9,
-  "Serientermin zusammengefasst": 98,
+  "Serientermin zusammengefasst": 97,
   "Dublette über Quellen": 8
  },
  "regionKorrektur": {
   "umbenannt": 14,
   "unbekannt": 0,
-  "ueberStadt": 3,
+  "ueberStadt": 5,
   "blieb_bund": 20
  },
- "anzahl": 331,
+ "anzahl": 339,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -217,35 +215,6 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "meetup-1wkynyh",
-   "quelle": "meetup",
-   "name": "Build Your AI Startup in 2027: Ask Founder Institute Anything",
-   "veranstalter": "Berlin Startup Founder 101",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Berlin",
-   "region": "BE",
-   "datum": "2026-12-29",
-   "url": "https://www.meetup.com/berlin-startup-founder-101/events/317907641/",
-   "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
-   "entdeckt": "2026-12-22"
-  },
-  {
-   "slug": "munich-startup-1obrazq",
-   "quelle": "munich-startup",
-   "name": "Webinar: Erfolgreich gründen",
-   "veranstalter": "IHK München und Oberbayern",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-29",
-   "url": "https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-9",
-   "kurz": "Online-Event – gelistet bei Munich Startup.",
-   "weitereTermine": 4,
-   "entdeckt": "2026-12-17"
-  },
-  {
    "slug": "gruendungswoche-r7d2v4",
    "quelle": "gruendungswoche",
    "name": "Gründung aus der Arbeitslosigkeit",
@@ -254,8 +223,7 @@
    "format": "online",
    "ort": "online",
    "region": "online",
-   "datum": "2026-12-30",
-   "weitereTermine": 3,
+   "datum": "2026-12-31",
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-aus-der-arbeitslosigkeit-6/",
    "kurz": "Veranstaltung von k&k Consulting – online.",
    "entdeckt": "2026-12-23"
@@ -391,6 +359,21 @@
    "url": "https://www.meetup.com/berlin-startup-founder-101/events/317931925/",
    "kurz": "Treffen der Meetup-Gruppe Berlin Startup Founder 101.",
    "entdeckt": "2026-12-24"
+  },
+  {
+   "slug": "munich-startup-1obrazq",
+   "quelle": "munich-startup",
+   "name": "Webinar: Erfolgreich gründen",
+   "veranstalter": "IHK München und Oberbayern",
+   "art": "webinar",
+   "format": "online",
+   "ort": "online",
+   "region": "online",
+   "datum": "2027-01-05",
+   "url": "https://www.munich-startup.de/events/webinar-erfolgreich-gruenden-10",
+   "kurz": "Online-Event – gelistet bei Munich Startup.",
+   "weitereTermine": 3,
+   "entdeckt": "2026-12-17"
   },
   {
    "slug": "gruendungswoche-x7te92",
@@ -688,6 +671,21 @@
    "entdeckt": "2026-12-22"
   },
   {
+   "slug": "luma-yr3s48",
+   "quelle": "luma",
+   "name": "Masterclass: Validate Your Business Idea with Meta Ads",
+   "veranstalter": "The Delta",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-12",
+   "kostenlos": false,
+   "url": "https://luma.com/e8gt4fmi",
+   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
+   "entdeckt": "2026-12-30"
+  },
+  {
    "slug": "luma-7n4su",
    "quelle": "luma",
    "name": "BLISS AI Speaker Series: The Importance of Model Specs and Constitutions for AI Safety - Robert McCarthy",
@@ -948,20 +946,6 @@
    "entdeckt": "2026-12-13"
   },
   {
-   "slug": "startplatz-cnz81a",
-   "quelle": "startplatz",
-   "name": "USP & Positionierung – Tages-Workshop mit vrej",
-   "veranstalter": "STARTPLATZ",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Köln",
-   "region": "NW",
-   "datum": "2027-01-13",
-   "url": "https://www.startplatz.de/event/usp-positionierung-workshop-vrej-2027-01-13/",
-   "kurz": "Event in Köln – gelistet bei STARTPLATZ.",
-   "entdeckt": "2026-10-15"
-  },
-  {
    "slug": "starthub-hessen-11kx86p",
    "quelle": "starthub-hessen",
    "name": "141. Gründerfrühstück im Heimathafen Wiesbaden",
@@ -1018,6 +1002,21 @@
    "url": "https://luma.com/claude-ecot",
    "kurz": "Event in Düsseldorf, gelistet auf Luma (Claude Community Events).",
    "entdeckt": "2026-12-19"
+  },
+  {
+   "slug": "luma-17lp0x5",
+   "quelle": "luma",
+   "name": "AI Safety Researcher Check-In",
+   "veranstalter": "AI Safety Berlin",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-14",
+   "kostenlos": true,
+   "url": "https://luma.com/w0y5sc1l",
+   "kurz": "Event in Berlin, gelistet auf Luma (AI Safety Berlin).",
+   "entdeckt": "2026-12-30"
   },
   {
    "slug": "luma-tw5afi",
@@ -1366,6 +1365,7 @@
    "datum": "2027-01-19",
    "url": "https://www.munich-startup.de/events/erfolgreich-gruenden-was-kommt-auf-mich-zu-0127",
    "kurz": "Event in München – gelistet bei Munich Startup.",
+   "weitereTermine": 1,
    "entdeckt": "2026-10-22"
   },
   {
@@ -1381,6 +1381,21 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/startup-cafe-1/",
    "kurz": "Gründungsangebot von StartUp SH e.V. in Kiel.",
    "entdeckt": "2026-10-31"
+  },
+  {
+   "slug": "luma-1xlg7f1",
+   "quelle": "luma",
+   "name": "SHE/THEY FLINTA* Co-Working Day At The Delta Campus – January Edition",
+   "veranstalter": "The Delta",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-20",
+   "kostenlos": false,
+   "url": "https://luma.com/dtz3uiqd",
+   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
+   "entdeckt": "2026-12-30"
   },
   {
    "slug": "luma-e75zt7",
@@ -1944,6 +1959,21 @@
    "entdeckt": "2026-12-22"
   },
   {
+   "slug": "luma-1jmofxz",
+   "quelle": "luma",
+   "name": "From N26 to Tomorrow University Fireside with Christian Rebernik",
+   "veranstalter": "The Delta",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-26",
+   "kostenlos": false,
+   "url": "https://luma.com/vnbj20f9",
+   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
+   "entdeckt": "2026-12-30"
+  },
+  {
    "slug": "luma-53haxg",
    "quelle": "luma",
    "name": "BLISS AI Speaker Series: Agentic Web: Opportunities and Challenges - Nenad Tomasev",
@@ -2074,6 +2104,21 @@
    "url": "https://luma.com/ixnl7hpp",
    "kurz": "Event in Stuttgart, gelistet auf Luma (Startup Stuttgart e.V.).",
    "entdeckt": "2026-11-17"
+  },
+  {
+   "slug": "luma-6btmwu",
+   "quelle": "luma",
+   "name": "AI Mavericks #2 — Wo KI-Transformation ehrlich verhandelt wird (House of AI × Etribes)",
+   "veranstalter": "House of AI Hamburg",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2027-01-27",
+   "kostenlos": true,
+   "url": "https://luma.com/hg94kgs2",
+   "kurz": "Event in Hamburg, gelistet auf Luma (House of AI Hamburg).",
+   "entdeckt": "2026-12-30"
   },
   {
    "slug": "luma-1ogq5np",
@@ -2265,6 +2310,21 @@
    "entdeckt": "2026-11-19"
   },
   {
+   "slug": "luma-3q5g13",
+   "quelle": "luma",
+   "name": "Georg Kofler × Leroy Marks: Medienmilliardär trifft Exit-Unternehmer",
+   "veranstalter": "FS Entrepreneurship",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Frankfurt am Main",
+   "region": "HE",
+   "datum": "2027-01-28",
+   "kostenlos": true,
+   "url": "https://luma.com/p6rf5vcx",
+   "kurz": "Event in Frankfurt am Main, gelistet auf Luma (FS Entrepreneurship).",
+   "entdeckt": "2026-12-30"
+  },
+  {
    "slug": "luma-tx3lzr",
    "quelle": "luma",
    "name": "9th YETI Demo Day Dresden",
@@ -2453,22 +2513,6 @@
    "entdeckt": "2026-12-28"
   },
   {
-   "slug": "hackathonhub-mvjqyp",
-   "quelle": "hackathonhub",
-   "name": "GGJ27 goes THE LÄND: Ludwigsburg",
-   "veranstalter": "Kokolores Creative Collective e.V. & Tinkertank",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Ludwigsburg",
-   "region": "BW",
-   "datum": "2027-01-29",
-   "datumBis": "2027-01-31",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-ludwigsburg-ludwigsburg-2027",
-   "kurz": "Game enthusiasts will gather in Ludwigsburg for a 48-hour Global Game Jam organized by Kokolores Creative Collective and Tinkertank. Participants can create digital or fully analog games and prototypes in the makerspace ",
-   "entdeckt": "2026-12-28"
-  },
-  {
    "slug": "hackathonhub-1dtlpcq",
    "quelle": "hackathonhub",
    "name": "GGJ27 goes THE LÄND: Toolbox Bodensee",
@@ -2482,6 +2526,22 @@
    "kostenlos": true,
    "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-toolbox-bodensee-markdorf-2027",
    "kurz": "This local Global Game Jam 2027 event is hosted by Toolbox Bodensee in collaboration with the regional game development community. Over the course of a weekend, participants can create video games or board games on-site ",
+   "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "hackathonhub-mvjqyp",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 goes THE LÄND: Ludwigsburg",
+   "veranstalter": "Kokolores Creative Collective e.V. & Tinkertank",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Ludwigsburg",
+   "region": "BW",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-ludwigsburg-ludwigsburg-2027",
+   "kurz": "Game enthusiasts will gather in Ludwigsburg for a 48-hour Global Game Jam organized by Kokolores Creative Collective and Tinkertank. Participants can create digital or fully analog games and prototypes in the makerspace ",
    "entdeckt": "2026-12-28"
   },
   {
@@ -2501,22 +2561,6 @@
    "entdeckt": "2026-12-28"
   },
   {
-   "slug": "hackathonhub-1pax3cv",
-   "quelle": "hackathonhub",
-   "name": "GGJ27 Goes THE LÄND: Southern Baden",
-   "veranstalter": "Hochschule Furtwangen & Hochschule Offenburg",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Furtwangen",
-   "region": "bund",
-   "datum": "2027-01-29",
-   "datumBis": "2027-01-31",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-sudbaden-furtwangen-2027",
-   "kurz": "This game jam brings together up to 150 participants to create imaginative games in just 48 hours. Teams receive support from experienced mentors, with meals, drinks, and separate sleeping areas provided. Organized by Fu",
-   "entdeckt": "2026-12-28"
-  },
-  {
    "slug": "hackathonhub-1k4cuyw",
    "quelle": "hackathonhub",
    "name": "GGJ27 goes THE LÄND: HHN TechCampus",
@@ -2530,6 +2574,22 @@
    "kostenlos": true,
    "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-hhn-techcampus-heilbronn-2027",
    "kurz": "GGJ27 goes THE LÄND at HHN TechCampus is a 48-hour event held as part of the worldwide Global Game Jam. Over the course of one weekend, participants of all experience levels team up to create their own video games and pr",
+   "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "hackathonhub-1pax3cv",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 Goes THE LÄND: Southern Baden",
+   "veranstalter": "Hochschule Furtwangen & Hochschule Offenburg",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Furtwangen",
+   "region": "bund",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-sudbaden-furtwangen-2027",
+   "kurz": "This game jam brings together up to 150 participants to create imaginative games in just 48 hours. Teams receive support from experienced mentors, with meals, drinks, and separate sleeping areas provided. Organized by Fu",
    "entdeckt": "2026-12-28"
   },
   {
@@ -3085,6 +3145,21 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendungsforum-gruendung-im-nebenerwerb/",
    "kurz": "Veranstaltung von gruenderberatungen.de – online.",
    "entdeckt": "2026-10-14"
+  },
+  {
+   "slug": "luma-ydi4gd",
+   "quelle": "luma",
+   "name": "SHE/THEY FLINTA* Co-Working Day At The Delta Campus – February Edition",
+   "veranstalter": "The Delta",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-02-17",
+   "kostenlos": false,
+   "url": "https://luma.com/x3qcb4u0",
+   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
+   "entdeckt": "2026-12-30"
   },
   {
    "slug": "luma-1x7a09r",
@@ -4057,6 +4132,21 @@
    "entdeckt": "2026-11-02"
   },
   {
+   "slug": "luma-1m44ul0",
+   "quelle": "luma",
+   "name": "SHE/THEY FLINTA* Co-Working Day At The Delta Campus – March Edition",
+   "veranstalter": "The Delta",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-03-24",
+   "kostenlos": false,
+   "url": "https://luma.com/shxf5kel",
+   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
+   "entdeckt": "2026-12-30"
+  },
+  {
    "slug": "gdg-1ofccld",
    "quelle": "gdg",
    "name": "Build with AI: TPU Learning Club | Week 8: TPU Performance Profiling & Showcase",
@@ -4469,6 +4559,21 @@
    "entdeckt": "2026-10-30"
   },
   {
+   "slug": "luma-1670yya",
+   "quelle": "luma",
+   "name": "SHE/THEY FLINTA* Co-Working Day At The Delta Campus – May Edition",
+   "veranstalter": "The Delta",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-05-19",
+   "kostenlos": false,
+   "url": "https://luma.com/e2e4c1i8",
+   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
+   "entdeckt": "2026-12-30"
+  },
+  {
    "slug": "startplatz-tso87r",
    "quelle": "startplatz",
    "name": "AI Tinkerers Düsseldorf — Fifth Meetup",
@@ -4720,6 +4825,21 @@
    "url": "https://dev.events/conferences/ai-engineering-summit-2027-muenchen-6bivoawx",
    "kurz": "Event in Munchen – gelistet bei dev.events.",
    "entdeckt": "2026-11-28"
+  },
+  {
+   "slug": "luma-sthg8d",
+   "quelle": "luma",
+   "name": "SHE/THEY FLINTA* Co-Working Day At The Delta Campus – June Edition",
+   "veranstalter": "The Delta",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-06-23",
+   "kostenlos": false,
+   "url": "https://luma.com/hzy3wrdj",
+   "kurz": "Event in Berlin, gelistet auf Luma (The Delta).",
+   "entdeckt": "2026-12-30"
   },
   {
    "slug": "munich-startup-1ldnokr",

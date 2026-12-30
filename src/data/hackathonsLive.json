@@ -1,20 +1,20 @@
 {
- "stand": "2026-12-29T12:40:51.236Z",
+ "stand": "2026-12-30T11:58:16.235Z",
  "quelle": {
   "ok": true,
-  "roh": 145,
-  "uebernommen": 14,
+  "roh": 146,
+  "uebernommen": 16,
   "verworfen": {
    "nur_einladung": 11,
    "vor_ort_fern": 65,
-   "frist_vorbei": 3,
-   "preis_unter_5000_usd": 46,
+   "frist_vorbei": 4,
+   "preis_unter_5000_usd": 44,
    "kein_usd_betrag": 6,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-29T12:40:51.235Z"
+  "letzterErfolg": "2026-12-30T11:58:16.234Z"
  },
- "anzahl": 14,
+ "anzahl": 16,
  "eintraege": [
   {
    "id": "devpost-32231",
@@ -23,7 +23,7 @@
    "ende": "2026-12-31",
    "preisUsd": 15000,
    "geldpreise": 3,
-   "anmeldungen": 1690,
+   "anmeldungen": 1782,
    "ort": "Online",
    "veranstalter": "Zyrelyx",
    "themen": [
@@ -39,7 +39,7 @@
    "ende": "2027-01-10",
    "preisUsd": 18221,
    "geldpreise": 8,
-   "anmeldungen": 473,
+   "anmeldungen": 486,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -54,8 +54,8 @@
    "url": "https://cognizant-agenticweb.devpost.com/",
    "ende": "2027-01-11",
    "preisUsd": 10000,
-   "geldpreise": 3,
-   "anmeldungen": 10484,
+   "geldpreise": 1,
+   "anmeldungen": 10829,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -71,7 +71,7 @@
    "ende": "2027-01-12",
    "preisUsd": 25000,
    "geldpreise": 1,
-   "anmeldungen": 6864,
+   "anmeldungen": 7064,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -87,7 +87,7 @@
    "ende": "2027-01-17",
    "preisUsd": 98382,
    "geldpreise": 22,
-   "anmeldungen": 240,
+   "anmeldungen": 274,
    "ort": "Online",
    "veranstalter": "FrostByte",
    "themen": [
@@ -101,9 +101,9 @@
    "titel": "Neighborhood Hacks: Accessibility Challenge 2027",
    "url": "https://neighborhood-hacks-access-27.devpost.com/",
    "ende": "2027-01-19",
-   "preisUsd": 67391,
+   "preisUsd": 68651,
    "geldpreise": 9,
-   "anmeldungen": 112,
+   "anmeldungen": 132,
    "ort": "Online",
    "veranstalter": "Neighborhood Hacks",
    "themen": [
@@ -119,7 +119,7 @@
    "ende": "2027-01-21",
    "preisUsd": 5000,
    "geldpreise": 3,
-   "anmeldungen": 929,
+   "anmeldungen": 952,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -135,7 +135,7 @@
    "ende": "2027-01-25",
    "preisUsd": 30000,
    "geldpreise": 5,
-   "anmeldungen": 9407,
+   "anmeldungen": 9735,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -145,13 +145,29 @@
    ]
   },
   {
+   "id": "devpost-32360",
+   "titel": "Students in AI Build Challenge",
+   "url": "https://students-in-ai-build-challenge.devpost.com/",
+   "ende": "2027-02-01",
+   "preisUsd": 73026,
+   "geldpreise": 5,
+   "anmeldungen": 96,
+   "ort": "Online",
+   "veranstalter": "Students in AI",
+   "themen": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Social Good"
+   ]
+  },
+  {
    "id": "devpost-31886",
    "titel": "Build with AI - PICO Space Program",
    "url": "https://pico-space-program.devpost.com/",
    "ende": "2027-02-01",
    "preisUsd": 66000,
    "geldpreise": 31,
-   "anmeldungen": 2324,
+   "anmeldungen": 2382,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -167,7 +183,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 377,
+   "anmeldungen": 379,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -177,13 +193,29 @@
    ]
   },
   {
+   "id": "devpost-32499",
+   "titel": "QuantHacks",
+   "url": "https://quanthacks.devpost.com/",
+   "ende": "2027-02-10",
+   "preisUsd": 5040,
+   "geldpreise": 3,
+   "anmeldungen": 9,
+   "ort": "Online",
+   "veranstalter": "QuantHacks",
+   "themen": [
+    "Beginner Friendly",
+    "Fintech",
+    "Machine Learning/AI"
+   ]
+  },
+  {
    "id": "devpost-31827",
    "titel": "AI for Human Impact",
    "url": "https://aiforhumanimpact.devpost.com/",
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 222,
+   "anmeldungen": 233,
    "ort": "Online",
    "veranstalter": "AI for Human Impact",
    "themen": [
@@ -199,7 +231,7 @@
    "ende": "2027-03-11",
    "preisUsd": 50000,
    "geldpreise": 4,
-   "anmeldungen": 3065,
+   "anmeldungen": 3240,
    "ort": "Online",
    "veranstalter": "nebius",
    "themen": [
@@ -215,7 +247,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 249,
+   "anmeldungen": 256,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -231,7 +263,7 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 515,
+   "anmeldungen": 535,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [
