@@ -1,12 +1,12 @@
 {
- "stand": "2026-12-30T11:58:12.098Z",
+ "stand": "2026-12-31T12:25:38.053Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-30T11:56:49.828Z"
+   "letzterErfolg": "2026-12-31T12:24:05.454Z"
   },
   "eu-calls": {
    "ok": true,
@@ -17,7 +17,7 @@
     "kein KMU-/Startup-Bezug": 519,
     "abgesagt": 1
    },
-   "letzterErfolg": "2026-12-30T11:57:04.572Z"
+   "letzterErfolg": "2026-12-31T12:24:22.168Z"
   },
   "wettbewerbe": {
    "ok": true,
@@ -27,12 +27,12 @@
     "keine offene Frist": 160,
     "SPRIND: nicht offen": 26
    },
-   "letzterErfolg": "2026-12-30T11:57:06.924Z"
+   "letzterErfolg": "2026-12-31T12:24:25.200Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 132,
+   "behaltenVomLetztenLauf": 131,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
@@ -40,13 +40,13 @@
    "roh": 500,
    "uebernommen": 11,
    "verworfen": {
-    "kein Gründer-Bezug": 98,
-    "älter als 45 Tage": 391
+    "kein Gründer-Bezug": 99,
+    "älter als 45 Tage": 390
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-30T11:57:55.624Z"
+   "letzterErfolg": "2026-12-31T12:25:19.922Z"
   },
   "messen": {
    "ok": true,
@@ -57,10 +57,10 @@
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-30T11:58:12.088Z"
+   "letzterErfolg": "2026-12-31T12:25:38.043Z"
   }
  },
- "anzahl": 197,
+ "anzahl": 196,
  "eintraege": [
   {
    "id": "recht-nsoofi",
@@ -237,22 +237,6 @@
    "kurz": "",
    "_q": "recht",
    "entdeckt": "2026-12-29"
-  },
-  {
-   "id": "ausschreibungen-18m1hks",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "OV_LK_08-26-1094 Wasser-Wasser-Kühlgerät",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 30.12.2026 09:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a207e86d1a-47e1c27fc908b9dd.html#track=feed-callforbids",
-   "frist": "2026-12-30",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
   },
   {
    "id": "ausschreibungen-113d6zk",

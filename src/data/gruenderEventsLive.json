@@ -1,76 +1,78 @@
 {
- "stand": "2026-12-30T11:56:48.629Z",
+ "stand": "2026-12-31T12:24:03.613Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 128,
+   "roh": 125,
    "verworfen": {
     "kommerzielle Online-Serie": 55
    },
-   "letzterErfolg": "2026-12-30T11:55:40.661Z"
+   "letzterErfolg": "2026-12-31T12:23:13.572Z"
   },
   "luma": {
    "ok": true,
-   "roh": 482,
+   "roh": 487,
    "verworfen": {
-    "nicht in Deutschland": 131,
-    "kein Gründer-/Tech-Bezug": 169
+    "nicht in Deutschland": 138,
+    "kein Gründer-/Tech-Bezug": 170
    },
-   "letzterErfolg": "2026-12-30T11:55:45.643Z"
+   "letzterErfolg": "2026-12-31T12:23:17.255Z"
   },
   "meetup": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-30T11:55:53.798Z"
+   "letzterErfolg": "2026-12-31T12:23:26.510Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 39,
    "verworfen": {},
-   "letzterErfolg": "2026-12-30T11:55:53.998Z"
+   "letzterErfolg": "2026-12-31T12:23:26.801Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 323,
+   "roh": 311,
    "verworfen": {},
-   "letzterErfolg": "2026-12-30T11:55:55.269Z"
+   "letzterErfolg": "2026-12-31T12:23:28.480Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-30T11:55:59.486Z"
+   "letzterErfolg": "2026-12-31T12:23:32.817Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-30T11:56:00.876Z"
+   "letzterErfolg": "2026-12-31T12:23:35.207Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 12,
    "verworfen": {},
-   "letzterErfolg": "2026-12-30T11:56:01.611Z"
+   "letzterErfolg": "2026-12-31T12:23:36.043Z"
   },
   "startup-bw": {
-   "ok": false,
-   "fehler": "fetch failed",
-   "behaltenVomLetztenLauf": 13,
-   "letzterErfolg": "2026-12-29T12:37:57.486Z"
+   "ok": true,
+   "roh": 14,
+   "verworfen": {
+    "unlesbar": 1
+   },
+   "letzterErfolg": "2026-12-31T12:23:37.181Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 44,
    "verworfen": {},
-   "letzterErfolg": "2026-12-30T11:56:31.569Z"
+   "letzterErfolg": "2026-12-31T12:23:43.466Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-30T11:56:33.111Z"
+   "letzterErfolg": "2026-12-31T12:23:45.809Z"
   },
   "dev-events": {
    "ok": true,
@@ -78,19 +80,19 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 77
    },
-   "letzterErfolg": "2026-12-30T11:56:35.731Z"
+   "letzterErfolg": "2026-12-31T12:23:49.220Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-30T11:56:48.619Z"
+   "letzterErfolg": "2026-12-31T12:24:03.603Z"
   }
  },
  "verworfen": {
   "vorbei": 54,
   "mehr als 9 Monate voraus": 14,
-  "Dauerangebot (ohne Termin geführt)": 9,
+  "Dauerangebot (ohne Termin geführt)": 7,
   "Serientermin zusammengefasst": 97,
   "Dublette über Quellen": 8
  },
@@ -100,7 +102,7 @@
   "ueberStadt": 5,
   "blieb_bund": 20
  },
- "anzahl": 339,
+ "anzahl": 337,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -114,34 +116,6 @@
    "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/beratung-der-ibsh-foerderlotsen-zu-gruendungsfoerderung-und-finanzierung-in-schleswig-holstein/",
    "kurz": "Veranstaltung von IB.SH (Investitionsbank Schleswig-Holstein) – online.",
    "rhythmus": "laufendes Angebot bis 31. Dezember 2031",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "gruendungswoche-15i9ns0",
-   "quelle": "gruendungswoche",
-   "name": "Gründermatch – Individuelle Gründungsberatung",
-   "veranstalter": "Bizzmade GmbH",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendermatch-individuelle-gruendungsberatung-1/",
-   "kurz": "Veranstaltung von Bizzmade GmbH – online.",
-   "rhythmus": "laufendes Angebot bis 31. Dezember 2026",
-   "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "gruendungswoche-1w4rhp1",
-   "quelle": "gruendungswoche",
-   "name": "The Feminine Founder´s Call",
-   "veranstalter": "Alina Schwiemann",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/the-feminine-founders-call/",
-   "kurz": "Veranstaltung von Alina Schwiemann – online.",
-   "rhythmus": "laufendes Angebot bis 31. Dezember 2026",
    "entdeckt": "2026-10-07"
   },
   {
@@ -215,18 +189,19 @@
    "entdeckt": "2026-11-19"
   },
   {
-   "slug": "gruendungswoche-r7d2v4",
-   "quelle": "gruendungswoche",
-   "name": "Gründung aus der Arbeitslosigkeit",
-   "veranstalter": "k&k Consulting",
-   "art": "webinar",
-   "format": "online",
-   "ort": "online",
-   "region": "online",
-   "datum": "2026-12-31",
-   "url": "https://www.gruendungswoche.de/veranstaltungen/veranstaltungskalender/detail/event/gruendung-aus-der-arbeitslosigkeit-6/",
-   "kurz": "Veranstaltung von k&k Consulting – online.",
-   "entdeckt": "2026-12-23"
+   "slug": "luma-ga58bb",
+   "quelle": "luma",
+   "name": "NEW YEAR SPECIAL: Founders Running Club | Run + Networking",
+   "veranstalter": "Founders Running Club",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Hamburg",
+   "region": "HH",
+   "datum": "2027-01-02",
+   "kostenlos": true,
+   "url": "https://luma.com/mjihsm9q",
+   "kurz": "Event in Hamburg, gelistet auf Luma (Founders Running Club).",
+   "entdeckt": "2026-12-31"
   },
   {
    "slug": "luma-1q7dmwo",
@@ -2529,38 +2504,6 @@
    "entdeckt": "2026-12-28"
   },
   {
-   "slug": "hackathonhub-mvjqyp",
-   "quelle": "hackathonhub",
-   "name": "GGJ27 goes THE LÄND: Ludwigsburg",
-   "veranstalter": "Kokolores Creative Collective e.V. & Tinkertank",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Ludwigsburg",
-   "region": "BW",
-   "datum": "2027-01-29",
-   "datumBis": "2027-01-31",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-ludwigsburg-ludwigsburg-2027",
-   "kurz": "Game enthusiasts will gather in Ludwigsburg for a 48-hour Global Game Jam organized by Kokolores Creative Collective and Tinkertank. Participants can create digital or fully analog games and prototypes in the makerspace ",
-   "entdeckt": "2026-12-28"
-  },
-  {
-   "slug": "hackathonhub-16v4kd4",
-   "quelle": "hackathonhub",
-   "name": "GGJ27 Goes THE LÄND: RWU University of Applied Sciences Weingarten",
-   "veranstalter": "Hochschule Ravensburg-Weingarten (RWU) & Phantompetal Studio",
-   "art": "hackathon",
-   "format": "vor-ort",
-   "ort": "Weingarten",
-   "region": "bund",
-   "datum": "2027-01-29",
-   "datumBis": "2027-01-31",
-   "kostenlos": true,
-   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-rwu-hochschule-weingarten-weingarten-2027",
-   "kurz": "As part of Global Game Jam 2027, RWU University of Applied Sciences Weingarten is hosting a creative 48-hour game development weekend. After the secret theme is revealed, participants of all experience levels will form t",
-   "entdeckt": "2026-12-28"
-  },
-  {
    "slug": "hackathonhub-1k4cuyw",
    "quelle": "hackathonhub",
    "name": "GGJ27 goes THE LÄND: HHN TechCampus",
@@ -2590,6 +2533,38 @@
    "kostenlos": true,
    "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-sudbaden-furtwangen-2027",
    "kurz": "This game jam brings together up to 150 participants to create imaginative games in just 48 hours. Teams receive support from experienced mentors, with meals, drinks, and separate sleeping areas provided. Organized by Fu",
+   "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "hackathonhub-mvjqyp",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 goes THE LÄND: Ludwigsburg",
+   "veranstalter": "Kokolores Creative Collective e.V. & Tinkertank",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Ludwigsburg",
+   "region": "BW",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-ludwigsburg-ludwigsburg-2027",
+   "kurz": "Game enthusiasts will gather in Ludwigsburg for a 48-hour Global Game Jam organized by Kokolores Creative Collective and Tinkertank. Participants can create digital or fully analog games and prototypes in the makerspace ",
+   "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "hackathonhub-16v4kd4",
+   "quelle": "hackathonhub",
+   "name": "GGJ27 Goes THE LÄND: RWU University of Applied Sciences Weingarten",
+   "veranstalter": "Hochschule Ravensburg-Weingarten (RWU) & Phantompetal Studio",
+   "art": "hackathon",
+   "format": "vor-ort",
+   "ort": "Weingarten",
+   "region": "bund",
+   "datum": "2027-01-29",
+   "datumBis": "2027-01-31",
+   "kostenlos": true,
+   "url": "https://hackathonhub.eu/events/ggj27-goes-the-land-rwu-hochschule-weingarten-weingarten-2027",
+   "kurz": "As part of Global Game Jam 2027, RWU University of Applied Sciences Weingarten is hosting a creative 48-hour game development weekend. After the secret theme is revealed, participants of all experience levels will form t",
    "entdeckt": "2026-12-28"
   },
   {
