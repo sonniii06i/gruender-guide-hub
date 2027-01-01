@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T12:24:03.613Z",
+ "stand": "2027-01-01T12:53:05.369Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
@@ -7,52 +7,52 @@
    "verworfen": {
     "kommerzielle Online-Serie": 55
    },
-   "letzterErfolg": "2026-12-31T12:23:13.572Z"
+   "letzterErfolg": "2027-01-01T12:52:17.325Z"
   },
   "luma": {
    "ok": true,
-   "roh": 487,
+   "roh": 501,
    "verworfen": {
-    "nicht in Deutschland": 138,
-    "kein Gründer-/Tech-Bezug": 170
+    "nicht in Deutschland": 142,
+    "kein Gründer-/Tech-Bezug": 176
    },
-   "letzterErfolg": "2026-12-31T12:23:17.255Z"
+   "letzterErfolg": "2027-01-01T12:52:22.327Z"
   },
   "meetup": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2026-12-31T12:23:26.510Z"
+   "letzterErfolg": "2027-01-01T12:52:31.460Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 39,
    "verworfen": {},
-   "letzterErfolg": "2026-12-31T12:23:26.801Z"
+   "letzterErfolg": "2027-01-01T12:52:31.703Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 311,
+   "roh": 302,
    "verworfen": {},
-   "letzterErfolg": "2026-12-31T12:23:28.480Z"
+   "letzterErfolg": "2027-01-01T12:52:33.646Z"
   },
   "munich-startup": {
    "ok": true,
    "roh": 81,
    "verworfen": {},
-   "letzterErfolg": "2026-12-31T12:23:32.817Z"
+   "letzterErfolg": "2027-01-01T12:52:38.009Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2026-12-31T12:23:35.207Z"
+   "letzterErfolg": "2027-01-01T12:52:39.707Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 12,
    "verworfen": {},
-   "letzterErfolg": "2026-12-31T12:23:36.043Z"
+   "letzterErfolg": "2027-01-01T12:52:40.520Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2026-12-31T12:23:37.181Z"
+   "letzterErfolg": "2027-01-01T12:52:41.471Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 44,
    "verworfen": {},
-   "letzterErfolg": "2026-12-31T12:23:43.466Z"
+   "letzterErfolg": "2027-01-01T12:52:47.206Z"
   },
   "startupverband": {
    "ok": true,
-   "roh": 58,
+   "roh": 52,
    "verworfen": {},
-   "letzterErfolg": "2026-12-31T12:23:45.809Z"
+   "letzterErfolg": "2027-01-01T12:52:49.119Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,20 +80,20 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 77
    },
-   "letzterErfolg": "2026-12-31T12:23:49.220Z"
+   "letzterErfolg": "2027-01-01T12:52:52.506Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2026-12-31T12:24:03.603Z"
+   "letzterErfolg": "2027-01-01T12:53:05.360Z"
   }
  },
  "verworfen": {
   "vorbei": 54,
-  "mehr als 9 Monate voraus": 14,
+  "mehr als 9 Monate voraus": 13,
   "Dauerangebot (ohne Termin geführt)": 7,
-  "Serientermin zusammengefasst": 97,
+  "Serientermin zusammengefasst": 98,
   "Dublette über Quellen": 8
  },
  "regionKorrektur": {
@@ -102,7 +102,7 @@
   "ueberStadt": 5,
   "blieb_bund": 20
  },
- "anzahl": 337,
+ "anzahl": 338,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -1225,6 +1225,21 @@
    "url": "https://www.starthub-hessen.de/de/events/startup-sustainable-47-i-nutzen-wertversprechen/",
    "kurz": "Event in Hessen – gelistet bei StartHub Hessen.",
    "entdeckt": "2026-11-06"
+  },
+  {
+   "slug": "luma-1waj6ec",
+   "quelle": "luma",
+   "name": "Munich Health Founders Night",
+   "veranstalter": "Longevity Cities",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-01-18",
+   "kostenlos": true,
+   "url": "https://luma.com/age-axw4",
+   "kurz": "Event in München, gelistet auf Luma (Longevity Cities).",
+   "entdeckt": "2027-01-01"
   },
   {
    "slug": "meetup-83wtwc",
@@ -4515,6 +4530,7 @@
    "datum": "2027-05-13",
    "url": "https://www.munich-startup.de/events/tutorial-absicherung-startups-geschaeftsfuehrer-teil-2-0527",
    "kurz": "Event in München – gelistet bei Munich Startup.",
+   "weitereTermine": 1,
    "entdeckt": "2026-11-18"
   },
   {
