@@ -256,7 +256,7 @@ export const CATEGORIES_ROADMAP: CategoryRoadmap[] = [
           "Pflicht für Hersteller / Importeure. EAR-Stiftung Registrierung pro Marke. Plus Garantie-Hinterlegung (ca. 0,5-2 €/kg).",
         behoerde: "Stiftung EAR",
         link: "https://www.stiftung-ear.de",
-        kostenDe: "Erstregistrierung ~9,50 € netto je Geräteart-Kategorie + laufend 32,80 €/Quartal (131,20 €/Jahr) + Insolvenzsicherung (B2C)",
+        kostenDe: "Erstregistrierung 8,60 € netto je Geräteart-Kategorie + laufend 32,80 €/Quartal (131,20 €/Jahr) + Insolvenzsicherung (B2C)",
       },
       {
         pflicht: "Batterie-Registrierung (BatteriegesetzG / EU 2023/1542)",

@@ -1,9 +1,10 @@
 /**
  * Gebühren der stiftung ear nach ElektroGBattDGGebV (Anlage, Fassung vom 02.12.2026), netto in Cent.
- * Die stiftung ear nennt Nettobeträge, die Umsatzsteuer kommt dazu. Abgerufen am 28.12.2026.
+ * Die stiftung ear nennt Nettobeträge, die Umsatzsteuer kommt dazu. Abgerufen am 02.01.2027
+ * (Nr. 1.1, 1.2, 1.5, 1.6; am 28.12.2026 stand dort noch das alte Verzeichnis mit 9,50/3,80/18,90 €).
  */
-export const WEEE_STAND = "28.12.2026";
-export const WEEE_GEBUEHR = { registrierung: 950, quartal: 3280, garantieJeGeraeteart: 380, glaubhaftmachung: 1890 } as const;
+export const WEEE_STAND = "02.01.2027";
+export const WEEE_GEBUEHR = { registrierung: 860, quartal: 3280, garantieJeGeraeteart: 270, glaubhaftmachung: 2550 } as const;
 
 export interface WeeeKosten { einmalig: number; jaehrlich: number; erstesJahr: number; erstesJahrBrutto: number }
 

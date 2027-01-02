@@ -7,7 +7,7 @@ import { WEEE_STAND, weeeKosten } from "@/lib/weeeGebuehren";
 
 /**
  * Erklärtext unter dem WEEE-Check auf /tools/weee-check (Suchanfragen „weee registrierung“, „ear register“).
- * Aussagen nur aus den Quellen unten, live abgerufen am 28.12.2026. Beträge rechnet src/lib/weeeGebuehren.ts,
+ * Aussagen nur aus den Quellen unten, live abgerufen am 28.12.2026, Gebühren am 02.01.2027. Beträge rechnet src/lib/weeeGebuehren.ts,
  * geprüft in src/test/weee-check.test.tsx. Der Text zählt im lastmod-Hash mit (scripts/lastmod-routen.ts).
  */
 const GII = "https://www.gesetze-im-internet.de";
@@ -119,7 +119,7 @@ export default function WeeeErklaerung() {
           <p>
             Mit einer Marke und einer Geräteart für Privatkunden zahlst du im ersten vollen Jahr{" "}
             {formatCent(FAELLE[0].k.erstesJahr)} netto an die stiftung ear, das sind {formatCent(FAELLE[0].k.erstesJahrBrutto)} mit 19 %
-            Umsatzsteuer. Darin stecken 9,50 € für die Registrierung, viermal 32,80 € Quartalsgebühr und 3,80 € für die Prüfung des
+            Umsatzsteuer. Darin stecken 8,60 € für die Registrierung, viermal 32,80 € Quartalsgebühr und 2,70 € für die Prüfung des
             Garantiebetrags.
           </p>
         </div>
@@ -149,7 +149,7 @@ export default function WeeeErklaerung() {
           <p>
             Gerechnet ist mit vier Quartalen und bei B2C mit einer kollektiven Garantie. Was das Garantiesystem und die Entsorgung kosten,
             hängt von Menge und Anbieter ab und kommt obendrauf. Prüft die stiftung ear stattdessen eine individuelle Garantie, kostet das
-            156,90 € netto.
+            150,90 € netto.
           </p>
         </div>
       </PublicSection>
