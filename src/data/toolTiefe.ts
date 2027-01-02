@@ -8,6 +8,8 @@
 import type { LandingFaq } from "@/components/landing/LandingPage";
 import { PRO_MONTH_GROSS_CENTS, formatEurCents } from "@/config/pricing";
 import { START_ANGEBOT } from "@/utils/startAngebot";
+import { formatCent } from "@/lib/ustRechnung";
+import { WEEE_GEBUEHR, weeeKosten } from "@/lib/weeeGebuehren";
 
 export interface ToolTiefeZeile {
   feld: string;
@@ -27,6 +29,8 @@ export interface ToolTiefe {
   danach: { titel: string; lead: string; punkte: { titel: string; text: string }[] };
   kosten: { titel: string; text: string[] };
   vordruck?: { titel: string; text: string; href: string; label: string };
+  /** Nächste Schritte mit internen Links; optional */
+  weiter?: { titel: string; punkte: { text: string; to: string; label: string }[] };
   einwaende: { titel: string; punkte: LandingFaq[] };
   faq: LandingFaq[];
   quellen: { label: string; href: string }[];
@@ -34,6 +38,10 @@ export interface ToolTiefe {
 
 const GII = "https://www.gesetze-im-internet.de";
 const MONAT = formatEurCents(PRO_MONTH_GROSS_CENTS);
+/** Gebührenbeispiele der WEEE-Seite: 1 Marke, B2C mit Garantiesystem (1 und 5 Gerätearten) und B2B. */
+const W1 = weeeKosten(1, "b2c");
+const W5 = weeeKosten(5, "b2c");
+const WB = weeeKosten(1, "b2b");
 
 export const TOOL_TIEFE: Record<string, ToolTiefe> = {
   "gewerbeanmeldung-wizard": {
@@ -349,7 +357,7 @@ export const TOOL_TIEFE: Record<string, ToolTiefe> = {
 
   "weee-check": {
     h1: "WEEE-Nummer prüfen: Brauchst du als Händler eine eigene?",
-    stand: { iso: "2026-12-12", text: "12. Dezember 2026" },
+    stand: { iso: "2027-01-02", text: "2. Januar 2027" },
     eyebrows: { tabelle: "Händler und Marktplatz", danach: "Bei der stiftung ear" },
     antwort: {
       frage: "Brauchst du als Händler eine eigene WEEE-Nummer?",
@@ -419,7 +427,7 @@ export const TOOL_TIEFE: Record<string, ToolTiefe> = {
         },
       ],
       fuss:
-        "Die Tabelle ordnet nach dem Gesetz ein und entscheidet keinen Einzelfall. Ob du Hersteller bist, musst du laut stiftung ear selbst ermitteln. Verbindlich klärt es die stiftung ear auf Antrag mit einer Bescheinigung über die Registrierungspflicht (Gebühr je Gerät 38,50 bis 1.118,00 € netto, Nr. 1.3 des Gebührenverzeichnisses).",
+        "Die Tabelle ordnet nach dem Gesetz ein und entscheidet keinen Einzelfall. Ob du Hersteller bist, musst du laut stiftung ear selbst ermitteln. Verbindlich klärt es die stiftung ear auf Antrag mit einer Bescheinigung über die Registrierungspflicht (Gebühr je Gerät 46,90 bis 1.360,40 € netto, Nr. 1.3 des Gebührenverzeichnisses).",
     },
     danach: {
       titel: "So bekommst du eine eigene WEEE-Nummer",
@@ -445,14 +453,26 @@ export const TOOL_TIEFE: Record<string, ToolTiefe> = {
           titel: "Nummer angeben und Geräte kennzeichnen",
           text: "Deine Registrierungsnummer gehört in jedes Angebot und auf jede Rechnung (§ 6 Abs. 3 ElektroG). Jedes Gerät trägt dauerhaft das Symbol der durchgestrichenen Abfalltonne auf Rädern und eine Kennzeichnung, an der man dich als Hersteller erkennt (§ 9 ElektroG, Anlage 3).",
         },
+        {
+          titel: "Mengen melden und Garantie erneuern",
+          text: "Bei Geräten mit Garantiepflicht meldest du die verkauften Mengen monatlich bis zum 15. des Folgemonats, auch wenn es null waren. Reine B2B-Mengen meldest du einmal im Jahr bis zum 30. April (§ 27 Abs. 1 und 2 ElektroG). Den Garantienachweis brauchst du für jedes Kalenderjahr neu (§ 7 Abs. 1 ElektroG).",
+        },
       ],
     },
     kosten: {
       titel: "Was die WEEE-Registrierung kostet",
       text: [
-        "Die stiftung ear erhebt Gebühren nach der Gebührenverordnung zum ElektroG (Stand: Änderung vom 2. Dezember 2026). Die Registrierung kostet einmalig 9,50 € je Marke und Geräteart. Dazu kommt eine Quartalsgebühr von 32,80 € je Registrierungsnummer und angefangenem Quartal. Bei privat nutzbaren Geräten prüft die stiftung ear außerdem jedes Jahr den Garantiebetrag, 3,80 € je Geräteart. Legst du statt eines Garantiesystems eine eigene Garantie vor, etwa eine Bankbürgschaft, kostet deren Prüfung einmalig 156,90 €.",
-        "Beispiel mit einer Marke und einer Geräteart für Privatkunden, Garantie über ein Garantiesystem: 9,50 € einmalig und 135,00 € im Jahr (4 × 32,80 € plus 3,80 €). Die stiftung ear nennt diese Beträge netto, die Umsatzsteuer kommt hinzu. Mit 19 % sind das 11,31 € einmalig und 160,65 € im Jahr. Was das Garantiesystem selbst verlangt, legt dessen Anbieter fest; das steht nicht in der Verordnung.",
+        `Mit einer Marke und einer Geräteart für Privatkunden zahlst du im ersten vollen Jahr ${formatCent(W1.erstesJahr)} netto an die stiftung ear, mit 19 % Umsatzsteuer ${formatCent(W1.erstesJahrBrutto)}. Darin stecken ${formatCent(WEEE_GEBUEHR.registrierung)} einmalig für die Registrierung, viermal ${formatCent(WEEE_GEBUEHR.quartal)} Quartalsgebühr und ${formatCent(WEEE_GEBUEHR.garantieJeGeraeteart)} für die Prüfung des Garantiebetrags. Ab dem zweiten Jahr sind es ${formatCent(W1.jaehrlich)} netto.`,
+        `Mit fünf Gerätearten kostet das erste Jahr ${formatCent(W5.erstesJahr)} netto. Bei einem reinen B2B-Gerät sind es ${formatCent(WB.erstesJahr)} netto, weil die stiftung ear statt der Garantie deine Glaubhaftmachung und das Rücknahmekonzept prüft (${formatCent(WEEE_GEBUEHR.glaubhaftmachung)}). Legst du statt eines Garantiesystems eine eigene Garantie vor, etwa eine Bankbürgschaft, kostet deren Prüfung 150,90 € netto. Was das Garantiesystem und die Entsorgung kosten, hängt von Anbieter und Menge ab und kommt dazu.`,
         "Diese Gebühren zahlst du an die stiftung ear, sie sind nicht im GründerX-Zugang enthalten. Der Check oben ist kostenlos.",
+      ],
+    },
+    weiter: {
+      titel: "Was neben der WEEE-Nummer noch dazugehört",
+      punkte: [
+        { text: "Unterlagen, Antrag und spätere Meldungen Schritt für Schritt:", to: "/guides/weee-registrierung", label: "Guide zur WEEE-Registrierung" },
+        { text: "Versandkarton und Produktverpackung meldest du getrennt an:", to: "/ratgeber/lucid-verpackungsregister-anmelden", label: "Verpackungsregister LUCID" },
+        { text: "Konformitätserklärung für Geräte deiner eigenen Marke:", to: "/tools/ce-rohs", label: "CE- und RoHS-Tool" },
       ],
     },
     einwaende: {
@@ -479,7 +499,7 @@ export const TOOL_TIEFE: Record<string, ToolTiefe> = {
       },
       {
         q: "Wie prüfe ich eine WEEE-Nummer?",
-        a: "Kennst du die Marke, gib sie oben in den Check ein. Hast du nur die Nummer, suche sie im amtlichen Verzeichnis der stiftung ear im Feld „WEEE-Reg.-Nr. DE“. Prüfe in beiden Fällen, ob die Registrierung aktiv ist und ob die Geräteart zu deinem Gerät passt. Eine Nummer für Großgeräte deckt zum Beispiel keine Kleingeräte ab.",
+        a: "Kennst du die Marke, gib sie oben in den Check ein, er fragt das öffentliche EAR-Register ab. Hast du nur die Nummer, suche sie im amtlichen Verzeichnis der stiftung ear im Feld „WEEE-Reg.-Nr. DE“. Prüfe in beiden Fällen, ob die Registrierung aktiv ist und ob die Geräteart zu deinem Gerät passt. Eine Nummer für Großgeräte deckt zum Beispiel keine Kleingeräte ab.",
       },
       {
         q: "Wie lange dauert die WEEE-Registrierung?",
@@ -504,6 +524,7 @@ export const TOOL_TIEFE: Record<string, ToolTiefe> = {
       { label: "§ 7 ElektroG: Garantie", href: `${GII}/elektrog_2015/__7.html` },
       { label: "§ 8 ElektroG: Bevollmächtigter (Abs. 5: andere EU-Länder)", href: `${GII}/elektrog_2015/__8.html` },
       { label: "§ 9 ElektroG: Kennzeichnung", href: `${GII}/elektrog_2015/__9.html` },
+      { label: "§ 27 ElektroG: Mengenmeldungen", href: `${GII}/elektrog_2015/__27.html` },
       { label: "§ 45 ElektroG: Bußgeldvorschriften", href: `${GII}/elektrog_2015/__45.html` },
       { label: "Anlage 3 ElektroG: Symbol durchgestrichene Abfalltonne", href: `${GII}/elektrog_2015/anlage_3.html` },
       { label: "ElektroGBattDGGebV, Anlage: Gebührenverzeichnis (Nr. 1.1 bis 1.5)", href: `${GII}/elektroggebv/anlage.html` },

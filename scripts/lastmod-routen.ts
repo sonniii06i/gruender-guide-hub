@@ -140,6 +140,7 @@ const lies = (datei: string): string => readFileSync(join(WURZEL, datei), "utf8"
 /** Tool-Landings mit eigenem Erklärtext oder Rechner auf der Seite: Slug → Dateien, die mitzaehlen. */
 const TOOL_EIGENE_DATEIEN: Record<string, string[]> = {
   "ust-rechner": ["src/components/freetools/UstRechnerErklaerung.tsx", "src/components/freetools/UstKurzrechner.tsx", "src/lib/ustRechnung.ts"],
+  "weee-check": ["src/lib/weeeGebuehren.ts"],
 };
 
 /** Funktionen (Icons, Lazy-Loader) fallen bei JSON.stringify weg – gewollt. */

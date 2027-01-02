@@ -5677,8 +5677,8 @@ export const PLAYBOOKS: Playbook[] = [
     outcome: "Gültige WEEE-Reg.-Nr. (DE…) bei der stiftung ear je Marke und Geräteart, Garantie oder Rücknahmekonzept, Nummer in allen Angeboten und Rechnungen, laufende Monatsmeldungen und ein Plan für andere EU-Länder und Batterien.",
     duration: "2-6 Wochen",
     difficulty: "Mittel",
-    totalCost: "ear-Gebühren: 9,50 € je Marke und Geräteart einmalig · B2C-Garantie und Entsorgung nach Menge (auf Anfrage) · optional Dienstleister nach Angebot",
-    runningCost: "32,80 € Quartalsgebühr je Registrierungsnummer + 3,80 € Garantieprüfung je Geräteart und Jahr · Garantie- und Entsorgungskosten nach Menge",
+    totalCost: "ear-Gebühren: 8,60 € je Marke und Geräteart einmalig · B2C-Garantie und Entsorgung nach Menge (auf Anfrage) · optional Dienstleister nach Angebot",
+    runningCost: "32,80 € Quartalsgebühr je Registrierungsnummer + 2,70 € Garantieprüfung je Geräteart und Jahr · Garantie- und Entsorgungskosten nach Menge",
     steps: [
       {
         slug: "einordnung",
@@ -5694,7 +5694,7 @@ export const PLAYBOOKS: Playbook[] = [
         description: "Antrag im ear-Portal je Marke und Geräteart, mit Garantie (B2C) oder Glaubhaftmachung und Rücknahmekonzept (B2B). Bei vollständigem Antrag rechnet die stiftung ear mit 2 bis 4 Wochen. Registriert sein musst du vor dem ersten Angebot.",
         kind: "external",
         estMinutes: 90,
-        estCost: "9,50 € je Marke und Geräteart · B2C-Garantie nach Menge · B2B-Glaubhaftmachung 18,90 €",
+        estCost: "8,60 € je Marke und Geräteart · B2C-Garantie nach Menge · B2B-Glaubhaftmachung 25,50 €",
       },
       {
         slug: "marktplatz-pflichten",

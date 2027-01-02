@@ -1,61 +1,66 @@
 {
- "stand": "2026-12-25T11:39:13.172Z",
+ "stand": "2026-12-31T12:25:38.053Z",
  "quellen": {
   "foerderung-bund": {
    "ok": true,
    "roh": 20,
    "uebernommen": 20,
    "verworfen": {},
-   "letzterErfolg": "2026-12-25T11:35:23.660Z"
+   "letzterErfolg": "2026-12-31T12:24:05.454Z"
   },
   "eu-calls": {
-   "ok": false,
-   "fehler": "The operation was aborted due to timeout",
-   "behaltenVomLetztenLauf": 30,
-   "letzterErfolg": "2026-12-24T11:33:37.867Z"
+   "ok": true,
+   "roh": 1258,
+   "uebernommen": 30,
+   "verworfen": {
+    "Frist vorbei (Status noch offen)": 623,
+    "kein KMU-/Startup-Bezug": 519,
+    "abgesagt": 1
+   },
+   "letzterErfolg": "2026-12-31T12:24:22.168Z"
   },
   "wettbewerbe": {
    "ok": true,
-   "roh": 187,
+   "roh": 188,
    "uebernommen": 2,
    "verworfen": {
     "keine offene Frist": 160,
-    "SPRIND: nicht offen": 25
+    "SPRIND: nicht offen": 26
    },
-   "letzterErfolg": "2026-12-25T11:37:56.417Z"
+   "letzterErfolg": "2026-12-31T12:24:25.200Z"
   },
   "ausschreibungen": {
    "ok": false,
    "fehler": "IT: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; Dienstleistung: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type; F&E: HTTP 404 https://www.service.bund.de/Content/DE/Ausschreibungen/Suche/Formular.html?nn=4641482&type",
-   "behaltenVomLetztenLauf": 134,
+   "behaltenVomLetztenLauf": 131,
    "letzterErfolg": "2026-12-06T13:35:27.099Z"
   },
   "recht": {
    "ok": true,
    "roh": 500,
-   "uebernommen": 9,
+   "uebernommen": 11,
    "verworfen": {
-    "kein Gründer-Bezug": 89,
-    "älter als 45 Tage": 402
+    "kein Gründer-Bezug": 99,
+    "älter als 45 Tage": 390
    },
    "teilfehler": [
     "BMF-RSS: HTTP 503 https://www.bundesfinanzministerium.de/SiteGlobals/Functions/RSSFeed/DE/Steuern/RSSSteuern"
    ],
-   "letzterErfolg": "2026-12-25T11:38:54.333Z"
+   "letzterErfolg": "2026-12-31T12:25:19.922Z"
   },
   "messen": {
    "ok": true,
-   "roh": 234,
+   "roh": 237,
    "uebernommen": 3,
    "verworfen": {
-    "Karriere-/Bildungsmesse": 202,
+    "Karriere-/Bildungsmesse": 205,
     "kein Gründer-/Business-Bezug": 10,
     "nicht in Deutschland": 19
    },
-   "letzterErfolg": "2026-12-25T11:39:13.161Z"
+   "letzterErfolg": "2026-12-31T12:25:38.043Z"
   }
  },
- "anzahl": 198,
+ "anzahl": 196,
  "eintraege": [
   {
    "id": "recht-nsoofi",
@@ -202,68 +207,36 @@
    "entdeckt": "2026-12-22"
   },
   {
-   "id": "ausschreibungen-v0nwjq",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Cateringdienstleistungen für die Wiedereröffnung des Museums für Antike Schifffahrt (MufAS)",
-   "geber": "Leibniz-Zentrum für Archäologie Angebotsfrist: 28.12.2026 10:00 Veröffentlichung",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-rlp-landrlp/2026/12/23743.html#track=feed-callforbids",
-   "frist": "2026-12-28",
+   "id": "recht-eobahg",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Vierte Verordnung zur Änderung der Steueroasen-Abwehrverordnung",
+   "geber": "BGBl. 2026 I Nr. 434 vom 29.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/434",
+   "datum": "2026-12-29",
    "region": "bund",
    "tags": [
-    "Dienstleistung"
+    "Gesetz/Verordnung"
    ],
    "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-06"
+   "_q": "recht",
+   "entdeckt": "2026-12-29"
   },
   {
-   "id": "ausschreibungen-1xltcy2",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "Pflegekammer NRW - Externer Datenschutzbeauftragt*r",
-   "geber": "Pflegekammer Nordrhein-Westfalen Angebotsfrist: 28.12.2026 10:30 Veröffentlichun",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/dtvp/2026/12/354324.html#track=feed-callforbids",
-   "frist": "2026-12-28",
+   "id": "recht-18e670z",
+   "kategorie": "recht",
+   "quelle": "Bundesgesetzblatt",
+   "titel": "Gesetz für Bürokratierückbau im Bereich des Bundesministeriums für Landwirtschaft, Ernährung und Heimat sowie in weiteren Bereichen",
+   "geber": "BGBl. 2026 I Nr. 433 vom 29.12.2026",
+   "url": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/433",
+   "datum": "2026-12-29",
    "region": "bund",
    "tags": [
-    "Dienstleistung"
+    "Gesetz/Verordnung"
    ],
    "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-lsguy2",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "10069147-Consultancy Service for Strengthening Regular Labour Migration Pathways in the Electrical and Electronics Sector between Pakistan and Germany",
-   "geber": "Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH Angebotsfrist",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/vmp-giz/2026/12/54102.html#track=feed-callforbids",
-   "frist": "2026-12-29",
-   "region": "bund",
-   "tags": [
-    "Dienstleistung"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-05"
-  },
-  {
-   "id": "ausschreibungen-18m1hks",
-   "kategorie": "ausschreibung",
-   "quelle": "service.bund.de",
-   "titel": "OV_LK_08-26-1094 Wasser-Wasser-Kühlgerät",
-   "geber": "Forschungsverbund Berlin e.V. Angebotsfrist: 30.12.2026 09:00 Veröffentlichungse",
-   "url": "https://www.service.bund.de/IMPORTE/Ausschreibungen/ai-ag-prod/2026/11/54321-Tender-1a207e86d1a-47e1c27fc908b9dd.html#track=feed-callforbids",
-   "frist": "2026-12-30",
-   "region": "bund",
-   "tags": [
-    "F&E"
-   ],
-   "kurz": "",
-   "_q": "ausschreibungen",
-   "entdeckt": "2026-12-01"
+   "_q": "recht",
+   "entdeckt": "2026-12-29"
   },
   {
    "id": "ausschreibungen-113d6zk",

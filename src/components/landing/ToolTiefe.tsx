@@ -111,6 +111,20 @@ export const ToolTiefe = ({ t }: { t: ToolTiefeDaten }) => {
         )}
       </section>
 
+      {t.weiter && (
+        <section aria-labelledby="weiter" className="scroll-mt-28 max-w-3xl">
+          <h2 id="weiter" className="text-balance text-2xl font-semibold leading-tight tracking-[-0.03em] text-primary">{t.weiter.titel}</h2>
+          <ul className="mt-3 space-y-1 text-[15px] leading-relaxed text-foreground/85 md:text-base">
+            {t.weiter.punkte.map((w) => (
+              <li key={w.to}>
+                {w.text}{" "}
+                <Link to={w.to} className="inline-flex min-h-11 items-center font-semibold text-accent-blue hover:underline">{w.label}</Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section aria-labelledby="einwaende" className="scroll-mt-28 max-w-3xl">
         <h2 id="einwaende" className="text-balance text-2xl font-semibold leading-tight tracking-[-0.03em] text-primary">{t.einwaende.titel}</h2>
         <dl className="mt-5 divide-y divide-border border-y border-border">

@@ -40,7 +40,7 @@ describe("/tools/weee-check", () => {
     expect(alles).not.toMatch(/garantiert|rechtssicher|Testsieger|die Nr\. ?1|tausende|in 2 Minuten|Abmahnung/i);
     // Gebühren aus dem Gebührenverzeichnis (Nr. 1.1, 1.2, 1.5), netto laut stiftung ear, brutto daneben.
     const kosten = t.kosten.text.join(" ");
-    for (const z of ["9,50 €", "32,80 €", "3,80 €", "135,00 €", "160,65 €", "netto"]) expect(kosten).toContain(z);
+    for (const z of ["8,60 €", "32,80 €", "2,70 €", "142,50 €", "169,58 €", "133,90 €", "netto"]) expect(kosten).toContain(z);
     expect(alles).toContain("§ 8 Abs. 5 ElektroG");
     expect(alles).toContain("100.000 €");
     const preis = t.einwaende.punkte.find((p) => /kostet/.test(p.q))!.a;
@@ -49,9 +49,9 @@ describe("/tools/weee-check", () => {
   });
 
   it("Rechnung im Gebührenbeispiel stimmt", () => {
-    expect(Math.round((4 * 32.8 + 3.8) * 100) / 100).toBe(135);
-    expect(Math.round(135 * 1.19 * 100) / 100).toBe(160.65);
-    expect(Math.round(9.5 * 1.19 * 100) / 100).toBe(11.31);
+    expect(Math.round((4 * 32.8 + 2.7) * 100) / 100).toBe(133.9);
+    expect(Math.round((133.9 + 8.6) * 100) / 100).toBe(142.5);
+    expect(Math.round(142.5 * 1.19 * 100 + 1e-6) / 100).toBe(169.58);
   });
 
   it("Titel und Beschreibung halten die Längen des Indexierungs-Standards und nennen das Kundenwort", () => {

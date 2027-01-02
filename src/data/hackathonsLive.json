@@ -1,69 +1,21 @@
 {
- "stand": "2026-12-25T11:39:17.959Z",
+ "stand": "2027-01-01T12:54:47.231Z",
  "quelle": {
   "ok": true,
-  "roh": 154,
+  "roh": 151,
   "uebernommen": 16,
   "verworfen": {
-   "nur_einladung": 11,
-   "vor_ort_fern": 60,
-   "frist_vorbei": 4,
-   "preis_unter_5000_usd": 59,
-   "kein_usd_betrag": 4,
+   "nur_einladung": 13,
+   "vor_ort_fern": 69,
+   "frist_vorbei": 1,
+   "preis_unter_5000_usd": 46,
+   "kein_usd_betrag": 6,
    "ueber_max": 0
   },
-  "letzterErfolg": "2026-12-25T11:39:17.958Z"
+  "letzterErfolg": "2027-01-01T12:54:47.231Z"
  },
  "anzahl": 16,
  "eintraege": [
-  {
-   "id": "devpost-32319",
-   "titel": "ForgeHacks December 2026",
-   "url": "https://forgehacks-december-2026.devpost.com/",
-   "ende": "2026-12-27",
-   "preisUsd": 33001,
-   "geldpreise": 7,
-   "anmeldungen": 2347,
-   "ort": "Online",
-   "veranstalter": "ForgeHacks",
-   "themen": [
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "Social Good"
-   ]
-  },
-  {
-   "id": "devpost-32395",
-   "titel": "checkpoint x lineage — unfinished business",
-   "url": "https://checkpoint-x-lineage.devpost.com/",
-   "ende": "2026-12-27",
-   "preisUsd": 25563,
-   "geldpreise": 7,
-   "anmeldungen": 158,
-   "ort": "Online",
-   "veranstalter": "Checkpoint",
-   "themen": [
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "Open Ended"
-   ]
-  },
-  {
-   "id": "devpost-32231",
-   "titel": "Zyrelyx Global AI Hackathon",
-   "url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
-   "ende": "2026-12-31",
-   "preisUsd": 15000,
-   "geldpreise": 3,
-   "anmeldungen": 1434,
-   "ort": "Online",
-   "veranstalter": "Zyrelyx",
-   "themen": [
-    "Machine Learning/AI",
-    "Open Ended",
-    "Web"
-   ]
-  },
   {
    "id": "devpost-31222",
    "titel": "checkpoint 1 — games for good",
@@ -71,7 +23,7 @@
    "ende": "2027-01-10",
    "preisUsd": 18221,
    "geldpreise": 8,
-   "anmeldungen": 417,
+   "anmeldungen": 526,
    "ort": "Online",
    "veranstalter": "Checkpoint",
    "themen": [
@@ -87,7 +39,7 @@
    "ende": "2027-01-11",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 9065,
+   "anmeldungen": 11402,
    "ort": "Online",
    "veranstalter": "Cognizant",
    "themen": [
@@ -103,7 +55,7 @@
    "ende": "2027-01-12",
    "preisUsd": 25000,
    "geldpreise": 7,
-   "anmeldungen": 5799,
+   "anmeldungen": 7350,
    "ort": "Online",
    "veranstalter": "Cloud9",
    "themen": [
@@ -119,7 +71,7 @@
    "ende": "2027-01-17",
    "preisUsd": 98382,
    "geldpreise": 22,
-   "anmeldungen": 156,
+   "anmeldungen": 337,
    "ort": "Online",
    "veranstalter": "FrostByte",
    "themen": [
@@ -133,9 +85,9 @@
    "titel": "Neighborhood Hacks: Accessibility Challenge 2027",
    "url": "https://neighborhood-hacks-access-27.devpost.com/",
    "ende": "2027-01-19",
-   "preisUsd": 10940,
-   "geldpreise": 5,
-   "anmeldungen": 25,
+   "preisUsd": 68651,
+   "geldpreise": 9,
+   "anmeldungen": 173,
    "ort": "Online",
    "veranstalter": "Neighborhood Hacks",
    "themen": [
@@ -150,8 +102,8 @@
    "url": "https://hackthefashion-global-26.devpost.com/",
    "ende": "2027-01-21",
    "preisUsd": 5000,
-   "geldpreise": 1,
-   "anmeldungen": 824,
+   "geldpreise": 3,
+   "anmeldungen": 1008,
    "ort": "Online",
    "veranstalter": "AI SKILLS LAB KIET",
    "themen": [
@@ -167,7 +119,7 @@
    "ende": "2027-01-25",
    "preisUsd": 30000,
    "geldpreise": 5,
-   "anmeldungen": 8100,
+   "anmeldungen": 10243,
    "ort": "Online",
    "veranstalter": "Twilio",
    "themen": [
@@ -177,13 +129,29 @@
    ]
   },
   {
+   "id": "devpost-32360",
+   "titel": "Students in AI Build Challenge",
+   "url": "https://students-in-ai-build-challenge.devpost.com/",
+   "ende": "2027-02-01",
+   "preisUsd": 73026,
+   "geldpreise": 5,
+   "anmeldungen": 121,
+   "ort": "Online",
+   "veranstalter": "Students in AI",
+   "themen": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Social Good"
+   ]
+  },
+  {
    "id": "devpost-31886",
    "titel": "Build with AI - PICO Space Program",
    "url": "https://pico-space-program.devpost.com/",
    "ende": "2027-02-01",
    "preisUsd": 66000,
    "geldpreise": 31,
-   "anmeldungen": 2052,
+   "anmeldungen": 2471,
    "ort": "Online",
    "veranstalter": "XR Bootcamp",
    "themen": [
@@ -199,7 +167,7 @@
    "ende": "2027-02-04",
    "preisUsd": 10000,
    "geldpreise": 1,
-   "anmeldungen": 351,
+   "anmeldungen": 388,
    "ort": "Online",
    "veranstalter": "IWU",
    "themen": [
@@ -209,13 +177,29 @@
    ]
   },
   {
+   "id": "devpost-32499",
+   "titel": "QuantHacks",
+   "url": "https://quanthacks.devpost.com/",
+   "ende": "2027-02-10",
+   "preisUsd": 23000,
+   "geldpreise": 4,
+   "anmeldungen": 41,
+   "ort": "Online",
+   "veranstalter": "QuantHacks",
+   "themen": [
+    "Beginner Friendly",
+    "Fintech",
+    "Machine Learning/AI"
+   ]
+  },
+  {
    "id": "devpost-31827",
    "titel": "AI for Human Impact",
    "url": "https://aiforhumanimpact.devpost.com/",
    "ende": "2027-02-13",
    "preisUsd": 10200,
    "geldpreise": 16,
-   "anmeldungen": 176,
+   "anmeldungen": 245,
    "ort": "Online",
    "veranstalter": "AI for Human Impact",
    "themen": [
@@ -230,8 +214,8 @@
    "url": "https://nebiusaibuilderhackathon.devpost.com/",
    "ende": "2027-03-11",
    "preisUsd": 50000,
-   "geldpreise": 1,
-   "anmeldungen": 2144,
+   "geldpreise": 4,
+   "anmeldungen": 3597,
    "ort": "Online",
    "veranstalter": "nebius",
    "themen": [
@@ -247,7 +231,7 @@
    "ende": "2027-03-15",
    "preisUsd": 5000,
    "geldpreise": 1,
-   "anmeldungen": 221,
+   "anmeldungen": 273,
    "ort": "Online",
    "veranstalter": "OSC",
    "themen": [
@@ -263,11 +247,27 @@
    "ende": "2027-03-31",
    "preisUsd": 10000,
    "geldpreise": 3,
-   "anmeldungen": 369,
+   "anmeldungen": 627,
    "ort": "Online",
    "veranstalter": "Paramam",
    "themen": [
     "Machine Learning/AI"
+   ]
+  },
+  {
+   "id": "devpost-32438",
+   "titel": "United Hacks V10",
+   "url": "https://unitedhacksv10.devpost.com/",
+   "ende": "2028-01-09",
+   "preisUsd": 18950,
+   "geldpreise": 9,
+   "anmeldungen": 61,
+   "ort": "Online",
+   "veranstalter": "Hack United",
+   "themen": [
+    "Beginner Friendly",
+    "Education",
+    "Open Ended"
    ]
   }
  ]
