@@ -120,7 +120,7 @@ const SEITEN: Record<string, string[]> = {
   "/startup-guthaben": ["src/pages/StartupGuthaben.tsx"],
   "/ki-assistent": ["src/pages/KiAssistent.tsx"],
   "/gruendungsberatung": ["src/pages/GruendungsberatungFinden.tsx"],
-  "/e-rechnung-lesen": ["src/pages/ERechnungLesen.tsx"],
+  "/e-rechnung-lesen": ["src/pages/ERechnungLesen.tsx", "src/lib/eRechnungDatei.ts"],
   "/pdf-in-e-rechnung-umwandeln": ["src/pages/PdfInERechnung.tsx", "src/lib/pdfRechnungLesen.ts", "src/lib/xrechnung.ts"],
   "/faq": ["src/pages/FAQ.tsx"],
   "/kontakt": ["src/pages/Kontakt.tsx"],

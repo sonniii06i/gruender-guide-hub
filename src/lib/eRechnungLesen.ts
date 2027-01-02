@@ -303,3 +303,12 @@ export function pruefeERechnung(r: ErRechnung): ErPruefung[] {
 }
 
 export const typName = (code: string) => TYPEN[code] ?? `Belegart ${code}`;
+
+// UN/ECE-Empfehlung 20: die Codes, die in Rechnungen häufig vorkommen.
+const EINHEITEN: Record<string, string> = {
+  C62: "Stk.", H87: "Stk.", XPP: "Stk.", HUR: "Std.", MIN: "Min.", DAY: "Tag(e)", WEE: "Woche(n)", MON: "Monat(e)", ANN: "Jahr(e)", LS: "pauschal",
+  KMT: "km", MTR: "m", MTK: "m²", MTQ: "m³", KGM: "kg", GRM: "g", TNE: "t", LTR: "l", KWH: "kWh", P1: "%", SET: "Set", PR: "Paar",
+};
+
+/** „HUR“ → „Std.“; unbekannte Codes bleiben unverändert sichtbar. */
+export const einheitName = (code: string) => EINHEITEN[code] ?? code;

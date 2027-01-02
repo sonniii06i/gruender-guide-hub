@@ -629,6 +629,8 @@ export default function PdfInERechnung() {
               Empfangen musst du E-Rechnungen schon seit 01.01.2025, auch als Kleinunternehmer. Rechnungen an Privatkunden sind nicht
               betroffen. Mehr Details im Ratgeber{" "}
               <Link to="/ratgeber/e-rechnung-pflicht-b2b-2026" className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground">E-Rechnung-Pflicht 2026: Fristen, Formate, Ausnahmen</Link>.
+              Du hast selbst eine XML-Datei bekommen? So kannst du die{" "}
+              <Link to="/e-rechnung-lesen" className="font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground">E-Rechnung öffnen und lesen</Link>.
             </p>
           </PublicSection>
 
