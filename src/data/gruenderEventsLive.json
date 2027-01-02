@@ -1,58 +1,58 @@
 {
- "stand": "2027-01-01T12:53:05.369Z",
+ "stand": "2027-01-02T11:32:22.741Z",
  "quellen": {
   "gruendungswoche": {
    "ok": true,
-   "roh": 125,
+   "roh": 124,
    "verworfen": {
     "kommerzielle Online-Serie": 55
    },
-   "letzterErfolg": "2027-01-01T12:52:17.325Z"
+   "letzterErfolg": "2027-01-02T11:31:36.840Z"
   },
   "luma": {
    "ok": true,
-   "roh": 501,
+   "roh": 502,
    "verworfen": {
-    "nicht in Deutschland": 142,
-    "kein Gründer-/Tech-Bezug": 176
+    "nicht in Deutschland": 132,
+    "kein Gründer-/Tech-Bezug": 182
    },
-   "letzterErfolg": "2027-01-01T12:52:22.327Z"
+   "letzterErfolg": "2027-01-02T11:31:40.537Z"
   },
   "meetup": {
    "ok": true,
    "roh": 41,
    "verworfen": {},
-   "letzterErfolg": "2027-01-01T12:52:31.460Z"
+   "letzterErfolg": "2027-01-02T11:31:49.581Z"
   },
   "hackathonhub": {
    "ok": true,
    "roh": 39,
    "verworfen": {},
-   "letzterErfolg": "2027-01-01T12:52:31.703Z"
+   "letzterErfolg": "2027-01-02T11:31:49.804Z"
   },
   "gdg": {
    "ok": true,
-   "roh": 302,
+   "roh": 306,
    "verworfen": {},
-   "letzterErfolg": "2027-01-01T12:52:33.646Z"
+   "letzterErfolg": "2027-01-02T11:31:51.416Z"
   },
   "munich-startup": {
    "ok": true,
-   "roh": 81,
+   "roh": 42,
    "verworfen": {},
-   "letzterErfolg": "2027-01-01T12:52:38.009Z"
+   "letzterErfolg": "2027-01-02T11:31:53.721Z"
   },
   "startplatz": {
    "ok": true,
    "roh": 26,
    "verworfen": {},
-   "letzterErfolg": "2027-01-01T12:52:39.707Z"
+   "letzterErfolg": "2027-01-02T11:31:55.680Z"
   },
   "startupcity-hamburg": {
    "ok": true,
    "roh": 12,
    "verworfen": {},
-   "letzterErfolg": "2027-01-01T12:52:40.520Z"
+   "letzterErfolg": "2027-01-02T11:31:56.620Z"
   },
   "startup-bw": {
    "ok": true,
@@ -60,19 +60,19 @@
    "verworfen": {
     "unlesbar": 1
    },
-   "letzterErfolg": "2027-01-01T12:52:41.471Z"
+   "letzterErfolg": "2027-01-02T11:31:57.602Z"
   },
   "starthub-hessen": {
    "ok": true,
    "roh": 44,
    "verworfen": {},
-   "letzterErfolg": "2027-01-01T12:52:47.206Z"
+   "letzterErfolg": "2027-01-02T11:32:04.323Z"
   },
   "startupverband": {
    "ok": true,
    "roh": 52,
    "verworfen": {},
-   "letzterErfolg": "2027-01-01T12:52:49.119Z"
+   "letzterErfolg": "2027-01-02T11:32:06.158Z"
   },
   "dev-events": {
    "ok": true,
@@ -80,20 +80,20 @@
    "verworfen": {
     "kein Gründer-/Tech-Bezug": 77
    },
-   "letzterErfolg": "2027-01-01T12:52:52.506Z"
+   "letzterErfolg": "2027-01-02T11:32:09.035Z"
   },
   "ki-communities": {
    "ok": true,
    "roh": 58,
    "verworfen": {},
-   "letzterErfolg": "2027-01-01T12:53:05.360Z"
+   "letzterErfolg": "2027-01-02T11:32:22.732Z"
   }
  },
  "verworfen": {
-  "vorbei": 54,
-  "mehr als 9 Monate voraus": 13,
+  "mehr als 9 Monate voraus": 10,
+  "vorbei": 53,
   "Dauerangebot (ohne Termin geführt)": 7,
-  "Serientermin zusammengefasst": 98,
+  "Serientermin zusammengefasst": 86,
   "Dublette über Quellen": 8
  },
  "regionKorrektur": {
@@ -102,7 +102,7 @@
   "ueberStadt": 5,
   "blieb_bund": 20
  },
- "anzahl": 338,
+ "anzahl": 314,
  "events": [
   {
    "slug": "gruendungswoche-7kjqpe",
@@ -187,21 +187,6 @@
    "kurz": "Veranstaltung von Thomas Liller Coaching & Consulting LLC – online.",
    "rhythmus": "laufendes Angebot bis 31. Dezember 2027",
    "entdeckt": "2026-11-19"
-  },
-  {
-   "slug": "luma-ga58bb",
-   "quelle": "luma",
-   "name": "NEW YEAR SPECIAL: Founders Running Club | Run + Networking",
-   "veranstalter": "Founders Running Club",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "Hamburg",
-   "region": "HH",
-   "datum": "2027-01-02",
-   "kostenlos": true,
-   "url": "https://luma.com/mjihsm9q",
-   "kurz": "Event in Hamburg, gelistet auf Luma (Founders Running Club).",
-   "entdeckt": "2026-12-31"
   },
   {
    "slug": "luma-1q7dmwo",
@@ -543,6 +528,21 @@
    "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/greentech-bw-techtalk-marketing-spezial-i",
    "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
    "entdeckt": "2026-12-28"
+  },
+  {
+   "slug": "luma-fuhd2n",
+   "quelle": "luma",
+   "name": "Unlaunched: Berlin AI Night",
+   "veranstalter": "neocomputing",
+   "art": "netzwerk",
+   "format": "vor-ort",
+   "ort": "Berlin",
+   "region": "BE",
+   "datum": "2027-01-09",
+   "kostenlos": true,
+   "url": "https://luma.com/jez80bkc",
+   "kurz": "Event in Berlin, gelistet auf Luma (neocomputing).",
+   "entdeckt": "2027-01-02"
   },
   {
    "slug": "luma-e79yxn",
@@ -1065,20 +1065,6 @@
    "url": "https://www.munich-startup.de/events/dld-munich-27",
    "kurz": "Event in München – gelistet bei Munich Startup.",
    "entdeckt": "2026-11-24"
-  },
-  {
-   "slug": "munich-startup-1q3uvjr",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Markenverletzung bei geschützter Marke des Startups – Welche Reaktion ist empfehlenswert?",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-01-14",
-   "url": "https://www.munich-startup.de/events/tutorial-markenverletzung-bei-geschuetzter-marke-des-startups-welche-reaktion-ist-empfehlenswert",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-26"
   },
   {
    "slug": "starthub-hessen-bvzv7a",
@@ -2155,35 +2141,6 @@
    "entdeckt": "2026-11-21"
   },
   {
-   "slug": "munich-startup-16zjsty",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Wann und wie gründen und was ist danach zu organisieren?",
-   "veranstalter": "BayStartUP",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-01-27",
-   "url": "https://www.munich-startup.de/events/tutorial-wann-und-wie-gruenden-und-was-ist-danach-zu-organisieren",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-11-04"
-  },
-  {
-   "slug": "munich-startup-sjm5hb",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Finanzierung innovativer Unternehmen – Grundlagen und Insights in die Finanzierungsmöglichkeiten für dein Startup",
-   "veranstalter": "BayStartUP",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-01-27",
-   "url": "https://www.munich-startup.de/events/tutorial-finanzierung-innovativer-unternehmen-grundlagen-und-insights-in-die-finanzierungsmoeglichkeiten-fuer-dein-startup-0127",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "weitereTermine": 4,
-   "entdeckt": "2026-10-07"
-  },
-  {
    "slug": "startupcity-hamburg-1pkili6",
    "quelle": "startupcity-hamburg",
    "name": "Starterin Hamburg 2026 Final Pitch",
@@ -2357,21 +2314,6 @@
    "url": "https://www.meetup.com/ai-nights-nurnberg/events/314827161/",
    "kurz": "Treffen der Meetup-Gruppe AI Nights | Nürnberg.",
    "entdeckt": "2026-10-07"
-  },
-  {
-   "slug": "munich-startup-tgnpli",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Zu viel verraten? IP-Recht deines Startups bei Auftritten auf Veranstaltungen und bei NDAs mit Corporates",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-01-28",
-   "url": "https://www.munich-startup.de/events/tutorial-zu-viel-verraten-ip-recht-deines-startups-bei-auftritten-auf-veranstaltungen-und-bei-ndas-mit-corporates",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "weitereTermine": 1,
-   "entdeckt": "2026-10-26"
   },
   {
    "slug": "startupcity-hamburg-y2b7t4",
@@ -2776,20 +2718,6 @@
    "entdeckt": "2026-12-16"
   },
   {
-   "slug": "munich-startup-1mmrot4",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Werteorientierte Preisgestaltung für Startups – Preismodelle, die Kunden überzeugen und Wachstum ermöglichen",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-02-03",
-   "url": "https://www.munich-startup.de/events/tutorial-werteorientierte-preisgestaltung-fuer-startups",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-07"
-  },
-  {
    "slug": "startupcity-hamburg-uy1b1z",
    "quelle": "startupcity-hamburg",
    "name": "Impossible Founders Demo Day Winter '26",
@@ -2860,20 +2788,6 @@
    "url": "https://hackathonhub.eu/events/dprg-ki-hackathon-2027-darmstadt-2027",
    "kurz": "The DPRG AI Hackathon 2027 brings communications professionals and students together at Merck in Darmstadt to develop practical AI solutions. No prior experience is required, and participants will work in teams to create",
    "entdeckt": "2026-12-28"
-  },
-  {
-   "slug": "munich-startup-mi5k2j",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Wandeldarlehen und SAFE für Startups – Überblick der Anwendungsfälle in der Praxis",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-02-04",
-   "url": "https://www.munich-startup.de/events/tutorial-wandeldarlehen-und-safe-fuer-startups",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-20"
   },
   {
    "slug": "starthub-hessen-dvzrqh",
@@ -3094,20 +3008,6 @@
    "entdeckt": "2026-12-28"
   },
   {
-   "slug": "munich-startup-qngasv",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Marken, Firmennamen und Domains",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-02-16",
-   "url": "https://www.munich-startup.de/events/tutorial-marken-firmennamen-und-domains",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-26"
-  },
-  {
    "slug": "gruendungswoche-lzwk8l",
    "quelle": "gruendungswoche",
    "name": "E-commerce Berlin Expo 2027",
@@ -3241,20 +3141,6 @@
    "entdeckt": "2026-10-26"
   },
   {
-   "slug": "munich-startup-14p9tm4",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Vom Startup zum professionell geführten Unternehmen – Finance vor und nach der Finanzierungsrunde",
-   "veranstalter": "BayStartUP",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-02-18",
-   "url": "https://www.munich-startup.de/events/tutorial-vom-startup-zum-professionell-gefuehrten-unternehmen-finance-vor-und-nach-der-finanzierungsrunde",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-12-17"
-  },
-  {
    "slug": "ki-communities-3ir6gd",
    "quelle": "ki-communities",
    "name": "Working Group Kick-Off: Human-led AI Transformation",
@@ -3382,7 +3268,6 @@
    "datum": "2027-02-23",
    "url": "https://www.munich-startup.de/events/tutorial-ip-bei-software-und-kuenstlicher-intelligenz-ki-was-ist-patentrechtlich-moeglich",
    "kurz": "Event in München – gelistet bei Munich Startup.",
-   "weitereTermine": 1,
    "entdeckt": "2026-10-26"
   },
   {
@@ -3429,21 +3314,6 @@
    "url": "https://www.meetup.com/munchen-ai-machine-learning-and-computer-vision-meetup/events/317649870/",
    "kurz": "Treffen der Meetup-Gruppe München AI, Machine Learning and Computer Vision Meetup.",
    "entdeckt": "2026-12-01"
-  },
-  {
-   "slug": "munich-startup-1mnrnbn",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Pitchen vor Investoren – deine Startup-Story",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-02-24",
-   "url": "https://www.munich-startup.de/events/tutorial-pitchen-vor-investoren-deine-startup-story-0227",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "weitereTermine": 2,
-   "entdeckt": "2026-10-07"
   },
   {
    "slug": "starthub-hessen-ezsuwy",
@@ -3776,20 +3646,6 @@
    "entdeckt": "2026-11-24"
   },
   {
-   "slug": "munich-startup-5p9llm",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Die richtige Finanzierung finden",
-   "veranstalter": "BayStartUP",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-03-10",
-   "url": "https://www.munich-startup.de/events/tutorial-die-richtige-finanzierung-finden",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-20"
-  },
-  {
    "slug": "gruendungswoche-15mkzv4",
    "quelle": "gruendungswoche",
    "name": "GründungsForum: Gründung in der Kreativwirtschaft",
@@ -3966,35 +3822,6 @@
    "entdeckt": "2026-12-01"
   },
   {
-   "slug": "munich-startup-1idfsy0",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Patentstrategien für Startups – Was macht Sinn?",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-03-16",
-   "url": "https://www.munich-startup.de/events/tutorial-patentstrategien-fuer-startups-was-macht-sinn",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-29"
-  },
-  {
-   "slug": "munich-startup-1mtzkxd",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Welche Möglichkeiten der Absicherung gibt es für Startup-Geschäftsführer? – Teil 1",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-03-17",
-   "url": "https://www.munich-startup.de/events/tutorial-absicherung-startup-geschaeftsfuehrer-teil-1-0327",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "weitereTermine": 1,
-   "entdeckt": "2026-11-18"
-  },
-  {
    "slug": "startplatz-1ezr3oy",
    "quelle": "startplatz",
    "name": "AI Tinkerers Düsseldorf — Fourth Meetup",
@@ -4063,20 +3890,6 @@
    "url": "https://www.munich-startup.de/events/tutorial-dem-kind-einen-namen-geben-tipps-zur-markenrecherche",
    "kurz": "Event in München – gelistet bei Munich Startup.",
    "entdeckt": "2026-10-29"
-  },
-  {
-   "slug": "munich-startup-15c8akb",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Erfolgs- und Liquiditätsplanung – Deine ersten Schritte zur eigenen Planung",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-03-18",
-   "url": "https://www.munich-startup.de/events/tutorial-erfolgs-und-liquiditaetsplanung-deine-ersten-schritte-zur-eigenen-planung-0327",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-30"
   },
   {
    "slug": "startup-bw-1bcer34",
@@ -4197,6 +4010,20 @@
    "entdeckt": "2026-11-28"
   },
   {
+   "slug": "munich-startup-sjm5hb",
+   "quelle": "munich-startup",
+   "name": "Tutorial: Finanzierung innovativer Unternehmen – Grundlagen und Insights in die Finanzierungsmöglichkeiten für dein Startup",
+   "veranstalter": "BayStartUP",
+   "art": "gruenderabend",
+   "format": "vor-ort",
+   "ort": "München",
+   "region": "BY",
+   "datum": "2027-04-14",
+   "url": "https://www.munich-startup.de/events/tutorial-finanzierung-innovativer-unternehmen-0427",
+   "kurz": "Event in München – gelistet bei Munich Startup.",
+   "entdeckt": "2026-10-07"
+  },
+  {
    "slug": "starthub-hessen-gdwjm5",
    "quelle": "starthub-hessen",
    "name": "Workshop: Social Media-Tool für Start-ups und Gründende",
@@ -4252,20 +4079,6 @@
    "url": "https://www.munich-startup.de/events/wie-dein-pitch-deck-zum-gamechanger-wird-die-wichtigsten-stellschrauben",
    "kurz": "Event in Garching bei München – gelistet bei Munich Startup.",
    "entdeckt": "2026-10-28"
-  },
-  {
-   "slug": "munich-startup-1iyxvuz",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Freedom to Operate – Wie kann ich sicherstellen, dass ich keine IP-Rechte anderer verletze?",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-04-15",
-   "url": "https://www.munich-startup.de/events/tutorial-freedom-to-operate-wie-kann-ich-sicherstellen-dass-ich-keine-ip-rechte-anderer-verletze",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-29"
   },
   {
    "slug": "startup-bw-v1rurw",
@@ -4324,20 +4137,6 @@
    "url": "https://www.startupbw.de/events-wettbewerbe/landesweiter-veranstaltungskalender/veranstaltung/save-the-date-preisverleihung-der-ai-champions-bw-2027-bei-der-fmx-film-media-exchange",
    "kurz": "Event in Baden-Württemberg – gelistet bei Start-up BW.",
    "entdeckt": "2026-12-10"
-  },
-  {
-   "slug": "munich-startup-1ihtj4w",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Steuern für Startups – Welche steuerrechtlichen Themen sind für Startups wichtig?",
-   "veranstalter": "BayStartUP",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-04-22",
-   "url": "https://www.munich-startup.de/events/tutorial-steuern-fuer-startups-welche-steuerrechtlichen-themen-sind-fuer-startups-wichtig-0427",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-30"
   },
   {
    "slug": "munich-startup-1fr1em9",
@@ -4431,35 +4230,6 @@
    "entdeckt": "2026-12-17"
   },
   {
-   "slug": "munich-startup-1yv34ol",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Erfindungen schützen, Wettbewerbsvorteile schaffen – Patentstrategien für Startups",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-05-05",
-   "url": "https://www.munich-startup.de/events/tutorial-patentstrategien-fuer-startups",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-29"
-  },
-  {
-   "slug": "munich-startup-19wmqzm",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Typische Klauseln in Beteiligungsverträgen",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-05-05",
-   "url": "https://www.munich-startup.de/events/tutorial-typische-klauseln-in-beteiligungsvertraegen-0527",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "weitereTermine": 1,
-   "entdeckt": "2026-10-29"
-  },
-  {
    "slug": "luma-18qz0j4",
    "quelle": "luma",
    "name": "Frankfurt 2027 Venture Capital World Summit",
@@ -4473,34 +4243,6 @@
    "url": "https://luma.com/spfuz7mf",
    "kurz": "Event in Frankfurt am Main, gelistet auf Luma (Venture Capital World Summit).",
    "entdeckt": "2026-11-22"
-  },
-  {
-   "slug": "munich-startup-vgu519",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Mitarbeiter einstellen, Arbeitsverhältnisse gestalten",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-05-11",
-   "url": "https://www.munich-startup.de/events/tutorial-mitarbeiter-einstellen-arbeitsverhaeltnisse-gestalten",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-30"
-  },
-  {
-   "slug": "munich-startup-17oaybs",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Vom Startup zum Wachstumsunternehmen: Die Rolle des CFO",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-05-12",
-   "url": "https://www.munich-startup.de/events/tutorial-vom-startup-zum-wachstumsunternehmen-die-rolle-des-cfo-0527",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-30"
   },
   {
    "slug": "hackathonhub-ssrucs",
@@ -4517,21 +4259,6 @@
    "url": "https://hackathonhub.eu/events/hacklab-x-geia-physical-ai-hackathon-munich-munich-2027",
    "kurz": "The Hacklab x GEIA Physical AI Hackathon brings tech talent and creators together in Munich to build cutting-edge robotics solutions powered by artificial intelligence. Participating companies provide physical hardware, ",
    "entdeckt": "2026-12-07"
-  },
-  {
-   "slug": "munich-startup-p1qso",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Welche Möglichkeiten der Absicherung von Cyber-, Elektronik- und IT-Risiken gibt es für Startups-Geschäftsführer? – Teil 2",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-05-13",
-   "url": "https://www.munich-startup.de/events/tutorial-absicherung-startups-geschaeftsfuehrer-teil-2-0527",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "weitereTermine": 1,
-   "entdeckt": "2026-11-18"
   },
   {
    "slug": "dev-events-1v23mx",
@@ -4670,20 +4397,6 @@
    "entdeckt": "2026-11-05"
   },
   {
-   "slug": "munich-startup-3qflwy",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Markenanmeldung – strategisches Vorgehen bei internationaler Geschäftstätigkeit",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-06-02",
-   "url": "https://www.munich-startup.de/events/tutorial-markenanmeldung-strategisches-vorgehen-bei-internationaler-geschaeftstaetigkeit",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-29"
-  },
-  {
    "slug": "dev-events-1nzszgi",
    "quelle": "dev-events",
    "name": "AgenticCon Berlin 2027",
@@ -4774,20 +4487,6 @@
    "entdeckt": "2026-10-07"
   },
   {
-   "slug": "munich-startup-17wmxih",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Aufbau von (Finanz-)Prozessen",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-06-17",
-   "url": "https://www.munich-startup.de/events/tutorial-aufbau-von-finanz-prozessen-0627",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-30"
-  },
-  {
    "slug": "dev-events-l2ys7l",
    "quelle": "dev-events",
    "name": "AI Engineering Summit 2027",
@@ -4833,20 +4532,6 @@
    "entdeckt": "2026-12-30"
   },
   {
-   "slug": "munich-startup-1ldnokr",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Vielversprechende Geschäftsidee – keine zahlenden Kunden. Mit welchen Methoden gewinne ich die „richtigen“ Kunden?",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-06-23",
-   "url": "https://www.munich-startup.de/events/tutorial-vielversprechende-geschaeftsidee-keine-zahlenden-kunden",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-11-03"
-  },
-  {
    "slug": "hackathonhub-rklva3",
    "quelle": "hackathonhub",
    "name": "European Defense Tech Hackathon – Munich",
@@ -4876,20 +4561,6 @@
    "url": "https://dev.events/conferences/infinite-ai-conference-2027-dpgi90-9",
    "kurz": "Event in Mannheim – gelistet bei dev.events.",
    "entdeckt": "2026-11-28"
-  },
-  {
-   "slug": "munich-startup-ptquxf",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Messen als Wachstumsmotor: Wie Startups Kunden, Partner und Sichtbarkeit gewinnen",
-   "veranstalter": "BayStartUP",
-   "art": "konferenz",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-06-29",
-   "url": "https://www.munich-startup.de/events/tutorial-messen-als-wachstumsmotor-wie-startups-kunden-partner-und-sichtbarkeit-gewinnen-2",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-12-10"
   },
   {
    "slug": "luma-106bpyw",
@@ -4950,21 +4621,6 @@
    "entdeckt": "2026-12-08"
   },
   {
-   "slug": "munich-startup-oastp2",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Wenn Dein Startup mehr Zebra als Unicorn ist – wann macht eine Bankfinanzierung Sinn?",
-   "veranstalter": "BayStartUP",
-   "art": "gruenderabend",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-07-14",
-   "url": "https://www.munich-startup.de/events/tutorial-wenn-dein-startup-mehr-zebra-als-unicorn-ist-wann-macht-eine-bankfinanzierung-sinn-0727",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "weitereTermine": 1,
-   "entdeckt": "2026-10-29"
-  },
-  {
    "slug": "startplatz-yu82gm",
    "quelle": "startplatz",
    "name": "AI Tinkerers Düsseldorf — Sixth Meetup",
@@ -4977,20 +4633,6 @@
    "url": "https://www.startplatz.de/event/ai-tinkerers-duesseldorf-sixth-meetup-2027-07-14/",
    "kurz": "Event in Düsseldorf – gelistet bei STARTPLATZ.",
    "entdeckt": "2026-12-08"
-  },
-  {
-   "slug": "munich-startup-5grudp",
-   "quelle": "munich-startup",
-   "name": "Tutorial: Financials – So generierst du Liquidität im Startup",
-   "veranstalter": "BayStartUP",
-   "art": "netzwerk",
-   "format": "vor-ort",
-   "ort": "München",
-   "region": "BY",
-   "datum": "2027-07-21",
-   "url": "https://www.munich-startup.de/events/tutorial-financials-so-generierst-du-liquiditaet-im-startup",
-   "kurz": "Event in München – gelistet bei Munich Startup.",
-   "entdeckt": "2026-10-17"
   },
   {
    "slug": "luma-2980l6",
@@ -5037,6 +4679,22 @@
    "url": "https://www.startplatz.de/event/ai-tinkerers-duesseldorf-seventh-meetup-2027-09-15/",
    "kurz": "Event in Düsseldorf – gelistet bei STARTPLATZ.",
    "entdeckt": "2026-12-19"
+  },
+  {
+   "slug": "luma-dmnucf",
+   "quelle": "luma",
+   "name": "Gründergrillen September",
+   "veranstalter": "Startup Stuttgart e.V.",
+   "art": "gruenderabend",
+   "format": "vor-ort",
+   "ort": "Stuttgart",
+   "region": "BW",
+   "datum": "2027-09-29",
+   "datumBis": "2027-09-30",
+   "kostenlos": true,
+   "url": "https://luma.com/amage2qa",
+   "kurz": "Event in Stuttgart, gelistet auf Luma (Startup Stuttgart e.V.).",
+   "entdeckt": "2027-01-02"
   }
  ]
 }
